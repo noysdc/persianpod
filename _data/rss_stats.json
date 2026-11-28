@@ -41805,8 +41805,8 @@
       49,
       0,
       0,
-      2,
-      62,
+      3,
+      61,
       62,
       49,
       65,
@@ -81244,10 +81244,10 @@
     "status": "stopped"
   },
   "radio-knsh": {
-    "avg_gap_days": 22.2,
+    "avg_gap_days": 23.7,
     "avg_length": 17,
     "episodes": 15,
-    "eps_365": 13,
+    "eps_365": 12,
     "eps_90": 0,
     "first_at": "2025-11-26",
     "first_year": 1404,
@@ -81329,7 +81329,7 @@
       }
     ],
     "recent_30d": [
-      8,
+      7,
       0,
       1,
       0,
@@ -92813,19 +92813,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 2.7,
     "avg_length": 5,
-    "episodes": 355,
-    "eps_365": 135,
+    "episodes": 356,
+    "eps_365": 136,
     "eps_90": 28,
     "first_at": "2025-01-23",
     "first_year": 1403,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T19:30:00Z",
-    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/699ac2e20e5c959d59ca3296",
-    "last_title": "احمدرضا احمدی | بر این جاده‌ها",
+    "last": "1405/09/07",
+    "last_at": "2026-11-28T19:30:00Z",
+    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/691c1c87295fc6e848983f90",
+    "last_title": "ایرج میرزا | تصویر زن",
     "max_length": 44,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c1c87295fc6e848983f90/media.mp3",
+        "at": "2026-11-28T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763449956687-9fde45e1-1286-423f-8452-f4fb7fc80349.jpeg",
+        "t": "ایرج میرزا | تصویر زن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/699ac2e20e5c959d59ca3296/media.mp3",
         "at": "2026-11-26T19:30:00Z",
@@ -92867,15 +92873,15 @@
         "at": "2026-11-04T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450376464-7280b0aa-6449-45a8-815a-159c158e88d1.jpeg",
         "t": "حسین منزوی | کسی نشناخت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c1d9a295fc6e848987c2e/media.mp3",
-        "at": "2026-10-30T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450231551-24400fbd-1382-4070-9040-f5b029ea6c4d.jpeg",
-        "t": "فریدون مشیری | دست‌هامان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-28T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763449956687-9fde45e1-1286-423f-8452-f4fb7fc80349.jpeg",
+        "link": "https://shows.acast.com/sedaye-shaer/episodes/691c1c87295fc6e848983f90",
+        "title": "ایرج میرزا | تصویر زن"
+      },
       {
         "at": "2026-11-26T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1794828709237-2244156a-f631-4dea-9ea2-1eebeb8bcf7c.jpeg",
@@ -92887,27 +92893,21 @@
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763449178887-e49c9bef-7bc2-4146-a9ba-a56f60631d99.jpeg",
         "link": "https://shows.acast.com/sedaye-shaer/episodes/691c1989295fc6e8489793a5",
         "title": "مهدی حمیدی شیرازی | بت شکن بابل"
-      },
-      {
-        "at": "2026-11-22T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450765083-25cb8fd7-5468-4d27-bf26-ce59f5009692.jpeg",
-        "link": "https://shows.acast.com/sedaye-shaer/episodes/691c1fae295fc6e84898f496",
-        "title": "مهدی فرجی | حوت"
       }
     ],
     "recent_30d": [
-      18,
-      12,
       17,
+      13,
+      16,
       3,
       2,
-      4,
-      18,
+      5,
+      17,
       16,
-      14,
-      12,
+      15,
+      11,
       8,
-      8
+      9
     ],
     "status": "active"
   },
@@ -97902,15 +97902,15 @@
       }
     ],
     "recent_30d": [
-      117,
-      30,
-      102,
+      116,
+      31,
+      101,
       0,
       0,
       8,
       72,
-      88,
-      101,
+      89,
+      100,
       90,
       74,
       69
