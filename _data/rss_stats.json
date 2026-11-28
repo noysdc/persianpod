@@ -57454,21 +57454,27 @@
     "status": "stopped"
   },
   "one-thousand-and-one-nights": {
-    "avg_gap_days": 0.6,
+    "avg_gap_days": 0.7,
     "avg_length": 11,
-    "episodes": 38,
-    "eps_365": 38,
-    "eps_90": 38,
+    "episodes": 39,
+    "eps_365": 39,
+    "eps_90": 39,
     "first_at": "2026-11-03",
     "first_year": 1405,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T18:40:30Z",
-    "last_link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/72544d4c-aa39-4407-a0dc-6b54c002799f/play.mp3?v=1",
-    "last_title": "شب سی و هفتم _ هزار و یک شب",
+    "last": "1405/09/07",
+    "last_at": "2026-11-28T19:18:17Z",
+    "last_link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=1",
+    "last_title": "شب سی و هشتم _ هزار و یک شب",
     "max_length": 15,
     "median_length": 11,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=1",
+        "at": "2026-11-28T19:18:17Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/6442f5b3-657b-417c-b17d-54a4172461eb/artwork.jpg?v=1",
+        "t": "شب سی و هشتم _ هزار و یک شب"
+      },
       {
         "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/72544d4c-aa39-4407-a0dc-6b54c002799f/play.mp3?v=1",
         "at": "2026-11-27T18:40:30Z",
@@ -57510,15 +57516,15 @@
         "at": "2026-11-22T11:49:57Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/1d61e32a-4b4a-4599-98e7-6e93f3cb29b4/artwork.jpg?v=1",
         "t": "شب سی و یکم _ هزار و یک شب"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/67a70b44-c979-4926-a77d-73347e5f3373/play.mp3?v=1",
-        "at": "2026-11-21T18:01:05Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/67a70b44-c979-4926-a77d-73347e5f3373/artwork.jpg?v=1",
-        "t": "شب سی ام _ هزار و یک شب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-28T19:18:17Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/6442f5b3-657b-417c-b17d-54a4172461eb/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=1",
+        "title": "شب سی و هشتم _ هزار و یک شب"
+      },
       {
         "at": "2026-11-27T18:40:30Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/72544d4c-aa39-4407-a0dc-6b54c002799f/artwork.jpg?v=1",
@@ -57530,12 +57536,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/aa00c805-dd75-4a84-a4a4-35022d905b70/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/aa00c805-dd75-4a84-a4a4-35022d905b70/play.mp3?v=1",
         "title": "شب سی و ششم _ هزار و یک شب"
-      },
-      {
-        "at": "2026-11-25T10:57:15Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/07f88e97-5869-4d7d-be46-4ebb6a01fc75/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/07f88e97-5869-4d7d-be46-4ebb6a01fc75/play.mp3?v=1",
-        "title": "شب سی و پنجم _ هزار و یک شب"
       }
     ],
     "recent_30d": [
@@ -57550,7 +57550,7 @@
       0,
       0,
       0,
-      38
+      39
     ],
     "status": "active"
   },
@@ -99994,8 +99994,8 @@
       4,
       15,
       7,
-      12,
-      39,
+      13,
+      38,
       43,
       35,
       25
