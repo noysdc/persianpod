@@ -101762,21 +101762,26 @@
     "status": "active"
   },
   "zban-bdn": {
-    "avg_gap_days": 0.9,
+    "avg_gap_days": 1.0,
     "avg_length": 13,
-    "episodes": 10,
-    "eps_365": 10,
-    "eps_90": 10,
+    "episodes": 11,
+    "eps_365": 11,
+    "eps_90": 11,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T21:07:35Z",
-    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b089f976f4fe95e2d1f2a01",
-    "last_title": "قسمت ۱۰: راز قدرتمندی",
+    "last": "1405/09/07",
+    "last_at": "2026-11-28T20:54:58Z",
+    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b0b3fa227c247dbfd121661",
+    "last_title": "قسمت ۱۱: اول ببین همیشه چطوره؟",
     "max_length": 27,
     "median_length": 11,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b0b3fa227c247dbfd121661/media.mp3",
+        "at": "2026-11-28T20:54:58Z",
+        "t": "قسمت ۱۱: اول ببین همیشه چطوره؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b089f976f4fe95e2d1f2a01/media.mp3",
         "at": "2026-11-26T21:07:35Z",
@@ -101811,14 +101816,14 @@
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b01734e98701522408c01f9/media.mp3",
         "at": "2026-11-21T10:32:46Z",
         "t": "قسمت ۴: از چشم‌ها بپرس"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6afdf806543098e2b8cd50fb/media.mp3",
-        "at": "2026-11-18T19:09:58Z",
-        "t": "قسمت ۳: فقط ۷ درصد کلمه؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-28T20:54:58Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b0b3fa227c247dbfd121661",
+        "title": "قسمت ۱۱: اول ببین همیشه چطوره؟"
+      },
       {
         "at": "2026-11-26T21:07:35Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b089f976f4fe95e2d1f2a01",
@@ -101828,11 +101833,6 @@
         "at": "2026-11-24T20:58:14Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b05fa66ced26bb723282cee",
         "title": "قسمت ۹: چند ثانیه‌ی اول آشنایی"
-      },
-      {
-        "at": "2026-11-23T21:06:54Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b04aaee2cbb064312c00ab4",
-        "title": "قسمت ۸: بی‌اختیار یا انتخابی؟"
       }
     ],
     "recent_30d": [
@@ -101847,7 +101847,7 @@
       0,
       0,
       0,
-      10
+      11
     ],
     "status": "active"
   },
