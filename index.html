@@ -19,7 +19,7 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
     {% for group in podcast_groups %}
     {% assign group_podcasts = group.items | sort: 'title' %}
     <section class="pd-group" data-cat="{{ group.name | escape }}" aria-label="{{ group.name | escape }}">
-      <h2 class="pd-cat"><a class="pd-cat-link" href="{{ '/?category=' | append: group.name | uri_escape | relative_url }}">
+      <h2 class="pd-cat"><a class="pd-cat-link" data-cat="{{ group.name | escape }}" href="{{ '/?category=' | append: group.name | uri_escape | relative_url }}">
         <span class="pd-cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></span>
         {{ group.name }} <small>{{ group.items.size }}</small>
         <span class="pd-more">مشاهده‌ی همه <span aria-hidden="true">←</span></span>
