@@ -456,7 +456,9 @@
 
   function render(keepInitial) {
     var f = read();
-    var list = sortList(data.filter(function (p) { return match(p, f); }), f.sort);
+    var list = (f.group && !f.cat && !f.sub && !f.S)
+      ? data.filter(function (p) { return match(p, f); })
+      : sortList(data.filter(function (p) { return match(p, f); }), f.sort);
     if (f.S && f.sort === "random") list.sort(function (a, b) { return (f.S.score[b._sid] || 0) - (f.S.score[a._sid] || 0); });   // با جست‌وجو: به ترتیب ارتباط
     var filtered = isFiltered(f);
 
