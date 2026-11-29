@@ -1,8 +1,7 @@
 /* PersianPod: حرکت نرم
    ۱) ردیف کارت‌های پادکست (صفحه‌ی اصلی، «پادکست‌ها» و «گوش بده») «پشته‌ی سه‌بعدی» است؛ همان چیدمان کارت‌های اپیزود نویز
-   ۲) ردیف‌های صفحه‌ی «تازه‌ها» هنگام اسکرول از دور به نزدیک می‌آیند
    ۳) کاور اختصاصی قسمت‌ها (فهرست قسمت‌ها و پلیر)
-   ردیف‌ها با JS ساخته می‌شوند؛ pp-motion.js آن‌ها را خودکار پیدا می‌کند. بعد از بقیه‌ی CSSها لود شود. */
+   افکت ورود سه‌بعدی صفحه‌ی «تازه‌ها» حذف شده؛ این فایل فقط استایل کارت‌ها و کاورها را نگه می‌دارد. */
 
 /* ---------- ۱) پشته‌ی کارت‌ها ---------- */
 :root .pd-group{ overflow:hidden; }
@@ -96,31 +95,7 @@ html:not(#pp) .pd-group .pd-row.pp-stack > .pd-card .pd-desc{ display:none; }
   html:not(#pp) .pd-group .pd-row.pp-stack > .pd-card{ transition:none !important; }
 }
 
-/* ---------- ۲) ورود از دور به نزدیک ---------- */
-.nw-list .nw-row.pp-rv{
-  opacity:0;
-  transform:perspective(900px) translateZ(-150px) translateY(52px) scale(.95);
-  transition:
-    transform 2s cubic-bezier(.16,.84,.3,1),
-    opacity 1.5s ease-out,
-    box-shadow .3s ease,
-    border-color .3s ease;
-  transition-delay:var(--pp-d,0s), var(--pp-d,0s), 0s, 0s;
-  will-change:transform, opacity;
-}
-.nw-list .nw-row.pp-rv.in-view{
-  opacity:1;
-  transform:perspective(900px) translateZ(0) translateY(0) scale(1);
-}
-@media (max-width:640px){
-  .nw-list .nw-row.pp-rv{ transform:perspective(900px) translateZ(-110px) translateY(38px) scale(.96); }
-}
-
-@media (prefers-reduced-motion:reduce){
-  .nw-list .nw-row.pp-rv{ opacity:1; transform:none; transition:none; }
-}
-
-/* ---------- ۳) کاور قسمت‌ها ---------- */
+/* ---------- ۲) کاور قسمت‌ها ---------- */
 /* «تازه‌ها» (به ترتیب اپیزود): کاور خود قسمت، با گوشه‌ی گرد مثل لوگوی پادکست */
 .nw-feed img.nw-logo.nw-ep-cover{ object-fit:cover; background:rgba(128,128,128,.15); }
 /* فهرست قسمت‌ها در «گوش بده» و پلیر شناور */
