@@ -39314,8 +39314,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       1,
@@ -91648,19 +91648,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 19,
-    "episodes": 124,
-    "eps_365": 124,
-    "eps_90": 67,
+    "episodes": 125,
+    "eps_365": 125,
+    "eps_90": 68,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T08:00:00Z",
-    "last_link": "https://bavexa.com/e/58756-after-dark-06",
-    "last_title": "Ferovaal X Luna Casa – After Dark EP.06",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T08:49:00Z",
+    "last_link": "https://bavexa.com/e/58811-seyyed-autobahn-10",
+    "last_title": "Seyyed - Autobahn Ep.10",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/58811/source.mp3",
+        "at": "2026-11-29T08:49:00Z",
+        "i": "https://cdn.bavexa.com/episodes/sAWd9yJULi8entlixVCbmRm1xhYsfKTsjK5r5fP9.jpg",
+        "t": "Seyyed - Autobahn Ep.10"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/58756/source.mp3",
         "at": "2026-11-28T08:00:00Z",
@@ -91702,15 +91708,15 @@
         "at": "2026-11-19T11:30:00Z",
         "i": "https://cdn.bavexa.com/podcasts/55/episodes/57807/Pj3Vf06PxzzSjP7TwhBmlFqLc2ynAKENyBpTHseF.jpg",
         "t": "Dj Hesam - Rangarang Ep.11"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/57783/source.mp3",
-        "at": "2026-11-18T13:00:00Z",
-        "i": "https://cdn.bavexa.com/episodes/RAjiqjCGsLqXDus1OnHXZfhjoc8qfW5FgSj4Vbjo.jpg",
-        "t": "DJ Mojix - Nova Ep.01"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T08:49:00Z",
+        "i": "https://cdn.bavexa.com/episodes/sAWd9yJULi8entlixVCbmRm1xhYsfKTsjK5r5fP9.jpg",
+        "link": "https://bavexa.com/e/58811-seyyed-autobahn-10",
+        "title": "Seyyed - Autobahn Ep.10"
+      },
       {
         "at": "2026-11-28T08:00:00Z",
         "i": "https://cdn.bavexa.com/episodes/GGQXYscs7c3vR37PISCw3SLNwCGo7XfypB3NNNq3.jpg",
@@ -91722,12 +91728,6 @@
         "i": "https://cdn.bavexa.com/episodes/TnCNow47F3UP65PvSdDZY5BOeGWS9bHmtihdQzZs.jpg",
         "link": "https://bavexa.com/e/58645-dj-hesam-rangarang-09",
         "title": "DJ Hesam - Rangarang Ep.09"
-      },
-      {
-        "at": "2026-11-25T09:48:00Z",
-        "i": "https://cdn.bavexa.com/episodes/gbomwYdepgMSfr9x8yRChVAkk8uY7J8gW6piX40S.jpg",
-        "link": "https://bavexa.com/e/58636-dj-sool-Nima-generation-01",
-        "title": "Dj-Sool & Nima Ghoreishi -  Generation Ep.01"
       }
     ],
     "recent_30d": [
@@ -91742,7 +91742,7 @@
       18,
       19,
       25,
-      23
+      24
     ],
     "status": "active"
   },
