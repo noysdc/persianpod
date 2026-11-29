@@ -1,16 +1,33 @@
 {
- "checked_at": "2026-11-22T10:42:34Z",
- "podcasts": 1034,
- "probes": 2065,
- "ok": 2024,
+ "checked_at": "2026-11-29T11:28:53Z",
+ "podcasts": 1071,
+ "probes": 2139,
+ "ok": 2065,
  "kinds": {
-  "ok": 2024,
-  "forbidden": 12,
-  "network": 9,
-  "gone": 8,
-  "server-error": 12
+  "ok": 2065,
+  "network": 24,
+  "forbidden": 14,
+  "server-error": 28,
+  "gone": 8
  },
  "problems": {
+  "aamozsh-ghrayt": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "majma-alnoor.ir",
+     "ep": "آموزش مقامات  استاد شحات محمد انور",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-35: ordinal not i"
+    },
+    {
+     "kind": "network",
+     "host": "majma-alnoor.ir",
+     "ep": "آموزش تجوید – ۹",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-36: ordinal not i"
+    }
+   ]
+  },
   "aapdit-ba-hsin": {
    "status": "all-bad",
    "samples": [
@@ -38,14 +55,14 @@
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "اسپانیایی تنها جاده‌ایست که مرا به مادرم می‌رساند"
+     "ep": "بابا توی کل عمرش زندگی‌کردن را به من یاد داد"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "بابا توی کل عمرش زندگی‌کردن را به من یاد داد"
+     "ep": "اسپانیایی تنها جاده‌ایست که مرا به مادرم می‌رساند"
     }
    ]
   },
@@ -68,14 +85,14 @@
      "code": 403,
      "ct": "text/html",
      "host": "dts.podtrac.com",
-     "ep": "Pulse and Perfusion series - part 4 - bedside echocardiograp"
+     "ep": "#020 - PAS special episode - part 3"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "dts.podtrac.com",
-     "ep": "#020 - PAS special episode - part 3"
+     "ep": "Pulse and Perfusion series - part 4 - bedside echocardiograp"
     }
    ]
   },
@@ -87,33 +104,37 @@
      "code": 403,
      "ct": "text/html",
      "host": "musiceiranian.ir",
-     "ep": "از طریق سایت خبری و تحلیلی «موسیقی ایرانیان» آنلاین بشنوید و"
+     "ep": "با موسیقی و تنظیم «مسعود سخاوت»"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "musiceiranian.ir",
-     "ep": "با موسیقی و تنظیم «مسعود سخاوت»"
+     "ep": "از طریق سایت خبری و تحلیلی «موسیقی ایرانیان» آنلاین بشنوید و"
     }
    ]
   },
   "dairh-dastan": {
-   "status": "all-bad",
+   "status": "partial",
    "samples": [
     {
      "kind": "server-error",
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "عیدانه دایره داستان - متخصص هدیه نوشته کسری کبیری"
-    },
+     "ep": "خانه امن - اینجا خانه است - قسمت ۵"
+    }
+   ]
+  },
+  "dastan-hai-msnoi": {
+   "status": "partial",
+   "samples": [
     {
      "kind": "server-error",
-     "code": 504,
-     "ct": "text/html",
-     "host": "rss.audiyacreators.one",
-     "ep": "خانه امن - اینجا خانه است - قسمت ۵"
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#60 - داستان زیرکی لقمان با خواجه اش"
     }
    ]
   },
@@ -125,14 +146,112 @@
      "code": 404,
      "ct": "text/html",
      "host": "qajartime.com",
-     "ep": "شکر تلخ؛ فصل پنجم – قسمت چهارم"
+     "ep": "قلم سرنوشت؛ پايانِ کار، ۲۵ از ۲۵ (پايان)"
     },
     {
      "kind": "gone",
      "code": 404,
      "ct": "text/html",
      "host": "qajartime.com",
-     "ep": "قلم سرنوشت؛ پايانِ کار، ۲۵ از ۲۵ (پايان)"
+     "ep": "شکر تلخ؛ فصل پنجم – قسمت چهارم"
+    }
+   ]
+  },
+  "dr-hmin-hoali": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "مصاحبه با خانم نیلو نظیفی"
+    }
+   ]
+  },
+  "film-o-srial": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "sahardiary.ir",
+     "ep": "Movie – 12 Angry Men",
+     "err": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+    },
+    {
+     "kind": "network",
+     "host": "sahardiary.ir",
+     "ep": "Movie – Lincoln",
+     "err": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+    }
+   ]
+  },
+  "film-o-srial-soti": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "gooshkon.ir",
+     "ep": "دانلود سریال یل به صورت توضیح دار. قسمت چهارم اضافه شد.",
+     "err": "URLError: <urlopen error timed out>"
+    },
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم انفرادی به صورت صوتی",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "filmhai-sinmaii-airani": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم کن پامنار به صورت صوتی",
+     "err": "URLError: <urlopen error timed out>"
+    },
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم جانان به صورت صوتی",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "frdai-aghtsad": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 504,
+     "ct": "text/html",
+     "host": "rss.audiyacreators.one",
+     "ep": "پول بازنشسته‌ها کجا سرمایه‌گذاری می‌شود؟"
+    },
+    {
+     "kind": "server-error",
+     "code": 504,
+     "ct": "text/html",
+     "host": "rss.audiyacreators.one",
+     "ep": "بورس ارزنده و نیمه پنهان ریسک‌ها"
+    }
+   ]
+  },
+  "gft-ogohai-roan-shnasi": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#47 - چه‌طور خود را تغییر دهیم"
+    },
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#82 - هنر عشق ورزیدن - قسمت ششم"
     }
    ]
   },
@@ -153,6 +272,17 @@
     }
    ]
   },
+  "ghsh-o-tranh-kodkanh": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "zarafeyejadooyi.com",
+     "ep": "قصه کودکانه صوتی آرزوی خرگوش",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not i"
+    }
+   ]
+  },
   "han": {
    "status": "partial",
    "samples": [
@@ -161,30 +291,35 @@
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "هان! شب بیست و هفتم رجب - مبعث حضرت رسالت2"
+     "ep": "هان! قصه‌ی ارباب معرفت | شب سی‌ام ـ هین ندارد آخر از آغاز گو"
     }
    ]
   },
-  "jnaii-khoani": {
+  "ih-balsh-pr-ghsh": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "بوبیِِ بووگندوو"
+    },
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "زنبورک وزوزی"
+    }
+   ]
+  },
+  "jloh-hai-frhng-mrdmi-ma": {
    "status": "partial",
    "samples": [
     {
      "kind": "server-error",
-     "code": 504,
-     "ct": "text/html",
-     "host": "rss.audiyacreators.one",
-     "ep": "قسمت ۳۶ | فاجعه نجف‌آباد | قتل یا ترور سیاسی"
-    }
-   ]
-  },
-  "kart-sda": {
-   "status": "partial",
-   "samples": [
-    {
-     "kind": "network",
-     "host": "player.rabt.space",
-     "ep": "کارت هشتم",
-     "err": "TimeoutError: The read operation timed out"
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#23 - آب در فرهنگ مردم ما - بخش چهارم"
     }
    ]
   },
@@ -196,26 +331,59 @@
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "🌿 راهنمای جامع آیاهواسکا  EP45"
+     "ep": "رشد و سلامت نوجوانان EP23"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "رشد و سلامت نوجوانان EP23"
+     "ep": "🌿 راهنمای جامع آیاهواسکا  EP45"
     }
    ]
   },
-  "kif-pol": {
+  "khatrh-angiz": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم قدیمی و خاطره انگیز دزد عروسکها.",
+     "err": "URLError: <urlopen error timed out>"
+    },
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم تنگه ابو قریب به صورت صوتی",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "khodshkofaii": {
    "status": "partial",
    "samples": [
     {
      "kind": "server-error",
-     "code": 504,
-     "ct": "text/html",
-     "host": "rss.audiyacreators.one",
-     "ep": "۱۱- خرید خانه از واقعیت تا رویا"
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "در یک جلسه تیپیکال روان درمانی چه می گذرد - بخش دوم"
+    }
+   ]
+  },
+  "khodshnasi": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#75 - امید"
+    },
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#135 - تفاوت تواضع و مهرطلبی"
     }
    ]
   },
@@ -236,6 +404,57 @@
     }
    ]
   },
+  "mditishn": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#33 - بازنگری افکار"
+    }
+   ]
+  },
+  "mhsolat-danlodi": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "dl.sinasharifzadeh.com",
+     "ep": "مغز ضد استرس",
+     "err": "URLError: <urlopen error timed out>"
+    },
+    {
+     "kind": "network",
+     "host": "dl.sinasharifzadeh.com",
+     "ep": "ثبت نام دوره آموزشی معماری اراده و اعتماد به نفس",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "mimmpodcast": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 504,
+     "ct": "text/html",
+     "host": "rss.audiyacreators.one",
+     "ep": "اپیزود بیست و نهم: خاطرات وحشتناکِ کیت پرایس"
+    }
+   ]
+  },
+  "moj-airan-bastan": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "dl.accvs.com",
+     "ep": "موج ایران باستان شماره 16 “کلیک کنید”",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
   "mtaors": {
    "status": "partial",
    "samples": [
@@ -244,7 +463,54 @@
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "اپیزود شماره 13- پادکست متاورس"
+     "ep": "اپیزود شماره 26 - پادکست متاورس"
+    }
+   ]
+  },
+  "nam-aaoran-hnr": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#6 - ناصر ملک مطیعی"
+    }
+   ]
+  },
+  "nim-klam-ba-bhar": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#15 - شناخت آدمیان - عکس پروفایل"
+    },
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "نقاشی روی دیوار"
+    }
+   ]
+  },
+  "padkst-mraghbh-i-farsi-mditishn-padkst": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "مراقبه رهایی از استرس افکار - مدیتیشن میان روز"
+    },
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "مدیتیشن از ریشه تا نور: آغوشی برای جبر و یافتن خود دانا با م"
     }
    ]
   },
@@ -268,33 +534,38 @@
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "آتش و خون"
+     "ep": "قاتلی که نباید آزاد شود"
     },
     {
      "kind": "server-error",
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "چشمان آبی جسد"
+     "ep": "چه کسی بتسی را کشت؟"
     }
    ]
   },
-  "podcast-pzshki-srm-atlaaat": {
-   "status": "all-bad",
+  "podcast-jor-digr": {
+   "status": "partial",
    "samples": [
     {
      "kind": "server-error",
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "اپیزود چهل و ششم: ویژه برنامه نابینایان"
-    },
+     "ep": "اپیزود نه - تحلیل جامعه‌شناختی دموکراسی (بخش دوم)"
+    }
+   ]
+  },
+  "podcast-pzshki-srm-atlaaat": {
+   "status": "partial",
+   "samples": [
     {
      "kind": "server-error",
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "اپیزود نودم: چرا در میانسالی چاق می شویم؟"
+     "ep": "اپیزود نود و یکم: چرا نمی شود به پزشک اعتماد کرد؟"
     }
    ]
   },
@@ -306,14 +577,14 @@
      "code": 404,
      "ct": "text/html",
      "host": "qajartime.com",
-     "ep": "اپیزود هفدهم؛ انقلاب دود (۳)؛ فاصله‌ی خشم تا اشک‌"
+     "ep": "اپیزود نهم؛ کودتای میدان توپخانه"
     },
     {
      "kind": "gone",
      "code": 404,
      "ct": "text/html",
      "host": "qajartime.com",
-     "ep": "اپیزود نهم؛ کودتای میدان توپخانه"
+     "ep": "اپیزود هفدهم؛ انقلاب دود (۳)؛ فاصله‌ی خشم تا اشک‌"
     }
    ]
   },
@@ -333,6 +604,34 @@
      "ct": "text/html",
      "host": "www.buzzsprout.com",
      "ep": "Muscle stiffness and tightness. دلیل خشکی بدن و درمان های اش"
+    }
+   ]
+  },
+  "said-pnahi": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم کمدی لازانیا به صورت صوتی",
+     "err": "URLError: <urlopen error timed out>"
+    },
+    {
+     "kind": "network",
+     "host": "mp3movies.ir",
+     "ep": "دانلود فیلم ایرانی دوربین",
+     "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "sda": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "storage.shenoto.com",
+     "ep": "قسمت 86 پادکست VGCAST",
+     "err": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
     }
    ]
   },
@@ -399,18 +698,29 @@
      "code": 504,
      "ct": "text/html",
      "host": "rss.audiyacreators.one",
-     "ep": "شماره‌ی۲ | آن ۱۲ روز | صداهایی از بیرون"
+     "ep": "شماره‌ی ۶ | درد که کسی را نمی‌کشد"
     }
    ]
   },
-  "women-in-science": {
+  "zistn-o-rstn": {
    "status": "partial",
    "samples": [
     {
-     "kind": "network",
-     "host": "player.rabt.space",
-     "ep": "قسمت هشتم| سریال چهره‌های پنهان(۱)، زندگینامه کاترین جانسون",
-     "err": "TimeoutError: The read operation timed out"
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#61 - سلول‌های بنیادی"
+    }
+   ]
+  },
+  "zn-dr-jhan-ma": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "host": "podcast.zenomedia.com",
+     "ep": "#48 - مصاحبه با خانم گلنار امام"
     }
    ]
   }
