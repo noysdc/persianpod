@@ -15,37 +15,32 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
   <hr class="pp-divider pp-divider-tight" aria-hidden="true">
   <div id="pd-chips" class="pd-chips" aria-label="انتخاب‌های فعال"></div>
   <div id="pd-results">
-    <div class="pd-grid">
-      {% assign sorted = site.podcasts | sort: 'title' %}
-      {% assign without_noys = sorted | where_exp: "podcast", "podcast.slug != 'noys'" %}
-      {% assign noys = sorted | where: "slug", "noys" %}
-      {% assign first_three = without_noys | slice: 0, 3 %}
-      {% assign initial_cards = first_three | concat: noys %}
-      {% assign remaining_cards = without_noys | slice: 3, 10000 %}
-      {% assign initial_cards = initial_cards | concat: remaining_cards %}
-      {% for p in initial_cards %}
-      {% assign logo = p.logo %}{% assign rss = site.data.rss_stats[p.slug] %}{% assign card_status = p.status_override | default: rss.status | default: p.status | default: 'unknown' %}{% assign card_status_class = 'unknown' %}{% assign card_status_label = 'نیازمند بررسی' %}{% if card_status == 'غیرفعال' or card_status == 'inactive' or card_status == 'paused' %}{% assign card_status_class = 'inactive' %}{% assign card_status_label = 'غیرفعال' %}{% elsif card_status == 'متوقف' or card_status == 'متوقف‌شده' or card_status == 'stopped' or card_status == 'ended' or card_status == 'تمام‌شده' or card_status == 'تمام شده' %}{% assign card_status_class = 'stopped' %}{% assign card_status_label = 'متوقف' %}{% elsif card_status == 'فعال' or card_status == 'active' %}{% assign card_status_class = 'active' %}{% assign card_status_label = 'فعال' %}{% endif %}{% if logo and logo contains '://' %}{% assign logo_url = logo %}{% elsif logo %}{% assign logo_url = logo | relative_url %}{% else %}{% assign logo_url = '' %}{% endif %}
-      <a class="pd-card" data-podcast-slug="{{ p.slug }}" href="{{ p.url | relative_url }}" title="{{ p.description | strip_html | escape }}">
-        <span class="pd-logo">{% if logo_url != '' %}{% if forloop.first %}<img src="{{ logo_url }}" alt="" loading="eager" fetchpriority="high" decoding="async" width="160" height="160">{% else %}<img src="{{ logo_url }}" alt="" loading="lazy" decoding="async" width="160" height="160">{% endif %}{% else %}<i>{{ p.title | slice: 0 }}</i>{% endif %}</span>
-        <span class="pd-body"><h3>{{ p.title }}</h3>
-        <span class="pd-meta"><span class="pd-b">{{ p.category }}</span></span></span><span class="pd-status pd-status--{{ card_status_class }}" role="img" aria-label="وضعیت پادکست: {{ card_status_label }}" title="{{ card_status_label }}"></span>
-      </a>
-      {% endfor %}
-    </div>
+    {% assign podcast_groups = site.podcasts | group_by: 'category' | sort: 'name' %}
+    {% for group in podcast_groups %}
+    {% assign group_podcasts = group.items | sort: 'title' %}
+    <section class="pd-group" aria-label="{{ group.name | escape }}">
+      <h2 class="pd-cat"><a class="pd-cat-link" href="{{ '/?category=' | append: group.name | uri_escape | relative_url }}">
+        <span class="pd-cat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></span>
+        {{ group.name }} <small>{{ group.items.size }}</small>
+        <span class="pd-more">مشاهده‌ی همه <span aria-hidden="true">←</span></span>
+      </a></h2>
+      <div class="pd-row-wrap">
+        <button type="button" class="pd-arrow pd-prev" data-dir="prev" aria-label="حرکت به سمت راست: {{ group.name | escape }}"><span aria-hidden="true">›</span></button>
+        <div class="pd-row" tabindex="0" aria-label="پادکست‌های دسته‌ی {{ group.name | escape }}">
+          {% for p in group_podcasts %}
+          {% assign logo = p.logo %}{% assign rss = site.data.rss_stats[p.slug] %}{% assign card_status = p.status_override | default: rss.status | default: p.status | default: 'unknown' %}{% assign card_status_class = 'unknown' %}{% assign card_status_label = 'نیازمند بررسی' %}{% if card_status == 'غیرفعال' or card_status == 'inactive' or card_status == 'paused' %}{% assign card_status_class = 'inactive' %}{% assign card_status_label = 'غیرفعال' %}{% elsif card_status == 'متوقف' or card_status == 'متوقف‌شده' or card_status == 'stopped' or card_status == 'ended' or card_status == 'تمام‌شده' or card_status == 'تمام شده' %}{% assign card_status_class = 'stopped' %}{% assign card_status_label = 'متوقف' %}{% elsif card_status == 'فعال' or card_status == 'active' %}{% assign card_status_class = 'active' %}{% assign card_status_label = 'فعال' %}{% endif %}{% if logo and logo contains '://' %}{% assign logo_url = logo %}{% elsif logo %}{% assign logo_url = logo | relative_url %}{% else %}{% assign logo_url = '' %}{% endif %}
+          <a class="pd-card" data-podcast-slug="{{ p.slug }}" href="{{ p.url | relative_url }}" title="{{ p.description | strip_html | escape }}">
+            <span class="pd-logo">{% if logo_url != '' %}<img src="{{ logo_url }}" alt="" loading="lazy" decoding="async" width="160" height="160">{% else %}<i>{{ p.title | slice: 0 }}</i>{% endif %}</span>
+            <span class="pd-body"><h3>{{ p.title }}</h3><span class="pd-meta"><span class="pd-b">{{ p.category }}</span></span></span>
+            <span class="pd-status pd-status--{{ card_status_class }}" role="img" aria-label="وضعیت پادکست: {{ card_status_label }}" title="{{ card_status_label }}"></span>
+          </a>
+          {% endfor %}
+        </div>
+        <button type="button" class="pd-arrow pd-next" data-dir="next" aria-label="حرکت به سمت چپ: {{ group.name | escape }}"><span aria-hidden="true">‹</span></button>
+      </div>
+    </section>
+    {% endfor %}
   </div>
-  <script>
-    (function () {
-      var grid = document.querySelector("#pd-results .pd-grid");
-      if (!grid) return;
-      var card = grid.querySelector('[data-podcast-slug="noys"]');
-      if (!card) return;
-      var cards = Array.prototype.slice.call(grid.querySelectorAll(":scope > .pd-card"));
-      if (cards.indexOf(card) === -1 || cards.length < 4) return;
-      var position = Math.floor(Math.random() * 4);
-      var reference = cards[position];
-      grid.insertBefore(card, reference);
-    })();
-  </script>
   <section id="pd-eps-wrap" class="pd-eps-wrap" aria-label="قسمت‌های مطابق جست‌وجو" hidden>
     <h2 class="pd-h2" id="pd-eps-title">قسمت‌ها</h2>
     <div id="pd-eps" class="pd-eps" role="status" aria-live="polite"></div>
