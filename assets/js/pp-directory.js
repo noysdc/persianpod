@@ -464,7 +464,31 @@
     out.removeAttribute("aria-busy");
 
     if (keepInitial && !filtered && f.group) {
-      /* HTML دسته‌بندی‌شده از Jekyll از همان پاسخ اولیه نمایش داده شده؛ در اولین راه‌اندازی آن را دست‌نخورده نگه می‌داریم. */
+      /* ساختار دسته‌ها כבר از پاسخ نخست آمده؛ فقط کارت‌ها را در همان DOM مرتب می‌کنیم. */
+      var initialGroups = {}, initialOrder = [], initialSections = {};
+      list.forEach(function (p) {
+        if (!initialGroups[p._cat]) { initialGroups[p._cat] = []; initialOrder.push(p._cat); }
+        initialGroups[p._cat].push(p);
+      });
+      if (f.sort === "random" && window.PPOrder) {
+        initialOrder.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
+        initialOrder.sort(function (a, b) { return catRank[a] - catRank[b]; });
+        initialOrder.forEach(function (c) { initialGroups[c] = window.PPOrder.order(initialGroups[c], "home:" + c); });
+      } else initialOrder.sort(collator.compare);
+      $(".pd-group[data-cat]", out).forEach(function (section) {
+        initialSections[section.getAttribute("data-cat")] = section;
+      });
+      initialOrder.forEach(function (c) {
+        var section = initialSections[c], row = section && $(".pd-row", section), cards = {};
+        if (!row) return;
+        $(".pd-card[data-podcast-slug]", row).forEach(function (node) {
+          cards[node.getAttribute("data-podcast-slug")] = node;
+        });
+        initialGroups[c].forEach(function (p) {
+          if (cards[p._id]) row.appendChild(cards[p._id]);
+        });
+        out.appendChild(section);
+      });
       markScrollable();
       scheduleMarkScrollable();
     } else if (!list.length) {
