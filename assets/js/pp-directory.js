@@ -69,7 +69,7 @@
   })();
 
   /* ---------- داده ---------- */
-  var data = [], cat = "", sub = "", catRank = {}, geo = null, noIntent = false, lastQ = "";
+  var data = [], cat = "", sub = "", geo = null, noIntent = false, lastQ = "";
   var els = {
     q: $("#q"), status: $("#f-status"), city: $("#f-city"), lang: $("#f-lang"),
     country: $("#f-country"), yf: $("#f-yf"), yt: $("#f-yt"), emin: $("#f-emin"), emax: $("#f-emax"),
@@ -473,8 +473,7 @@
         initialGroups[p._cat].push(p);
       });
       if (f.sort === "random" && window.PPOrder) {
-        initialOrder.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
-        initialOrder.sort(function (a, b) { return catRank[a] - catRank[b]; });
+        initialOrder = window.PPOrder.orderKeys(initialOrder, "homepage-sections");
         initialOrder.forEach(function (c) { initialGroups[c] = window.PPOrder.order(initialGroups[c], "home:" + c); });
       } else initialOrder.sort(collator.compare);
       $(".pd-group[data-cat]", out).forEach(function (section) {
@@ -504,10 +503,9 @@
         groups[p._cat].push(p);
       });
       if (f.sort === "random" && window.PPOrder) {
-        order.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
-        order.sort(function (a, b) { return catRank[a] - catRank[b]; });   // ترتیب دسته‌ها: تصادفی با هر لود صفحه (در همان بازدید ثابت می‌ماند)
+        order = window.PPOrder.orderKeys(order, "homepage-sections");
         order.forEach(function (c) { groups[c] = window.PPOrder.order(groups[c], "home:" + c); });
-      } else order.sort(function (a, b) { return f.sort === "random" ? catRank[a] - catRank[b] : collator.compare(a, b); });
+      } else order.sort(collator.compare);
       out.innerHTML = order.map(function (c, idx) {
         var items = groups[c];
         return (idx ? WAVE : "") + '<section class="pd-group" aria-label="' + esc(c) + '">' +
@@ -648,7 +646,6 @@
     if (els.q && norm(els.q.value)) ensureIndex();
     else if (window.requestIdleCallback) requestIdleCallback(ensureIndex, { timeout: 1500 });
     else setTimeout(ensureIndex, 300);
-    data.forEach(function (p) { if (catRank[p._cat] == null) catRank[p._cat] = Math.random(); });
 
     var form = $("#pd-filters");
     form.addEventListener("input", schedule);
