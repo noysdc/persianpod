@@ -711,9 +711,25 @@
   var ssrCount = out.querySelectorAll(".pd-card").length;     // تعداد کارت‌های HTML تازه‌ی همین صفحه، مرجع درستی داده
   function loadData(bust) {
     var u = bust ? url + (url.indexOf("?") > -1 ? "&" : "?") + "r=" + Date.now() : url;
-    return fetch(u, bust ? { cache: "reload" } : undefined).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+    return fetch(u, bust ? { cache: "no-store", credentials: "same-origin" } : { credentials: "same-origin" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("Search index HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        if (!Array.isArray(d)) throw new Error("Search index is not an array");
+        return d;
+      });
   }
-  loadData(false)
+  function loadWithRetry(attempt) {
+    return loadData(attempt > 0).catch(function (err) {
+      if (attempt >= 2) throw err;
+      /* انتشار GitHub Pages یا پاسخ CDN ممکن است لحظه‌ای ناپایدار باشد؛ با کش‌گریزی دوباره امتحان می‌کنیم. */
+      return new Promise(function (resolve) { setTimeout(resolve, attempt === 0 ? 450 : 1100); })
+        .then(function () { return loadWithRetry(attempt + 1); });
+    });
+  }
+  loadWithRetry(0)
     .then(function (d) {
       /* اگر داده‌ی جست‌وجو از کش قدیمی آمده باشد (مثلاً فقط ۲۰ پادکست)، شمارنده‌ها غلط می‌شوند؛ یک بار از شبکه تازه می‌گیریم */
       if (ssrCount && d.length < ssrCount * 0.9) return loadData(true).then(function (d2) { return d2.length >= d.length ? d2 : d; }).catch(function () { return d; });
