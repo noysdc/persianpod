@@ -454,7 +454,7 @@
     scrollToResults();
   }
 
-  function render() {
+  function render(keepInitial) {
     var f = read();
     var list = sortList(data.filter(function (p) { return match(p, f); }), f.sort);
     if (f.S && f.sort === "random") list.sort(function (a, b) { return (f.S.score[b._sid] || 0) - (f.S.score[a._sid] || 0); });   // با جست‌وجو: به ترتیب ارتباط
@@ -463,7 +463,11 @@
     $("#pd-count").textContent = toFa(list.length) + " پادکست" + (filtered ? " مطابق جست‌وجوی شما" : "");
     out.removeAttribute("aria-busy");
 
-    if (!list.length) {
+    if (keepInitial && !filtered && f.group) {
+      /* HTML دسته‌بندی‌شده از Jekyll از همان پاسخ اولیه نمایش داده شده؛ در اولین راه‌اندازی آن را دست‌نخورده نگه می‌داریم. */
+      markScrollable();
+      scheduleMarkScrollable();
+    } else if (!list.length) {
       out.innerHTML = f.saved && !(window.PPMem && window.PPMem.list().length)
         ? '<p class="pd-empty">هنوز پادکستی ذخیره نکرده‌ای. روی ♡ کارت پادکست‌ها بزن تا اینجا جمع شوند.</p>'
         : '<p class="pd-empty">پادکستی با این انتخاب‌ها پیدا نشد. انتخاب‌ها را کم کن یا پاک کن.</p>';
@@ -665,7 +669,8 @@
       var open = aside.classList.toggle("open");
       tg.setAttribute("aria-expanded", String(open));
     });
-    render();
+    var initial = read();
+    render(!isFiltered(initial) && initial.group);
   }
 
   /* نقشه: کلیک روی کشور، استان یا شهر فهرست را فیلتر می‌کند */
