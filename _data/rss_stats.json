@@ -80736,8 +80736,8 @@
       0,
       0,
       0,
-      17,
-      30
+      18,
+      29
     ],
     "status": "active"
   },
@@ -91937,21 +91937,27 @@
     "status": "active"
   },
   "shab-tab-shb-tab": {
-    "avg_gap_days": 29.2,
+    "avg_gap_days": 27.2,
     "avg_length": 36,
-    "episodes": 27,
-    "eps_365": 11,
-    "eps_90": 10,
+    "episodes": 28,
+    "eps_365": 12,
+    "eps_90": 11,
     "first_at": "2022-06-07",
     "first_year": 1401,
-    "last": "1405/09/01",
-    "last_at": "2026-11-22T15:20:02Z",
-    "last_link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-qsmt-chharm-hzar-w-hftsd-sa-t--76505231",
-    "last_title": "شب تاب: لیسنکو در برابر واویلُف - قسمت چهارم: هزار و هفتصد ساعت",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T10:20:02Z",
+    "last_link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-qsmt-pnjm-dw-grsngy--76663301",
+    "last_title": "شب تاب: لیسنکو در برابر واویلُف - قسمت پنجم: دو گرسنگی",
     "max_length": 52,
-    "median_length": 35,
+    "median_length": 36,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76663301/shabtab_s_06_e_05.mp3",
+        "at": "2026-11-29T10:20:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4d597b13625712735cb25a2a88b5bf30.jpg",
+        "t": "شب تاب: لیسنکو در برابر واویلُف - قسمت پنجم: دو گرسنگی"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76505231/shabtab_s_06_e_04.mp3",
         "at": "2026-11-22T15:20:02Z",
@@ -91993,15 +91999,15 @@
         "at": "2026-09-26T14:13:24Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2de1e0bb92254ad7275e4d4423a81b53.jpg",
         "t": "شب تاب: گروه دانر - قسمت چهارم: برف"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75278702/episode.mp3",
-        "at": "2026-09-20T18:46:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c1e7b668068cbdaf0165d3fb76649381.jpg",
-        "t": "شب تاب: گروه دانر - قسمت سوم: اشتباه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T10:20:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4d597b13625712735cb25a2a88b5bf30.jpg",
+        "link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-qsmt-pnjm-dw-grsngy--76663301",
+        "title": "شب تاب: لیسنکو در برابر واویلُف - قسمت پنجم: دو گرسنگی"
+      },
       {
         "at": "2026-11-22T15:20:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6ca8834e062f92f21a7607d930632a13.jpg",
@@ -92013,12 +92019,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ed12aee10bf3ee4c591ade5d14835943.jpg",
         "link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-qsmt-swm-aqtsadi-trs--76348710",
         "title": "شب تاب: لیسنکو در برابر واویلُف - قسمت سوم: اقتصادِ ترس"
-      },
-      {
-        "at": "2026-11-09T18:49:04Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4826d173f82d2216123e52350d2101a0.jpg",
-        "link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-qsmt-dwm-azmaysh-ya-nmaysh--76272782",
-        "title": "شب تاب: لیسنکو در برابر واویلُف - قسمت دوم: آزمایش یا نمایش؟"
       }
     ],
     "recent_30d": [
@@ -92033,7 +92033,7 @@
       0,
       4,
       2,
-      4
+      5
     ],
     "status": "active"
   },
