@@ -174,8 +174,10 @@
   function render() {
     var f = read();
     var list = data.filter(function (p) { return match(p, f); });
-    if (window.PPOrder) list = window.PPOrder.order(list, "listen:" + (f.cat || "all"));    // همان منطق صفحه‌ی اصلی، با چیدمان مستقل
-    else list.sort(function (a, b) { return a._rnd - b._rnd; });
+    if (f.cat || f.S) {
+      if (window.PPOrder) list = window.PPOrder.order(list, "listen:" + (f.cat || "all"));
+      else list.sort(function (a, b) { return a._rnd - b._rnd; });
+    } // در نمای دسته‌بندی‌شده، ترتیب هر دسته فقط یک‌بار و مستقل تعیین می‌شود.
     if (f.S) list.sort(function (a, b) { return (f.S.score[b._sid] || 0) - (f.S.score[a._sid] || 0); });     // با جست‌وجو: به ترتیب ارتباط
     $("#pl-count").innerHTML = esc(toFa(list.length) + " پلیر" + (f.q || f.cat ? " مطابق فیلترها" : "")) + intentHtml(f.S);
 
