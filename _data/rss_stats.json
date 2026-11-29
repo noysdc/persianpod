@@ -13313,20 +13313,26 @@
   },
   "bplus": {
     "avg_gap_days": 6.2,
-    "avg_length": 67,
-    "episodes": 303,
-    "eps_365": 59,
-    "eps_90": 12,
+    "avg_length": 66,
+    "episodes": 304,
+    "eps_365": 60,
+    "eps_90": 13,
     "first_at": "2018-05-01",
     "first_year": 1397,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T12:30:00Z",
-    "last_link": "https://shows.acast.com/bplus/episodes/6ae967bb4ca6aa8604ee12c3",
-    "last_title": "راز ماندگاری ایران جغرافیاست؟",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T06:47:06Z",
+    "last_link": "https://shows.acast.com/bplus/episodes/6aebfc2d4e103f04defeb42c",
+    "last_title": "دولت رفاه و مدیریت منابع مشترک ملی در نروژ",
     "max_length": 131,
     "median_length": 58,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6aebfc2d4e103f04defeb42c/media.mp3",
+        "at": "2026-11-29T06:47:06Z",
+        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793850194983-fd6f4884-f025-4d90-aca0-6bbb83dd2caf.jpeg",
+        "t": "دولت رفاه و مدیریت منابع مشترک ملی در نروژ"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6ae967bb4ca6aa8604ee12c3/media.mp3",
         "at": "2026-11-26T12:30:00Z",
@@ -13368,15 +13374,15 @@
         "at": "2026-10-14T11:36:57Z",
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1791887103694-0545f5bb-258f-4381-8810-c0055b4c1283.jpeg",
         "t": "خلاصه كتاب ارزش‌ها"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6acc4fa18f34078889464d21/media.mp3",
-        "at": "2026-10-12T03:31:01Z",
-        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1791774557983-4f6ef667-e1bf-4897-98f9-f4548eb17186.jpeg",
-        "t": "چرا زخم قفقاز هنوز برای ایران تازه است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T06:47:06Z",
+        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793850194983-fd6f4884-f025-4d90-aca0-6bbb83dd2caf.jpeg",
+        "link": "https://shows.acast.com/bplus/episodes/6aebfc2d4e103f04defeb42c",
+        "title": "دولت رفاه و مدیریت منابع مشترک ملی در نروژ"
+      },
       {
         "at": "2026-11-26T12:30:00Z",
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793680816553-69cdb9f9-b20a-45aa-afdf-bf7af1be861a.jpeg",
@@ -13388,12 +13394,6 @@
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1794990940701-034afd8e-1cc0-45e0-8959-04106134e171.jpeg",
         "link": "https://shows.acast.com/bplus/episodes/6afd37b309470f94203d504e",
         "title": "خلاصه کتاب پشه"
-      },
-      {
-        "at": "2026-11-14T14:16:35Z",
-        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793702049192-7645d3ab-973d-480c-a8d3-4123987a5329.jpeg",
-        "link": "https://shows.acast.com/bplus/episodes/6ae9b8d1da7c744de03949ed",
-        "title": "ایران و شورای همکاری خلیج فارس؛ ترس مشترک، راه‌های جدا"
       }
     ],
     "recent_30d": [
@@ -13408,7 +13408,7 @@
       4,
       4,
       3,
-      5
+      6
     ],
     "status": "active"
   },
