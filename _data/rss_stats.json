@@ -45597,7 +45597,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 39,
+    "eps_90": 38,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -45686,8 +45686,8 @@
       0,
       0,
       0,
-      16,
-      21,
+      17,
+      20,
       12,
       6
     ],
@@ -80278,19 +80278,25 @@
   "radio-ghsh": {
     "avg_gap_days": 2.7,
     "avg_length": 16,
-    "episodes": 42,
-    "eps_365": 42,
-    "eps_90": 36,
+    "episodes": 43,
+    "eps_365": 43,
+    "eps_90": 37,
     "first_at": "2026-08-07",
     "first_year": 1405,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T15:30:00Z",
-    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-yazdhm-shhr-shgft-angyz-zmrd--76625775",
-    "last_title": "جادوگر شهر اوز | قسمت یازدهم | شهر شگفت انگیز زمرد",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T15:30:00Z",
+    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-auz-qsmt-dwazdhm-dr-jstjwy-sahrh-bdjns--76683390",
+    "last_title": "جادوگر شهر اُز | قسمت دوازدهم | در جستجوی ساحرهٔ بدجنس",
     "max_length": 44,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76683390/media.mp3",
+        "at": "2026-11-29T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
+        "t": "جادوگر شهر اُز | قسمت دوازدهم | در جستجوی ساحرهٔ بدجنس"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76625775/media.mp3",
         "at": "2026-11-26T15:30:00Z",
@@ -80332,15 +80338,15 @@
         "at": "2026-11-12T16:21:29Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
         "t": "« جادوگر شهر اوز، قسمت پنجم، «نجات هیزم شکن"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76294968/media.mp3",
-        "at": "2026-11-11T05:19:08Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
-        "t": "جادوگر شهر اوز | قسمت چهارم | عبور از میان جنگل"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
+        "link": "https://www.spreaker.com/episode/jadwgr-shhr-auz-qsmt-dwazdhm-dr-jstjwy-sahrh-bdjns--76683390",
+        "title": "جادوگر شهر اُز | قسمت دوازدهم | در جستجوی ساحرهٔ بدجنس"
+      },
       {
         "at": "2026-11-26T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
@@ -80352,12 +80358,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "link": "https://www.spreaker.com/episode/jadwgr-shhr-auz-qsmt-dhm-nghban-drwazh--76561805",
         "title": "جادوگر شهر اُز | قسمت دهم | نگهبان دروازه"
-      },
-      {
-        "at": "2026-11-22T15:29:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/58f03510a2b439998c1ea09a5938afae.jpg",
-        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-nhm-mlkh-y-mwsh-hay-shrayy--76525099",
-        "title": "جادوگر شهر اوز | قسمت نهم | ملکه‌ی موش های صحرایی"
       }
     ],
     "recent_30d": [
@@ -80372,7 +80372,7 @@
       6,
       12,
       13,
-      11
+      12
     ],
     "status": "active"
   },
@@ -97914,8 +97914,8 @@
       0,
       0,
       8,
-      72,
-      91,
+      73,
+      90,
       100,
       88,
       78,
