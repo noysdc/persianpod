@@ -296,8 +296,10 @@ body.tele .body blockquote{line-height:2}
  min-height:34px;padding:5px 30px 5px 10px;
  border:1px solid var(--border);border-radius:10px;
  background:var(--bg2);color:var(--fg);font:inherit;font-size:.82rem;
- cursor:pointer;
+ color-scheme:dark;cursor:pointer;
 }
+#chapterJump option{background:var(--bg2);color:var(--fg)}
+[data-theme=light] #chapterJump,[data-theme=sepia] #chapterJump,[data-theme=glass-light] #chapterJump{color-scheme:light}
 #chapterJump:focus-visible,#chips .chip:focus-visible,#tags .chip:focus-visible{
  outline:2px solid var(--acc);outline-offset:2px;
 }
@@ -1486,7 +1488,7 @@ function render(md,name,lvl){
  chips.append(mk('همه روشن',()=>setAll(true)),mk('همه خاموش',()=>setAll(false)));
  const jump=document.createElement('select');jump.id='chapterJump';jump.setAttribute('aria-label','رفتن به فصل');
  const first=document.createElement('option');first.value='';first.textContent='رفتن به فصل…';jump.append(first);
- jump.onchange=()=>{const target=jump.value&&document.getElementById(jump.value);if(target){target.scrollIntoView({behavior:'smooth',block:'start'});jump.value=''}};
+ jump.onchange=()=>{const idx=jump.value===''?-1:Number(jump.value),target=Number.isInteger(idx)&&idx>=0?cards[idx]:null;if(target){target.scrollIntoView({behavior:'smooth',block:'start'});jump.value=''}};
  chips.prepend(jump);
  secs.forEach((s,i)=>{
   const raw=s.lines.join('\n');s.tags.forEach(x=>{if(!tags.includes(x))tags.push(x)});
@@ -1504,7 +1506,7 @@ function render(md,name,lvl){
   bn.onclick=()=>{nd.classList.toggle('open');if(nd.classList.contains('open'))ta.focus()};
   el.querySelector('.bc').onclick=()=>copy(plain(body));
   el.querySelector('input').onchange=e=>el.classList.toggle('sel',e.target.checked);
-  const opt=document.createElement('option');opt.value=el.id;opt.textContent=fn(i+1)+' · '+el._title;jump.append(opt);
+  const opt=document.createElement('option');opt.value=String(i);opt.textContent=fn(i+1)+' · '+el._title;jump.append(opt);
   const chip=mk(el._title,()=>{const on=chip.classList.toggle('on');el.classList.toggle('off',!on);if(on)el.scrollIntoView({behavior:'smooth',block:'start'})});
   chip.classList.add('on');chip.title=el._title;chips.append(chip);el._chip=chip;
   doc.append(el);cards.push(el)});
