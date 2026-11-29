@@ -3061,8 +3061,8 @@
       0,
       27,
       32,
-      16,
-      7,
+      17,
+      6,
       3
     ],
     "status": "active"
@@ -14674,8 +14674,8 @@
       0,
       18,
       24,
-      18,
-      34,
+      19,
+      33,
       13
     ],
     "status": "active"
@@ -62578,19 +62578,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.8,
     "avg_length": 13,
-    "episodes": 58,
-    "eps_365": 58,
-    "eps_90": 58,
+    "episodes": 59,
+    "eps_365": 59,
+    "eps_90": 59,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T11:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b0514e9a1933fc906a4f683",
-    "last_title": "Toyota #5 | (1952 - 1957) داستان تویوتا؛ از فرهنگ کایزن تا خارج شدن از ژاپن",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T11:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b051837458948a54c3c1c3c",
+    "last_title": "Toyota #6 | (1957 - 1973) داستان تویوتا؛ تویوپت؛ رویای آمریکایی تویوتا",
     "max_length": 115,
-    "median_length": 15,
+    "median_length": 14,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b051837458948a54c3c1c3c/media.mp3",
+        "at": "2026-11-29T11:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795495868572-af18e99d-d69d-44e2-a887-1d8e7b78d2b2.jpeg",
+        "t": "Toyota #6 | (1957 - 1973) داستان تویوتا؛ تویوپت؛ رویای آمریکایی تویوتا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b0514e9a1933fc906a4f683/media.mp3",
         "at": "2026-11-28T11:30:00Z",
@@ -62632,15 +62638,15 @@
         "at": "2026-11-24T06:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795327233994-f51e2d17-5d7c-480c-8e8d-6d72dbd16f57.jpeg",
         "t": "Disney #14 | (2005 - 2026) داستان دیزنی؛ قسمت آخر؛ صد سال سرگرمی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b0284eed0e980d0cf977b7a/media.mp3",
-        "at": "2026-11-23T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795327022653-689b582a-9c37-42ee-986d-e5c53780fde5.jpeg",
-        "t": "Disney #13 | (1966 - 2005) داستان دیزنی؛ میراث والت‌؛ بحران، رنسانس، امپراتوری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T11:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795495868572-af18e99d-d69d-44e2-a887-1d8e7b78d2b2.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b051837458948a54c3c1c3c",
+        "title": "Toyota #6 | (1957 - 1973) داستان تویوتا؛ تویوپت؛ رویای آمریکایی تویوتا"
+      },
       {
         "at": "2026-11-28T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494963388-4fb8e230-689e-4781-9980-5ff599b4e3e5.jpeg",
@@ -62652,12 +62658,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494200889-ecc61c4e-3719-48d1-9ef2-8a5562f42124.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b0511c0ced26bb723b3a972",
         "title": "Toyota #4 | (1941 - 1952) داستان تویوتا؛ نبرد برای بقا در جنگ و خداحافظی با بنیان‌گذار"
-      },
-      {
-        "at": "2026-11-26T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795493528678-2978d22d-fbd2-4a11-bd0a-61428d3f466f.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b050f3cced26bb723b268d6",
-        "title": "Toyota #3 | (1930 - 1937) داستان تویوتا؛ شرکت تویودا چطوری تبدیل به تویوتا شد؟"
       }
     ],
     "recent_30d": [
@@ -62672,7 +62672,7 @@
       0,
       0,
       26,
-      32
+      33
     ],
     "status": "active"
   },
@@ -67721,10 +67721,10 @@
     "status": "active"
   },
   "podcast-ghsh-go-ghesegoo": {
-    "avg_gap_days": 15.8,
+    "avg_gap_days": 16.2,
     "avg_length": 41,
     "episodes": 58,
-    "eps_365": 24,
+    "eps_365": 23,
     "eps_90": 7,
     "first_at": "2024-11-10",
     "first_year": 1403,
