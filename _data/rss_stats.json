@@ -32799,21 +32799,27 @@
     "status": "active"
   },
   "hsht-tak": {
-    "avg_gap_days": 5.3,
-    "avg_length": 57,
-    "episodes": 15,
-    "eps_365": 15,
-    "eps_90": 15,
+    "avg_gap_days": 5.8,
+    "avg_length": 58,
+    "episodes": 16,
+    "eps_365": 16,
+    "eps_90": 16,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/08/25",
-    "last_at": "2026-11-16T10:13:10Z",
-    "last_link": "https://www.spreaker.com/episode/chra-bayd-msrf-tryak-dr-ayran-azad-shwd-hsht-tak-ba-bas-dylmy-zadh-mdyr-aml-jm-yt-khyryh-twld-dwbarh--76400916",
-    "last_title": "چرا باید مصرف تریاک در ایران آزاد شود؟| هشت‌تاک باعباس دیلمی‌زاده، مدیرعامل جمعیت خیریه تولد دوباره",
+    "last": "1405/09/08",
+    "last_at": "2026-11-29T08:47:49Z",
+    "last_link": "https://www.spreaker.com/episode/tsmym-skht-bray-sg-w-grbh-ha-bh-smt-hnd-ya-alman-hshtak-ba-dktr-pyam-mhby--76681647",
+    "last_title": "تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی",
     "max_length": 104,
-    "median_length": 56,
+    "median_length": 57,
     "min_length": 26,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76681647/episode.mp3",
+        "at": "2026-11-29T08:47:49Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ffd94894a3c1323d44d08d7588977b2a.jpg",
+        "t": "تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76400916/episode.mp3",
         "at": "2026-11-16T10:13:10Z",
@@ -32855,15 +32861,15 @@
         "at": "2026-09-02T16:01:32Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b58bb9c0722fc0ac5289fc4747a0a7d6.jpg",
         "t": "از ریسک بزرگ استقلال تا فاجعه نشت نفت در قشم | داستان‌های خبری ۲۸ مرداد"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74815383/episode.mp3",
-        "at": "2026-09-02T16:01:19Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4b52805b08b6c2fdd4af1eb9c36328b6.jpg",
-        "t": "نوید زیر تیغ تندروها و داستان‌های خبری ۲۶ مرداد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-29T08:47:49Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ffd94894a3c1323d44d08d7588977b2a.jpg",
+        "link": "https://www.spreaker.com/episode/tsmym-skht-bray-sg-w-grbh-ha-bh-smt-hnd-ya-alman-hshtak-ba-dktr-pyam-mhby--76681647",
+        "title": "تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی"
+      },
       {
         "at": "2026-11-16T10:13:10Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa40249a0104ca3fe4b90fbc03cb967a.jpg",
@@ -32875,12 +32881,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a6835b63eaf4af36f67c59f08f086395.jpg",
         "link": "https://www.spreaker.com/episode/balakhrh-prwaz-krdm-hshtak-ba-fatmh-twsly-zhymnastyk-kar-trampwlyn-bazy-hay-asyayy-nagwya--76133766",
         "title": "بالاخره پرواز کردم | هشتاک با فاطمه توسلی؛ ژیمناستیک‌کار ترامپولین بازی‌های آسیایی ناگویا"
-      },
-      {
-        "at": "2026-10-24T08:02:21Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7f89de147be2e869c51cbe50a4f5efd0.jpg",
-        "link": "https://www.spreaker.com/episode/a-tyad-chh-br-synmay-ma-awrd-hshtak-ba-ba-ahmd-talby-nzhad-mntqd-synma--75960288",
-        "title": "اعتیاد چه بر سینمای ما آورد؟ | هشتاک با  با احمد طالبی‌نژاد منتقد سینما"
       }
     ],
     "recent_30d": [
@@ -32895,7 +32895,7 @@
       0,
       11,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -67203,7 +67203,7 @@
       }
     ],
     "recent_30d": [
-      23,
+      22,
       0,
       0,
       0,
@@ -92815,7 +92815,7 @@
     "avg_gap_days": 2.7,
     "avg_length": 5,
     "episodes": 356,
-    "eps_365": 136,
+    "eps_365": 135,
     "eps_90": 28,
     "first_at": "2025-01-23",
     "first_year": 1403,
