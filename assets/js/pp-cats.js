@@ -24,7 +24,9 @@
     var items = [].slice.call(ul.children).filter(function (li) { return li.classList.contains("pp-cat"); });
     var all = items.filter(function (li) { return keyOf(li) === ""; })[0];          // «همه»
     var rest = items.filter(function (li) { return li !== all && keyOf(li) !== null; });
-    if (!order) order = shuffle(rest.map(keyOf));
+    if (!order) order = window.PPOrder && window.PPOrder.orderKeys
+      ? window.PPOrder.orderKeys(rest.map(keyOf), "category-strip")
+      : rest.map(keyOf).sort();
     var by = {}; rest.forEach(function (li) { by[keyOf(li)] = li; });
     var frag = document.createDocumentFragment();
     if (all) frag.appendChild(all);
