@@ -81,7 +81,7 @@ class RSSMetadataTests(unittest.TestCase):
         self.assertEqual(sources[0]["id"], "S01")
         self.assertEqual(sources[0]["source_type"], "podcast_rss")
         self.assertEqual(sources[0]["url"], "https://example.test/feed.xml")
-        fetch.assert_called_once_with("https://example.test/feed.xml")
+        fetch.assert_called_once_with("https://example.test/feed.xml", timeout=12)
 
     def test_retries_temporary_rss_error_then_succeeds(self):
         temporary = RuntimeError("temporary DNS failure")
