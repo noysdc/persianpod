@@ -67,32 +67,8 @@ jobs:
             profile-maintenance-proposals.json
           if-no-files-found: warn
           retention-days: 30
-      - name: Persist review cursor safely
-        if: success() && env.PROFILE_MODE == 'apply'
-        env:
-          TARGET_BRANCH: ${{ github.ref_name }}
-        run: |
-          git config user.name "persianpod-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add _data/profile_maintenance_state.json
-          git diff --cached --quiet && exit 0
-          git commit -m "chore: advance podcast profile review queue"
-          for attempt in 1 2 3 4 5; do
-            git fetch origin "$TARGET_BRANCH"
-            if ! git rebase "origin/$TARGET_BRANCH"; then
-              git rebase --abort 2>/dev/null || true
-              echo "Could not rebase review state safely; leaving remote untouched."
-              exit 1
-            fi
-            if git push origin "HEAD:$TARGET_BRANCH"; then
-              exit 0
-            fi
-            sleep $((attempt * 4))
-          done
-          echo "Could not persist review state after five attempts."
-          exit 1
       - name: Create review pull request for proposed page changes
-        if: success() && env.PROFILE_MODE == 'apply'
+        if: success() && env.PROFILE_MODE == 'apply' && env.PROFILE_TEST != 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -107,3 +83,4 @@ jobs:
             لطفاً متن‌ها و ارجاع منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
           add-paths: |
             _podcasts/*.md
+            _data/profile_maintenance_state.json
