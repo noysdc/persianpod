@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Safe, evidence-led maintenance for existing PersianPod podcast profiles."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import html
 import json
@@ -172,19 +173,23 @@ def public_source(url):
 def get_sources(meta):
     sources, errors, seen = [], [], set()
     keys = ("website", "castbox_channel", "apple_podcasts", "spotify", "youtube", "instagram", "telegram", "threads")
+    entries = []
     for key in keys:
         url = normalize_public_url(meta.get(key))
-        if not url or url in seen:
-            continue
-        seen.add(url)
-        source, error = public_source(url)
+        if url and url not in seen:
+            seen.add(url)
+            entries.append((key, url))
+    # Fetch independent public pages concurrently; keep source IDs deterministic in metadata order.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        fetched = list(pool.map(lambda item: public_source(item[1]), entries))
+    for (key, _), (source, error) in zip(entries, fetched):
         if source:
             source["id"] = f"S{len(sources) + 1:02d}"
             sources.append(source)
+            if len(sources) >= MAX_SOURCE_COUNT:
+                break
         elif error:
             errors.append(f"{key}: {error}")
-        if len(sources) >= MAX_SOURCE_COUNT:
-            break
     return sources, errors
 
 
