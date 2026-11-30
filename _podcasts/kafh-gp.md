@@ -20,6 +20,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1404/11/15"
 ---
 
 # کافه گپ
@@ -33,6 +34,11 @@ published: true
 - [اجرای احکام بهائی](https://share.transistor.fm/s/a7b16c3d){:target="_blank" rel="noopener"}
 
 ---
+
+## اطلاعات تکمیلی
+
+این پادکست با تمرکز بر موضوعات مرتبط با دیانت بهائی، به بررسی مفاهیمی همچون ساختارهای اجتماعی، طرح‌های توسعه و پیشرفت، و مسائل اعتقادی می‌پردازد [منبع](https://feeds.transistor.fm/cafe-gap).
+محتوای برنامه در قالب گفت‌وگوهای موضوعی با اساتید مختلف ارائه می‌شود [منبع](https://feeds.transistor.fm/cafe-gap).
 
 ## لینک‌های مرتبط و ارتباطات
 
