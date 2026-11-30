@@ -601,10 +601,6 @@ def main():
     parser.add_argument("--test", action="store_true", default=os.getenv("PROFILE_TEST", "true").lower() == "true")
     args = parser.parse_args()
     limit = max(1, min(50, args.limit))
-    if args.mode == "apply" and os.getenv("PROFILE_AUTO_APPLY") != "1":
-        print("SAFE STOP: PROFILE_AUTO_APPLY is not 1")
-        return 2
-
     stats = load(STATS, {})
     state = load(STATE, {})
     if not isinstance(stats, dict):
