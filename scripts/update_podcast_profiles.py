@@ -842,6 +842,54 @@ def verified_intro_and_format(facts):
     return "\n\n".join(verified), mapping
 
 
+
+def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot_hash):
+    """Persist a complete per-podcast evidence ledger for artifact/review."""
+    folder = ROOT / "_data" / "profile_evidence"
+    folder.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "slug": slug,
+        "rss_address": source.get("url", ""),
+        "snapshot_at": source.get("snapshot_at", ""),
+        "snapshot_hash": snapshot_hash or source.get("snapshot_hash", ""),
+        "facts_accepted": [f for f in facts if f.get("status") in ("accepted", "already_present")],
+        "facts_rejected": rejected,
+        "sentence_fact_map": sentence_map,
+    }
+    path = folder / (re.sub(r"[^a-zA-Z0-9_-]+", "-", slug) + ".json")
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    return str(path.relative_to(ROOT))
+
+
+def run_v2_pipeline(meta, body, source, slug):
+    """Snapshot -> facts -> per-fact validation -> verified prose -> deterministic Markdown."""
+    raw_facts = extract_rss_facts(source)
+    accepted, rejected = validate_fact_records(raw_facts, source, body)
+    stats = source.get("deterministic_stats", {})
+    intro, sentence_map = verified_intro_and_format(accepted)
+    rendered = compose_profile_markdown(accepted, stats)
+    chunks = []
+    if intro:
+        chunks.append("### معرفی و قالب برنامه\n\n" + intro)
+    if rendered:
+        chunks.append(rendered)
+    markdown = "\n\n".join(chunks).strip()
+    ledger_path = write_profile_evidence(
+        slug, source, accepted, rejected, sentence_map, source.get("snapshot_hash", "")
+    )
+    summary = f"{len(accepted)} Fact پذیرفته/ازقبل‌موجود، {len(rejected)} Fact ردشده"
+    return {
+        "decision": "update" if markdown else "no_change",
+        "additional_markdown": markdown,
+        "summary": summary,
+        "used": sorted({f.get("source", {}).get("episode_id", "") for f in accepted if f.get("status") == "accepted"}),
+        "facts": accepted,
+        "rejected_facts": rejected,
+        "sentence_map": sentence_map,
+        "evidence_ledger": ledger_path,
+    }
+
+
 def gemini(meta, body, sources, episodes):
     key = os.getenv("GEMINI_API_KEY", "")
     if not key:
