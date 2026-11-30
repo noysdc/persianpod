@@ -16,6 +16,7 @@ from update_podcast_profiles import (
     validate_fact_records,
     insert_managed_section,
     PROTECTED,
+    select_fact_analysis_episodes,
 )
 
 
@@ -226,6 +227,19 @@ class ExistingProfileSafetyTests(unittest.TestCase):
 
 
 class ProfileEnrichmentV2Tests(unittest.TestCase):
+    def test_fact_sampling_covers_recent_oldest_and_long_descriptions_within_call_cap(self):
+        episodes = [
+            {"id": f"E{i:03d}", "title": f"Episode {i}", "description": ("long " * 100 if i == 150 else "short"), "published_at": f"2024-01-{(i % 28) + 1:02d}T00:00:00Z"}
+            for i in range(300)
+        ]
+        selected = select_fact_analysis_episodes(episodes)
+        ids = {ep["id"] for ep in selected}
+        self.assertEqual(len(selected), 108)
+        self.assertTrue({f"E{i:03d}" for i in range(240, 300)}.issubset(ids))
+        self.assertTrue({f"E{i:03d}" for i in range(10)}.issubset(ids))
+        self.assertIn("E150", ids)
+        self.assertLessEqual(1 + (len(selected) + 11) // 12, 10)
+
     def test_snapshot_keeps_all_300_episodes_with_stable_ids(self):
         items = "".join(
             f"<item><guid>urn:episode:{i}</guid><title>قسمت {i}</title><description>شرح قسمت {i}</description><pubDate>Mon, 01 Jan 2024 10:00:00 GMT</pubDate></item>"
