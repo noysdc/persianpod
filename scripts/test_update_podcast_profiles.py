@@ -9,6 +9,7 @@ from update_podcast_profiles import (
     parse_rss_metadata,
     patch_stats,
     remove_redundant_sentences,
+    validate_evidence_quotes,
 )
 
 
@@ -159,6 +160,56 @@ class ExistingProfileSafetyTests(unittest.TestCase):
         filtered, removed = remove_redundant_sentences(body, addition)
         self.assertEqual(removed, 1)
         self.assertEqual(filtered, "")
+
+
+    def test_requires_an_exact_rss_quote_for_every_sentence(self):
+        sources = [{
+            "id": "S01",
+            "url": "https://example.test/feed.xml",
+            "channel_metadata": [{"label": "توضیح", "value": "این برنامه درباره تاریخ علم و فلسفه است."}],
+            "episodes": [{"title": "تاریخ نجوم", "description": "بررسی نظریه خورشیدمرکزی در دوره قاجار."}],
+        }]
+        addition = "این برنامه درباره تاریخ علم و فلسفه است [S01]."
+        quotes = [{
+            "claim": "این برنامه درباره تاریخ علم و فلسفه است",
+            "quote": "این برنامه درباره تاریخ علم و فلسفه است.",
+            "source_id": "S01",
+        }]
+        self.assertEqual(validate_evidence_quotes(addition, quotes, sources), (True, ""))
+
+    def test_rejects_claim_without_verbatim_rss_evidence(self):
+        sources = [{
+            "id": "S01",
+            "url": "https://example.test/feed.xml",
+            "channel_metadata": [{"label": "توضیح", "value": "این برنامه درباره تاریخ علم است."}],
+            "episodes": [],
+        }]
+        addition = "این برنامه درباره فلسفه و سیاست هم برنامه دارد [S01]."
+        quotes = [{
+            "claim": "این برنامه درباره فلسفه و سیاست هم برنامه دارد",
+            "quote": "این برنامه درباره فلسفه و سیاست هم برنامه دارد.",
+            "source_id": "S01",
+        }]
+        valid, reason = validate_evidence_quotes(addition, quotes, sources)
+        self.assertFalse(valid)
+        self.assertIn("عیناً", reason)
+
+    def test_rejects_sentence_without_its_own_citation_and_quote(self):
+        sources = [{
+            "id": "S01",
+            "url": "https://example.test/feed.xml",
+            "channel_metadata": [{"label": "توضیح", "value": "این برنامه درباره تاریخ علم و فلسفه است."}],
+            "episodes": [],
+        }]
+        addition = "این برنامه درباره تاریخ علم و فلسفه است [S01]. جمله دوم بدون منبع."
+        quotes = [{
+            "claim": "این برنامه درباره تاریخ علم و فلسفه است",
+            "quote": "این برنامه درباره تاریخ علم و فلسفه است.",
+            "source_id": "S01",
+        }]
+        valid, reason = validate_evidence_quotes(addition, quotes, sources)
+        self.assertFalse(valid)
+        self.assertIn("تک‌تک", reason)
 
     def test_allows_a_genuinely_new_specific_fact(self):
         body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
