@@ -8,6 +8,7 @@ from update_podcast_profiles import (
     has_redundant_sentence,
     parse_rss_metadata,
     patch_stats,
+    remove_redundant_sentences,
 )
 
 
@@ -123,6 +124,17 @@ class ExistingProfileSafetyTests(unittest.TestCase):
         self.assertIn("Handwritten text.", updated)
         self.assertTrue(updated.endswith("\n\nHandwritten text.\n"))
         self.assertEqual(changes, ["episode_count", "status", "last_episode_date"])
+
+    def test_removes_repeated_book_description_but_keeps_new_license_fact(self):
+        body = 'در فصل اول، هر قسمت به توضیح یکی از فصل‌های کتاب «هنر شفاف اندیشیدن» می‌پردازد.'
+        addition = (
+            'این پادکست در فصل اول به بررسی فصول کتاب «هنر شفاف اندیشیدن» اختصاص یافته است [S01]. '
+            'تمامی محتوای این مجموعه با مجوز سید علی رضیانی منتشر شده است [S01].'
+        )
+        filtered, removed = remove_redundant_sentences(body, addition)
+        self.assertEqual(removed, 1)
+        self.assertIn("مجوز سید علی رضیانی", filtered)
+        self.assertNotIn("هنر شفاف اندیشیدن", filtered)
 
     def test_rejects_a_sentence_that_repeats_existing_intro(self):
         body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
