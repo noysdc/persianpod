@@ -352,6 +352,7 @@ def has_redundant_sentence(body, addition):
         "شود", "شده", "کرده", "میکند", "می‌کند", "می‌شود", "یک", "از", "به",
         "در", "با", "و", "یا", "که", "را", "تا", "هم", "نیز", "اما", "اگر",
         "the", "and", "for", "with", "from", "this", "that", "are", "was",
+        "پادکست", "برنامه", "محتوا", "قسمت", "فصل", "مجموعه", "انتشار", "تولید",
     }
 
     def tokens(value):
@@ -602,7 +603,7 @@ def gemini(meta, body, sources, episodes):
         "decision": "update",
         "additional_markdown": addition.strip(),
         "summary": (
-            "اطلاعات تازه و غیرتکراری از RSS برای تکمیل معرفی پیشنهاد شد."
+            "اطلاعات تازه و غیرتکراری برای تکمیل معرفی پیشنهاد شد."
             if removed_duplicates else str(result.get("summary") or "اطلاعات تکمیلی مستند پیشنهاد شد")
         ),
         "used": used,
