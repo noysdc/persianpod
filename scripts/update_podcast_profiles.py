@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Staged PersianPod profile maintenance. Preview is the safe default."""
-import argparse, datetime as dt, html, json, os, re, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 import yaml
