@@ -1537,7 +1537,7 @@ def main():
         accepted_count = sum(1 for item in (proposal.get("facts", []) if proposal else []) if item.get("status") == "accepted")
         already_present_count = sum(1 for item in (proposal.get("facts", []) if proposal else []) if item.get("status") == "already_present")
         rejected_items = proposal.get("rejected_facts", []) if proposal else []
-        added_sections = re.findall(r"(?m)^###\\s+(.+)$", proposed_content)
+        added_sections = re.findall(r"(?m)^###\s+(.+)$", proposed_content)
         results.append({
             "slug": slug,
             "file": str(page["path"].relative_to(ROOT)),
