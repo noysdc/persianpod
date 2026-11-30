@@ -339,7 +339,11 @@ def gemini(meta, body, sources, episodes):
         return None, "متن تکمیلی شامل اشاره ممنوع به فید یا فایل صوتی است"
     count = len(re.findall(r"[\wآ-ی]+", addition))
     if count < 30:
-        return None, "متن تکمیلی بیش از حد کوتاه است و ارزش افزوده کافی ندارد"
+        return {
+            "decision": "no_change",
+            "summary": "پیشنهاد تولیدشده کوتاه‌تر از حد لازم بود و اطلاعات تازه کافی برای افزودن به معرفی نداشت.",
+            "used": [],
+        }, None
     if count > 180:
         return None, "متن تکمیلی بیش از حد طولانی است"
     existing_words = set(re.findall(r"[\wآ-ی]{4,}", body.lower()))
