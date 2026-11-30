@@ -1,22 +1,22 @@
 {
   "60-sanih-ktab": {
-    "last_attempt_at": "2026-11-30T07:02:09Z",
+    "last_attempt_at": "2026-11-30T07:20:50Z",
     "last_error": "",
-    "last_result": "no_change",
-    "last_reviewed_at": "2026-11-30T07:02:09Z",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:20:50Z",
     "retryable_failure": false
   },
   "baigani-ha-mdia": {
-    "last_attempt_at": "2026-11-30T07:02:32Z",
-    "last_error": "منبع عمومی قابل‌خواندن پیدا نشد؛ website: TEMPORARY: دریافت صفحه پس از 3 تلاش ناموفق بود: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_attempt_at": "2026-11-30T07:21:43Z",
+    "last_error": "RSS قابل‌خواندن پیدا نشد؛ TEMPORARY: دریافت/خواندن RSS ناموفق بود: RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "last_result": "skipped",
     "retryable_failure": true
   },
   "dastan-trsnak": {
-    "last_attempt_at": "2026-11-30T07:02:25Z",
+    "last_attempt_at": "2026-11-30T07:21:36Z",
     "last_error": "",
-    "last_result": "no_change",
-    "last_reviewed_at": "2026-11-30T07:02:25Z",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:21:36Z",
     "retryable_failure": false
   },
   "dastanhai-kodk-dron-kodk-biron": {
@@ -38,17 +38,17 @@
     "retryable_failure": false
   },
   "kafh-gp": {
-    "last_attempt_at": "2026-11-30T07:02:21Z",
+    "last_attempt_at": "2026-11-30T07:21:25Z",
     "last_error": "",
-    "last_result": "no_change",
-    "last_reviewed_at": "2026-11-30T07:02:21Z",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:21:25Z",
     "retryable_failure": false
   },
   "krn": {
-    "last_attempt_at": "2026-11-30T07:02:19Z",
+    "last_attempt_at": "2026-11-30T07:21:06Z",
     "last_error": "",
-    "last_result": "no_change",
-    "last_reviewed_at": "2026-11-30T07:02:19Z",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:21:06Z",
     "retryable_failure": false
   },
   "ktab-soti-bishaori": {
@@ -76,10 +76,10 @@
     "retryable_failure": false
   },
   "mditishn": {
-    "last_attempt_at": "2026-11-30T07:02:23Z",
+    "last_attempt_at": "2026-11-30T07:21:27Z",
     "last_error": "",
     "last_result": "update",
-    "last_reviewed_at": "2026-11-30T07:02:23Z",
+    "last_reviewed_at": "2026-11-30T07:21:27Z",
     "retryable_failure": false
   },
   "podcast-hai-sfr-bh-astanbol": {
@@ -95,30 +95,30 @@
     "retryable_failure": false
   },
   "roanshnasi-piman": {
-    "last_attempt_at": "2026-11-30T07:07:25Z",
-    "last_error": "منبع عمومی قابل‌خواندن پیدا نشد؛ website: TEMPORARY: دریافت صفحه پس از 3 تلاش ناموفق بود: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_attempt_at": "2026-11-30T07:20:57Z",
+    "last_error": "RSS قابل‌خواندن پیدا نشد؛ TEMPORARY: دریافت/خواندن RSS ناموفق بود: RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "last_result": "skipped",
     "retryable_failure": true
   },
   "shaaa-kst": {
-    "last_attempt_at": "2026-11-30T07:02:34Z",
+    "last_attempt_at": "2026-11-30T07:21:46Z",
     "last_error": "",
-    "last_result": "no_change",
-    "last_reviewed_at": "2026-11-30T07:02:34Z",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:21:46Z",
     "retryable_failure": false
   },
   "tarikh-alm-o-andishh": {
-    "last_attempt_at": "2026-11-30T07:02:18Z",
-    "last_error": "",
-    "last_result": "no_change",
+    "last_attempt_at": "2026-11-30T07:21:04Z",
+    "last_error": "متن تکمیلی شامل اشاره ممنوع به فید یا فایل صوتی است",
+    "last_result": "skipped",
     "last_reviewed_at": "2026-11-30T07:02:18Z",
     "retryable_failure": false
   },
   "women-in-science": {
-    "last_attempt_at": "2026-11-30T07:02:58Z",
-    "last_error": "بخش تکمیلی نباید عنوان یا ساختار صفحه را بازنویسی کند",
-    "last_result": "skipped",
-    "last_reviewed_at": "2026-11-30T06:16:20Z",
-    "retryable_failure": true
+    "last_attempt_at": "2026-11-30T07:21:52Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T07:21:52Z",
+    "retryable_failure": false
   }
 }
