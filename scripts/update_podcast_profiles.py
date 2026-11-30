@@ -824,6 +824,8 @@ def compose_profile_markdown(facts, stats, source=None):
         ("credit", "اطلاعات حقوقی و مجوز"),
     ]
     for kind, heading in groups:
+        if kind == "topic":
+            continue
         rows = []
         for fact in usable:
             if fact.get("kind") == kind:
@@ -833,6 +835,43 @@ def compose_profile_markdown(facts, stats, source=None):
                 rows.append(item)
         if rows:
             sections.append("### " + heading + "\n\n" + "\n".join(dict.fromkeys(rows)))
+    episode_map = {ep.get("id"): ep for ep in (source or {}).get("episodes", [])}
+    topic_facts = [f for f in usable if f.get("kind") == "topic"]
+    topic_groups = {}
+    for fact in topic_facts:
+        ep = episode_map.get(fact.get("source", {}).get("episode_id"), {})
+        season = ep.get("season_number")
+        published = rss_collector.parse_date(ep.get("published_at", "")) if ep else None
+        group = ("فصل " + str(season)) if season else (str(published.year) if published else "موضوعات کلی")
+        topic_groups.setdefault(group, []).append(fact.get("value", "").strip())
+    if topic_groups:
+        rows = []
+        for group, values in sorted(topic_groups.items()):
+            rows.append("**" + group + "**")
+            rows.extend("- " + value for value in dict.fromkeys(values) if value)
+        sections.append("### فهرست موضوعی قسمت‌ها\n\n" + "\n".join(rows))
+    episodes = (source or {}).get("episodes", [])
+    dated_eps = []
+    for ep in episodes:
+        parsed = rss_collector.parse_date(ep.get("published_at", ""))
+        if parsed:
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=dt.timezone.utc)
+            dated_eps.append((parsed, ep))
+    if dated_eps:
+        dated_eps.sort(key=lambda pair: pair[0])
+        newest = dated_eps[-1][1]
+        oldest = dated_eps[0][1]
+        trailers = [ep for ep in episodes if str(ep.get("episode_type", "")).lower() == "trailer"]
+        starter_rows = []
+        if oldest.get("title"):
+            starter_rows.append("- اولین قسمت ثبت‌شده: **" + oldest["title"] + "**")
+        if newest.get("title"):
+            starter_rows.append("- تازه‌ترین قسمت: **" + newest["title"] + "**")
+        if trailers and trailers[0].get("title"):
+            starter_rows.append("- تریلر: **" + trailers[0]["title"] + "**")
+        if starter_rows:
+            sections.append("### از کجا شروع کنیم\n\n" + "\n".join(starter_rows))
     if stats:
         stat_rows = []
         if stats.get("episode_count") is not None:
