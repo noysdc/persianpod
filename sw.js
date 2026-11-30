@@ -7,7 +7,7 @@
    - CSS/JS نسخه‌دار (?v=) و فونت: اول کش (محتوای هر نسخه ثابت است)
    - کاورها: اول کش، بدون تازه‌سازی در هر نمایش؛ سقف ۴۰۰ تصویر
    - ایندکس قسمت‌ها (assets/sidx) و فایل قسمت‌ها (assets/eps) و درخواست‌های بیرونی دست‌نخورده می‌مانند */
-const V = 'pp-v2';
+const V = 'pp-v3';
 const SHELL = V + '-shell', STATIC = V + '-static', IMG = V + '-img';
 const PRECACHE = ['/offline/', '/assets/img/pwa-192.png', '/assets/img/persianpod-icon.svg'];
 const IMG_LIMIT = 400, NET_TIMEOUT = 4000;
@@ -67,6 +67,9 @@ self.addEventListener('fetch', (e) => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
   if (url.pathname === '/sw.js' || url.pathname.startsWith('/api/') || req.headers.has('range')) return;
+  // ایندکس اصلی ۲.۵ مگابایتی است؛ مهلت ۴ ثانیه‌ای networkFirst می‌توانست نسخه‌ی قدیمی کش را برگرداند و جست‌وجو آن را رد کند.
+  // درخواست search.json را به خود مرورگر/شبکه می‌سپاریم؛ pp-directory با cache-busting و retry مدیریت می‌کند.
+  if (url.pathname === '/search.json') return;
   if (url.pathname.startsWith('/assets/sidx/') || url.pathname.startsWith('/assets/eps/')) return;
 
   if (req.mode === 'navigate') { e.respondWith(networkFirst(req, url, '/offline/')); return; }
