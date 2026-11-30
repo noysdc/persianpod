@@ -54997,20 +54997,26 @@
   },
   "nashta": {
     "avg_gap_days": 1.8,
-    "avg_length": 35,
-    "episodes": 381,
-    "eps_365": 204,
-    "eps_90": 89,
+    "avg_length": 32,
+    "episodes": 382,
+    "eps_365": 205,
+    "eps_90": 90,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/8-1405az",
-    "last_title": "یکشنبه 8 آذر 1405",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T03:29:10Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/9-1405az",
+    "last_title": "دوشنبه 9 آذر 1405",
     "max_length": 124,
     "median_length": 20,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b0ced855f6c1ebda2da1c5b/media.mp3",
+        "at": "2026-11-30T03:29:10Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796009145943-b8b2f64c-d278-4cbf-a186-d977f55fc6f2.jpeg",
+        "t": "دوشنبه 9 آذر 1405"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b0b44f35f6c1ebda2449753/media.mp3",
         "at": "2026-11-29T01:30:00Z",
@@ -55052,15 +55058,15 @@
         "at": "2026-11-24T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795464892460-2c2ca933-c495-48ed-8b5d-3b3cb2e8b9bb.jpeg",
         "t": "سه شنبه 3 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b036a3a8e8174f98398cb10/media.mp3",
-        "at": "2026-11-23T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795384722432-ec3c9ad8-daa7-42fb-8db2-d0d572eb95c1.jpeg",
-        "t": "دوشنبه 2 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T03:29:10Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796009145943-b8b2f64c-d278-4cbf-a186-d977f55fc6f2.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/9-1405az",
+        "title": "دوشنبه 9 آذر 1405"
+      },
       {
         "at": "2026-11-29T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795900595483-7dd96ff2-6953-400a-9648-2bf471aa291b.jpeg",
@@ -55072,12 +55078,6 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795822548579-43860c02-1d76-42dc-8c59-74d75fb53a90.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/791405",
         "title": "شنبه 7 آذر 1405- اپیزود ویژه: آن روی سکه"
-      },
-      {
-        "at": "2026-11-26T13:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795111032111-6a16db39-40fb-47d9-8815-2162063f766c.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/olverep",
-        "title": "بازپخش اپیزود ویژه: زیتون"
       }
     ],
     "recent_30d": [
@@ -55092,7 +55092,7 @@
       22,
       30,
       29,
-      30
+      31
     ],
     "status": "active"
   },
@@ -91550,21 +91550,27 @@
     "status": "active"
   },
   "sfri-dr-dl-tarikh": {
-    "avg_gap_days": 16.9,
+    "avg_gap_days": 16.3,
     "avg_length": 48,
-    "episodes": 71,
-    "eps_365": 22,
-    "eps_90": 8,
+    "episodes": 72,
+    "eps_365": 23,
+    "eps_90": 9,
     "first_at": "2018-11-05",
     "first_year": 1397,
-    "last": "1405/09/04",
-    "last_at": "2026-11-25T03:30:00Z",
-    "last_link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry",
-    "last_title": "سرگذشت بانوی برهنه انگلیسی (1)",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T03:30:00Z",
+    "last_link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry-part-2",
+    "last_title": "سرگذشت بانوی برهنه انگلیسی (2)",
     "max_length": 76,
-    "median_length": 38,
+    "median_length": 39,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b06ae94ea5e837f8fe6009b/media.mp3",
+        "at": "2026-11-30T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795602940316-902436e3-ee2d-43d3-918b-b8c910e61d44.jpeg",
+        "t": "سرگذشت بانوی برهنه انگلیسی (2)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b01b9299870152240a6805e/media.mp3",
         "at": "2026-11-25T03:30:00Z",
@@ -91606,15 +91612,15 @@
         "at": "2026-09-15T04:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1789383757467-41c6b326-762e-41aa-b535-3fd1c686a21d.jpeg",
         "t": "خشم آشیل؛ جنگ پشت دیوارهای تروی (3)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6a97eef19de342703522736e/media.mp3",
-        "at": "2026-09-05T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1788342841798-948b94fe-3f3e-4b34-8dcc-54c533a6ca51.jpeg",
-        "t": "سیبی که جنگ تروی را آغاز کرد (2)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795602940316-902436e3-ee2d-43d3-918b-b8c910e61d44.jpeg",
+        "link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry-part-2",
+        "title": "سرگذشت بانوی برهنه انگلیسی (2)"
+      },
       {
         "at": "2026-11-25T03:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795538694322-774bd759-ea45-4021-9810-e52a0572d5c9.jpeg",
@@ -91626,12 +91632,6 @@
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1794665018280-f6609c70-79c4-4f07-b1cc-6fbba230a478.jpeg",
         "link": "https://shows.acast.com/travelcast/episodes/tower-of-london-part-2-guy-fawkes-gunpowder-plot",
         "title": "(2) توطئه انفجار پارلمان در برج لندن"
-      },
-      {
-        "at": "2026-11-05T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1794668521196-2a4684c1-90bd-4e45-ba0a-f1c60e28c673.jpeg",
-        "link": "https://shows.acast.com/travelcast/episodes/tower-of-london-part-1",
-        "title": "برج لندن ؛ قلعه‌ای برای اعدام (1)"
       }
     ],
     "recent_30d": [
@@ -91646,7 +91646,7 @@
       3,
       3,
       2,
-      3
+      4
     ],
     "status": "active"
   },
@@ -97836,19 +97836,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4300,
-    "eps_365": 769,
-    "eps_90": 233,
+    "episodes": 4301,
+    "eps_365": 770,
+    "eps_90": 234,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T18:54:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c6331adf59e39f767195c",
-    "last_title": "قسمت چهارهزار و دویست و هشتاد و یک",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T03:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c639327c247dbfd764dde",
+    "last_title": "قسمت چهارهزار و دویست و هشتاد و دو",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b0c639327c247dbfd764dde/media.mp3",
+        "at": "2026-11-30T03:30:00Z",
+        "t": "قسمت چهارهزار و دویست و هشتاد و دو"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b0c6331adf59e39f767195c/media.mp3",
         "at": "2026-11-29T18:54:00Z",
@@ -97883,14 +97888,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b0978b67055afc838424e6a/media.mp3",
         "at": "2026-11-27T13:30:00Z",
         "t": "قسمت چهارهزار و دویست و هفتاد و  پنج"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b09787702fe9422bf72b027/media.mp3",
-        "at": "2026-11-27T12:32:57Z",
-        "t": "قسمت چهارهزار و دویست و هفتاد و  چهار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T03:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c639327c247dbfd764dde",
+        "title": "قسمت چهارهزار و دویست و هشتاد و دو"
+      },
       {
         "at": "2026-11-29T18:54:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c6331adf59e39f767195c",
@@ -97900,11 +97905,6 @@
         "at": "2026-11-29T18:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c62bb27c247dbfd75ff6e",
         "title": "قسمت چهارهزار و دویست و هشتاد"
-      },
-      {
-        "at": "2026-11-29T17:53:03Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0c624727c247dbfd75e30b",
-        "title": "قسمت چهارهزار و دویست و هفتاد و نه"
       }
     ],
     "recent_30d": [
@@ -97919,7 +97919,7 @@
       100,
       90,
       74,
-      69
+      70
     ],
     "status": "active"
   },
