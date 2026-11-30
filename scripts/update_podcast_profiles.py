@@ -29,6 +29,8 @@ PROTECTED = {"noys"}
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 MAX_SOURCE_COUNT = 5
 RETRYABLE_HTTP = {500, 502, 503, 504}
+RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
+SOURCE_FETCH_ATTEMPTS = 3
 
 
 def load(path, default):
@@ -141,33 +143,53 @@ def normalize_public_url(value):
 def public_source(url):
     url = normalize_public_url(url)
     if not url:
-        return None, "نشانی منبع عمومی و امن نبود"
+        return None, "PERMANENT: نشانی منبع عمومی و امن نبود"
     request = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "PersianPodResearchBot/1.1 (+https://persianpod.ir)",
+            "User-Agent": "PersianPodResearchBot/1.2 (+https://persianpod.ir)",
             "Accept": "text/html,application/xhtml+xml",
         },
     )
-    try:
-        with urllib.request.urlopen(request, timeout=12) as response:
-            final_url = normalize_public_url(response.geturl())
-            content_type = (response.headers.get("Content-Type") or "").lower()
-            if not final_url or "html" not in content_type:
-                return None, "صفحه HTML عمومی در دسترس نبود"
-            raw = response.read(250000).decode("utf-8", errors="replace")
-    except Exception as exc:
-        return None, f"دریافت منبع ناموفق بود: {type(exc).__name__}: {exc}"
+    for attempt in range(SOURCE_FETCH_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(request, timeout=15) as response:
+                final_url = normalize_public_url(response.geturl())
+                content_type = (response.headers.get("Content-Type") or "").lower()
+                if not final_url or "html" not in content_type:
+                    return None, "PERMANENT: صفحه HTML عمومی در دسترس نبود"
+                raw = response.read(250000).decode("utf-8", errors="replace")
+            break
+        except urllib.error.HTTPError as exc:
+            message = exc.read(500).decode(errors="replace")
+            retryable = exc.code in RETRYABLE_SOURCE_HTTP
+            if retryable and attempt + 1 < SOURCE_FETCH_ATTEMPTS:
+                time.sleep((2, 5)[attempt])
+                continue
+            kind = "TEMPORARY" if retryable else "PERMANENT"
+            return None, f"{kind}: HTTP {exc.code}: {message[:180]}"
+        except (TimeoutError, urllib.error.URLError, ConnectionError) as exc:
+            if attempt + 1 < SOURCE_FETCH_ATTEMPTS:
+                time.sleep((2, 5)[attempt])
+                continue
+            return None, f"TEMPORARY: دریافت صفحه پس از {SOURCE_FETCH_ATTEMPTS} تلاش ناموفق بود: {type(exc).__name__}: {exc}"
+        except Exception as exc:
+            return None, f"PERMANENT: دریافت منبع ناموفق بود: {type(exc).__name__}: {exc}"
     parser = PageText()
     try:
         parser.feed(raw)
     except Exception:
-        return None, "خواندن ساختار صفحه ناموفق بود"
+        return None, "PERMANENT: خواندن ساختار صفحه ناموفق بود"
     text = html.unescape(" ".join(parser.meta + parser.parts))
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) < 120:
-        return None, "متن قابل اتکای کافی از صفحه استخراج نشد"
+        return None, "PERMANENT: متن قابل اتکای کافی از صفحه استخراج نشد"
     return {"url": final_url, "excerpt": text[:5000]}, None
+
+
+def has_retryable_source_failure(source_errors):
+    """Temporary network/rate-limit failures should not be hidden by the 7-day cooldown."""
+    return any("TEMPORARY:" in str(error) for error in source_errors)
 
 
 def get_sources(meta):
@@ -185,6 +207,8 @@ def get_sources(meta):
     for (key, _), (source, error) in zip(entries, fetched):
         if source:
             source["id"] = f"S{len(sources) + 1:02d}"
+            source["platform"] = key
+            source["source_type"] = "official_website" if key == "website" else "platform_profile"
             sources.append(source)
             if len(sources) >= MAX_SOURCE_COUNT:
                 break
@@ -259,6 +283,7 @@ def gemini(meta, body, sources, episodes):
 
 قواعد قطعی:
 - فقط از متن منابع عمومی S01 و ... و اطلاعات اپیزودهای ورودی استفاده کن؛ هیچ واقعیت، نام، تاریخ، آمار، زندگی‌نامه، شبکه اجتماعی یا پیوندی را حدس نزن.
+- اگر منبعی با نوع official_website وجود دارد، برای اطلاعات درباره هویت، تاریخچه و ساختار برنامه به آن اولویت بده؛ صفحه‌های Apple/Spotify/Castbox و دیگر پلتفرم‌ها را برای جزئیاتی که صریحاً در همان صفحه ثبت شده‌اند به کار ببر.
 - اگر شواهد معتبر برای افزودن اطلاعات تازه و واقعاً مفید وجود ندارد، decision را no_change قرار بده.
 - فقط اطلاعاتی را اضافه کن که در صفحه فعلی نیست؛ جمله‌ای را که با عبارت‌های دیگر همان معنی را می‌رساند هم تکرار نکن.
 - پیش از نوشتن، متن معرفی، بخش اطلاعات تکمیلی قبلی و عنوان/توضیحات اپیزودهای نمایش‌داده‌شده در صفحه را خط‌به‌خط با منابع مقایسه کن؛ اگر اطلاعاتی قبلاً در هرکدام آمده، دوباره در بخش تکمیلی ننویس.
@@ -443,11 +468,12 @@ def main():
         for page in pages:
             entry = state.get(page["slug"], {})
             try:
-                if entry.get("last_reviewed_at"):
+                retryable_failure = entry.get("retryable_failure", False)
+                if not retryable_failure and entry.get("last_reviewed_at"):
                     reviewed = dt.datetime.fromisoformat(entry["last_reviewed_at"].replace("Z", "+00:00"))
                     if (now - reviewed).days < 30:
                         continue
-                if entry.get("last_attempt_at"):
+                if not retryable_failure and entry.get("last_attempt_at"):
                     attempted = dt.datetime.fromisoformat(entry["last_attempt_at"].replace("Z", "+00:00"))
                     if (now - attempted).days < 7:
                         continue
@@ -516,14 +542,22 @@ def main():
         entry["last_attempt_at"] = stamp()
         if proposal is not None:
             entry["last_reviewed_at"] = stamp()
+        retryable_failure = has_retryable_source_failure(source_errors) or (
+            proposal is None and bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
+        )
+        entry["retryable_failure"] = retryable_failure
         entry["last_result"] = decision
         entry["last_error"] = error or ""
         results.append({
             "slug": slug,
             "file": str(page["path"].relative_to(ROOT)),
             "decision": decision,
+            "content_decision": decision,
+            "stats_decision": "update" if stat_changes else "no_change",
             "summary": summary,
             "proposed_stats_changes": stat_changes,
+            "applied_stats_changes": stat_changes if args.mode == "apply" else [],
+            "retryable_failure": retryable_failure,
             "additional_section_changed": section_changed,
             "source_ids": used_sources,
             "sources": [{"id": item["id"], "url": item["url"]} for item in sources],
@@ -536,9 +570,10 @@ def main():
             f"### {index}. {meta.get('title', slug)}",
             f"- فایل: {page['path'].relative_to(ROOT)}",
             f"- آمار RSS فعلی: وضعیت {rss_stats.get('status', 'نامشخص')} | تعداد {rss_stats.get('episodes', 'نامشخص')} | آخرین انتشار {rss_stats.get('last', 'نامشخص')}",
-            f"- فیلدهای آماری پیشنهادی: {', '.join(stat_changes) if stat_changes else 'بدون تغییر'}",
+            f"- تغییرات آماری مستقل از تصمیم محتوایی: {', '.join(stat_changes) if stat_changes else 'بدون تغییر'}",
             f"- بخش تکمیلی: {'پیشنهاد تازه دارد' if section_changed else 'بدون پیشنهاد تغییر'}",
-            f"- تصمیم: **{decision}**",
+            f"- تصمیم محتوایی: **{decision}**",
+            f"- امکان تلاش مجدد در اجرای بعدی: {'بله؛ خطای موقت' if retryable_failure else 'طبق روال عادی صف'}",
             f"- توضیح: {summary}",
             f"- منابع استفاده‌شده: {', '.join(used_sources) if used_sources else 'هیچ‌کدام'}",
             f"- منابع قابل‌خواندن: {len(sources)}",
@@ -551,7 +586,7 @@ def main():
     if args.mode == "preview":
         report.extend([
             "## توجه درباره پیش‌نمایش", "",
-            "در حالت preview هیچ فایل معرفی پادکستی تغییر نمی‌کند. موارد آماری بالا فقط پیشنهاد هستند؛ بخش تکمیلی نیز تا اجرای apply و تأیید Pull Request منتشر نمی‌شود.", "",
+            "در حالت preview هیچ فایل معرفی پادکستی تغییر نمی‌کند. تصمیم no_change فقط یعنی برای بخش متنی «اطلاعات تکمیلی» تغییری پیشنهاد نشده است؛ آمار RSS مستقل از این تصمیم بررسی می‌شود و در صورت تفاوت، جداگانه در فهرست تغییرات آماری پیشنهادی می‌آید. هیچ‌کدام تا اجرای apply و تأیید Pull Request منتشر نمی‌شوند.", "",
         ])
     else:
         report.extend(["## فایل‌های تغییرکرده در این اجرا", ""])
