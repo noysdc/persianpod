@@ -531,7 +531,7 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         facts = [
             {"id": "F001", "kind": "topic", "value": "موضوع قدیمی", "text": "موضوع قسمت قدیمی", "status": "accepted",
              "source": {"scope": "episode", "episode_id": "E_OLD"}},
-            {"id": "F002", "kind": "topic", "value": "محور فصل", "text": "موضوع اعلام‌شده در توضیح کانال", "status": "accepted",
+            {"id": "F002", "kind": "topic", "value": "محور فصل", "text": "موضوع اعلام‌شده در توضیح کانال", "status": "already_present",
              "source": {"scope": "channel", "episode_id": "CHANNEL"}},
             {"id": "F003", "kind": "topic", "value": "موضوع تازه", "text": "موضوع قسمت تازه", "status": "accepted",
              "source": {"scope": "episode", "episode_id": "E_NEW"}},
@@ -546,6 +546,7 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
             text, mapping = verified_intro_and_format(facts, source)
         submitted = mocked.call_args_list[0].args[1]["facts"]
         self.assertEqual([row["id"] for row in submitted], ["F002", "F003", "F001"])
+        self.assertEqual(submitted[0]["value"], "محور فصل")
         self.assertIn("۶ تا ۸ جمله", mocked.call_args_list[0].args[0])
         self.assertIn("قسمت‌های تازه‌تر", mocked.call_args_list[0].args[0])
         self.assertIn("موضوع تازه", text)
