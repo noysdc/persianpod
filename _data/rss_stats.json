@@ -91652,20 +91652,26 @@
   },
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
-    "avg_length": 19,
-    "episodes": 125,
-    "eps_365": 125,
-    "eps_90": 68,
+    "avg_length": 20,
+    "episodes": 126,
+    "eps_365": 126,
+    "eps_90": 69,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T08:49:00Z",
-    "last_link": "https://bavexa.com/e/58811-seyyed-autobahn-10",
-    "last_title": "Seyyed - Autobahn Ep.10",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T08:29:00Z",
+    "last_link": "https://bavexa.com/e/58846-dj-dynatonic-dynashow-02",
+    "last_title": "DJ Dynatonic - Dynashow Ep.02",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/58846/source.mp3",
+        "at": "2026-11-30T08:29:00Z",
+        "i": "https://cdn.bavexa.com/episodes/9NdoUDdfqYJrCstnbEEEnjYg4BqGo9DOUBzFxXWZ.jpg",
+        "t": "DJ Dynatonic - Dynashow Ep.02"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/58811/source.mp3",
         "at": "2026-11-29T08:49:00Z",
@@ -91707,15 +91713,15 @@
         "at": "2026-11-22T06:14:00Z",
         "i": "https://cdn.bavexa.com/episodes/Pchv9a6GuxtPgGPrz02uE0biGWiiPXYxxmfOPY1Q.jpg",
         "t": "Seyyed - Autobahn Ep.14"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/57807/source.mp3",
-        "at": "2026-11-19T11:30:00Z",
-        "i": "https://cdn.bavexa.com/podcasts/55/episodes/57807/Pj3Vf06PxzzSjP7TwhBmlFqLc2ynAKENyBpTHseF.jpg",
-        "t": "Dj Hesam - Rangarang Ep.11"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T08:29:00Z",
+        "i": "https://cdn.bavexa.com/episodes/9NdoUDdfqYJrCstnbEEEnjYg4BqGo9DOUBzFxXWZ.jpg",
+        "link": "https://bavexa.com/e/58846-dj-dynatonic-dynashow-02",
+        "title": "DJ Dynatonic - Dynashow Ep.02"
+      },
       {
         "at": "2026-11-29T08:49:00Z",
         "i": "https://cdn.bavexa.com/episodes/sAWd9yJULi8entlixVCbmRm1xhYsfKTsjK5r5fP9.jpg",
@@ -91727,12 +91733,6 @@
         "i": "https://cdn.bavexa.com/episodes/GGQXYscs7c3vR37PISCw3SLNwCGo7XfypB3NNNq3.jpg",
         "link": "https://bavexa.com/e/58756-after-dark-06",
         "title": "Ferovaal X Luna Casa – After Dark EP.06"
-      },
-      {
-        "at": "2026-11-26T11:13:00Z",
-        "i": "https://cdn.bavexa.com/episodes/TnCNow47F3UP65PvSdDZY5BOeGWS9bHmtihdQzZs.jpg",
-        "link": "https://bavexa.com/e/58645-dj-hesam-rangarang-09",
-        "title": "DJ Hesam - Rangarang Ep.09"
       }
     ],
     "recent_30d": [
@@ -91747,7 +91747,7 @@
       18,
       20,
       25,
-      23
+      24
     ],
     "status": "active"
   },
@@ -97914,8 +97914,8 @@
       0,
       0,
       8,
-      79,
-      88,
+      80,
+      87,
       98,
       90,
       74,
