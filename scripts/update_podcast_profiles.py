@@ -205,11 +205,18 @@ def has_independent_source_support(source_ids, sources):
         source = by_id.get(source_id)
         if not source:
             continue
-        host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower()
+        host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower().rstrip(".")
         if host.startswith("www."):
             host = host[4:]
         if host:
-            hosts.add(host)
+            labels = host.split(".")
+            suffix2 = ".".join(labels[-2:])
+            compound_suffixes = {
+                "co.uk", "org.uk", "ac.uk", "com.au", "net.au", "org.au",
+                "co.nz", "co.jp", "co.ir", "com.br", "com.tr", "co.in",
+            }
+            domain_size = 3 if suffix2 in compound_suffixes else 2
+            hosts.add(".".join(labels[-domain_size:]))
     return len(hosts) >= 2
 
 
