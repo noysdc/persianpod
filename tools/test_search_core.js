@@ -12,7 +12,7 @@ const search = window.PPSearch.create();
 
 const podcasts = [
   { slug: "crime", title: "پادکست جنایی", category: "جنایی", description: "روایت پرونده‌های واقعی", tags: ["جنایی"], status: "active", length: 45, episodes: 80, start: 1400 },
-  { slug: "book", title: "کتاب صوتی", category: "ادبیات و کتاب", description: "خوانش کتاب و ادبیات", tags: ["کتاب"], status: "active", length: 20, episodes: 12, start: 1402 },
+  { slug: "book", title: "کتاب صوتی", category: "ادبیات و کتاب", description: "خوانش کتاب و ادبیات", tags: ["کتاب"], status: "active", length: 30, episodes: 12, start: 1402 },
   { slug: "short", title: "روایت کوتاه", category: "مستند و روایت", description: "داستان‌های کوتاه", tags: ["روایت"], status: "active", length: 10, episodes: 8, start: 1404 }
 ];
 
