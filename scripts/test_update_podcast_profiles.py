@@ -64,6 +64,14 @@ class RSSMetadataTests(unittest.TestCase):
         self.assertEqual(episode["people"][0]["name"], "مهمان نمونه")
         self.assertNotIn("audio", str(episode).lower())
 
+    def test_uses_newest_episode_metadata_first_even_if_feed_order_is_oldest_first(self):
+        xml = b"""<rss version="2.0"><channel>
+        <item><title>older</title><pubDate>Mon, 01 Jan 2024 10:00:00 GMT</pubDate></item>
+        <item><title>newer</title><pubDate>Mon, 01 Jan 2025 10:00:00 GMT</pubDate></item>
+        </channel></rss>"""
+        parsed = parse_rss_metadata(xml)
+        self.assertEqual(parsed["episodes"][0]["title"], "newer")
+
     def test_uses_only_the_rss_url_as_source(self):
         with patch("update_podcast_profiles.rss_collector.fetch", return_value=SAMPLE_RSS) as fetch:
             sources, errors = get_sources({"rss": "https://example.test/feed.xml"})
