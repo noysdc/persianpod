@@ -8,7 +8,7 @@ subcategories: ["موسیقی ایرانی"]
 tags: ["موسیقی","موسیقی ایرانی"]
 status: "فعال"
 language: "فارسی"
-creator: "Bardia Doosti"
+creator: "بردیا دوستی"
 episode_count: 28
 logo: "/assets/img/podcasts/krn.webp"
 rss: "https://anchor.fm/s/575e6094/podcast/rss"
