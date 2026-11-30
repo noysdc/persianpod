@@ -4,6 +4,7 @@ from unittest.mock import patch
 
 from update_podcast_profiles import (
     apply_cooldown_active,
+    should_apply,
     get_sources,
     parse_rss_metadata,
     patch_stats,
@@ -104,6 +105,14 @@ class RSSMetadataTests(unittest.TestCase):
 
 
 class ApplyQueueSafetyTests(unittest.TestCase):
+    def test_test_mode_never_applies_even_when_apply_selected(self):
+        self.assertFalse(should_apply("apply", True))
+        self.assertFalse(should_apply("preview", True))
+
+    def test_apply_requires_test_mode_to_be_off(self):
+        self.assertTrue(should_apply("apply", False))
+        self.assertFalse(should_apply("preview", False))
+
     def test_preview_history_does_not_block_apply(self):
         now = dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)
         preview_history = {
