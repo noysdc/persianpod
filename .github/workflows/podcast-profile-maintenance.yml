@@ -1,6 +1,10 @@
 name: 20 Podcast profile maintenance
 
 on:
+  push:
+    paths:
+      - scripts/update_podcast_profiles.py
+      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
@@ -37,7 +41,7 @@ jobs:
     env:
       PROFILE_MODE: ${{ github.event_name == 'schedule' && 'preview' || inputs.mode || 'preview' }}
       PROFILE_LIMIT: ${{ github.event_name == 'schedule' && '50' || inputs.limit || '10' }}
-      PROFILE_TEST: ${{ github.event_name == 'schedule' && 'false' || inputs.test_mode || 'true' }}
+      PROFILE_TEST: ${{ github.event_name == 'schedule' && 'false' || (github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode)) || 'true' }}
       PROFILE_AUTO_APPLY: ${{ vars.PROFILE_AUTO_APPLY || '0' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
