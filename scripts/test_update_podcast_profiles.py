@@ -154,7 +154,9 @@ class ExistingProfileSafetyTests(unittest.TestCase):
     def test_allows_a_genuinely_new_specific_fact(self):
         body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
         addition = "در فصل تازه، تاریخ آواز زنان ایران از دوره قاجار تا تأسیس رادیو بررسی می‌شود."
-        self.assertFalse(has_redundant_sentence(body, addition))
+        filtered, removed = remove_redundant_sentences(body, addition)
+        self.assertEqual(removed, 0)
+        self.assertEqual(filtered, addition)
 
 
 if __name__ == "__main__":
