@@ -3,7 +3,9 @@ import unittest
 import urllib.error
 from unittest.mock import patch
 
-from update_podcast_profiles import (\n    classify_source_type, has_redundant_sentence, has_retryable_source_failure, public_source,\n)
+from update_podcast_profiles import (
+    classify_source_type, has_redundant_sentence, has_retryable_source_failure, public_source,
+)
 
 
 class FakeResponse:
