@@ -683,6 +683,69 @@ Return only facts directly supported by one quoted source field. Never infer. Fo
     return facts
 
 
+
+def validate_fact_records(facts, source, existing_body=""):
+    """Validate each fact independently against its exact originating RSS field."""
+    episode_map = {ep.get("id"): ep for ep in source.get("episodes", [])}
+    channel_values = [str(x.get("value") or "") for x in source.get("channel_metadata", [])]
+    accepted, rejected, seen = [], [], set()
+    existing_norm = normalize_evidence_text(existing_body)
+    for raw in facts if isinstance(facts, list) else []:
+        reason = ""
+        if not isinstance(raw, dict):
+            rejected.append({"fact": raw, "reason": "ساختار Fact نامعتبر است"})
+            continue
+        kind = str(raw.get("kind") or "")
+        value = str(raw.get("value") or "").strip()
+        text_value = str(raw.get("text") or "").strip()
+        quote = str(raw.get("quote") or "").strip()
+        src = raw.get("source") if isinstance(raw.get("source"), dict) else {}
+        scope = str(src.get("scope") or ("channel" if raw.get("episode_id") == "CHANNEL" else "episode"))
+        episode_id = str(src.get("episode_id") or raw.get("episode_id") or "")
+        field = str(src.get("field") or raw.get("field") or "description")
+        if kind not in FACT_KINDS:
+            reason = "نوع Fact ناشناخته است"
+        elif not value or not text_value or not quote:
+            reason = "فیلد الزامی خالی است"
+        elif URL.search(value + " " + text_value) or re.search(r"(?i)[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}", value + " " + text_value):
+            reason = "Fact شامل URL یا ایمیل است"
+        elif re.search(r"(?i)\\b(?:subscribe|buy now|limited offer|sponsor)\\b|همین حالا بخرید|فرصت محدود|تبلیغ", value + " " + text_value):
+            reason = "متن تبلیغاتی یا دعوت به اقدام است"
+        elif scope == "channel":
+            if normalize_evidence_text(quote) not in [normalize_evidence_text(v) for v in channel_values]:
+                reason = "نقل‌قول در فیلد کانال پیدا نشد"
+        elif scope == "episode":
+            ep = episode_map.get(episode_id)
+            if not ep or field not in ("title", "description"):
+                reason = "شناسه قسمت یا فیلد منبع وجود ندارد"
+            elif normalize_evidence_text(quote) not in normalize_evidence_text(ep.get(field, "")):
+                reason = "نقل‌قول در همان فیلد قسمت پیدا نشد"
+        else:
+            reason = "دامنه منبع نامعتبر است"
+        if not reason and kind in {"guest", "person", "book", "work", "place"}:
+            if normalize_evidence_text(value) not in normalize_evidence_text(quote):
+                reason = "نام شخص/اثر/مکان در نقل‌قول وجود ندارد"
+        key = (kind, normalize_evidence_text(value), episode_id, field)
+        if not reason and key in seen:
+            reason = "Fact تکراری است"
+        if not reason and normalize_evidence_text(value) in existing_norm:
+            raw = dict(raw)
+            raw["status"] = "already_present"
+            raw["validation_note"] = "این اطلاعات از قبل در صفحه وجود دارد"
+            accepted.append(raw)
+            seen.add(key)
+            continue
+        if reason:
+            rejected.append({"fact": raw, "reason": reason})
+        else:
+            clean = dict(raw)
+            clean["status"] = "accepted"
+            clean["source"] = {"scope": scope, "episode_id": episode_id, "field": field}
+            accepted.append(clean)
+            seen.add(key)
+    return accepted, rejected
+
+
 def gemini(meta, body, sources, episodes):
     key = os.getenv("GEMINI_API_KEY", "")
     if not key:
