@@ -3,6 +3,8 @@
 import argparse
 import datetime as dt
 import html
+import hashlib
+import statistics
 import json
 import os
 import re
@@ -228,8 +230,8 @@ def rss_channel_metadata(channel):
     return result
 
 
-def rss_episode_metadata(channel, limit=12):
-    """Extract show-relevant metadata from recent RSS items; never read enclosure/audio URLs."""
+def rss_episode_metadata(channel, limit=None):
+    """Build a complete local RSS snapshot. Audio/enclosure URLs are never read."""
     items = [node for node in list(channel) if local_tag(node) == "item"]
 
     def published_timestamp(item):
@@ -243,13 +245,13 @@ def rss_episode_metadata(channel, limit=12):
 
     indexed = list(enumerate(items))
     indexed.sort(key=lambda pair: (published_timestamp(pair[1]), -pair[0]), reverse=True)
-    items = [item for _, item in indexed]
     output = []
-    for item in items[:limit]:
+    seen = set()
+    for ordinal, item in indexed:
         row = {}
         mapping = [
-            ("title", ("title",), 300),
-            ("description", ("description", "summary", "encoded", "subtitle"), 1200),
+            ("title", ("title",), 500),
+            ("description", ("description", "summary", "encoded", "subtitle"), 4000),
             ("published_at", ("pubdate", "date", "published"), 100),
             ("episode_number", ("episode",), 40),
             ("season_number", ("season",), 40),
@@ -261,10 +263,17 @@ def rss_episode_metadata(channel, limit=12):
             value = rss_child_text(item, names, max_len)
             if value:
                 row[key] = value
+        guid = rss_child_text(item, ("guid",), 500)
+        stable = guid or "|".join((row.get("published_at", ""), row.get("title", ""), str(ordinal)))
+        digest = hashlib.sha256(stable.encode("utf-8")).hexdigest()[:12]
+        row["id"] = "E" + digest.upper()
+        if row["id"] in seen:
+            row["id"] = "E" + hashlib.sha256((stable + str(ordinal)).encode("utf-8")).hexdigest()[:12].upper()
+        seen.add(row["id"])
         for child in list(item):
             tag = local_tag(child)
             if tag == "transcript":
-                value = clean_rss_value(child.attrib.get("url"), 500)
+                value = clean_rss_value(child.attrib.get("url"), 1000)
                 if value:
                     row.setdefault("transcripts", []).append({
                         "url": value,
@@ -272,7 +281,7 @@ def rss_episode_metadata(channel, limit=12):
                         "language": clean_rss_value(child.attrib.get("language"), 40),
                     })
             elif tag == "chapters":
-                value = clean_rss_value(child.attrib.get("url"), 500)
+                value = clean_rss_value(child.attrib.get("url"), 1000)
                 if value:
                     row["chapters_url"] = value
             elif tag == "person":
@@ -286,8 +295,7 @@ def rss_episode_metadata(channel, limit=12):
                     row["location"] = value
         if row.get("title") or row.get("description"):
             output.append(row)
-    return output
-
+    return output[:limit] if isinstance(limit, int) and limit > 0 else output
 
 def parse_rss_metadata(xml_data):
     """Parse channel and episode metadata directly from the podcast's own RSS XML."""
@@ -298,9 +306,15 @@ def parse_rss_metadata(xml_data):
     channel = next((node for node in root.iter() if local_tag(node) == "channel"), None)
     if channel is None:
         raise ValueError("در RSS بخش channel پیدا نشد")
+    channel_fields = rss_channel_metadata(channel)
+    episodes = rss_episode_metadata(channel)
+    snapshot = {"channel": channel_fields, "episodes": episodes}
+    canonical = json.dumps(snapshot, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return {
-        "channel": rss_channel_metadata(channel),
-        "episodes": rss_episode_metadata(channel),
+        "channel": channel_fields,
+        "episodes": episodes,
+        "snapshot_hash": hashlib.sha256(canonical.encode("utf-8")).hexdigest(),
+        "snapshot_at": stamp(),
     }
 
 
@@ -324,6 +338,8 @@ def get_sources(meta):
                 "source_type": "podcast_rss",
                 "channel_metadata": data["channel"],
                 "episodes": data["episodes"],
+                "snapshot_hash": data["snapshot_hash"],
+                "snapshot_at": data["snapshot_at"],
             }
             return [source], []
         except Exception as exc:
