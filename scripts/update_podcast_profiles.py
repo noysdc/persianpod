@@ -26,13 +26,6 @@ URL = re.compile(r"""https?://[^\s)>\"']+""", re.I)
 MANAGED_HEADING = "## اطلاعات تکمیلی"
 PROTECTED = {"noys"}
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
-MAX_SOURCE_COUNT = 5
-PLATFORM_DOMAINS = {
-    "apple.com", "spotify.com", "castbox.fm", "redcircle.com", "podbean.com",
-    "transistor.fm", "anchor.fm", "youtube.com", "youtu.be", "soundcloud.com",
-    "buzzsprout.com", "simplecast.com", "captivate.fm", "acast.com", "rss.com",
-    "spreaker.com", "libsyn.com", "overcast.fm",
-}
 RETRYABLE_HTTP = {500, 502, 503, 504}
 RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
 SOURCE_FETCH_ATTEMPTS = 3
@@ -138,7 +131,6 @@ def rss_channel_metadata(channel):
         ("نرم‌افزار سازنده فید", ("generator",), 200),
         ("زیرعنوان", ("subtitle",), 500),
         ("خلاصه تکمیلی", ("summary",), 2500),
-        ("نام سازنده", ("author",), 300),
         ("نوع برنامه", ("type",), 100),
         ("محتوای صریح", ("explicit",), 80),
     ]
@@ -146,6 +138,23 @@ def rss_channel_metadata(channel):
         value = rss_child_text(channel, names, limit)
         if value:
             fields.append({"label": label, "value": value})
+
+    # Prefer the iTunes author name; plain RSS <author> is often an email address.
+    itunes_author = next((
+        node for node in list(channel)
+        if local_tag(node) == "author" and "itunes" in node.tag.lower()
+    ), None)
+    if itunes_author is not None:
+        author_name = clean_rss_value(" ".join(itunes_author.itertext()), 200)
+        if author_name and "@" not in author_name:
+            fields.append({"label": "نام سازنده", "value": author_name})
+
+    # Keep the full channel description when provided in content:encoded.
+    encoded = next((node for node in list(channel) if local_tag(node) == "encoded"), None)
+    if encoded is not None:
+        full_description = clean_rss_value(" ".join(encoded.itertext()), 3500)
+        if full_description:
+            fields.append({"label": "توضیحات کامل فید", "value": full_description})
 
     owner = next((node for node in list(channel) if local_tag(node) == "owner"), None)
     if owner is not None:
@@ -156,9 +165,12 @@ def rss_channel_metadata(channel):
     for child in list(channel):
         tag = local_tag(child)
         if tag == "category":
-            value = clean_rss_value(child.attrib.get("text") or " ".join(child.itertext()), 200)
-            if value:
-                fields.append({"label": "دسته‌بندی RSS", "value": value})
+            for category in child.iter():
+                if local_tag(category) != "category":
+                    continue
+                value = clean_rss_value(category.attrib.get("text") or " ".join(category.itertext()), 200)
+                if value:
+                    fields.append({"label": "دسته‌بندی RSS", "value": value})
         elif tag == "image":
             image_url = ""
             for sub in list(child):
