@@ -6,10 +6,10 @@ description: "پادکست کُرُن پادکستی درباره موسیقی �
 category: "موسیقی"
 subcategories: ["موسیقی ایرانی"]
 tags: ["موسیقی","موسیقی ایرانی"]
-status: "متوقف شده"
+status: "فعال"
 language: "فارسی"
 creator: "Bardia Doosti"
-episode_count: 23
+episode_count: 28
 logo: "/assets/img/podcasts/krn.webp"
 rss: "https://anchor.fm/s/575e6094/podcast/rss"
 apple_podcasts: "https://podcasts.apple.com/podcast/id1352819961"
@@ -19,6 +19,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1404/09/29"
 ---
 
 # کُرُن
@@ -32,6 +33,11 @@ published: true
 - [Episode 20 - Kabouki](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-20---Kabouki-ev43me){:target="_blank" rel="noopener"}
 
 ---
+
+## اطلاعات تکمیلی
+
+این پادکست در فصل جدید خود به بررسی «صد سال آواز زنان ایران» می‌پردازد [منبع](https://anchor.fm/s/575e6094/podcast/rss).
+طراحی کاورهای این مجموعه بر عهده میترا دوستی بوده است [منبع](https://anchor.fm/s/575e6094/podcast/rss).
 
 ## لینک‌های مرتبط و ارتباطات
 
