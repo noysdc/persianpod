@@ -1007,7 +1007,8 @@ def validate_fact_records(facts, source, existing_body=""):
 
 def reduce_profile_facts(facts, source=None):
     """Reduce episode-level facts without promoting one-off topics or formats to show-level claims."""
-    usable = [fact for fact in facts if fact.get("status") == "accepted"]
+    # Existing facts remain valid evidence for richer prose; only new list rows must be newly accepted.
+    usable = [fact for fact in facts if fact.get("status") in ("accepted", "already_present")]
     episode_map = {ep.get("id"): ep for ep in (source or {}).get("episodes", [])}
     grouped = {"topic": [], "format": [], "audience": []}
     retained = []
@@ -1172,7 +1173,8 @@ VERIFY_SCHEMA = {
 
 
 def verified_intro_and_format(facts, source=None):
-    usable = [f for f in facts if f.get("status") == "accepted"]
+    # "already_present" means do not duplicate the fact in a list, not "do not use it as context".
+    usable = [f for f in facts if f.get("status") in ("accepted", "already_present")]
     if not usable:
         return "", []
     episode_dates = {}
