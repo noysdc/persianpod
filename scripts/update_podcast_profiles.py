@@ -879,6 +879,8 @@ def validate_fact_records(facts, source, existing_body=""):
                 reason = "فیلد منبع قسمت نامعتبر است"
         else:
             reason = "دامنه منبع نامعتبر است"
+        if not reason and kind not in {"guest", "person", "book", "work"} and len(normalize_evidence_text(quote)) < 12:
+            reason = "نقل‌قول برای این نوع Fact باید حداقل ۱۲ کاراکتر داشته باشد"
         if not reason and kind in {"guest", "person", "book", "work", "place"}:
             if normalize_evidence_text(value) not in normalize_evidence_text(quote):
                 reason = "نام شخص/اثر/مکان در نقل‌قول وجود ندارد"
