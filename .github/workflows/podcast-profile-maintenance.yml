@@ -54,7 +54,7 @@ jobs:
       - name: Install dependency
         run: pip install pyyaml
       - name: Test profile maintenance helpers
-        run: python -m unittest discover -s scripts -p "test_update_podcast_profiles.py" -v
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
       - name: Run safe profile review
         run: python scripts/update_podcast_profiles.py
       - name: Upload review report
