@@ -2,6 +2,7 @@ name: 20 Podcast profile maintenance
 
 on:
   push:
+    branches: [master]
     paths:
       - scripts/update_podcast_profiles.py
       - scripts/test_update_podcast_profiles.py
@@ -9,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Preview only, or prepare a review pull request"
+        description: "V2 is review-only until the owner approves the sample report"
         type: choice
-        options: [preview, apply]
+        options: [preview]
         default: preview
         required: true
       limit:
@@ -26,8 +27,7 @@ on:
         required: true
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: podcast-profile-maintenance
@@ -53,6 +53,13 @@ jobs:
           python-version: "3.12"
       - name: Install dependency
         run: pip install pyyaml
+      - name: Enforce preview-only execution
+        shell: bash
+        run: |
+          if [[ "$PROFILE_MODE" != "preview" || "$PROFILE_TEST" != "true" ]]; then
+            echo "This v2 workflow is locked to preview + test_mode=true pending owner approval."
+            exit 1
+          fi
       - name: Test profile maintenance helpers
         run: python -m unittest discover -s scripts -p "test_update_podcast_profiles.py" -v
       - name: Run safe profile review
@@ -65,22 +72,6 @@ jobs:
           path: |
             profile-maintenance-report.md
             profile-maintenance-proposals.json
+            _data/profile_evidence/*.json
           if-no-files-found: warn
           retention-days: 30
-      - name: Create review pull request for proposed page changes
-        if: success() && env.PROFILE_MODE == 'apply' && env.PROFILE_TEST != 'true'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: bot/podcast-profile-maintenance
-          base: master
-          delete-branch: true
-          commit-message: "content: improve podcast profile pages"
-          title: "Review: podcast profile updates"
-          body: |
-            این PR فقط بخش «اطلاعات تکمیلی» و فیلدهای آماری مجاز را تغییر می‌دهد.
-            متن دستی، فهرست اپیزودها و لینک‌های فعلی حفظ می‌شوند.
-            لطفاً متن‌ها و ارجاع منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
-          add-paths: |
-            _podcasts/*.md
-            _data/profile_maintenance_state.json
