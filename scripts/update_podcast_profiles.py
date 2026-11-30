@@ -489,16 +489,24 @@ def managed_section(body):
 
 
 def insert_managed_section(body, markdown):
-    """Only this AI-owned section may be replaced; all hand-written content stays byte-for-byte."""
-    section = MANAGED_HEADING + "\n\n" + markdown.strip() + "\n\n"
-    existing = managed_section(body)
-    if existing:
-        start, end = existing
-        return body[:start] + section + body[end:].lstrip("\n"), body[start:end] != section
-    links = re.search(r"(?m)^##\s+لینک‌های مرتبط", body)
+    """Replace only the v2 managed block; preserve all legacy/manual text verbatim."""
+    start_marker = "<!-- pp-profile:start v2 -->"
+    end_marker = "<!-- pp-profile:end -->"
+    block = start_marker + "\\n\\n" + markdown.strip() + "\\n\\n" + end_marker
+    start = body.find(start_marker)
+    if start >= 0:
+        end = body.find(end_marker, start + len(start_marker))
+        if end < 0:
+            raise ValueError("نشانگر پایان بلوک مدیریت‌شده پیدا نشد")
+        end += len(end_marker)
+        updated = body[:start] + block + body[end:]
+        return updated, updated != body
+    links = re.search(r"(?m)^##\\s+لینک‌های مرتبط", body)
     if links:
-        return body[:links.start()].rstrip() + "\n\n" + section + body[links.start():], True
-    return body.rstrip() + "\n\n" + section, True
+        updated = body[:links.start()].rstrip() + "\\n\\n" + block + "\\n\\n" + body[links.start():]
+    else:
+        updated = body.rstrip() + "\\n\\n" + block + "\\n"
+    return updated, updated != body
 
 
 def normalize_evidence_text(value):
@@ -1193,11 +1201,14 @@ def main():
                 error += "؛ " + " | ".join(source_errors[:3])
         else:
             try:
-                proposal, error = gemini(meta, body, sources, episodes)
+                proposal = run_v2_pipeline(meta, body, sources[0], slug)
+                error = None
             except RuntimeError as exc:
                 error = str(exc)
                 if error.startswith("QUOTA_429"):
                     quota_stop = True
+            except Exception as exc:
+                error = f"خطای pipeline نسخه ۲: {type(exc).__name__}: {exc}"
             time.sleep(1)
 
         decision = "skipped"
