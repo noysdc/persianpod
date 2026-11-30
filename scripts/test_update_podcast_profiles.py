@@ -1,7 +1,9 @@
+import datetime as dt
 import unittest
 from unittest.mock import patch
 
 from update_podcast_profiles import (
+    apply_cooldown_active,
     get_sources,
     has_redundant_sentence,
     parse_rss_metadata,
@@ -91,6 +93,25 @@ class RSSMetadataTests(unittest.TestCase):
     def test_rejects_invalid_xml(self):
         with self.assertRaises(ValueError):
             parse_rss_metadata(b"<rss><channel><title>broken")
+
+
+class ApplyQueueSafetyTests(unittest.TestCase):
+    def test_preview_history_does_not_block_apply(self):
+        now = dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)
+        preview_history = {
+            "last_attempt_at": "2026-11-30T06:00:00Z",
+            "last_reviewed_at": "2026-11-30T06:00:00Z",
+        }
+        self.assertFalse(apply_cooldown_active(preview_history, now))
+
+    def test_recent_apply_review_uses_cooldown(self):
+        now = dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)
+        applied = {
+            "last_mode": "apply",
+            "last_attempt_at": "2026-11-30T06:00:00Z",
+            "last_reviewed_at": "2026-11-30T06:00:00Z",
+        }
+        self.assertTrue(apply_cooldown_active(applied, now))
 
 
 class ExistingProfileSafetyTests(unittest.TestCase):
