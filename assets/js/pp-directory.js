@@ -71,7 +71,7 @@
   /* ---------- داده ---------- */
   var data = [], cat = "", sub = "", catRank = {}, geo = null, noIntent = false, lastQ = "";
   var els = {
-    q: $("#q"), status: $("#f-status"), city: $("#f-city"), lang: $("#f-lang"),
+    q: $("#q"), category: $("#f-category"), status: $("#f-status"), city: $("#f-city"), lang: $("#f-lang"),
     country: $("#f-country"), yf: $("#f-yf"), yt: $("#f-yt"), emin: $("#f-emin"), emax: $("#f-emax"),
     lmin: $("#f-lmin"), lmax: $("#f-lmax"), creator: $("#f-creator"), tag: $("#f-tag"),
     sort: $("#f-sort"), group: $("#f-group"), recent: $("#f-recent"), saved: $("#f-saved")
@@ -455,6 +455,7 @@
   }
 
   function render(keepInitial) {
+    if (els.category && els.category.value !== cat) els.category.value = cat;
     var f = read();
     var list = (f.group && !f.cat && !f.sub && !f.S)
       ? data.filter(function (p) { return match(p, f); })
@@ -603,6 +604,7 @@
       var want = norm(p.get("category"));
       var hit = data.filter(function (x) { return norm(x._cat) === want; })[0];
       cat = hit ? hit._cat : p.get("category");
+      setSelect(els.category, cat);
     }
     if (p.get("sub")) {
       var ws = norm(p.get("sub")), sh = "";
@@ -621,12 +623,13 @@
   function resetAll() {
     $("#pd-filters").reset();
     cat = ""; sub = ""; geo = null;
+    if (els.category) els.category.value = "";
     if (els.q) els.q.value = "";
     render();
   }
   function clearChip(k) {
     if (k === "q" && els.q) els.q.value = "";
-    else if (k === "cat") { cat = ""; sub = ""; }
+    else if (k === "cat") { cat = ""; sub = ""; if (els.category) els.category.value = ""; }
     else if (k === "sub") sub = "";
     else if (k === "geo") geo = null;
     else if (k === "saved") { if (els.saved) els.saved.checked = false; }
@@ -639,6 +642,7 @@
 
   function init() {
     fill(els.lang, unique("language"));
+    if (els.category) fill(els.category, unique("_cat"));
     if (els.country) fill(els.country, unique("country"));
     fillCities();
     var years = []; for (var y = jy; y >= FIRST_YEAR; y--) years.push(y);
@@ -652,7 +656,11 @@
 
     var form = $("#pd-filters");
     form.addEventListener("input", schedule);
-    form.addEventListener("change", function (e) { if (e.target === els.country) fillCities(); render(); });
+    form.addEventListener("change", function (e) {
+      if (e.target === els.country) fillCities();
+      if (e.target === els.category) { cat = els.category.value; sub = ""; }
+      render();
+    });
     form.addEventListener("click", function (e) {            // دکمه‌های آماده‌ی تعداد و طول اپیزود
       var b = e.target.closest && e.target.closest(".pd-presets button"); if (!b) return;
       var g = b.closest(".pd-fs").getAttribute("data-grp"), lo = els[g === "ep" ? "emin" : "lmin"], hi = els[g === "ep" ? "emax" : "lmax"];
@@ -673,6 +681,7 @@
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
         cat = a.getAttribute("data-cat") || ""; sub = a.getAttribute("data-sub") || "";
+        if (els.category) els.category.value = cat;
         render();
         if (window.innerWidth < 800) { var h = $(".pd-head"); if (h) h.scrollIntoView({ behavior: "smooth", block: "start" }); }
       });
@@ -682,6 +691,7 @@
       if (!t || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
       cat = t.getAttribute("data-cat") || ""; sub = t.getAttribute("data-sub") || "";
+      if (els.category) els.category.value = cat;
       render();
       var h = $(".pd-head"); if (h) h.scrollIntoView({ behavior: "smooth", block: "start" });
     }
