@@ -72,7 +72,12 @@ jobs:
           git add _data/profile_maintenance_state.json
           git diff --cached --quiet && exit 0
           git commit -m "chore: advance podcast profile review queue"
-          git push origin master
+          for i in 1 2 3 4; do
+            git pull --rebase origin master && git push origin HEAD:master && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          exit 1
       - name: Create review pull request for proposed page changes
         if: success() && env.PROFILE_MODE == 'apply'
         uses: peter-evans/create-pull-request@v7
