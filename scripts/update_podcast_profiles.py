@@ -318,6 +318,66 @@ def parse_rss_metadata(xml_data):
     }
 
 
+
+def analyse_rss_snapshot(episodes, now=None):
+    """Deterministic RSS-only statistics; no model inference is used here."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    dated, durations, seasons, years, types = [], [], {}, {}, {}
+    for ep in episodes:
+        parsed = rss_collector.parse_date(ep.get("published_at", ""))
+        if parsed:
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=dt.timezone.utc)
+            parsed = parsed.astimezone(dt.timezone.utc)
+            dated.append(parsed)
+            years[str(parsed.year)] = years.get(str(parsed.year), 0) + 1
+        season = str(ep.get("season_number") or "").strip()
+        if season:
+            seasons[season] = seasons.get(season, 0) + 1
+        kind = str(ep.get("episode_type") or "full").strip().lower()
+        types[kind] = types.get(kind, 0) + 1
+        duration = str(ep.get("duration") or "").strip()
+        if duration:
+            try:
+                seconds = rss_collector.parse_duration(duration)
+                if seconds and seconds > 0:
+                    durations.append(int(seconds))
+            except Exception:
+                pass
+    dated.sort()
+    gaps = [(dated[i] - dated[i-1]).total_seconds() / 86400 for i in range(1, len(dated))]
+    median_gap = statistics.median(gaps) if gaps else None
+    if median_gap is None:
+        rhythm = "نامشخص"
+    elif median_gap <= 8:
+        rhythm = "تقریباً هفتگی"
+    elif median_gap <= 16:
+        rhythm = "هر دو هفته"
+    elif median_gap <= 38:
+        rhythm = "تقریباً ماهانه"
+    else:
+        rhythm = "نامنظم یا با فاصله زیاد"
+    latest = dated[-1] if dated else None
+    first = dated[0] if dated else None
+    last_jalali = ""
+    if latest:
+        jy, jm, jd = rss_collector.g2j(latest.year, latest.month, latest.day)
+        last_jalali = f"{jy:04d}/{jm:02d}/{jd:02d}"
+    return {
+        "episode_count": len(episodes),
+        "first_published_at": first.isoformat() if first else None,
+        "last_published_at": latest.isoformat() if latest else None,
+        "last_jalali": last_jalali,
+        "median_gap_days": round(median_gap, 1) if median_gap is not None else None,
+        "release_rhythm": rhythm,
+        "duration_mean_seconds": round(statistics.mean(durations)) if durations else None,
+        "duration_median_seconds": round(statistics.median(durations)) if durations else None,
+        "season_counts": seasons,
+        "year_counts": years,
+        "episode_type_counts": types,
+    }
+
+
 def get_sources(meta):
     """The podcast RSS feed is the sole evidence source; no web/platform discovery."""
     feed_url = meta.get("rss")
@@ -340,6 +400,7 @@ def get_sources(meta):
                 "episodes": data["episodes"],
                 "snapshot_hash": data["snapshot_hash"],
                 "snapshot_at": data["snapshot_at"],
+                "deterministic_stats": analyse_rss_snapshot(data["episodes"]),
             }
             return [source], []
         except Exception as exc:
