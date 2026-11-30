@@ -159,7 +159,7 @@ def rss_channel_metadata(channel):
     owner = next((node for node in list(channel) if local_tag(node) == "owner"), None)
     if owner is not None:
         owner_name = rss_child_text(owner, ("name",), 200)
-        if owner_name:
+        if owner_name and "@" not in owner_name:
             fields.append({"label": "نام مالک ثبت‌شده در فید", "value": owner_name})
 
     for child in list(channel):
@@ -351,6 +351,11 @@ def get_episodes(slug):
         if title or description:
             result.append({"title": title, "description": description})
     return result
+
+def has_retryable_source_failure(source_errors):
+    """Temporary RSS fetch failures must remain eligible for an immediate retry."""
+    return any("TEMPORARY:" in str(error) for error in source_errors)
+
 
 def has_redundant_sentence(body, addition):
     """Reject additions that merely restate existing intro/episode information."""
