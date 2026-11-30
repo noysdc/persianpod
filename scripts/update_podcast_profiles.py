@@ -181,10 +181,15 @@ def public_source(url):
     except Exception:
         return None, "PERMANENT: خواندن ساختار صفحه ناموفق بود"
     text = html.unescape(" ".join(parser.meta + parser.parts))
-    text = re.sub(r"\\s+", " ", text).strip()
+    text = re.sub(r"\s+", " ", text).strip()
     if len(text) < 120:
         return None, "PERMANENT: متن قابل اتکای کافی از صفحه استخراج نشد"
     return {"url": final_url, "excerpt": text[:5000]}, None
+
+
+def has_retryable_source_failure(source_errors):
+    """Temporary network/rate-limit failures should not be hidden by the 7-day cooldown."""
+    return any("TEMPORARY:" in str(error) for error in source_errors)
 
 
 def get_sources(meta):
@@ -537,7 +542,7 @@ def main():
         if proposal is not None:
             entry["last_reviewed_at"] = stamp()
         retryable_failure = proposal is None and (
-            any("TEMPORARY:" in item for item in source_errors)
+            has_retryable_source_failure(source_errors)
             or bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
         )
         entry["retryable_failure"] = retryable_failure
