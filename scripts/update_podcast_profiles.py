@@ -647,8 +647,8 @@ FACT_KINDS = {"topic", "guest", "person", "book", "work", "place", "format", "cr
 def strip_sensitive_rss_text(value):
     """Remove URLs and email addresses before any RSS text reaches Gemini."""
     value = str(value or "")
-    value = URL.sub("[نشانی حذف شد]", value)
     value = re.sub(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", "[ایمیل حذف شد]", value)
+    value = URL.sub("[نشانی حذف شد]", value)
     return value[:4000]
 
 
