@@ -28,7 +28,7 @@ PROTECTED = {"noys"}
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 RETRYABLE_HTTP = {500, 502, 503, 504}
 RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
-SOURCE_FETCH_ATTEMPTS = 3
+SOURCE_FETCH_ATTEMPTS = 2
 
 
 def load(path, default):
@@ -315,7 +315,7 @@ def get_sources(meta):
     for attempt in range(SOURCE_FETCH_ATTEMPTS):
         try:
             # Reuse the established RSS collector for User-Agent rotation, gzip and XML recovery.
-            xml_data = rss_collector.fetch(feed_url)
+            xml_data = rss_collector.fetch(feed_url, timeout=12)
             data = parse_rss_metadata(xml_data)
             source = {
                 "id": "S01",
