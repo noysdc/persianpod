@@ -31178,21 +31178,27 @@
     "status": "stopped"
   },
   "hmsfr": {
-    "avg_gap_days": 40.6,
+    "avg_gap_days": 39.2,
     "avg_length": 64,
-    "episodes": 65,
-    "eps_365": 9,
-    "eps_90": 4,
+    "episodes": 66,
+    "eps_365": 10,
+    "eps_90": 5,
     "first_at": "2023-06-27",
     "first_year": 1402,
-    "last": "1405/08/11",
-    "last_at": "2026-11-02T15:49:00Z",
-    "last_link": "https://shows.acast.com/hamsafar/episodes/6ae87323d64a96f0f34bfec7",
-    "last_title": "داستان پسری که در ۲۰ سالگی توانایی راه‌ رفتن رو از دست داد ولی …",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T15:49:00Z",
+    "last_link": "https://shows.acast.com/hamsafar/episodes/6b0d8ccbad7c08b037c34084",
+    "last_title": "آناتومی یک دگرگونی بزرگ از تاریک‌ترین روزها تا دوران رویایی",
     "max_length": 104,
     "median_length": 57,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67371180ba4404855a74dd08/e/6b0d8ccbad7c08b037c34084/media.mp3",
+        "at": "2026-11-30T15:49:00Z",
+        "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1796048883324-5dadcc49-97b8-4b55-bc5c-e79d6086bbd2.jpeg",
+        "t": "آناتومی یک دگرگونی بزرگ از تاریک‌ترین روزها تا دوران رویایی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67371180ba4404855a74dd08/e/6ae87323d64a96f0f34bfec7/media.mp3",
         "at": "2026-11-02T15:49:00Z",
@@ -31234,15 +31240,15 @@
         "at": "2026-07-20T15:35:40Z",
         "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1788199392881-b8b34886-dc75-4d5e-a55d-4499f4c573c8.jpeg",
         "t": "آن‌سوی سوگ | گفتگویی در مورد زندگی پس از جنگ با هوری رحیمی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67371180ba4404855a74dd08/e/6a379a4de88c52614e98691f/media.mp3",
-        "at": "2026-06-22T16:11:40Z",
-        "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1788199561451-67c6babe-d751-4688-87fe-d3c4a328a5e5.jpeg",
-        "t": "اپیزود ۷۷ | داستان زندگی دختری که بعد از هر شکست قوی‌تر بلند شد و ادامه داد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T15:49:00Z",
+        "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1796048883324-5dadcc49-97b8-4b55-bc5c-e79d6086bbd2.jpeg",
+        "link": "https://shows.acast.com/hamsafar/episodes/6b0d8ccbad7c08b037c34084",
+        "title": "آناتومی یک دگرگونی بزرگ از تاریک‌ترین روزها تا دوران رویایی"
+      },
       {
         "at": "2026-11-02T15:49:00Z",
         "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1793618297447-58e90fba-caf1-43a0-9281-9af40812bc33.jpeg",
@@ -31254,12 +31260,6 @@
         "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1792426764861-f400d3e5-4691-48d1-8692-7ce3de767d03.jpeg",
         "link": "https://shows.acast.com/hamsafar/episodes/6ad6214e1df7d2f5683dfcc3",
         "title": "داستان زندگی دختری که یک مکالمه زندگیش رو دگرگون کرده"
-      },
-      {
-        "at": "2026-09-28T11:46:12Z",
-        "i": "https://assets.pippa.io/shows/67371180ba4404855a74dd08/1790594735754-f0c99b8f-da9b-4bdc-871f-1796eb2d2fe5.jpeg",
-        "link": "https://shows.acast.com/hamsafar/episodes/6aba538558bacc11cbb671e8",
-        "title": "داستان زندگی دختری که سفر و نجوم رو هنرمندانه با هم ترکیب کرده"
       }
     ],
     "recent_30d": [
@@ -31274,7 +31274,7 @@
       2,
       2,
       1,
-      1
+      2
     ],
     "status": "active"
   },
@@ -54031,8 +54031,8 @@
       0,
       3,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -80740,8 +80740,8 @@
       0,
       0,
       0,
-      20,
-      28
+      21,
+      27
     ],
     "status": "active"
   },
