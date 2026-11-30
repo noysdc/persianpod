@@ -5,7 +5,6 @@ from unittest.mock import patch
 from update_podcast_profiles import (
     apply_cooldown_active,
     get_sources,
-    has_redundant_sentence,
     parse_rss_metadata,
     patch_stats,
     remove_redundant_sentences,
@@ -145,10 +144,12 @@ class ExistingProfileSafetyTests(unittest.TestCase):
         self.assertIn("مجوز سید علی رضیانی", filtered)
         self.assertNotIn("هنر شفاف اندیشیدن", filtered)
 
-    def test_rejects_a_sentence_that_repeats_existing_intro(self):
-        body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
-        addition = "این پادکست به بررسی موسیقی ایران می‌پردازد."
-        self.assertTrue(has_redundant_sentence(body, addition))
+    def test_removes_a_paraphrase_of_the_existing_intro(self):
+        body = "پادکست کُرُن پادکستی درباره موسیقی ایرانی و تاریخ آواز زنان است."
+        addition = "این برنامه درباره موسیقی ایرانی و تاریخ آواز زنان ایران صحبت می‌کند [S01]."
+        filtered, removed = remove_redundant_sentences(body, addition)
+        self.assertEqual(removed, 1)
+        self.assertEqual(filtered, "")
 
     def test_allows_a_genuinely_new_specific_fact(self):
         body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
