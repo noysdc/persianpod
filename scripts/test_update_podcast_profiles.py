@@ -119,6 +119,7 @@ class ExistingProfileSafetyTests(unittest.TestCase):
         self.assertIn('title: "My podcast"', updated)
         self.assertIn("episode_count: 3", updated)
         self.assertIn("Handwritten text.", updated)
+        self.assertTrue(updated.endswith("\n\nHandwritten text.\n"))
         self.assertEqual(changes, ["episode_count", "status", "last_episode_date"])
 
     def test_rejects_a_sentence_that_repeats_existing_intro(self):
