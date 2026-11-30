@@ -230,9 +230,9 @@ def rss_channel_metadata(channel):
     return result
 
 
-def rss_episode_metadata(channel, limit=None):
+def rss_episode_metadata(channel, limit=None, items_override=None):
     """Build a complete local RSS snapshot. Audio/enclosure URLs are never read."""
-    items = [node for node in list(channel) if local_tag(node) == "item"]
+    items = items_override if items_override is not None else [node for node in list(channel) if local_tag(node) == "item"]
 
     def published_timestamp(item):
         published = rss_child_text(item, ("pubdate", "date", "published"), 100)
@@ -297,7 +297,46 @@ def rss_episode_metadata(channel, limit=None):
             output.append(row)
     return output[:limit] if isinstance(limit, int) and limit > 0 else output
 
-def parse_rss_metadata(xml_data):
+
+def collect_rss_items_without_audio_keys(channel, feed_url, paged=None):
+    """Optional RSS pagination that deduplicates by GUID/title/date and never reads enclosure."""
+    items = [node for node in list(channel) if local_tag(node) == "item"]
+    seen = set()
+    def key(item):
+        guid = rss_child_text(item, ("guid",), 500)
+        title = rss_child_text(item, ("title",), 500)
+        published = rss_child_text(item, ("pubdate", "date", "published"), 100)
+        return guid or (title + "|" + published)
+    for item in items:
+        seen.add(key(item))
+    if isinstance(paged, str) and "{n}" in paged:
+        template, page_number = paged, 1
+    elif paged:
+        sep = "&" if "?" in feed_url else "?"
+        template, page_number = feed_url + sep + "paged={n}", 2
+    else:
+        return items
+    for _ in range(60):
+        page_url = template.replace("{n}", str(page_number))
+        try:
+            root = rss_collector.parse_xml(rss_collector.fetch(page_url))
+            page_channel = next((node for node in root.iter() if local_tag(node) == "channel"), None)
+            page_items = [node for node in list(page_channel or []) if local_tag(node) == "item"]
+        except Exception:
+            break
+        if not page_items:
+            break
+        fresh = [item for item in page_items if key(item) not in seen]
+        if not fresh:
+            break
+        for item in fresh:
+            seen.add(key(item))
+        items.extend(fresh)
+        page_number += 1
+    return items
+
+
+def parse_rss_metadata(xml_data, feed_url=None, paged=None):
     """Parse channel and episode metadata directly from the podcast's own RSS XML."""
     try:
         root = rss_collector.parse_xml(xml_data)
@@ -307,7 +346,8 @@ def parse_rss_metadata(xml_data):
     if channel is None:
         raise ValueError("در RSS بخش channel پیدا نشد")
     channel_fields = rss_channel_metadata(channel)
-    episodes = rss_episode_metadata(channel)
+    all_items = collect_rss_items_without_audio_keys(channel, feed_url, paged) if feed_url else None
+    episodes = rss_episode_metadata(channel, items_override=all_items)
     snapshot = {"channel": channel_fields, "episodes": episodes}
     canonical = json.dumps(snapshot, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return {
@@ -414,7 +454,7 @@ def get_sources(meta):
         try:
             # Reuse the established RSS collector for User-Agent rotation, gzip and XML recovery.
             xml_data = rss_collector.fetch(feed_url)
-            data = parse_rss_metadata(xml_data)
+            data = parse_rss_metadata(xml_data, feed_url, meta.get('rss_paged'))
             source = {
                 "id": "S01",
                 "url": feed_url,
