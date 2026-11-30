@@ -84660,21 +84660,27 @@
     "status": "stopped"
   },
   "radiocrime-padkst-jnaii-radio-kraim": {
-    "avg_gap_days": 12.1,
-    "avg_length": 41,
-    "episodes": 90,
-    "eps_365": 29,
-    "eps_90": 20,
+    "avg_gap_days": 11.9,
+    "avg_length": 43,
+    "episodes": 91,
+    "eps_365": 30,
+    "eps_90": 21,
     "first_at": "2024-07-04",
     "first_year": 1403,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T17:21:01Z",
-    "last_link": "https://shows.acast.com/radiocrime-podcast/episodes/6b086a7cf37086a127117295",
-    "last_title": "پرونده قتل آنی لی | دانشجوی گمشده دانشگاه ییل و راز قاتل",
-    "max_length": 78,
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T15:43:43Z",
+    "last_link": "https://linktr.ee/RadioCrimepodcast",
+    "last_title": "قتل، DNA و اعترافات مشکوک؛ آیا پلیس قاتل واقعی رو پیدا کرده بود؟",
+    "max_length": 82,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b0d99aeac85fa8cb3be2d70/media.mp3",
+        "at": "2026-11-30T15:43:43Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796053058807-6201b1f2-31cb-4305-8b79-da0b5617c516.jpeg",
+        "t": "قتل، DNA و اعترافات مشکوک؛ آیا پلیس قاتل واقعی رو پیدا کرده بود؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b086a7cf37086a127117295/media.mp3",
         "at": "2026-11-26T17:21:01Z",
@@ -84716,15 +84722,15 @@
         "at": "2026-11-05T15:20:21Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1793891711122-7af11282-3cc5-48bb-bf1d-a2e4940c9dcf.jpeg",
         "t": "پرونده حل‌نشده گرگوری کیث؛ مردی که بدون هیچ ردی ناپدید شد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6aec9b5574a96cc5a4a9e587/media.mp3",
-        "at": "2026-11-05T15:05:55Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1793890480006-6d10ab39-804a-4eb0-aec4-5303ace88c61.jpeg",
-        "t": "۷ دانشجو، یک پرونده جنجالی؛ رسوایی جنسی دانشگاه کرنل"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T15:43:43Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796053058807-6201b1f2-31cb-4305-8b79-da0b5617c516.jpeg",
+        "link": "https://linktr.ee/RadioCrimepodcast",
+        "title": "قتل، DNA و اعترافات مشکوک؛ آیا پلیس قاتل واقعی رو پیدا کرده بود؟"
+      },
       {
         "at": "2026-11-26T17:21:01Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795713598330-00f7110b-e59e-4b37-a58a-30cf04e85564.jpeg",
@@ -84736,12 +84742,6 @@
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795713409826-117622b4-53ef-4256-982a-9b491441b37f.jpeg",
         "link": "https://shows.acast.com/radiocrime-podcast/episodes/6b086a00c356f28bdbd9533a",
         "title": "تونی کروترز | اعدامی که متوقف شد"
-      },
-      {
-        "at": "2026-11-19T17:05:41Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795106817227-5b467200-95d7-43de-8647-c08819eb3d4f.jpeg",
-        "link": "https://shows.acast.com/radiocrime-podcast/episodes/6aff2c642c093095d7db4c7b",
-        "title": "آخرین روزهای زندگی الی همل؛ روایتی تکان‌دهنده از خشونت خانگی"
       }
     ],
     "recent_30d": [
@@ -84756,7 +84756,7 @@
       3,
       3,
       9,
-      8
+      9
     ],
     "status": "active"
   },
