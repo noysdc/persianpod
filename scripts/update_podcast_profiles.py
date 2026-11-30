@@ -678,6 +678,31 @@ def retry_after_seconds(error, fallback):
     return max(0.0, float(match.group(1))) if match else (fallback, detail)
 
 
+GEMINI_REQUEST_DELAY_SECONDS = max(0.0, float(os.getenv("GEMINI_REQUEST_DELAY_SECONDS", "5")))
+_ACTIVE_GEMINI_METRICS = None
+_LAST_GEMINI_REQUEST_AT = None
+
+
+def gemini_wait(seconds):
+    seconds = max(0.0, float(seconds))
+    time.sleep(seconds)
+    if _ACTIVE_GEMINI_METRICS is not None:
+        _ACTIVE_GEMINI_METRICS["wait_seconds"] += seconds
+
+
+def gemini_request_started():
+    """Keep a configurable minimum interval between actual Gemini HTTP requests."""
+    global _LAST_GEMINI_REQUEST_AT
+    now = time.monotonic()
+    if _LAST_GEMINI_REQUEST_AT is not None:
+        remaining = GEMINI_REQUEST_DELAY_SECONDS - (now - _LAST_GEMINI_REQUEST_AT)
+        if remaining > 0:
+            gemini_wait(remaining)
+    _LAST_GEMINI_REQUEST_AT = time.monotonic()
+    if _ACTIVE_GEMINI_METRICS is not None:
+        _ACTIVE_GEMINI_METRICS["requests"] += 1
+
+
 def gemini_request_json(prompt, payload, schema, max_tokens=5000):
     key = os.getenv("GEMINI_API_KEY", "")
     if not key:
@@ -699,6 +724,7 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
     backoff = (15, 30, 60, 120, 240)
     while True:
         try:
+            gemini_request_started()
             with urllib.request.urlopen(request, timeout=90) as response:
                 data = json.loads(response.read().decode("utf-8"))
             raw = "".join(part.get("text", "") for part in data["candidates"][0]["content"]["parts"])
@@ -713,12 +739,14 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
                     wait_seconds, detail = retry_value, ""
                 if quota_retries >= 5:
                     raise RuntimeError("QUOTA_429 پس از پنج تلاش مجدد: " + detail[:1000])
-                time.sleep(wait_seconds)
+                if _ACTIVE_GEMINI_METRICS is not None:
+                    _ACTIVE_GEMINI_METRICS["429_responses"] += 1
+                gemini_wait(wait_seconds)
                 quota_retries += 1
                 continue
             detail = exc.read(1000).decode(errors="replace")
             if exc.code in RETRYABLE_HTTP and transient_retries < 2:
-                time.sleep((3, 8)[transient_retries])
+                gemini_wait((3, 8)[transient_retries])
                 transient_retries += 1
                 continue
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:250]}")
