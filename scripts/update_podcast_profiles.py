@@ -11,7 +11,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
+import update_rss as rss_collector
 from pathlib import Path
 import yaml
 
@@ -278,8 +278,8 @@ def rss_episode_metadata(channel, limit=12):
 def parse_rss_metadata(xml_data):
     """Parse channel and episode metadata directly from the podcast's own RSS XML."""
     try:
-        root = ET.fromstring(xml_data)
-    except ET.ParseError as exc:
+        root = rss_collector.parse_xml(xml_data)
+    except Exception as exc:
         raise ValueError(f"RSS/XML نامعتبر است: {exc}") from exc
     channel = next((node for node in root.iter() if local_tag(node) == "channel"), None)
     if channel is None:
@@ -299,20 +299,10 @@ def get_sources(meta):
     parsed = urllib.parse.urlparse(feed_url)
     if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username or parsed.password:
         return [], ["نشانی RSS معتبر نیست"]
-    request = urllib.request.Request(
-        feed_url,
-        headers={
-            "User-Agent": "PersianPodRSSReader/2.0 (+https://persianpod.ir)",
-            "Accept": "application/rss+xml, application/xml, text/xml, */*",
-        },
-    )
     for attempt in range(SOURCE_FETCH_ATTEMPTS):
         try:
-            with urllib.request.urlopen(request, timeout=25) as response:
-                content_type = (response.headers.get("Content-Type") or "").lower()
-                if "html" in content_type:
-                    return [], ["نشانی RSS به‌جای XML، صفحه HTML برگرداند"]
-                xml_data = response.read(8_000_000)
+            # Reuse the established RSS collector for User-Agent rotation, gzip and XML recovery.
+            xml_data = rss_collector.fetch(feed_url)
             data = parse_rss_metadata(xml_data)
             source = {
                 "id": "S01",
@@ -322,21 +312,17 @@ def get_sources(meta):
                 "episodes": data["episodes"],
             }
             return [source], []
-        except urllib.error.HTTPError as exc:
-            retryable = exc.code in RETRYABLE_SOURCE_HTTP
-            if retryable and attempt + 1 < SOURCE_FETCH_ATTEMPTS:
-                time.sleep((2, 5)[attempt])
-                continue
-            kind = "TEMPORARY" if retryable else "PERMANENT"
-            return [], [f"{kind}: RSS HTTP {exc.code}: {exc.reason}"]
-        except (TimeoutError, urllib.error.URLError, ConnectionError) as exc:
-            if attempt + 1 < SOURCE_FETCH_ATTEMPTS:
-                time.sleep((2, 5)[attempt])
-                continue
-            return [], [f"TEMPORARY: دریافت RSS پس از {SOURCE_FETCH_ATTEMPTS} تلاش ناموفق بود: {type(exc).__name__}: {exc}"]
         except Exception as exc:
-            return [], [f"PERMANENT: خواندن RSS ناموفق بود: {type(exc).__name__}: {exc}"]
-    return [], ["TEMPORARY: دریافت RSS ناموفق بود"]
+            message = f"{type(exc).__name__}: {exc}"
+            permanent = isinstance(exc, ValueError) or any(
+                token in message for token in ("HTTP 403", "HTTP 404", "HTTP 410")
+            )
+            if not permanent and attempt + 1 < SOURCE_FETCH_ATTEMPTS:
+                time.sleep((2, 5)[attempt])
+                continue
+            kind = "PERMANENT" if permanent else "TEMPORARY"
+            return [], [f"{kind}: دریافت/خواندن RSS ناموفق بود: {message[:250]}"]
+
 
 
 def get_episodes(slug):
