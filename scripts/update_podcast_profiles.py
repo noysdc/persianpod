@@ -28,7 +28,7 @@ PROTECTED = {"noys"}
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 RETRYABLE_HTTP = {500, 502, 503, 504}
 RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
-SOURCE_FETCH_ATTEMPTS = 2
+SOURCE_FETCH_ATTEMPTS = 3
 
 
 def load(path, default):
