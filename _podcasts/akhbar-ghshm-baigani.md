@@ -25,8 +25,9 @@ published: true
 اخبار هرمزگان | گزیده اخبار ایران و جهان | تحولات منطقه
 
 ## تازه‌ترین قسمت‌ها
-
-- [آب شرب جی‌جیان دو ماه یک بار وصل می‌شود + صوت](https://www.hormozban.ir/details/19432/%d8%a2%d8%a8-%d8%b4%d8%b1%d8%a8-%d8%ac%db%8c%e2%80%8c%d8%ac%db%8c%d8%a7%d9%86-%d8%af%d9%88-%d9%85%d8%a7%d9%87-%db%8c%da%a9-%d8%a8%d8%a7%d8%b1-%d9%88%d8%b5%d9%84-%d9%85%db%8c%e2%80%8c%d8%b4%d9%88%d8%af.html){:target="_blank" rel="noopener"}
+- [صدای انفجار در منطقه جزیره قشم به گوش رسید](https://www.hormozban.ir/details/129669/%d8%b5%d8%af%d8%a7%db%8c-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%af%d8%b1-%d9%85%d9%86%d8%b7%d9%82%d9%87-%d8%ac%d8%b2%db%8c%d8%b1%d9%87-%d9%82%d8%b4%d9%85-%d8%a8%d9%87-%da%af%d9%88%d8%b4-%d8%b1%d8%b3.html){:target="_blank" rel="noopener"}
+- [دادستان قشم: شناسایی خطوط مخفی انتقال سوخت قاچاق در قشم](https://www.hormozban.ir/details/127339/%d8%af%d8%a7%d8%af%d8%b3%d8%aa%d8%a7%d9%86-%d9%82%d8%b4%d9%85-%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d8%ae%d8%b7%d9%88%d8%b7-%d9%85%d8%ae%d9%81%db%8c-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%b3.html){:target="_blank" rel="noopener"}
+- [علی اشتری: شرایط نامساعد جوی تردد‌های دریایی در بندر مسافری قشم را متوقف کرد](https://www.hormozban.ir/details/126013/%d8%b9%d9%84%db%8c-%d8%a7%d8%b4%d8%aa%d8%b1%db%8c-%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d9%86%d8%a7%d9%85%d8%b3%d8%a7%d8%b9%d8%af-%d8%ac%d9%88%db%8c-%d8%aa%d8%b1%d8%af%d8%af%d9%87%d8%a7%db%8c.html){:target="_blank" rel="noopener"}
 
 ---
 

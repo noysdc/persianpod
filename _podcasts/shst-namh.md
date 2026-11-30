@@ -27,10 +27,9 @@ published: true
 شصت نامه
 
 ## تازه‌ترین قسمت‌ها
-
-- [شصت نامه- نامه‌‌‌‌ی شماره‌ی پانزده](https://tehranpodcast.ir/shastnameh-14-2/){:target="_blank" rel="noopener"}
-- [شصت نامه- نامه‌‌‌‌ی شماره‌ی چهارده](https://tehranpodcast.ir/shastnameh-14/){:target="_blank" rel="noopener"}
-- [شصت نامه- نامه‌‌‌‌ی شماره‌ی سیزده](https://tehranpodcast.ir/shastnameh-13/){:target="_blank" rel="noopener"}
+- [نامه‌ی شماره‌ی پانزده](https://tehranpodcast.ir/shastnameh-14-2/){:target="_blank" rel="noopener"}
+- [نامه‌ی شماره‌ی چهارده](https://tehranpodcast.ir/shastnameh-14/){:target="_blank" rel="noopener"}
+- [نامه‌ی شماره‌ی سیزده](https://tehranpodcast.ir/shastnameh-13/){:target="_blank" rel="noopener"}
 
 ---
 

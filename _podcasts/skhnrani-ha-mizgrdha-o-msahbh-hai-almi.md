@@ -25,10 +25,9 @@ published: true
 سایت شخصی حسین سوزنچی
 
 ## تازه‌ترین قسمت‌ها
-
-- [حجاب پس از فردا؛ نقش ما و تحولات ممکن در وضعیت حجاب در آینده ایران](https://www.souzanchi.ir/hijab-after-tomorrow-our-role-and-possible-developments-in-the-status-of-hijab-in-the-future-of-iran/){:target="_blank" rel="noopener"}
-- [نقدي بر کتاب «حجاب شرعي در عصر پيامبر ص» (۲)](https://www.souzanchi.ir/criticism-of-the-book-sharia-hijab-in-the-age-of-the-prophet-2/){:target="_blank" rel="noopener"}
-- [بازخوانی حیا به عنوان بن‌مایه فطری زن](https://www.souzanchi.ir/reinterpreting-modesty-as-a-special-natural-essence-of-women/){:target="_blank" rel="noopener"}
+- [ایمان و سبک زندگیِ یک منتظر حقیقی](https://www.souzanchi.ir/the-faith-and-lifestyle-of-a-true-waiter/){:target="_blank" rel="noopener"}
+- [جدی بودن تنوع فرهنگی در امر هدایت، در تعالیم رضوی (ع)](https://www.souzanchi.ir/the-seriousness-of-cultural-diversity-in-guidance-in-the-teachings-of-imam-reza/){:target="_blank" rel="noopener"}
+- [هشداری به خطر علوطلبی برای مومنان](https://www.souzanchi.ir/a-warning-to-believers-about-the-danger-of-self-interest/){:target="_blank" rel="noopener"}
 
 ---
 
