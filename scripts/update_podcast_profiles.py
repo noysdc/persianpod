@@ -664,6 +664,15 @@ def strip_sensitive_rss_text(value):
     return value[:4000]
 
 
+def is_quota_failure_error(error):
+    message = str(error or "")
+    return "QUOTA_429" in message or "QUOTA_LONG_WAIT" in message
+
+
+def should_stop_after_quota_failures(consecutive_failures):
+    return consecutive_failures >= 2
+
+
 def retry_after_seconds(error, fallback):
     """Return Retry-After/retryDelay when supplied, otherwise the backoff delay."""
     header = error.headers.get("Retry-After") if getattr(error, "headers", None) else None
@@ -1552,6 +1561,8 @@ def main():
     ]
     results, changed_files = [], []
     processed_slugs, incomplete_slugs = [], []
+    consecutive_quota_failures = 0
+    stopped_after_quota_failures = False
     aggregate_metrics = {"requests": 0, "429_responses": 0, "wait_seconds": 0.0}
     global _ACTIVE_GEMINI_METRICS
 
@@ -1603,6 +1614,11 @@ def main():
             changed_files.append(str(page["path"].relative_to(ROOT)))
 
         incomplete = proposal is None and bool(error)
+        if incomplete and is_quota_failure_error(error):
+            consecutive_quota_failures += 1
+        else:
+            consecutive_quota_failures = 0
+        stop_after_this_podcast = should_stop_after_quota_failures(consecutive_quota_failures)
         if incomplete:
             incomplete_slugs.append(slug)
         else:
@@ -1702,6 +1718,10 @@ def main():
             "",
         ])
         report.append("")
+        if stop_after_this_podcast:
+            stopped_after_quota_failures = True
+            report.extend(["**توقف امن:** دو پادکست پیاپی به‌دلیل خطای سهمیه Gemini (429) ناتمام ماندند؛ ادامه‌ی فهرست در این اجرا پردازش نشد.", ""])
+            break
 
 
     report.extend([

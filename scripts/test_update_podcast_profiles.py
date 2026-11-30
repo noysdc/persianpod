@@ -20,6 +20,8 @@ from update_podcast_profiles import (
     reduce_profile_facts,
     compose_profile_markdown,
     retry_after_seconds,
+    is_quota_failure_error,
+    should_stop_after_quota_failures,
     verified_intro_and_format,
 )
 
@@ -478,6 +480,14 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         error.headers = {"Retry-After": "120"}
         wait = retry_after_seconds(error, 15)
         self.assertLessEqual(wait, MAX_429_WAIT_SECONDS)
+
+    def test_two_consecutive_quota_failures_trigger_safe_stop(self):
+        self.assertFalse(should_stop_after_quota_failures(0))
+        self.assertFalse(should_stop_after_quota_failures(1))
+        self.assertTrue(should_stop_after_quota_failures(2))
+        self.assertTrue(is_quota_failure_error("QUOTA_429 after retries"))
+        self.assertTrue(is_quota_failure_error("QUOTA_LONG_WAIT: 300 seconds"))
+        self.assertFalse(is_quota_failure_error("RSS unavailable"))
 
     def test_sentence_verification_is_batched_into_one_request(self):
         facts = [
