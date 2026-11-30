@@ -411,6 +411,48 @@ def write_totals(stats):
         out.write_text(txt, encoding="utf-8")
 
 
+
+def sync_recent_episodes(path, recent, limit=3):
+    """Refresh the Markdown latest-episodes block from the successful RSS snapshot."""
+    if not path or not path.exists() or not isinstance(recent, list):
+        return False
+
+    bullets = []
+    for episode in recent:
+        if not isinstance(episode, dict):
+            continue
+        title = str(episode.get("title") or "").strip()
+        link = str(episode.get("link") or "").strip()
+        parsed = urllib.parse.urlsplit(link)
+        if not title or parsed.scheme not in ("http", "https") or not parsed.netloc:
+            continue
+        title = title.replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+        link = urllib.parse.quote(link, safe=":/?#[]@!
+def main():
+'*+,;=%")
+        bullets.append(f'- [{title}]({link}){{:target="_blank" rel="noopener"}}')
+        if len(bullets) >= limit:
+            break
+
+    # If RSS has no usable episode-page links, keep the existing block.
+    if not bullets:
+        return False
+
+    raw = path.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r"(?ms)(^##[ \t]+تازه‌ترین قسمت‌ها[ \t]*\r?\n)(.*?)"
+        r"(?=^(?:##[ \t]+|---[ \t]*$)|\Z)"
+    )
+    match = pattern.search(raw)
+    if not match:
+        return False
+    replacement = match.group(1) + "\n".join(bullets) + "\n\n"
+    updated = raw[:match.start()] + replacement + raw[match.end():]
+    if updated == raw:
+        return False
+    path.write_text(updated, encoding="utf-8")
+    return True
+
 def main():
     previous = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     prev_errors = json.loads(ERRORS.read_text(encoding="utf-8")) if ERRORS.exists() else {}
@@ -418,6 +460,7 @@ def main():
     stats = dict(previous)
     errors = {}
     jobs = []
+    podcast_paths = {}
     all_slugs = set()
     for path in sorted(PODCASTS.glob("*.md")):
         fm = front_matter(path)
@@ -425,6 +468,7 @@ def main():
         all_slugs.add(str(fm.get("slug") or path.stem))
         # کلید همان slug داخل فایل است (که سایت و صفحه‌ی «تازه‌ها» با آن می‌خوانند)؛ اگر نبود، نام فایل
         slug = str(fm.get("slug") or path.stem)
+        podcast_paths[slug] = path
         if not feed:
             continue
         if slug in prev_errors and prev_errors[slug].get("rss") == feed and not retry_all and not retry_due(slug):
@@ -457,6 +501,7 @@ def main():
             print(f"FAIL {slug}: {err}", file=sys.stderr)
             continue
         stats[slug] = res
+        sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
         all_eps = stats[slug].pop("_all", None)
         if all_eps:
             EPS_DIR.mkdir(parents=True, exist_ok=True)
