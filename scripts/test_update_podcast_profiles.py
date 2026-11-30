@@ -1,5 +1,8 @@
 import datetime as dt
+import json
 import unittest
+import tempfile
+from pathlib import Path
 from unittest.mock import patch
 
 from update_podcast_profiles import (
@@ -22,6 +25,9 @@ from update_podcast_profiles import (
     retry_after_seconds,
     is_quota_failure_error,
     should_stop_after_quota_failures,
+    ensure_run_time_budget,
+    persist_progress,
+    write_profile_evidence,
     verified_intro_and_format,
 )
 
@@ -488,6 +494,37 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         self.assertTrue(is_quota_failure_error("QUOTA_429 after retries"))
         self.assertTrue(is_quota_failure_error("QUOTA_LONG_WAIT: 300 seconds"))
         self.assertFalse(is_quota_failure_error("RSS unavailable"))
+
+    def test_run_time_budget_rejects_waits_that_cross_deadline(self):
+        with patch("update_podcast_profiles._RUN_DEADLINE_MONOTONIC", 100.0), patch("update_podcast_profiles.time.monotonic", return_value=95.0):
+            self.assertEqual(ensure_run_time_budget(2), 5.0)
+            with self.assertRaisesRegex(RuntimeError, "RUN_DEADLINE"):
+                ensure_run_time_budget(5)
+
+    def test_progress_report_and_proposals_are_flushed_to_disk(self):
+        with tempfile.TemporaryDirectory() as directory:
+            report_path = Path(directory) / "report.md"
+            proposals_path = Path(directory) / "proposals.json"
+            with patch("update_podcast_profiles.REPORT", report_path), patch("update_podcast_profiles.PROPOSALS", proposals_path):
+                persist_progress(["# Report", "podcast completed"], [{"slug": "first"}])
+            self.assertIn("podcast completed", report_path.read_text(encoding="utf-8"))
+            self.assertEqual(json.loads(proposals_path.read_text(encoding="utf-8"))[0]["slug"], "first")
+
+    def test_incomplete_evidence_ledger_records_error_and_metrics(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with patch("update_podcast_profiles.ROOT", Path(directory)), patch("update_podcast_profiles._ACTIVE_GEMINI_METRICS", {"requests": 2, "429_responses": 1, "wait_seconds": 15}):
+                relative = write_profile_evidence("test-pod", {"episodes": []}, [], [], [], "hash", processing_status="incomplete", error="QUOTA_LONG_WAIT")
+                ledger = json.loads((Path(directory) / relative).read_text(encoding="utf-8"))
+            self.assertEqual(ledger["processing_status"], "incomplete")
+            self.assertEqual(ledger["error"], "QUOTA_LONG_WAIT")
+            self.assertEqual(ledger["gemini_metrics"]["429_responses"], 1)
+
+    def test_retry_delay_over_120_seconds_is_read_from_gemini_error_body(self):
+        from unittest.mock import Mock
+        error = Mock()
+        error.headers = {}
+        error.read.return_value = b'{"error":{"details":[{"retryDelay":"121s"}]}}'
+        self.assertEqual(retry_after_seconds(error, 15), 121.0)
 
     def test_sentence_verification_is_batched_into_one_request(self):
         facts = [

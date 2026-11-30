@@ -34,6 +34,8 @@ RETRYABLE_HTTP = {500, 502, 503, 504}
 RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
 SOURCE_FETCH_ATTEMPTS = 3
 MAX_429_WAIT_SECONDS = 120
+MAX_RUN_SECONDS = max(60, int(os.getenv('PROFILE_MAX_RUNTIME_SECONDS', '1680')))
+_RUN_DEADLINE_MONOTONIC = None
 
 
 def load(path, default):
@@ -700,8 +702,22 @@ _ACTIVE_GEMINI_METRICS = None
 _LAST_GEMINI_REQUEST_AT = None
 
 
+def remaining_run_seconds():
+    if _RUN_DEADLINE_MONOTONIC is None:
+        return None
+    return max(0.0, _RUN_DEADLINE_MONOTONIC - time.monotonic())
+
+
+def ensure_run_time_budget(required_seconds=0):
+    remaining = remaining_run_seconds()
+    if remaining is not None and (remaining <= 0 or required_seconds >= remaining):
+        raise RuntimeError('RUN_DEADLINE: زمان امن اجرای اسکریپت به پایان رسیده است.')
+    return remaining
+
+
 def gemini_wait(seconds):
     seconds = max(0.0, float(seconds))
+    ensure_run_time_budget(seconds)
     time.sleep(seconds)
     if _ACTIVE_GEMINI_METRICS is not None:
         _ACTIVE_GEMINI_METRICS["wait_seconds"] += seconds
@@ -709,6 +725,7 @@ def gemini_wait(seconds):
 
 def gemini_request_started():
     """Keep a configurable minimum interval between actual Gemini HTTP requests."""
+    ensure_run_time_budget(1)
     global _LAST_GEMINI_REQUEST_AT
     now = time.monotonic()
     if _LAST_GEMINI_REQUEST_AT is not None:
@@ -742,7 +759,9 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
     while True:
         try:
             gemini_request_started()
-            with urllib.request.urlopen(request, timeout=90) as response:
+            remaining = remaining_run_seconds()
+            request_timeout = min(90, remaining) if remaining is not None else 90
+            with urllib.request.urlopen(request, timeout=max(1, request_timeout)) as response:
                 data = json.loads(response.read().decode("utf-8"))
             raw = "".join(part.get("text", "") for part in data["candidates"][0]["content"]["parts"])
             return json.loads(raw)
@@ -1177,7 +1196,7 @@ def verified_intro_and_format(facts):
     return "\n\n".join(verified), mapping
 
 
-def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot_hash):
+def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot_hash, processing_status="completed", error=""):
     """Persist a complete per-podcast evidence ledger for artifact/review."""
     folder = ROOT / "_data" / "profile_evidence"
     folder.mkdir(parents=True, exist_ok=True)
@@ -1199,10 +1218,21 @@ def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot
         "facts_accepted": [f for f in facts if f.get("status") in ("accepted", "already_present")],
         "facts_rejected": rejected,
         "sentence_fact_map": sentence_map,
+        "processing_status": processing_status,
+        "error": error,
+        "gemini_metrics": dict(_ACTIVE_GEMINI_METRICS or {}),
+        "model": MODEL,
     }
     path = folder / (re.sub(r"[^a-zA-Z0-9_-]+", "-", slug) + ".json")
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return str(path.relative_to(ROOT))
+
+
+def persist_progress(report_lines, results):
+    PROPOSALS.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    REPORT.write_text('\n'.join(report_lines) + '\n', encoding='utf-8')
 
 
 def run_v2_pipeline(meta, body, source, slug):
@@ -1564,9 +1594,15 @@ def main():
     consecutive_quota_failures = 0
     stopped_after_quota_failures = False
     aggregate_metrics = {"requests": 0, "429_responses": 0, "wait_seconds": 0.0}
-    global _ACTIVE_GEMINI_METRICS
+    global _ACTIVE_GEMINI_METRICS, _RUN_DEADLINE_MONOTONIC
+    _RUN_DEADLINE_MONOTONIC = time.monotonic() + MAX_RUN_SECONDS
+    stopped_due_to_runtime = False
 
     for index, page in enumerate(selected, 1):
+        if remaining_run_seconds() <= 0:
+            stopped_due_to_runtime = True
+            report.extend(['**توقف امن زمانی:** سقف زمان اجرای داخلی اسکریپت به پایان رسید؛ ادامه‌ی پادکست‌ها در اجرای بعدی بررسی می‌شود.', ''])
+            break
         slug, meta, body, raw = page["slug"], page["meta"], page["body"], page["raw"]
         rss_stats = stats.get(slug, {})
         if not isinstance(rss_stats, dict):
@@ -1574,6 +1610,10 @@ def main():
         proposed_raw, stat_changes = patch_stats(raw, rss_stats)
         sources, source_errors = get_sources(meta)
         # RSS is the only evidence source; never supplement it with a local episode cache.
+        if remaining_run_seconds() <= 0:
+            stopped_due_to_runtime = True
+            report.extend(['**توقف امن زمانی:** سقف زمان اجرای داخلی اسکریپت هنگام دریافت RSS به پایان رسید؛ این پادکست و موارد بعدی ناتمام می‌مانند.', ''])
+            break
         episodes = sources[0].get("episodes", []) if sources else []
         proposal, error = None, None
         podcast_metrics = {"requests": 0, "429_responses": 0, "wait_seconds": 0.0}
@@ -1614,6 +1654,9 @@ def main():
             changed_files.append(str(page["path"].relative_to(ROOT)))
 
         incomplete = proposal is None and bool(error)
+        if incomplete:
+            evidence_source = sources[0] if sources else {'episodes': [], 'channel_metadata': []}
+            write_profile_evidence(slug, evidence_source, [], [{'fact': {'id': 'PIPELINE', 'value': 'پردازش ناتمام'}, 'reason': error or 'خطای نامشخص'}], [], evidence_source.get('snapshot_hash', ''), processing_status='incomplete', error=error or '')
         if incomplete and is_quota_failure_error(error):
             consecutive_quota_failures += 1
         else:
@@ -1718,6 +1761,19 @@ def main():
             "",
         ])
         report.append("")
+        progress_lines = list(report) + [
+            "## جمع‌بندی موقت", "",
+            f"- Slugهای تکمیل‌شده: {', '.join(processed_slugs) if processed_slugs else 'هیچ‌کدام'}",
+            f"- Slugهای ناتمام: {', '.join(incomplete_slugs) if incomplete_slugs else 'هیچ‌کدام'}",
+            f"- درخواست‌های Gemini تا این مرحله: {aggregate_metrics['requests']}",
+            f"- پاسخ‌های ۴۲۹ تا این مرحله: {aggregate_metrics['429_responses']}",
+            f"- مجموع انتظار تا این مرحله: {aggregate_metrics['wait_seconds']:.1f} ثانیه",
+            "",
+        ]
+        persist_progress(progress_lines, results)
+        if apply_changes:
+            STATE.parent.mkdir(parents=True, exist_ok=True)
+            STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         if stop_after_this_podcast:
             stopped_after_quota_failures = True
             report.extend(["**توقف امن:** دو پادکست پیاپی به‌دلیل خطای سهمیه Gemini (429) ناتمام ماندند؛ ادامه‌ی فهرست در این اجرا پردازش نشد.", ""])
@@ -1749,8 +1805,7 @@ def main():
     if apply_changes:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
+    persist_progress(report, results)
     print(f"Selected={len(selected)} processed={len(processed_slugs)} incomplete={len(incomplete_slugs)} applied={len(changed_files)}")
     return 0
 
