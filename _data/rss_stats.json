@@ -26460,21 +26460,27 @@
     "status": "active"
   },
   "gftgo": {
-    "avg_gap_days": 16.1,
-    "avg_length": 21,
-    "episodes": 10,
-    "eps_365": 10,
-    "eps_90": 3,
+    "avg_gap_days": 16.9,
+    "avg_length": 22,
+    "episodes": 11,
+    "eps_365": 11,
+    "eps_90": 4,
     "first_at": "2026-06-14",
     "first_year": 1405,
-    "last": "1405/08/15",
-    "last_at": "2026-11-06T20:03:52Z",
-    "last_link": "https://traintotehran.com/london.html",
-    "last_title": "گفتگو | کنسرت نامیتو در لندن ۷ نوامبر",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T12:28:11Z",
+    "last_link": "https://persianmixradio.com",
+    "last_title": "«گفت‌وگو با ایران توحدی، نویسندهٔ کتاب «ایراناز",
     "max_length": 38,
-    "median_length": 19,
+    "median_length": 20,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a2e7d07685069f99f9280c5/e/6b0d6bdcac85fa8cb3a65f02/media.mp3",
+        "at": "2026-11-30T12:28:11Z",
+        "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1796041125879-7961f9be-8711-4b0c-9287-9b0fe03ff5fb.jpeg",
+        "t": "«گفت‌وگو با ایران توحدی، نویسندهٔ کتاب «ایراناز"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a2e7d07685069f99f9280c5/e/6aee32a8abc187b7132e38de/media.mp3",
         "at": "2026-11-06T20:03:52Z",
@@ -26516,15 +26522,15 @@
         "at": "2026-06-23T12:50:48Z",
         "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1782224096523-3aa1c4dd-6648-4d02-8bf0-dc1308afeada.jpeg",
         "t": "کنسرت سیمین غانم در لندن با رهبری آرش فولادوند"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a2e7d07685069f99f9280c5/e/6a340dc6f1612f1c69487e0b/media.mp3",
-        "at": "2026-06-18T15:24:54Z",
-        "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1781796174752-6bb4e292-1bb7-4961-9cfb-764aa68653ee.jpeg",
-        "t": "گفتگو با ارغوان و ارمغان حاجی‌وندی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T12:28:11Z",
+        "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1796041125879-7961f9be-8711-4b0c-9287-9b0fe03ff5fb.jpeg",
+        "link": "https://persianmixradio.com",
+        "title": "«گفت‌وگو با ایران توحدی، نویسندهٔ کتاب «ایراناز"
+      },
       {
         "at": "2026-11-06T20:03:52Z",
         "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1793995402473-8d292488-e921-4126-8b8c-fab3dd4aaa39.jpeg",
@@ -26536,12 +26542,6 @@
         "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1793992673699-c5345df8-9063-4d43-8e42-8ce86d57bbe8.jpeg",
         "link": "https://www.eventbrite.co.uk/e/unmasked-a-masquerade-gathering-tickets-1998454844236",
         "title": "گفتگو با وارش | UNMASKED A Masquerade Gathering"
-      },
-      {
-        "at": "2026-10-09T12:20:18Z",
-        "i": "https://assets.pippa.io/shows/6a2e7d07685069f99f9280c5/1791548344156-7ce51b92-83e0-44a6-ad76-f558cde82edd.jpeg",
-        "link": "https://persianmixradio.com",
-        "title": "گفتگو با ارغوان حاجی‌وندی"
       }
     ],
     "recent_30d": [
@@ -26556,7 +26556,7 @@
       0,
       0,
       1,
-      2
+      3
     ],
     "status": "active"
   },
@@ -51489,8 +51489,8 @@
     ],
     "recent_30d": [
       0,
-      20,
-      12,
+      21,
+      11,
       0,
       0,
       6,
@@ -94859,8 +94859,8 @@
       0,
       0,
       0,
-      5,
-      1,
+      6,
+      0,
       2,
       1,
       0,
