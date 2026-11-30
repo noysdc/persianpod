@@ -829,8 +829,9 @@ def main():
         report.extend([f"- {path}" for path in changed_files] if changed_files else ["- هیچ فایلی تغییر نکرد."])
         report.append("")
 
-    STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    if args.mode == "apply":
+        STATE.parent.mkdir(parents=True, exist_ok=True)
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
     print(f"Selected={len(selected)} processed={len(results)} applied={len(changed_files)} quota_stop={quota_stop}")
