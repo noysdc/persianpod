@@ -378,6 +378,29 @@ def analyse_rss_snapshot(episodes, now=None):
     }
 
 
+
+def extract_public_rss_links(channel_fields, feed_url):
+    """Keep only public website/support links explicitly published in this channel."""
+    links = []
+    for item in channel_fields:
+        label = str(item.get("label") or "").strip()
+        value = str(item.get("value") or "").strip()
+        parsed = urllib.parse.urlparse(value)
+        if label == "تصویر معرفی پادکست" or value == feed_url:
+            continue
+        if parsed.scheme not in ("http", "https") or not parsed.hostname:
+            continue
+        if "وب‌سایت" in label or "حمایت" in label or "fund" in label.lower():
+            links.append({"label": label, "url": value})
+    unique, seen = [], set()
+    for item in links:
+        key = (item["label"], item["url"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(item)
+    return unique
+
+
 def get_sources(meta):
     """The podcast RSS feed is the sole evidence source; no web/platform discovery."""
     feed_url = meta.get("rss")
@@ -401,6 +424,7 @@ def get_sources(meta):
                 "snapshot_hash": data["snapshot_hash"],
                 "snapshot_at": data["snapshot_at"],
                 "deterministic_stats": analyse_rss_snapshot(data["episodes"]),
+                "public_links": extract_public_rss_links(data["channel"], feed_url),
             }
             return [source], []
         except Exception as exc:
@@ -755,7 +779,7 @@ def validate_fact_records(facts, source, existing_body=""):
 
 
 
-def compose_profile_markdown(facts, stats):
+def compose_profile_markdown(facts, stats, source=None):
     """Render grounded lists deterministically; AI prose is accepted sentence by sentence."""
     usable = [f for f in facts if f.get("status") == "accepted"]
     sections = []
@@ -789,6 +813,10 @@ def compose_profile_markdown(facts, stats):
             stat_rows.append(f"- میانه‌ی مدت قسمت‌ها: حدود {mins} دقیقه")
         if stat_rows:
             sections.append("### آمار و ریتم انتشار\n\n" + "\n".join(stat_rows))
+    links = (source or {}).get("public_links", [])
+    if links:
+        rows = [f"- [{item['label']}]({item['url']})" for item in links]
+        sections.append("### حمایت و ارتباط\n\n" + "\n".join(rows))
     return "\n\n".join(sections).strip()
 
 
@@ -860,6 +888,7 @@ def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot
         "rss_address": source.get("url", ""),
         "snapshot_at": source.get("snapshot_at", ""),
         "snapshot_hash": snapshot_hash or source.get("snapshot_hash", ""),
+        "public_links": source.get("public_links", []),
         "facts_accepted": [f for f in facts if f.get("status") in ("accepted", "already_present")],
         "facts_rejected": rejected,
         "sentence_fact_map": sentence_map,
@@ -875,7 +904,7 @@ def run_v2_pipeline(meta, body, source, slug):
     accepted, rejected = validate_fact_records(raw_facts, source, body)
     stats = source.get("deterministic_stats", {})
     intro, sentence_map = verified_intro_and_format(accepted)
-    rendered = compose_profile_markdown(accepted, stats)
+    rendered = compose_profile_markdown(accepted, stats, source)
     chunks = []
     if intro:
         chunks.append("### معرفی و قالب برنامه\n\n" + intro)
