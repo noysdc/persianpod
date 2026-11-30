@@ -34,6 +34,9 @@ def main():
         _, m, fm = read_front(path)
         if fm is None:
             errors.append(f"{name}: فرانت‌متر ندارد"); continue
+        # صفحه‌های مستقل داخل _podcasts (مثل /compass/) پادکست نیستند.
+        if fm.get("permalink") and not fm.get("slug"):
+            continue
         if fm.get("published") is False:      # پیش‌نویس‌های خودکار (pi-build-pages) هنوز بررسی نمی‌شوند
             drafts += 1
             continue
