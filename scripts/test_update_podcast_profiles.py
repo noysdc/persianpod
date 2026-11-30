@@ -37,6 +37,13 @@ class IndependentSourceEvidenceTests(unittest.TestCase):
         ]
         self.assertFalse(has_independent_source_support(["S01", "S02"], sources))
 
+    def test_treats_subdomains_as_one_source_domain(self):
+        sources = [
+            {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
+            {"id": "S02", "url": "https://www.apple.com/podcasts"},
+        ]
+        self.assertFalse(has_independent_source_support(["S01", "S02"], sources))
+
     def test_accepts_two_independent_hosts(self):
         sources = [
             {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
