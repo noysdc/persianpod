@@ -427,9 +427,7 @@ def sync_recent_episodes(path, recent, limit=3):
         if not title or parsed.scheme not in ("http", "https") or not parsed.netloc:
             continue
         title = title.replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
-        link = urllib.parse.quote(link, safe=":/?#[]@!
-def main():
-'*+,;=%")
+        link = urllib.parse.quote(link, safe=":/?#[]@!+,;=%")
         bullets.append(f'- [{title}]({link}){{:target="_blank" rel="noopener"}}')
         if len(bullets) >= limit:
             break
