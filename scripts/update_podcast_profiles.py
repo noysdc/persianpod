@@ -709,7 +709,8 @@ def main():
             rss_stats = {}
         proposed_raw, stat_changes = patch_stats(raw, rss_stats)
         sources, source_errors = get_sources(meta)
-        episodes = (sources[0].get("episodes", []) if sources else []) or get_episodes(slug)
+        # RSS is the only evidence source; never supplement it with a local episode cache.
+        episodes = sources[0].get("episodes", []) if sources else []
         proposal, error = None, None
 
         if not os.getenv("GEMINI_API_KEY"):
