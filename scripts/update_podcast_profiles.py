@@ -746,6 +746,102 @@ def validate_fact_records(facts, source, existing_body=""):
     return accepted, rejected
 
 
+
+def compose_profile_markdown(facts, stats):
+    """Render grounded lists deterministically; AI prose is accepted sentence by sentence."""
+    usable = [f for f in facts if f.get("status") == "accepted"]
+    sections = []
+    groups = [
+        ("topic", "موضوعات و محورهای برنامه"),
+        ("guest", "مهمانان و افراد حاضر در قسمت‌ها"),
+        ("person", "سازندگان و عوامل معرفی‌شده"),
+        ("book", "کتاب‌های معرفی‌شده"),
+        ("work", "آثار و منابع نام‌برده"),
+        ("place", "مکان‌های نام‌برده"),
+        ("credit", "اطلاعات حقوقی و مجوز"),
+    ]
+    for kind, heading in groups:
+        rows = []
+        for fact in usable:
+            if fact.get("kind") == kind:
+                label = fact.get("value", "").strip()
+                detail = fact.get("text", "").strip()
+                item = f"- **{label}**" + (f": {detail}" if detail and normalize_evidence_text(detail) != normalize_evidence_text(label) else "")
+                rows.append(item)
+        if rows:
+            sections.append("### " + heading + "\n\n" + "\n".join(dict.fromkeys(rows)))
+    if stats:
+        stat_rows = []
+        if stats.get("episode_count") is not None:
+            stat_rows.append(f"- تعداد قسمت‌های ثبت‌شده در فید: {stats['episode_count']}")
+        if stats.get("release_rhythm") and stats.get("release_rhythm") != "نامشخص":
+            stat_rows.append(f"- ریتم انتشار بر اساس فاصله‌ی تاریخ‌ها: {stats['release_rhythm']}")
+        if stats.get("duration_median_seconds"):
+            mins = max(1, round(stats["duration_median_seconds"] / 60))
+            stat_rows.append(f"- میانه‌ی مدت قسمت‌ها: حدود {mins} دقیقه")
+        if stat_rows:
+            sections.append("### آمار و ریتم انتشار\n\n" + "\n".join(stat_rows))
+    return "\n\n".join(sections).strip()
+
+
+PROSE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "sentences": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "text": {"type": "STRING"},
+                    "fact_ids": {"type": "ARRAY", "items": {"type": "STRING"}},
+                },
+                "required": ["text", "fact_ids"],
+            },
+        }
+    },
+    "required": ["sentences"],
+}
+VERIFY_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "supported": {"type": "BOOLEAN"},
+        "reason": {"type": "STRING"},
+    },
+    "required": ["supported", "reason"],
+}
+
+
+def verified_intro_and_format(facts):
+    usable = [f for f in facts if f.get("status") == "accepted"]
+    if not usable:
+        return "", []
+    allowed = [{"id": f["id"], "kind": f["kind"], "value": f["value"], "text": f["text"]} for f in usable]
+    prompt = """Write at most 4 short natural Persian sentences for the podcast profile. Use only the supplied fact IDs and their content. Do not generalize episode-level facts to the whole show. Every sentence must include one or more exact fact IDs in fact_ids. Do not introduce any name, number, date, or Latin term absent from those facts. No promotional language."""
+    result = gemini_request_json(prompt, {"facts": allowed}, PROSE_SCHEMA, 1600)
+    verified, mapping = [], []
+    for row in result.get("sentences", []) if isinstance(result, dict) else []:
+        sentence = str(row.get("text") or "").strip()
+        ids = row.get("fact_ids") if isinstance(row.get("fact_ids"), list) else []
+        indexed = {f["id"]: f for f in usable}
+        if not sentence or not ids or any(i not in indexed for i in ids):
+            continue
+        evidence_text = " ".join(indexed[i]["value"] + " " + indexed[i]["text"] for i in ids)
+        # Names/numbers/Latin words must be traceable to the cited fact payload.
+        numbers = re.findall(r"\\d+", sentence)
+        latin = re.findall(r"\\b[A-Za-z][A-Za-z0-9._+-]*\\b", sentence)
+        if any(n not in evidence_text for n in numbers) or any(x.casefold() not in evidence_text.casefold() for x in latin):
+            continue
+        check = gemini_request_json(
+            "Verify whether the Persian sentence is fully supported by the supplied facts. Reject any inference or overgeneralization. Return supported=false unless every factual clause is directly supported.",
+            {"sentence": sentence, "facts": [indexed[i] for i in ids]},
+            VERIFY_SCHEMA, 300,
+        )
+        if check.get("supported") is True:
+            verified.append(sentence)
+            mapping.append({"sentence": sentence, "fact_ids": ids})
+    return "\n\n".join(verified), mapping
+
+
 def gemini(meta, body, sources, episodes):
     key = os.getenv("GEMINI_API_KEY", "")
     if not key:
