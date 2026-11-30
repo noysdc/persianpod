@@ -376,6 +376,48 @@ def has_redundant_sentence(body, addition):
     return False
 
 
+def remove_redundant_sentences(body, addition):
+    """Keep genuinely new sentences while dropping paraphrases of existing page text."""
+    stopwords = {
+        "این", "آن", "برای", "درباره", "دربارۀ", "است", "هست", "باشد", "میباشد",
+        "شود", "شده", "کرده", "میکند", "می‌کند", "می‌شود", "یک", "از", "به",
+        "در", "با", "و", "یا", "که", "را", "تا", "هم", "نیز", "اما", "اگر",
+        "the", "and", "for", "with", "from", "this", "that", "are", "was",
+    }
+
+    def tokens(value):
+        value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", value)
+        value = re.sub(r"\[[^]]+\]", "", value)
+        return {
+            word.lower()
+            for word in re.findall(r"[\wآ-ی]{3,}", value)
+            if word.lower() not in stopwords
+        }
+
+    old_sentences = [
+        tokens(part) for part in re.split(r"(?<=[.!؟])\s+|\n+", body)
+    ]
+    kept, removed = [], 0
+    for sentence in re.split(r"(?<=[.!؟])\s+|\n+", addition.strip()):
+        if not sentence.strip():
+            continue
+        candidate = tokens(sentence)
+        duplicate = False
+        if len(candidate) >= 5:
+            for previous in old_sentences:
+                if len(previous) < 5:
+                    continue
+                shared = len(candidate & previous)
+                if shared >= 5 and shared / min(len(candidate), len(previous)) >= 0.52:
+                    duplicate = True
+                    break
+        if duplicate:
+            removed += 1
+        else:
+            kept.append(sentence.strip())
+    return "\n".join(kept), removed
+
+
 def managed_section(body):
     pattern = re.compile(r"(?m)^" + re.escape(MANAGED_HEADING) + r"\s*$")
     match = pattern.search(body)
@@ -433,6 +475,7 @@ def gemini(meta, body, sources, episodes):
 - اطلاعات سطح channel را از اطلاعات سطح item/episode جدا نگه دار. اطلاعات عمومی کانال در معرفی تکمیلی؛ اطلاعات قسمت‌ها فقط وقتی واقعاً ارزش معرفی دارند در قالب نمونه‌های مشخص و بدون تعمیم.
 - داده‌های مفید می‌توانند شامل توضیح و خلاصه کامل کانال، عنوان/زیرعنوان، نام سازنده/مالک عمومی، زبان، دسته‌بندی‌های رسمی RSS، نوع برنامه (episodic/serial)، مجوز، شناسه عمومی پادکست، اطلاعات حمایت مالی، افراد/نقش‌ها، اطلاعات مکان، و قابلیت‌های RSS مانند transcript یا chapters باشند؛ فقط اگر واقعاً در فید وجود دارند.
 - فیلدهای فنی، آدرس فایل صوتی، URL خام، ایمیل خصوصی/تماس مدیریتی، شناسه‌های نامفهوم، تنظیمات داخلی میزبان، و داده‌های بی‌فایده برای معرفی عمومی را وارد متن نکن.
+- در متن پیشنهادی هرگز درباره RSS، فید، منبع، فایل صوتی یا روش استخراج اطلاعات حرف نزن؛ فقط اطلاعات مربوط به خود پادکست را بنویس.
 - اگر عنوان، توضیح، زبان، سازنده یا دسته‌بندی در صفحه فعلی موجود است، دوباره تکرارش نکن؛ فقط جزئیات تازه را اضافه کن.
 - هیچ اطلاعاتی را حدس نزن و از داده ناقص نتیجه‌گیری نکن. برای مثال از چند اپیزود اخیر درباره کل محتوای پادکست حکم کلی نده.
 - آمار تعداد قسمت، تاریخ آخرین قسمت و وضعیت فعالیت توسط سیستم RSS جداگانه مدیریت می‌شوند؛ آن‌ها را در متن تکمیلی تکرار نکن.
@@ -507,7 +550,11 @@ def gemini(meta, body, sources, episodes):
     if URL.search(addition):
         return None, "متن تکمیلی شامل URL است"
     if re.search(r"(?i)\b(?:rss|feed)\b|فید|فایل صوتی|\.mp3|\.m4a", addition):
-        return None, "متن تکمیلی شامل اشاره ممنوع به فید یا فایل صوتی است"
+        return {
+            "decision": "no_change",
+            "summary": "پیشنهاد مدل به‌جای معرفی پادکست به منبع یا فایل صوتی اشاره داشت؛ چنین متنی وارد صفحه نشد.",
+            "used": [],
+        }, None
     count = len(re.findall(r"[\wآ-ی]+", addition))
     if count < 8:
         return {
@@ -517,20 +564,33 @@ def gemini(meta, body, sources, episodes):
         }, None
     if count > 180:
         return None, "متن تکمیلی بیش از حد طولانی است"
-    existing_words = set(re.findall(r"[\wآ-ی]{4,}", body.lower()))
-    new_words = set(re.findall(r"[\wآ-ی]{4,}", addition.lower()))
-    if new_words and len(existing_words & new_words) / max(1, len(new_words)) > 0.72:
-        return None, "متن پیشنهادی بیش از حد با معرفی فعلی هم‌پوشانی دارد"
-    # Catch paraphrased repetition sentence-by-sentence, even when the full paragraph adds extra words.
-    if has_redundant_sentence(body, addition):
-        return None, "متن پیشنهادی دست‌کم یک جمله تکراری یا بازگویی معرفی/اپیزودهای موجود دارد"
-    old_sentences = [set(re.findall(r"[\wآ-ی]{4,}", part.lower())) for part in re.split(r"(?<=[.!؟])\s+|\n+", body)]
-    for sentence in re.split(r"(?<=[.!؟])\s+|\n+", addition):
-        candidate = set(re.findall(r"[\wآ-ی]{4,}", sentence.lower()))
-        if len(candidate) < 7:
-            continue
-        if any(len(candidate & previous) / max(1, len(candidate)) >= 0.68 for previous in old_sentences if len(previous) >= 5):
-            return None, "حداقل یک جمله پیشنهادی اطلاعات معرفی یا اپیزودهای فعلی را تکرار می‌کند"
+    addition, removed_duplicates = remove_redundant_sentences(body, addition)
+    if not addition.strip():
+        return {
+            "decision": "no_change",
+            "summary": "پس از حذف جمله‌های تکراری، اطلاعات تازه و مستقلی برای افزودن به صفحه باقی نماند.",
+            "used": [],
+        }, None
+    count = len(re.findall(r"[\wآ-ی]+", addition))
+    if count < 8:
+        return {
+            "decision": "no_change",
+            "summary": "اطلاعات تازه و مفید کافی برای افزودن به صفحه وجود نداشت.",
+            "used": [],
+        }, None
+    if count > 180:
+        return None, "متن تکمیلی بیش از حد طولانی است"
+    remaining_groups = re.findall(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", addition)
+    remaining_ids = set()
+    for group in remaining_groups:
+        remaining_ids.update(re.findall(r"S\d{2}", group))
+    if not remaining_ids or not remaining_ids.issubset(known_ids):
+        return {
+            "decision": "no_change",
+            "summary": "پس از حذف موارد تکراری، ادعای تازه‌ی قابل استناد باقی نماند.",
+            "used": [],
+        }, None
+    used = sorted(remaining_ids)
     source_urls = {source["id"]: source["url"] for source in sources}
     def link_citations(match):
         ids = re.findall(r"S\d{2}", match.group(1))
@@ -541,7 +601,10 @@ def gemini(meta, body, sources, episodes):
     return {
         "decision": "update",
         "additional_markdown": addition.strip(),
-        "summary": str(result.get("summary") or "اطلاعات تکمیلی مستند پیشنهاد شد"),
+        "summary": (
+            "اطلاعات تازه و غیرتکراری از RSS برای تکمیل معرفی پیشنهاد شد."
+            if removed_duplicates else str(result.get("summary") or "اطلاعات تکمیلی مستند پیشنهاد شد")
+        ),
         "used": used,
     }, None
 
