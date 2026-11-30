@@ -1,0 +1,89 @@
+name: 20 Podcast profile maintenance
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Preview only, or prepare a review pull request"
+        type: choice
+        options: [preview, apply]
+        default: preview
+        required: true
+      limit:
+        description: "Maximum podcasts in this run (hard cap 50)"
+        type: number
+        default: 10
+        required: true
+      test_mode:
+        description: "Initial 10-page test set; NOYS stays protected"
+        type: boolean
+        default: true
+        required: true
+  schedule:
+    - cron: "40 5 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: podcast-profile-maintenance
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PROFILE_MODE: ${{ github.event_name == 'schedule' && 'preview' || inputs.mode || 'preview' }}
+      PROFILE_LIMIT: ${{ github.event_name == 'schedule' && '50' || inputs.limit || '10' }}
+      PROFILE_TEST: ${{ github.event_name == 'schedule' && 'false' || inputs.test_mode || 'true' }}
+      PROFILE_AUTO_APPLY: ${{ vars.PROFILE_AUTO_APPLY || '0' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+      GEMINI_SEARCH_ENABLED: ${{ vars.GEMINI_SEARCH_ENABLED || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependency
+        run: pip install pyyaml
+      - name: Run safe profile review
+        run: python scripts/update_podcast_profiles.py
+      - name: Upload review report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podcast-profile-review-${{ github.run_number }}
+          path: |
+            profile-maintenance-report.md
+            profile-maintenance-proposals.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Persist review cursor
+        if: success()
+        run: |
+          git config user.name "persianpod-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _data/profile_maintenance_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: advance podcast profile review queue"
+          git push origin master
+      - name: Create review pull request for proposed page changes
+        if: success() && env.PROFILE_MODE == 'apply'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: bot/podcast-profile-maintenance
+          delete-branch: true
+          commit-message: "content: improve podcast profile pages"
+          title: "Review: podcast profile updates"
+          body: |
+            این PR تغییرات پیشنهادی سیستم به‌روزرسانی معرفی پادکست‌ها را آماده کرده است.
+            لطفاً متن‌ها و منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
+            Front Matter فقط در فیلدهای مجاز آماری تغییر می‌کند؛ RSS و لینک فایل صوتی به متن عمومی اضافه نمی‌شوند.
+          add-paths: |
+            _podcasts/*.md
