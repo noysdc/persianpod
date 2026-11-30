@@ -19,6 +19,8 @@ from update_podcast_profiles import (
     select_fact_analysis_episodes,
     reduce_profile_facts,
     compose_profile_markdown,
+    retry_after_seconds,
+    verified_intro_and_format,
 )
 
 
@@ -284,7 +286,7 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         self.assertTrue({f"E{i:03d}" for i in range(240, 300)}.issubset(ids))
         self.assertTrue({f"E{i:03d}" for i in range(10)}.issubset(ids))
         self.assertIn("E150", ids)
-        self.assertLessEqual(1 + (len(selected) + 11) // 12, 10)
+        self.assertLessEqual(1 + (len(selected) + 19) // 20, 7)
 
     def test_snapshot_keeps_all_300_episodes_with_stable_ids(self):
         items = "".join(
@@ -351,11 +353,13 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
             return {"facts": []}
         with patch("update_podcast_profiles.gemini_request_json", side_effect=fake_request):
             extract_rss_facts(source)
-        self.assertEqual(len(captured), 10)
+        self.assertEqual(len(captured), 7)
         coverage = source["fact_analysis_coverage"]
         self.assertEqual(coverage["analyzed_episode_count"], 108)
         self.assertEqual(coverage["snapshot_episode_count"], 300)
-        self.assertLessEqual(coverage["total_fact_calls"], 10)
+        self.assertEqual(coverage["episode_batch_calls"], 6)
+        self.assertEqual(coverage["total_fact_calls"], 7)
+        self.assertLessEqual(coverage["total_fact_calls"], 7)
         selected_ids = set(coverage["episode_ids"])
         self.assertIn("E150", selected_ids)
         self.assertTrue({f"E{i:03d}" for i in range(240, 300)}.issubset(selected_ids))
@@ -453,6 +457,33 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         accepted, rejected = validate_fact_records(facts, source, "")
         self.assertEqual(accepted, [])
         self.assertEqual(len(rejected), 1)
+
+
+    def test_retry_after_header_is_respected(self):
+        from unittest.mock import Mock
+        error = Mock()
+        error.headers = {"Retry-After": "42"}
+        self.assertEqual(retry_after_seconds(error, 15), 42.0)
+
+    def test_sentence_verification_is_batched_into_one_request(self):
+        facts = [
+            {"id": "F001", "kind": "topic", "value": "تاریخ", "text": "موضوع تاریخ", "status": "accepted"},
+            {"id": "F002", "kind": "guest", "value": "سارا", "text": "مهمان", "status": "accepted"},
+        ]
+        prose = {"sentences": [
+            {"text": "این برنامه درباره تاریخ است.", "fact_ids": ["F001"]},
+            {"text": "سارا مهمان برنامه است.", "fact_ids": ["F002"]},
+        ]}
+        verified = {"results": [
+            {"supported": True, "reason": ""},
+            {"supported": False, "reason": "unsupported"},
+        ]}
+        with patch("update_podcast_profiles.gemini_request_json", side_effect=[prose, verified]) as mocked:
+            text, mapping = verified_intro_and_format(facts)
+        self.assertEqual(mocked.call_count, 2)
+        self.assertIn("تاریخ", text)
+        self.assertNotIn("سارا", text)
+        self.assertEqual(len(mapping), 1)
 
 
 if __name__ == "__main__":

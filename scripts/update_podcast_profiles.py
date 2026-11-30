@@ -2,6 +2,7 @@
 """Safe, evidence-led maintenance for existing PersianPod podcast profiles."""
 import argparse
 import datetime as dt
+import email.utils
 import html
 import hashlib
 import statistics
@@ -669,12 +670,18 @@ def retry_after_seconds(error, fallback):
         try:
             return max(0.0, float(header.strip()))
         except (TypeError, ValueError):
-            pass
+            try:
+                retry_at = email.utils.parsedate_to_datetime(header)
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+                return max(0.0, (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds())
+            except (TypeError, ValueError, OverflowError):
+                pass
     try:
         detail = error.read(1200).decode(errors="replace")
     except Exception:
         detail = ""
-    match = re.search(r'"retryDelay"\\s*:\\s*"([0-9.]+)s"', detail)
+    match = re.search(r'"retryDelay"\s*:\s*"([0-9.]+)s"', detail)
     return max(0.0, float(match.group(1))) if match else (fallback, detail)
 
 
@@ -731,6 +738,8 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
             return json.loads(raw)
         except urllib.error.HTTPError as exc:
             if exc.code == 429:
+                if _ACTIVE_GEMINI_METRICS is not None:
+                    _ACTIVE_GEMINI_METRICS["429_responses"] += 1
                 fallback = backoff[min(quota_retries, len(backoff) - 1)]
                 retry_value = retry_after_seconds(exc, fallback)
                 if isinstance(retry_value, tuple):
@@ -739,8 +748,6 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
                     wait_seconds, detail = retry_value, ""
                 if quota_retries >= 5:
                     raise RuntimeError("QUOTA_429 پس از پنج تلاش مجدد: " + detail[:1000])
-                if _ACTIVE_GEMINI_METRICS is not None:
-                    _ACTIVE_GEMINI_METRICS["429_responses"] += 1
                 gemini_wait(wait_seconds)
                 quota_retries += 1
                 continue
@@ -752,7 +759,7 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:250]}")
         except (TimeoutError, urllib.error.URLError) as exc:
             if transient_retries < 2:
-                time.sleep((3, 8)[transient_retries])
+                gemini_wait((3, 8)[transient_retries])
                 transient_retries += 1
                 continue
             raise RuntimeError(f"ارتباط با Gemini پس از سه تلاش ناموفق بود: {exc}")
@@ -1536,11 +1543,14 @@ def main():
         f"- حالت: {args.mode}{' (آزمایشی؛ فقط پیش‌نمایش)' if args.test else ''}",
         f"- تعداد انتخاب‌شده: {len(selected)} از سقف {limit}",
         f"- مدل: {MODEL if os.getenv('GEMINI_API_KEY') else 'کلید Gemini تنظیم نشده'}",
+        f"- مکث بین درخواست‌های Gemini: {GEMINI_REQUEST_DELAY_SECONDS:g} ثانیه",
         "- محدوده تغییر متن: فقط بخش اختصاصی «اطلاعات تکمیلی»؛ متن دستی و فهرست اپیزودها حفظ می‌شوند.",
         "", "## نتیجه‌ها", "",
     ]
     results, changed_files = [], []
-    quota_stop = False
+    processed_slugs, incomplete_slugs = [], []
+    aggregate_metrics = {"requests": 0, "429_responses": 0, "wait_seconds": 0.0}
+    global _ACTIVE_GEMINI_METRICS
 
     for index, page in enumerate(selected, 1):
         slug, meta, body, raw = page["slug"], page["meta"], page["body"], page["raw"]
@@ -1552,6 +1562,8 @@ def main():
         # RSS is the only evidence source; never supplement it with a local episode cache.
         episodes = sources[0].get("episodes", []) if sources else []
         proposal, error = None, None
+        podcast_metrics = {"requests": 0, "429_responses": 0, "wait_seconds": 0.0}
+        _ACTIVE_GEMINI_METRICS = podcast_metrics
 
         if not os.getenv("GEMINI_API_KEY"):
             error = "کلید Gemini تنظیم نشده"
@@ -1565,12 +1577,10 @@ def main():
                 error = None
             except RuntimeError as exc:
                 error = str(exc)
-                if error.startswith("QUOTA_429"):
-                    quota_stop = True
+
             except Exception as exc:
                 error = f"خطای pipeline نسخه ۲: {type(exc).__name__}: {exc}"
-            time.sleep(1)
-
+        
         decision = "skipped"
         summary = "به‌دلیل نبود شواهد یا خطای فنی، این صفحه فعلاً بدون تصمیم محتوایی باقی ماند"
         used_sources, final_body, section_changed = [], body, False
@@ -1589,6 +1599,13 @@ def main():
             page["path"].write_text(proposed_page, encoding="utf-8")
             changed_files.append(str(page["path"].relative_to(ROOT)))
 
+        incomplete = proposal is None and bool(error)
+        if incomplete:
+            incomplete_slugs.append(slug)
+        else:
+            processed_slugs.append(slug)
+        for metric_key in ("requests", "429_responses", "wait_seconds"):
+            aggregate_metrics[metric_key] += podcast_metrics[metric_key]
         retryable_failure = has_retryable_source_failure(source_errors) or (
             proposal is None and bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
         )
@@ -1629,6 +1646,8 @@ def main():
             "proposed_stats_changes": stat_changes,
             "applied_stats_changes": stat_changes if apply_changes else [],
             "retryable_failure": retryable_failure,
+            "incomplete": incomplete,
+            "gemini_metrics": {**podcast_metrics, "model": MODEL},
             "additional_section_changed": section_changed,
             "source_ids": used_sources,
             "sources": [{"id": item["id"], "url": item["url"]} for item in sources],
@@ -1656,6 +1675,8 @@ def main():
             f"- بخش تکمیلی: {'پیشنهاد تازه دارد' if section_changed else 'بدون پیشنهاد تغییر'}",
             f"- تصمیم محتوایی: **{decision}**",
             f"- امکان تلاش مجدد در اجرای بعدی: {'بله؛ خطای موقت' if retryable_failure else 'طبق روال عادی صف'}",
+            f"- درخواست‌های Gemini: {podcast_metrics['requests']} | پاسخ‌های ۴۲۹: {podcast_metrics['429_responses']} | مجموع انتظار: {podcast_metrics['wait_seconds']:.1f} ثانیه | مدل: {MODEL}",
+            f"- وضعیت پردازش: {'ناتمام' if incomplete else 'تکمیل‌شده'}",
             f"- توضیح: {summary}",
             f"- منابع استفاده‌شده: {', '.join(used_sources) if used_sources else 'هیچ‌کدام'}",
             f"- منابع قابل‌خواندن: {len(sources)}",
@@ -1678,10 +1699,20 @@ def main():
             "",
         ])
         report.append("")
-        if quota_stop:
-            report.extend(["**توقف ایمن:** Gemini خطای سهمیه 429 داد؛ پادکست‌های باقی‌مانده انتخاب یا پردازش نشدند.", ""])
-            break
 
+
+    report.extend([
+        "## جمع‌بندی اجرا", "",
+        f"- Slugهای تکمیل‌شده: {', '.join(processed_slugs) if processed_slugs else 'هیچ‌کدام'}",
+        f"- Slugهای ناتمام: {', '.join(incomplete_slugs) if incomplete_slugs else 'هیچ‌کدام'}",
+        f"- Slugهای درخواستیِ پیدا‌نشده: {', '.join(missing_slugs) if missing_slugs else 'هیچ‌کدام'}",
+        f"- مجموع درخواست‌های Gemini: {aggregate_metrics['requests']}",
+        f"- مجموع پاسخ‌های ۴۲۹: {aggregate_metrics['429_responses']}",
+        f"- مجموع زمان انتظار: {aggregate_metrics['wait_seconds']:.1f} ثانیه",
+        f"- مدل Gemini: {MODEL}",
+        f"- مکث تنظیم‌شده بین درخواست‌ها: {GEMINI_REQUEST_DELAY_SECONDS:g} ثانیه",
+        "",
+    ])
     if not apply_changes:
         report.extend([
             "## توجه درباره پیش‌نمایش", "",
@@ -1697,7 +1728,7 @@ def main():
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
-    print(f"Selected={len(selected)} processed={len(results)} applied={len(changed_files)} quota_stop={quota_stop}")
+    print(f"Selected={len(selected)} processed={len(processed_slugs)} incomplete={len(incomplete_slugs)} applied={len(changed_files)}")
     return 0
 
 
