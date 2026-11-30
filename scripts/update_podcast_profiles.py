@@ -581,7 +581,7 @@ def strip_sensitive_rss_text(value):
     """Remove URLs and email addresses before any RSS text reaches Gemini."""
     value = str(value or "")
     value = URL.sub("[نشانی حذف شد]", value)
-    value = re.sub(r"(?i)\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b", "[ایمیل حذف شد]", value)
+    value = re.sub(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", "[ایمیل حذف شد]", value)
     return value[:4000]
 
 
@@ -655,7 +655,7 @@ def extract_rss_facts(source):
     for item in source.get("channel_metadata", []):
         label = strip_sensitive_rss_text(item.get("label", ""))
         value = strip_sensitive_rss_text(item.get("value", ""))
-        if value and value != "[نشانی حذف شد]" and not re.search(r"\\[ایمیل حذف شد\\]", value):
+        if value and value != "[نشانی حذف شد]" and not re.search(r"\[ایمیل حذف شد\]", value):
             channel_rows.append({"label": label, "value": value})
     episodes = []
     for ep in source.get("episodes", []):
@@ -717,7 +717,7 @@ def validate_fact_records(facts, source, existing_body=""):
             reason = "فیلد الزامی خالی است"
         elif URL.search(value + " " + text_value) or re.search(r"(?i)[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}", value + " " + text_value):
             reason = "Fact شامل URL یا ایمیل است"
-        elif re.search(r"(?i)\\b(?:subscribe|buy now|limited offer|sponsor)\\b|همین حالا بخرید|فرصت محدود|تبلیغ", value + " " + text_value):
+        elif re.search(r"(?i)\b(?:subscribe|buy now|limited offer|sponsor)\b|همین حالا بخرید|فرصت محدود|تبلیغ", value + " " + text_value):
             reason = "متن تبلیغاتی یا دعوت به اقدام است"
         elif scope == "channel":
             if normalize_evidence_text(quote) not in [normalize_evidence_text(v) for v in channel_values]:
@@ -835,8 +835,8 @@ def verified_intro_and_format(facts):
             continue
         evidence_text = " ".join(indexed[i]["value"] + " " + indexed[i]["text"] for i in ids)
         # Names/numbers/Latin words must be traceable to the cited fact payload.
-        numbers = re.findall(r"\\d+", sentence)
-        latin = re.findall(r"\\b[A-Za-z][A-Za-z0-9._+-]*\\b", sentence)
+        numbers = re.findall(r"\d+", sentence)
+        latin = re.findall(r"\b[A-Za-z][A-Za-z0-9._+-]*\b", sentence)
         if any(n not in evidence_text for n in numbers) or any(x.casefold() not in evidence_text.casefold() for x in latin):
             continue
         check = gemini_request_json(
