@@ -1276,8 +1276,8 @@ def score_profile_sample(proposal, source, markdown):
         if latest.tzinfo is None:
             latest = latest.replace(tzinfo=dt.timezone.utc)
         age_days = max(0, (dt.datetime.now(dt.timezone.utc) - latest).days)
-    sentences = [x for x in re.split(r"(?<=[.!؟])\\s+|\\n+", markdown) if x.strip()]
-    headings = len(re.findall(r"(?m)^###\\s+", markdown))
+    sentences = [x for x in re.split(r"(?<=[.!؟])\s+|\n+", markdown) if x.strip()]
+    headings = len(re.findall(r"(?m)^###\s+", markdown))
     return {
         "accuracy": 2 if accepted_count and not rejected else (1 if accepted_count else 0),
         "recency": 2 if age_days is not None and age_days <= 90 else (1 if age_days is not None and age_days <= 365 else 0),
