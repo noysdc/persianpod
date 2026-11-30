@@ -217,7 +217,7 @@ def has_redundant_sentence(body, addition):
     }
 
     def tokens(value):
-        value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\\1", value)
+        value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", value)
         value = re.sub(r"\[[^]]+\]", "", value)
         return {
             word.lower()
