@@ -550,6 +550,24 @@ def word_count(text):
     return len(re.findall(r"[\wآ-ی]+", text))
 
 
+def apply_cooldown_active(entry, now):
+    """Only a completed Apply review may defer a podcast from the next Apply queue."""
+    if not isinstance(entry, dict) or entry.get("last_mode") != "apply":
+        return False
+    try:
+        if entry.get("last_reviewed_at"):
+            reviewed = dt.datetime.fromisoformat(entry["last_reviewed_at"].replace("Z", "+00:00"))
+            if (now - reviewed).days < 30:
+                return True
+        if entry.get("last_attempt_at"):
+            attempted = dt.datetime.fromisoformat(entry["last_attempt_at"].replace("Z", "+00:00"))
+            if (now - attempted).days < 7:
+                return True
+    except Exception:
+        return False
+    return False
+
+
 def select_test(pages, limit):
     """Choose a deterministic, spread-out sample; always include the agreed test case."""
     ordered = sorted(pages, key=lambda item: (item["words"], item["slug"]))
@@ -612,18 +630,9 @@ def main():
         due = []
         for page in pages:
             entry = state.get(page["slug"], {})
-            try:
-                retryable_failure = entry.get("retryable_failure", False)
-                if not retryable_failure and entry.get("last_reviewed_at"):
-                    reviewed = dt.datetime.fromisoformat(entry["last_reviewed_at"].replace("Z", "+00:00"))
-                    if (now - reviewed).days < 30:
-                        continue
-                if not retryable_failure and entry.get("last_attempt_at"):
-                    attempted = dt.datetime.fromisoformat(entry["last_attempt_at"].replace("Z", "+00:00"))
-                    if (now - attempted).days < 7:
-                        continue
-            except Exception:
-                pass
+            retryable_failure = entry.get("retryable_failure", False) if isinstance(entry, dict) else False
+            if not retryable_failure and apply_cooldown_active(entry, now):
+                continue
             due.append(page)
         due.sort(key=lambda page: (state.get(page["slug"], {}).get("last_reviewed_at", ""), page["words"], page["slug"]))
         selected = due[:limit]
@@ -683,16 +692,19 @@ def main():
             page["path"].write_text(proposed_page, encoding="utf-8")
             changed_files.append(str(page["path"].relative_to(ROOT)))
 
-        entry = state.setdefault(slug, {})
-        entry["last_attempt_at"] = stamp()
-        if proposal is not None:
-            entry["last_reviewed_at"] = stamp()
         retryable_failure = has_retryable_source_failure(source_errors) or (
             proposal is None and bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
         )
-        entry["retryable_failure"] = retryable_failure
-        entry["last_result"] = decision
-        entry["last_error"] = error or ""
+        # Preview must not advance the review cursor or block a later Apply of the same sample.
+        if args.mode == "apply":
+            entry = state.setdefault(slug, {})
+            entry["last_mode"] = "apply"
+            entry["last_attempt_at"] = stamp()
+            if proposal is not None:
+                entry["last_reviewed_at"] = stamp()
+            entry["retryable_failure"] = retryable_failure
+            entry["last_result"] = decision
+            entry["last_error"] = error or ""
         results.append({
             "slug": slug,
             "file": str(page["path"].relative_to(ROOT)),
