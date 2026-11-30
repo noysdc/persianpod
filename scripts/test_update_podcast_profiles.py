@@ -1,5 +1,4 @@
 import unittest
-import urllib.error
 from unittest.mock import patch
 
 from update_podcast_profiles import (
@@ -41,22 +40,6 @@ SAMPLE_RSS = """<?xml version="1.0" encoding="UTF-8"?>
 </rss>""".encode("utf-8")
 
 
-class FakeResponse:
-    headers = {"Content-Type": "application/rss+xml; charset=utf-8"}
-
-    def __init__(self, data=SAMPLE_RSS):
-        self.data = data
-
-    def read(self, _limit):
-        return self.data
-
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *_args):
-        return False
-
-
 class RSSMetadataTests(unittest.TestCase):
     def test_extracts_channel_and_episode_fields_from_rss(self):
         parsed = parse_rss_metadata(SAMPLE_RSS)
@@ -79,7 +62,7 @@ class RSSMetadataTests(unittest.TestCase):
         self.assertNotIn("audio", str(episode).lower())
 
     def test_uses_only_the_rss_url_as_source(self):
-        with patch("update_podcast_profiles.urllib.request.urlopen", return_value=FakeResponse()) as fetch:
+        with patch("update_podcast_profiles.rss_collector.fetch", return_value=SAMPLE_RSS) as fetch:
             sources, errors = get_sources({"rss": "https://example.test/feed.xml"})
 
         self.assertEqual(errors, [])
@@ -87,15 +70,13 @@ class RSSMetadataTests(unittest.TestCase):
         self.assertEqual(sources[0]["id"], "S01")
         self.assertEqual(sources[0]["source_type"], "podcast_rss")
         self.assertEqual(sources[0]["url"], "https://example.test/feed.xml")
-        self.assertEqual(fetch.call_count, 1)
-        request = fetch.call_args.args[0]
-        self.assertEqual(request.full_url, "https://example.test/feed.xml")
+        fetch.assert_called_once_with("https://example.test/feed.xml")
 
     def test_retries_temporary_rss_error_then_succeeds(self):
-        temporary = urllib.error.URLError("temporary DNS failure")
+        temporary = RuntimeError("temporary DNS failure")
         with patch("update_podcast_profiles.time.sleep"), patch(
-            "update_podcast_profiles.urllib.request.urlopen",
-            side_effect=[temporary, FakeResponse()],
+            "update_podcast_profiles.rss_collector.fetch",
+            side_effect=[temporary, SAMPLE_RSS],
         ) as fetch:
             sources, errors = get_sources({"rss": "https://example.test/feed.xml"})
 
