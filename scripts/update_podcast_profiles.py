@@ -468,13 +468,14 @@ def main():
         for page in pages:
             entry = state.get(page["slug"], {})
             try:
-                if entry.get("last_reviewed_at"):
+                retryable_failure = entry.get("retryable_failure", False)
+                if not retryable_failure and entry.get("last_reviewed_at"):
                     reviewed = dt.datetime.fromisoformat(entry["last_reviewed_at"].replace("Z", "+00:00"))
                     if (now - reviewed).days < 30:
                         continue
-                if entry.get("last_attempt_at"):
+                if not retryable_failure and entry.get("last_attempt_at"):
                     attempted = dt.datetime.fromisoformat(entry["last_attempt_at"].replace("Z", "+00:00"))
-                    if (now - attempted).days < 7 and not entry.get("retryable_failure", False):
+                    if (now - attempted).days < 7:
                         continue
             except Exception:
                 pass
@@ -541,9 +542,8 @@ def main():
         entry["last_attempt_at"] = stamp()
         if proposal is not None:
             entry["last_reviewed_at"] = stamp()
-        retryable_failure = proposal is None and (
-            has_retryable_source_failure(source_errors)
-            or bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
+        retryable_failure = has_retryable_source_failure(source_errors) or (
+            proposal is None and bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
         )
         entry["retryable_failure"] = retryable_failure
         entry["last_result"] = decision
