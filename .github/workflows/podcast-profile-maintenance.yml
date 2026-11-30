@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/update_podcast_profiles.py
+      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
@@ -18,7 +19,7 @@ on:
         default: 10
         required: true
       test_mode:
-        description: "Initial 10-page test set; NOYS stays protected"
+        description: "Use the deterministic initial test sample; NOYS stays protected"
         type: boolean
         default: true
         required: true
@@ -34,19 +35,19 @@ concurrency:
 jobs:
   maintain:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     env:
-      PROFILE_MODE: ${{ github.event_name == 'schedule' && 'preview' || inputs.mode || 'preview' }}
-      PROFILE_LIMIT: ${{ github.event_name == 'schedule' && '50' || inputs.limit || '10' }}
-      PROFILE_TEST: ${{ github.event_name == 'schedule' && 'false' || (github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode)) || 'true' }}
+      PROFILE_MODE: ${{ inputs.mode || 'preview' }}
+      PROFILE_LIMIT: ${{ inputs.limit || '10' }}
+      PROFILE_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode) || 'true' }}
       PROFILE_AUTO_APPLY: ${{ vars.PROFILE_AUTO_APPLY || '0' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
-      GEMINI_SEARCH_ENABLED: ${{ vars.GEMINI_SEARCH_ENABLED || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: master
+          ref: ${{ github.ref }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -64,19 +65,29 @@ jobs:
             profile-maintenance-proposals.json
           if-no-files-found: warn
           retention-days: 30
-      - name: Persist review cursor
+      - name: Persist review cursor safely
         if: success()
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "persianpod-bot"
           git config user.email "actions@users.noreply.github.com"
           git add _data/profile_maintenance_state.json
           git diff --cached --quiet && exit 0
           git commit -m "chore: advance podcast profile review queue"
-          for i in 1 2 3 4; do
-            git pull --rebase origin master && git push origin HEAD:master && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((i * 5))
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$TARGET_BRANCH"
+            if ! git rebase "origin/$TARGET_BRANCH"; then
+              git rebase --abort 2>/dev/null || true
+              echo "Could not rebase review state safely; leaving remote untouched."
+              exit 1
+            fi
+            if git push origin "HEAD:$TARGET_BRANCH"; then
+              exit 0
+            fi
+            sleep $((attempt * 4))
           done
+          echo "Could not persist review state after five attempts."
           exit 1
       - name: Create review pull request for proposed page changes
         if: success() && env.PROFILE_MODE == 'apply'
@@ -84,12 +95,13 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: bot/podcast-profile-maintenance
+          base: master
           delete-branch: true
           commit-message: "content: improve podcast profile pages"
           title: "Review: podcast profile updates"
           body: |
-            این PR تغییرات پیشنهادی سیستم به‌روزرسانی معرفی پادکست‌ها را آماده کرده است.
-            لطفاً متن‌ها و منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
-            Front Matter فقط در فیلدهای مجاز آماری تغییر می‌کند؛ RSS و لینک فایل صوتی به متن عمومی اضافه نمی‌شوند.
+            این PR فقط بخش «اطلاعات تکمیلی» و فیلدهای آماری مجاز را تغییر می‌دهد.
+            متن دستی، فهرست اپیزودها و لینک‌های فعلی حفظ می‌شوند.
+            لطفاً متن‌ها و ارجاع منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
           add-paths: |
             _podcasts/*.md

@@ -1,196 +1,559 @@
 #!/usr/bin/env python3
-"""Staged PersianPod profile maintenance. Preview is the safe default."""
-import argparse, datetime as dt, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+"""Safe, evidence-led maintenance for existing PersianPod podcast profiles."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import datetime as dt
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 import yaml
 
-ROOT=Path(__file__).resolve().parent.parent
-PODS=ROOT/"_podcasts"; STATS=ROOT/"_data"/"rss_stats.json"
-STATE=ROOT/"_data"/"profile_maintenance_state.json"
-REPORT=ROOT/"profile-maintenance-report.md"; PROPOSALS=ROOT/"profile-maintenance-proposals.json"
-FM=re.compile(r"^---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)",re.S)
-URL=re.compile(r"""https?://[^\s)>\"']+""",re.I)
-PROTECTED={"noys"}; MODEL=os.getenv("GEMINI_MODEL","gemini-3.1-flash-lite")
+ROOT = Path(__file__).resolve().parent.parent
+PODS = ROOT / "_podcasts"
+STATS = ROOT / "_data" / "rss_stats.json"
+STATE = ROOT / "_data" / "profile_maintenance_state.json"
+REPORT = ROOT / "profile-maintenance-report.md"
+PROPOSALS = ROOT / "profile-maintenance-proposals.json"
+FM = re.compile(r"^---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)", re.S)
+URL = re.compile(r"""https?://[^\s)>\"']+""", re.I)
+MANAGED_HEADING = "## اطلاعات تکمیلی"
+PROTECTED = {"noys"}
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
+MAX_SOURCE_COUNT = 5
+RETRYABLE_HTTP = {500, 502, 503, 504}
 
-def load(p,d):
-    try: return json.loads(p.read_text(encoding="utf-8"))
-    except Exception: return d
-def stamp(): return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
-def parse(p):
-    raw=p.read_text(encoding="utf-8"); m=FM.match(raw)
-    if not m: return None
-    try: meta=yaml.safe_load(m.group(1)) or {}
-    except Exception: return None
-    return raw,meta,raw[m.end():],m
-def patch(raw,key,value):
-    m=FM.match(raw)
-    if not m: return raw
-    fm=m.group(1); v=str(value) if isinstance(value,int) else json.dumps(str(value),ensure_ascii=False)
-    line=f"{key}: {v}"; pat=re.compile(rf"^{re.escape(key)}\s*:.*$",re.M)
-    fm=pat.sub(lambda _:line,fm,count=1) if pat.search(fm) else fm.rstrip()+"\n"+line
-    return "---\n"+fm+"\n---"+raw[m.end():]
-def patch_stats(raw,s):
-    changed=[]
-    if isinstance(s.get("episodes"),int):
-        n=patch(raw,"episode_count",s["episodes"])
-        if n!=raw: changed.append("episode_count"); raw=n
-    status={"active":"فعال","inactive":"غیرفعال","stopped":"متوقف شده"}.get(s.get("status"))
-    if status:
-        n=patch(raw,"status",status)
-        if n!=raw: changed.append("status"); raw=n
-    last=s.get("last")
-    if isinstance(last,str) and re.fullmatch(r"\d{4}/\d{2}/\d{2}",last):
-        n=patch(raw,"last_episode_date",last)
-        if n!=raw: changed.append("last_episode_date"); raw=n
-    return raw,changed
-def update_recent(body,recent):
-    titles=[str(x.get("title") or "").strip() for x in recent[:3] if isinstance(x,dict)]
-    titles=[x for x in titles if x]; h=re.search(r"(?im)^##\s+تازه‌ترین قسمت‌ها\s*$",body)
-    if not h or not titles: return body,False
-    nxt=re.search(r"(?m)^##\s+",body[h.end():]); end=h.end()+nxt.start() if nxt else len(body)
-    block="\n\n"+"\n".join("- "+x for x in titles)+"\n\n"
-    if re.sub(r"\s+","",body[h.end():end])==re.sub(r"\s+","",block): return body,False
-    return body[:h.end()]+block+body[end:],True
-class Extract(HTMLParser):
-    def __init__(self): super().__init__(); self.parts=[]; self.skip=0
-    def handle_starttag(self,t,a):
-        if t in ("script","style","noscript"): self.skip+=1
-    def handle_endtag(self,t):
-        if t in ("script","style","noscript") and self.skip: self.skip-=1
-    def handle_data(self,d):
-        if not self.skip:
-            d=re.sub(r"\s+"," ",d).strip()
-            if d: self.parts.append(d)
-def public_source(url):
-    p=urllib.parse.urlparse(url)
-    if p.scheme!="https" or any(x in url.lower() for x in ("/feed",".rss",".mp3",".m4a",".aac",".ogg")): return ""
-    req=urllib.request.Request(url,headers={"User-Agent":"PersianPodResearchBot/1.0 (+https://persianpod.ir)"})
+
+def load(path, default):
     try:
-        with urllib.request.urlopen(req,timeout=10) as r:
-            if "html" not in (r.headers.get("Content-Type") or "").lower(): return ""
-            raw=r.read(200000).decode("utf-8",errors="replace")
-    except Exception: return ""
-    ex=Extract()
-    try: ex.feed(raw)
-    except Exception: return ""
-    return html.unescape(" ".join(ex.parts))[:3500]
-def get_sources(meta):
-    out=[]
-    for k in ("website","castbox_channel","apple_podcasts","spotify","youtube","instagram","telegram","threads"):
-        u=meta.get(k)
-        if isinstance(u,str) and u.startswith("https://"):
-            txt=public_source(u)
-            if txt: out.append({"id":"S%02d"%(len(out)+1),"url":u,"excerpt":txt})
-        if len(out)>=3: break
-    return out
-def get_eps(slug):
-    rows=load(ROOT/"assets"/"eps"/(slug+".json"),[]); out=[]
-    for r in rows[:10] if isinstance(rows,list) else []:
-        if isinstance(r,dict):
-            x={"title":str(r.get("t") or "")[:160]}
-            if r.get("d"): x["description"]=str(r["d"])[:500]
-            if x["title"] or x.get("description"): out.append(x)
-    return out
-def gemini(meta,body,sources,eps):
-    key=os.getenv("GEMINI_API_KEY","")
-    if not key: return None,"GEMINI_API_KEY تنظیم نشده"
-    context={"podcast":{"title":meta.get("title",""),"creator":meta.get("creator",""),"description":meta.get("description",""),"category":meta.get("category","")},"public_sources":sources,"recent_episode_titles_and_descriptions":eps,"current_markdown_body":body}
-    prompt="""ویراستار پژوهشی PersianPod هستی. فقط وقتی شواهد داده‌شده اطلاعات تازه، معتبر و ارزشمند دارند معرفی را تکمیل کن.
-واقعیت، زندگی‌نامه، تاریخ، حساب شبکه اجتماعی یا لینک را حدس نزن. فقط از منابع S01 و ... و توضیحات اپیزودهای ورودی استفاده کن.
-متن دقیق و دستی موجود را حفظ کن؛ صرفاً برای سبک یا SEO بازنویسی نکن. لینک جدید نساز.
-هرگز آدرس RSS، فید یا فایل صوتی را وارد متن نکن. فقط JSON با decision (update/no_change)، updated_body، summary فارسی و used_source_ids برگردان."""
-    reqdata={"system_instruction":{"parts":[{"text":prompt}]},"contents":[{"role":"user","parts":[{"text":json.dumps(context,ensure_ascii=False)}]}],"generationConfig":{"temperature":0.15,"responseMimeType":"application/json","maxOutputTokens":5500}}
-    if os.getenv("GEMINI_SEARCH_ENABLED","0")=="1": reqdata["tools"]=[{"google_search":{}}]
-    endpoint="https://generativelanguage.googleapis.com/v1beta/models/"+MODEL+":generateContent?key="+urllib.parse.quote(key)
-    req=urllib.request.Request(endpoint,data=json.dumps(reqdata).encode(),headers={"Content-Type":"application/json"})
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def stamp():
+    return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def parse(path):
+    raw = path.read_text(encoding="utf-8")
+    match = FM.match(raw)
+    if not match:
+        return None
     try:
-        with urllib.request.urlopen(req,timeout=90) as r: data=json.loads(r.read().decode())
-    except urllib.error.HTTPError as e:
-        msg=e.read(1000).decode(errors="replace")
-        if e.code==429: raise RuntimeError("QUOTA_429 "+msg)
-        return None,"Gemini HTTP "+str(e.code)+": "+msg[:250]
-    except Exception as e: return None,str(e)
-    try:
-        raw_answer="".join(x.get("text","") for x in data["candidates"][0]["content"]["parts"])
-        obj=json.loads(raw_answer)
-        if isinstance(obj,list):
-            obj=next((x for x in obj if isinstance(x,dict) and "decision" in x),None)
-        if not isinstance(obj,dict): return None,"پاسخ Gemini به‌جای شیء JSON ساختار قابل‌قبولی نداشت: "+raw_answer[:350]
-    except Exception as e: return None,"پاسخ Gemini نامعتبر: "+str(e)
-    if obj.get("decision")!="update": return {"decision":"no_change","summary":obj.get("summary","بدون تغییر"),"used_source_ids":[]},None
-    body2=obj.get("updated_body"); used=obj.get("used_source_ids") or []
-    if not isinstance(body2,str) or not used or not set(used).issubset({x["id"] for x in sources}): return None,"پیشنهاد فاقد منبع معتبر است"
-    allowed=set(URL.findall(body))|{x["url"] for x in sources}
-    if set(URL.findall(body2))-allowed: return None,"لینک تأییدنشده در پیشنهاد وجود دارد"
-    if re.search(r"(?i)https?://\S*(/feed|\.rss|\.mp3|\.m4a|\.aac|\.ogg)",body2): return None,"آدرس RSS یا فایل صوتی شناسایی شد"
-    return {"decision":"update","body":body2.rstrip()+"\n","summary":obj.get("summary","معرفی تکمیل شد"),"used":used},None
-def words(s): return len(re.findall(r"[\wآ-ی]+",s))
-def select_test(pages,n):
-    ordered=sorted(pages,key=lambda x:x["words"]); chosen=[]
-    found=next((x for x in pages if x["slug"]=="60-sanih-ktab"),None)
-    if found: chosen.append(found)
-    rest=[x for x in ordered if x not in chosen]; slots=max(0,n-len(chosen))
-    for i in range(slots):
-        if rest:
-            idx=round(i*(len(rest)-1)/max(1,slots-1))
-            if rest[idx] not in chosen: chosen.append(rest[idx])
-    return chosen[:n]
-def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--mode",choices=("preview","apply"),default=os.getenv("PROFILE_MODE","preview")); ap.add_argument("--limit",type=int,default=int(os.getenv("PROFILE_LIMIT","50"))); ap.add_argument("--test",action="store_true",default=os.getenv("PROFILE_TEST","true").lower()=="true"); a=ap.parse_args()
-    limit=max(1,min(50,a.limit))
-    if a.mode=="apply" and os.getenv("PROFILE_AUTO_APPLY")!="1": print("SAFE STOP: PROFILE_AUTO_APPLY is not 1"); return 2
-    stats=load(STATS,{}); state=load(STATE,{})
-    pages=[]
-    for p in sorted(PODS.glob("*.md")):
-        z=parse(p)
-        if not z: continue
-        raw,meta,body,_=z; slug=str(meta.get("slug") or p.stem)
-        if slug in PROTECTED or not meta.get("rss") or meta.get("published") is False: continue
-        pages.append({"path":p,"raw":raw,"meta":meta,"body":body,"slug":slug,"words":words(body)})
-    if a.test: selected=select_test(pages,limit)
+        meta = yaml.safe_load(match.group(1)) or {}
+    except Exception:
+        return None
+    return raw, meta, raw[match.end():], match
+
+
+def patch_front_matter(raw, key, value):
+    """Patch one approved scalar without re-serializing the rest of YAML."""
+    match = FM.match(raw)
+    if not match:
+        return raw
+    fm = match.group(1)
+    rendered = str(value) if isinstance(value, int) else json.dumps(str(value), ensure_ascii=False)
+    line = f"{key}: {rendered}"
+    pattern = re.compile(rf"^{re.escape(key)}\s*:.*$", re.M)
+    if pattern.search(fm):
+        fm = pattern.sub(lambda _: line, fm, count=1)
     else:
-        now=dt.datetime.now(dt.timezone.utc); due=[]
-        for p in pages:
-            e=state.get(p["slug"],{})
+        fm = fm.rstrip() + "\n" + line
+    return "---\n" + fm + "\n---" + raw[match.end():]
+
+
+def patch_stats(raw, stats):
+    changes = []
+    if isinstance(stats.get("episodes"), int) and not isinstance(stats.get("episodes"), bool):
+        updated = patch_front_matter(raw, "episode_count", stats["episodes"])
+        if updated != raw:
+            changes.append("episode_count")
+            raw = updated
+    status = {"active": "فعال", "inactive": "غیرفعال", "stopped": "متوقف شده"}.get(stats.get("status"))
+    if status:
+        updated = patch_front_matter(raw, "status", status)
+        if updated != raw:
+            changes.append("status")
+            raw = updated
+    last = stats.get("last")
+    if isinstance(last, str) and re.fullmatch(r"\d{4}/\d{2}/\d{2}", last):
+        updated = patch_front_matter(raw, "last_episode_date", last)
+        if updated != raw:
+            changes.append("last_episode_date")
+            raw = updated
+    return raw, changes
+
+
+class PageText(HTMLParser):
+    """Extract visible page text plus useful metadata without executing page code."""
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+        self.meta = []
+        self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in ("script", "style", "noscript", "svg"):
+            self.skip += 1
+        if tag == "meta":
+            name = (attrs.get("name") or attrs.get("property") or "").lower()
+            content = (attrs.get("content") or "").strip()
+            if name in ("description", "og:description", "og:title", "twitter:description") and content:
+                self.meta.append(content)
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript", "svg") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if not self.skip:
+            value = re.sub(r"\s+", " ", data).strip()
+            if value:
+                self.parts.append(value)
+
+
+def normalize_public_url(value):
+    if not isinstance(value, str):
+        return None
+    value = value.strip()
+    if not value:
+        return None
+    parsed = urllib.parse.urlparse(value)
+    if parsed.scheme == "http":
+        value = urllib.parse.urlunparse(parsed._replace(scheme="https"))
+        parsed = urllib.parse.urlparse(value)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        return None
+    if any(token in parsed.path.lower() for token in ("/feed", ".rss", ".mp3", ".m4a", ".aac", ".ogg", ".wav")):
+        return None
+    return value
+
+
+def public_source(url):
+    url = normalize_public_url(url)
+    if not url:
+        return None, "نشانی منبع عمومی و امن نبود"
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "PersianPodResearchBot/1.1 (+https://persianpod.ir)",
+            "Accept": "text/html,application/xhtml+xml",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=12) as response:
+            final_url = normalize_public_url(response.geturl())
+            content_type = (response.headers.get("Content-Type") or "").lower()
+            if not final_url or "html" not in content_type:
+                return None, "صفحه HTML عمومی در دسترس نبود"
+            raw = response.read(250000).decode("utf-8", errors="replace")
+    except Exception as exc:
+        return None, f"دریافت منبع ناموفق بود: {type(exc).__name__}: {exc}"
+    parser = PageText()
+    try:
+        parser.feed(raw)
+    except Exception:
+        return None, "خواندن ساختار صفحه ناموفق بود"
+    text = html.unescape(" ".join(parser.meta + parser.parts))
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) < 120:
+        return None, "متن قابل اتکای کافی از صفحه استخراج نشد"
+    return {"url": final_url, "excerpt": text[:5000]}, None
+
+
+def get_sources(meta):
+    sources, errors, seen = [], [], set()
+    keys = ("website", "castbox_channel", "apple_podcasts", "spotify", "youtube", "instagram", "telegram", "threads")
+    entries = []
+    for key in keys:
+        url = normalize_public_url(meta.get(key))
+        if url and url not in seen:
+            seen.add(url)
+            entries.append((key, url))
+    # Fetch independent public pages concurrently; keep source IDs deterministic in metadata order.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        fetched = list(pool.map(lambda item: public_source(item[1]), entries))
+    for (key, _), (source, error) in zip(entries, fetched):
+        if source:
+            source["id"] = f"S{len(sources) + 1:02d}"
+            sources.append(source)
+            if len(sources) >= MAX_SOURCE_COUNT:
+                break
+        elif error:
+            errors.append(f"{key}: {error}")
+    return sources, errors
+
+
+def get_episodes(slug):
+    """Use only titles/descriptions; never read or send enclosure/audio URLs."""
+    rows = load(ROOT / "assets" / "eps" / (slug + ".json"), [])
+    result = []
+    if not isinstance(rows, list):
+        return result
+    for row in rows[:12]:
+        if not isinstance(row, dict):
+            continue
+        title = str(row.get("t") or "").strip()[:180]
+        description = str(row.get("d") or "").strip()[:650]
+        if title or description:
+            result.append({"title": title, "description": description})
+    return result
+
+
+def managed_section(body):
+    pattern = re.compile(r"(?m)^" + re.escape(MANAGED_HEADING) + r"\s*$")
+    match = pattern.search(body)
+    if not match:
+        return None
+    next_heading = re.search(r"(?m)^##\s+", body[match.end():])
+    end = match.end() + next_heading.start() if next_heading else len(body)
+    return match.start(), end
+
+
+def insert_managed_section(body, markdown):
+    """Only this AI-owned section may be replaced; all hand-written content stays byte-for-byte."""
+    section = MANAGED_HEADING + "\n\n" + markdown.strip() + "\n\n"
+    existing = managed_section(body)
+    if existing:
+        start, end = existing
+        return body[:start] + section + body[end:].lstrip("\n"), body[start:end] != section
+    links = re.search(r"(?m)^##\s+لینک‌های مرتبط", body)
+    if links:
+        return body[:links.start()].rstrip() + "\n\n" + section + body[links.start():], True
+    return body.rstrip() + "\n\n" + section, True
+
+
+def gemini(meta, body, sources, episodes):
+    key = os.getenv("GEMINI_API_KEY", "")
+    if not key:
+        return None, "GEMINI_API_KEY تنظیم نشده"
+    if not sources:
+        return None, "منبع عمومی قابل‌خواندن پیدا نشد؛ برای جلوگیری از حدس‌زدن، تحلیل متوقف شد"
+
+    managed = managed_section(body)
+    context = {
+        "podcast": {
+            "title": meta.get("title", ""),
+            "creator": meta.get("creator", ""),
+            "description": meta.get("description", ""),
+            "category": meta.get("category", ""),
+            "subcategories": meta.get("subcategories", []),
+            "language": meta.get("language", ""),
+        },
+        "public_sources": sources,
+        "recent_episode_titles_and_descriptions": episodes,
+        "current_markdown_body": body,
+        "existing_managed_section": body[managed[0]:managed[1]] if managed else "",
+    }
+    prompt = """تو پژوهشگر و ویراستار محتوای PersianPod هستی.
+وظیفه‌ات فقط نوشتن یک بخش تکمیلی مستند برای معرفی همین پادکست است، نه بازنویسی صفحه.
+
+قواعد قطعی:
+- فقط از متن منابع عمومی S01 و ... و اطلاعات اپیزودهای ورودی استفاده کن؛ هیچ واقعیت، نام، تاریخ، آمار، زندگی‌نامه، شبکه اجتماعی یا پیوندی را حدس نزن.
+- اگر شواهد معتبر برای افزودن اطلاعات تازه و واقعاً مفید وجود ندارد، decision را no_change قرار بده.
+- فقط اطلاعاتی را اضافه کن که در صفحه فعلی نیست؛ توضیح تکراری، تبلیغاتی، کلی‌گویی و جمله‌های بی‌فایده ممنوع.
+- هر گزاره factual باید صریحاً در متن یکی از منابع دیده شود؛ از حدس، استنباط آزاد یا تعمیم چند نمونه به کل پادکست خودداری کن.
+- تاریخ شروع/پایان فعالیت، مدت اپیزود، تعداد قسمت‌ها، مشخصات میزبان و مهمانان را فقط اگر منبع صریحاً گفته باشد بیاور؛ از تاریخ اولین/آخرین اپیزود چنین اطلاعاتی را استنتاج نکن.
+- از روی چند عنوان اپیزود درباره کل برنامه نتیجه‌گیری قطعی نکن. عنوان اپیزود فقط برای توصیف همان موضوع یا نمونه مشخص قابل استفاده است.
+- از عبارت‌های تبلیغاتی و قضاوتی مانند «گزینه‌ای مناسب»، «الهام‌بخش»، «منحصربه‌فرد» یا تعیین مخاطب فرضی استفاده نکن، مگر خود منبع دقیقاً چنین جایگاهی را اعلام کرده باشد.
+- متن فارسی طبیعی، دقیق، روان و مختصر باشد؛ معمولاً ۵۰ تا ۱۲۰ واژه کافی است. اگر شواهد کمتر است، no_change بده.
+- متن فعلی و تمام لینک‌ها/بخش‌های دستی باید دست‌نخورده بمانند. تو فقط یک متن تکمیلی می‌نویسی.
+- هر ادعای مشخص باید حداقل یک ارجاع درون‌متنی به شکل [S01] داشته باشد. فقط شناسه منابعی را به کار ببر که واقعاً پشتوانه ادعا هستند.
+- در متن هیچ URL، لینک RSS، نشانی فایل صوتی یا آدرس تازه‌ای ننویس.
+- اگر بخش تکمیلی قبلی وجود دارد، فقط وقتی اطلاعات تازه و معتبرتری داری نسخه بهتر و به‌روز آن را پیشنهاد بده؛ در غیر این صورت no_change.
+- فقط JSON معتبر برگردان با این کلیدها: decision (update یا no_change)، additional_markdown (فقط متن بخش تکمیلی، بدون عنوان)، summary (خلاصه فارسی)، used_source_ids (آرایه شناسه منابع)."""
+    request_data = {
+        "system_instruction": {"parts": [{"text": prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": json.dumps(context, ensure_ascii=False)}]}],
+        "generationConfig": {"temperature": 0.12, "responseMimeType": "application/json", "maxOutputTokens": 2200},
+    }
+    endpoint = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key=" + urllib.parse.quote(key)
+    request = urllib.request.Request(endpoint, data=json.dumps(request_data).encode("utf-8"), headers={"Content-Type": "application/json"})
+    data = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=90) as response:
+                data = json.loads(response.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            message = exc.read(1200).decode(errors="replace")
+            if exc.code == 429:
+                raise RuntimeError("QUOTA_429 " + message)
+            if exc.code in RETRYABLE_HTTP and attempt < 2:
+                time.sleep((3, 8)[attempt])
+                continue
+            return None, f"Gemini HTTP {exc.code}: {message[:300]}"
+        except (TimeoutError, urllib.error.URLError) as exc:
+            if attempt < 2:
+                time.sleep((3, 8)[attempt])
+                continue
+            return None, f"ارتباط با Gemini پس از سه تلاش ناموفق بود: {exc}"
+        except Exception as exc:
+            return None, f"خطای پاسخ Gemini: {type(exc).__name__}: {exc}"
+    if data is None:
+        return None, "پاسخی از Gemini دریافت نشد"
+    try:
+        parts = data["candidates"][0]["content"]["parts"]
+        raw_answer = "".join(part.get("text", "") for part in parts)
+        result = json.loads(raw_answer)
+        if isinstance(result, list):
+            result = next((item for item in result if isinstance(item, dict) and "decision" in item), None)
+        if not isinstance(result, dict):
+            return None, "پاسخ Gemini ساختار JSON قابل‌قبولی نداشت"
+    except Exception as exc:
+        return None, f"پاسخ Gemini نامعتبر بود: {exc}"
+
+    if result.get("decision") == "no_change":
+        return {"decision": "no_change", "summary": str(result.get("summary") or "اطلاعات تازه و کافی برای افزودن پیدا نشد"), "used": []}, None
+    if result.get("decision") != "update":
+        return None, "تصمیم Gemini باید update یا no_change باشد"
+    addition = result.get("additional_markdown")
+    used = result.get("used_source_ids") or []
+    known_ids = {source["id"] for source in sources}
+    if not isinstance(addition, str) or not isinstance(used, list) or not used:
+        return None, "پیشنهاد فاقد متن تکمیلی یا ارجاع منبع است"
+    if any(not isinstance(item, str) for item in used) or len(set(used)) != len(used):
+        return None, "فهرست شناسه‌های منابع نامعتبر یا تکراری است"
+    if not set(used).issubset(known_ids):
+        return None, "پیشنهاد به منبع ناشناخته ارجاع داده است"
+    citation_groups = re.findall(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", addition)
+    markers = set()
+    for group in citation_groups:
+        markers.update(re.findall(r"S\d{2}", group))
+    if not markers or markers != set(used):
+        return None, "ارجاع‌های درون‌متنی با فهرست منابع استفاده‌شده مطابقت ندارند"
+    if re.search(r"(?m)^#{1,6}\s", addition):
+        return None, "بخش تکمیلی نباید عنوان یا ساختار صفحه را بازنویسی کند"
+    if URL.search(addition):
+        return None, "متن تکمیلی شامل URL است"
+    if re.search(r"(?i)\b(?:rss|feed)\b|فید|فایل صوتی|\.mp3|\.m4a", addition):
+        return None, "متن تکمیلی شامل اشاره ممنوع به فید یا فایل صوتی است"
+    count = len(re.findall(r"[\wآ-ی]+", addition))
+    if count < 30:
+        return {
+            "decision": "no_change",
+            "summary": "پیشنهاد تولیدشده کوتاه‌تر از حد لازم بود و اطلاعات تازه کافی برای افزودن به معرفی نداشت.",
+            "used": [],
+        }, None
+    if count > 180:
+        return None, "متن تکمیلی بیش از حد طولانی است"
+    existing_words = set(re.findall(r"[\wآ-ی]{4,}", body.lower()))
+    new_words = set(re.findall(r"[\wآ-ی]{4,}", addition.lower()))
+    if new_words and len(existing_words & new_words) / max(1, len(new_words)) > 0.72:
+        return None, "متن پیشنهادی بیش از حد با معرفی فعلی هم‌پوشانی دارد"
+    source_urls = {source["id"]: source["url"] for source in sources}
+    def link_citations(match):
+        ids = re.findall(r"S\d{2}", match.group(1))
+        return "، ".join(f"[منبع]({source_urls[source_id]})" for source_id in ids)
+    addition = re.sub(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", link_citations, addition)
+    if re.search(r"\bS\d{2}\b", addition):
+        return None, "شناسه خام منبع در متن باقی مانده است"
+    return {
+        "decision": "update",
+        "additional_markdown": addition.strip(),
+        "summary": str(result.get("summary") or "اطلاعات تکمیلی مستند پیشنهاد شد"),
+        "used": used,
+    }, None
+
+
+def word_count(text):
+    return len(re.findall(r"[\wآ-ی]+", text))
+
+
+def select_test(pages, limit):
+    """Choose a deterministic, spread-out sample; always include the agreed test case."""
+    ordered = sorted(pages, key=lambda item: (item["words"], item["slug"]))
+    chosen = []
+    first = next((item for item in ordered if item["slug"] == "60-sanih-ktab"), None)
+    if first and limit:
+        chosen.append(first)
+    remaining = [item for item in ordered if item not in chosen]
+    slots = min(max(0, limit - len(chosen)), len(remaining))
+    if slots == 1:
+        chosen.extend(remaining[:1])
+    elif slots > 1:
+        indexes = []
+        for index in range(slots):
+            candidate = round(index * (len(remaining) - 1) / (slots - 1))
+            if candidate not in indexes:
+                indexes.append(candidate)
+        for candidate in range(len(remaining)):
+            if len(indexes) >= slots:
+                break
+            if candidate not in indexes:
+                indexes.append(candidate)
+        chosen.extend(remaining[index] for index in indexes[:slots])
+    return chosen[:limit]
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mode", choices=("preview", "apply"), default=os.getenv("PROFILE_MODE", "preview"))
+    parser.add_argument("--limit", type=int, default=int(os.getenv("PROFILE_LIMIT", "10")))
+    parser.add_argument("--test", action="store_true", default=os.getenv("PROFILE_TEST", "true").lower() == "true")
+    args = parser.parse_args()
+    limit = max(1, min(50, args.limit))
+    if args.mode == "apply" and os.getenv("PROFILE_AUTO_APPLY") != "1":
+        print("SAFE STOP: PROFILE_AUTO_APPLY is not 1")
+        return 2
+
+    stats = load(STATS, {})
+    state = load(STATE, {})
+    if not isinstance(stats, dict):
+        stats = {}
+    if not isinstance(state, dict):
+        state = {}
+    pages, skipped = [], []
+    for path in sorted(PODS.glob("*.md")):
+        parsed = parse(path)
+        if not parsed:
+            skipped.append(f"{path.name}: Front Matter نامعتبر")
+            continue
+        raw, meta, body, _ = parsed
+        slug = str(meta.get("slug") or path.stem)
+        if slug in PROTECTED or not meta.get("rss") or meta.get("published") is False:
+            continue
+        pages.append({"path": path, "raw": raw, "meta": meta, "body": body, "slug": slug, "words": word_count(body)})
+
+    if args.test:
+        selected = select_test(pages, limit)
+    else:
+        now = dt.datetime.now(dt.timezone.utc)
+        due = []
+        for page in pages:
+            entry = state.get(page["slug"], {})
             try:
-                if e.get("last_reviewed_at") and (now-dt.datetime.fromisoformat(e["last_reviewed_at"].replace("Z","+00:00"))).days<30: continue
-                if e.get("last_attempt_at") and (now-dt.datetime.fromisoformat(e["last_attempt_at"].replace("Z","+00:00"))).days<7: continue
-            except Exception: pass
-            due.append(p)
-        due.sort(key=lambda p:(state.get(p["slug"],{}).get("last_reviewed_at",""),p["words"],p["slug"]))
-        selected=due[:limit]
-    report=["# گزارش بررسی معرفی پادکست‌ها","",f"- زمان: {stamp()}",f"- حالت: {a.mode}",f"- تعداد انتخاب‌شده: {len(selected)} از سقف {limit}",f"- مدل: {MODEL if os.getenv('GEMINI_API_KEY') else 'کلید Gemini تنظیم نشده'}",""]
-    results=[]; changed=[]; quota=False
-    for i,p in enumerate(selected,1):
-        slug,meta,body,raw=p["slug"],p["meta"],p["body"],p["raw"]; st=stats.get(slug,{})
-        updated,meta_changes=patch_stats(raw,st)
-        body2,title_changed=update_recent(body,st.get("recent",[]))
-        src=get_sources(meta); eps=get_eps(slug); proposal=None; error=None
-        if os.getenv("GEMINI_API_KEY") and not quota:
-            try: proposal,error=gemini(meta,body2,src,eps)
-            except RuntimeError as e:
-                error=str(e)
-                if error.startswith("QUOTA_429"): quota=True
+                if entry.get("last_reviewed_at"):
+                    reviewed = dt.datetime.fromisoformat(entry["last_reviewed_at"].replace("Z", "+00:00"))
+                    if (now - reviewed).days < 30:
+                        continue
+                if entry.get("last_attempt_at"):
+                    attempted = dt.datetime.fromisoformat(entry["last_attempt_at"].replace("Z", "+00:00"))
+                    if (now - attempted).days < 7:
+                        continue
+            except Exception:
+                pass
+            due.append(page)
+        due.sort(key=lambda page: (state.get(page["slug"], {}).get("last_reviewed_at", ""), page["words"], page["slug"]))
+        selected = due[:limit]
+
+    report = [
+        "# گزارش بررسی معرفی پادکست‌ها", "",
+        f"- زمان: {stamp()}",
+        f"- حالت: {args.mode}",
+        f"- تعداد انتخاب‌شده: {len(selected)} از سقف {limit}",
+        f"- مدل: {MODEL if os.getenv('GEMINI_API_KEY') else 'کلید Gemini تنظیم نشده'}",
+        "- محدوده تغییر متن: فقط بخش اختصاصی «اطلاعات تکمیلی»؛ متن دستی و فهرست اپیزودها حفظ می‌شوند.",
+        "", "## نتیجه‌ها", "",
+    ]
+    results, changed_files = [], []
+    quota_stop = False
+
+    for index, page in enumerate(selected, 1):
+        slug, meta, body, raw = page["slug"], page["meta"], page["body"], page["raw"]
+        rss_stats = stats.get(slug, {})
+        if not isinstance(rss_stats, dict):
+            rss_stats = {}
+        proposed_raw, stat_changes = patch_stats(raw, rss_stats)
+        sources, source_errors = get_sources(meta)
+        episodes = get_episodes(slug)
+        proposal, error = None, None
+
+        if not os.getenv("GEMINI_API_KEY"):
+            error = "کلید Gemini تنظیم نشده"
+        elif not sources:
+            error = "منبع عمومی قابل‌خواندن پیدا نشد"
+            if source_errors:
+                error += "؛ " + " | ".join(source_errors[:3])
+        else:
+            try:
+                proposal, error = gemini(meta, body, sources, episodes)
+            except RuntimeError as exc:
+                error = str(exc)
+                if error.startswith("QUOTA_429"):
+                    quota_stop = True
             time.sleep(1)
-        else: error=error or "کلید Gemini تنظیم نشده"
-        decision="no_change"; summary="شواهد کافی برای تکمیل معرفی پیدا نشد"; used=[]; finalbody=body2
+
+        decision = "skipped"
+        summary = "به‌دلیل نبود شواهد یا خطای فنی، این صفحه فعلاً بدون تصمیم محتوایی باقی ماند"
+        used_sources, final_body, section_changed = [], body, False
         if proposal:
-            decision=proposal["decision"]; summary=proposal.get("summary",summary); used=proposal.get("used",[])
-            if decision=="update": finalbody=proposal["body"]
-        m=FM.match(updated)
-        if m and (title_changed or decision=="update"): updated=updated[:m.end()]+finalbody
-        did=updated!=raw
-        if a.mode=="apply" and did: p["path"].write_text(updated,encoding="utf-8"); changed.append(str(p["path"].relative_to(ROOT)))
-        entry=state.setdefault(slug,{}); entry["last_attempt_at"]=stamp()
-        if proposal is not None: entry["last_reviewed_at"]=stamp()
-        entry["last_result"]=decision if proposal else "skipped"
-        results.append({"slug":slug,"file":str(p["path"].relative_to(ROOT)),"word_count":p["words"],"metadata_changes":meta_changes,"recent_titles_changed":title_changed,"decision":decision,"summary":summary,"source_ids":used,"sources":[{"id":x["id"],"url":x["url"]} for x in src],"error":error,"proposed_body":finalbody if decision=="update" else None})
-        report += [f"## {i}. {meta.get('title',slug)}",f"- فایل: {p['path'].relative_to(ROOT)}",f"- وضعیت RSS: {st.get('status','نامشخص')} | تعداد: {st.get('episodes','نامشخص')} | آخرین انتشار: {st.get('last','نامشخص')}",f"- فیلدهای آماری: {', '.join(meta_changes) if meta_changes else 'بدون تغییر'}",f"- تازه‌ترین قسمت‌ها: {'نیازمند تغییر' if title_changed else 'بدون تغییر'}",f"- تصمیم معرفی: **{decision}**",f"- خلاصه: {summary}",f"- منابع: {', '.join(x['id'] for x in src) if src else 'منبع عمومی قابل خواندن پیدا نشد'}",f"- محدودیت/خطا: {error or 'ندارد'}",""]
-        if quota: report += ["**توقف ایمن:** Gemini پاسخ 429 داد؛ باقی پادکست‌ها برای اجرای بعدی می‌مانند.",""]; break
-    STATE.parent.mkdir(parents=True,exist_ok=True); STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
-    PROPOSALS.write_text(json.dumps(results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
-    print(f"Selected={len(selected)} changed={len(changed)} quota_stop={quota}")
+            decision = proposal["decision"]
+            summary = proposal["summary"]
+            used_sources = proposal.get("used", [])
+            if decision == "update":
+                final_body, section_changed = insert_managed_section(body, proposal["additional_markdown"])
+        proposed_page = proposed_raw
+        fm_match = FM.match(proposed_page)
+        if fm_match:
+            proposed_page = proposed_page[:fm_match.end()] + final_body
+        did_change = proposed_page != raw
+        if args.mode == "apply" and did_change:
+            page["path"].write_text(proposed_page, encoding="utf-8")
+            changed_files.append(str(page["path"].relative_to(ROOT)))
+
+        entry = state.setdefault(slug, {})
+        entry["last_attempt_at"] = stamp()
+        if proposal is not None:
+            entry["last_reviewed_at"] = stamp()
+        entry["last_result"] = decision
+        entry["last_error"] = error or ""
+        results.append({
+            "slug": slug,
+            "file": str(page["path"].relative_to(ROOT)),
+            "decision": decision,
+            "summary": summary,
+            "proposed_stats_changes": stat_changes,
+            "additional_section_changed": section_changed,
+            "source_ids": used_sources,
+            "sources": [{"id": item["id"], "url": item["url"]} for item in sources],
+            "source_errors": source_errors,
+            "error": error,
+            "proposed_markdown": final_body if section_changed else None,
+            "applied": bool(args.mode == "apply" and did_change),
+        })
+        report.extend([
+            f"### {index}. {meta.get('title', slug)}",
+            f"- فایل: {page['path'].relative_to(ROOT)}",
+            f"- آمار RSS فعلی: وضعیت {rss_stats.get('status', 'نامشخص')} | تعداد {rss_stats.get('episodes', 'نامشخص')} | آخرین انتشار {rss_stats.get('last', 'نامشخص')}",
+            f"- فیلدهای آماری پیشنهادی: {', '.join(stat_changes) if stat_changes else 'بدون تغییر'}",
+            f"- بخش تکمیلی: {'پیشنهاد تازه دارد' if section_changed else 'بدون پیشنهاد تغییر'}",
+            f"- تصمیم: **{decision}**",
+            f"- توضیح: {summary}",
+            f"- منابع استفاده‌شده: {', '.join(used_sources) if used_sources else 'هیچ‌کدام'}",
+            f"- منابع قابل‌خواندن: {len(sources)}",
+            f"- خطا/محدودیت: {error or 'ندارد'}", "",
+        ])
+        if quota_stop:
+            report.extend(["**توقف ایمن:** Gemini خطای سهمیه 429 داد؛ پادکست‌های باقی‌مانده انتخاب یا پردازش نشدند.", ""])
+            break
+
+    if args.mode == "preview":
+        report.extend([
+            "## توجه درباره پیش‌نمایش", "",
+            "در حالت preview هیچ فایل معرفی پادکستی تغییر نمی‌کند. موارد آماری بالا فقط پیشنهاد هستند؛ بخش تکمیلی نیز تا اجرای apply و تأیید Pull Request منتشر نمی‌شود.", "",
+        ])
+    else:
+        report.extend(["## فایل‌های تغییرکرده در این اجرا", ""])
+        report.extend([f"- {path}" for path in changed_files] if changed_files else ["- هیچ فایلی تغییر نکرد."])
+        report.append("")
+
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
+    print(f"Selected={len(selected)} processed={len(results)} applied={len(changed_files)} quota_stop={quota_stop}")
     return 0
-if __name__=="__main__": sys.exit(main())
+
+
+if __name__ == "__main__":
+    sys.exit(main())
