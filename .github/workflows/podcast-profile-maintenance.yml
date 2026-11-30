@@ -7,6 +7,12 @@ on:
       - scripts/update_podcast_profiles.py
       - scripts/test_update_podcast_profiles.py
       - .github/workflows/podcast-profile-maintenance.yml
+  pull_request:
+    branches: [master]
+    paths:
+      - scripts/update_podcast_profiles.py
+      - scripts/test_update_podcast_profiles.py
+      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
