@@ -1263,6 +1263,49 @@ def should_apply(mode, test_mode):
     return mode == "apply" and not test_mode
 
 
+
+def score_profile_sample(proposal, source, markdown):
+    """Transparent 0-2 heuristic indicators for human review, not an approval decision."""
+    facts = proposal.get("facts", []) if isinstance(proposal, dict) else []
+    rejected = proposal.get("rejected_facts", []) if isinstance(proposal, dict) else []
+    accepted_count = sum(1 for item in facts if item.get("status") == "accepted")
+    stats = (source or {}).get("deterministic_stats", {})
+    latest = rss_collector.parse_date(stats.get("last_published_at") or "")
+    age_days = None
+    if latest:
+        if latest.tzinfo is None:
+            latest = latest.replace(tzinfo=dt.timezone.utc)
+        age_days = max(0, (dt.datetime.now(dt.timezone.utc) - latest).days)
+    sentences = [x for x in re.split(r"(?<=[.!؟])\\s+|\\n+", markdown) if x.strip()]
+    headings = len(re.findall(r"(?m)^###\\s+", markdown))
+    return {
+        "accuracy": 2 if accepted_count and not rejected else (1 if accepted_count else 0),
+        "recency": 2 if age_days is not None and age_days <= 90 else (1 if age_days is not None and age_days <= 365 else 0),
+        "usefulness": 2 if accepted_count >= 5 else (1 if accepted_count else 0),
+        "readability": 2 if sentences and len(sentences) <= 4 and markdown.startswith("### معرفی") else (1 if markdown.strip() else 0),
+        "structure": 2 if headings >= 4 else (1 if headings else 0),
+        "coverage": {
+            "episodes_in_snapshot": len((source or {}).get("episodes", [])),
+            "channel_fields": len((source or {}).get("channel_metadata", [])),
+            "accepted_facts": accepted_count,
+            "rejected_facts": len(rejected),
+            "latest_age_days": age_days,
+        },
+    }
+
+
+def existing_managed_content(body):
+    """Return the old managed section or v2 block for a side-by-side review."""
+    start_marker, end_marker = "<!-- pp-profile:start v2 -->", "<!-- pp-profile:end -->"
+    start = body.find(start_marker)
+    if start >= 0:
+        end = body.find(end_marker, start + len(start_marker))
+        return body[start:end + len(end_marker)] if end >= 0 else body[start:]
+    old = managed_section(body)
+    return body[old[0]:old[1]] if old else ""
+
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=("preview", "apply"), default=os.getenv("PROFILE_MODE", "preview"))
@@ -1381,6 +1424,9 @@ def main():
             entry["retryable_failure"] = retryable_failure
             entry["last_result"] = decision
             entry["last_error"] = error or ""
+        proposed_content = proposal.get("additional_markdown", "") if proposal else ""
+        score = score_profile_sample(proposal, sources[0] if sources else None, proposed_content)
+        current_managed = existing_managed_content(body)
         results.append({
             "slug": slug,
             "file": str(page["path"].relative_to(ROOT)),
@@ -1397,6 +1443,14 @@ def main():
             "source_errors": source_errors,
             "error": error,
             "proposed_markdown": final_body if section_changed else None,
+            "current_managed_markdown": current_managed,
+            "proposed_managed_markdown": proposed_content,
+            "facts_accepted": proposal.get("facts", []) if proposal else [],
+            "facts_rejected": proposal.get("rejected_facts", []) if proposal else [],
+            "sentence_fact_map": proposal.get("sentence_map", []) if proposal else [],
+            "evidence_ledger": proposal.get("evidence_ledger", "") if proposal else "",
+            "score_0_to_2": score,
+            "coverage": score["coverage"],
             "applied": bool(apply_changes and did_change),
         })
         report.extend([
@@ -1410,8 +1464,26 @@ def main():
             f"- توضیح: {summary}",
             f"- منابع استفاده‌شده: {', '.join(used_sources) if used_sources else 'هیچ‌کدام'}",
             f"- منابع قابل‌خواندن: {len(sources)}",
-            f"- خطا/محدودیت: {error or 'ندارد'}", "",
+            f"- خطا/محدودیت: {error or 'ندارد'}",
+            f"- پوشش: {score['coverage']['episodes_in_snapshot']} قسمت، {score['coverage']['channel_fields']} فیلد کانال، {score['coverage']['accepted_facts']} Fact پذیرفته، {score['coverage']['rejected_facts']} Fact ردشده",
+            f"- امتیازهای مقدماتی ۰ تا ۲ (فقط شاخص کمکی برای بازبینی): دقت {score['accuracy']} | تازگی {score['recency']} | فایده {score['usefulness']} | خوانایی {score['readability']} | ساختار {score['structure']}",
+            "",
+            "#### بخش مدیریت‌شده‌ی فعلی",
+            "",
+            (current_managed or "بخش مدیریت‌شده‌ی قبلی پیدا نشد؛ متن دستی حفظ می‌شود."),
+            "",
+            "#### پیشنهاد نسخه ۲",
+            "",
+            (proposed_content or "پیشنهاد متنی تازه‌ای تولید نشد."),
+            "",
+            "#### Factهای ردشده",
+            "",
         ])
+        report.extend([
+            f"- {item.get('fact', {}).get('id', 'بدون شناسه')}: {item.get('reason', 'بدون توضیح')}"
+            for item in (proposal.get("rejected_facts", []) if proposal else [])
+        ] or ["- موردی ثبت نشد."])
+        report.append("")
         if quota_stop:
             report.extend(["**توقف ایمن:** Gemini خطای سهمیه 429 داد؛ پادکست‌های باقی‌مانده انتخاب یا پردازش نشدند.", ""])
             break
