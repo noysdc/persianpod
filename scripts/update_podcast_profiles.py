@@ -1010,6 +1010,20 @@ def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot
 
 def run_v2_pipeline(meta, body, source, slug):
     """Snapshot -> facts -> per-fact validation -> verified prose -> deterministic Markdown."""
+    ledger_file = ROOT / "_data" / "profile_evidence" / (re.sub(r"[^a-zA-Z0-9_-]+", "-", slug) + ".json")
+    if ledger_file.exists():
+        previous = load(ledger_file, {})
+        if previous.get("snapshot_hash") == source.get("snapshot_hash") and "<!-- pp-profile:start v2 -->" in body:
+            return {
+                "decision": "no_change",
+                "additional_markdown": "",
+                "summary": "Snapshot RSS با دفتر شواهد قبلی یکسان است؛ به‌دلیل idempotency درخواست Gemini تکرار نشد.",
+                "used": [],
+                "facts": previous.get("facts_accepted", []),
+                "rejected_facts": previous.get("facts_rejected", []),
+                "sentence_map": previous.get("sentence_fact_map", []),
+                "evidence_ledger": str(ledger_file.relative_to(ROOT)),
+            }
     raw_facts = extract_rss_facts(source)
     accepted, rejected = validate_fact_records(raw_facts, source, body)
     stats = source.get("deterministic_stats", {})
@@ -1029,7 +1043,7 @@ def run_v2_pipeline(meta, body, source, slug):
         "decision": "update" if markdown else "no_change",
         "additional_markdown": markdown,
         "summary": summary,
-        "used": sorted({f.get("source", {}).get("episode_id", "") for f in accepted if f.get("status") == "accepted"}),
+        "used": ["S01"] if any(f.get("status") == "accepted" for f in accepted) else [],
         "facts": accepted,
         "rejected_facts": rejected,
         "sentence_map": sentence_map,
