@@ -10,6 +10,10 @@ from update_podcast_profiles import (
     patch_stats,
     remove_redundant_sentences,
     validate_evidence_quotes,
+    analyse_rss_snapshot,
+    extract_rss_facts,
+    strip_sensitive_rss_text,
+    validate_fact_records,
 )
 
 
@@ -217,6 +221,79 @@ class ExistingProfileSafetyTests(unittest.TestCase):
         filtered, removed = remove_redundant_sentences(body, addition)
         self.assertEqual(removed, 0)
         self.assertEqual(filtered, addition)
+
+
+class ProfileEnrichmentV2Tests(unittest.TestCase):
+    def test_snapshot_keeps_all_300_episodes_with_stable_ids(self):
+        items = "".join(
+            f"<item><guid>urn:episode:{i}</guid><title>قسمت {i}</title><description>شرح قسمت {i}</description><pubDate>Mon, 01 Jan 2024 10:00:00 GMT</pubDate></item>"
+            for i in range(300)
+        )
+        parsed = parse_rss_metadata(("<rss><channel><title>آرشیو</title>" + items + "</channel></rss>").encode())
+        self.assertEqual(len(parsed["episodes"]), 300)
+        ids = [row["id"] for row in parsed["episodes"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(all(value.startswith("E") for value in ids))
+
+    def test_deterministic_analytics_are_calculated_without_ai(self):
+        stats = analyse_rss_snapshot([
+            {"published_at": "Mon, 01 Jan 2024 10:00:00 GMT", "duration": "00:10:00", "season_number": "1"},
+            {"published_at": "Mon, 08 Jan 2024 10:00:00 GMT", "duration": "00:20:00", "season_number": "1"},
+            {"published_at": "Mon, 15 Jan 2024 10:00:00 GMT", "duration": "00:30:00", "episode_type": "trailer"},
+        ])
+        self.assertEqual(stats["episode_count"], 3)
+        self.assertEqual(stats["median_gap_days"], 7.0)
+        self.assertEqual(stats["duration_median_seconds"], 1200)
+        self.assertEqual(stats["season_counts"], {"1": 2})
+        self.assertEqual(stats["episode_type_counts"]["trailer"], 1)
+
+    def test_sensitive_urls_and_emails_are_removed_before_ai_payload(self):
+        text = "توضیح با https://example.test/secret.mp3 و owner@example.test"
+        cleaned = strip_sensitive_rss_text(text)
+        self.assertNotIn("https://", cleaned)
+        self.assertNotIn("owner@example.test", cleaned)
+        self.assertIn("[نشانی حذف شد]", cleaned)
+        self.assertIn("[ایمیل حذف شد]", cleaned)
+
+    def test_fact_validation_rejects_only_unsupported_fact(self):
+        source = {
+            "channel_metadata": [],
+            "episodes": [{
+                "id": "E001",
+                "title": "گفت‌وگو با سارا",
+                "description": "این قسمت درباره تاریخ عکاسی است.",
+            }],
+        }
+        facts = [
+            {"id": "F001", "kind": "guest", "value": "سارا", "text": "مهمان قسمت", "episode_id": "E001", "field": "title", "quote": "گفت‌وگو با سارا"},
+            {"id": "F002", "kind": "book", "value": "کتاب ناشناخته", "text": "کتاب معرفی‌شده", "episode_id": "E001", "field": "description", "quote": "این قسمت درباره تاریخ عکاسی است."},
+        ]
+        accepted, rejected = validate_fact_records(facts, source, "")
+        self.assertEqual([item["id"] for item in accepted], ["F001"])
+        self.assertEqual(len(rejected), 1)
+        self.assertIn("نام شخص/اثر/مکان", rejected[0]["reason"])
+
+    def test_ai_extraction_payload_never_contains_urls_or_emails(self):
+        source = {
+            "channel_metadata": [
+                {"label": "توضیح", "value": "برنامه درباره تاریخ است. https://example.test/feed"},
+                {"label": "ارتباط", "value": "contact@example.test"},
+            ],
+            "episodes": [{
+                "id": "E001",
+                "title": "تاریخ علم",
+                "description": "شرح قسمت https://example.test/a.mp3 و host@example.test",
+            }],
+        }
+        captured = []
+        def fake_request(prompt, payload, schema, max_tokens=5000):
+            captured.append(str(payload))
+            return {"facts": []}
+        with patch("update_podcast_profiles.gemini_request_json", side_effect=fake_request):
+            extract_rss_facts(source)
+        joined = " ".join(captured)
+        self.assertNotIn("https://", joined)
+        self.assertNotIn("@example.test", joined)
 
 
 if __name__ == "__main__":
