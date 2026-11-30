@@ -108,6 +108,7 @@ class ApplyQueueSafetyTests(unittest.TestCase):
     def test_preview_history_does_not_block_apply(self):
         now = dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)
         preview_history = {
+            "last_mode": "preview",
             "last_attempt_at": "2026-11-30T06:00:00Z",
             "last_reviewed_at": "2026-11-30T06:00:00Z",
         }
