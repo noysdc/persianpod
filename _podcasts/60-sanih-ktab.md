@@ -20,6 +20,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1399/11/17"
 ---
 
 # 60 ثانیه کتاب
