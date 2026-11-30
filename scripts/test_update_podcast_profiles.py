@@ -31,6 +31,7 @@ SAMPLE_RSS = """<?xml version="1.0" encoding="UTF-8"?>
   <title>نمونه پادکست</title>
   <link>https://example.test</link>
   <description>توضیح اصلی پادکست برای معرفی و شناخت موضوع برنامه.</description>
+  <podcast:license url="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</podcast:license>
   <language>fa</language>
   <itunes:author>سازنده نمونه</itunes:author>
   <itunes:subtitle>زیرعنوان برنامه</itunes:subtitle>
@@ -66,6 +67,9 @@ class RSSMetadataTests(unittest.TestCase):
         self.assertIn("serial", values)
         self.assertIn("Education", values)
         self.assertIn("urn:uuid:1234", values)
+        license_field = next(item for item in channel if item["label"] == "مجوز محتوا")
+        self.assertEqual(license_field["value"], "CC BY 4.0")
+        self.assertEqual(license_field["url"], "https://creativecommons.org/licenses/by/4.0/")
         self.assertEqual(episode["title"], "قسمت نخست")
         self.assertEqual(episode["episode_number"], "1")
         self.assertEqual(episode["season_number"], "1")
@@ -250,6 +254,16 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         self.assertIn("### موضوعات و محورها", markdown)
         self.assertIn("### قالب و ساختار برنامه", markdown)
         self.assertNotIn("نجوم", markdown)
+
+    def test_license_is_rendered_separately_from_production_credits(self):
+        source = {"episodes": [], "channel_metadata": [
+            {"label": "مجوز محتوا", "value": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
+        ]}
+        facts = [{"id": "F001", "kind": "credit", "value": "تدوین", "text": "عامل تولید", "status": "accepted", "source": {"scope": "channel", "episode_id": "CHANNEL"}}]
+        markdown = compose_profile_markdown(facts, {}, source)
+        self.assertIn("### عوامل و اعتبارات", markdown)
+        self.assertIn("### مجوز محتوا", markdown)
+        self.assertIn("[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)", markdown)
 
     def test_empty_reduce_sections_are_not_rendered_and_credit_heading_is_correct(self):
         source = {"episodes": []}
