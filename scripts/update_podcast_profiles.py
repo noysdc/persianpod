@@ -217,16 +217,16 @@ def has_redundant_sentence(body, addition):
     }
 
     def tokens(value):
-        value = re.sub(r"\\[([^\\]]+)\\]\\([^)]*\\)", r"\\1", value)
-        value = re.sub(r"\\[[^]]+\\]", "", value)
+        value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\\1", value)
+        value = re.sub(r"\[[^]]+\]", "", value)
         return {
             word.lower()
-            for word in re.findall(r"[\\wآ-ی]{3,}", value)
+            for word in re.findall(r"[\wآ-ی]{3,}", value)
             if word.lower() not in stopwords
         }
 
-    old_sentences = [tokens(part) for part in re.split(r"(?<=[.!؟])\\s+|\\n+", body)]
-    for sentence in re.split(r"(?<=[.!؟])\\s+|\\n+", addition):
+    old_sentences = [tokens(part) for part in re.split(r"(?<=[.!؟])\s+|\n+", body)]
+    for sentence in re.split(r"(?<=[.!؟])\s+|\n+", addition):
         candidate = tokens(sentence)
         if len(candidate) < 4:
             continue
