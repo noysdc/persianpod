@@ -19205,21 +19205,26 @@
     "status": "active"
   },
   "dastan-trsnak": {
-    "avg_gap_days": 55.2,
-    "avg_length": 20,
-    "episodes": 17,
-    "eps_365": 7,
-    "eps_90": 2,
+    "avg_gap_days": 48.0,
+    "avg_length": 21,
+    "episodes": 18,
+    "eps_365": 8,
+    "eps_90": 3,
     "first_at": "2025-09-18",
     "first_year": 1404,
-    "last": "1405/09/04",
-    "last_at": "2026-11-25T18:45:24Z",
-    "last_link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/905da4b0-f4f5-4a91-be04-67f2258b42e3",
-    "last_title": "EPISODE 16 – Dan's Apologies",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T14:30:13Z",
+    "last_link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/5dd9ddc7-acc0-4ddd-a7eb-c9c19528d7c2",
+    "last_title": "EPISODE 17 – Anniversary at the Hangout",
     "max_length": 39,
     "median_length": 17,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://audio2.redcircle.com/episodes/5dd9ddc7-acc0-4ddd-a7eb-c9c19528d7c2/stream.mp3",
+        "at": "2026-11-30T14:30:13Z",
+        "t": "EPISODE 17 – Anniversary at the Hangout"
+      },
       {
         "a": "https://audio2.redcircle.com/episodes/905da4b0-f4f5-4a91-be04-67f2258b42e3/stream.mp3",
         "at": "2026-11-25T18:45:24Z",
@@ -19261,15 +19266,14 @@
         "at": "2025-12-28T20:54:15Z",
         "i": "https://media.redcircle.com/images/2026/9/15/11/14c965c1-cfb2-4d1d-93b7-21650352d2fd_e10.png",
         "t": "اپیزود 10 – Ticci-Toby"
-      },
-      {
-        "a": "https://audio2.redcircle.com/episodes/4bcc881e-27b7-4b1e-940d-de446cd2f7a8/stream.mp3",
-        "at": "2025-11-26T13:04:26Z",
-        "i": "https://media.redcircle.com/images/2026/9/15/11/4a428176-5998-4b81-b1cf-9b7bf2427e5c_e9.png",
-        "t": "اپیزود 9 – Through the Looking Glass"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T14:30:13Z",
+        "link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/5dd9ddc7-acc0-4ddd-a7eb-c9c19528d7c2",
+        "title": "EPISODE 17 – Anniversary at the Hangout"
+      },
       {
         "at": "2026-11-25T18:45:24Z",
         "i": "https://media.redcircle.com/images/2026/11/25/18/e40fe4f0-3196-4514-b8a0-29a35fe206d1_creepy_zone__dan_s_apologies.jpg",
@@ -19281,12 +19285,6 @@
         "i": "https://media.redcircle.com/images/2026/11/22/15/d7612f28-448b-49f0-95c7-026ac30e4d23_creepy_zone_the_seer_of_possibilities.jpg",
         "link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/1f7474a7-814a-474c-a66c-38b839404bce",
         "title": "EPISODE 15 – The Seer of Possibilities"
-      },
-      {
-        "at": "2026-08-28T20:28:45Z",
-        "i": "https://media.redcircle.com/images/2026/9/15/11/a4468915-21ae-4997-b7d4-68a6480577ed_e14.png",
-        "link": "https://CreepyZone.podbean.com/e/episode-14-%e2%80%93-a-shattered-life/",
-        "title": "EPISODE 14 – A Shattered Life"
       }
     ],
     "recent_30d": [
@@ -19301,7 +19299,7 @@
       2,
       0,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -61481,8 +61479,8 @@
       0,
       1,
       0,
-      0,
-      2,
+      1,
+      1,
       1,
       1,
       2,
