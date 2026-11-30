@@ -111,7 +111,12 @@ def gemini(meta,body,sources,eps):
         if e.code==429: raise RuntimeError("QUOTA_429 "+msg)
         return None,"Gemini HTTP "+str(e.code)+": "+msg[:250]
     except Exception as e: return None,str(e)
-    try: obj=json.loads("".join(x.get("text","") for x in data["candidates"][0]["content"]["parts"]))
+    try:
+        raw_answer="".join(x.get("text","") for x in data["candidates"][0]["content"]["parts"])
+        obj=json.loads(raw_answer)
+        if isinstance(obj,list):
+            obj=next((x for x in obj if isinstance(x,dict) and "decision" in x),None)
+        if not isinstance(obj,dict): return None,"پاسخ Gemini به‌جای شیء JSON ساختار قابل‌قبولی نداشت: "+raw_answer[:350]
     except Exception as e: return None,"پاسخ Gemini نامعتبر: "+str(e)
     if obj.get("decision")!="update": return {"decision":"no_change","summary":obj.get("summary","بدون تغییر"),"used_source_ids":[]},None
     body2=obj.get("updated_body"); used=obj.get("used_source_ids") or []
