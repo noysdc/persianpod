@@ -37307,21 +37307,27 @@
     "status": "active"
   },
   "kapitan": {
-    "avg_gap_days": 28.0,
+    "avg_gap_days": 26.2,
     "avg_length": 76,
-    "episodes": 83,
-    "eps_365": 13,
-    "eps_90": 8,
+    "episodes": 84,
+    "eps_365": 14,
+    "eps_90": 9,
     "first_at": "2023-07-25",
     "first_year": 1402,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T08:24:21Z",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T09:22:41Z",
     "last_link": "https://t.me/CaptainFPLPodcast",
-    "last_title": "هفته دوازدهم | نبرد بندر",
+    "last_title": "اپیزود سیزدهم | شب‌نشینی",
     "max_length": 132,
-    "median_length": 76,
+    "median_length": 75,
     "min_length": 27,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6b0d406040016c6537103eba/media.mp3",
+        "at": "2026-11-30T09:22:41Z",
+        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1796030124350-e3b3b082-61c4-4fbe-b277-ceb0400de19a.jpeg",
+        "t": "اپیزود سیزدهم | شب‌نشینی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6b07ecb4da976410655b3076/media.mp3",
         "at": "2026-11-26T08:24:21Z",
@@ -37363,15 +37369,15 @@
         "at": "2026-09-16T03:43:53Z",
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1789520792638-1abb402d-1821-4fdd-b0aa-56a70c7c0532.jpeg",
         "t": "هفته پنجم - آخرین دژ"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6a976fec1d1d1a8a9d6738f8/media.mp3",
-        "at": "2026-09-02T01:52:24Z",
-        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1788309042639-2dee3fa9-7dc4-4c71-bf76-5fa94bf8c324.jpeg",
-        "t": "امتیاز کامل- هفته دوم فانتزی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T09:22:41Z",
+        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1796030124350-e3b3b082-61c4-4fbe-b277-ceb0400de19a.jpeg",
+        "link": "https://t.me/CaptainFPLPodcast",
+        "title": "اپیزود سیزدهم | شب‌نشینی"
+      },
       {
         "at": "2026-11-26T08:24:21Z",
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1795681274765-5a276db7-3637-49f3-afc2-f464e28706d1.jpeg",
@@ -37383,12 +37389,6 @@
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1794963410084-bc0fe7ff-90b8-483c-a272-e9ec763f7524.jpeg",
         "link": "https://t.me/CaptainFPLPodcast",
         "title": "اپیزود یازدهم کاپیتان | هرج و مرج در فانتزی | 10 گیم‌ویک در 45 روز"
-      },
-      {
-        "at": "2026-11-05T15:52:57Z",
-        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1793893490323-9686f4d6-fc6e-4df7-be94-c66ce82eedec.jpeg",
-        "link": "https://shows.acast.com/captain/episodes/6aeca6575e56bd617c5f5ab8",
-        "title": "هفته نهم - به سوی تعطیلات"
       }
     ],
     "recent_30d": [
@@ -37403,7 +37403,7 @@
       3,
       2,
       3,
-      3
+      4
     ],
     "status": "active"
   },
