@@ -68,7 +68,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Persist review cursor safely
-        if: success()
+        if: success() && env.PROFILE_MODE == 'apply'
         env:
           TARGET_BRANCH: ${{ github.ref_name }}
         run: |
