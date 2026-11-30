@@ -14582,19 +14582,25 @@
   "chh-hsi-dari-roanshnasi-khodshnasi": {
     "avg_gap_days": 1.1,
     "avg_length": 18,
-    "episodes": 109,
-    "eps_365": 109,
-    "eps_90": 67,
+    "episodes": 110,
+    "eps_365": 110,
+    "eps_90": 68,
     "first_at": "2026-07-29",
     "first_year": 1405,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T15:35:48Z",
-    "last_link": "https://www.spreaker.com/episode/khwn-ashamhay-ashna-sw-astfadh-gran-ahsasy-4--76682979",
-    "last_title": "خون‌ آشامهای آشنا (سوءاستفاده‌گران احساسی) ۴",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T15:01:35Z",
+    "last_link": "https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-5--76702727",
+    "last_title": "خون‌آشام‌های آشنا (سوءاستفاده‌گران احساسی) ۵",
     "max_length": 33,
     "median_length": 17,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76702727/utf_8_b_2k7zinmginii2ltyp9mfinmh2kfbjcdyp9i02ybypydbts5tcdm.mp3",
+        "at": "2026-11-30T15:01:35Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d1c45242f67824fcdd8a113e3d2f7a27.jpg",
+        "t": "خون‌آشام‌های آشنا (سوءاستفاده‌گران احساسی) ۵"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76682979/utf_8_q_d8_ae_d9_88_d9_86_db_b4_mp3.mp3",
         "at": "2026-11-29T15:35:48Z",
@@ -14636,15 +14642,15 @@
         "at": "2026-11-11T11:13:42Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a1e46dab4b5dc050e61a3d061f166d59.jpg",
         "t": "غلبه بر افکار منفی مزاحم ۲۱(احساس تنفر)"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76242937/utf_8_b_2lrzhnio2ycg2kjyssdyp9mb2qnyp9ixinmf_utf_8_b_2ybzgduminmf2llyp9it2yug27lbsc5tcdm.mp3",
-        "at": "2026-11-08T13:02:01Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a1e46dab4b5dc050e61a3d061f166d59.jpg",
-        "t": "غلبه بر افکار منفی مزاحم ۲۰ (احساس حقارت)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T15:01:35Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d1c45242f67824fcdd8a113e3d2f7a27.jpg",
+        "link": "https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-5--76702727",
+        "title": "خون‌آشام‌های آشنا (سوءاستفاده‌گران احساسی) ۵"
+      },
       {
         "at": "2026-11-29T15:35:48Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d1c45242f67824fcdd8a113e3d2f7a27.jpg",
@@ -14656,12 +14662,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d1c45242f67824fcdd8a113e3d2f7a27.jpg",
         "link": "https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-3--76682915",
         "title": "خون‌ آشام‌ های آشنا (سوءاستفاده‌گران احساسی) ۳"
-      },
-      {
-        "at": "2026-11-27T09:40:05Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d1c45242f67824fcdd8a113e3d2f7a27.jpg",
-        "link": "https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-2--76642351",
-        "title": "خون‌آشام‌های آشنا (سوءاستفاده‌گران احساسی) ۲"
       }
     ],
     "recent_30d": [
@@ -14676,7 +14676,7 @@
       23,
       19,
       33,
-      15
+      16
     ],
     "status": "active"
   },
@@ -102036,8 +102036,8 @@
       2,
       0,
       0,
-      0,
-      3,
+      1,
+      2,
       3,
       1,
       2,
