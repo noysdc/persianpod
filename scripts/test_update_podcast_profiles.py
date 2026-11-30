@@ -3,7 +3,9 @@ import unittest
 import urllib.error
 from unittest.mock import patch
 
-from update_podcast_profiles import has_retryable_source_failure, public_source
+from update_podcast_profiles import (
+    classify_source_type, has_redundant_sentence, has_retryable_source_failure, public_source,
+)
 
 
 class FakeResponse:
@@ -63,6 +65,28 @@ class PublicSourceRetryTests(unittest.TestCase):
         self.assertIsNone(source)
         self.assertIn("PERMANENT:", error)
         self.assertEqual(fetch.call_count, 1)
+
+    def test_rejects_a_sentence_that_repeats_the_existing_intro(self):
+        body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
+        addition = "این پادکست به بررسی موسیقی ایران می‌پردازد."
+        self.assertTrue(has_redundant_sentence(body, addition))
+
+    def test_allows_a_genuinely_new_specific_fact(self):
+        body = "پادکست کُرُن پادکستی درباره موسیقی ایران است."
+        addition = "در فصل تازه، تاریخ آواز زنان ایران از دوره قاجار تا تأسیس رادیو بررسی می‌شود."
+        self.assertFalse(has_redundant_sentence(body, addition))
+
+    def test_hosting_platform_is_not_mislabeled_as_official_website(self):
+        self.assertEqual(
+            classify_source_type("website", "https://redcircle.com/shows/example"),
+            "platform_profile",
+        )
+
+    def test_creator_domain_can_be_classified_as_official_website(self):
+        self.assertEqual(
+            classify_source_type("website", "https://example-podcast.ir/about"),
+            "official_website",
+        )
 
     def test_retryable_source_errors_are_detected(self):
         self.assertTrue(has_retryable_source_failure(["website: TEMPORARY: DNS failure"]))
