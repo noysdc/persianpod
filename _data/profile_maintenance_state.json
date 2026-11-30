@@ -1,1 +1,59 @@
-{}
+{
+  "60-sanih-ktab": {
+    "last_attempt_at": "2026-11-30T06:04:50Z",
+    "last_error": "",
+    "last_result": "no_change",
+    "last_reviewed_at": "2026-11-30T06:04:50Z"
+  },
+  "baigani-ha-mdia": {
+    "last_attempt_at": "2026-11-30T06:05:07Z",
+    "last_error": "منبع عمومی قابل‌خواندن پیدا نشد؛ website: دریافت منبع ناموفق بود: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_result": "skipped"
+  },
+  "dastan-trsnak": {
+    "last_attempt_at": "2026-11-30T06:05:07Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:05:07Z"
+  },
+  "kafh-gp": {
+    "last_attempt_at": "2026-11-30T06:05:00Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:05:00Z"
+  },
+  "krn": {
+    "last_attempt_at": "2026-11-30T06:04:58Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:04:58Z"
+  },
+  "mditishn": {
+    "last_attempt_at": "2026-11-30T06:05:04Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:05:04Z"
+  },
+  "roanshnasi-piman": {
+    "last_attempt_at": "2026-11-30T06:04:50Z",
+    "last_error": "منبع عمومی قابل‌خواندن پیدا نشد؛ website: دریافت منبع ناموفق بود: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "last_result": "skipped"
+  },
+  "shaaa-kst": {
+    "last_attempt_at": "2026-11-30T06:05:10Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:05:10Z"
+  },
+  "tarikh-alm-o-andishh": {
+    "last_attempt_at": "2026-11-30T06:04:55Z",
+    "last_error": "",
+    "last_result": "update",
+    "last_reviewed_at": "2026-11-30T06:04:55Z"
+  },
+  "women-in-science": {
+    "last_attempt_at": "2026-11-30T06:05:13Z",
+    "last_error": "بخش تکمیلی نباید عنوان یا ساختار صفحه را بازنویسی کند",
+    "last_result": "skipped"
+  }
+}
