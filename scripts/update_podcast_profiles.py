@@ -894,22 +894,56 @@ def validate_fact_records(facts, source, existing_body=""):
 
 
 
-def compose_profile_markdown(facts, stats, source=None):
-    """Render grounded lists deterministically; AI prose is accepted sentence by sentence."""
+
+def reduce_profile_facts(facts, source=None):
+    """Reduce episode-level facts without promoting one-off topics or formats to show-level claims."""
+    usable = [fact for fact in facts if fact.get("status") == "accepted"]
+    episode_map = {ep.get("id"): ep for ep in (source or {}).get("episodes", [])}
+    grouped = {"topic": [], "format": [], "audience": []}
+    retained = []
+    for fact in usable:
+        kind = fact.get("kind")
+        if kind not in grouped:
+            retained.append(fact)
+            continue
+        src = fact.get("source") if isinstance(fact.get("source"), dict) else {}
+        scope = src.get("scope", "episode")
+        episode_id = src.get("episode_id", "")
+        key = normalize_evidence_text(fact.get("value", ""))
+        same = [
+            other for other in usable
+            if other.get("kind") == kind
+            and normalize_evidence_text(other.get("value", "")) == key
+        ]
+        episode_ids = {
+            (other.get("source") or {}).get("episode_id", "")
+            for other in same
+            if (other.get("source") or {}).get("scope", "episode") == "episode"
+        }
+        has_channel_evidence = any(
+            (other.get("source") or {}).get("scope") == "channel"
+            for other in same
+        )
+        if has_channel_evidence or len(episode_ids) >= 2:
+            grouped[kind].append(fact)
+            retained.append(fact)
+    return {"facts": retained, "topics": grouped["topic"], "formats": grouped["format"], "audiences": grouped["audience"]}
+
+
+def compose_profile_markdown(facts, stats, source=None, reduced=None):
+    """Render grounded lists and reduced show-level topics/formats deterministically."""
+    reduced = reduced or reduce_profile_facts(facts, source)
     usable = [f for f in facts if f.get("status") == "accepted"]
     sections = []
     groups = [
-        ("topic", "موضوعات و محورهای برنامه"),
         ("guest", "مهمانان و افراد حاضر در قسمت‌ها"),
         ("person", "سازندگان و عوامل معرفی‌شده"),
         ("book", "کتاب‌های معرفی‌شده"),
         ("work", "آثار و منابع نام‌برده"),
         ("place", "مکان‌های نام‌برده"),
-        ("credit", "اطلاعات حقوقی و مجوز"),
+        ("credit", "عوامل و اعتبارات"),
     ]
     for kind, heading in groups:
-        if kind == "topic":
-            continue
         rows = []
         for fact in usable:
             if fact.get("kind") == kind:
@@ -919,21 +953,31 @@ def compose_profile_markdown(facts, stats, source=None):
                 rows.append(item)
         if rows:
             sections.append("### " + heading + "\n\n" + "\n".join(dict.fromkeys(rows)))
-    episode_map = {ep.get("id"): ep for ep in (source or {}).get("episodes", [])}
-    topic_facts = [f for f in usable if f.get("kind") == "topic"]
-    topic_groups = {}
-    for fact in topic_facts:
-        ep = episode_map.get(fact.get("source", {}).get("episode_id"), {})
-        season = ep.get("season_number")
-        published = rss_collector.parse_date(ep.get("published_at", "")) if ep else None
-        group = ("فصل " + str(season)) if season else (str(published.year) if published else "موضوعات کلی")
-        topic_groups.setdefault(group, []).append(fact.get("value", "").strip())
-    if topic_groups:
-        rows = []
-        for group, values in sorted(topic_groups.items()):
-            rows.append("**" + group + "**")
-            rows.extend("- " + value for value in dict.fromkeys(values) if value)
-        sections.append("### فهرست موضوعی قسمت‌ها\n\n" + "\n".join(rows))
+
+    topics = reduced.get("topics", [])
+    if topics:
+        rows = list(dict.fromkeys(f"- {fact.get('value', '').strip()}" for fact in topics if fact.get("value", "").strip()))
+        if rows:
+            sections.append("### موضوعات و محورها\n\n" + "\n".join(rows))
+
+    format_rows = []
+    for fact in reduced.get("formats", []) + reduced.get("audiences", []):
+        label = fact.get("value", "").strip()
+        detail = fact.get("text", "").strip()
+        if label:
+            format_rows.append(f"- **{label}**" + (f": {detail}" if detail and normalize_evidence_text(detail) != normalize_evidence_text(label) else ""))
+    if format_rows:
+        sections.append("### قالب و ساختار برنامه\n\n" + "\n".join(dict.fromkeys(format_rows)))
+
+    license_rows = []
+    for item in (source or {}).get("channel_metadata", []):
+        if item.get("label") == "مجوز محتوا" and item.get("value"):
+            license_url = item.get("url", "")
+            value = str(item["value"]).strip()
+            license_rows.append(f"- [{value}]({license_url})" if license_url else f"- {value}")
+    if license_rows:
+        sections.append("### مجوز محتوا\n\n" + "\n".join(dict.fromkeys(license_rows)))
+
     episodes = (source or {}).get("episodes", [])
     dated_eps = []
     for ep in episodes:
@@ -1080,8 +1124,9 @@ def run_v2_pipeline(meta, body, source, slug):
     raw_facts = extract_rss_facts(source)
     accepted, rejected = validate_fact_records(raw_facts, source, body)
     stats = source.get("deterministic_stats", {})
-    intro, sentence_map = verified_intro_and_format(accepted)
-    rendered = compose_profile_markdown(accepted, stats, source)
+    reduced = reduce_profile_facts(accepted, source)
+    intro, sentence_map = verified_intro_and_format(reduced["facts"])
+    rendered = compose_profile_markdown(accepted, stats, source, reduced)
     chunks = []
     if intro:
         chunks.append("### معرفی و قالب برنامه\n\n" + intro)
