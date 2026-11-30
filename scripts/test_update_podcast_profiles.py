@@ -230,7 +230,7 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
     def test_fact_sampling_covers_recent_oldest_and_long_descriptions_within_call_cap(self):
         episodes = [
             {"id": f"E{i:03d}", "title": f"Episode {i}", "description": ("long " * 100 if i == 150 else "short"), "published_at": f"2024-01-{(i % 28) + 1:02d}T00:00:00Z"}
-            for i in range(300)
+            for i in range(299, -1, -1)
         ]
         selected = select_fact_analysis_episodes(episodes)
         ids = {ep["id"] for ep in selected}
