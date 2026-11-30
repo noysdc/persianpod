@@ -17,6 +17,8 @@ from update_podcast_profiles import (
     insert_managed_section,
     PROTECTED,
     select_fact_analysis_episodes,
+    reduce_profile_facts,
+    compose_profile_markdown,
 )
 
 
@@ -227,6 +229,36 @@ class ExistingProfileSafetyTests(unittest.TestCase):
 
 
 class ProfileEnrichmentV2Tests(unittest.TestCase):
+    def test_reduce_requires_repeated_or_channel_topics_and_formats(self):
+        source = {"episodes": [
+            {"id": "E001", "published_at": "2024-01-01T00:00:00Z"},
+            {"id": "E002", "published_at": "2024-01-08T00:00:00Z"},
+        ]}
+        facts = [
+            {"id": "F001", "kind": "topic", "value": "تاریخ علم", "text": "موضوع قسمت", "status": "accepted", "source": {"scope": "episode", "episode_id": "E001"}},
+            {"id": "F002", "kind": "topic", "value": "تاریخ علم", "text": "موضوع قسمت", "status": "accepted", "source": {"scope": "episode", "episode_id": "E002"}},
+            {"id": "F003", "kind": "topic", "value": "نجوم", "text": "موضوع یک قسمت", "status": "accepted", "source": {"scope": "episode", "episode_id": "E001"}},
+            {"id": "F004", "kind": "format", "value": "گفت‌وگو", "text": "ساختار گفت‌وگومحور", "status": "accepted", "source": {"scope": "episode", "episode_id": "E001"}},
+            {"id": "F005", "kind": "format", "value": "گفت‌وگو", "text": "ساختار گفت‌وگومحور", "status": "accepted", "source": {"scope": "episode", "episode_id": "E002"}},
+            {"id": "F006", "kind": "audience", "value": "دانشجویان", "text": "مخاطبان معرفی‌شده", "status": "accepted", "source": {"scope": "channel", "episode_id": "CHANNEL"}},
+        ]
+        reduced = reduce_profile_facts(facts, source)
+        self.assertEqual({x["value"] for x in reduced["topics"]}, {"تاریخ علم"})
+        self.assertEqual({x["value"] for x in reduced["formats"]}, {"گفت‌وگو"})
+        self.assertEqual({x["value"] for x in reduced["audiences"]}, {"دانشجویان"})
+        markdown = compose_profile_markdown(facts, {}, source, reduced)
+        self.assertIn("### موضوعات و محورها", markdown)
+        self.assertIn("### قالب و ساختار برنامه", markdown)
+        self.assertNotIn("نجوم", markdown)
+
+    def test_empty_reduce_sections_are_not_rendered_and_credit_heading_is_correct(self):
+        source = {"episodes": []}
+        facts = [{"id": "F001", "kind": "credit", "value": "تهیه‌کننده", "text": "اعتبار تولید", "status": "accepted", "source": {"scope": "channel", "episode_id": "CHANNEL"}}]
+        markdown = compose_profile_markdown(facts, {}, source)
+        self.assertIn("### عوامل و اعتبارات", markdown)
+        self.assertNotIn("### موضوعات و محورها", markdown)
+        self.assertNotIn("### قالب و ساختار برنامه", markdown)
+
     def test_fact_sampling_covers_recent_oldest_and_long_descriptions_within_call_cap(self):
         episodes = [
             {"id": f"E{i:03d}", "title": f"Episode {i}", "description": ("long " * 100 if i == 150 else "short"), "published_at": f"2024-01-{(i % 28) + 1:02d}T00:00:00Z"}
