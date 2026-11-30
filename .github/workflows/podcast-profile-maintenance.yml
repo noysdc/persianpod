@@ -37,7 +37,7 @@ permissions:
 
 concurrency:
   group: podcast-profile-maintenance
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   maintain:
