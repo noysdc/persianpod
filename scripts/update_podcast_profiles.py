@@ -33,6 +33,7 @@ MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 RETRYABLE_HTTP = {500, 502, 503, 504}
 RETRYABLE_SOURCE_HTTP = {408, 425, 429, 500, 502, 503, 504}
 SOURCE_FETCH_ATTEMPTS = 3
+MAX_429_WAIT_SECONDS = 120
 
 
 def load(path, default):
@@ -746,6 +747,8 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
                     wait_seconds, detail = retry_value
                 else:
                     wait_seconds, detail = retry_value, ""
+                if wait_seconds > MAX_429_WAIT_SECONDS:
+                    raise RuntimeError(f"QUOTA_LONG_WAIT: انتظار اعلام‌شده {wait_seconds:.1f} ثانیه و بیشتر از سقف {MAX_429_WAIT_SECONDS} ثانیه است؛ این پادکست ناتمام می‌ماند.")
                 if quota_retries >= 5:
                     raise RuntimeError("QUOTA_429 پس از پنج تلاش مجدد: " + detail[:1000])
                 gemini_wait(wait_seconds)

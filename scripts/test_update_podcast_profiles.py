@@ -465,6 +465,20 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         error.headers = {"Retry-After": "42"}
         self.assertEqual(retry_after_seconds(error, 15), 42.0)
 
+    def test_long_retry_after_is_classified_without_waiting(self):
+        from unittest.mock import Mock
+        error = Mock()
+        error.headers = {"Retry-After": "121"}
+        wait = retry_after_seconds(error, 15)
+        self.assertGreater(wait, MAX_429_WAIT_SECONDS)
+
+    def test_retry_after_at_limit_is_not_long_quota_wait(self):
+        from unittest.mock import Mock
+        error = Mock()
+        error.headers = {"Retry-After": "120"}
+        wait = retry_after_seconds(error, 15)
+        self.assertLessEqual(wait, MAX_429_WAIT_SECONDS)
+
     def test_sentence_verification_is_batched_into_one_request(self):
         facts = [
             {"id": "F001", "kind": "topic", "value": "تاریخ", "text": "موضوع تاریخ", "status": "accepted"},
