@@ -197,6 +197,21 @@ def has_retryable_source_failure(source_errors):
     """Temporary network/rate-limit failures should not be hidden by the 7-day cooldown."""
     return any("TEMPORARY:" in str(error) for error in source_errors)
 
+def has_independent_source_support(source_ids, sources):
+    """Require evidence from at least two distinct hostnames, not repeated URLs on one platform."""
+    by_id = {source.get("id"): source for source in sources}
+    hosts = set()
+    for source_id in source_ids:
+        source = by_id.get(source_id)
+        if not source:
+            continue
+        host = (urllib.parse.urlparse(source.get("url", "")).hostname or "").lower()
+        if host.startswith("www."):
+            host = host[4:]
+        if host:
+            hosts.add(host)
+    return len(hosts) >= 2
+
 
 def classify_source_type(key, url):
     """Do not mistake a podcast-hosting page for the creator's official website."""
@@ -308,6 +323,12 @@ def gemini(meta, body, sources, episodes):
         return None, "GEMINI_API_KEY تنظیم نشده"
     if not sources:
         return None, "منبع عمومی قابل‌خواندن پیدا نشد؛ برای جلوگیری از حدس‌زدن، تحلیل متوقف شد"
+    if not has_independent_source_support([source.get("id") for source in sources], sources):
+        return {
+            "decision": "no_change",
+            "summary": "برای افزودن اطلاعات تازه، دست‌کم دو منبع عمومی مستقل با دامنه‌های متفاوت لازم است؛ شواهد فعلی کافی نیست.",
+            "used": [],
+        }, None
 
     managed = managed_section(body)
     context = {
@@ -399,6 +420,12 @@ def gemini(meta, body, sources, episodes):
         return None, "فهرست شناسه‌های منابع نامعتبر یا تکراری است"
     if not set(used).issubset(known_ids):
         return None, "پیشنهاد به منبع ناشناخته ارجاع داده است"
+    if not has_independent_source_support(used, sources):
+        return {
+            "decision": "no_change",
+            "summary": "ادعاهای پیشنهادی به دو منبع مستقل ارجاع نشده‌اند؛ برای جلوگیری از انتشار اطلاعات تک‌منبعی، تغییری پیشنهاد نشد.",
+            "used": [],
+        }, None
     citation_groups = re.findall(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", addition)
     markers = set()
     for group in citation_groups:
