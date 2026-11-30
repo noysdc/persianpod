@@ -25,10 +25,9 @@ published: true
 کاهش وزن بدون رژیم غذایی
 
 ## تازه‌ترین قسمت‌ها
-
+- [اراده لاغری](https://sinasharifzadeh.com/%d8%a7%d8%b1%d8%a7%d8%af%d9%87-%d9%84%d8%a7%d8%ba%d8%b1%db%8c/){:target="_blank" rel="noopener"}
+- [ورزش چربی سوز با باب](https://sinasharifzadeh.com/%d9%88%d8%b1%d8%b2%d8%b4-%da%86%d8%b1%d8%a8%db%8c-%d8%b3%d9%88%d8%b2-%d8%a8%d8%a7-%d8%a8%d8%a7%d8%a8/){:target="_blank" rel="noopener"}
 - [مغز ضد استرس](https://sinasharifzadeh.com/%d9%85%d8%ba%d8%b2-%d8%b6%d8%af-%d8%a7%d8%b3%d8%aa%d8%b1%d8%b3/){:target="_blank" rel="noopener"}
-- [کارگاه آنلاین پرخور دانا](https://sinasharifzadeh.com/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a2%d9%86%d9%84%d8%a7%db%8c%d9%86-%d9%be%d8%b1%d8%ae%d9%88%d8%b1-%d8%af%d8%a7%d9%86%d8%a7/){:target="_blank" rel="noopener"}
-- [ثبت نام دوره آموزشی معماری اراده و اعتماد به نفس](https://sinasharifzadeh.com/erade/){:target="_blank" rel="noopener"}
 
 ---
 
