@@ -214,16 +214,26 @@ def rss_channel_metadata(channel):
         ("locked", "وضعیت قفل انتقال فید"),
         ("complete", "وضعیت تکمیل آرشیو"),
         ("medium", "نوع رسانه"),
-        ("license", "مجوز محتوا"),
     ):
         value = rss_child_text(channel, (tag,), 500)
         if value:
             fields.append({"label": label, "value": value})
 
+    license_node = next((node for node in list(channel) if local_tag(node) == "license"), None)
+    if license_node is not None:
+        license_value = clean_rss_value(" ".join(license_node.itertext()), 500)
+        license_url = clean_rss_value(license_node.attrib.get("url") or license_node.attrib.get("href"), 1000)
+        if license_value or license_url:
+            fields.append({
+                "label": "مجوز محتوا",
+                "value": license_value or license_url,
+                **({"url": license_url} if license_url else {}),
+            })
+
     # Stable de-duplication; the same description is often repeated in summary/subtitle.
     result, seen = [], set()
     for item in fields:
-        key = (item["label"], item["value"])
+        key = (item["label"], item["value"], item.get("url", ""))
         if key not in seen:
             seen.add(key)
             result.append(item)
