@@ -784,7 +784,7 @@ FACT_SCHEMA = {
 
 
 def select_fact_analysis_episodes(episodes, max_episodes=108):
-    """Select a deterministic archive sample within nine 12-episode batches."""
+    """Select a deterministic archive sample within six 20-episode batches."""
     episodes = list(episodes or [])
     if len(episodes) <= max_episodes:
         return episodes
@@ -826,10 +826,10 @@ def extract_rss_facts(source):
         "analyzed_episode_count": len(selected_episodes),
         "snapshot_episode_count": len(all_episodes),
         "episode_ids": [ep.get("id", "") for ep in selected_episodes],
-        "selection_strategy": "۶۰ قسمت تازه‌تر، ۱۰ قسمت قدیمی‌تر و سپس قسمت‌های دارای توضیح بلندتر؛ سقف ۱۰۸ قسمت",
-        "episode_batch_calls": (len(selected_episodes) + 11) // 12,
+        "selection_strategy": "۶۰ قسمت تازه‌تر، ۱۰ قسمت قدیمی‌تر و سپس قسمت‌های دارای توضیح بلندتر؛ سقف ۱۰۸ قسمت، دسته‌های ۲۰تایی",
+        "episode_batch_calls": (len(selected_episodes) + 19) // 20,
         "channel_calls": 1,
-        "total_fact_calls": 1 + (len(selected_episodes) + 11) // 12,
+        "total_fact_calls": 1 + (len(selected_episodes) + 19) // 20,
     }
     episodes = []
     for ep in selected_episodes:
@@ -850,8 +850,8 @@ Return only facts directly supported by one quoted source field. Never infer. Fo
         fact["episode_id"] = "CHANNEL"
         facts.append(fact)
     # A hard ceiling of ten episode-batch calls per podcast.
-    for offset in range(0, len(episodes), 12):
-        batch = episodes[offset:offset + 12]
+    for offset in range(0, len(episodes), 20):
+        batch = episodes[offset:offset + 20]
         result = gemini_request_json(prompt, {"scope": "episodes", "episodes": batch}, FACT_SCHEMA)
         if isinstance(result, dict) and isinstance(result.get("facts"), list):
             facts.extend(result["facts"])
@@ -1106,10 +1106,19 @@ PROSE_SCHEMA = {
 VERIFY_SCHEMA = {
     "type": "OBJECT",
     "properties": {
-        "supported": {"type": "BOOLEAN"},
-        "reason": {"type": "STRING"},
+        "results": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "supported": {"type": "BOOLEAN"},
+                    "reason": {"type": "STRING"},
+                },
+                "required": ["supported", "reason"],
+            },
+        }
     },
-    "required": ["supported", "reason"],
+    "required": ["results"],
 }
 
 
@@ -1120,29 +1129,33 @@ def verified_intro_and_format(facts):
     allowed = [{"id": f["id"], "kind": f["kind"], "value": f["value"], "text": f["text"]} for f in usable]
     prompt = """Write at most 4 short natural Persian sentences for the podcast profile. Use only the supplied fact IDs and their content. Do not generalize episode-level facts to the whole show. Every sentence must include one or more exact fact IDs in fact_ids. Do not introduce any name, number, date, or Latin term absent from those facts. No promotional language."""
     result = gemini_request_json(prompt, {"facts": allowed}, PROSE_SCHEMA, 1600)
-    verified, mapping = [], []
+    indexed = {f["id"]: f for f in usable}
+    candidates = []
     for row in result.get("sentences", []) if isinstance(result, dict) else []:
         sentence = str(row.get("text") or "").strip()
         ids = row.get("fact_ids") if isinstance(row.get("fact_ids"), list) else []
-        indexed = {f["id"]: f for f in usable}
         if not sentence or not ids or any(i not in indexed for i in ids):
             continue
         evidence_text = " ".join(indexed[i]["value"] + " " + indexed[i]["text"] for i in ids)
-        # Names/numbers/Latin words must be traceable to the cited fact payload.
-        numbers = re.findall(r"\d+", sentence)
-        latin = re.findall(r"\b[A-Za-z][A-Za-z0-9._+-]*\b", sentence)
+        numbers = re.findall(r"\\d+", sentence)
+        latin = re.findall(r"\\b[A-Za-z][A-Za-z0-9._+-]*\\b", sentence)
         if any(n not in evidence_text for n in numbers) or any(x.casefold() not in evidence_text.casefold() for x in latin):
             continue
-        check = gemini_request_json(
-            "Verify whether the Persian sentence is fully supported by the supplied facts. Reject any inference or overgeneralization. Return supported=false unless every factual clause is directly supported.",
-            {"sentence": sentence, "facts": [indexed[i] for i in ids]},
-            VERIFY_SCHEMA, 300,
-        )
-        if check.get("supported") is True:
-            verified.append(sentence)
-            mapping.append({"sentence": sentence, "fact_ids": ids})
+        candidates.append({"sentence": sentence, "fact_ids": ids, "facts": [indexed[i] for i in ids]})
+    if not candidates:
+        return "", []
+    checks = gemini_request_json(
+        "Verify every sentence independently against only its supplied facts. Return one result per input sentence in the same order. Reject any inference or overgeneralization. Each result must contain supported (boolean) and reason (string).",
+        {"sentences": [{"sentence": row["sentence"], "facts": row["facts"]} for row in candidates]},
+        VERIFY_SCHEMA, 700,
+    )
+    decisions = checks.get("results", []) if isinstance(checks, dict) else []
+    verified, mapping = [], []
+    for row, check in zip(candidates, decisions):
+        if isinstance(check, dict) and check.get("supported") is True:
+            verified.append(row["sentence"])
+            mapping.append({"sentence": row["sentence"], "fact_ids": row["fact_ids"]})
     return "\n\n".join(verified), mapping
-
 
 
 def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot_hash):
