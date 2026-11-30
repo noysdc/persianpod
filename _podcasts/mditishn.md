@@ -38,7 +38,7 @@ last_episode_date: "1403/05/22"
 ## اطلاعات تکمیلی
 
 این پادکست تحت عنوان «فنون مهار ذهن» شناخته می‌شود [منبع](https://podcast.zenomedia.com/api/public/podcasts/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/rss).
-تمامی قسمت‌های این مجموعه توسط «رادیو بامداد» تولید و منتشر می‌شوند [منبع](https://podcast.zenomedia.com/api/public/podcasts/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY3N0BiAgNCp8KX4CQyiAQdsaWJyYXJ5/rss).
+تمامی قسمت‌های این مجموعه توسط «رادیو بامداد» تولید و منتشر می‌شوند [منبع](https://podcast.zenomedia.com/api/public/podcasts/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/rss).
 
 ## لینک‌های مرتبط و ارتباطات
 
