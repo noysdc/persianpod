@@ -281,8 +281,8 @@ html:not(#pp) #similar .pd-grid .pd-card {
 .pd-card--stopped { --pd-status-rgb: 220, 38, 38; }
 .pd-card--unknown { --pd-status-rgb: 107, 114, 128; }
 
-/* صفحه‌ی «گوش بده»: چراغ‌های قدیمی احتمالی پنهان؛ وضعیت فقط دور کاور */
-.pd-card.pl-card .pd-status { display: none !important; }
+/* چراغ وضعیت قدیمی در هیچ نوع کارت نمایش داده نمی‌شود؛ وضعیت فقط با حلقه‌ی کاور مشخص است. */
+.pd-card .pd-status { display: none !important; }
 html:not(#pp) .pd-card.pl-card .pd-logo {
   box-shadow:
     0 0 0 2px rgba(var(--pd-status-rgb, 107, 114, 128), .88),
