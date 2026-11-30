@@ -41,7 +41,6 @@ jobs:
       PROFILE_MODE: ${{ inputs.mode || 'preview' }}
       PROFILE_LIMIT: ${{ inputs.limit || '10' }}
       PROFILE_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode) || 'true' }}
-      PROFILE_AUTO_APPLY: ${{ vars.PROFILE_AUTO_APPLY || '0' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
     steps:
