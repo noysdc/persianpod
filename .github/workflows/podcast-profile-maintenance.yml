@@ -20,7 +20,7 @@ on:
         default: 10
         required: true
       test_mode:
-        description: "Use the deterministic initial test sample; NOYS stays protected"
+        description: "Dry run only; deterministic sample, no podcast files or queue state are written"
         type: boolean
         default: true
         required: true
