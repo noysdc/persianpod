@@ -118,7 +118,7 @@ def item_desc(it):
     return ""
 
 
-def fetch(feed_url):
+def fetch(feed_url, timeout=30):
     """دریافت فید با چند User-Agent؛ خطای آخر با جزئیات برمی‌گردد.
     خطای دائمی (دامنه‌ی ناموجود، اتصال ردشده) فوراً قطع می‌شود؛ ۴۰۳/۴۰۴/۴۲۹/۵۰۳ فقط با User-Agent بعدی امتحان می‌شود،
     و تلاش دوباره با همان User-Agent فقط برای خطای موقت (تایم‌اوت، قطع اتصال، ۵۰۰) است."""
@@ -129,7 +129,7 @@ def fetch(feed_url):
                 "User-Agent": ua, "Accept": ACCEPT, "Accept-Encoding": "gzip",
                 "Accept-Language": "fa,en;q=0.8"})
             try:
-                with urllib.request.urlopen(req, timeout=30) as r:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
                     data = r.read(20_000_000)
                     if (r.headers.get("Content-Encoding") or "").lower() == "gzip" or data[:2] == b"\x1f\x8b":
                         data = gzip.decompress(data)
