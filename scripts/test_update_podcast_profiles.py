@@ -63,7 +63,7 @@ class RSSMetadataTests(unittest.TestCase):
         channel = parsed["channel"]
         episode = parsed["episodes"][0]
 
-        values = {item["label"]: item["value"] for item in channel}
+        values = [item["value"] for item in channel]
         self.assertIn("نمونه پادکست", values.values())
         self.assertIn("توضیح اصلی پادکست برای معرفی و شناخت موضوع برنامه.", values.values())
         self.assertIn("سازنده نمونه", values.values())
