@@ -28,7 +28,6 @@ last_episode_date: "1403/05/22"
 پروین رنگچی در سری برنامه‌های مدیتیشن به ما می‌آموزد که چرا باید به ذهن خود آگاهی داشته باشیم و با استفاده از چه فنونی می‌توانین به قدرت دست یابیم که ذهن خود را در مهار خودمان نگه‌داریم تا به آرامش درونی و شادی برسیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [#62 - مدیتیشن و هوش فطری](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/episodes/27bc004b-7844-44e8-af2d-7f9af18099d7){:target="_blank" rel="noopener"}
 - [#61 - مدیتیشن ومدیریت بر افکار](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/episodes/717b562c-87e1-4c8f-bff1-28e420e651e6){:target="_blank" rel="noopener"}
 - [#60 - مدیتیشن و خودآگاهی](https://podcasters.spotify.com/pod/show/radio-bamdad/episodes/ep-e2k7ga3){:target="_blank" rel="noopener"}

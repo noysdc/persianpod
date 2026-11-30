@@ -26,7 +26,6 @@ published: true
 رادیو فردای اقتصاد
 
 ## تازه‌ترین قسمت‌ها
-
 - [زنان لیبرال، مردان محافظه کار/ رادیو فردای اقتصاد ۱۱ بهمن ۱۴۰۲](https://podcasters.spotify.com/pod/show/feghtesad/episodes/ep-e2f6b69){:target="_blank" rel="noopener"}
 - [ترامپ نزدیک‌تر از همیشه؟/ رادیو فردای اقتصاد ۴ بهمن ۱۴۰۲](https://podcasters.spotify.com/pod/show/feghtesad/episodes/ep-e2eseg5){:target="_blank" rel="noopener"}
 - [آیا «شی» همانقدر که می‌گوید محبوب است؟/ رادیو فردای اقتصاد ۲۷ دی ۱۴۰۲](https://podcasters.spotify.com/pod/show/feghtesad/episodes/ep-e2eij9t){:target="_blank" rel="noopener"}

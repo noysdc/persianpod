@@ -27,10 +27,9 @@ published: true
 یه گوشیدنی خوشمزه با طعم تاریخ.اینجا داستان های تاریخی تعریف می کنیم و سعی داریم به روایت ها، دیدگاه علمی داشته باشیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [91) رویای ایرانشهر بزرگ (1) | اردشیر بابکان](https://majoonpod.ir){:target="_blank" rel="noopener"}
-- [90) موضع سوم | خوان پرون](https://majoonpod.ir){:target="_blank" rel="noopener"}
-- [89) جنگ ظفار | سلطان قابوس بن سعید](https://majoonpod.ir){:target="_blank" rel="noopener"}
+- [95) کسرای ایران | خسرو انوشیروان ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
+- [94) بهرام گور | بهرام پنجم ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
+- [93) رویای ایرانشهر بزرگ (3) | شاپور دوم ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
 
 ---
 

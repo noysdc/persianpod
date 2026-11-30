@@ -25,10 +25,9 @@ published: true
 برنامه ای در مورد تازه های ورزشی و حاشیه های آن
 
 ## تازه‌ترین قسمت‌ها
-
-- Yek Rooze Varzeshi E21 یک روز ورزشی
-- Yek Rooze Varzeshi E20 یک روز ورزشی
-- Yek Rooze Varzeshi E19 یک روز ورزشی
+- [Yek Rooze Varzeshi E21 یک روز ورزشی](https://s3.castbox.fm/ac/4c/92/bbb7aa4c67a4774e868a289d4a.mp3){:target="_blank" rel="noopener"}
+- [Yek Rooze Varzeshi E20 یک روز ورزشی](https://s3.castbox.fm/86/e6/cd/170dac4eb0be45fe5d5fc45a4d.mp3){:target="_blank" rel="noopener"}
+- [Yek Rooze Varzeshi E19 یک روز ورزشی](https://s3.castbox.fm/af/ce/69/624b544c62ac1c003c5f40da75.mp3){:target="_blank" rel="noopener"}
 
 ---
 

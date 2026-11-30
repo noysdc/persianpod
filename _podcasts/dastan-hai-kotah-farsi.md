@@ -25,10 +25,9 @@ published: true
 داستان های شنیدنی و جالب
 
 ## تازه‌ترین قسمت‌ها
-
-- [قلمرو کوسه ها ( بخش دوم)](https://anchor.fm/yas-omidvar/episodes/ep-e1fupdb){:target="_blank" rel="noopener"}
-- [قلمرو کوسه ها ( بخش اول)](https://anchor.fm/yas-omidvar/episodes/ep-e1frnae){:target="_blank" rel="noopener"}
-- [شهر خرچنگ ها 🦀 بخش سوم](https://anchor.fm/yas-omidvar/episodes/ep-e1fqdlg){:target="_blank" rel="noopener"}
+- [باز باران با ترانه](https://podcasters.spotify.com/pod/show/yas-omidvar/episodes/ep-e25avi4){:target="_blank" rel="noopener"}
+- [دایی جان ناپلئون اپیزود 9](https://podcasters.spotify.com/pod/show/yas-omidvar/episodes/9-e257476){:target="_blank" rel="noopener"}
+- [داستان دایی جان ناپلئون اپیزود 8](https://podcasters.spotify.com/pod/show/yas-omidvar/episodes/8-e2525sj){:target="_blank" rel="noopener"}
 
 ---
 

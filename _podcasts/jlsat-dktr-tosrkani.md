@@ -25,7 +25,6 @@ published: true
 https://searchingfortruth.ir آرشیو: https://www.khorshid.info/qlist/%D8%B5%D9%81%D8%AD%D9%87%D9%94_%D8%A7%D8%B5%D9%84%DB%8C Had to choose English for the language since it doesn't have Persian (Farsi) as an option
 
 ## تازه‌ترین قسمت‌ها
-
 - [دفاع عقلانی از دین 39](https://podcasters.spotify.com/pod/show/touserkani/episodes/39-eb0t5u){:target="_blank" rel="noopener"}
 - [دفاع عقلانی از دین 38](https://podcasters.spotify.com/pod/show/touserkani/episodes/38-eapcja){:target="_blank" rel="noopener"}
 - [دفاع عقلانی از دین 37](https://podcasters.spotify.com/pod/show/touserkani/episodes/37-eak7gb){:target="_blank" rel="noopener"}

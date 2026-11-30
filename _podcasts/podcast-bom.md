@@ -27,10 +27,9 @@ published: true
 پادکست فارسی تاریخ فلسفه برای ارتباط بیشتر با ما، و مشاهدۀ محتواهای تکمیلی پادکست بوم را در اینستاگرام، توییتر و تلگرام دنبال کنید!برای حمایت مالی (کاملاً اختیاری) از این پادکست و کمک به تداوم و توسعۀ کار می‌توانید از طریق سایت حامی باش اقدام کنید. این حمایت هم به صورت ریالی و هم به صورت ارزی در داخل و خارج از کشور امکان‌پذیر است.
 
 ## تازه‌ترین قسمت‌ها
-
+- [50 فرانتس برنتانو | زمینه‌ساز جنبش پدیدارشناسی](https://shows.acast.com/boompodcast/episodes/50){:target="_blank" rel="noopener"}
 - [49 لودویگ ویتگنشتاین | رساله منطقی فلسفی](https://shows.acast.com/boompodcast/episodes/49){:target="_blank" rel="noopener"}
 - [48 لودویگ ویتگنشتاین | زندگی یک نابغه](https://shows.acast.com/boompodcast/episodes/48){:target="_blank" rel="noopener"}
-- [47 برتراند راسل | فلسفه و مبانی ریاضیات](https://shows.acast.com/boompodcast/episodes/45){:target="_blank" rel="noopener"}
 
 ---
 

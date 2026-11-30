@@ -25,10 +25,9 @@ published: true
 آموزشگاه زبان ایران آکسفورد، بهترین آموزشگاه زبان و موسسه زبان تهران
 
 ## تازه‌ترین قسمت‌ها
-
-- [تولدت مبارک به انگلیسی با تلفظ صوتی](https://iran-oxford.com/happy-birthday-in-english/){:target="_blank" rel="noopener"}
-- [تکنیک سایه Shadowing در یادگیری زبان +فیلم](https://iran-oxford.com/shadowing-in-language/){:target="_blank" rel="noopener"}
-- [سفارش دادن غذا به زبان چینی](https://iran-oxford.com/order-food-chinese/){:target="_blank" rel="noopener"}
+- [ریویو آموزشگاه زبان ایران آکسفورد](https://iran-oxford.com/review/){:target="_blank" rel="noopener"}
+- [دانلود کتاب American English File 4th Edition ویرایش چهارم](https://iran-oxford.com/american-english-file-4th-edition/){:target="_blank" rel="noopener"}
+- [جایگزینی آزمون آکسفورد ELLT در دانشگاه UBC کانادا برای ایرانی ها به جای تافل و آیلتس](https://iran-oxford.com/ubc-oxford-ellt-toefl/){:target="_blank" rel="noopener"}
 
 ---
 

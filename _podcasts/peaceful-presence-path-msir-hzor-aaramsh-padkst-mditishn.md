@@ -26,10 +26,9 @@ published: true
 پادکست مسیر حضور | مدیتیشن فارسی برای آرامش و ذهن‌آگاهی پادکست مسیر حضور یک پادکست مدیتیشن فارسی است که برای افرادی طراحی شده که در دنیای پرمشغله امروز به دنبال آرامش درونی، تمرکز ذهن و کاهش استرس هستند. در هر قسمت، مدیتیشن‌های هدایت‌شده کوتاه، تمرین‌های ذهن‌آگاهی کاربردی و نقل‌قول‌های الهام‌بخش ارائه می‌شود تا به شما کمک کند لحظاتی از حضور، سکوت درونی و آرامش ذهنی را تجربه کنید. با انجام تمرین‌های ساده‌ی هر اپیزود، می‌توانید استرس روزانه را کاهش دهید، کیفیت خواب را بهبود بخشید، و عادت‌های مثبت و پایدار در زندگی خود ایجاد کنید. این پادکست برای تمام افرادی مناسب است که می‌خواهند در میان شلوغی‌ها، راهی به سوی آرامش، آگاهی و زندگی متعادل‌تر پیدا کنند. با من همراه شوید و سفر درونی خود را با «مسیر حضور» آغاز کنید — پادکستی برای مدیتیشن فارسی، ذهن‌آگاهی و آرامش روزانه. 🌿
 
 ## تازه‌ترین قسمت‌ها
-
+- [When Your Heart Feels Heavy for No Clear Reason/وقتی دلت گرفته ولی دلیلش را نمی‌دانی](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-Your-Heart-Feels-Heavy-for-No-Clear-Reason-e3rgddc){:target="_blank" rel="noopener"}
+- [When You Don’t Have to Control Everything/وقتی لازم نیست همه‌چیز را کنترل کنی](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-You-Dont-Have-to-Control-Everything-e3q03qr){:target="_blank" rel="noopener"}
 - [‏/وقتی ذهنت نمی‌گذارد آرام باشی When Your Mind Won’t Let You Rest](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-Your-Mind-Wont-Let-You-Rest-e3q02dc){:target="_blank" rel="noopener"}
-- [When You Just Want Everything to Stop/وقتی فقط می‌خواهی همه چیز متوقف شود](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-You-Just-Want-Everything-to-Stop-e3p9b3i){:target="_blank" rel="noopener"}
-- [Moving Through Deep Mental Exhaustion/عبور از خستگی شدید روانی](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/Moving-Through-Deep-Mental-Exhaustion-e3p9a2s){:target="_blank" rel="noopener"}
 
 ---
 

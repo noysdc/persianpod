@@ -27,10 +27,9 @@ last_episode_date: "1404/09/29"
 پادکست کُرُن پادکستی درباره موسیقی ایران
 
 ## تازه‌ترین قسمت‌ها
-
-- [Episode 22 - Torkaman](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-22---Torkaman-ev43mf){:target="_blank" rel="noopener"}
-- [Episode 21 - Khosroe Khooban](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-21---Khosroe-Khooban-ev43p2){:target="_blank" rel="noopener"}
-- [Episode 20 - Kabouki](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-20---Kabouki-ev43me){:target="_blank" rel="noopener"}
+- [Episode 25 - Dokhtarane Cyrus](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-25---Dokhtarane-Cyrus-e3cjqul){:target="_blank" rel="noopener"}
+- [Episode 24 - Nadideh Rokhat](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-24---Nadideh-Rokhat-e3b5pv3){:target="_blank" rel="noopener"}
+- [تیزر فصل جدید](https://podcasters.spotify.com/pod/show/koron-podcast/episodes/ep-e3aj1qs){:target="_blank" rel="noopener"}
 
 ---
 

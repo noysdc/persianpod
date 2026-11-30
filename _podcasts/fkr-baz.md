@@ -26,7 +26,6 @@ published: true
 خوانش کتاب در این پادکست ، کتابها به صورت غیر حرفه ای و بدون امکانات ویژه خوانده میشود ممکن است برخی کتابها و محتوا هابه مذاقتان خوش نیاید در این حالت به آرم و اسم این پادکست رجوع کنید فکرتان را باز نگاه دارید
 
 ## تازه‌ترین قسمت‌ها
-
 - [12 چکیده تاریخ ایران - از ناصرالدین شاه تا پایان پهلوی](https://podcasters.spotify.com/pod/show/masoud-moosavi/episodes/12------e1rovpc){:target="_blank" rel="noopener"}
 - [11چکیده تاریخ ایران - بعد از نادر - زندیه - قاجاریه تا ناصرالدین شاه](https://podcasters.spotify.com/pod/show/masoud-moosavi/episodes/11-------------e1rovid){:target="_blank" rel="noopener"}
 - [10 چکیده تاریخ ایران - افغان ها و نادر شاه](https://podcasters.spotify.com/pod/show/masoud-moosavi/episodes/10------e1rovdk){:target="_blank" rel="noopener"}

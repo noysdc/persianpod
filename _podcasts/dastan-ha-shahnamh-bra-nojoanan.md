@@ -27,7 +27,6 @@ published: true
 در اين پادكست تلاش ميكنيم كه شاهنامه ى فردوسى را با كمى تغيير و بصورت داستان براى كودكان و نوجوانان روايت كنيم تا نسل جديد ما با اين گنجينه ى ارزشمند ادبيات فارسى آشنا شوند. هر قسمت جديد روز سى ام هر ماه ارائه مى شود. در صورت عدم پخش هر قسمت از فيلترشكن استفاده كنيد. لطفا نظرات و انتقادات و پيشنهادات خود را در اينستاگرام @shahnamehkoodak مطرح كنيد. كانال تلگرام: https://t.me/shahnamehkoodak
 
 ## تازه‌ترین قسمت‌ها
-
 - [٣٢- شروع داستان سياوش](https://podcasters.spotify.com/pod/show/bahareh22/episodes/--e1ug9cd){:target="_blank" rel="noopener"}
 - [٣١- پايان داستان رستم و سهراب](https://podcasters.spotify.com/pod/show/bahareh22/episodes/--e1mphgv){:target="_blank" rel="noopener"}
 - [٣٠- اولين مبارزه ى رستم و سهراب](https://podcasters.spotify.com/pod/show/bahareh22/episodes/--e1lg263){:target="_blank" rel="noopener"}

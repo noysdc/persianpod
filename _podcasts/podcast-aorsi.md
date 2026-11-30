@@ -27,10 +27,9 @@ published: true
 در پادکست اورسی به دنبال جوهر وجودی زندگی هستیمحمایت از پادکست:buymeacoffee.com/owrsii
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت ۵۶ پادکست اورسی | تهران، غریبۀ آشنا](https://shows.acast.com/owrsi/episodes/6aa2b8f8c939da27954de324){:target="_blank" rel="noopener"}
-- [قسمت ۵۵ پادکست اورسی | همه‌چیز در جای خود](https://shows.acast.com/owrsi/episodes/6a7ed6af248fe5d9f8d9f5b7){:target="_blank" rel="noopener"}
-- [قسمت ۵۴ پادکست اورسی | من اندوه جهانم](https://shows.acast.com/owrsi/episodes/6a648ae2fa6cc1e030c9ac8f){:target="_blank" rel="noopener"}
+- [قسمت ۵۹ پادکست اورسی | سوی گنجم، جز خرابی رَه نبود](https://shows.acast.com/owrsi/episodes/6b0704bff82f6a279cf733e5){:target="_blank" rel="noopener"}
+- [قسمت ۵۸ پادکست اورسی | در میانۀ آشوب می‌‌رقصم](https://shows.acast.com/owrsi/episodes/chaos){:target="_blank" rel="noopener"}
+- [قسمت ۵۷ پادکست اورسی | رَدِ آنچه نیست](https://shows.acast.com/owrsi/episodes/remnants){:target="_blank" rel="noopener"}
 
 ---
 

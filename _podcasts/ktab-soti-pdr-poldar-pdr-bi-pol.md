@@ -25,10 +25,9 @@ published: true
 کتاب صوتی پدر پولدار پدر بی پول نوشته ی رابرت کیوساکی
 
 ## تازه‌ترین قسمت‌ها
-
-- O-fasl-11
-- N-fasl-10
-- M-fasl-9-2
+- [O-fasl-11](https://s3.castbox.fm/db/b2/56/c401e44bf3a39dcf9db2039fd6.mp3){:target="_blank" rel="noopener"}
+- [N-fasl-10](https://s3.castbox.fm/ae/7f/d5/668c684fedb857e00891b1bf11.mp3){:target="_blank" rel="noopener"}
+- [M-fasl-9-2](https://s3.castbox.fm/a0/fa/39/bea3cd4b06b08bcbfcbb3c8236.mp3){:target="_blank" rel="noopener"}
 
 ---
 

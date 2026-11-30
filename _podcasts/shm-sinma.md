@@ -28,7 +28,6 @@ published: true
 با ما همراه باشید توی این پادکست که فیلم های جدید و ترند سینمای جهان رو نقد تحلیل و بررسی می کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [Weapons 2025 | سلاح ها | نقد و موشکافیِ](https://www.youtube.com/@shamme_cinema){:target="_blank" rel="noopener"}
 - [Materialists | مادی گرایان | آیا ارزش دیدن داره؟](https://www.youtube.com/@shamme_cinema){:target="_blank" rel="noopener"}
 - [Weapons 2025 | سلاح ها | آیا ارزش دیدن داره ؟](https://podcasters.spotify.com/pod/show/shammecinema/episodes/Weapons-2025-e391quh){:target="_blank" rel="noopener"}

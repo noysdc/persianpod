@@ -26,7 +26,6 @@ published: true
 کلیدر عنوان طولانی ترین رمان فارسی به قلم آقای محمود دولت آبادی است. در پادکست سریالی قصه کلیدر خلاصه این رمان رو به زبان ساده برای شما روایت میکنم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت 50 - اپیزود پایانی](https://dotcast.org/p/kn9hjovu/9x4zubehlm/){:target="_blank" rel="noopener"}
 - [قسمت 49](https://dotcast.org/p/kn9hjovu/vvlks7id0f/){:target="_blank" rel="noopener"}
 - [قسمت 48](https://dotcast.org/p/kn9hjovu/3vvdapwolf/){:target="_blank" rel="noopener"}

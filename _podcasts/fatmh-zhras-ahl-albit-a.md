@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- سرود_یافاطمه_س
-- مرج البحرین
-- سید خلخالی شام شهادت امام صادق ع
+- [سرود_یافاطمه_س](https://s3.castbox.fm/ed/6b/74/a901af4e3bb30a822328946edc.mp3){:target="_blank" rel="noopener"}
+- [مرج البحرین](https://s3.castbox.fm/19/c7/34/0a232941b2a7778afc008a4700.mp3){:target="_blank" rel="noopener"}
+- [سید خلخالی شام شهادت امام صادق ع](https://s3.castbox.fm/6a/c5/42/1bfbb44ddebb4e58ca1e8cee7d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

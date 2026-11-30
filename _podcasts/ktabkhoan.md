@@ -27,7 +27,6 @@ published: true
 معرفی و مروری بر کتابهای مرتبط با سیاست، فرهنگ، جامعه و تکنولوژی لینک خرید کتاب شامل کمیسیون است
 
 ## تازه‌ترین قسمت‌ها
-
 - [صنعت اینفلوئنسر](https://podcasters.spotify.com/pod/show/bookreaders/episodes/ep-e33q8ph){:target="_blank" rel="noopener"}
 - [عصر رسانه‌های اجتماعی: تاثیرات و تحولات](https://podcasters.spotify.com/pod/show/bookreaders/episodes/ep-e33q8ci){:target="_blank" rel="noopener"}
 - [مظلوم: اسلحه‌سازی از قربانی بودن](https://podcasters.spotify.com/pod/show/bookreaders/episodes/ep-e33gj5b){:target="_blank" rel="noopener"}

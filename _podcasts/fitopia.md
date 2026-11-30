@@ -27,7 +27,6 @@ published: true
 جایی که تلاش میکنیم خوشحال تر،سالم تر و پروداکتیو تر باشیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [#EP44:وعده قبل و بعد ورزش](https://podcasters.spotify.com/pod/show/fitopia/episodes/EP44-e2c78id){:target="_blank" rel="noopener"}
 - [#EP43: ضربان قلب برای چربی سوزی](https://podcasters.spotify.com/pod/show/fitopia/episodes/EP43-e2c3qch){:target="_blank" rel="noopener"}
 - [#EP42: ژلیش ناخن و سرطان پوست](https://podcasters.spotify.com/pod/show/fitopia/episodes/EP42-e2b8q0b){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 نشریه سیاسی، اجتماعی، فرهنگی و صنفی درآی دانشگاه الزهرای تهران
 
 ## تازه‌ترین قسمت‌ها
-
 - [پرونده ویژۀ خوزستان2](https://podcasters.spotify.com/pod/show/blcak-star/episodes/2-e1688da){:target="_blank" rel="noopener"}
 - [پرونده ویژۀ خوزستان1](https://podcasters.spotify.com/pod/show/blcak-star/episodes/1-e166lkj){:target="_blank" rel="noopener"}
 - [عدالت اجتماعی(قسمت پنجم)](https://podcasters.spotify.com/pod/show/blcak-star/episodes/ep-e14e97u){:target="_blank" rel="noopener"}

@@ -29,10 +29,9 @@ published: true
 پادکست شب های کابل یک داستان، چند شعر و موسیقی مهمان ما باشید. Telegram: https://t.me/radio_shabhaye_kabul Instagram: https://www.instagram.com/radio_shabhaye_kabul/
 
 ## تازه‌ترین قسمت‌ها
-
+- [رود](https://podcasters.spotify.com/pod/show/radio-shabhaye-kabul/episodes/ep-e3q05th){:target="_blank" rel="noopener"}
+- [انار](https://podcasters.spotify.com/pod/show/radio-shabhaye-kabul/episodes/ep-e3ldsg4){:target="_blank" rel="noopener"}
 - [ناو](https://podcasters.spotify.com/pod/show/radio-shabhaye-kabul/episodes/ep-e3gs52e){:target="_blank" rel="noopener"}
-- [مثلث](https://podcasters.spotify.com/pod/show/radio-shabhaye-kabul/episodes/ep-e3fdhdk){:target="_blank" rel="noopener"}
-- [ثبوت](https://podcasters.spotify.com/pod/show/radio-shabhaye-kabul/episodes/ep-e3e7k51){:target="_blank" rel="noopener"}
 
 ---
 

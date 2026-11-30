@@ -26,7 +26,6 @@ published: true
 در پادکست آوای کتاب"قصه های کودکانه" قصه بشنوید و با کتاب ها و انتشارات کودکان آشنا شوید
 
 ## تازه‌ترین قسمت‌ها
-
 - [پهلوون پنبه](https://podcasters.spotify.com/pod/show/maryam-baneshi/episodes/ep-e1ad4o3){:target="_blank" rel="noopener"}
 - [جک و لوبیای سحر آمیز (بخش دوم )](https://podcasters.spotify.com/pod/show/maryam-baneshi/episodes/ep-e16vb52){:target="_blank" rel="noopener"}
 - [جک و لوبیای سحر آمیز (بخش اول)](https://podcasters.spotify.com/pod/show/maryam-baneshi/episodes/ep-e16n137){:target="_blank" rel="noopener"}

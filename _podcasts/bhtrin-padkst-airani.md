@@ -26,10 +26,9 @@ published: true
 The Best Persian Podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 27
-- Episode 25
-- Episode 24
+- [Episode 27](https://s3.castbox.fm/f9/23/b0/e488fb4d058c3002b6e91dba77.mp3){:target="_blank" rel="noopener"}
+- [Episode 25](https://s3.castbox.fm/39/1e/fd/4d2de543d9881cb5ca67146c1a.mp3){:target="_blank" rel="noopener"}
+- [Episode 24](https://s3.castbox.fm/79/9d/59/0495bf48d3956675ba5cd49fd4.mp3){:target="_blank" rel="noopener"}
 
 ---
 

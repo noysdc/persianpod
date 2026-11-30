@@ -27,7 +27,6 @@ published: true
 حمیرا غفاری سروشیان از روان‌شناسان با سابقه که در ساکرامنتو کالیفرنیا فعالیت می‌کنند هر هفته نکات بهتر زیستن و آداب بهتر رستن را با شنوندگان رادیو بامداد درمیان می‌گذارند
 
 ## تازه‌ترین قسمت‌ها
-
 - [#119 - داستانی از تولستوی](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDrlsugCgyiAQdsaWJyYXJ5/episodes/e5889021-6555-4548-a242-3fd492e71802){:target="_blank" rel="noopener"}
 - [#118 - تأثیر باورهای غلط بر زندگی](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDrlsugCgyiAQdsaWJyYXJ5/episodes/4d500f2e-56d2-44cf-a442-8c2ce1ab551e){:target="_blank" rel="noopener"}
 - [#117 - ابزار و راهکارهایی که زندگی را برای ما آسان تر می کند](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDrlsugCgyiAQdsaWJyYXJ5/episodes/b4d582f1-592a-4abd-b521-8260ab154d60){:target="_blank" rel="noopener"}

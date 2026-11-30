@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- هنر مدیریت زمان در خانه
-- معارف چگونگی مدیریت زمان
-- مدیریت زمان را بهتر بشناسیم
+- [هنر مدیریت زمان در خانه](https://s3.castbox.fm/e3/ec/c5/6746e74a88aa3578cc2f7a524f.mp3){:target="_blank" rel="noopener"}
+- [معارف چگونگی مدیریت زمان](https://s3.castbox.fm/07/f9/c5/607b6844c49a87ea4ee946ec4b.mp3){:target="_blank" rel="noopener"}
+- [مدیریت زمان را بهتر بشناسیم](https://s3.castbox.fm/2f/9c/4c/38bba240ef829be6b30667594c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

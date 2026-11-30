@@ -27,7 +27,6 @@ published: true
 خلاصه کلاس های نقد و بررسی گروه ادبی *یکشنبه های افسانه ای* (داستان و شعر) و گزیده ادبیات در اینجا منتشر میشود زبان ترکی/فارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [نمونه داستان با صدای صمد رحمانی](https://podcasters.spotify.com/pod/show/dastan-v-sher/episodes/ep-ee9t0b){:target="_blank" rel="noopener"}
 - [چند شعر ازحسین سلیمان پناه (سالک)](https://podcasters.spotify.com/pod/show/dastan-v-sher/episodes/ep-e1cnchc){:target="_blank" rel="noopener"}
 - [داستان صوتی : دیگر نمیترسم](https://podcasters.spotify.com/pod/show/dastan-v-sher/episodes/ep-e1cmauh){:target="_blank" rel="noopener"}

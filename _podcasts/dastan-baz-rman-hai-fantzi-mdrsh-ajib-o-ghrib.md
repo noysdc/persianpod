@@ -27,7 +27,6 @@ published: true
 سلامبرای شنیدن بقیه کتاب های صوتی هم می تونین روی اسمم کلیک کنید و کتاب های دیگه رو ببینید.مجموعه کتاب های مدرسه عجیب و غریب شامل 21 کتاب میشه. تو هر کتاب ماجرای جالبی از مدرسه الامنتری از زبان ای جی که از مدرسه بدش میاد تعریف میشه. پیشنهاد می کنم ماجراهای جذاب این سری کتاب ها رو از دست ندیداینستاگرام و تلگرامdastan_baz_videocastیوتیوب:https://www.youtube.com/@Dastan-Bazلینک سایر کتاب ها:https://castbox.fm/vh/6054719https://castbox.fm/vh/6160115https://castbox.fm/vh/6349247منتظر نظراتتون هستیم. بگین چه کتابی بخونیم و چطوری بخونیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان باز - لطفا گوش بدین!](https://shows.acast.com/the-weird-school/episodes/6799d66a65f74095101e25a6){:target="_blank" rel="noopener"}
 - [خانم ماساتی معلم احساساتی - فصل ۱۲](https://shows.acast.com/the-weird-school/episodes/18-12){:target="_blank" rel="noopener"}
 - [خانم ماساتی معلم احساساتی - فصل ۱۱](https://shows.acast.com/the-weird-school/episodes/18-11){:target="_blank" rel="noopener"}

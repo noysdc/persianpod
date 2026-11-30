@@ -26,7 +26,6 @@ published: true
 دیوان غزلیات حافظ
 
 ## تازه‌ترین قسمت‌ها
-
 - [غزل ۱۲۳ : مطرب عشق عجب ساز و نوایی دارد...](https://podcasters.spotify.com/pod/show/maryam-nozadi/episodes/ep-e1h8jsi){:target="_blank" rel="noopener"}
 - [غزلیات حافظ: غزل ۱۰](https://podcasters.spotify.com/pod/show/maryam-nozadi/episodes/ep-e1cmf27){:target="_blank" rel="noopener"}
 - [غزل ۹: رونق عهد شباب است دگر بستان را...](https://podcasters.spotify.com/pod/show/maryam-nozadi/episodes/ep-ecrrj6){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 بی وطن فحش نیست... قراره اینجا قصه و شعر بشنویم...
 
 ## تازه‌ترین قسمت‌ها
-
+- [یازده - اشعار سجاد شهیدی قسمت اول](https://podcasters.spotify.com/pod/show/hossein406/episodes/--e3snqgu){:target="_blank" rel="noopener"}
+- [ده - پشت پنجره](https://podcasters.spotify.com/pod/show/hossein406/episodes/--e3l65nv){:target="_blank" rel="noopener"}
 - [نه - گیمینگ](https://podcasters.spotify.com/pod/show/hossein406/episodes/--e3a5i36){:target="_blank" rel="noopener"}
-- [هشت - اشعار محمدرضا طباطبائی قسمت دوم](https://podcasters.spotify.com/pod/show/hossein406/episodes/--e38ruq9){:target="_blank" rel="noopener"}
-- [هفت - حواست هست داری چیکار میکنی؟](https://podcasters.spotify.com/pod/show/hossein406/episodes/--e37ekis){:target="_blank" rel="noopener"}
 
 ---
 

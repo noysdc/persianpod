@@ -27,7 +27,6 @@ published: true
 کوله‌پشتی روایت صوتی است از سفر به مکان‌های مختلف، از نگاه یک مسافر
 
 ## تازه‌ترین قسمت‌ها
-
 - [#27 سفر به رواندا: از آووکادو تا پارلمان زنانه](https://anchor.fm/kooleposhti/episodes/27-ebis5s){:target="_blank" rel="noopener"}
 - [#26 سفر به ژاپن بخش دوم: کشور ادب و متانت](https://anchor.fm/kooleposhti/episodes/26-ebbq56){:target="_blank" rel="noopener"}
 - [#25 سفر به ژاپن بخش اول: سرزمین متفاوت](https://anchor.fm/kooleposhti/episodes/25-eb5mdq){:target="_blank" rel="noopener"}

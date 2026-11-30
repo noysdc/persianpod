@@ -26,10 +26,9 @@ published: true
 در تقاطع جنسیت و توسعه
 
 ## تازه‌ترین قسمت‌ها
-
-- [هجدهم برومر لوئی بناپارت](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e3fnnp7){:target="_blank" rel="noopener"}
-- [بذرهای جهانی دیگر](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e39mome){:target="_blank" rel="noopener"}
-- [بازسازی غزه](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e38mdc2){:target="_blank" rel="noopener"}
+- [ماسکیسم: راهنمایی برای سرگشتگان](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e3qrcnu){:target="_blank" rel="noopener"}
+- [غول‌های فناوری و دولت ایالات‌متحده](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e3ol2f3){:target="_blank" rel="noopener"}
+- [جام جهانی برای کیست؟](https://podcasters.spotify.com/pod/show/kamran856/episodes/ep-e3mjrv8){:target="_blank" rel="noopener"}
 
 ---
 

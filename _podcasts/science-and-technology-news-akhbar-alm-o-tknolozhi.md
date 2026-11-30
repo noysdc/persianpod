@@ -27,7 +27,6 @@ published: true
 گزیده ای از اخبار علم و تکنولوژی در جهان
 
 ## تازه‌ترین قسمت‌ها
-
 - [تازه های تکنولوژی](https://radioiranshahr.org/item/tech-news-program-556/?la=fa){:target="_blank" rel="noopener"}
 - [تازه های تکنولوژی](https://radioiranshahr.org/item/tech-news-program-546/?la=fa){:target="_blank" rel="noopener"}
 - [تازه های تکنولوژی](https://radioiranshahr.org/item/technology-news/?la=fa){:target="_blank" rel="noopener"}

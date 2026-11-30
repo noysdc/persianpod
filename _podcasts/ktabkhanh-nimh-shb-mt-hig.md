@@ -26,10 +26,9 @@ published: true
 کتابخانه نیمه شب نوشته مت هیگ با صدای ابراهیم اسدی
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت نوزدهم - پدر
-- قسمت هجدهم - نادیا
-- قسمت هفدهم - حسرت شنا
+- [قسمت نوزدهم - پدر](https://chrt.fm/track/AC5792/https://s3.castbox.fm/9f/04/fe/36681c4a11b42433ac9864355a.mp3){:target="_blank" rel="noopener"}
+- [قسمت هجدهم - نادیا](https://chrt.fm/track/AC5792/https://s3.castbox.fm/44/eb/0f/14cb0347ae9b1c1c431f3c48fb.mp3){:target="_blank" rel="noopener"}
+- [قسمت هفدهم - حسرت شنا](https://chrt.fm/track/AC5792/https://s3.castbox.fm/03/06/8d/08fc39450cbcabd7130a898cfa.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,7 +25,6 @@ published: true
 درين زمانه، رفيقى كه خالى از خلل است صُراحىِ مِىِ ناب و سفينه‌ى غزل است حافظ گوهر سخن بر اساس ديوان قزويني-غني حافظ خوانی
 
 ## تازه‌ترین قسمت‌ها
-
 - [غزل 112](https://podcasters.spotify.com/pod/show/ali-erfaninan/episodes/112-e2i6kq8){:target="_blank" rel="noopener"}
 - [غزل 111](https://podcasters.spotify.com/pod/show/ali-erfaninan/episodes/111-e2i6kq5){:target="_blank" rel="noopener"}
 - [غزل 110](https://podcasters.spotify.com/pod/show/ali-erfaninan/episodes/110-e2i6kpt){:target="_blank" rel="noopener"}

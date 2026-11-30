@@ -26,7 +26,6 @@ published: true
 لکنت زبان
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست فرزندپروری مثبت – پارت 3](https://skillaravan.com/podcast/%d9%be%d8%a7%d8%af%da%a9%d8%b3%d8%aa-%d9%81%d8%b1%d8%b2%d9%86%d8%af%d9%be%d8%b1%d9%88%d8%b1%db%8c-%d9%85%d8%ab%d8%a8%d8%aa-%d9%be%d8%a7%d8%b1%d8%aa-3/){:target="_blank" rel="noopener"}
 - [فرزند پروری مثبت – پارت 2](https://skillaravan.com/podcast/%d9%81%d8%b1%d8%b2%d9%86%d8%af-%d9%be%d8%b1%d9%88%d8%b1%db%8c-%d9%85%d8%ab%d8%a8%d8%aa-%d9%be%d8%a7%d8%b1%d8%aa-2/){:target="_blank" rel="noopener"}
 - [فرزند پروری مثبت – پارت 1](https://skillaravan.com/podcast/%d9%81%d8%b1%d8%b2%d9%86%d8%af-%d9%be%d8%b1%d9%88%d8%b1%db%8c-%d9%85%d8%ab%d8%a8%d8%aa-%d9%be%d8%a7%d8%b1%d8%aa-1/){:target="_blank" rel="noopener"}

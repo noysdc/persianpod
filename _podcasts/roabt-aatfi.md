@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- سبک زندگی عاشقانه و موفق
-- نشانه های یک رابطه عاشقانه و مسیرعشق
-- مهمترین مساله در ازدواج
+- [سبک زندگی عاشقانه و موفق](https://s3.castbox.fm/ef/a4/e9/31c3634a4a8f1673fbf12ba52e.mp3){:target="_blank" rel="noopener"}
+- [نشانه های یک رابطه عاشقانه و مسیرعشق](https://s3.castbox.fm/bc/2b/40/bcb925481abd128d70e217f018.mp3){:target="_blank" rel="noopener"}
+- [مهمترین مساله در ازدواج](https://s3.castbox.fm/b5/44/7a/0c9b584eac894019e965b9e68d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

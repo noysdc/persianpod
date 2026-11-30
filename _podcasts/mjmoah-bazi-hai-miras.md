@@ -27,10 +27,9 @@ published: true
 مجموعه بازی های میراث - جلد دوم و سوم: شامل: ✅ 1- ارثیه هاثورن ✅ 2- گامبی نهایی کتاب های بیشتر در کانال راستانچی:👇 ✅ کتاب صوتی ارتقا- بلیک کراوچ ✅ نیروی طبیعت-اثر جین هارپر در کانال راستانچی: https://castbox.fm/va/6765866 رمان جنایی معمایی نشر نون لینک حامی باش: .https://hamibash.com/sieearah بازی های میراث ارثیه هاثورن گامبی نهایی فریدا مک فادن کتاب صوتی ارتقا- بلیک کراوچ بلیک کراوچ کتاب صوتی نیروی طبیعت- جین هارپر رمان جنایی ژانر:معمایی رازآلود ناشر:نشر نون #نشر #نون #رمان #جنایی #معمایی #ژانر_جنایی #سیرا #sieearah #فریدا_مک_فادن #مکفادن #فریدا #جنایی
 
 ## تازه‌ترین قسمت‌ها
-
-- [دوقلوهاا](https://www.spreaker.com/episode/dwqlwhaa--72668683){:target="_blank" rel="noopener"}
-- [پرتگاه۱_کامل](https://www.spreaker.com/episode/prtgah1-kaml--72668687){:target="_blank" rel="noopener"}
-- [دو زندگی پنهان](https://www.spreaker.com/episode/dw-zndgy-pnhan--72668688){:target="_blank" rel="noopener"}
+- [معرفی کانال: هنوز نمزده ام- هالی جکسون](https://www.spreaker.com/episode/m-rfy-kanal-hnwz-nmzdh-am-haly-jkswn--70094218){:target="_blank" rel="noopener"}
+- [مقدمه، نیروی طبیعت-کانال معرفی](https://www.spreaker.com/episode/mqdmh-nyrwy-tby-t-kanal-m-rfy--68298500){:target="_blank" rel="noopener"}
+- [25](https://www.spreaker.com/episode/25--68298504){:target="_blank" rel="noopener"}
 
 ---
 

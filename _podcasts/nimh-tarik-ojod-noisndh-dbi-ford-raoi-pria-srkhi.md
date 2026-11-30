@@ -26,10 +26,9 @@ published: true
 نیمه تاریک وجود نویسنده : دبی فورد
 
 ## تازه‌ترین قسمت‌ها
-
-- [نیمه تاریک وجود فصل نهم راوی پریا سرخی](https://anchor.fm/paria-sorkhi/episodes/ep-e1kg96f){:target="_blank" rel="noopener"}
-- [نیمه تاریک وجود فصل هشتم راوی پریا سرخی](https://anchor.fm/paria-sorkhi/episodes/ep-e1k4bbs){:target="_blank" rel="noopener"}
-- [نیمه تاریک‌ وجود فصل هفتم راوی پریا سرخی](https://anchor.fm/paria-sorkhi/episodes/ep-e1k2pnr){:target="_blank" rel="noopener"}
+- [نیمه تاریک وجود فصل نهم راوی پریا سرخی](https://podcasters.spotify.com/pod/show/paria-sorkhi/episodes/ep-e1kg96f){:target="_blank" rel="noopener"}
+- [نیمه تاریک وجود فصل هشتم راوی پریا سرخی](https://podcasters.spotify.com/pod/show/paria-sorkhi/episodes/ep-e1k4bbs){:target="_blank" rel="noopener"}
+- [نیمه تاریک‌ وجود فصل هفتم راوی پریا سرخی](https://podcasters.spotify.com/pod/show/paria-sorkhi/episodes/ep-e1k2pnr){:target="_blank" rel="noopener"}
 
 ---
 

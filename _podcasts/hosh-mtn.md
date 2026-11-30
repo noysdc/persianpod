@@ -26,7 +26,6 @@ published: true
 کلیه اپیزودهای این پادکست تماما توسط هوش مصنوعی تولید شده است ... اینجا قراره خلاصه کتاب ها مقالات و آموزش های کاربردی رو با کمک هوش مصنوعی روایت کنیم ... به همین سادگی (ممکن است محتوی ساخته شده با هوش مصنوعی از نظر برخی تلفظ ها و یا لحن ها دچار اشتباه شود )‌ تمامی مطالب از روی منابع معتبر سورس داده شده است
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت هجدهم: خطای شناختی تایید جمعی | اگر همه دارن تشویق می‌کنن، یعنی واقعا خوب بوده؟](https://podcasters.spotify.com/pod/show/amin-asadollah7/episodes/ep-e33fp8b){:target="_blank" rel="noopener"}
 - [قسمت هفدهم: خطای شناختی توهم الگو : وقتی تصادف‌ها شبیه الگو به‌نظر می‌رسن](https://podcasters.spotify.com/pod/show/amin-asadollah7/episodes/ep-e33e4li){:target="_blank" rel="noopener"}
 - [قسمت شانزدهم: خطای شناختی بدن شناگر: وقتی موفق‌ها از اول انتخاب شدن، نه ساخته!](https://podcasters.spotify.com/pod/show/amin-asadollah7/episodes/ep-e33cfkv){:target="_blank" rel="noopener"}

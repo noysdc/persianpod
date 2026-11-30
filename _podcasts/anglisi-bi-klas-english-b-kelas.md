@@ -26,10 +26,9 @@ published: true
 سلام من سلیمانی هستم شما به پادکست آموزشی انگلیسی بی کلاس گوش میدهید.Hi, this is Hajar Soleimani. You are listening to English_b_kelas
 
 ## تازه‌ترین قسمت‌ها
-
-- [درس ۴۲ کتاب English Vocabulary in Use](https://anchor.fm/h.soleimani82%40gmail.com/episodes/English-Vocabulary-in-Use-e172k8t){:target="_blank" rel="noopener"}
-- [درس ۸ کتاب High Intermediate2 کانون زبان ایران](https://anchor.fm/h.soleimani82%40gmail.com/episodes/High-Intermediate2-e16rp9c){:target="_blank" rel="noopener"}
-- [درس ۳۹ کتاب English Vocabulary in Use](https://anchor.fm/h.soleimani82%40gmail.com/episodes/English-Vocabulary-in-Use-e1678gn){:target="_blank" rel="noopener"}
+- [درباره ی من](https://podcasters.spotify.com/pod/show/h.soleimani82%40gmail.com/episodes/ep-e2heefc){:target="_blank" rel="noopener"}
+- [درس ۴۲ کتاب English Vocabulary in Use](https://podcasters.spotify.com/pod/show/h.soleimani82%40gmail.com/episodes/English-Vocabulary-in-Use-e172k8t){:target="_blank" rel="noopener"}
+- [درس ۸ کتاب High Intermediate2 کانون زبان ایران](https://podcasters.spotify.com/pod/show/h.soleimani82%40gmail.com/episodes/High-Intermediate2-e16rp9c){:target="_blank" rel="noopener"}
 
 ---
 

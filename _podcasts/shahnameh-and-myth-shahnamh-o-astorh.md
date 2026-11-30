@@ -27,7 +27,6 @@ published: true
 نسخه شنیداری کلاس‌های «شاهنامه و اسطوره» و سایر گفتارها با موضوع شاهنامه و ادبیات پارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [کلاس شاهنامه و اسطوره - دوره دوم - جلسه هشتم](https://radioiranshahr.org/item/shahnameh-and-myth-part-18/?la=fa){:target="_blank" rel="noopener"}
 - [کلاس شاهنامه و اسطوره - دوره دوم - جلسه هفتم](https://radioiranshahr.org/item/shahnameh-and-myth-part-17/?la=fa){:target="_blank" rel="noopener"}
 - [کلاس شاهنامه و اسطوره - دوره دوم - جلسه ششم](https://radioiranshahr.org/item/shahnameh-and-myth-part-16/?la=fa){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 رادیو گیک، رادیویی برای گیک ها. اخبار و بررسی های هفتگی در مورد تقاطع تکنولوژی و جامعه
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیوجادی ۲۶۰ – کتاب برای پیروزی – قسمت ۵۴ – کوری دکترو](https://jadi.net/2026/09/radiojadi-248-for-the-win-farsi-part-54/){:target="_blank" rel="noopener"}
-- [رادیوجادی ۲۵۹ – کتاب برای پیروزی – قسمت ۵۳ – کوری دکترو](https://jadi.net/2026/09/radiojadi-248-for-the-win-farsi-part-53/){:target="_blank" rel="noopener"}
-- [رادیوجادی ۲۵۸ – کتاب برای پیروزی – قسمت ۵۲ – کوری دکترو](https://jadi.net/2026/09/radiojadi-248-for-the-win-farsi-part-52/){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۸ – من و جی تی ای و اونلی فنز رو کجا می برین؟](https://jadi.net/2026/11/radiojadi-268-release-date/){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۷ – کامپیوترها قدیم ها از ما دستور می گرفتن](https://jadi.net/2026/10/computers-used-to-obey-us/){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۶ – کتاب برای پیروزی – قسمت ۶۰ و ۶۱ – کوری دکترو](https://jadi.net/2026/10/for_the_win-persian-60-61/){:target="_blank" rel="noopener"}
 
 ---
 

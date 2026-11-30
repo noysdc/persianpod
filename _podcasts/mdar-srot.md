@@ -25,10 +25,9 @@ published: true
 دکتر کاویانی در مورد موفقیت کسب‌و‌کار و موفقیت فردی صحبت میکنن.
 
 ## تازه‌ترین قسمت‌ها
-
-- مدارثروت - جلسه هفتم
-- مدارثروت - جلسه ششم
-- مدار ثروت - جلسه پنجم
+- [مدارثروت - جلسه هفتم](https://s3.castbox.fm/ab/7f/d9/142ac14bd5a716a1ced5845740.mp3){:target="_blank" rel="noopener"}
+- [مدارثروت - جلسه ششم](https://s3.castbox.fm/d9/75/f2/d6885c48d6bb94026c0b0479a4.mp3){:target="_blank" rel="noopener"}
+- [مدار ثروت - جلسه پنجم](https://s3.castbox.fm/60/5b/cf/914aa74dc6a249f2fb8db11e6c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

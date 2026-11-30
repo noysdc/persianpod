@@ -26,10 +26,9 @@ published: true
 این کانال پادکست مخصوص بچه هامون و بچه گیامونه ، خیلی از ما دهه 60 تی ها با یه سری از این قصه ها زندگی کردیم تو این کانال میخواییم قصه های کودکی و کلا هر چیزی میتونه برای خودمون و کوچولوهای گلمون جذاب باشه قرار بدیم . اگر از قصه ها خوشتون اومد کانال را به دوستاتون معرفی کنین #قصه #داستان #داستان_فارسی #فارسی #کودک #قصه_کودک
 
 ## تازه‌ترین قسمت‌ها
-
 - [قصه های کودک - جک و لوبیای سحرآمیز](https://podcasters.spotify.com/pod/show/kids-story/episodes/--ef2gnm){:target="_blank" rel="noopener"}
-- [قصه های کودک - دزده و مرغ فلفلی](https://podcasters.spotify.com/pod/show/kids-story/episodes/--ef2ged){:target="_blank" rel="noopener"}
 - [قصه های کودک - خرگوش دانا](https://podcasters.spotify.com/pod/show/kids-story/episodes/--ef2ki9){:target="_blank" rel="noopener"}
+- [قصه های کودک -گربه تیز چنگال ماهیچه دوست - قسمت دوم](https://podcasters.spotify.com/pod/show/kids-story/episodes/--------ef2is3){:target="_blank" rel="noopener"}
 
 ---
 

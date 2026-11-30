@@ -26,10 +26,9 @@ published: true
 کتاب صوتی آرش و ایزدان - نوشته میشل آهونسیانگوینده: آربی موسسیان
 
 ## تازه‌ترین قسمت‌ها
-
-- [پست موقت](https://shows.acast.com/arash-va-izadan/episodes/648b6848c6f9af001104be81){:target="_blank" rel="noopener"}
-- [فصل هفتم - قسمت اول - خر سه پا](https://shows.acast.com/arash-va-izadan/episodes/648968abd7a9f200111193a0){:target="_blank" rel="noopener"}
-- [فصل ششم - قسمت سوم - بزرگترین نقطه ضعف من](https://shows.acast.com/arash-va-izadan/episodes/64477d4ca189ca001148804c){:target="_blank" rel="noopener"}
+- [فصل نهم (قسمت دوم) - ترک اعتیاد](https://shows.acast.com/arash-va-izadan/episodes/6812e7196ac0e5213bc0df6e){:target="_blank" rel="noopener"}
+- [فصل نهم (قسمت اول) - ترک اعتیاد](https://shows.acast.com/arash-va-izadan/episodes/67f5e20cfbfca819ff742937){:target="_blank" rel="noopener"}
+- [فصل هشتم - خشم خدایان](https://shows.acast.com/arash-va-izadan/episodes/66501c1fc085240012f6ceb9){:target="_blank" rel="noopener"}
 
 ---
 

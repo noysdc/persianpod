@@ -26,10 +26,9 @@ published: true
 سفیر صدا تقدیم می کند دوست عزیز اگر به این سبک پادکست ها علاقمند هستین ، ممنون میشم با فالو و لایک خودتون به من انرژی بدین و همچنین ممنون میشم نظرات خودتون رو واسم زیر همین ویدئو کامنت کنید. گوینده : سارا سمنانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [افسانه اسب باوفا | قسمت اول](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3ql418){:target="_blank" rel="noopener"}
-- [افسانه‌ی شیرزاد | قسمت دوم](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3q9tbs){:target="_blank" rel="noopener"}
-- [افسانه‌ی شیرزاد | قسمت اول](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3pqbfk){:target="_blank" rel="noopener"}
+- [افسانه : دختر نارنج و ترنج](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3t5pcd){:target="_blank" rel="noopener"}
+- [افسانه : هفت خواهر که بی تقصیر طلاقشان دادن و ساربان بی نوا](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3spci6){:target="_blank" rel="noopener"}
+- [افسانه : یک کلاغ ، چهل کلاغ !](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3scf3s){:target="_blank" rel="noopener"}
 
 ---
 

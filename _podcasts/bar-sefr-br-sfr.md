@@ -26,10 +26,9 @@ published: true
 احساس گم‌شدگی در د‌نیایی پر از اطلاعات می‌کنید؟ این پادکست کاربردی ایده‌های‌ عمیق فلسفی را به مسائل روزمره زندگی انسان امروزی مرتبط می‌کند و به‌ کاوش در چگونگی استفاده از آن‌ها‌ برای درک بهتر دنیای اطراف‌مان می‌‌پردازد
 
 ## تازه‌ترین قسمت‌ها
-
+- [سیاستِ مرگ بر صفر قسمت دوم](https://redcircle.com/shows/10215732-2401-42e2-94d1-dc87fc2d16b8/episodes/4ba24c64-bea9-4cb9-8e39-728c86ad65f9){:target="_blank" rel="noopener"}
+- [سیاستِ مرگ بر صفر قسمت اول](https://redcircle.com/shows/10215732-2401-42e2-94d1-dc87fc2d16b8/episodes/b4b91c9c-a514-46ea-b24b-a17f7edf3ebd){:target="_blank" rel="noopener"}
 - [خفاش بر صفر](https://redcircle.com/shows/10215732-2401-42e2-94d1-dc87fc2d16b8/episodes/92131e9e-249a-4237-b017-e5b4a61fd2d1){:target="_blank" rel="noopener"}
-- [دانش بر صفر قسمت دوم](https://redcircle.com/shows/10215732-2401-42e2-94d1-dc87fc2d16b8/episodes/91b47805-9839-4812-a3b3-cb1eaa384b69){:target="_blank" rel="noopener"}
-- [دانش بر صفر قسمت اول](https://redcircle.com/shows/10215732-2401-42e2-94d1-dc87fc2d16b8/episodes/e0867fe8-dab3-4a33-9eb0-65f1780d86be){:target="_blank" rel="noopener"}
 
 ---
 

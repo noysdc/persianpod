@@ -26,7 +26,6 @@ published: true
 خوش اومدین نیکو شو ! این شو به صورت هفتگی بوده که ما در مورد هر چیزی صحبت می کنیم ، هر هفته یک مهمان جدید بهتون معرفی می شه و در مورد مسائل به صورت دوستانت و تخصصی بحث می کنیم Welcome to Nikoo Show! This is a weekly show , where we talk about everything and anything. Each week you will be introduced to a new guest and you will sit in with us on our conversation. This show is produced and , His speaches throught Tehran, the face of medical sport testing in Iran , and most of all being your local Pharm D.
 
 ## تازه‌ترین قسمت‌ها
-
 - [لمینت یا ارتودنسی ؟ گپ و گفت با دکتر حسینی ارتودنتیست #45](https://podcasters.spotify.com/pod/show/drnikoo/episodes/45-evtsm0){:target="_blank" rel="noopener"}
 - [فلسفه به زبان ساده ، گپ و گفت با استاد بهرامی مترجم متون فلسفی #44](https://podcasters.spotify.com/pod/show/drnikoo/episodes/44-euviv8){:target="_blank" rel="noopener"}
 - [دختر ترانه سرا ، گپ و گفت با یلدا انگالی #43](https://podcasters.spotify.com/pod/show/drnikoo/episodes/43-eu1913){:target="_blank" rel="noopener"}

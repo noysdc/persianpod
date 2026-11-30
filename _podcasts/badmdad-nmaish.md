@@ -27,7 +27,6 @@ published: true
 بامدادِ نمایش، مروری بر اخبار و رویدادهای نمایشی سراسر جهان Radio Bamdad Radiobamdad.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [#14 - نمایش‌های رادیویی](https://www.radiobamdad.com/theater){:target="_blank" rel="noopener"}
 - [#13 - تئاتر عروسکی](https://www.radiobamdad.com/theater){:target="_blank" rel="noopener"}
 - [#12 - تئاتر در یک نگاه](https://www.radiobamdad.com/theater){:target="_blank" rel="noopener"}

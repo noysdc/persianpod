@@ -27,7 +27,6 @@ published: true
 سلام دوستان اگه شما هم مثل من کتابها رو دوست دارین بیاین باهم از دنیای کتاب لذت ببریم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سی و سوم از روح تسخیرناپذیر نوشته مایکل سینگر و با صدای مهشیدمستقیمی](https://podkadeh.com/podcast/lezate-donyaye-ketab/66dc1786a186a99267328595){:target="_blank" rel="noopener"}
 - [اپیزود سی و دوم از روح تسخیرناپذیر نوشته مایکل سینگر و با صدای مهشیدمستقیمی](https://podkadeh.com/podcast/lezate-donyaye-ketab/66d9ce24a186a99267306d6e){:target="_blank" rel="noopener"}
 - [اپیزود سی و یکم از کتاب روح تسخیرناپذیر نوشته مایکل سینگر و ترجمه کتایون حلمی](https://podkadeh.com/podcast/lezate-donyaye-ketab/66d9cd45a186a99267306ca6){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 تکه صداهای رادیو نیست بخش‌های کوتاه تری از پادکست «رادیو نیست» که بر اساس موضوعات جدا شده اند در این کانال منتشر می شوند. اپیزود‌های کامل رادیو نیست را در کانال اصلی بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [نقاط ضعف روزی روزگاری در هالیوود](https://podcasters.spotify.com/pod/show/radionistclips/episodes/ep-e18mee9){:target="_blank" rel="noopener"}
-- [جهان تارانتینو](https://anchor.fm/radionistclips/episodes/ep-e18mdq1){:target="_blank" rel="noopener"}
-- [نعیم: بهترین سکانس تاریخ فیلمسازی تارنتینو](https://anchor.fm/radionistclips/episodes/ep-e18mdjv){:target="_blank" rel="noopener"}
+- [شیمی بین برد پیت و دیکاپریو در روزی روزگاری](https://podcasters.spotify.com/pod/show/radionistclips/episodes/ep-e18md2k){:target="_blank" rel="noopener"}
+- [چندلایه بودن شخصیت ها در فیلم خاطرات قتل](https://podcasters.spotify.com/pod/show/radionistclips/episodes/ep-e18mbq8){:target="_blank" rel="noopener"}
 
 ---
 

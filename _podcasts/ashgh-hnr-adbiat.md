@@ -26,10 +26,9 @@ published: true
 عشق هنر ادبیات
 
 ## تازه‌ترین قسمت‌ها
-
-- [دست دل از دامن دل دور باد](https://podcasters.spotify.com/pod/show/semiramis-badri/episodes/ep-el938l){:target="_blank" rel="noopener"}
 - [درد عشق](https://podcasters.spotify.com/pod/show/semiramis-badri/episodes/ep-el9359){:target="_blank" rel="noopener"}
-- [گفتم به چشم](https://podcasters.spotify.com/pod/show/semiramis-badri/episodes/ep-el933h){:target="_blank" rel="noopener"}
+- [شاملو](https://podcasters.spotify.com/pod/show/semiramis-badri/episodes/ep-el932h){:target="_blank" rel="noopener"}
+- [پل](https://podcasters.spotify.com/pod/show/semiramis-badri/episodes/ep-el92ui){:target="_blank" rel="noopener"}
 
 ---
 

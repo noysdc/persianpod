@@ -26,7 +26,6 @@ published: true
 (: اینجا یه جای خوبه واسه همه ی قصه بازها سفری جذاب و باحال به دنیای قصه ها ( قصه های کوتاه فارسی و غیرفارسی ) قرار هم قصه گوش بدیم هم در کنارش قصه رو از زوایای مختلف بررسی کنیم و درمورد زندگی نویسندش هم توضیح بدیم راوی قصه ها : امیرحسین ابراهیمی لطفا برای گوش دادن به اپیزودها ، فیلترشکن روشن کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود 11 : خیرخواهی محض](https://podcasters.spotify.com/pod/show/amir-hossein-ebrahimi/episodes/11-e1iao7v){:target="_blank" rel="noopener"}
 - [اپیزود 10 : قصه ی لاله](https://podcasters.spotify.com/pod/show/amir-hossein-ebrahimi/episodes/10-evn5hl){:target="_blank" rel="noopener"}
 - [اپیزود 9 : قصه ی لاک صورتی](https://podcasters.spotify.com/pod/show/amir-hossein-ebrahimi/episodes/9-eu5huf){:target="_blank" rel="noopener"}

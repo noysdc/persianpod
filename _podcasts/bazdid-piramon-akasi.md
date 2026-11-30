@@ -26,10 +26,9 @@ published: true
 بازدید پادکستیه که قراره به موضوعاتی پیرامون عکاسی بپردازه. موضوعاتی که امیدوارم بازخوانی اون‌ها بتونه به درک درست‌تری از عکاسی کمک کنه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت بیست‌ویکم: آرشیوِ آگوست ساندر](https://podcasters.spotify.com/pod/show/roozbeh-maleki/episodes/ep-e17iojl){:target="_blank" rel="noopener"}
-- [قسمت بیستم: هاکنی و تصویر عکاسی](https://anchor.fm/roozbeh-maleki/episodes/ep-e1414e9){:target="_blank" rel="noopener"}
-- [قسمت نوزدهم: اقتباس در عکاسی](https://anchor.fm/roozbeh-maleki/episodes/ep-ev9joo){:target="_blank" rel="noopener"}
+- [قسمت هفدهم: پشت و روی دیوارهای سفید (قسمت دوم)](https://podcasters.spotify.com/pod/show/roozbeh-maleki/episodes/ep-ep6bl0){:target="_blank" rel="noopener"}
+- [قسمت شانزدهم: پشت و روی دیوارهای سفید (قسمت اول)](https://podcasters.spotify.com/pod/show/roozbeh-maleki/episodes/ep-eo7frj){:target="_blank" rel="noopener"}
 
 ---
 

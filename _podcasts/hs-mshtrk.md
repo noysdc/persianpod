@@ -27,7 +27,6 @@ published: true
 «تا حالا شده شعری را بخونی یا بشنوی، بعد حس کنی شاعر دقیقا دست گذاشته روی حرف دلت؟‌»با شاداب و پادکستش «حس مشترک»، همراه می‌شویم تا ضمن آشنایی با شاعرهای معاصر و خواندن شعرهای‌شان، از حس‌های مشترکی که با آنها داریم لذت ببریم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۴. پایان](https://share.transistor.fm/s/57460d0b){:target="_blank" rel="noopener"}
 - [۲۳. حمید مصدق](https://share.transistor.fm/s/73d002be){:target="_blank" rel="noopener"}
 - [۲۲. محمدعلی بهمنی](https://share.transistor.fm/s/8657bff2){:target="_blank" rel="noopener"}

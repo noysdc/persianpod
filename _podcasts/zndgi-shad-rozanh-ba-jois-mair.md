@@ -26,10 +26,9 @@ published: true
 زندگی شاد روزانه یک برنامه رادیویی و تلویزیونی است که بصورت روزانه پخش می‌شود. این برنامه توسط خدمات جویس مایر تهیه شده است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [روابط، بخشش، اطاعت](https://joycemeyerfa.libsyn.com/jntv14m42r36){:target="_blank" rel="noopener"}
-- [با خدا همه چیز امکان پذیر است ۲](https://joycemeyerfa.libsyn.com/1co25bsejgog){:target="_blank" rel="noopener"}
-- [با خدا همه چیز امکان پذیر است ۱](https://joycemeyerfa.libsyn.com/ne3wkw74b5md){:target="_blank" rel="noopener"}
+- [تمرکز بر چیزهای مثبت زندگی](https://joycemeyerfa.libsyn.com/ponn3z3i1pf1){:target="_blank" rel="noopener"}
+- [با خودتان صبور باشید ۲](https://joycemeyerfa.libsyn.com/ckgg069bd1uz){:target="_blank" rel="noopener"}
+- [با خودتان صبور باشید ۱](https://joycemeyerfa.libsyn.com/hzx8gc2bbtql){:target="_blank" rel="noopener"}
 
 ---
 

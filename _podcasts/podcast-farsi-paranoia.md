@@ -29,10 +29,9 @@ published: true
 ‏‏‏‏پادکست پارانویا یه رمان صوتی داستانی و سریالیه که به علاقه مندای سبک های ترسناک و معمایی پیشنهاد می کنم. "این پادکست مناسب افراد زیر 18 سال نمی باشد" #پارانویا نویسنده و راوی : پارسا جعفری موسیقی اختصاصی : پارسا جعفری حمایت مالی : https://hamibash.com/paranoiapodcast/ اینستاگرام : www.instagram.com/parsa.jafari/ تلگرام : https://t.me/parsastream یوتیوب : https://www.youtube.com/channel/UCvr9cWhXYRuaZE11IE_GbKQ
 
 ## تازه‌ترین قسمت‌ها
-
-- [تجربیات ماوراطبیعی با شیرین (بخش دوم) - همزاد چیه؟ - فرهنگ مردم جنوب](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/------e23s8df){:target="_blank" rel="noopener"}
-- [تجربیات ماوراطبیعی با شیرین (بخش اول) - اجنه از قرآن میترسن ؟ - جهان های موازی](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/---------e23gcp7){:target="_blank" rel="noopener"}
-- [تجربیات ماوراطبیعی - آیا جن وجود داره ؟ - تاثیر مواد مخدر روی تجربیات ما](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/---------e217r9l){:target="_blank" rel="noopener"}
+- [پارانویا - زنجیر سیاه - قسمت سوم](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/------e1u5371){:target="_blank" rel="noopener"}
+- [پارانویا - زنجیر سیاه - قسمت دوم](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/------e1tpcak){:target="_blank" rel="noopener"}
+- [پارانویا - زنجیر سیاه - قسمت اول](https://podcasters.spotify.com/pod/show/paranoiafarsi/episodes/------e1td9pt){:target="_blank" rel="noopener"}
 
 ---
 

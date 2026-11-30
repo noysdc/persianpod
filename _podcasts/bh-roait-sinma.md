@@ -26,10 +26,9 @@ published: true
 ما سینما را انتخاب کرده ایم؛برای اندیشه ای والاترروزهایی دلگرم کننده ترو پرواز رویا گونه ای در آسمان آبی پهناورما سینما را انتخاب کرده ایم؛برای زیستی زیباترگامی سترگ به سوی آینده ای بهترصدایی به گوش های آدمیان رساترو قلبهایی از مرزها فراتربرای زبانی مشترک به وسعت رویایی مشترک.ما اینجا درباره ی سینما، رسانه و هنرهای نمایشی به بحث و گفتگو می نشینیم و شما را به فنجانی چای گرم و صمیمی دعوت می کنیم
 
 ## تازه‌ترین قسمت‌ها
-
+- [از آیین تا هنر سینما؛ انسان چرا روایت می کند؟ در گفتگو با دکتر فرهاد ناظرزاده کرمانی](https://shows.acast.com/accordingtocinemacinema/episodes/6ae1d4c0e188fd9d1dee9111){:target="_blank" rel="noopener"}
 - [وداع با مرد هزار چهره](https://shows.acast.com/accordingtocinemacinema/episodes/6a73c090e188bf946fd11a8c){:target="_blank" rel="noopener"}
-- [بهترین و بدترین فیلم های ۲۰۲۵ (بخش دوم)](https://shows.acast.com/accordingtocinemacinema/episodes/6a3e5a6789bd872840c17c6c){:target="_blank" rel="noopener"}
-- [بهترین و بدترین فیلم های ۲۰۲۵ (بخش اول)](https://shows.acast.com/accordingtocinemacinema/episodes/6a27f710a917ce4c70617756){:target="_blank" rel="noopener"}
+- [بهترین و بدترین فیلم های  ۲۰۲۵ (بخش دوم)](https://shows.acast.com/accordingtocinemacinema/episodes/6a3e5a6789bd872840c17c6c){:target="_blank" rel="noopener"}
 
 ---
 

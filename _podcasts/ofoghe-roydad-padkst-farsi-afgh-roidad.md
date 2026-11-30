@@ -26,10 +26,9 @@ published: true
 https://anchor.fm/azad-nazari/subscribe در افق رویداد با خم کردن زمان به دوردست ها بروید
 
 ## تازه‌ترین قسمت‌ها
-
-- [#وریا _امیری #وریا_امیری #انسانیت #آتيیست #توهین #آبرو #کلاب_هاووس #اخلاقیات #فلسفه #خداناباوری](https://anchor.fm/azad-nazari/episodes/_-_-----_-e1g4iag){:target="_blank" rel="noopener"}
-- [خرمگس #ابرقهرمان #خرمگس #جما #حقیقت #دروغ #سوال #مردم #راز #غریبه #آفتاب #افق_رویداد#](https://anchor.fm/azad-nazari/episodes/_-e1erkk4){:target="_blank" rel="noopener"}
-- [#تعلق_به_سرزمین #میهن_پرستی #اعراب #ایران #امارات #یوسف_اباذری #امارت #قطر #آلمان #ژاپن #تعارف](https://anchor.fm/azad-nazari/episodes/__-_----_-e1bg0tu){:target="_blank" rel="noopener"}
+- [#گوستاو_لوبن #روانشناسی_توده #ایران #مهسا_امینی #جنبش اعتراضی #جنبش_انقلابی #انقلاب #نیکا_شاکرم](https://podcasters.spotify.com/pod/show/azad-nazari/episodes/_-_--_---_--_-e1pvbbu){:target="_blank" rel="noopener"}
+- [#وریا _امیری #وریا_امیری #انسانیت #آتيیست #توهین #آبرو #کلاب_هاووس #اخلاقیات #فلسفه #خداناباوری](https://podcasters.spotify.com/pod/show/azad-nazari/episodes/_-_-----_-e1g4iag){:target="_blank" rel="noopener"}
+- [خرمگس #ابرقهرمان #خرمگس #جما #حقیقت #دروغ #سوال #مردم #راز #غریبه #آفتاب #افق_رویداد#](https://podcasters.spotify.com/pod/show/azad-nazari/episodes/_-e1erkk4){:target="_blank" rel="noopener"}
 
 ---
 

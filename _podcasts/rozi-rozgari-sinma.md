@@ -26,10 +26,9 @@ published: true
 در روزی روزگاری سینما با توجه به موضوع هر قسمت گشت و گذاری در دنیای سینما می‌زنیم. https://zil.ink/rozegari_cinema
 
 ## تازه‌ترین قسمت‌ها
-
-- [مگافون سوم- برای افغانستان](https://anchor.fm/rozegari.cinema/episodes/--e17d5g4){:target="_blank" rel="noopener"}
 - [اپ یازدهم- رد زخم دستم، نقش صورت تو شد](https://podcasters.spotify.com/pod/show/rozegari.cinema/episodes/--e133q50){:target="_blank" rel="noopener"}
 - [مگافون دوم - روز معلم](https://podcasters.spotify.com/pod/show/rozegari.cinema/episodes/--e102blt){:target="_blank" rel="noopener"}
+- [مگافون اول - ویژه‌ی یلدا](https://podcasters.spotify.com/pod/show/rozegari.cinema/episodes/--eo03s6){:target="_blank" rel="noopener"}
 
 ---
 

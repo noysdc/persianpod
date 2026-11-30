@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید😍🎉 لطفا از کانالم حمایت کنید و به دوستانتون معرفی کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب مزرعه حیوانات(فصل دوم)](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e2ako2t){:target="_blank" rel="noopener"}
-- [کتاب مزرعه حیوانات(فصل اول)](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e1u4sjd){:target="_blank" rel="noopener"}
-- [بخش آخر(چه کسی پنیر مرا جابجا کرد؟)](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e1lb7qb){:target="_blank" rel="noopener"}
+- [قسمت هشتم/کتاب نیروی حال](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e3n2a96){:target="_blank" rel="noopener"}
+- [قسمت هفتم/کتاب نیروی حال](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e3mr1q9){:target="_blank" rel="noopener"}
+- [قسمت ششم/کتاب نیروی حال](https://podcasters.spotify.com/pod/show/ida-mahmoodi/episodes/ep-e3mifej){:target="_blank" rel="noopener"}
 
 ---
 

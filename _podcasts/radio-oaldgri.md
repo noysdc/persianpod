@@ -27,10 +27,9 @@ published: true
 «رادیو والدگری – راهبری آگاهانه والد و کودک» پادکستی است از مدرسه والدگری، جایی برای مسیرِ امنِ رشد کودک بر پایه «راهبری آگاهانه والد و کودک».در هر اپیزود، با زبانی ساده و علمی درباره‌ی موضوعاتی مثل:💛 نیازهای بنیادین کودک💬 ارتباط مؤثر و همدلانه🔥 کنترل خشم و استرس والدین🌱 شکل‌گیری طرح‌واره‌ها در کودکی💪 پرورش اعتماد به نفس و احساس ارزشمندیحرف می زنیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [20 باور و رفتار غلط والد در سه سال اول زندگی کودک](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/20){:target="_blank" rel="noopener"}
-- [چگونه فرزندمان دلبسته ایمن می‌شود؟ مراحل شکل‌گیری دلبستگی + ۱۰ راهکار عملی](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6ac5298c67a2ec2840f11416){:target="_blank" rel="noopener"}
-- [اپیزود 74- ویژگی های والدین در دو سبک والدگری بی تفاوت و قاطع](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/744){:target="_blank" rel="noopener"}
+- [آراد چطور وارد باشگاه شد و ماند؟ روایتی از راهبری آگاهانه کودک](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b013c384f7f96174de0652c){:target="_blank" rel="noopener"}
+- [چطور با کودک به زبانِ هماهنگ برسیم؟ ( گام های عملی برای همسویی والد و فرزند)](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6ae9fb6b6bf03d95801f137c){:target="_blank" rel="noopener"}
+- [چرا رابطه‌ی ما با کودک کوک نیست؟ (ریشه‌های تنش و ناهمسویی در رابطه والد - کودک)](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6ae0d5505a3cc3c4c4e20d38){:target="_blank" rel="noopener"}
 
 ---
 

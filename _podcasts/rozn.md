@@ -26,9 +26,8 @@ published: true
 پادکستی درباره مسائل زنان، با این پیش‌فرض مهم که مساله زنان، مختص به زنان نیست و مساله همه‌ی اعضای جامعه‌ست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۵۲- امید در تاریکی، بخش چهارم](https://shows.acast.com/rozanpodcast/episodes/6a8174eb4394d6874bb42973){:target="_blank" rel="noopener"}
-- [قسمت ۵۱- امید در تاریکی، بخش سوم](https://shows.acast.com/rozanpodcast/episodes/6a76fe1c2578a0c7e286f81b){:target="_blank" rel="noopener"}
+- [قسمت  ۵۱- امید در تاریکی، بخش سوم](https://shows.acast.com/rozanpodcast/episodes/6a76fe1c2578a0c7e286f81b){:target="_blank" rel="noopener"}
 - [قسمت ۵۰ - پایان دیکتاتور](https://shows.acast.com/rozanpodcast/episodes/69a41b0f47697ac803f55834){:target="_blank" rel="noopener"}
 
 ---

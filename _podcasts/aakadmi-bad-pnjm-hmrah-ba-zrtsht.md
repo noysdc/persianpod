@@ -26,10 +26,9 @@ published: true
 آکادمی بعد پنجم همراه با زرتشت به زبان فارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [آکادمی بعد پنجم | تفاوت نئو معنویت با معنویت سنتی](https://5dacademyfarsi.simplecast.com/episodes/18-L5j_j7bS){:target="_blank" rel="noopener"}
-- [آکادمی بعد پنجم | خدا همه جا و در همه چیز هست](https://5dacademyfarsi.simplecast.com/episodes/17-9TdETuUI){:target="_blank" rel="noopener"}
-- [آکادمی بعد پنجم | آیا مثبت اندیشی سبب جذب خواسته های ما می شود؟](https://5dacademyfarsi.simplecast.com/episodes/16-bwgsueqv){:target="_blank" rel="noopener"}
+- [آکادمی بعد پنجم  | خدا همه جا و در همه چیز هست](https://5dacademyfarsi.simplecast.com/episodes/17-9TdETuUI){:target="_blank" rel="noopener"}
+- [آکادمی بعد پنجم | آیا مثبت اندیشی سبب جذب خواسته های ما می شود؟](https://5dacademyfarsi.simplecast.com/episodes/16-bwgsueqv){:target="_blank" rel="noopener"}
 
 ---
 

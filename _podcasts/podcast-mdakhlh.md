@@ -27,7 +27,6 @@ published: true
 .پادکست مداخله، واکاوی مسائل امروز ایران با رویکرد تاریخی است.در این پادکست، کلیشه‌های ذهنی شما از تاریخ را به چالش می‌کشیم.در فصل اول، موضوع بحث ما ”مدرنیته در ایران” است
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل دوم اپیزود هفتم | مدرنیته، آنتیگونه یا کرئون](https://www.spreaker.com/episode/fsl-dwm-apyzwd-hftm-mdrnyth-antygwnh-ya-krywn--72964035){:target="_blank" rel="noopener"}
 - [فصل دوم، اپیزود ششم | فاوست یا مفیستوفلس](https://www.spreaker.com/episode/fsl-dwm-apyzwd-shshm-fawst-ya-mfystwfls--72964576){:target="_blank" rel="noopener"}
 - [فصل دوم، اپیزود پنجم | مدرنیته، دن‌کیشوت یا سانچو](https://www.spreaker.com/episode/fsl-dwm-apyzwd-pnjm-mdrnyth-dn-kyshwt-ya-sanchw--72964043){:target="_blank" rel="noopener"}

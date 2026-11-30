@@ -26,7 +26,6 @@ published: true
 قصه های کودکانه ،روایات داستانک ها و گپ و گفت های دوستانه
 
 ## تازه‌ترین قسمت‌ها
-
 - [زنبور کوچولو](https://podcasters.spotify.com/pod/show/shahdokht-safavi/episodes/ep-e3d73cn){:target="_blank" rel="noopener"}
 - [پول توجیبی](https://podcasters.spotify.com/pod/show/shahdokht-safavi/episodes/ep-e3ctvi2){:target="_blank" rel="noopener"}
 - [قدقدی کنجکاو](https://podcasters.spotify.com/pod/show/shahdokht-safavi/episodes/ep-e3cmttd){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 من سحر نیک سیرت هستم بلاگر پوست و مدیر محتوای سایت ویولت اسکین کر در این پادکست قراره در مورد مشکلاتی پوستی و همینطور نحوه درمانش باهم صحبت کنیم. حتی اینجا یاد میگیرید که چطور پوست شاداب و جوان داشته باشیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت دوازدهم | انواع آکنه](https://podcasters.spotify.com/pod/show/radioviolet/episodes/ep-e154vdo){:target="_blank" rel="noopener"}
 - [قسمت یازدهم | فولیکولیت مالاسزیا(اکنه قارچی)](https://podcasters.spotify.com/pod/show/radioviolet/episodes/ep-e10qfpq){:target="_blank" rel="noopener"}
 - [قسمت دهم |اسکین تگ و راه های درمان آن](https://podcasters.spotify.com/pod/show/radioviolet/episodes/ep-etktqk){:target="_blank" rel="noopener"}

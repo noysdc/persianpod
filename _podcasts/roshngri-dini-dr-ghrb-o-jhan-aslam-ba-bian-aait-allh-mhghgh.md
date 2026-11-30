@@ -29,7 +29,6 @@ published: true
 موسسه روشنگری دینی ارائه می کند : پادکست‌ “روشنگری دینی در غرب و جهان اسلام” با تدریس : حضرت آیت الله دکتر سید مصطفی محقق داماد دسترسی به متن و صوت دوره : https://RoshangariDini.org https://instagram.com/RoshangariDini https://t.me/RoshangariDini https://twitter.com/RoshangariD
 
 ## تازه‌ترین قسمت‌ها
-
 - [روشنگری دینی در غرب و جهان اسلام - ۵۳ - پایان](https://podcasters.spotify.com/pod/show/--9705/episodes/-----e2c2pg3){:target="_blank" rel="noopener"}
 - [روشنگری دینی در غرب و جهان اسلام - ۵۲](https://podcasters.spotify.com/pod/show/--9705/episodes/--e2c2pd2){:target="_blank" rel="noopener"}
 - [روشنگری دینی در غرب و جهان اسلام - ۵۱](https://podcasters.spotify.com/pod/show/--9705/episodes/--e2c2pa1){:target="_blank" rel="noopener"}

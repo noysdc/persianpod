@@ -27,7 +27,6 @@ published: true
 آموزش زبان انگلیسی با متد مرتضی نصرت
 
 ## تازه‌ترین قسمت‌ها
-
 - [‫آموزش زبان انگلیسی نصرت پیشرفته (۱۵)](https://castbox.fm/ch/5063512){:target="_blank" rel="noopener"}
 - [‫آموزش زبان انگلیسی نصرت پیشرفته (۱۴)](https://castbox.fm/ch/5063512){:target="_blank" rel="noopener"}
 - [‫آموزش زبان انگلیسی نصرت پیشرفته (۱۳)](https://castbox.fm/ch/5063512){:target="_blank" rel="noopener"}

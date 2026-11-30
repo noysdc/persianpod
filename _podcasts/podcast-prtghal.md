@@ -27,10 +27,9 @@ published: true
 ساده بگم به جای تو مطالعه میکنیم و برات روایت میکنیم کانال تلگرام https://t.me/porteghal_cast پادکست پرتقال 🍊 هومن اسماعیلی Hooman Esmaeili #خودشناسی #توسعه فردی #پادکست فارسی
 
 ## تازه‌ترین قسمت‌ها
-
-- S3E6-واقعیت خرید اقساطی
-- S3E5-فاصله زندگی ما تا رفاه
-- S3E4-توهم شغل امن
+- [S4E1-خودشناسی با سقراط](https://s3.castbox.fm/ef/0a/6e/0e17c14d01abdf58850931514c.mp3){:target="_blank" rel="noopener"}
+- [S3E6-واقعیت خرید اقساطی](https://s3.castbox.fm/1e/26/05/8325e54848a23d1e9122f0add2.mp3){:target="_blank" rel="noopener"}
+- [S3E5-فاصله زندگی ما تا رفاه](https://s3.castbox.fm/a0/e5/5e/cc0a584c9cb934a9e2629866d5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

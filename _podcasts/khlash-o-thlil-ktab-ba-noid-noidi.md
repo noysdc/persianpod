@@ -27,7 +27,6 @@ published: true
 خلاصه و تحلیل کتابهای رشد و تعالی فردی، بازاریابی و فروش و مدیریتتهیه و تنظیمنوید نویدیhttps://navidnavidi.com/کانال تلگرام👇🏾👇🏾https://t.me/navidnavidii
 
 ## تازه‌ترین قسمت‌ها
-
 - [اثر مرکب قسمت ۲](https://shows.acast.com/navid1-1/episodes/6675c3b1fcc9a90013630d54){:target="_blank" rel="noopener"}
 - [اثر مرکب - قسمت۱](https://shows.acast.com/navid1-1/episodes/666ab95038d6e40012d8d1e2){:target="_blank" rel="noopener"}
 - [کیمیاگر قسمت ۲](https://shows.acast.com/navid1-1/episodes/6661edb6f688a100124f8aaa){:target="_blank" rel="noopener"}

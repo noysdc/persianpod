@@ -26,10 +26,9 @@ published: true
 در اين كانال ميخوايم قصه هاي آموزنده وخوب براي بچه ها بگيم. باران 7 سالشه و خيلي روان و زيبا قصه ها رو روايت ميكنه .اگر نظرتون رو راجع به خوانش باران بگید و اشکالات و نقطه قوتهاش رو ذکر کنین بینهایت ممنون میشیم. همینطور بگین چه دسته قصه هایی رو بیشتر دوست دارین
 
 ## تازه‌ترین قسمت‌ها
-
-- [درخت و باران](https://anchor.fm/anny554/episodes/ep-e107ppm){:target="_blank" rel="noopener"}
-- [روياي الناز](https://anchor.fm/anny554/episodes/ep-eukb9t){:target="_blank" rel="noopener"}
-- [گوسفندي كه ميخواست بزرگ باشد خيلي بزرگ](https://anchor.fm/anny554/episodes/ep-etb5fe){:target="_blank" rel="noopener"}
+- [درخت و باران](https://podcasters.spotify.com/pod/show/anny554/episodes/ep-e107ppm){:target="_blank" rel="noopener"}
+- [روياي الناز](https://podcasters.spotify.com/pod/show/anny554/episodes/ep-eukb9t){:target="_blank" rel="noopener"}
+- [گوسفندي كه ميخواست بزرگ باشد خيلي بزرگ](https://podcasters.spotify.com/pod/show/anny554/episodes/ep-etb5fe){:target="_blank" rel="noopener"}
 
 ---
 

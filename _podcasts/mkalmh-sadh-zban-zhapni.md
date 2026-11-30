@@ -27,10 +27,9 @@ published: true
 با شنیدن داستان های تم، دانشجوی ویتنامی که در یک دانشگاه در ژاپن مشغول تحصیل است، عبارت های کاربردی زبان ژاپنی را یاد بگیرید و با فرهنگ ژاپن آشنا شوید. ان اچ کی پادکست این برنامه آموزش زبان ژاپنی را به طور رایگان ارائه می دهد. nhk.jp/lesson
 
 ## تازه‌ترین قسمت‌ها
-
-- درس48 بیان کاری که در آینده می خواهیم انجام دهیم
-- درس48 بیان کاری که در آینده می خواهیم انجام دهیم
-- درس47 پرسیدن نحوه انجام کاری
+- [درس48 بیان کاری که در آینده می خواهیم انجام دهیم](https://www3.nhk.or.jp/nhkworld/lesson/fa/mp3/audio_lesson_48.mp3){:target="_blank" rel="noopener"}
+- [درس47 پرسیدن نحوه انجام کاری](https://www3.nhk.or.jp/nhkworld/lesson/fa/mp3/audio_lesson_47.mp3){:target="_blank" rel="noopener"}
+- [درس46 بیان احساسات متعدد ٢](https://www3.nhk.or.jp/nhkworld/lesson/fa/mp3/audio_lesson_46.mp3){:target="_blank" rel="noopener"}
 
 ---
 

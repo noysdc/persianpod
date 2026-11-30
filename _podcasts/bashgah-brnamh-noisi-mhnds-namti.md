@@ -26,7 +26,6 @@ published: true
 هدف این باشگاه اینه که از دل صنعت، برنامه نویس تربیت کنیم. برنامه نویس هایی که اول برنامه نویس معمولین، بعد برنامه نویس ارشد میشن، بعد مدیر، بعد کارآفرین. هدف این باشگاه ارتقای نرم افزار کشور با کمک مهندسای توانمندشه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [BASE](https://podcasters.spotify.com/pod/show/devcircle/episodes/BASE-elvcg9){:target="_blank" rel="noopener"}
 - [ACID](https://podcasters.spotify.com/pod/show/devcircle/episodes/ACID-elds7c){:target="_blank" rel="noopener"}
 - [Software testing](https://podcasters.spotify.com/pod/show/devcircle/episodes/Software-testing-el1ra6){:target="_blank" rel="noopener"}

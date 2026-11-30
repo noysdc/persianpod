@@ -27,7 +27,6 @@ published: true
 پادکست گنج‌نامه در هر قسمت به یکی از موزه‌های بزرگ دنیا سری می‌زند تا یکی از اشیای تاریخی ایران را که در آن موزه به نمایش گذاشته شده معرفی کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [سفیر گردشگری ادبی ایران در ترکیه و اسپانیا](https://www.radiofarda.com/a/33173999.html){:target="_blank" rel="noopener"}
 - [معلمی که به شاپور سنگ می‌زد](https://www.radiofarda.com/a/33164673.html){:target="_blank" rel="noopener"}
 - [اهورامزدا یهوه را مهربان کرد](https://www.radiofarda.com/a/33155620.html){:target="_blank" rel="noopener"}

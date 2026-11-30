@@ -27,7 +27,6 @@ published: true
 در این مجموعه برنامه پای صحبت های کارشناسانی در زمینه اقتصاد و تجارت می نشینیم تا تغییرات دنیای امروز را در سایه کرونا از زاویه دید آن ها بررسی کنیم. دوشنبه ها از PersianBM
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۵ - تاثیرات جهانگیری بر نظم جهان (بخش 2)](https://share.transistor.fm/s/6f781936){:target="_blank" rel="noopener"}
 - [قسمت ۱۴ - تاثیرات جهانگیری بر نظم جهان (بخش 1)](https://share.transistor.fm/s/a1f16314){:target="_blank" rel="noopener"}
 - [قسمت ۱۳ - تاثیر معنویت در دوران جهانگیری](https://share.transistor.fm/s/3102c49f){:target="_blank" rel="noopener"}

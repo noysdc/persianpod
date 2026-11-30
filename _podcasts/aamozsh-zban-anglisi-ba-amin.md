@@ -29,10 +29,9 @@ published: true
 سلام من امین هستم و اینجا زبان انگلیسی درس میدم . پادکست ها رو گوش کن و اگه خوشت اومد به دوستاتم معرفی کن آدرس کانال تلگرام: https://t.me/LearningWithAmin آدرس صفحه اینستاگرام : https://instagram.com/learningwithamin?igshid=i70p75yje15x آدرس کانال یوتیوب: https://www.youtube.com/channel/UCA5gWQAUNlEQbj65T6-S6gw حمایت مالی از پادکست: https://idpay.ir/aminpodcaster (Iran) https://hamibash.com/aminpodcaster (Iran & Foreign)
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 23 - Sports
-- Episode 22 - Music
-- Episode 21 - Movies & Books
+- [Episode 23 - Sports](https://s3.castbox.fm/15/05/f7/ba42334310964c64ef79197bf5.mp3){:target="_blank" rel="noopener"}
+- [Episode 22 - Music](https://s3.castbox.fm/52/a6/81/ed6a3342548c0826bd07f646a6.mp3){:target="_blank" rel="noopener"}
+- [Episode 21 - Movies & Books](https://s3.castbox.fm/8f/62/6a/dc36c64482b604136fc6c776ac.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 در این پادکست دکتر فرهنگ هلاکویی به مسایل حقوقی و قانونی و قضایی جوامع مختلف می پردازد. RADIO HAMRAH In this podcast, Dr. Farhang Holakoui discusses legal, regulatory, and judicial issues in different societies.
 
 ## تازه‌ترین قسمت‌ها
-
 - [جامعه سالم_ قانون اساسی درست، خوب و مناسب_](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee7/episodes/_------_-e31ecvl){:target="_blank" rel="noopener"}
 - [جامعه سالم_ قانون اساسی درست، خوب و مناسب](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee7/episodes/_-e31ecue){:target="_blank" rel="noopener"}
 - [جامعه سالم_ حقوق خانواده، مجازات و قانون جزا](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee7/episodes/_-e31ecjt){:target="_blank" rel="noopener"}

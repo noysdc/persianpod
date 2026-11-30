@@ -26,10 +26,9 @@ published: true
 تا حالا پیش اومده بخواهی در مورد احساساتت توضیح بدی اما نتونی؟ کلمه اش رو پیدا نکنی ندونی با این احساساتت چی کار باید بکنی توی این کانال قراره به همین سوالات جواب بدیم. این اولین پادکست روانشناسی منه، کم و کاستی هایی داره اما توی این مسیر قراره با هم رشد کنیم و بهتر بشیم، مگه نه؟ راضیه امینی-کارشناس ارشد مشاوره خانواده
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان کوتاه طنز | خروس روی نرده| دیوید سدرایس](https://www.spreaker.com/episode/dastan-kwtah-tnz-khrws-rwy-nrdh-dywyd-sdrays--75754212){:target="_blank" rel="noopener"}
-- [داستان کوتاه طنز| بعد از من تکرار کن](https://www.spreaker.com/episode/dastan-kwtah-tnz-b-d-az-mn-tkrar-kn--75745101){:target="_blank" rel="noopener"}
-- [داستان کوتاه طنز| پایان رابطه‌ی عاشقانه| دیوید سدرایس](https://www.spreaker.com/episode/dastan-kwtah-tnz-payan-rabth-y-ashqanh-dywyd-sdrays--75726668){:target="_blank" rel="noopener"}
+- [خون‌آشام‌های آشنا (سوءاستفاده‌گران احساسی) ۵](https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-5--76702727){:target="_blank" rel="noopener"}
+- [خون‌ آشامهای آشنا (سوءاستفاده‌گران احساسی) ۴](https://www.spreaker.com/episode/khwn-ashamhay-ashna-sw-astfadh-gran-ahsasy-4--76682979){:target="_blank" rel="noopener"}
+- [خون‌ آشام‌ های آشنا (سوءاستفاده‌گران احساسی) ۳](https://www.spreaker.com/episode/khwn-asham-hay-ashna-sw-astfadh-gran-ahsasy-3--76682915){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,7 +25,6 @@ published: true
 صدای مینا ارتباطی بین کتاب و فارسی زبان ها در سراسر جهانMina’s voice. A connection between books and Persian speakers across the globe.For business inquiries, comments, and feedbacks email us at : gkmina01@gmail.comNarrated by : Mina K.G.N Editor and sound mixer: Tina Tazehabadi
 
 ## تازه‌ترین قسمت‌ها
-
 - [قصه های هزارو یک شب Ep 21: The Porter and the Three Ladies of Baghdad ( 3 )](https://rss.com/podcasts/minakgnfarsi/1529332){:target="_blank" rel="noopener"}
 - [قصه های هزارو یک شب Ep 20: The Porter and the Three Ladies of Baghdad ( 2 )](https://rss.com/podcasts/minakgnfarsi/1520728){:target="_blank" rel="noopener"}
 - [Ep 3 : کتاب دمیان - Demian](https://rss.com/podcasts/minakgnfarsi/1516641){:target="_blank" rel="noopener"}

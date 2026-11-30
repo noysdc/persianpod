@@ -27,7 +27,6 @@ published: true
 پادکست چنین شد روایت‌هایی‌ست مستند از آدم‌ها و مکان‌ها و وقایع و فرهنگ‌هایی که قصه‌های شنیدنی دارند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیست‌ویکم: شاهرخ مسکوب؛ مردی در جست‌وجوی ایران (بخش سوم)](https://shows.acast.com/chenin-shod/episodes/6a2c01ad6cf76d77452a4b86){:target="_blank" rel="noopener"}
 - [بیست‌ویکم: شاهرخ مسکوب؛ مردی در جست‌وجوی ایران (بخش دوم)](https://shows.acast.com/chenin-shod/episodes/6a1a0be3f2cdbf5953b1d31c){:target="_blank" rel="noopener"}
 - [بیست‌ویکم: شاهرخ مسکوب؛ مردی در جست‌وجوی ایران (بخش اول)](https://shows.acast.com/chenin-shod/episodes/6a0b5bfe4239db8b878aa9ce){:target="_blank" rel="noopener"}

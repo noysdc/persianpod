@@ -26,10 +26,9 @@ published: true
 در این پادکست به دنیای داستان شخصیت بازی ها میپردازیم
 
 ## تازه‌ترین قسمت‌ها
-
-- Ep 21 :Ghost Of Tsushima
-- World Of Lore Ep 20:Death Stranding
-- World Of Lore Ep 19:Dark Souls
+- [Ep 21 :Ghost Of Tsushima](https://s3.castbox.fm/df/51/61/86c690461590a482c8317e1f80.mp3){:target="_blank" rel="noopener"}
+- [World Of Lore Ep 20:Death Stranding](https://s3.castbox.fm/a0/52/10/8e7a524fd5b7596d3e31d2ea62.mp3){:target="_blank" rel="noopener"}
+- [World Of Lore Ep 19:Dark Souls](https://s3.castbox.fm/0d/9c/c0/ba319a47a7a21193efd42d4f2d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

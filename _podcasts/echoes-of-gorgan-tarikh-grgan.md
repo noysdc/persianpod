@@ -27,9 +27,8 @@ published: true
 پادکست تاریخ گرگان به تاریخ پر از فراز و نشیب شهر گرگان می‌پردازد. در هر قسمت، به داستان‌های حماسی قدیم، رویدادهای تاریخی مهم و تحولات معاصر این شهر اشاره می‌کنیم. همچنین شخصیت‌های تاثیرگذار گرگان و نقش آنها در تاریخ ایران بررسی می‌شود. هدف ما این است که تاریخ این شهر را به صورتی جذاب و متفاوت برای شما روایت کنیم و شما را با جنبه‌های مختلف فرهنگی، اجتماعی و تاریخی آن آشنا سازیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [Dezh-e Sepid 8 – دژ سپید (قسمت آخر)](https://www.spreaker.com/episode/dezh-e-sepid-8-dzh-spyd-qsmt-akhr--72038997){:target="_blank" rel="noopener"}
-- [Dezh-e Sepid 7 – دژ سپید (دهستان)](https://www.spreaker.com/episode/dezh-e-sepid-7-dzh-spyd-dhstan--70171977){:target="_blank" rel="noopener"}
+- [Dezh-e Sepid 8 –  دژ سپید (قسمت آخر)](https://www.spreaker.com/episode/dezh-e-sepid-8-dzh-spyd-qsmt-akhr--72038997){:target="_blank" rel="noopener"}
+- [Dezh-e Sepid 7 –  دژ سپید (دهستان)](https://www.spreaker.com/episode/dezh-e-sepid-7-dzh-spyd-dhstan--70171977){:target="_blank" rel="noopener"}
 - [Dezh-e Sepid 6(2) – ادعاهای دژ سپید (2)](https://www.spreaker.com/episode/dezh-e-sepid-6-2-ad-ahay-dzh-spyd-2--69268483){:target="_blank" rel="noopener"}
 
 ---

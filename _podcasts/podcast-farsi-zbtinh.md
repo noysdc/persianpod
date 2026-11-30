@@ -27,7 +27,6 @@ published: true
 Zabtineh is an educational podcast for audio lovers. We talk about many aspects of the audio world including mixing, recording, mastering, producing, DAWS, plugins, and etc. This podcast is in Farsi/Persian. پادکست فارسی ضبطینه
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP 10 | Pitch Correction | تصحیح نت](http://www.zabtineh.com){:target="_blank" rel="noopener"}
 - [EP 9 | Saturation, Modulation, Effects | سچوریشن، ماجولیشن، افکتس](http://www.zabtineh.com){:target="_blank" rel="noopener"}
 - [EP 8 | Reverb & Delay | ریورب و دیلی](http://www.zabtineh.com){:target="_blank" rel="noopener"}

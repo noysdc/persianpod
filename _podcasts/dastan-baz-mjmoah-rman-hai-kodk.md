@@ -26,10 +26,9 @@ published: true
 سلام من آیلینم و اینجا میخوام براتون کتاب های مجموعه رمان کودک نشر پیدایش رو بخونم. اولین کتاب که میذارم چی چی کلاغ هست. امیدوارم خوشتون بیاد. کتاب های دیگه که خوندم رو هم می تونین با کلیک روی اسمم ببینید و بشنوید.اگه پیشنهاد کتاب دارین بهم بگین میخونم براتون
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان داستان باز - لطفا گوش بدین!](https://shows.acast.com/children-novels/episodes/6799d6d81542fb67e7f2ccd4){:target="_blank" rel="noopener"}
-- [کتاب های جدید - کارلسون و خانم داگلاس](https://shows.acast.com/children-novels/episodes/67344ff7a7d4829ceeec8193){:target="_blank" rel="noopener"}
-- [موقت](https://shows.acast.com/children-novels/episodes/6728687fce5bc563cb80d11d){:target="_blank" rel="noopener"}
+- [گربه توپولو و موش کوچولو - فصل سوم بخش سوم](https://shows.acast.com/children-novels/episodes/19-3-3){:target="_blank" rel="noopener"}
+- [گربه توپولو و موش کوچولو - فصل سوم بخش دوم](https://shows.acast.com/children-novels/episodes/19-3-2){:target="_blank" rel="noopener"}
 
 ---
 

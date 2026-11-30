@@ -27,7 +27,6 @@ published: true
 داستان‌ها و جملات کوتاه و زیبا و آموزنده با صدای دلنشین بهار
 
 ## تازه‌ترین قسمت‌ها
-
 - [#15 - شناخت آدمیان - عکس پروفایل](https://www.radiobamdad.com/bahaar){:target="_blank" rel="noopener"}
 - [#14 - شناخت آدمیان - دستحط](https://www.radiobamdad.com/bahaar){:target="_blank" rel="noopener"}
 - [#13 - شناخت آدمیان - زبان بدن](https://www.radiobamdad.com/bahaar){:target="_blank" rel="noopener"}

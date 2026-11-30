@@ -27,7 +27,6 @@ published: true
 بوک تایم زمانی برای گوش دادن به کتاب های پر فروش جهان
 
 ## تازه‌ترین قسمت‌ها
-
 - [هنر جنگ](https://www.spreaker.com/episode/hnr-jng--66061514){:target="_blank" rel="noopener"}
 - [زنان بیش از حد عاشق](https://www.spreaker.com/episode/znan-bysh-az-hd-ashq--66061515){:target="_blank" rel="noopener"}
 - [12 قانون زندگی](https://www.spreaker.com/episode/12-qanwn-zndgy--66053521){:target="_blank" rel="noopener"}

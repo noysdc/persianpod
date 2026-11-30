@@ -27,7 +27,6 @@ published: true
 در این پادکست به سراغ ستون‌های مطبوعات می‌رویمو با خوندن روزنامه‌ها، نشریات و مجلات، تاریخ را.از زبان روزنامه‌نگارها و خبرنگارها مرور می‌کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل اول، اپیزود دوازدهم | جاده‌ی ۵۹](https://www.spreaker.com/episode/fsl-awl-apyzwd-dwazdhm-jadh-y-59--72963814){:target="_blank" rel="noopener"}
 - [فصل اول، اپیزود یازدهم| رادیو، رادیو است](https://www.spreaker.com/episode/fsl-awl-apyzwd-yazdhm-radyw-radyw-ast--72963824){:target="_blank" rel="noopener"}
 - [فصل اول، اپیزود دهم| روزی که ایران، ایران شد](https://www.spreaker.com/episode/fsl-awl-apyzwd-dhm-rwzy-kh-ayran-ayran-shd--72963822){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 مخلوطی از شکر، کافئین، صوت و خون
 
 ## تازه‌ترین قسمت‌ها
-
-- سِکام
-- یه دیقه
-- دباله_زانِ خاریت 3
+- [سِکام](https://s3.castbox.fm/49/35/60/29c6114edaa73d4b1ed360c4b6.m4a){:target="_blank" rel="noopener"}
+- [یه دیقه](https://s3.castbox.fm/5b/68/18/de0bfd4ba1b361903ea47e4ce6.m4a){:target="_blank" rel="noopener"}
+- [دباله_زانِ خاریت 3](https://s3.castbox.fm/8f/91/5a/882e3047eb9453fd2a014c5410.m4a){:target="_blank" rel="noopener"}
 
 ---
 

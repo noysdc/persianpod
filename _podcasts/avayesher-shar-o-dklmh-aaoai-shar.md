@@ -25,10 +25,9 @@ published: true
 پادکستی برای دوستداران شعر: دکلمه ی اشعار فارسی تقدیم می شود به تو و خلوت شبت هر چند ناخوش است صدای مرا بگیر
 
 ## تازه‌ترین قسمت‌ها
-
-- Deltangi / دکلمه دلتنگی
-- Jonoon By Shiva دکلمه جنون
-- Tasahob By Shiva دکلمه تصاحب
+- [Deltangi / دکلمه دلتنگی](https://s3.castbox.fm/90/f1/e7/2f9699448c9f111f7048565b2c.mp3){:target="_blank" rel="noopener"}
+- [Jonoon By Shiva دکلمه جنون](https://s3.castbox.fm/83/5b/67/29d58e43eaab334b6cc6543a71.mp3){:target="_blank" rel="noopener"}
+- [Tasahob By Shiva دکلمه تصاحب](https://s3.castbox.fm/83/e7/36/c018754aa6bc501d51aadb60eb.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 رود و سرود کار مشترک آلما رحمانی و مهران راد است. در این مجموعه مهران و آلما به تجزیه و تحلیل ترانه ها و تصنیف های ماندگار موسیقی ایرانی از دو نگاه شعر و موسیقی می پردازند. مهران راد ویژگی های ادبی و آلما رحمانی ظرافت های موسیقائی اثر را موشکافانه تحلیل می کنند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [رود و سرود ۱۵ - آلما رحمانی و مهران راد - ایا یاایهاساقی](https://podcasters.spotify.com/pod/show/namashoum-roudosoroud/episodes/---------e30l182){:target="_blank" rel="noopener"}
 - [رود و سرود ۱۴ - آلما رحمانی و مهران راد - شجریان - در قلمرو عشق](https://podcasters.spotify.com/pod/show/namashoum-roudosoroud/episodes/------------e30l16b){:target="_blank" rel="noopener"}
 - [رود و سرود ۱۳ - آلما رحمانی و مهران راد - از خون جوانان وطن لاله دمیده](https://podcasters.spotify.com/pod/show/namashoum-roudosoroud/episodes/---------e30l125){:target="_blank" rel="noopener"}

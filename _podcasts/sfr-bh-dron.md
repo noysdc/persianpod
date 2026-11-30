@@ -26,7 +26,6 @@ published: true
 در جهانی پر از صدا، گاهی تنها چیزی که نیاز داریم، صدای خودمان است. در «سفر به درون»، به دنیای احساسات، افکار پنهان و پرسش‌های عمیق زندگی قدم می‌گذاریم؛ آرام، بدون عجله.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود یازدهم: هوس](https://podcasters.spotify.com/pod/show/safarbedaroon/episodes/ep-e3bvfgv){:target="_blank" rel="noopener"}
 - [اپیزود دهم: رفتن به ورای احساسات و رسیدن به ادراک ناب](https://podcasters.spotify.com/pod/show/safarbedaroon/episodes/ep-e3aje1v){:target="_blank" rel="noopener"}
 - [اپیزود نهم: میخوام توی این لحظه بمونم، اما نمیتونم](https://podcasters.spotify.com/pod/show/safarbedaroon/episodes/ep-e395nb5){:target="_blank" rel="noopener"}

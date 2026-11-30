@@ -24,10 +24,9 @@ published: true
 # جستارهایی در باب عشق
 
 ## تازه‌ترین قسمت‌ها
-
 - [بخش پایانی فصل آخر(بیست و چهارم:درسهای عشق) - جستارهایی در باب عشق](https://www.spreaker.com/episode/bkhsh-payany-fsl-akhr-byst-w-chharm-drshay-shq-jstarhayy-dr-bab-shq--65926575){:target="_blank" rel="noopener"}
-- [فصل بیست و‌چهارم: درس های عشق(۱۲-۸) - جستارهایی در باب عشق](https://www.spreaker.com/episode/fsl-byst-w-chharm-drs-hay-shq-12-8-jstarhayy-dr-bab-shq--65336687){:target="_blank" rel="noopener"}
-- [فصل بیست و سوم(۱۱-۱۰)-فصل بیست و‌چهارم:درس های عشق(۷-۱) - جستارهایی در باب عشق](https://www.spreaker.com/episode/fsl-byst-w-swm-11-10-fsl-byst-w-chharm-drs-hay-shq-7-1-jstarhayy-dr-bab-shq--65336516){:target="_blank" rel="noopener"}
+- [فصل بیست و‌چهارم: درس های عشق(۱۲-۸)  - جستارهایی در باب عشق](https://www.spreaker.com/episode/fsl-byst-w-chharm-drs-hay-shq-12-8-jstarhayy-dr-bab-shq--65336687){:target="_blank" rel="noopener"}
+- [فصل بیست و سوم(۱۱-۱۰)-فصل بیست و‌چهارم:درس های عشق(۷-۱)  - جستارهایی در باب عشق](https://www.spreaker.com/episode/fsl-byst-w-swm-11-10-fsl-byst-w-chharm-drs-hay-shq-7-1-jstarhayy-dr-bab-shq--65336516){:target="_blank" rel="noopener"}
 
 ---
 

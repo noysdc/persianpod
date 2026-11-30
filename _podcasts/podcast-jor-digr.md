@@ -26,10 +26,9 @@ published: true
 پادکست جور دیگر، که در آن جامعه‌شناسی برای همه ارائه می‌شود، رسانه‌ای برای عمومی کردن علم جامعه‌شناسی است.درس‌گفتارهای جامعه‌شناسی، یافته‌های مقالات جامعه‌شناسان ایرانی و غیرایرانی، نتایج پژوهش‌های جامعه‌شناختی، و معرفی کتاب‌های جامعه‌شناسی، اصلی‌ترین محتوایی است که در «جور دیگر» منتشر می‌شود. جور دیگر، رسانه‌ای برای پر و پال دادن به بینش جامعه‌شناختی و گونه‌ای متفاوت از نگریستن به جهان اجتماعی است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود هیجدهم - تحلیل جامعه‌شناختی برای ایران امروز](https://joure-digar.podbean.com){:target="_blank" rel="noopener"}
-- [اپیزود هفدهم - تحلیل جامعه‌شناختی تغییر اجتماعی (بخش دوم)](https://joure-digar.podbean.com){:target="_blank" rel="noopener"}
-- [اپیزود شانزده - تحلیل جامعه‌شناختی تغییر اجتماعی (بخش اول)](https://joure-digar.podbean.com){:target="_blank" rel="noopener"}
+- [اپیزود هیجدهم - تحلیل جامعه‌شناختی برای ایران امروز](https://rss.audiyacreators.one/cmisncayw4oqxvpsdm8f6){:target="_blank" rel="noopener"}
+- [اپیزود هفدهم - تحلیل جامعه‌شناختی تغییر اجتماعی (بخش دوم)](https://rss.audiyacreators.one/cmisncayw4oqxvpsdm8f6){:target="_blank" rel="noopener"}
+- [اپیزود شانزده - تحلیل جامعه‌شناختی تغییر اجتماعی (بخش اول)](https://rss.audiyacreators.one/cmisncayw4oqxvpsdm8f6){:target="_blank" rel="noopener"}
 
 ---
 

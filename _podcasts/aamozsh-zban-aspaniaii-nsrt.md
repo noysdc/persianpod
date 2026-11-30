@@ -26,10 +26,9 @@ published: true
 آموزش زبان به روش نصرت، که نسخه بومی شده روش پیمزلر است، یکی از روش های موثر برای آموزش زبان است. بعد از شنیدن آموزش های این پادکست قادر خواهید بود که در مورد مسائل مختلف با افراد اسپانیایی زبان ارتباط برقرار کنید. روش کار با این مجموعه آموزشی زبان ایتالیایی در 100 روز به این صورت است که شما ابتدا هر درس را چند بار گوش دهید و سپس از روی فایل پی دی اف آنها را تمرین کنید تا هم طرز نوشتن کلمات را به خوبی و به راحتی بیاموزید و هم مکالمات خود را تقویت نمایید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی پــیــکاد - pikad jewelry](https://anchor.fm/radio-zaban4/episodes/--pikad-jewelry-e1g7q3j){:target="_blank" rel="noopener"}
-- [** معـــرفی پادکست آســـانسور **](https://anchor.fm/radio-zaban4/episodes/ep-e1chj7h){:target="_blank" rel="noopener"}
-- [*** معرفی پادکست آسانسور ***](https://anchor.fm/radio-zaban4/episodes/ep-e1c94or){:target="_blank" rel="noopener"}
+- [درس 100 - ‫قیدها](https://podcasters.spotify.com/pod/show/radio-zaban4/episodes/100---e1b6eb1){:target="_blank" rel="noopener"}
+- [درس 99 - ‫حالت اضافه](https://podcasters.spotify.com/pod/show/radio-zaban4/episodes/99---e1b6eam){:target="_blank" rel="noopener"}
+- [درس 98 - ‫حروف ربط مضاعف](https://podcasters.spotify.com/pod/show/radio-zaban4/episodes/98---e1b6eaf){:target="_blank" rel="noopener"}
 
 ---
 

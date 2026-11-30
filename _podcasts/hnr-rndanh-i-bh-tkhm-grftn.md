@@ -26,10 +26,9 @@ published: true
 📙کتاب: «هنر رندانه‌ی به تخم گرفتن» ✍️ نویسنده: مارک منسن 📝 ترجمه: ارشاد نیک‌خواه 🎙با صدای: رضا اسدی Telegram: @cheshmecast
 
 ## تازه‌ترین قسمت‌ها
-
-- 36 (پایانی) - ریشه‌ی همه‌ی خوشبختی‌ها
-- 35 - وقتی ارزش‌هامون شکست می‌خورن
-- 34 - دنیا درموردت چی فکر می‌کنه؟
+- [36 (پایانی) - ریشه‌ی همه‌ی خوشبختی‌ها](https://chrt.fm/track/B4987B/https://s3.castbox.fm/78/00/77/cffa6f472caa868b9cc99d5e0d.mp3){:target="_blank" rel="noopener"}
+- [35 - وقتی ارزش‌هامون شکست می‌خورن](https://chrt.fm/track/B4987B/https://s3.castbox.fm/4c/14/6b/a7e8714eb29c43072ade47d85c.mp3){:target="_blank" rel="noopener"}
+- [34 - دنیا درموردت چی فکر می‌کنه؟](https://chrt.fm/track/B4987B/https://s3.castbox.fm/6f/64/9b/f42eff4c9d99a4e8e717acaf49.mp3){:target="_blank" rel="noopener"}
 
 ---
 

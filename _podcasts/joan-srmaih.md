@@ -26,10 +26,9 @@ published: true
 مجموعه پادکست های آموزشی و اطلاعات محور چوان سرمایه در راستای کارآفرینی و اشتغال زایی جوانان ایرانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بینش 10 برابری](https://anchor.fm/javansarmaye/episodes/10-e175ula){:target="_blank" rel="noopener"}
-- [فرصت کسب و کار های واسطه ای](https://anchor.fm/javansarmaye/episodes/ep-e175uje){:target="_blank" rel="noopener"}
-- [شصت کاربردی](https://anchor.fm/javansarmaye/episodes/ep-e175uhi){:target="_blank" rel="noopener"}
+- [بینش 10 برابری](https://podcasters.spotify.com/pod/show/javansarmaye/episodes/10-e175ula){:target="_blank" rel="noopener"}
+- [فرصت کسب و کار های واسطه ای](https://podcasters.spotify.com/pod/show/javansarmaye/episodes/ep-e175uje){:target="_blank" rel="noopener"}
+- [شصت کاربردی](https://podcasters.spotify.com/pod/show/javansarmaye/episodes/ep-e175uhi){:target="_blank" rel="noopener"}
 
 ---
 

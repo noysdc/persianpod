@@ -23,10 +23,9 @@ published: true
 # شعر و قصه‌خوانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان خوانى برنامه اى از رادیو فرهنگ، این هفته داستان ” بخواب آرام” نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/40205.htm){:target="_blank" rel="noopener"}
-- [داستان خوانى برنامه اى از رادیو فرهنگ، این هفته داستان ” چمدان قرمز” نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/39975.htm){:target="_blank" rel="noopener"}
-- [داستان خوانى برنامه اى از رادیو فرهنگ، این هفته داستان ” دفترچه ممنوع ” نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/39935.htm){:target="_blank" rel="noopener"}
+- [داستان خوانى برنامه اى از رادیو فرهنگ ” آغوش  ”  نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/43579.htm){:target="_blank" rel="noopener"}
+- [داستان خوانى برنامه اى از رادیو فرهنگ ” عطر او ”  نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/43556.htm){:target="_blank" rel="noopener"}
+- [داستان خوانى برنامه اى از رادیو فرهنگ ” عروسك  ” از مجموعه داستان آرزو نوشته و اجرا میترا درویشیان](https://www.radiofarhang.nu/archive/43518.htm){:target="_blank" rel="noopener"}
 
 ---
 

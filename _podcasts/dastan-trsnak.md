@@ -27,10 +27,9 @@ last_episode_date: "1405/09/04"
 *کریپی زون* جاییه برای داستان‌های ترسناک و رازآلودی که از دل اینترنت و فرهنگ کریپی‌پاستا بیرون اومدن. هر اپیزود، شما رو به دنیای تاریک روایت‌هایی می‌بره که مرز بین واقعیت و خیال رو محو می‌کنن. اگر عاشق داستان‌های وهم‌آلود، رازهای شبانه و تجربه‌ی هیجان در دل تاریکی هستید، اینجا جای شماست.
 
 ## تازه‌ترین قسمت‌ها
-
-- [EPISODE 14 – A Shattered Life](https://CreepyZone.podbean.com/e/episode-14-%e2%80%93-a-shattered-life/){:target="_blank" rel="noopener"}
-- [EPISODE 13 – The Shadow Surgeon](https://CreepyZone.podbean.com/e/episode-13-%e2%80%93-the-shadow-surgeon/){:target="_blank" rel="noopener"}
-- [اپیزود 12 - Child Killer](https://CreepyZone.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-12-child-killer/){:target="_blank" rel="noopener"}
+- [EPISODE 17 – Anniversary at the Hangout](https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/5dd9ddc7-acc0-4ddd-a7eb-c9c19528d7c2){:target="_blank" rel="noopener"}
+- [EPISODE 16 – Dan's Apologies](https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/905da4b0-f4f5-4a91-be04-67f2258b42e3){:target="_blank" rel="noopener"}
+- [EPISODE 15 – The Seer of Possibilities](https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/1f7474a7-814a-474c-a66c-38b839404bce){:target="_blank" rel="noopener"}
 
 ---
 

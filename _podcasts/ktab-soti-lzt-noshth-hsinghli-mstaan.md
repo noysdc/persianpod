@@ -25,10 +25,9 @@ published: true
 کتاب صوتی «لذت» نویسنده: حسینقلی مستعان اجرا: علی پاک نیا تهیه شده در شبکه کتابخوان کانال تلگرام: @KetabkhanAudio
 
 ## تازه‌ترین قسمت‌ها
-
-- ۱۳ (پایان)- لذت - حسینقلی مستعان
-- ۱۲- لذت - حسینقلی مستعان
-- ۱۱- لذت - حسینقلی مستعان
+- [۱۳ (پایان)- لذت - حسینقلی مستعان](https://s3.castbox.fm/ff/d9/b6/cd62224a70a321f186c4eb9d5c.mp3){:target="_blank" rel="noopener"}
+- [۱۲- لذت - حسینقلی مستعان](https://s3.castbox.fm/5d/85/b1/7fcbf641d8924e061a1456e5a3.mp3){:target="_blank" rel="noopener"}
+- [۱۱- لذت - حسینقلی مستعان](https://s3.castbox.fm/23/61/71/2e31ae4d638796c1cb512c2169.mp3){:target="_blank" rel="noopener"}
 
 ---
 

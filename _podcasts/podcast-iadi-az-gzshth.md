@@ -27,7 +27,6 @@ published: true
 در برنامه یادی از گذشته هر بار خاطره ای از گذشته های دور یا نزدیک توسط یکی از همکاران بازخوانی و اجرا می شود. خاطراتی که یا واقعی هستند یا برگرفته از واقعیت که با چاشنی تخیل بازنویسی شده اند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۵۴ - خدا باید ببخشه](https://share.transistor.fm/s/e80a986a){:target="_blank" rel="noopener"}
 - [قسمت۵۳ - مدرسه یا سکوی پرتاب به اجتماع](https://share.transistor.fm/s/e0cd8545){:target="_blank" rel="noopener"}
 - [قسمت ۵۲ - دوباره متولد شدم](https://share.transistor.fm/s/8461c595){:target="_blank" rel="noopener"}

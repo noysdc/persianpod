@@ -27,7 +27,6 @@ published: true
 We all strive to live a better life. This can be having a better relationship with our kids, spouse, parents, family, coworkers, friend or with ourselves. Dr. Mohamadi dives into different psychological and social issues and conditions in each episode, to help you have a better understanding about your mental make up and help you live a better life.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست مراحل رشد: پنج سالگی | Stages of growth: Fifth year of life - Podcast](https://podcasters.spotify.com/pod/show/mohsen-mohamadi3/episodes/Stages-of-growth-Fifth-year-of-life---Podcast-e24uojm){:target="_blank" rel="noopener"}
 - [پادکست مراحل رشد: شش سالگی | Stages of growth: Sixth year of life - Podcast](https://podcasters.spotify.com/pod/show/mohsen-mohamadi3/episodes/Stages-of-growth-Sixth-year-of-life---Podcast-e24uoop){:target="_blank" rel="noopener"}
 - [پادکست مراحل رشد: ٤ سالگى | Stages of growth: Fourth year of life - Podcast](https://podcasters.spotify.com/pod/show/mohsen-mohamadi3/episodes/Stages-of-growth-Fourth-year-of-life---Podcast-e24una8){:target="_blank" rel="noopener"}

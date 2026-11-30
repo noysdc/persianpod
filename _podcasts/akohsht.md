@@ -26,10 +26,9 @@ published: true
 برنامه تحلیلی اقتصادی
 
 ## تازه‌ترین قسمت‌ها
-
-- [خط فقر یا خط مرگ؟ | سقوط طبقه متوسط؛ آیا ما هم فقیر شدیم؟](https://www.spreaker.com/episode/kht-fqr-ya-kht-mrg-sqwt-tbqh-mtwst-aya-ma-hm-fqyr-shdym--76362485){:target="_blank" rel="noopener"}
+- [پشت پرده جهش قیمت لوازم خانگی و خطر قحطی کالا | اکوهشت با احسان فدایی](https://www.spreaker.com/episode/psht-prdh-jhsh-qymt-lwazm-khangy-w-khtr-qhty-kala-akwhsht-ba-ahsan-fdayy--76698785){:target="_blank" rel="noopener"}
+- [خط فقر یا خط مرگ؟ |  سقوط طبقه متوسط؛ آیا ما هم فقیر شدیم؟](https://www.spreaker.com/episode/kht-fqr-ya-kht-mrg-sqwt-tbqh-mtwst-aya-ma-hm-fqyr-shdym--76362485){:target="_blank" rel="noopener"}
 - [بازار دلار، طلا و مسکن در سناریوهای جنگ و صلح | اکوهشت با پیام الیاس‌کردی](https://www.spreaker.com/episode/bazar-dlar-tla-w-mskn-dr-snarywhay-jng-w-slh-akwhsht-ba-pyam-alyas-krdy--75993927){:target="_blank" rel="noopener"}
-- [نسخه غیردولتی برای اشتغال | تجربه توانمندسازی اجتماعی بدون تسهیلات](https://www.spreaker.com/episode/nskhh-ghyrdwlty-bray-ashtghal-tjrbh-twanmndsazy-ajtma-y-bdwn-tshylat--75726383){:target="_blank" rel="noopener"}
 
 ---
 

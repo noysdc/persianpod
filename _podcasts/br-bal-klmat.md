@@ -27,7 +27,6 @@ published: true
 روایت کتاب‌های خواندنی و شندینی
 
 ## تازه‌ترین قسمت‌ها
-
 - [Book04-Part08 - عشق و چیزهای دیگر - قسمت هشتم و پایانی](https://www.radiobamdad.com/diba){:target="_blank" rel="noopener"}
 - [Book04-Part07 - عشق و چیزهای دیگر - قسمت هفتم](https://www.radiobamdad.com/diba){:target="_blank" rel="noopener"}
 - [Book04-Part06 - عشق و چیزهای دیگر - قسمت ششم](https://www.radiobamdad.com/diba){:target="_blank" rel="noopener"}

@@ -25,10 +25,9 @@ published: true
 آموزش زبان به روش نصرت، که نسخه بومی شده روش پیمزلر است، یکی از روش های موثر برای آموزش زبان است. بعد از شنیدن آموزش های این پادکست قادر خواهید بود که در مورد مسائل مختلف با افراد ایتالیایی زبان برقرار کنید. روش کار با این مجموعه آموزشی زبان ایتالیایی در 100 روز به این صورت است که شما ابتدا هر درس را چند بار گوش دهید و سپس از روی فایل پی دی اف آنها را تمرین کنید تا هم طرز نوشتن کلمات را به خوبی و به راحتی بیاموزید و هم مکالمات خود را تقویت نمایید
 
 ## تازه‌ترین قسمت‌ها
-
-- [** معرفی پادکست آسانسور **](https://anchor.fm/amoozesh-italiai/episodes/ep-e1be95e){:target="_blank" rel="noopener"}
-- [درس 100 - ‫قیدها](https://anchor.fm/amoozesh-italiai/episodes/100---e1asq7t){:target="_blank" rel="noopener"}
-- [درس 99 - حالت اضافه](https://anchor.fm/amoozesh-italiai/episodes/99---e1asq7n){:target="_blank" rel="noopener"}
+- [** معرفی پادکست آسانسور **](https://podcasters.spotify.com/pod/show/amoozesh-italiai/episodes/ep-e1be95e){:target="_blank" rel="noopener"}
+- [درس 100 - ‫قیدها](https://podcasters.spotify.com/pod/show/amoozesh-italiai/episodes/100---e1asq7t){:target="_blank" rel="noopener"}
+- [درس 99 - حالت اضافه](https://podcasters.spotify.com/pod/show/amoozesh-italiai/episodes/99---e1asq7n){:target="_blank" rel="noopener"}
 
 ---
 

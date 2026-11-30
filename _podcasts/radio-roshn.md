@@ -26,10 +26,9 @@ published: true
 داستان طنز سریالی #Radio_Roshan Radio Roshan #رادیوروشن #رادیو_روشن ماجراهای خانواده‌ی روشن نویسنده: #بهار_اصلانی @bahar_aslani گویندگان: بهار ماکان میلاد
 
 ## تازه‌ترین قسمت‌ها
-
-- [#رادیو_روشن . Radio Roshan. فصل سه. اپیزود آخر.](https://anchor.fm/radio-roshan/episodes/_---Radio-Roshan-en1imr){:target="_blank" rel="noopener"}
 - [#رادیو_روشن. Radio Roshan. فصل سه. اپیزود سه](https://podcasters.spotify.com/pod/show/radio-roshan/episodes/_--Radio-Roshan-elhrso){:target="_blank" rel="noopener"}
 - [#رادیو_روشن . Radio Roshan . فصل سه اپیزود دو](https://podcasters.spotify.com/pod/show/radio-roshan/episodes/_---Radio-Roshan-ek5jvu){:target="_blank" rel="noopener"}
+- [#رادیو_روشن.radio roshan.فصل سه.اپیزود یک](https://podcasters.spotify.com/pod/show/radio-roshan/episodes/_-radio-roshan-eipp7k){:target="_blank" rel="noopener"}
 
 ---
 

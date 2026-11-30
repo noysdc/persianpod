@@ -25,10 +25,9 @@ published: true
 کتاب صوتی قلعه حیوانات نوشته جورج اورول حمایت مالی از پادکست: https://idpay.ir/aminpodcaster https://hamibash.com/aminpodcaster
 
 ## تازه‌ترین قسمت‌ها
-
-- فصل دهم
-- فصل نهم
-- فصل هشتم
+- [فصل دهم](https://s3.castbox.fm/72/69/13/9248c0426db1983805dd86a906.mp3){:target="_blank" rel="noopener"}
+- [فصل نهم](https://s3.castbox.fm/fc/d4/1b/dbed044532b1ffe5603085f701.mp3){:target="_blank" rel="noopener"}
+- [فصل هشتم](https://s3.castbox.fm/0e/0e/57/6d3b6244d9956caff74b1eeffb.mp3){:target="_blank" rel="noopener"}
 
 ---
 

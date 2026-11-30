@@ -25,10 +25,9 @@ published: true
 در مورد تاریخ و باستان شناسی ایران صحبت میکنم
 
 ## تازه‌ترین قسمت‌ها
-
-- [مُهر در باستان شناسی: تعاریف](https://anchor.fm/ourarchaeology/episodes/ep-e1fli2h){:target="_blank" rel="noopener"}
-- [سفال در باستان شناسی](https://anchor.fm/ourarchaeology/episodes/ep-e1flhup){:target="_blank" rel="noopener"}
-- [روش بررسی در باستان شناسی](https://anchor.fm/ourarchaeology/episodes/ep-e1ccr1i){:target="_blank" rel="noopener"}
+- [مُهر در باستان شناسی: تعاریف](https://podcasters.spotify.com/pod/show/ourarchaeology/episodes/ep-e1fli2h){:target="_blank" rel="noopener"}
+- [سفال در باستان شناسی](https://podcasters.spotify.com/pod/show/ourarchaeology/episodes/ep-e1flhup){:target="_blank" rel="noopener"}
+- [روش بررسی در باستان شناسی](https://podcasters.spotify.com/pod/show/ourarchaeology/episodes/ep-e1ccr1i){:target="_blank" rel="noopener"}
 
 ---
 

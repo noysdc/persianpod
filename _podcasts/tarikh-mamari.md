@@ -27,10 +27,9 @@ published: true
 سلام... • امیدوارم که حالتون خوب باشه، من بزرگمهرم از استودیو تایملسروم و با پادکست تاریخ معماری قراره به ترتیب در مورد هنر معماری تو تمدنای مختلف صحبت کنیم. • اگه به تاریخ و به معماری علاقه دارین این پادکست رو از دست ندین. اینستاگرام : https://instagram.com/timelessroom.architect?utm_medium=copy_link یوتیوب : https://www.youtube.com/c/TimelessRoomArchitect حامی باش : https://hamibash.com/timelessroom
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت سی و نهم | اصول معماری ایرانی](https://anchor.fm/92494/episodes/ep-e1k5fri){:target="_blank" rel="noopener"}
-- [قسمت سی و هشتم |معماری سبز](https://anchor.fm/92494/episodes/ep-e1jrccv){:target="_blank" rel="noopener"}
-- [قسمت سی و هفتم | معماری پرش کیهانی](https://anchor.fm/92494/episodes/ep-e1jiemv){:target="_blank" rel="noopener"}
+- [قسمت سی و نهم | اصول معماری ایرانی](https://podcasters.spotify.com/pod/show/92494/episodes/ep-e1k5fri){:target="_blank" rel="noopener"}
+- [قسمت سی و پنجم | معماری دیکانستراکشن](https://podcasters.spotify.com/pod/show/92494/episodes/ep-e1iia03){:target="_blank" rel="noopener"}
+- [قسمت سی و سوم | معماری اکو-تک](https://podcasters.spotify.com/pod/show/92494/episodes/--e1htrjc){:target="_blank" rel="noopener"}
 
 ---
 

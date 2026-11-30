@@ -27,7 +27,6 @@ published: true
 .با هر قسمت از این پادکست میخوایم شما رو توی دنیای هری پاتر غرق کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود هشتاد و سوم - ویکتور کرام](https://harrypotterpodcast.ir/?p=3945){:target="_blank" rel="noopener"}
 - [اپیزود هشتاد و دوم - لژ مخصوص](https://harrypotterpodcast.ir/?p=3894){:target="_blank" rel="noopener"}
 - [اپیزود هشتاد و یکم - رمزتاز](https://harrypotterpodcast.ir/?p=3883){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 سایت جامع نوبت دهی پزشکان و آدرس بیمارستان، داروخانه ، درمانگاه ، کلینیک و آزمایشگاه . مجله سلامت ، پرسش و پاسخ های پزشکی و مشاوره پزشکی ، ویدیوهای علمی و پزشکی ، پادکست و هر آنچه که مربوط به سلامت شما باشد! https://www.salamati24.com/fa
 
 ## تازه‌ترین قسمت‌ها
-
 - [بهترین متخصص ارتوپدی و جراحی استخوان و مفاصل کیست؟ چگونه نوبت بگیریم؟](https://podcasters.spotify.com/pod/show/salamati24/episodes/ep-eeq2vo){:target="_blank" rel="noopener"}
 - [اقدامات توانبخشی برای افراد مبتلا به ویروس کرونا (Covid-19)](https://podcasters.spotify.com/pod/show/salamati24/episodes/Covid-19-edftni){:target="_blank" rel="noopener"}
 - [چه زمانی به کودکان غذا یا خوراکی ندهیم؟ (باید و نبایدهای تغذیه کودک)](https://podcasters.spotify.com/pod/show/salamati24/episodes/ep-eda9i5){:target="_blank" rel="noopener"}

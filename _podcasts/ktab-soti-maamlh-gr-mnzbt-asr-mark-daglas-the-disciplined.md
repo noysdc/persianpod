@@ -26,7 +26,6 @@ published: true
 مشاهده کامل این کتاب صوتی در وب سایت https://ebook.cmpro.ir کتاب صوتی معامله گر منضبط - مارک داگلاس The Disciplined Trader -Mark Douglas نیما یاری سایت ما: www.cmpro.ir elearn.cmpro.ir اینستاگرام ما: cmpro.ir با عضویت در سایت و اشتراک در تحلیل-خبرها، به صورت خودکار از طریق ایمیل، آخرین ها را در لحظه انتشار دریافت نمایید. از انتخاب شما برای برگزیدن CMPRO به عنوان همراه تجاری در گوشی خود، از شما سپاسگزاریم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتاب صوتی معامله گر منضبط - مارک داگلاس The Disciplined Trader -Mark Douglas](https://podcasters.spotify.com/pod/show/cmpro-ir/episodes/----The-Disciplined-Trader--Mark-Douglas-e19n5pn){:target="_blank" rel="noopener"}
 - [کتاب صوتی معامله گر منضبط - مارک داگلاس The Disciplined Trader -Mark Douglas](https://podcasters.spotify.com/pod/show/cmpro-ir/episodes/----The-Disciplined-Trader--Mark-Douglas-e19loa8){:target="_blank" rel="noopener"}
 - [The Disciplined Trader -Mark Douglas](https://podcasters.spotify.com/pod/show/cmpro-ir/episodes/The-Disciplined-Trader--Mark-Douglas-e19k2nc){:target="_blank" rel="noopener"}

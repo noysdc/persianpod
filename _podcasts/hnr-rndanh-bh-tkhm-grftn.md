@@ -26,10 +26,9 @@ published: true
 کتاب صوتی هنر رندانه به تخم گرفتن | The subtle art of not giving a fuck نوشته مارک منسون ترجمه ارشاد نیک خواه بخشی از پروژه Cool Audio Books (CAB Project) جهت تماس با من و گوش دادن به سایر کتاب ها به لینک زیر مراجعه شود: Zil.ink/CAB Inastagram: @Milcaster
 
 ## تازه‌ترین قسمت‌ها
-
-- CAB Project
-- قسمت نهم - و بعد میمیری
-- قسمت هشتم - اهمیت نه گفتن
+- [چابکی هیجانات | 05-حضور داشتن](https://www.spreaker.com/episode/chabky-hyjanat-05-hdwr-dashtn--75640084){:target="_blank" rel="noopener"}
+- [چابکی هیجانات | 04- تلاش برای در آمدن از قلاب](https://www.spreaker.com/episode/chabky-hyjanat-04-tlash-bray-dr-amdn-az-qlab--73800626){:target="_blank" rel="noopener"}
+- [چابکی هیجانات | 03- قلاب کردن (ادامه)](https://www.spreaker.com/episode/chabky-hyjanat-03-qlab-krdn-adamh--73800615){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 سلام، من نیلوفر ایگدرهستم و اینجا پادکست مدیران واقعی، تصمیم‌های واقعی اینجا درباره مدیریت، منابع انسانی و تصمیم‌هایی حرف می‌زنیم که واقعاً توی سازمان‌ها فرق می‌سازن. از چیزایی که توی استخدام، تیم‌سازی و تصمیم‌های روزمره واقعاً اتفاق می‌افته
 
 ## تازه‌ترین قسمت‌ها
-
+- [چرا بعضی از شرکت ها بدون نظارت هم منظم اند؟](https://podcasters.spotify.com/pod/show/niloufarigder/episodes/ep-e3t5ha4){:target="_blank" rel="noopener"}
 - [مدیران میانی؛ چطور زیر فشار سازمان، خودت را حفظ کنی؟](https://podcasters.spotify.com/pod/show/niloufarigder/episodes/ep-e3lo12r){:target="_blank" rel="noopener"}
 - [مدیران میانی](https://podcasters.spotify.com/pod/show/niloufarigder/episodes/ep-e3lkgjf){:target="_blank" rel="noopener"}
-- [چطور با یک تیم بی‌انگیزه‌ چند نسلی کار کنیم؟](https://podcasters.spotify.com/pod/show/niloufarigder/episodes/ep-e3kcd94){:target="_blank" rel="noopener"}
 
 ---
 

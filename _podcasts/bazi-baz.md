@@ -27,10 +27,9 @@ published: true
 پادکستی درباره بازی های ویدیویی ( همون گیم خودمون )
 
 ## تازه‌ترین قسمت‌ها
-
-- [The Last of Us 2](https://podcasters.spotify.com/pod/show/bazibaz/episodes/The-Last-of-Us-2-eimh7q){:target="_blank" rel="noopener"}
-- [Mortal Kombat](https://anchor.fm/bazibaz/episodes/Mortal-Kombat-eh2rd8){:target="_blank" rel="noopener"}
 - [اپیزود ویژه - همکاری جدید](https://podcasters.spotify.com/pod/show/bazibaz/episodes/--eh2qka){:target="_blank" rel="noopener"}
+- [Resident Evil (Part 3)](https://podcasters.spotify.com/pod/show/bazibaz/episodes/Resident-Evil-Part-3-ecp49c){:target="_blank" rel="noopener"}
+- [Resident Evil (Part 1)](https://podcasters.spotify.com/pod/show/bazibaz/episodes/Resident-Evil-Part-1-ebkn4n){:target="_blank" rel="noopener"}
 
 ---
 

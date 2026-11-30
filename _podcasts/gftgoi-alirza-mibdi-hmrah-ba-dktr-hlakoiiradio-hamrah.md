@@ -26,7 +26,6 @@ published: true
 این پادکست در باره گفتگوهای هفتگی علیرضا میبدی همراه با دکتر فرهنگ هلاکویی در باره مسایل گوناگون از جمله اجتماعی، فرهنگی، سیاسی و یا اقتصادی میباشد RADIO HAMRAH This podcast is about Alireza Meybodi's weekly conversations with Dr. Farhang Holakouee on various issues, including social, cultural, political, and economic.
 
 ## تازه‌ترین قسمت‌ها
-
 - [گفتگوي عليرضا ميبدي با دكتر هلاكويي حوادث ايران](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee2/episodes/ep-e3elna6){:target="_blank" rel="noopener"}
 - [گفتگوي عليرضا ميبدي با دكتر هلاكويي كشتار اخير در ايران](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee2/episodes/ep-e3eln8f){:target="_blank" rel="noopener"}
 - [خودآزاری و دگر آزاری در ایران: گفتگوی علیرضا میبدی و دکتر هلاکویی](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee2/episodes/ep-e3eln5t){:target="_blank" rel="noopener"}

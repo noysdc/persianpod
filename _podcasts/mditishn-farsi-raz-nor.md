@@ -27,10 +27,9 @@ published: true
 مدیتیشن هدایت شده فارسی راز نورپادکست "راز نور" همراه شماست تا با تکنیک‌ها و تمرین‌های مدیتیشن، در مسیر شناخت و ارتباط با نور درونتان قدم بگذارید.در هر قسمت، سفر به درون خود، کشف رازهای آرامش، و پرورش انرژی مثبت را تجربه کنید.با ما همراه شوید و زندگی‌تان را پر از نور و آرامش کنیدکانال یوتیوب مارو حمایت کنیدبا صدای سمیراادیت و موسیقی : مهدی آقایی
 
 ## تازه‌ترین قسمت‌ها
-
-- [مدیتیشن آگاهی](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
-- [مدیتیشن قدرت](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
-- [مدیتیشن باور به رویاها](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
+- [مدیتیشن  حس  خوشبختی](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
+- [مدیتیشن نیایشی برای آرامش درون](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
+- [مدیتیشن خلق زندگی خودت](https://www.youtube.com/@RaazeNoor){:target="_blank" rel="noopener"}
 
 ---
 

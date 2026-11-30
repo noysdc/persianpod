@@ -25,7 +25,6 @@ published: true
 در پادکست مسیر سلامت شما می توانید به مباحث رایج و شایع پزشکی گوش کنید. و بتوانید از وقوع برخی بیماری ها در زمان مناسب پیشگیری کنید و یا با شنیدن نکات مهم می توانید اقدام به موقع درمان کنید. شما می توانید از طریق راه های ارتباطی نظرات و پیشنهادات و سوالات خودتان را با ما در میان بگذارید. آدرس ایمیل ما: masirsalamatt@gmail.com آدرس اینستاگرام ما: instagram.com/masirsalamat_ آدرس توییتر ما: twitter.com/masirsalamat آدرس فیسبوک ما: facebook.com/masirsalamat هر لحظه و هر زمان می توانید پادکست مسیر سلامت را از طریق کست باکس، گوگل پادکستف آیتیونز، اسپاتی فای و سرویس آنکر بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چگونه از سکته قلبی پیشگیری کنیم](https://podcasters.spotify.com/pod/show/masirsalamat/episodes/ep-e1g9epi){:target="_blank" rel="noopener"}
 - [چگونه قلب سالمی داشته باشیم](https://podcasters.spotify.com/pod/show/masirsalamat/episodes/ep-e1g9eoq){:target="_blank" rel="noopener"}
 - [چه کار کنیم به فشار خون مبتلا نشویم](https://podcasters.spotify.com/pod/show/masirsalamat/episodes/ep-e1g9en9){:target="_blank" rel="noopener"}

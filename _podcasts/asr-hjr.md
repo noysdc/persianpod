@@ -26,10 +26,9 @@ published: true
 پادکستی برای خوره‌های علم که برای پرسش‌های خود هیچ مرزی نمی‌شناسند.شنیدن این پادکست برای نوجوانان زیر پانزده سال پیشنهاد نمی‌شود.تهیه کننده: سیاوش صفاریان‌پورادیت صدا: احسان مهرجوگرافیست: خورشید آزادی
 
 ## تازه‌ترین قسمت‌ها
-
-- [اجرای زنده پادکست: من، زن - معرفی برنامه (موقت)](https://www.spreaker.com/episode/ajray-zndh-padkst-mn-zn-m-rfy-brnamh-mwqt--72522472){:target="_blank" rel="noopener"}
-- [عصر حجر اپیزود شماره 15: عصب واگ](https://www.spreaker.com/episode/sr-hjr-apyzwd-shmarh-15-sb-wag--72192397){:target="_blank" rel="noopener"}
+- [عصر حجر اپیزود شماره  15: عصب واگ](https://www.spreaker.com/episode/sr-hjr-apyzwd-shmarh-15-sb-wag--72192397){:target="_blank" rel="noopener"}
 - [عصر حجر اپیزود شماره 14: مصائب زندگی در خشکی](https://www.spreaker.com/episode/sr-hjr-apyzwd-shmarh-14-msayb-zndgy-dr-khshky--72192409){:target="_blank" rel="noopener"}
+- [اپیزود شماره 13 - بدن مسافرانِ دریا](https://www.spreaker.com/episode/apyzwd-shmarh-13-bdn-msafrani-drya--72192411){:target="_blank" rel="noopener"}
 
 ---
 

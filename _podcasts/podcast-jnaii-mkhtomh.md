@@ -27,7 +27,6 @@ published: true
 مختومه ، داستان کارآگاه غیر رسمی ، پلیس سابق ، و چالش های او در حل پرونده های مختلف.این پادکست برای افراد زیر 18 سال توصیه نمی شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سوم - خیابان بارو](https://dotcast.org/p/oi8pbwpr/iiy6qiacgh/){:target="_blank" rel="noopener"}
 - [اپیزود دوم - جری برادفیلد](https://dotcast.org/p/oi8pbwpr/vhurv5vgrt/){:target="_blank" rel="noopener"}
 - [اپیزود آغازین - پورتیا کار](https://dotcast.org/p/oi8pbwpr/3-2/){:target="_blank" rel="noopener"}

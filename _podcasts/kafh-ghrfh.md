@@ -27,7 +27,6 @@ published: true
 شنیدن آن‌چه در نمایشگاه دیده نمی‌شود
 
 ## تازه‌ترین قسمت‌ها
-
 - [همه را با خودتان به نمایشگاه نبرید!](https://enayatibidgoli.com/){:target="_blank" rel="noopener"}
 - [همیشه نباید سراغ بازدیدکننده نمایشگاه بروید!](https://enayatibidgoli.com/){:target="_blank" rel="noopener"}
 - [آیا هر بازدیدکننده‌ای ارزش وقت گذاشتن دارد؟](https://enayatibidgoli.com/){:target="_blank" rel="noopener"}

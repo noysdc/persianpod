@@ -25,10 +25,9 @@ published: true
 در این برنامه سعی شده با فضایی طنز به موسیقی های کلاسیک و نوستالژیک ایرانی پرداخته شود
 
 ## تازه‌ترین قسمت‌ها
-
-- Shabe Mahtab S1E10 شب مهتاب
-- Shabe Mahtab E09 شب مهتاب
-- Shabe Mahtab S1E08
+- [Shabe Mahtab S1E10 شب مهتاب](https://s3.castbox.fm/8c/12/67/d9c2c445088aba58a54ce20453.mp3){:target="_blank" rel="noopener"}
+- [Shabe Mahtab E09 شب مهتاب](https://s3.castbox.fm/4b/07/a4/cec5a840f4a45bee1f8e58b317.mp3){:target="_blank" rel="noopener"}
+- [Shabe Mahtab S1E08](https://s3.castbox.fm/2b/b9/8e/b75fd046b9abbcbcc38e3b1444.mp3){:target="_blank" rel="noopener"}
 
 ---
 

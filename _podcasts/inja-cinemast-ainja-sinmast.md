@@ -25,10 +25,9 @@ published: true
 بررسی و آمار فیلم های روز دنیا
 
 ## تازه‌ترین قسمت‌ها
-
-- Inja Cinemast E18 بهترین فیلم های کمدی 2022
-- Inja Cinemast E17 برترین انیمیشن ها
-- Inja Cinemast E16 اسکار
+- [Inja Cinemast E18 بهترین فیلم های کمدی 2022](https://s3.castbox.fm/1b/b0/93/5fe000419880e3ae1653f59a6d.mp3){:target="_blank" rel="noopener"}
+- [Inja Cinemast E17 برترین انیمیشن ها](https://s3.castbox.fm/f0/2c/c6/783e7245e2a9008614f8b86823.mp3){:target="_blank" rel="noopener"}
+- [Inja Cinemast E16 اسکار](https://s3.castbox.fm/8d/05/40/a4684843d6b288c175ba025e56.mp3){:target="_blank" rel="noopener"}
 
 ---
 

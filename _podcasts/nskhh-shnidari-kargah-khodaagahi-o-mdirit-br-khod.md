@@ -25,7 +25,6 @@ published: true
 بنیاد راستی اقدام به برگزاری سری کارگاه های مهارت ها ی زندگی در طی پاییز و زمستام 98 پرداخته است. این کارگاهها در یزد و در خانه صنعت و معدن ویژه دانشجویان برگزار می شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتاب" خودم باشم، عاشقت باشم"/ نویسنده: مارشال روزنبرگ/ مترجم: کامران رحیمیان/ اپیزود ۲۴( اپیزود آخر)](https://podcasters.spotify.com/pod/show/bonyadrasti/episodes/ep-ecg5op){:target="_blank" rel="noopener"}
 - [کتاب" خودم باشم، عاشقت باشم"/ نویسنده: مارشال روزنبرگ/ مترجم: کامران رحیمیان/ اپیزود ۲۳](https://podcasters.spotify.com/pod/show/bonyadrasti/episodes/ep-ecg5mb){:target="_blank" rel="noopener"}
 - [کتاب " خودم باشم، عاشقت باشم"/ نویسنده: مارشال روزنبرگ/ مترجم: کامران رحیمیان/ اپیزود ۲۲](https://podcasters.spotify.com/pod/show/bonyadrasti/episodes/ep-ecej3n){:target="_blank" rel="noopener"}

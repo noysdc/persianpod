@@ -87,10 +87,9 @@ published: true
 ---
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست صندوق - قسمت 57: Maneskin](https://theboxband.ir/sandogh/)
-- [پادکست صندوق - قسمت 56: موسیقی فولک بالکان](https://theboxband.ir/sandogh/)
-- [پادکست صندوق - قسمت 55: Angine de Poitrine](https://shows.acast.com/sandogh/episodes/angine-de-poitrine)
+- [پادکست صندوق - قسمت 58: آدام جونز (Tool)](https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/7e3ae4d8-5c8e-4fa4-9618-7893494a0a20/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [پادکست صندوق - قسمت 57: Maneskin](https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/78fd1d84-58a8-40fd-bc47-be967277e500/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [پادکست صندوق - قسمت 56: موسیقی فولک بالکان](https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/87b100ad-1749-4b63-8efa-a1199416ec5e/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

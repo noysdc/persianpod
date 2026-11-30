@@ -26,7 +26,6 @@ published: true
 همونطور که از عنوان پادکست مشخصه، اینجا قراره به جمع و جامعه پرداخته بشه؛ سیاست، جامعه‌شناسی و حتی روانشناسیِ مخصوصاً اجتماعی، توی این پادکست پوشش داده میشن.کانال تلگرام
 
 ## تازه‌ترین قسمت‌ها
-
 - [تاریخ ایران مدرن - یرواند آبراهامیان - 2](https://shows.acast.com/society-f/episodes/692c13b3f3d8e925c6b6414e){:target="_blank" rel="noopener"}
 - [تاریخ ایران مدرن - یرواند آبراهامیان - 1](https://shows.acast.com/society-f/episodes/692c05ae426af84c6dc87638){:target="_blank" rel="noopener"}
 - [پول - یووال نوح هراری -2](https://shows.acast.com/society-f/episodes/691975e11029ec1fed6713c7){:target="_blank" rel="noopener"}

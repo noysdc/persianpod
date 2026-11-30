@@ -25,10 +25,9 @@ published: true
 پادکستی طنز، شاد و متنوع در مورد مسایل روز و اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
-- Joualdooz E90 فینگلیش
-- Joualdooz E89 آرزو ها
-- Joualdooz E88 با من حرف بزن
+- [Joualdooz E90 فینگلیش](https://s3.castbox.fm/78/36/6a/9ae1ab418c9dc352c2ac81fb63.mp3){:target="_blank" rel="noopener"}
+- [Joualdooz E89 آرزو ها](https://s3.castbox.fm/03/84/41/75bf57488c997060d4bab9ac8e.mp3){:target="_blank" rel="noopener"}
+- [Joualdooz E88 با من حرف بزن](https://s3.castbox.fm/77/78/ba/b121fe4e8fa148054a16dc9dc5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

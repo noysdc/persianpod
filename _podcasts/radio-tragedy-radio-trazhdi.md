@@ -27,10 +27,9 @@ published: true
 در راديو تراژدي برايتان هر ماه يك زندگي و داستان تراژيك نقل خواهيم كرد. راديو تراژدي داستان‌هایی با پایه واقعیت و برآمده از کار روزنامه‌نگاران تحقیقی را منتشر می‌سازد. https://radiotragedy.com وب‌سایت آدرس تلگرام https://t.me/radiotragedy Listen to the stories of amazing people who led tragic lives, every month here on Radio Tragedy.
 
 ## تازه‌ترین قسمت‌ها
-
-- رادیو تراژدی ۶۸ عبدالحسین سپنتا
-- ⁩رادیو تراژدی ۶۷ مصطفی شعاعیان
-- رادیو تراژدی ۶۶ معین‌التجار بوشهری
+- [رادیو تراژدی ۶۹ اقدس پورتراب](https://s3.castbox.fm/e5/9a/c8/e295874fbe8c8e1cc3199c9c93.mp3){:target="_blank" rel="noopener"}
+- [رادیو تراژدی ۶۸ عبدالحسین سپنتا](https://s3.castbox.fm/ec/d4/29/a0eed947b6be0e991204227216.mp3){:target="_blank" rel="noopener"}
+- [⁩رادیو تراژدی ۶۷ مصطفی شعاعیان](https://s3.castbox.fm/c0/6d/1c/5c09a541c3b2c391ce8c79febe.mp3){:target="_blank" rel="noopener"}
 
 ---
 

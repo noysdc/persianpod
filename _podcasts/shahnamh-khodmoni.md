@@ -27,10 +27,9 @@ published: true
 شاهنامه رو خودمونی بشنوید.داستان‌های شاهنامه با چاشنی نمک و موسیقی.پادکست فارسی «شاهنامه خودمونی» در همه اپ های پادگیربرای تبلیغات صوتی و اسپانسرینگ پادکست‌های فارسی، به شنوتو مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود۵۳- جهان‌پهلوان برمی‌خیزد](https://shenoto.com/album/podcast/1886369/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B3-%20%D8%AC%D9%87%D8%A7%D9%86%E2%80%8C%D9%BE%D9%87%D9%84%D9%88%D8%A7%D9%86%20%D8%A8%D8%B1%D9%85%DB%8C%E2%80%8C%D8%AE%DB%8C%D8%B2%D8%AF){:target="_blank" rel="noopener"}
-- [اپیزود۵۲- دار و دستۀ چینی‌ها](https://shenoto.com/album/podcast/1881736/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B2-%20%D8%AF%D8%A7%D8%B1%20%D9%88%20%D8%AF%D8%B3%D8%AA%DB%80%20%DA%86%DB%8C%D9%86%DB%8C%E2%80%8C%D9%87%D8%A7){:target="_blank" rel="noopener"}
-- [اپیزود۵۱- گاهی خوشی گاهی غم](https://shenoto.com/album/podcast/1877970/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B1-%20%DA%AF%D8%A7%D9%87%DB%8C%20%D8%AE%D9%88%D8%B4%DB%8C%20%DA%AF%D8%A7%D9%87%DB%8C%20%D8%BA%D9%85){:target="_blank" rel="noopener"}
+- [اپیزود۵۶- رستم و خاقان چین](https://shenoto.com/album/podcast/1899278/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B6-%20%D8%B1%D8%B3%D8%AA%D9%85%20%D9%88%20%D8%AE%D8%A7%D9%82%D8%A7%D9%86%20%DA%86%DB%8C%D9%86){:target="_blank" rel="noopener"}
+- [اپیزود۵۵- مسافری از هند](https://shenoto.com/album/podcast/1895906/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B5-%20%D9%85%D8%B3%D8%A7%D9%81%D8%B1%DB%8C%20%D8%A7%D8%B2%20%D9%87%D9%86%D8%AF){:target="_blank" rel="noopener"}
+- [اپیزود۵۴- تویی که نمی‌شناختمت](https://shenoto.com/album/podcast/1892953/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B4-%20%D8%AA%D9%88%DB%8C%DB%8C%20%DA%A9%D9%87%20%D9%86%D9%85%DB%8C%E2%80%8C%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%85%D8%AA){:target="_blank" rel="noopener"}
 
 ---
 

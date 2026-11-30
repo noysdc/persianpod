@@ -27,7 +27,6 @@ published: true
 ما وظیفه داریم، در کودکان علاقه به کتاب خواندن را، ایجاد کنیم. در این پادکست کتاب های خوب برای فرزندان گل میخوانیم تا لذت دوستی با کتاب رو در وجودشون حس کنند 😊 https://instagram.com/ketabkhan_koodak?utm_medium=copy_link در پیج اینستاگرام ما، علاوه بر شنیدن داستان از دیدن تصاویر کتاب هم لذت ببرید. کافیه روی لینک بزنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [بنفشه های عمو نوروز](https://podcasters.spotify.com/pod/show/kidsbook/episodes/ep-e1fmo45){:target="_blank" rel="noopener"}
 - [زندگی شبیه باد است](https://podcasters.spotify.com/pod/show/kidsbook/episodes/ep-e1fa5ir){:target="_blank" rel="noopener"}
 - [الفی می پرسد من کی هستم؟](https://podcasters.spotify.com/pod/show/kidsbook/episodes/ep-e1eupnd){:target="_blank" rel="noopener"}

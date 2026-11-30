@@ -27,10 +27,9 @@ published: true
 حتما داستان های سریالی ما رو راجع به کشور های جهان بشنوین ! اینطوری میتونین با چاشنی طنز و موسیقی بدون هزینه ی دلار با گوشتون سفر کنین! 😎 حتی گاهی بین اپیزودها براتون چیزهای مختلف رو به سبک رادیو کشورگرافی سونوگرافی میکنیم !🥰 پس زود تر سابسکرایب کنین و اپیزودهای زیر رو گوش کنین و حالشو ببرید 🤭 برای حمایت کافیه به دوستاتون معرفی کنین کشورگرافی رو ... Keshvargraphy برای آشنایی با ژاپن، افغانستان، ایران، تاجیکستان، آمریکا، برزیل، آفریقا،عراق، تاجیکستان، کانادا، کره، عربستان، آرژانتین، مکزیک،لهستان،آلمان با ما همراه باشید. https://keshvargraphy.com/
 
 ## تازه‌ترین قسمت‌ها
-
-- [کنیا | گهواره انسان خردمند](https://podcasters.spotify.com/pod/show/keshvargraphy/episodes/ep-e1jq7ne){:target="_blank" rel="noopener"}
-- [یونان | فلسفی](https://podcasters.spotify.com/pod/show/keshvargraphy/episodes/ep-e1hkn1g){:target="_blank" rel="noopener"}
 - [نوروز! خارج از ایران](https://podcasters.spotify.com/pod/show/keshvargraphy/episodes/ep-e1gaogc){:target="_blank" rel="noopener"}
+- [خاطرات سفرهای فصل یک با کشورگرافی](https://podcasters.spotify.com/pod/show/keshvargraphy/episodes/ep-e1g19io){:target="_blank" rel="noopener"}
+- [نقد گرافی | نقد فصل یک کشورگرافی](https://podcasters.spotify.com/pod/show/keshvargraphy/episodes/ep-e1fv7e0){:target="_blank" rel="noopener"}
 
 ---
 

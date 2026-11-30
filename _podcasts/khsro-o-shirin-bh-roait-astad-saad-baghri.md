@@ -27,7 +27,6 @@ published: true
 شرح منظومه‌های فارسیبخش نخست: خسرووشیریناستاد ساعد باقریهر پنجشنبه ساعت 16 (1403)#خانه_شاعران_معاصر_ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهل‌ودوم](https://shenoto.com/album/podcast/290727/%D9%82%D8%B3%D9%85%D8%AA%20%DA%86%D9%87%D9%84%E2%80%8C%D9%88%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
 - [قسمت چهل‌ویکم](https://shenoto.com/album/podcast/288378/%D9%82%D8%B3%D9%85%D8%AA%20%DA%86%D9%87%D9%84%E2%80%8C%D9%88%DB%8C%DA%A9%D9%85){:target="_blank" rel="noopener"}
 - [قسمت چهلم](https://shenoto.com/album/podcast/278906/%D9%82%D8%B3%D9%85%D8%AA%20%DA%86%D9%87%D9%84%D9%85){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 در این سری از پادکست‌ها، از نزدیک با افرادی آشنا خواهیم شد که مرزها را کنار زده‌اند، پلّه‌های ترقی را طی کرده‌اند، و اهدافِ خود را در پیش گرفته‌اند تا بر . قُله‌های رفیع قدم بگذارند MY LIFE STORY Hosted by : Iman Khoraminezhad به میزبانی: ایمان خرمی نژاد
 
 ## تازه‌ترین قسمت‌ها
-
-- Ep 124 - Dr. Kamyar A. Majlan (بدون موسیقی)
-- Ep 124 - Dr. Kamyar A. Majlan (با موسیقی)
-- Ep 123 - Dr. Abbas Haddadi (بدون موسیقی)
+- [ٍEP 126 - Ali Najefi (بدون موسیقی)](https://s3.castbox.fm/2b/6d/31/897da84e878f383b085032aa52.mp3){:target="_blank" rel="noopener"}
+- [Ep 126 - Ali Najefi (با موسیقی)](https://s3.castbox.fm/fd/f9/b3/912c0a4efdb67f001508974fed.mp3){:target="_blank" rel="noopener"}
+- [EP 125 - Pardis Taherzadeh (بدون موسیقی)](https://s3.castbox.fm/54/e8/08/75cbd64e7b9c127063e8b72cda.mp3){:target="_blank" rel="noopener"}
 
 ---
 

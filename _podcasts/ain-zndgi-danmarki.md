@@ -26,7 +26,6 @@ published: true
 اگه داری برای آزمون اقامت دایم آماده می‌شی یا اگه ساکن دانمارکی و می خوای زودتر سطح اطلاعات خودتو برسونی به سطح جامعه و مثل کسی که سالها اینجا زندگی کرده، از ساز و کار جیزا سر در بیاری، جای درستی اومدی. این پادکست برات همه‌چی رو توضیح می‌ده. فقط جون این پادکست با صدای هوش مصنوعی ساخته شده، ممکنه یه سری کلمه‌ها یکم بد تلفظ شده باشن که پیشاپیش عذرخواهی میکنم و هی نلاش میکنم بهترش کنم. Medborgerskabsprøven
 
 ## تازه‌ترین قسمت‌ها
-
 - [26-Klima-آب و هوا](https://podcasters.spotify.com/pod/show/atefe-pirzade/episodes/26-Klima--e333d7f){:target="_blank" rel="noopener"}
 - [25-Discrimination, Hate Crimes, and Extremism in Denmark-تبعیض، یهودستیزی، جرایم ناشی از نفرت و افراط‌گرایی](https://podcasters.spotify.com/pod/show/atefe-pirzade/episodes/25-Discrimination--Hate-Crimes--and-Extremism-in-Denmark--e333d6m){:target="_blank" rel="noopener"}
 - [24-Danmarks forsvars- og sikkerhedspolitik-سیاست دفاعی و امنیتی دانمارک](https://podcasters.spotify.com/pod/show/atefe-pirzade/episodes/24-Danmarks-forsvars--og-sikkerhedspolitik--e333d61){:target="_blank" rel="noopener"}

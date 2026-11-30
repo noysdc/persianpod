@@ -27,7 +27,6 @@ published: true
 ورزش، آینه‌ای از جامعه است. اگر به دنبال تحلیل‌های عمیق از پدیده‌های آن هستید و می‌خواهید فراتر از میدان بازی ببینید، اینجا جای شماست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [بازسازی استادیوم آزادی چرا تموم نمیشه؟](https://podcasters.spotify.com/pod/show/mehdi-jedi/episodes/ep-e3d6qoo){:target="_blank" rel="noopener"}
 - [ورزش، ابزار قدرت نرم در دستان هژمون](https://podcasters.spotify.com/pod/show/mehdi-jedi/episodes/ep-e3bvrc7){:target="_blank" rel="noopener"}
 - [(3/3) آمریکا و لیونل مسی](https://podcasters.spotify.com/pod/show/mehdi-jedi/episodes/33-e3bkplb){:target="_blank" rel="noopener"}

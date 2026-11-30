@@ -26,10 +26,9 @@ published: true
 English Realmبا عرض درودمحمد منافی هستم مدرس زبان انگلیسی در این کانال قراره کتاب داستان های انگلیسی رو با هم تجزیه تحلیل کنیمTelegram. :@englishrealmm
 
 ## تازه‌ترین قسمت‌ها
-
+- [راهکارهای تقویت انگلیسی](https://www.spreaker.com/episode/rahkarhay-tqwyt-anglysy--76239532){:target="_blank" rel="noopener"}
+- [Fun facts](https://www.spreaker.com/episode/fun-facts--75885086){:target="_blank" rel="noopener"}
 - [Vocabulary: prograstinate](https://www.spreaker.com/episode/vocabulary-prograstinate--75552093){:target="_blank" rel="noopener"}
-- [Never give up](https://www.spreaker.com/episode/never-give-up--75485040){:target="_blank" rel="noopener"}
-- [Cr7](https://www.spreaker.com/episode/cr7--73184563){:target="_blank" rel="noopener"}
 
 ---
 

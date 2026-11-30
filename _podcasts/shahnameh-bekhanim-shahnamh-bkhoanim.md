@@ -26,10 +26,9 @@ published: true
 خوانش شاهنامه حکیم ابوالقاسم فردوسی بر پایۀ پیرایش دکترجلال خالقی مطلق
 
 ## تازه‌ترین قسمت‌ها
-
-- [شاهنامه بخوانیم، قسمت 35: پیشدادیان - منوچهر- بخش هشتم ، بیت‌های 561 تا 704](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-35%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
-- [شاهنامه بخوانیم، قسمت 34: پیشدادیان - منوچهر- بخش هفتم ، بیت‌های 506 تا 560](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-34%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
-- [شاهنامه بخوانیم، قسمت 33: پیشدادیان - منوچهر- بخش ششم ، بیت‌های 354 تا 505](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-33%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
+- [شاهنامه بخوانیم، قسمت 35: پیشدادیان - منوچهر- بخش هشتم ، بیت‌های 561  تا 704](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-35%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
+- [شاهنامه بخوانیم، قسمت 34: پیشدادیان - منوچهر- بخش هفتم ، بیت‌های 506  تا 560](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-34%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
+- [شاهنامه بخوانیم، قسمت 33: پیشدادیان - منوچهر- بخش ششم ، بیت‌های 354  تا 505](https://shahnameh.podbean.com/e/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%d8%a8%d8%ae%d9%88%d8%a7%d9%86%db%8c%d9%85%d8%8c-%d9%82%d8%b3%d9%85%d8%aa-33%d9%be%db%8c%d8%b4%d8%af/){:target="_blank" rel="noopener"}
 
 ---
 

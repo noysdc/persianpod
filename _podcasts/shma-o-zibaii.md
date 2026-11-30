@@ -27,10 +27,9 @@ published: true
 ‌راه‌های نگه‌‌داری و مراقبت از پوست صورت برای داشتنی چهره‌ای همیشه جوان و زیبا
 
 ## تازه‌ترین قسمت‌ها
-
-- [#59 - انواع واقسام فیشال](https://www.radiobamdad.com/shomavazibaaei){:target="_blank" rel="noopener"}
-- [#58 - نقش کلاژن در زیبایی](https://www.radiobamdad.com/shomavazibaaei){:target="_blank" rel="noopener"}
-- [#57 - عوامل ایجاد لکه های پوستی](https://www.radiobamdad.com/shomavazibaaei){:target="_blank" rel="noopener"}
+- [#72 - روش های درست برنزه شدن](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDUgpLpCAyiAQdsaWJyYXJ5/episodes/d35c2a5d-4cbb-4457-b26d-bdeb8a1a0a86){:target="_blank" rel="noopener"}
+- [#71 - عواملی که باعث افتاب سوختگی می شود](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDUgpLpCAyiAQdsaWJyYXJ5/episodes/4399e71b-f1bc-4b38-86e0-13330cd56e69){:target="_blank" rel="noopener"}
+- [#70 - ناهمواری های روی پوست](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNDUgpLpCAyiAQdsaWJyYXJ5/episodes/c4c00df3-738c-4945-8f59-1f8166f6dce2){:target="_blank" rel="noopener"}
 
 ---
 

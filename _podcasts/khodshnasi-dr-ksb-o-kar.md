@@ -25,7 +25,6 @@ published: true
 در این پادکست از تجربیاتم در رابطه با حل گره های ذهنی در بهبود فردی در کسب و کار صحبت می کنم.چالش ها و تجربیاتی آشنا که تجربش کردی...کانال اول: خط یککانال دوم: خودشناسی در کسب و کار
 
 ## تازه‌ترین قسمت‌ها
-
 - [12.قدرت رها کردن](https://shows.acast.com/selfbiss/episodes/12){:target="_blank" rel="noopener"}
 - [11. ابزار اصلی در کسب و کار](https://shows.acast.com/selfbiss/episodes/11){:target="_blank" rel="noopener"}
 - [10. تلاش بی وقفه](https://shows.acast.com/selfbiss/episodes/10){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 دایی بهمن شاعر است و در نامه‌هایی خطاب به بهار، خواهرزاده‌ی دو ساله‌اش، از تجربه‌ها و درک و دریافت‌های شاعرانه‌اش از اتفاقات ساده و روزمره‌ی زندگی با او حرف می‌زند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۲. داستان پگاه (بخش دوم)](https://share.transistor.fm/s/23622169){:target="_blank" rel="noopener"}
 - [۱۱. داستان پگاه (بخش اول)](https://share.transistor.fm/s/a39eb9ba){:target="_blank" rel="noopener"}
 - [۱۰. یک پرانتز نورانی](https://share.transistor.fm/s/a475ee19){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 سر به هوا باشیم. پادکست‌های شب آوا کاری از : کانون نجوم آماتوری دانشگاه فردوسی مشهد در تلگرام : ferdowsi_stronomy_club@ و در اینستاگرام : astronomyclub_fum@ نیز ما را دنبال کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- گفتگوی سیارکی
-- روز جهانی سیارک ها
-- برخورد ها
+- [پرسش و پاسخ](https://shenoto.com/album/podcast/42890/%D9%BE%D8%B1%D8%B3%D8%B4%20%D9%88%20%D9%BE%D8%A7%D8%B3%D8%AE){:target="_blank" rel="noopener"}
+- [روز جهانی سیارک ها](https://shenoto.com/album/podcast/39636/%D8%B1%D9%88%D8%B2%20%D8%AC%D9%87%D8%A7%D9%86%DB%8C%20%D8%B3%DB%8C%D8%A7%D8%B1%DA%A9%20%D9%87%D8%A7){:target="_blank" rel="noopener"}
+- [برخوردها](https://shenoto.com/album/podcast/38726/%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF%D9%87%D8%A7){:target="_blank" rel="noopener"}
 
 ---
 

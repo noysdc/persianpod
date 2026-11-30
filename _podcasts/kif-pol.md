@@ -28,10 +28,9 @@ published: true
 در «کیف پول» قراره با زبانی ساده دربارۀ راهکارهای سرمایه‌گذاری صحبت کنیم و با بازارهای مالی مثل طلا، دلار، بورس، بانک، و ارزهای دیجیتال آشنا بشیم. اگه ارتقای سواد مالی براتون دغدغه است و مشتاقید برای گریز از تورم، اطلاعات کاربردی درباره روش‌های سرمایه‌گذاری پربازده به دست بیارید، مجموعه گفت‌وگوهای من، سیاوش صفاریان‌پور با بهراد ابراهیمی، متخصص بازارهای مالی رو در «کیف پول» دنبال کنید. https://www.youtube.com/@KeifePool http://instagram.com/keifepool https://keifepool.com/
 
 ## تازه‌ترین قسمت‌ها
-
-- [۱۱- خرید خانه از واقعیت تا رویا](https://www.youtube.com/@KeifePool){:target="_blank" rel="noopener"}
-- [۱۰- بایدها و نبایدهای سرمایه گذاری روی ملک](https://www.youtube.com/@KeifePool){:target="_blank" rel="noopener"}
-- [تأثیر شلیک ماشه بر جیب ما - اپیزود ویژه](https://www.youtube.com/@KeifePool){:target="_blank" rel="noopener"}
+- [۱۱- خرید خانه از واقعیت تا رویا](https://rss.audiyacreators.one/cmirrkv0prg060548a9od){:target="_blank" rel="noopener"}
+- [۱۰- بایدها و نبایدهای سرمایه گذاری روی ملک](https://rss.audiyacreators.one/cmirrkv0prg060548a9od){:target="_blank" rel="noopener"}
+- [تأثیر شلیک ماشه بر جیب ما - اپیزود ویژه](https://rss.audiyacreators.one/cmirrkv0prg060548a9od){:target="_blank" rel="noopener"}
 
 ---
 

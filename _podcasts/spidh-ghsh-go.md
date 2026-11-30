@@ -27,7 +27,6 @@ published: true
 مامان بابا های عزیز . شما استراحت کنید و اجازه بدید من برای کوچولو هاتون قصه بگم
 
 ## تازه‌ترین قسمت‌ها
-
 - [تک کتاب - کتی .من خودم به دستشویی میروم](https://shenoto.com/album/podcast/145252/%D8%AA%DA%A9%20%DA%A9%D8%AA%D8%A7%D8%A8%20-%20%DA%A9%D8%AA%DB%8C%20.%D9%85%D9%86%20%D8%AE%D9%88%D8%AF%D9%85%20%D8%A8%D9%87%20%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C%20%D9%85%DB%8C%D8%B1%D9%88%D9%85){:target="_blank" rel="noopener"}
 - [تک کتاب - روباه و کلاغ](https://shenoto.com/album/podcast/145247/%D8%AA%DA%A9%20%DA%A9%D8%AA%D8%A7%D8%A8%20-%20%D8%B1%D9%88%D8%A8%D8%A7%D9%87%20%D9%88%20%DA%A9%D9%84%D8%A7%D8%BA){:target="_blank" rel="noopener"}
 - [تک کتاب - دست هایت را بشوی](https://shenoto.com/album/podcast/145251/%D8%AA%DA%A9%20%DA%A9%D8%AA%D8%A7%D8%A8%20-%20%D8%AF%D8%B3%D8%AA%20%D9%87%D8%A7%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B4%D9%88%DB%8C){:target="_blank" rel="noopener"}

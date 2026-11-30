@@ -26,10 +26,9 @@ published: true
 در هر اپیزود از این پادکست ،اتفاقات همان روز بازار بورس را برای شما بررسی و تحلیل می کنیم Instagram : boursebaz.official Telegram : @mehdinorouziz E-mail : boursebazpodcast@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [معاملات 12 مرداد 1401 بازار سرمایه](https://anchor.fm/mahdi-norouzi-ziveh/episodes/12--1401-e1m4vvq){:target="_blank" rel="noopener"}
-- [معاملات 1 مردادماه 1401 بازار سرمایه](https://anchor.fm/mahdi-norouzi-ziveh/episodes/1--1401-e1ljmlb){:target="_blank" rel="noopener"}
-- [معاملات 29 تیرماه 1401 بازار سرمایه](https://anchor.fm/mahdi-norouzi-ziveh/episodes/29--1401-e1lgs4a){:target="_blank" rel="noopener"}
+- [معاملات 12 مرداد 1401 بازار سرمایه](https://podcasters.spotify.com/pod/show/mahdi-norouzi-ziveh/episodes/12--1401-e1m4vvq){:target="_blank" rel="noopener"}
+- [معاملات 1 مردادماه 1401 بازار سرمایه](https://podcasters.spotify.com/pod/show/mahdi-norouzi-ziveh/episodes/1--1401-e1ljmlb){:target="_blank" rel="noopener"}
+- [معاملات 29 تیرماه 1401 بازار سرمایه](https://podcasters.spotify.com/pod/show/mahdi-norouzi-ziveh/episodes/29--1401-e1lgs4a){:target="_blank" rel="noopener"}
 
 ---
 

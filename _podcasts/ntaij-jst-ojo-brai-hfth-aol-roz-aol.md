@@ -25,7 +25,7 @@ published: true
 آموزش زبان برای همه
 
 ## تازه‌ترین قسمت‌ها
-
+- [داستان Smart Soldier (سرباز باهوش) به همراه ترجمه ی فارسی آن](https://zabanbiamooz.com/?p=5179){:target="_blank" rel="noopener"}
 - [درس دوم از سری دروس آموزش مکالمه ی زبان انگلیسی با استفاده از کتاب Speak Like An American](https://zabanbiamooz.com/?p=3995){:target="_blank" rel="noopener"}
 - [درس اول از سری دروس آموزش مکالمه ی زبان انگلیسی با استفاده از کتاب Speak Like An American](https://zabanbiamooz.com/?p=3981){:target="_blank" rel="noopener"}
 

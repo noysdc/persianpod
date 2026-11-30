@@ -25,10 +25,9 @@ published: true
 کتاب اثر مرکب، کتابی برای تغییر در شیوه‌ی زندگی و دستیابی به موفقیت کتاب باشگاه پنج صبحی‌ها، برای در دست گرفتن لحظات اولیه صبح و کنترل زندگی
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل پنجم بخش اول](https://anchor.fm/i_am_niloofar/episodes/_-e1n6qh3){:target="_blank" rel="noopener"}
-- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل چهارم](https://anchor.fm/i_am_niloofar/episodes/_-e1n0ats){:target="_blank" rel="noopener"}
-- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل سوم](https://anchor.fm/i_am_niloofar/episodes/_-e1m3elj){:target="_blank" rel="noopener"}
+- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل پنجم بخش اول](https://podcasters.spotify.com/pod/show/i_am_niloofar/episodes/_-e1n6qh3){:target="_blank" rel="noopener"}
+- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل چهارم](https://podcasters.spotify.com/pod/show/i_am_niloofar/episodes/_-e1n0ats){:target="_blank" rel="noopener"}
+- [کتاب صوتی ماورای طبیعی شدن با صدای نیلوفر _ فصل سوم](https://podcasters.spotify.com/pod/show/i_am_niloofar/episodes/_-e1m3elj){:target="_blank" rel="noopener"}
 
 ---
 

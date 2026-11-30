@@ -27,8 +27,7 @@ published: true
 «یوری بر رادیو» اولین پادکست تخصصی انیمه و مانگا در ایران است. کست‌باکس: https://castbox.fm/channel/1987109
 
 ## تازه‌ترین قسمت‌ها
-
-- [«یوری!!! بر رادیو»، قسمت دهم (آخر) فصل پنجم: MAKE YOUR OWN TOMORROW](https://shenoto.com/album/podcast/209789/%C2%AB%DB%8C%D9%88%D8%B1%DB%8C!!!%20%D8%A8%D8%B1%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%C2%BB%D8%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%87%D9%85%20(%D8%A2%D8%AE%D8%B1)%20%D9%81%D8%B5%D9%84%20%D9%BE%D9%86%D8%AC%D9%85:%20MAKE%20YOUR%20OWN%20TOMORROW){:target="_blank" rel="noopener"}
+- [«یوری!!! بر رادیو»، قسمت دهم (آخر) فصل پنجم: MAKE YOUR OWN TOMORROW](https://shenoto.com/album/podcast/209789/%C2%AB%DB%8C%D9%88%D8%B1%DB%8C!!!%20%D8%A8%D8%B1%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%C2%BB%D8%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%87%D9%85%20%28%D8%A2%D8%AE%D8%B1%29%20%D9%81%D8%B5%D9%84%20%D9%BE%D9%86%D8%AC%D9%85:%20MAKE%20YOUR%20OWN%20TOMORROW){:target="_blank" rel="noopener"}
 - [«یوری!!! بر رادیو»، قسمت نهم فصل پنجم: TWISTED FATE](https://shenoto.com/album/podcast/209777/%C2%AB%DB%8C%D9%88%D8%B1%DB%8C!!!%20%D8%A8%D8%B1%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%C2%BB%D8%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D9%86%D9%87%D9%85%20%D9%81%D8%B5%D9%84%20%D9%BE%D9%86%D8%AC%D9%85:%20TWISTED%20FATE){:target="_blank" rel="noopener"}
 - [«یوری!!! بر رادیو»، قسمت هشتم فصل پنجم: FIGHT WITH ALL WILL](https://shenoto.com/album/podcast/209080/%C2%AB%DB%8C%D9%88%D8%B1%DB%8C!!!%20%D8%A8%D8%B1%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%C2%BB%D8%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D9%87%D8%B4%D8%AA%D9%85%20%D9%81%D8%B5%D9%84%20%D9%BE%D9%86%D8%AC%D9%85:%20FIGHT%20WITH%20ALL%20WILL){:target="_blank" rel="noopener"}
 

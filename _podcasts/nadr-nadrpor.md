@@ -27,10 +27,9 @@ published: true
 اینجا شعرهای نادر نادرپور را با هم می‌شنویم.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzkپوستر کاور اصلی پادکست از Citoreh
 
 ## تازه‌ترین قسمت‌ها
-
+- [نادر نادرپور | اسب، هواپیما، رودکی و من](https://shenoto.com/album/podcast/1795478/%D9%86%D8%A7%D8%AF%D8%B1%20%D9%86%D8%A7%D8%AF%D8%B1%D9%BE%D9%88%D8%B1%20%7C%20%D8%A7%D8%B3%D8%A8%D8%8C%20%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%D8%8C%20%D8%B1%D9%88%D8%AF%DA%A9%DB%8C%20%D9%88%20%D9%85%D9%86){:target="_blank" rel="noopener"}
 - [نادر نادرپور | آشتی](https://shenoto.com/album/podcast/297265/%D9%86%D8%A7%D8%AF%D8%B1%20%D9%86%D8%A7%D8%AF%D8%B1%D9%BE%D9%88%D8%B1%20%7C%20%D8%A2%D8%B4%D8%AA%DB%8C){:target="_blank" rel="noopener"}
-- [نادر نادرپور | بت تراش (پیکر تراش)](https://shenoto.com/album/podcast/294185/%D9%86%D8%A7%D8%AF%D8%B1%20%D9%86%D8%A7%D8%AF%D8%B1%D9%BE%D9%88%D8%B1%20%7C%20%D8%A8%D8%AA%20%D8%AA%D8%B1%D8%A7%D8%B4%20(%D9%BE%DB%8C%DA%A9%D8%B1%20%D8%AA%D8%B1%D8%A7%D8%B4)){:target="_blank" rel="noopener"}
-- [نادر نادرپور | ویرانه‌ی قرون](https://shenoto.com/album/podcast/294042/%D9%86%D8%A7%D8%AF%D8%B1%20%D9%86%D8%A7%D8%AF%D8%B1%D9%BE%D9%88%D8%B1%20%7C%20%D9%88%DB%8C%D8%B1%D8%A7%D9%86%D9%87%E2%80%8C%DB%8C%20%D9%82%D8%B1%D9%88%D9%86){:target="_blank" rel="noopener"}
+- [نادر نادرپور | بت تراش (پیکر تراش)](https://shenoto.com/album/podcast/294185/%D9%86%D8%A7%D8%AF%D8%B1%20%D9%86%D8%A7%D8%AF%D8%B1%D9%BE%D9%88%D8%B1%20%7C%20%D8%A8%D8%AA%20%D8%AA%D8%B1%D8%A7%D8%B4%20%28%D9%BE%DB%8C%DA%A9%D8%B1%20%D8%AA%D8%B1%D8%A7%D8%B4%29){:target="_blank" rel="noopener"}
 
 ---
 

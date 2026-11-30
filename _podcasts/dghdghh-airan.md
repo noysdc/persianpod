@@ -27,10 +27,9 @@ published: true
 دغدغه ایران پادکستی بر محور اندیشه توسعه است که در آن کتاب‌ها و گفت‌وگوهای با اندیشمندان بر محور توسعه و مسائل ایران منتشر می‌شود. این پادکست با مدیریت محمد فاضلی (جامعه‌شناس) تولید و منتشر می‌شود
 
 ## تازه‌ترین قسمت‌ها
-
+- [قسمت صد‌وشصت‌وهشت - آمریکا و ایران: سیاست مهار دوجانبه (رفتن به شورای امنیت)](https://www.spreaker.com/episode/qsmt-sd-wshst-whsht-amryka-w-ayran-syast-mhar-dwjanbh-rftn-bh-shwray-amnyt--75858608){:target="_blank" rel="noopener"}
 - [قسمت صد‌وشصت‌وهفت - آمریکا و ایران: سیاست مهار دوجانبه (دولت جرج بوش و پرونده هسته‌ای)](https://www.spreaker.com/episode/qsmt-sd-wshst-whft-amryka-w-ayran-syast-mhar-dwjanbh-dwlt-jrj-bwsh-w-prwndh-hsth-ay--75461156){:target="_blank" rel="noopener"}
 - [اپیزود مهمان از ایران‌تاک | ایران و آمریکا: پایان راهبرد نه جنگ و نه صلح | ولی نصر](https://www.spreaker.com/episode/apyzwd-mhman-az-ayran-tak-ayran-w-amryka-payan-rahbrd-nh-jng-w-nh-slh-wly-nsr--74301262){:target="_blank" rel="noopener"}
-- [اپیزود مهمان از پادکست ایران‌تاک | سیاست هوش مصنوعی و جایگاه کشورهای جهان در هوش مصنوعی | نیما نامداری](https://www.spreaker.com/episode/apyzwd-mhman-az-padkst-ayran-tak-syast-hwsh-msnw-y-w-jaygah-kshwrhay-jhan-dr-hwsh-msnw-y-nyma-namdary--73819009){:target="_blank" rel="noopener"}
 
 ---
 

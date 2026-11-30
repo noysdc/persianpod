@@ -27,7 +27,6 @@ published: true
 پادکست فوتبال فانتزی لیگ برتر انگلیسارتباط با مجموعه در تلگرام: t.me/FPLClub
 
 ## تازه‌ترین قسمت‌ها
-
 - [اطلاعیه - پادکست کاپیتان](https://t.me/CaptainPodcast){:target="_blank" rel="noopener"}
 - [EP17 - GW38 (The Last Dance)](https://shows.acast.com/fpl-club/episodes/ep17-gw38-the-last-dance){:target="_blank" rel="noopener"}
 - [EP16 - GW35](https://shows.acast.com/fpl-club/episodes/ep16-gw35){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 سلام رفیق جان، خوش اومدی به گوشه‌ای آروم از دنیای من ☕🌿 اینجا قراره با هم درباره‌ی رشد شخصی، انگیزه‌های کوچیک، ذهن‌آگاهی و مسیر قشنگِ بهتر شدن حرف بزنیم… ✨🛤️ اگه دنبال خودسازی، آرامش درون و یه زندگی آگاهانه‌تری، درست اومدی! پادکست‌هام با صدای من منتظرن که توی یه گوشه‌ی دنج با یه فنجون چای، بهشون گوش بدی... شاید همون جمله‌ای که دلت می‌خواست بشنوی، همین نزدیکی‌ها باشه 🎙️🫖 خوشحال می‌شم توی این مسیر با دلم همراه باشی بی‌وقفه رشد می‌کنیم، با عشق، با آگاهی، کنار هم… قدم‌به‌قدم 🌱❤️ 🎙️اجرا و تولید: [با صدای من شهرزاد] اینستاگرام: @motivashoo تلگرام پادکست‌ها: @motivashoo_podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- [بی حد و مرز](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3bdjau){:target="_blank" rel="noopener"}
-- [چه کسی پنیر مرا جا به جا کرد؟](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3auce0){:target="_blank" rel="noopener"}
-- [ذهنیت برنده](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3ac68a){:target="_blank" rel="noopener"}
+- [جنگ قدرت](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3ssm3s){:target="_blank" rel="noopener"}
+- [رها کردن](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3s80o2){:target="_blank" rel="noopener"}
+- [تنهایی عاطفی](https://podcasters.spotify.com/pod/show/motivashoo/episodes/ep-e3rid3p){:target="_blank" rel="noopener"}
 
 ---
 

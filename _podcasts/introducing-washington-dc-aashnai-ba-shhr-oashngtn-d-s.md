@@ -27,10 +27,9 @@ published: true
 در این مجموعه برنامه، با دیدنی‌های شهر واشنگتن دی سی، پایتخت آمریکا آشنا می‌شوید. همچنین اطلاعاتی در مورد جنبه‌های دیگر این شهر و زندگی در آن کسب خواهید نمود.
 
 ## تازه‌ترین قسمت‌ها
-
-- [آشنايى با شهر واشنگتن دى سى - مترو واشنگتن دى سى](https://radioiranshahr.org/item/washingtondcmetro/){:target="_blank" rel="noopener"}
 - [آشنايى با شهر واشنگتن دى سى - مترو واشنگتن دى سى](https://radioiranshahr.org/item/washingtondcmetro/?la=fa){:target="_blank" rel="noopener"}
-- [آشنايى با شهر واشنگتن دى سى - مترو واشنگتن دى سى](https://radioiranshahr.org/item/washingtondcmetro/){:target="_blank" rel="noopener"}
+- [آشنایی با شرایط اقتصادی و ترکیب جمعیتی واشنگتن دی سی](https://radioiranshahr.org/item/washingtondceconomy/?la=fa){:target="_blank" rel="noopener"}
+- [معرفى شهر واشنگتن دى سى - باغ وحش عمومى](https://radioiranshahr.org/item/washingtondcnationalzoo/?la=fa){:target="_blank" rel="noopener"}
 
 ---
 

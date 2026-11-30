@@ -26,7 +26,6 @@ published: true
 این پادکست مجموعه ای از پادکست های مفید در حوزه ی برنامه نویسی و همچنین کتاب های صوتی و ... است که با گویندگی سام نیکزاد میباشد و در آکادمی آواسام تهیه و توزیع شده است . آدرس سایت ( https://avasam.ir )
 
 ## تازه‌ترین قسمت‌ها
-
 - [بهترین کیبورد برای برنامه نویسی چیست ؟ ( پادکست )](https://podcasters.spotify.com/pod/show/just-for-fun-book/episodes/ep-e2ddk4m){:target="_blank" rel="noopener"}
 - [چطور یک برنامه نویس موبایل شوید ؟ (راهنمای کامل)](https://podcasters.spotify.com/pod/show/just-for-fun-book/episodes/ep-e18th4h){:target="_blank" rel="noopener"}
 - [دوره ی آموزش پروژه محور ساخت دیجیکالا به همراه اپ و سورس کامل](https://podcasters.spotify.com/pod/show/just-for-fun-book/episodes/ep-eujb1a){:target="_blank" rel="noopener"}

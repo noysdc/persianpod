@@ -26,10 +26,9 @@ published: true
 برنامه های شنیداری موسسه ی پژوهشی کودکان دنیا https://t.me/radiokoodakandonya
 
 ## تازه‌ترین قسمت‌ها
-
-- [تیستو سبزانگشتی - فصل آخر (بیست)](https://podcasters.spotify.com/pod/show/radiokoodakandonya/episodes/--e21ifv1){:target="_blank" rel="noopener"}
 - [تیستو سبزانگشتی - فصل نوزده](https://podcasters.spotify.com/pod/show/radiokoodakandonya/episodes/--e21gmgf){:target="_blank" rel="noopener"}
 - [تیستو سبزانگشتی - فصل هجده](https://podcasters.spotify.com/pod/show/radiokoodakandonya/episodes/--e21ejvu){:target="_blank" rel="noopener"}
+- [تیستو سبزانگشتی - فصل شانزده و هفده](https://podcasters.spotify.com/pod/show/radiokoodakandonya/episodes/--e21cn8i){:target="_blank" rel="noopener"}
 
 ---
 

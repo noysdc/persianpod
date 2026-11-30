@@ -27,10 +27,9 @@ published: true
 کتاب مزامیر، کتاب سرود و دعای کتاب‌مقدّس است، که توسط اشخاص مختلفی در زمانی طولانی به نگارش درآمده است. این سرودها و دعاها توسط بنی‌اسرائیل جمع‌آوری گردیده و در مراسم عبادتی و نیایش‌های آنان مورد استفاده قرار گرفته و سپس به کتابهای مذهبی آنان اضافه شده است. این سرودها و اشعار مذهبی انواع متفاوتی دارند‌:‌ سرودهای پرستشی و تمجید خدا؛ دعاهای درخواست کمک، طلب حمایت و استمداد برای نجات و رستگاری؛ توبه و درخواست آمرزش؛ سپاسگزاری از برکات خدا؛ و درخواست مجازات دشمنان. این سرودها هم به صورت فردی است و هم به صورت اجتماعی؛ برخی توصیف بسیار صمیمانه‌ای از احساس یک فرد می‌باشد، درحالی‌که برخی دیگر، احساسات و نیاز قوم را بیان می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [mazmour-36- راه بدکاران](https://pod.co/psalms/mazmour-36){:target="_blank" rel="noopener"}
-- [mazmour-35- برای داد من بیدار شو](https://pod.co/psalms/mazmour-35){:target="_blank" rel="noopener"}
-- [mazmour-34- خدا نزدیک شکسته دلان است](https://pod.co/psalms/mazmour-34){:target="_blank" rel="noopener"}
+- [psalm-mazmour-150](https://pod.co/psalms/psalm-mazmour-150){:target="_blank" rel="noopener"}
+- [psalm-mazmour-149](https://pod.co/psalms/psalm-mazmour-149){:target="_blank" rel="noopener"}
+- [psalm-mazmour-148](https://pod.co/psalms/psalm-mazmour-148){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 اگر به هنر و تاریخش علاقه دارید، اگر هنرجویید و باید تاریخ هنر بخونید، اگر براتون سؤاله که هنرچه‌طور از آفرینش میکلانژو شام آخر داوینچی رسید به سوپ‌های کمپل اندی وارهول و تابلو گوئرنیکای پیکاسو، اگر دوست داریدآثار هنری کلاسیک و مدرن رو بهتر درک کنید و اگر حتی دوست دارید در جمع حرف تازه‌ای برای گفتن داشته باشید، این پادکست برای شخصِ شما ساخته شده *کنسرو هنر انقضاندارد من شبنم آریا هستم، قبلاً جامعه شناسی خوندم و الان هنرجو‌ام و قراره براتون از هنر و تاریخش بگم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود سی و ششم: شیفتگان رنگ و نور/ ژک بلانشار، کلود لورن](https://cannedartpodcast.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b3%db%8c%d9%88-%d8%b4%d8%b4%d9%85%d8%b4%db%8c%d9%81%d8%aa%da%af%d8%a7%d9%86%d8%b1%d9%86%da%af-%d9%88/){:target="_blank" rel="noopener"}
-- [اپیزود سی و پنجم: سوغاتی مسافران ایتالیا برای فرانسه، سیمون ووهه، نیکولا پوسن](https://cannedartpodcast.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b3%db%8c%d9%88-%d9%be%d9%86%d8%ac%d9%85-%d8%b3%d9%88%d8%ba%d8%a7%d8%aa%db%8c%d9%85%d8%b3%d8%a7%d9%81%d8%b1/){:target="_blank" rel="noopener"}
-- [اپیزود سی و چهارم: باروک فرانسه، اولین تپش های قلب هنر فرانسه](https://cannedartpodcast.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b3%db%8c%d9%88-%da%86%d9%87%d8%a7%d8%b1%d9%85-%d8%a8%d8%a7%d8%b1%d9%88%da%a9%d9%81%d8%b1%d8%a7%d9%86%d8%b3/){:target="_blank" rel="noopener"}
+- [یک شهر و دو دونیای متفاوت! پاریس در نیمه قرن هجدهم](https://cannedartpodcast.podbean.com/e/%db%8c%da%a9-%d8%b4%d9%87%d8%b1-%d9%88-%d8%af%d9%88-%d8%af%d9%88%d9%86%db%8c%d8%a7%db%8c-%d9%85%d8%aa%d9%81%d8%a7%d9%88%d8%aa%d9%be%d8%a7%d8%b1/){:target="_blank" rel="noopener"}
+- [روکوکو; تجلی رویای اشراف](https://cannedartpodcast.podbean.com/e/%d8%b1%d9%88%da%a9%d9%88%da%a9%d9%88-%d8%aa%d8%ac%d9%84%db%8c-%d8%b1%d9%88%db%8c%d8%a7%db%8c-%d8%a7%d8%b4%d8%b1%d8%a7%d9%81/){:target="_blank" rel="noopener"}
+- [اپیزود سی و هفتم: شارل لو برن ،کارگردان نمایش قدرت لویی چهاردهم](https://cannedartpodcast.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b3%db%8c%d9%88-%d9%87%d9%81%d8%aa%d9%85-%d8%b4%d8%a7%d8%b1%d9%84-%d9%84%d9%88%d8%a8%d8%b1%d9%86/){:target="_blank" rel="noopener"}
 
 ---
 

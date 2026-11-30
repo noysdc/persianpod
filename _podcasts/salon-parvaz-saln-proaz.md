@@ -25,7 +25,6 @@ published: true
 در هر قسمت از سالن پرواز با هم درباره تجربیات شخصی از مهاجرت گپ و گفت میکنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [سالن بیست وهفتم - کیمیا ازایتالیا](https://salonparvaz.podbean.com/e/%d8%b3%d8%a7%d9%84%d9%86%d8%a8%db%8c%d8%b3%d8%aa%d9%88-%d8%b4%d8%b4%d9%85%da%a9%db%8c%d9%85%db%8c%d8%a7-%d8%a7%d8%b2%d8%a7%db%8c%d8%aa%d8%a7/){:target="_blank" rel="noopener"}
 - [سالن بیست و ششم - قسمت دوم - سمانه و محمد از فنلاند](https://salonparvaz.podbean.com/e/%d8%b3%d8%a7%d9%84%d9%86%d8%a8%db%8c%d8%b3%d8%aa%d9%88-%d8%b4%d8%b4%d9%85%d9%82%d8%b3%d9%85%d8%aa-%d8%af%d9%88%d9%85-%d8%b3%d9%85%d8%a7%d9%86%d9%87/){:target="_blank" rel="noopener"}
 - [سالن بیست و ششم - قسمت اول - سمانه و محمد از فنلاند](https://salonparvaz.podbean.com/e/%d8%b3%d8%a7%d9%84%d9%86%d8%a8%db%8c%d8%b3%d8%aa%d9%88-%d8%b4%d8%b4%d9%85%d9%82%d8%b3%d9%85%d8%aa-%d8%a7%d9%88%d9%84-%d8%b3%d9%85%d8%a7%d9%86%d9%87/){:target="_blank" rel="noopener"}

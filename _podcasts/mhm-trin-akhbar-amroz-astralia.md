@@ -27,10 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فشار برای تصویب توافق تجارت آزاد با اروپا؛ دولت افزایش GST را رد کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/pressure-to-ratify-free-trade-agreement-with-europe-government-rejects-gst-hike/l9uzosgf8){:target="_blank" rel="noopener"}
-- [شهروند استرالیایی را نزدیک به سه سال اشتباهی در بازداشتگاه مهاجرتی نگه داشتند](https://www.sbs.com.au/language/persian/fa/podcast-episode/australian-citizen-wrongly-held-in-immigration-detention-for-nearly-three-years/ab70fd73j){:target="_blank" rel="noopener"}
-- [نرخ بیکاری استرالیا به ۴.۷ درصد رسید؛ ۳۹ هزار شغل در ماه سپتامبر از دست رفت](https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-and-jordan-sign-a-joint-statement-on-security/aaq8rkyup){:target="_blank" rel="noopener"}
+- [کارزار انتخاباتی ایالت ویکتوریا وارد آخرین روز خود شد](https://www.sbs.com.au/language/persian/fa/podcast-episode/victorias-election-campaign-enters-its-final-day/mmsah3pck){:target="_blank" rel="noopener"}
+- [اروپا در حمایت از اوکراین، آمریکا در جنگ تجاری و استرالیا زیر فشار تورم](https://www.sbs.com.au/language/persian/fa/podcast-episode/europe-in-support-of-ukraine-america-in-trade-war-and-australia-under-inflation-pressure/016382nvo){:target="_blank" rel="noopener"}
+- [سناتور لیبرال به حزب وان نیشن پیوست](https://www.sbs.com.au/language/persian/fa/podcast-episode/south-australian-liberal-senator-defects-to-one-nation/xlb7kv7x7){:target="_blank" rel="noopener"}
 
 ---
 

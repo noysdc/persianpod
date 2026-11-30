@@ -25,10 +25,9 @@ published: true
 هنر شفاف اندیشیدن (عادل فردوسی پور)
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل 9 - خطای مرجعیت](https://anchor.fm/cafe-ketab/episodes/9---e1bpv4d){:target="_blank" rel="noopener"}
-- [فصل 7 - خطای تایید](https://anchor.fm/cafe-ketab/episodes/7---e1bpv39){:target="_blank" rel="noopener"}
-- [فصل 6 - تقابل](https://anchor.fm/cafe-ketab/episodes/6---e1bpv1p){:target="_blank" rel="noopener"}
+- [فصل 9 - خطای مرجعیت](https://podcasters.spotify.com/pod/show/cafe-ketab/episodes/9---e1bpv4d){:target="_blank" rel="noopener"}
+- [فصل 7 - خطای تایید](https://podcasters.spotify.com/pod/show/cafe-ketab/episodes/7---e1bpv39){:target="_blank" rel="noopener"}
+- [فصل 6 - تقابل](https://podcasters.spotify.com/pod/show/cafe-ketab/episodes/6---e1bpv1p){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 پادکست سینمایی سینه پاد. درباره دنیای مالی هنر و تجارت فیلم و سینما . کسب درآمد از هنر و حضور در بازارهای جهانی Hisubmit.ir
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۳ - در مسابقات پس از پذیرش چکار باید کنیم؟](https://podcasters.spotify.com/pod/show/cineport/episodes/--e29udd8){:target="_blank" rel="noopener"}
 - [۲۳ نقد در برابر داوری](https://podcasters.spotify.com/pod/show/cineport/episodes/ep-e1kfoeg){:target="_blank" rel="noopener"}
 - [22. گفتگویی درباره کپی رایت فیلمنامه](https://podcasters.spotify.com/pod/show/cineport/episodes/22-e1ei36h){:target="_blank" rel="noopener"}

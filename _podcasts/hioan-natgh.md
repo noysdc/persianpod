@@ -27,7 +27,6 @@ published: true
 در پادکست حیوان ناطق بیشتر در زمینه کسب و کار و گاهاً در زمینه توسعه فردی صحبت می کنم و مکمل بلاگ شخصیم هست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [توهم اعتبار چیست و چگونه آن را ایجاد کنیم؟](https://podcasters.spotify.com/pod/show/zionlogos/episodes/ep-e1fofog){:target="_blank" rel="noopener"}
 - [چگونه با ارایه خدمات یک کسب و کار راه اندازی کنیم؟](https://podcasters.spotify.com/pod/show/zionlogos/episodes/ep-e19oi2m){:target="_blank" rel="noopener"}
 - [چطور مشتری را تبدیل به سفیر برند کنیم؟](https://podcasters.spotify.com/pod/show/zionlogos/episodes/ep-e18g475){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 نسخه صوتی داستان «گامبی وزیر» یا «قمار ملکه» یک داستان خیالی دربارهٔ زندگی یک نابغه شطرنج یتیم به نام بث هارمون است. او از سن 9 تا 22 سالگی تلاش می‌کند بزرگترین شطرنج باز جهان بشود، در حالی که با مشکلات عاطفی و وابستگی به مواد مخدر و الکل دست و پنجه نرم می‌کند. داستان از اواسط دهه 1950 آغاز و تا دهه 1960 ادامه دارد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [30 | بورگف](https://podcasters.spotify.com/pod/show/the-queens-gambit/episodes/30-e14euad){:target="_blank" rel="noopener"}
 - [29 | بیانیه](https://podcasters.spotify.com/pod/show/the-queens-gambit/episodes/29-e149ioh){:target="_blank" rel="noopener"}
 - [28 | شایبل](https://podcasters.spotify.com/pod/show/the-queens-gambit/episodes/28-e149i80){:target="_blank" rel="noopener"}

@@ -25,10 +25,9 @@ published: true
 من مژده ناظمی هستم دوبلوری که داره سعی میکنه پادکستر بشه، توی این پادکست من کتابایی که صوتی کردم رو براتون میذارم.امیدوارم بشنوید و دوست داشته باشید!
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب صوتی دریای خون قسمت بیست و پنجم](https://podcasters.spotify.com/pod/show/mozhdeh6829/episodes/ep-e2jjdet){:target="_blank" rel="noopener"}
-- [کتاب صوتی دریای خون قسمت بیست و چهارم](https://podcasters.spotify.com/pod/show/mozhdeh6829/episodes/ep-e2jjc1t){:target="_blank" rel="noopener"}
-- [کتاب صوتی دریای خون قسمت بیست و سوم](https://podcasters.spotify.com/pod/show/mozhdeh6829/episodes/ep-e2jjaud){:target="_blank" rel="noopener"}
+- [سیرکی که هیچ‌وقت نباید واردش بشی! 🎪 | کتاب صوتی سیرک عجایب - فصل ششم](https://shows.acast.com/ketabkhanegomshodeh/episodes/6af2efe9c2a93694e203ee9d){:target="_blank" rel="noopener"}
+- [سیرکی که هیچ‌وقت نباید واردش بشی! 🎪 | کتاب صوتی سیرک عجایب - فصل پنجم](https://shows.acast.com/ketabkhanegomshodeh/episodes/6af07ca9baaf18ccf9499255){:target="_blank" rel="noopener"}
+- [سیرکی که هیچ‌وقت نباید واردش بشی! 🎪 | کتاب صوتی سیرک عجایب - فصل چهارم](https://shows.acast.com/ketabkhanegomshodeh/episodes/6ae9c29bda7c744de03d32c3){:target="_blank" rel="noopener"}
 
 ---
 

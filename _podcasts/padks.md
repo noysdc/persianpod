@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- درفراق استاد محمد رضا شجریان
-- آواز مرا میبینی و هر دم ... استاد شجریان
-- maleka
+- [درفراق استاد محمد رضا شجریان](https://s3.castbox.fm/5d/94/29/d4e3a64051a490eeb6b2eababd.mp3){:target="_blank" rel="noopener"}
+- [آواز مرا میبینی و هر دم ... استاد شجریان](https://s3.castbox.fm/4d/ef/1c/a0313a44e993e80092ef3cdb0d.mp3){:target="_blank" rel="noopener"}
+- [maleka](https://s3.castbox.fm/03/43/57/cefa5b4a588a923eaa4e1ab75c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

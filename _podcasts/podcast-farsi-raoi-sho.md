@@ -26,10 +26,9 @@ published: true
 پادکست راوی شو یکی از پادکست هایی هست که ما تو تیم راوی میسازیم. تو پادکست راوی شو قراره شما بیاید و قصتونو تعریف کنیدآماده اید قصتونو تعریف کنید؟
 
 ## تازه‌ترین قسمت‌ها
-
-- [13 فرزانه مظفری نژاد - کدوم رویکرد روانشناسی به درد ما میخوره؟](https://ravipodcast.ir/){:target="_blank" rel="noopener"}
-- [12 فرزانه مظفری نژاد - انتخاب روانشناس مناسب](https://ravipodcast.ir/){:target="_blank" rel="noopener"}
-- [۱۱ - امیر کوثری - رژیم غذایی کوررنگ ها](https://ravipodcast.ir/){:target="_blank" rel="noopener"}
+- [14 - ...ویژه برنامه نوروز ۱۴۰۴ - برای ایران](https://play.rabt.host/podcast/98ac1a4a-7d47-4d21-88ad-d455513f0dab/episode/0d8e05ca-bde9-4e48-9a21-14b0edfd5425/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [13 فرزانه مظفری نژاد - کدوم رویکرد روانشناسی به درد ما میخوره؟](https://play.rabt.host/podcast/98ac1a4a-7d47-4d21-88ad-d455513f0dab/episode/f03cb071-0df4-4cb5-8aad-39ed35a197b8/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [12 فرزانه مظفری نژاد - انتخاب روانشناس مناسب](https://play.rabt.host/podcast/98ac1a4a-7d47-4d21-88ad-d455513f0dab/episode/575e202d-6f22-47ea-989b-d8dcc2b123a3/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

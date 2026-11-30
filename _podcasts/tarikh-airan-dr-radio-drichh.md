@@ -26,10 +26,9 @@ published: true
 من جواد هستم میزبان شما در رادیو دریچه. من دغدغه‌ی اینو دارم که تاریخ رو به چشم سرنوشت‌هایی نگاه کنیم که میتونستن جور دیگه رقم بخورن...
 
 ## تازه‌ترین قسمت‌ها
-
+- [قسمت هشتم: داریوش؛پرونده یک تاجگذاری](https://podcasters.spotify.com/pod/show/radio-dariche--){:target="_blank" rel="noopener"}
 - [قسمت هفتم: کوروش؛سایه روشن‌های یک قهرمان](https://podcasters.spotify.com/pod/show/radio-dariche--){:target="_blank" rel="noopener"}
 - [قسمت ویژه: کهن الگو های یونگ](https://podcasters.spotify.com/pod/show/radio-dariche--){:target="_blank" rel="noopener"}
-- [قسمت ششم: کوروش؛شاهزاده پارس(بخش اول)](https://podcasters.spotify.com/pod/show/radio-dariche--){:target="_blank" rel="noopener"}
 
 ---
 

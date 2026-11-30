@@ -26,7 +26,6 @@ published: true
 پادکست‌هایی در مورد اکوسیستم استارتاپی ایران | هر جمعه 9 صبح، خلاصه اخبار استارتاپی هفته
 
 ## تازه‌ترین قسمت‌ها
-
 - [08-05-00](https://podcasters.spotify.com/pod/show/startup360/episodes/08-05-00-e155507){:target="_blank" rel="noopener"}
 - [01-05-00](https://podcasters.spotify.com/pod/show/startup360/episodes/01-05-00-e14pu23){:target="_blank" rel="noopener"}
 - [25-04-00](https://podcasters.spotify.com/pod/show/startup360/episodes/25-04-00-e14e3hr){:target="_blank" rel="noopener"}

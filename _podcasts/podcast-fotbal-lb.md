@@ -27,10 +27,9 @@ published: true
 پادکست فارسی هفتگی تحلیل فوتبال باشگاهی اروپا و ایران - فوتبال یک بازی ساده است که 22 نفر برای 90 دقیقه دنبال توپ می‌دوند و ما آن‌را برایتان تحلیل می‌کنیم!
 
 ## تازه‌ترین قسمت‌ها
-
-- [9-5 حرامزاده های نامقدس](https://podkadeh.com/podcast/footballlab/6ace05064cccca8a63ffe94a){:target="_blank" rel="noopener"}
-- [9-4 لوزرهای برتر اروپا](https://podkadeh.com/podcast/footballlab/6ab395ff401fed8dcdde110c){:target="_blank" rel="noopener"}
-- [9-3 مشکل ساختاری یونایتد](https://podkadeh.com/podcast/footballlab/6aae7fb6e4c537574c4c8d3c){:target="_blank" rel="noopener"}
+- [9-12 حراج بلک فرایدی](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/d7a39cab-6aa7-49ea-9bf3-d71ea709c7aa/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [9-11  ویروس فیفا دی](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/0a93272a-83fa-491d-97a0-de78da1637a6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [9-10 سر انجام پوچ (تینو)](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/6543d391-860b-4704-8db8-8fd315be9927/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

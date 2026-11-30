@@ -27,10 +27,9 @@ published: true
 سلام! به پادکست رهبری درونی خوش آمدی. جایی برای تجربه‌ی عشق، آرامش، و آزادی من افسانه آسایی هستم، کوچ زندگی، ذهن آگاهی و کارآفرینی، و همراهت در این سفر درونی. در هر قسمت، با تمرین‌های مراقبه، تصویرسازی، و کوچینگ همراهت می‌شوم تا خودشناسی و خودآگاهی‌ات را عمیق‌تر کنی و از جایگاهی سرشار از آرامش و عشق بدون قید و شرط دست به آفرینش بزنی. 🕊️ برای آشنایی بیشتر یا همکاری با من، به وب‌سایت زیر سر بزن www.afsanehasaei.com مراقب خودت باش دوستدارت افسانه 💝
 
 ## تازه‌ترین قسمت‌ها
-
-- [نهال عزت نفس و تمرین قدرتمند من امن](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3qaro7){:target="_blank" rel="noopener"}
-- [💕 مدیتیشن پنج زبان عشق](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3pifck){:target="_blank" rel="noopener"}
-- [مرزبندی سالم عاطفی: شناسایی و مدیریت نابالغی عاطفی در روابط](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3osmcn){:target="_blank" rel="noopener"}
+- [گشودن جلسات کاری با مدیتیشن](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3t0575){:target="_blank" rel="noopener"}
+- [یک-دو-سه بیزینس نو: دریافت شهودی برای خلق ارزش تجاری](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/---e3s18d3){:target="_blank" rel="noopener"}
+- [مدیتیشن کودک درونت باید آینده‌اش را ببیند 🎨](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3r28gk){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- فراموش کردن روابط عاطفی قبلی و شکست های عشقی
-- پس از شکست عاطفی در عشقی یکطرفه
-- راهنمایی پس از شکست عشقی
+- [فراموش کردن روابط عاطفی قبلی و شکست های عشقی](https://s3.castbox.fm/df/cd/b0/0fe0cb41609fd7a0cec7ac090f.mp3){:target="_blank" rel="noopener"}
+- [پس از شکست عاطفی در عشقی یکطرفه](https://s3.castbox.fm/9b/a3/d9/1126c14380b3ef4a7754574ec2.mp3){:target="_blank" rel="noopener"}
+- [راهنمایی پس از شکست عشقی](https://s3.castbox.fm/84/02/8b/bb70ca489eb6deeeb3a2a8f3d8.mp3){:target="_blank" rel="noopener"}
 
 ---
 

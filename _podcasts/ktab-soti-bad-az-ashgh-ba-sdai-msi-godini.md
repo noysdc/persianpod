@@ -25,10 +25,9 @@ published: true
 این کتاب نوشته شده همین که خواندی اش فراموشش کنی انگار نوشتن روی آب 💫
 
 ## تازه‌ترین قسمت‌ها
-
-- بعد از عشق 10
-- 9 بعد از عشق
-- 8بعد از عشق
+- [بعد از عشق 10](https://s3.castbox.fm/9b/57/00/2dfb52488ba0631b0dfd2135f8.m4a){:target="_blank" rel="noopener"}
+- [9 بعد از عشق](https://s3.castbox.fm/8f/50/fd/c97f10420f879f40fe773c5649.mp3){:target="_blank" rel="noopener"}
+- [8بعد از عشق](https://s3.castbox.fm/01/13/12/cb7ef147ec9839584260b595fd.mp3){:target="_blank" rel="noopener"}
 
 ---
 

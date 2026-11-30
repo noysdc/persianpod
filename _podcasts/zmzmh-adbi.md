@@ -26,7 +26,6 @@ published: true
 پادکست «زمزمه ادبی»، زمزمه ای است به دنیای فانتزی و تخیلی نویسنده ایرانی فرنگیس آریان پور که شاید بتواند به هر یک از شنوندگان امکان بدهد تا خود را در دنیایی ببیند که احساسات دست نیافتنی آنها دست یافتنی می شوند. پادکست «زمزمه ادبی» به تک تک شنوندگان خود، دنیایی تخیلی مملو از فانتزی های غیرعادی هدیه میکند. این، روزنه نورانی سیر و سفر به دنیای زیبای فانتزی است تا شنونده را به آرزوهای بزرگش برساند و همه با هم دنیایی زیباتر آغشته به عشق و مهربانی و امید را نقش بزنیم. زمزمه ادبی ، فرتاب قلم جاویدان و ژرف نویسندگان بی نظیر روسیه است که همیشه ماندگار و به روز باقی میماند
 
 ## تازه‌ترین قسمت‌ها
-
 - [سایۀ سایه-3](https://podcasters.spotify.com/pod/show/farangis-aryanpur/episodes/-3-e2lsgoe){:target="_blank" rel="noopener"}
 - [سایۀ سایه-2](https://podcasters.spotify.com/pod/show/farangis-aryanpur/episodes/-2-e2lsglr){:target="_blank" rel="noopener"}
 - [سایۀ سایه-1](https://podcasters.spotify.com/pod/show/farangis-aryanpur/episodes/-1-e2lsgik){:target="_blank" rel="noopener"}

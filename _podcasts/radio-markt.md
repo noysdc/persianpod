@@ -27,7 +27,6 @@ published: true
 در رادیو مارکت با نگاهی تحلیلی و کاربردی وارد دنیای بازار، مارکتینگ، برندسازی و رفتار مصرف‌کننده می‌شویم. این پادکست برای کسانی است که به دنیای فروش، استراتژی‌های بازاریابی و رشد کسب‌وکار علاقه‌مندند و دنبال محتوایی عمیق، اما ساده و کاربردی هستند. اگر می‌خواهی با ذهنی بازتر به بازار نگاه کنی، اینجا جای توست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [تئوری پنجره شکسته - رادیو مارکت / قسمت هفدهم](https://podcasters.spotify.com/pod/show/aila-taherrezaei/episodes/--e38hvt4){:target="_blank" rel="noopener"}
 - [تئوری قوی سیاه - رادیو مارکت / قسمت شانزدهم](https://podcasters.spotify.com/pod/show/aila-taherrezaei/episodes/--e37a8fg){:target="_blank" rel="noopener"}
 - [تئوری ماسک اکسیژن در هواپیما - رادیو مارکت / قسمت پانزدهم](https://podcasters.spotify.com/pod/show/aila-taherrezaei/episodes/--e36g6vp){:target="_blank" rel="noopener"}

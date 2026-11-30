@@ -26,10 +26,9 @@ published: true
 شب که میشه دور هم میشینیم و گپ می‌زنیم‌، تمرکز اصلی پادکست شب نشینی ، موسیقی ایرانیه ! ما اولین پادکست فارسی هستیم که تاپ تن های مختلف در مورد موسیقی میسازیم ، البته با سبک خودمون
 
 ## تازه‌ترین قسمت‌ها
-
 - [۵ اهنگ ایرانی فوق احساسی](https://podcasters.spotify.com/pod/show/shabneshini/episodes/ep-e1e6206){:target="_blank" rel="noopener"}
-- [۵ اهنگ برتر تیتراژهای سریال ایرانی](https://podcasters.spotify.com/pod/show/shabneshini/episodes/ep-e1dssnu){:target="_blank" rel="noopener"}
-- [پنج اهنگ برتر مرداد ۹۹](https://podcasters.spotify.com/pod/show/shabneshini/episodes/ep-eigjku){:target="_blank" rel="noopener"}
+- [پنج اهنگ برتر از خواننده های نسل جدید](https://podcasters.spotify.com/pod/show/shabneshini/episodes/ep-ehs2pi){:target="_blank" rel="noopener"}
+- [پنج اهنگ اب ، دوغ ، خیاری !](https://podcasters.spotify.com/pod/show/shabneshini/episodes/ep-eha7mf){:target="_blank" rel="noopener"}
 
 ---
 

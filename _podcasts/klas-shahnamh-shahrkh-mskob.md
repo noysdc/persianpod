@@ -25,10 +25,9 @@ published: true
 کلاس‌های شاهرخ مسکوب که در سال 2002 تا 2004 در پاریس به همت سرور کسائی تشکیل شد.
 
 ## تازه‌ترین قسمت‌ها
-
-- گفتار ششم- سخن- بخش هفتم
-- گفتار ششم- سخن- بخش ششم
-- گفتار ششم- سخن- بخش پنجم
+- [گفتار ششم- سخن- بخش هفتم](https://s3.castbox.fm/84/2b/9d/281b2246fab82cfe35a32cb09c.mp3){:target="_blank" rel="noopener"}
+- [گفتار ششم- سخن- بخش ششم](https://s3.castbox.fm/1c/aa/23/a4886d49319ed635e37761b7ee.mp3){:target="_blank" rel="noopener"}
+- [گفتار ششم- سخن- بخش پنجم](https://s3.castbox.fm/a1/8d/24/d443b0429ab921c929627d9d1e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

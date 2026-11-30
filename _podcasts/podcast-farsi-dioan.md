@@ -27,10 +27,9 @@ published: true
 سلام! اینجا دیوان است. در دیوان، داستان‌های شاهنامه را به شکلی متفاوت می‌شنوید. یک هفته در میان، پنج شنبه ها، یک قسمت جدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- [S4E1: جاه طلبِ پررو!](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S4E1-e398odr){:target="_blank" rel="noopener"}
-- [فصل سوم، قسمت هشتم (آخر) : افراسیاب گربه نیست.](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/ep-e397gs5){:target="_blank" rel="noopener"}
-- [فصل سوم، قسمت هفتم : رستم وارد میشود!](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/ep-e397gri){:target="_blank" rel="noopener"}
+- [S6E3: بدهاماورانی](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E3-e3qf0ks){:target="_blank" rel="noopener"}
+- [S6E2: یوسف و زلیخا](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E2-e3qevvb){:target="_blank" rel="noopener"}
+- [S6E1 : آن سه هٓوٓل](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E1-e3qesst){:target="_blank" rel="noopener"}
 
 ---
 

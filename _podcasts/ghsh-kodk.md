@@ -26,10 +26,9 @@ published: true
 سلااااامقصه گویی تاثیرات زیادی در تربیت و شکل گیری شخصیت و همچنین آموزش نکات مختلف به کودک رو دارههر شب به جای شما، یک داستان آموزنده جدید برای فرشته های کوچولوتون تعریف میکنیمامیدوارم همراهیمون کنیدInstagram ID : shab.bekheyr.bacheha
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان کودکانه _ آش کشک خاله](https://anchor.fm/hiva.ghessegoo/episodes/_-e11qglg){:target="_blank" rel="noopener"}
-- [قصه کودکانه _ فرزند جدید](https://anchor.fm/hiva.ghessegoo/episodes/_-e11gcp8){:target="_blank" rel="noopener"}
-- [شعر کودک _ غذاخوردن](https://anchor.fm/hiva.ghessegoo/episodes/_-e1181vv){:target="_blank" rel="noopener"}
+- [داستان کودکانه _ آش کشک خاله](https://podcasters.spotify.com/pod/show/hiva.ghessegoo/episodes/_-e11qglg){:target="_blank" rel="noopener"}
+- [قصه کودکانه _ فرزند جدید](https://podcasters.spotify.com/pod/show/hiva.ghessegoo/episodes/_-e11gcp8){:target="_blank" rel="noopener"}
+- [شعر کودک _ غذاخوردن](https://podcasters.spotify.com/pod/show/hiva.ghessegoo/episodes/_-e1181vv){:target="_blank" rel="noopener"}
 
 ---
 

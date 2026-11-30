@@ -28,10 +28,9 @@ published: true
 از شنبه تا چهارشنبه روزی 2 تا 5 دقیقه رو به گوش دادن لینگانو پادکست اختصاص بده تا کلی اصطلاحات کاربردی یاد بگیری. برای مشاهده دورهای آموزش زبان لینگانو رو لینک زیر کلیک کنید: 🟠 https://l.lingano.com/nyr برای دریافت مشاوره تخصصی رایگان به آیدی زیر پیام بدید : لینک مشاوره رایگان پیج اینستاگرام لینگانو: 🟣 instagram.com/lingano_official کانال یوتیوب لینگانو: 🔴 https://youtube.com/@lingano_academy کانال تلگرام لینگانو: 🔵 t.me/Lingano_com
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت 83 - انگلیسی تو مهمونی ۳](https://podcasters.spotify.com/pod/show/lingano1/episodes/83---e3qdtmn){:target="_blank" rel="noopener"}
-- [قسمت 82 - انگلیسی تو مهمونی ۲](https://podcasters.spotify.com/pod/show/lingano1/episodes/82---e3qaqko){:target="_blank" rel="noopener"}
-- [قسمت 81 - انگلیسی تو مهمونی ۱](https://podcasters.spotify.com/pod/show/lingano1/episodes/81---e3qaqe1){:target="_blank" rel="noopener"}
+- [قسمت 90 - قسمت آخر فصل دوم](https://podcasters.spotify.com/pod/show/lingano1/episodes/90---e3qo81e){:target="_blank" rel="noopener"}
+- [قسمت 89 - Good old days!](https://podcasters.spotify.com/pod/show/lingano1/episodes/89---Good-old-days-e3qo7of){:target="_blank" rel="noopener"}
+- [قسمت 88 - Give a ride](https://podcasters.spotify.com/pod/show/lingano1/episodes/88---Give-a-ride-e3qnqbf){:target="_blank" rel="noopener"}
 
 ---
 

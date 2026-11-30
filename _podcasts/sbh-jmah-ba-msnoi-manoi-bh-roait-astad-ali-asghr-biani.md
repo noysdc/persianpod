@@ -26,7 +26,6 @@ published: true
 مثنوی معنوی به روایت استاد علی اصغر بیانی در واقع مجموعه کلاس های استاد با محوریت مثنوی خوانی است. شنیدن این مجموعه ضمن آشنایی با ادبیات غنی فارسی ، قطعا باعث تغییر نگرش شما به جهان اطراف تان خواهد شد . ضبط و گردآوری مجموعه به همت شاگردان استاد بیانی صورت گرفته و من تلاش خواهم کرد آنها را به همان ترتیب در این پادکست قرار دهم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [جلسه شصتم مثنوی معنوی به روایت استاد علی اصغر بیانی](https://podcasters.spotify.com/pod/show/alibayani/episodes/ep-e1bhf1t){:target="_blank" rel="noopener"}
 - [جلسه پنجاه و نهم مثنوی معنوی به روایت استاد علی اصغر بیانی](https://podcasters.spotify.com/pod/show/alibayani/episodes/ep-e1bhevt){:target="_blank" rel="noopener"}
 - [جلسه پنجاه و هشتم مثنوی معنوی به روایت استاد علی اصغر بیانی](https://podcasters.spotify.com/pod/show/alibayani/episodes/ep-e1bheub){:target="_blank" rel="noopener"}

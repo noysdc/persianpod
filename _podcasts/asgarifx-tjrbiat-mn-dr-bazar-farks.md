@@ -26,10 +26,9 @@ published: true
 در این پادکست تجربیات چند ساله‌ی من رو در بازار فارکس خواهید شنید. در حال حاضر دوره های آموزش فارکس رو برای افراد علاقه‌مند به روش منتورینگ خصوصی برگزار می‌کنم. برای ثبت نام در دوره ها به من در شبکه‌های اجتماعی مثل اینستا یا تلگرام و توییتر میتونین پیام بدهید. Insta: @asgarifxTelegram Channel: @asgarifx
 
 ## تازه‌ترین قسمت‌ها
-
-- [ناکارایی بازارهای مالی مثل فارکس و بورس و کریپتو و چرا ترید کردن سودده هست؟](https://anchor.fm/asgarifx/episodes/ep-e1945c4){:target="_blank" rel="noopener"}
-- [تحلیل هفته : چرا بانک مرکزی نیوزلند در حال افزایش نرخ بهره است؟](https://anchor.fm/asgarifx/episodes/ep-e188mt6){:target="_blank" rel="noopener"}
-- [مسئولیت آزادی در ترید فارکس؛ تحلیل روانشناسی معامله‌گری](https://anchor.fm/asgarifx/episodes/ep-e18253f){:target="_blank" rel="noopener"}
+- [بعد از مدت‌ها با خبر جدید: پراپ فرم ایرانی Propiy.com](https://podcasters.spotify.com/pod/show/asgarifx/episodes/Propiy-com-e1ln9v8){:target="_blank" rel="noopener"}
+- [ناکارایی بازارهای مالی مثل فارکس و بورس و کریپتو و چرا ترید کردن سودده هست؟](https://podcasters.spotify.com/pod/show/asgarifx/episodes/ep-e1945c4){:target="_blank" rel="noopener"}
+- [تحلیل هفته : چرا بانک مرکزی نیوزلند در حال افزایش نرخ بهره است؟](https://podcasters.spotify.com/pod/show/asgarifx/episodes/ep-e188mt6){:target="_blank" rel="noopener"}
 
 ---
 

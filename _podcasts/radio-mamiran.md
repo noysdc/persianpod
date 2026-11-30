@@ -25,10 +25,9 @@ published: true
 آموزه‌هایی از دنیای "فرزند‌پروری" و "روانشناسی کودک" www.instagram.com/mumiran.ir www.mumiran.ir
 
 ## تازه‌ترین قسمت‌ها
-
-- کودکانی که همیشه دنباله رو بقیه هستند
-- اخبار بد با کودکان ما چه میکند
-- !کودک کُتک زن
+- [کودکانی که همیشه دنباله رو بقیه هستند](https://s3.castbox.fm/be/4a/e4/ae482a4f6f817d91a0c2136c08.mp3){:target="_blank" rel="noopener"}
+- [اخبار بد با کودکان ما چه میکند](https://s3.castbox.fm/97/33/ef/ca13784261a6d3060f103421fb.mp3){:target="_blank" rel="noopener"}
+- [!کودک کُتک زن](https://s3.castbox.fm/ba/67/28/8a201c4163995d791eb198c00b.mp3){:target="_blank" rel="noopener"}
 
 ---
 

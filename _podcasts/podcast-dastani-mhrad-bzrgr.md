@@ -26,10 +26,9 @@ published: true
 رمان/داستان/ادبیات
 
 ## تازه‌ترین قسمت‌ها
-
+- [مرزبان‌نامه به دو روایت](https://shows.acast.com/dst-dstn-mhrd-bthrr/episodes/6af5c360c9e5f91f9e7a2279){:target="_blank" rel="noopener"}
 - [شهرستان نیکویی](https://shows.acast.com/dst-dstn-mhrd-bthrr/episodes/6abe55d0205819f3d7346721){:target="_blank" rel="noopener"}
 - [داستانی تاریخی از اردشیر بابکان به چهار روایت](https://shows.acast.com/dst-dstn-mhrd-bthrr/episodes/6a7ed45e248fe5d9f8d9130f){:target="_blank" rel="noopener"}
-- [داستانهای بزرگمهر حکیم](https://shows.acast.com/dst-dstn-mhrd-bthrr/episodes/6a3d27a75116c2c9344e24f5){:target="_blank" rel="noopener"}
 
 ---
 

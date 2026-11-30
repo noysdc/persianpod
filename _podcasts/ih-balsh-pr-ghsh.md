@@ -27,10 +27,9 @@ published: true
 قصه‌های قشنگ و آموزنده و کوتاه برای بچه‌های خوشگل و ملوس که می‌خوان بخوابن و خوابای خوب ببینن
 
 ## تازه‌ترین قسمت‌ها
-
-- [زنبورک وزوزی](https://www.radiobamdad.com){:target="_blank" rel="noopener"}
-- [سلطان برنجک](https://www.radiobamdad.com){:target="_blank" rel="noopener"}
-- [سیب کال](https://www.radiobamdad.com){:target="_blank" rel="noopener"}
+- [زنبورک وزوزی](https://www.radiobamdad.com/ghesse){:target="_blank" rel="noopener"}
+- [سلطان برنجک](https://www.radiobamdad.com/ghesse){:target="_blank" rel="noopener"}
+- [سیب کال](https://www.radiobamdad.com/diba){:target="_blank" rel="noopener"}
 
 ---
 

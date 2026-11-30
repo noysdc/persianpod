@@ -27,10 +27,9 @@ published: true
 آسرون؛آسوده از آهن و فولادمجموعه تخصصی آسرون، در زمینه آهن و فولاد فعال است.در این کانال به تحلیل هفتگی بازار آهن و آموزش در زمینه مقاطع فولادی مختف می پردازیم.همچنین با مراجعه به https://www.asroon.ir/ میتوانید از مطالب بیشتری برخوردار شوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [تحلیل بازار فولاد در هفته سوم آبان ماه 1400](https://anchor.fm/asroon-seo/episodes/1400-e1a8gei){:target="_blank" rel="noopener"}
-- [مشخصات میلگرد نیشابور](https://anchor.fm/asroon-seo/episodes/ep-e19n29m){:target="_blank" rel="noopener"}
-- [4 تولیدکننده برتر فولاد ایران](https://anchor.fm/asroon-seo/episodes/4-e19lca4){:target="_blank" rel="noopener"}
+- [تحلیل بازار فولاد در هفته سوم آبان ماه 1400](https://podcasters.spotify.com/pod/show/asroon-seo/episodes/1400-e1a8gei){:target="_blank" rel="noopener"}
+- [مشخصات میلگرد نیشابور](https://podcasters.spotify.com/pod/show/asroon-seo/episodes/ep-e19n29m){:target="_blank" rel="noopener"}
+- [4 تولیدکننده برتر فولاد ایران](https://podcasters.spotify.com/pod/show/asroon-seo/episodes/4-e19lca4){:target="_blank" rel="noopener"}
 
 ---
 

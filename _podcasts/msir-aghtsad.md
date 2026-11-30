@@ -25,7 +25,6 @@ published: true
 ما در مسیر اقتصاد سعی داریم شما را با مطالب حوزه اقتصاد و کاربرد اقتصاد در معامله‌گری آشنا کنیمwww.Erfanpakdaman.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [آشنایی با مفهوم تیپرینگ](https://erfanpakdaman.com/podcasts/){:target="_blank" rel="noopener"}
 - [لحن هاوکیش و داویش](https://erfanpakdaman.com/podcasts/){:target="_blank" rel="noopener"}
 - [آشنایی با بانک مرکزی آمریکا ( فدرال رزرو)](https://erfanpakdaman.com/podcasts/){:target="_blank" rel="noopener"}

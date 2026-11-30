@@ -25,10 +25,9 @@ published: true
 در این پادکست راوی علاوه بر خواندن کتاب و یا خلاصه ی آن، مطالبی را نیز که لازم به اضافه بداند، منتشر می نماید
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود نخست کتاب شهریار](https://podcasters.spotify.com/pod/show/r-kh7/episodes/ep-edhdtc){:target="_blank" rel="noopener"}
-- [اپیزود دوازدهم رمان طاعون](https://podcasters.spotify.com/pod/show/r-kh7/episodes/ep-ed3uld){:target="_blank" rel="noopener"}
-- [اپیزود یازدهم رمان طاعون](https://podcasters.spotify.com/pod/show/r-kh7/episodes/ep-ec8cda){:target="_blank" rel="noopener"}
+- [اپیزود دهم رمان طاعون](https://podcasters.spotify.com/pod/show/r-kh7/episodes/ep-ebtrjb){:target="_blank" rel="noopener"}
+- [اپیزود هشتم رمان طاعون](https://podcasters.spotify.com/pod/show/r-kh7/episodes/ep-e9nl95){:target="_blank" rel="noopener"}
 
 ---
 

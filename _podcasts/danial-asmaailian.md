@@ -26,10 +26,9 @@ published: true
 برای کمتر رنج کشیدن آدم‌های همین حوالی
 
 ## تازه‌ترین قسمت‌ها
-
-- [مهاجر](https://anchor.fm/danial-esmaeilian9/episodes/ep-e1cl6i8){:target="_blank" rel="noopener"}
-- [تبعید](https://anchor.fm/danial-esmaeilian9/episodes/ep-eu9a07){:target="_blank" rel="noopener"}
-- [چرخش بی امان](https://anchor.fm/danial-esmaeilian9/episodes/ep-epibve){:target="_blank" rel="noopener"}
+- [زیر درخت کاج](https://podcasters.spotify.com/pod/show/danial-esmaeilian9/episodes/ep-e1uvaj1){:target="_blank" rel="noopener"}
+- [مهاجر](https://podcasters.spotify.com/pod/show/danial-esmaeilian9/episodes/ep-e1cl6i8){:target="_blank" rel="noopener"}
+- [چرخش بی امان](https://podcasters.spotify.com/pod/show/danial-esmaeilian9/episodes/ep-epibve){:target="_blank" rel="noopener"}
 
 ---
 

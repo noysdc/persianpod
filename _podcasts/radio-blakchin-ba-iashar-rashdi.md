@@ -26,10 +26,9 @@ published: true
 پادکستی با هدف آموزش مباحث مرتبط بلاکچین و رمزارزها به زبان ساده
 
 ## تازه‌ترین قسمت‌ها
-
-- فصل ۲، اپیزود ۱ - راهکارهای مقیاس پذیری اتریوم؟
-- [اپیزود 23: اکسچنج های غیر متمرکز یا decetralized چیست و چه مزایایی دارند؟](http://radio-blockchain.com/episode/30/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF-23-%D8%A7%DA%A9%D8%B3%DA%86%D9%86%D8%AC-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DB%8C%D8%A7-decetralized-%DA%86%DB%8C%D8%B3%D8%AA-%D9%88-%DA%86%D9%87-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF){:target="_blank" rel="noopener"}
-- [اپیزود 22: شبکه IPFS و FileCoin چیست و چگونه کار می کند؟](http://radio-blockchain.com/episode/29/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF-22-%D8%B4%D8%A8%DA%A9%D9%87-IPFS-%D9%88-FileCoin-%DA%86%DB%8C%D8%B3%D8%AA-%D9%88-%DA%86%DA%AF%D9%88%D9%86%D9%87-%DA%A9%D8%A7%D8%B1-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF){:target="_blank" rel="noopener"}
+- [فصل ۲، اپیزود ۱ - راهکارهای مقیاس پذیری اتریوم؟](https://s3.castbox.fm/9b/26/40/391705414c8e78a5900bfb1e67.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 23 - اکسچنج های غیر متمرکز یا DEX](https://s3.castbox.fm/34/79/3f/64857a4686b461409669d8b125.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 22 - شبکه IPFS و FileCoin چیست](https://s3.castbox.fm/27/87/6a/94136446cf804e0a6e4c0ac2a7.mp3){:target="_blank" rel="noopener"}
 
 ---
 

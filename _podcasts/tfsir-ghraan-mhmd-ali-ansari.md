@@ -26,7 +26,6 @@ published: true
 تفسیر قرآن کریم از استاد محمد علی انصاری
 
 ## تازه‌ترین قسمت‌ها
-
 - [تفسیر سوره نصر](https://www.spreaker.com/episode/tfsyr-swrh-nsr--68188983){:target="_blank" rel="noopener"}
 - [تفسیر سوره اخلاص](https://www.spreaker.com/episode/tfsyr-swrh-akhlas--68188981){:target="_blank" rel="noopener"}
 - [تفسیر سوره مسد](https://www.spreaker.com/episode/tfsyr-swrh-msd--68188977){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 پادکست راوی گنبد کبود قصد دارد قصه‌هایی را به زبان فارسی در اپیزودهای مختلف منتشر کند. تلاش ما این است داستان‌ها به دوراز کلیشه‌های جنسیتی و قومی باشد. برای دیدن تصاویر کتاب‌ها در کانال یوتیوب راوی گنبد کبود عضو شوید. https://youtu.be/SiIV-ium_Xo
 
 ## تازه‌ترین قسمت‌ها
-
 - [قمرالملوک وزیری](https://podcasters.spotify.com/pod/show/gonbadekabood/episodes/ep-e1j1usc){:target="_blank" rel="noopener"}
 - [خط میخی هخامنشی](https://podcasters.spotify.com/pod/show/gonbadekabood/episodes/ep-e1i75on){:target="_blank" rel="noopener"}
 - [فک خزری](https://podcasters.spotify.com/pod/show/gonbadekabood/episodes/ep-e1h9uoj){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 پرچم سفید، روایتی است از تاریک‌ترین فصل‌های تاریخ بشر.اینجا درباره‌ی جنگ حرف می‌زنیم؛ نه برای اینکه آن را بستاییم، بلکه برای اینکه بفهمیم چگونه آغاز شد، چرا ادامه یافت، و چه بر سر آدم‌ها آورد.از خندق‌های جنگ جهانی اول تا اتاق‌های تصمیم‌گیری جنگ سرد، از میدان‌های نبرد تا پشت‌پرده‌ی دیپلماسی؛ پرچم سفید تلاش می‌کند جنگ را آن‌گونه که واقعاً بود روایت کند: با تمام پیچیدگی‌ها، تناقض‌ها، و انسان‌هایی که در میانه‌اش گرفتار شدند.پرچم سفید نماد تسلیم نیست؛ نماد درس گرفتن است. باور ما این است که شناختن جنگ، اولین قدم برای پایان دادن به آن است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [یازده سپتامبر و عملیات آزادی پایدار - پرونده جنگ افغانستان - قسمت ۱۱](https://shows.acast.com/white-flag-pdcst/episodes/6ac8933f3b418431371d4165){:target="_blank" rel="noopener"}
-- [امارت ملا عمر - پرونده جنگ افغانستان - قسمت ۱۰](https://shows.acast.com/white-flag-pdcst/episodes/6ac335585558f9dbe24ceaf3){:target="_blank" rel="noopener"}
-- [کابل در آتش: جنگ داخلی مجاهدین - پرونده جنگ افغانستان - قسمت ۹](https://shows.acast.com/white-flag-pdcst/episodes/6abf940ab06169dc721fc209){:target="_blank" rel="noopener"}
+- [طلاق از واشنگتن - پرونده انقلاب کوبا - قسمت ۹](https://shows.acast.com/white-flag-pdcst/episodes/6b0982e1becb6df492dee613){:target="_blank" rel="noopener"}
+- [سال اول انقلاب - پرونده انقلاب کوبا - قسمت ۸](https://shows.acast.com/white-flag-pdcst/episodes/6b065743c2b756c55735da86){:target="_blank" rel="noopener"}
+- [قطار زرهی- پرونده انقلاب کوبا - قسمت ۷](https://shows.acast.com/white-flag-pdcst/episodes/6afea76b4312344565106935){:target="_blank" rel="noopener"}
 
 ---
 

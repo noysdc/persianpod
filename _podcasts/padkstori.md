@@ -27,10 +27,9 @@ published: true
 داستان ترسناک واقعی در پادکست فارسی پادکستوری داستان های فارسی داستان واقعی ترسناک جن داستان صوتی و ویدیو های ترسناک در یوتیوب پادکستوری : https://youtube.com/@podcastory
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان ترسناک واقعی روح سرگردان](https://listen.hubhopper.com/episode/episode-16-1699205900/32392841){:target="_blank" rel="noopener"}
-- [داستان ترسناک ارواح سرگردان - پادکستوری ترسناک واقعی](https://hubhopper.com/episode/dastan-trsnak-arwah-srgrdan-padkstwry-trsnak-waqy-1697768953){:target="_blank" rel="noopener"}
-- [Episode 1](https://hubhopper.com/episode/episode-1-1697571236){:target="_blank" rel="noopener"}
+- [داستان ترسناک واقعی: روح سرگردان | داستان ترسناک صوتی](https://listen.hubhopper.com/episode/dastan-trsnak-rwh-srgrdan-dastan-waqy-trsnak-1699202694/32392820){:target="_blank" rel="noopener"}
+- [داستان ترسناک روح سرگردان ۱](https://listen.hubhopper.com/episode/dastan-trsnak-rwh-srgrdan-1-1699202694/32392821){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 رادیو شب نوا || Radio Shab Nava به قلم و صدای محمد دایی زاده (Mohamad Daeizadeh) هر پنج شنبه ساعت 21:00 - Every Thursday at 21:00 Pm تهیه و تنظیم حسین خلج
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 15 : Khobe Adam Ha Ba Ham Fargh Dare](https://podcasters.spotify.com/pod/show/radioshabnava/episodes/Episode-15--Khobe-Adam-Ha-Ba-Ham-Fargh-Dare-e13ml7e){:target="_blank" rel="noopener"}
 - [Episode 14 : Kash Yeki Bashe](https://podcasters.spotify.com/pod/show/radioshabnava/episodes/Episode-14--Kash-Yeki-Bashe-e137qoj){:target="_blank" rel="noopener"}
 - [Episode 13 : Ostad Haye Zendegi](https://podcasters.spotify.com/pod/show/radioshabnava/episodes/Episode-13--Ostad-Haye-Zendegi-e1341b2){:target="_blank" rel="noopener"}

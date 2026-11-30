@@ -26,10 +26,9 @@ published: true
 داستان های کوتاه طنز از نویسندگان مشهور جهان
 
 ## تازه‌ترین قسمت‌ها
-
-- [موش](https://www.spreaker.com/episode/mwsh--75926079){:target="_blank" rel="noopener"}
-- [زنی که راست می گفت](https://www.spreaker.com/episode/zny-kh-rast-my-gft--75863028){:target="_blank" rel="noopener"}
-- [کرکس های ممنوعه](https://www.spreaker.com/episode/krks-hay-mmnw-h--75790581){:target="_blank" rel="noopener"}
+- [دشمنی خونین تادواتر](https://www.spreaker.com/episode/dshmny-khwnyn-tadwatr--76389386){:target="_blank" rel="noopener"}
+- [شوخی های استرینگهام](https://www.spreaker.com/episode/shwkhy-hay-astryngham--76370632){:target="_blank" rel="noopener"}
+- [پس زمینه](https://www.spreaker.com/episode/ps-zmynh--76302622){:target="_blank" rel="noopener"}
 
 ---
 

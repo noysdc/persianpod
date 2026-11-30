@@ -26,7 +26,6 @@ published: true
 پادکست ادبی تماشای غروب صدای ما را از ادبیات می‌شنوید، در هر شماره روایت‌هایی را با صدای نویسندگانش خواهید شنید. شاید مرهمی بر دردهای این روزهامان باشد
 
 ## تازه‌ترین قسمت‌ها
-
 - [شماره‌ی ۶ | درد که کسی را نمی‌کشد](https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1){:target="_blank" rel="noopener"}
 - [شماره ۵ | جنگ ما | چهل روز زیر بمب](https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1){:target="_blank" rel="noopener"}
 - [شماره‌ی ۴ | تهران من کجاست | انارستان و توتستان](https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1){:target="_blank" rel="noopener"}

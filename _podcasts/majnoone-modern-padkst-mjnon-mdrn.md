@@ -26,10 +26,9 @@ published: true
 نمایش و دیگر هیچ
 
 ## تازه‌ترین قسمت‌ها
-
-- [Majnoone Modern - E30 - نمایش داستان باغ وحش](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e30){:target="_blank" rel="noopener"}
-- [Majnoone Modern - E29 - نمایش جلاپاد قسمت ششم](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e29){:target="_blank" rel="noopener"}
-- [Majnoone Modern - E28 - نمایش جلاپاد قسمت پنجم](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e28){:target="_blank" rel="noopener"}
+- [Majnoone Modern - E33 - زندگی‌ و آثار استیون اسپیلبرگ](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e33){:target="_blank" rel="noopener"}
+- [Majnoone Modern - E32 - شیوه های هنری عباس کیارستمی](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e32){:target="_blank" rel="noopener"}
+- [Majnoone Modern - E31 - زندگی‌ دیوید لینچ](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e31){:target="_blank" rel="noopener"}
 
 ---
 

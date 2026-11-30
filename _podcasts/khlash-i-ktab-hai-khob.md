@@ -26,10 +26,9 @@ published: true
 تعداد کمی از آدم ها مثل ماهی های آب های عمیق آفریده شده اند ،آدم هایی که به چرایی ها بیشتر از چگونگی ها اهمیت میدن، آدم هایی که کمتر حرف میزنن و بیشتر فکر می کنن، آدم هایی که در عمق وجودشون تنهان، آدم هایی که می تونن با کتاب ها پرواز کنن، آدم هایی که عمیق تر زیستن رو دوست دارن. اگر احساس می کنین یکی از این ویژگی ها رو دارین با ما بهتون خوش میگذره😉
 
 ## تازه‌ترین قسمت‌ها
-
+- [کنفوسیوس (نابغه ی چین)](https://shows.acast.com/httprsscastboxfmeverestc8b8b8b348f2493e8c1fb8e86c31c6ffxml/episodes/6ae4bcd1e8cdbf26dddfe6df){:target="_blank" rel="noopener"}
 - [مزرعه ی حیوانات](https://www.instagram.com/homayoun.podcast?stkn=MTRtYzIwZ21qZG5vNw==){:target="_blank" rel="noopener"}
 - [شب های روشن](https://shows.acast.com/httprsscastboxfmeverestc8b8b8b348f2493e8c1fb8e86c31c6ffxml/episodes/6a434a316c42755eb6d0d1e7){:target="_blank" rel="noopener"}
-- [نیچه (رنج دروازه ی خوشبختی + نقد اخلاق مسیحی)](https://shows.acast.com/httprsscastboxfmeverestc8b8b8b348f2493e8c1fb8e86c31c6ffxml/episodes/6a1e995e335cf85f9cc3faab){:target="_blank" rel="noopener"}
 
 ---
 

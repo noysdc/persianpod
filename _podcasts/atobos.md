@@ -27,7 +27,6 @@ published: true
 اواسط پائیز، درست زمانی که هزار تا کار مهم برای انجام دادن داشتم، تصادف با ماشین اتفاق افتاد. تصادفی که شروع اتوبوس سواری بود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۲. درس‌های اتوبوسی](https://share.transistor.fm/s/efc51dbd){:target="_blank" rel="noopener"}
 - [۱۱. همدم](https://share.transistor.fm/s/47caba2f){:target="_blank" rel="noopener"}
 - [۱۰. نقاش](https://share.transistor.fm/s/ddd55399){:target="_blank" rel="noopener"}

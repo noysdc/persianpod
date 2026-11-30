@@ -26,7 +26,6 @@ published: true
 پادکست ورزشی میریم که داشته باشیممیزبانان: احسان پیربرناش و پیام یونسی‌پور
 
 ## تازه‌ترین قسمت‌ها
-
 - [داد از فرقه پروستات‌پرست](https://shows.acast.com/mirim/episodes/67a4f3ba9c6f7f7f289209e6){:target="_blank" rel="noopener"}
 - [ویژه‌برنامه خشونت در فوتبال ایران](https://shows.acast.com/mirim/episodes/6797b841dc087d2d2928dbfb){:target="_blank" rel="noopener"}
 - [سرخابی‌ها خانه‌تکانی می‌خواهند](https://shows.acast.com/mirim/episodes/679252e9d50dd45655cd9552){:target="_blank" rel="noopener"}

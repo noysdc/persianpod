@@ -27,10 +27,9 @@ published: true
 فراگفتار: گفتگوهای علمی رضا صدر با صاحب نظران داری زکات علم و ندانی به کی دهی من مستحقم ای مه دانش، به من، به من FaraGoftar: Scientific conversations with experts by Reza Sadr
 
 ## تازه‌ترین قسمت‌ها
-
+- [ترومای جمعی ایرانیان - قسمت دوم](https://podcasters.spotify.com/pod/show/reza-sadr/episodes/--e3odpqh){:target="_blank" rel="noopener"}
+- [ترومای جمعی ایرانیان -قسمت اول](https://podcasters.spotify.com/pod/show/reza-sadr/episodes/--e3octo5){:target="_blank" rel="noopener"}
 - [یلدا سرایی در شعر فارسی ۲](https://podcasters.spotify.com/pod/show/reza-sadr/episodes/ep-e3cl8hm){:target="_blank" rel="noopener"}
-- [یلدا سرایی در شعر فارسی ۱](https://podcasters.spotify.com/pod/show/reza-sadr/episodes/ep-e3cl8ds){:target="_blank" rel="noopener"}
-- [نامه‌ی اهل خراسان، فریادنامه‌ی انوری در روزگار وحشت و ویرانی](https://podcasters.spotify.com/pod/show/reza-sadr/episodes/ep-e39fhk5){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکست های مرکز مطالعات سیاسی و بین المللی پیرامون بررسی تحلیل ریشه ها و پیامدهای روندها و تحولات سیاسی، اقتصادی و امنیتی بین المللی و منطقه ای
 
 ## تازه‌ترین قسمت‌ها
-
-- [تحولات دریای سرخ](https://anchor.fm/764/episodes/ep-e19986e){:target="_blank" rel="noopener"}
-- [توافق با چین یک توافق اقتصادی و توسعه ای](https://anchor.fm/764/episodes/ep-e1997ke){:target="_blank" rel="noopener"}
-- [همراهی راهبردی ایران و چین در مسیر توسعه](https://anchor.fm/764/episodes/ep-e19974a){:target="_blank" rel="noopener"}
+- [تحولات دریای سرخ](https://podcasters.spotify.com/pod/show/764/episodes/ep-e19986e){:target="_blank" rel="noopener"}
+- [توافق با چین یک توافق اقتصادی و توسعه ای](https://podcasters.spotify.com/pod/show/764/episodes/ep-e1997ke){:target="_blank" rel="noopener"}
+- [همراهی راهبردی ایران و چین در مسیر توسعه](https://podcasters.spotify.com/pod/show/764/episodes/ep-e19974a){:target="_blank" rel="noopener"}
 
 ---
 

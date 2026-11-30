@@ -27,7 +27,6 @@ published: true
 می‌می حکمت در این برنامه زنان پیشرو و جریان‌ساز که نقش‌های موثری در جهان ما داشته‌اند و دارند را معرفی می‌کند. زنانی که با شرایط ناخواسته عصر خودشان جنگیده و محدودیت‌های جامعه را تا حد توان از سر راه برداشته‌اند و نقشی بسیار تعیین‌کننده در سرنوشت زنان جهان ایفا کرده‌اند
 
 ## تازه‌ترین قسمت‌ها
-
 - [#48 - مصاحبه با خانم گلنار امام](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgLDQxcrsCwyiAQdsaWJyYXJ5/episodes/36553fb2-f89e-4b49-945e-fa752740e7ad){:target="_blank" rel="noopener"}
 - [#47 - زنان پیشرو استان فارس](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgLDQxcrsCwyiAQdsaWJyYXJ5/episodes/c07f722d-6c3c-482e-8879-78a0414d5ee6){:target="_blank" rel="noopener"}
 - [#46 - مصاحبه با دکتر هانیه مولانا](https://www.radiobamdad.com/zan){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 اقتصاد ایران در گذار از بحران مجموعه‌ای 90 قسمتی است که در آن صادق الحسینی و علی مروی، دو تن از اقتصاددانان جوان کشور به مباحثه درباره اقتصاد ایران می‌پردازند. در 30 قسمت ابتدایی این برنامه به داستان اقتصاد ایران پرداخته می‌شود و و در هر قسمت یک بحران اقتصادی کشور به زبان ساده موشکافی خواهد شد. قسمت جدید این برنامه را هر هفته از اینجا بشنوید برای دیدن نمودارهای هر اپیزود به آدرس زیر در تلگرام مراجعه کنید: http://t.me/irecocrisis
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل دوم - قسمت ششم - داستان مهاجرت](https://podcasters.spotify.com/pod/show/eghtesadirandarbohran/episodes/------e1d6vqn){:target="_blank" rel="noopener"}
 - [فصل دوم -قسمت پنجم- داستان بحران نظام بانکی؛ بانکداری مرکزی(بخش سوم)](https://podcasters.spotify.com/pod/show/eghtesadirandarbohran/episodes/----e1bpt5l){:target="_blank" rel="noopener"}
 - [فصل دوم - قسمت چهارم - بحران آب و محیط زیست](https://podcasters.spotify.com/pod/show/eghtesadirandarbohran/episodes/------e1b4o0q){:target="_blank" rel="noopener"}

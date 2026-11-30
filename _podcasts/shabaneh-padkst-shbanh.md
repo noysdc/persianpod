@@ -26,10 +26,9 @@ published: true
 اگه به قصه علاقمندین و شنیدنش هم براتون جذابه؛ اگه قصه‌های کوتاه درباره زندگی خودمون و آدم‌های دوربرمون براتون جالبه، پس به پادکست های ما در شبانه گوش بدین. شبانه پاتوقی یه برای کسانی که قصه دوست دارن و از شنیدنش لذت می‌برن. you can listen to our stories about ordinary things
 
 ## تازه‌ترین قسمت‌ها
-
-- [سال نو مبارک/happy new year](https://anchor.fm/reza-ziaee-doostan/episodes/happy-new-year-e1fvk83){:target="_blank" rel="noopener"}
-- [Mother/مادر](https://anchor.fm/reza-ziaee-doostan/episodes/Mother-e1d9tsi){:target="_blank" rel="noopener"}
-- [یلدا](https://anchor.fm/reza-ziaee-doostan/episodes/ep-e1c0m3b){:target="_blank" rel="noopener"}
+- [To me you are the moon 2 | ماه من که تو باشی-باشکوه](https://podcasters.spotify.com/pod/show/reza-ziaee-doostan/episodes/To-me-you-are-the-moon-2--------e2aeq27){:target="_blank" rel="noopener"}
+- [To me you are the moon1|ماه من که تو باشی-قرص کامل ماه](https://podcasters.spotify.com/pod/show/reza-ziaee-doostan/episodes/To-me-you-are-the-moon1------e2ab5ci){:target="_blank" rel="noopener"}
+- [سال نو مبارک/happy new year](https://podcasters.spotify.com/pod/show/reza-ziaee-doostan/episodes/happy-new-year-e1fvk83){:target="_blank" rel="noopener"}
 
 ---
 

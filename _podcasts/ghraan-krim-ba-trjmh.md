@@ -26,10 +26,9 @@ published: true
 با توجه به محدودیت زمانی که ممکنه داشته باشید، سعی کردم هر صفحه از قرآن کریم رو به صورت شمرده شمرده و به همراه ترجمه همون بخش براتون بخونم. در انتها هم بعد از آشنایی با اون صفحه از قرآن کریم، تلاوت ترتیل اون صفحه رو خواهیم داشت
 
 ## تازه‌ترین قسمت‌ها
-
-- [صفحه ۱۱۱ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-enursm){:target="_blank" rel="noopener"}
-- [صفحه ۱۱۰ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-enurrd){:target="_blank" rel="noopener"}
-- [صفحه ۱۰۹ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-enurqc){:target="_blank" rel="noopener"}
+- [صفحه ۳۳۰ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-e3m9ml5){:target="_blank" rel="noopener"}
+- [صفحه ۳۲۹ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-e3m9m34){:target="_blank" rel="noopener"}
+- [صفحه ۳۲۸ قرآن کریم](https://podcasters.spotify.com/pod/show/mohammad-mahdi-nekahi/episodes/ep-e3loban){:target="_blank" rel="noopener"}
 
 ---
 

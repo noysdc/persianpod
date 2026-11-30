@@ -27,7 +27,6 @@ published: true
 به سفری در ساختار ذهن، تفکر، ادراک و آگاهی انسان خوش آمدید. این کانال به بررسی رابطه میان ذهن، معنا و واقعیت از طریق مقالات اصیل، تأملات حکایت شده و بینش‌هایی مبتنی بر فلسفه و علوم شناختی می‌پردازد. موضوعات شامل شنیدن در مقابل صحبت کردن، تمثیل‌ها، هویت، خودآگاهی و ادراک مسائل انتزاعی است. ما بر تفکر انتزاعی، بینش هستی‌شناختی، راهنمایی‌های ارزشی و رشد ذهنی تمرکز داریم — شما را به سوی درک عمیق‌تر، خودشناسی و فهم معنای انسانیت هدایت می‌کنیم. محتوا به زبان فارسی ارائه می‌شود و ترجمه انگلیسی آن زیر هر ویدیو موجود است. زیرنویس به زبان‌های مختلف نیز در دسترس است. این کانال برای کسانی مناسب است که به معنای انسانیت، تفکر نقادانه، خودشناسی، تعالی و فلسفه تحول‌آفرین و اگزیستانسیال علاقه‌مند هستند. *از شما دعوت می‌کنیم تا نظرات خود را در کامنت‌ها به اشتراک بگذارید یا بازخورد خود را به آدرس زیر ارسال کنید:* *fibna2021@gmail.com* *آدرس وبسایت رسمی:* *https://revelationmind.pages.dev/* *آدرس کانال ویدیویی:* *https://www.youtube.com/@RevelationMind* *معرفی پروفایل:* *https://clk.bio/revelationmind* Revelation Mind - (ذهن وحیانی): Welcome to a journey through the architecture of the human mind, thought, perception, and consciousness. This channel explores the relationship between mind, meaning, and
 
 ## تازه‌ترین قسمت‌ها
-
 - [ملاقات 10: سیر و ارزیابی ذهن رؤیابین | فصل 3](https://revelationmind.pages.dev/){:target="_blank" rel="noopener"}
 - [ملاقات 09: زبان | فصل 3](https://revelationmind.pages.dev/){:target="_blank" rel="noopener"}
 - [ملاقات 08: ادراک در انسان و مراحل آن | فصل 3](https://revelationmind.pages.dev/){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 همه چیز درمورد کرونا ویروس تهیه شده در گروه سفیران آموزش سلامت
 
 ## تازه‌ترین قسمت‌ها
-
 - [طرزتهیه محلول ضدعفونی کننده از وایتکس وپودر پرکلرین](https://podcasters.spotify.com/pod/show/u0627u0639u0638u0645-u062/episodes/ep-ecjdt1){:target="_blank" rel="noopener"}
 - [چطور الکل ۹۶تا۹۹درصد را به الکل ۷۰درصد تبدیل کنیم؟](https://podcasters.spotify.com/pod/show/u0627u0639u0638u0645-u062/episodes/ep-eci3s4){:target="_blank" rel="noopener"}
 - [برای ضدعفونی دستها وسطوح از چه نوع الکلی استفاده کنیم؟](https://podcasters.spotify.com/pod/show/u0627u0639u0638u0645-u062/episodes/ep-eci38r){:target="_blank" rel="noopener"}

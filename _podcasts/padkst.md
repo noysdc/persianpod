@@ -27,10 +27,9 @@ published: true
 🎤︎ Marketing, Podcasting & Successful Iranians (in Farsi): (Ex-Microsoft Marketing), Founder of ZSany.com, Azki.com, and IranianLawyer.com. پادکست ایرانیان به موضوعات مارکتینگ، پادکستینگ و موفقیت‌های ایرانیان در سراسر جهان می‌پردازد. این برنامه با میزبانی یاشار ژاله‌دوست — بنیانگذار ازکی و سایت وکیل ایرانی — تهیه می‌شود. هدف قسمت مصاحبه های پادکست ارتقای شکوه ایرانیان، مقابله با موج منفی‌ اخبار جهانی، و تقویت وحدت و افتخار ایرانی است. https://www.IranianOfTheDay.com/love/
 
 ## تازه‌ترین قسمت‌ها
-
-- [مشاور املاک ایرانی | آتلانتا، جورجیا | گلوریا همتی](https://www.iranianoftheday.com/iranian-realestate-agent-atlanta-georgia/){:target="_blank" rel="noopener"}
-- [بازاریابی در بازار پررقابت: چطور متمایز باشیم؟](https://www.iranianoftheday.com){:target="_blank" rel="noopener"}
-- [شخصیت اجرا در پادکست: طبیعی یا رسمی؟](https://www.iranianoftheday.com){:target="_blank" rel="noopener"}
+- [بازاریابی برای هر پلتفرم: از اینستا تا لینکدین](https://www.iranianoftheday.com){:target="_blank" rel="noopener"}
+- [پادکست با مخاطب فعال: تجربه‌ ای تعاملی](https://www.iranianoftheday.com){:target="_blank" rel="noopener"}
+- [تولید محتوا ماندگار: محتوای سبز چیست؟](https://www.iranianoftheday.com){:target="_blank" rel="noopener"}
 
 ---
 

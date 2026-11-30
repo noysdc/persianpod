@@ -25,10 +25,9 @@ published: true
 مطربا بردار چنگ و لحن موسیقار زن
 
 ## تازه‌ترین قسمت‌ها
-
-- [آشنایی با آواز دشتی](https://musighar.com/dashti/?utm_source=rss&utm_medium=rss&utm_campaign=dashti){:target="_blank" rel="noopener"}
-- [سپیده جندقی](https://musighar.com/%d8%b3%d9%be%db%8c%d8%af%d9%87-%d8%ac%d9%86%d8%af%d9%82%db%8c/?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25b3%25d9%25be%25db%258c%25d8%25af%25d9%2587-%25d8%25ac%25d9%2586%25d8%25af%25d9%2582%25db%258c){:target="_blank" rel="noopener"}
-- [سید نورالدین رضوی سروستانی](https://musighar.com/%d8%b3%db%8c%d8%af-%d9%86%d9%88%d8%b1%d8%a7%d9%84%d8%af%db%8c%d9%86-%d8%b1%d8%b6%d9%88%db%8c-%d8%b3%d8%b1%d9%88%d8%b3%d8%aa%d8%a7%d9%86%db%8c/?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25b3%25db%258c%25d8%25af-%25d9%2586%25d9%2588%25d8%25b1%25d8%25a7%25d9%2584%25d8%25af%25db%258c%25d9%2586-%25d8%25b1%25d8%25b6%25d9%2588%25db%258c-%25d8%25b3%25d8%25b1%25d9%2588%25d8%25b3%25d8%25aa%25d8%25a7%25d9%2586%25db%258c){:target="_blank" rel="noopener"}
+- [درباره آتش دل یا آتشی در سینه دارم جاودانی](https://musighar.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d8%a2%d8%aa%d8%b4-%d8%ac%d8%a7%d9%88%d8%af%d8%a7%d9%86-%db%8c%d8%a7-%d8%a2%d8%aa%d8%b4%db%8c-%d8%af%d8%b1-%d8%b3%db%8c%d9%86%d9%87-%d8%af%d8%a7%d8%b1%d9%85-%d8%ac/){:target="_blank" rel="noopener"}
+- [دانلود تمامی آهنگ های حبیب الماسیان](https://musighar.com/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%aa%d9%85%d8%a7%d9%85%db%8c-%d8%a2%d9%87%d9%86%da%af-%d9%87%d8%a7%db%8c-%d8%ad%d8%a8%db%8c%d8%a8-%d8%a7%d9%84%d9%85%d8%a7%d8%b3%db%8c%d8%a7%d9%86/){:target="_blank" rel="noopener"}
+- [آشنایی با آواز دشتی](https://musighar.com/dashti/){:target="_blank" rel="noopener"}
 
 ---
 

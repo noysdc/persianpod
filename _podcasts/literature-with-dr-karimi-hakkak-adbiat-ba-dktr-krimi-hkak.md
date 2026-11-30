@@ -27,8 +27,7 @@ published: true
 در این مجموعه برنامه، شما سخنرانیها و مصاحبه‌های دکتر احمد کریمی حکاک، استاد ادبیات دانشگاههای واشنگتن و مریلند آمریکا را می‌شنوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [شخصیت های اساطیری ادبیات فارسی-قسمت سوم "محمود و ایاز"](https://radioiranshahr.org/item/persian-literature-mythological-characters-part-3-mahmoud-and-ayaz/?la=fa){:target="_blank" rel="noopener"}
+- [شخصیت های اساطیری ادبیات فارسی-قسمت  سوم "محمود و ایاز"](https://radioiranshahr.org/item/persian-literature-mythological-characters-part-3-mahmoud-and-ayaz/?la=fa){:target="_blank" rel="noopener"}
 - [شخصیت های اساطیری ادبیات فارسی- قسمت دوم"یأجوج و مأجوج"](https://radioiranshahr.org/item/persian-literature-mythological-characters-part-2-gog-magog/?la=fa){:target="_blank" rel="noopener"}
 - [شخصیت های اساطیری ادبیات فارسی- قسمت اول"موسی و خضر"](https://radioiranshahr.org/item/persian-literature-mythological-characters-part-one/?la=fa){:target="_blank" rel="noopener"}
 

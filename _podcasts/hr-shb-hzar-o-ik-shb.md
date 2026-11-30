@@ -25,10 +25,9 @@ published: true
 هر شب تا هزار و یک شب بشنوید حکایت یک شب از هزار و یک شب را با صدای فاطمه مجنی روی تلگرام: t.me/harshab_1001shab
 
 ## تازه‌ترین قسمت‌ها
-
-- شب هزار و یکم
-- شب هزارم
-- شب نهصد و نود و نهم
+- [شب هزار و یکم](https://s3.castbox.fm/48/70/d4/62eb244c718e6f502551c82296.mp3){:target="_blank" rel="noopener"}
+- [شب هزارم](https://s3.castbox.fm/53/ef/ab/66627c4308b0ea4d76b57f0e2d.mp3){:target="_blank" rel="noopener"}
+- [شب نهصد و نود و نهم](https://s3.castbox.fm/e5/82/0d/b4c6204e9eb79005f82fb1b439.mp3){:target="_blank" rel="noopener"}
 
 ---
 

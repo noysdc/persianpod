@@ -27,7 +27,6 @@ published: true
 ;سه ربع با اشکان و مرتضی بیزینس، تکنولوژی، استارتاپ، و روزمرگیهای دو مهاجر Serob Podcast with Ashkan and Morteza; Buisness, tech, startups, and daily life of two expats
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP 17- مرور تجربیات بیل اکمن و اصول سرمایه گذاری بنیادی](https://podcasters.spotify.com/pod/show/serob/episodes/EP-17--e2kpsdp){:target="_blank" rel="noopener"}
 - [EP16 - اهمیت استراتژی فروش برای شرکت بر اساس مصاحبه خانم آوریل دانفورد](https://podcasters.spotify.com/pod/show/serob/episodes/EP16---e2juccg){:target="_blank" rel="noopener"}
 - [Serob15 - تجربیات استخدام نیروی آفشور](https://podcasters.spotify.com/pod/show/serob/episodes/Serob15---e2jk6g3){:target="_blank" rel="noopener"}

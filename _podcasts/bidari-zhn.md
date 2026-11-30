@@ -27,10 +27,9 @@ published: true
 ذهن تو رازهایی دارد که حتی خودت هم از آنها خبر نداری برای کشفشان، به «بیداری ذهن» گوش کن.
 
 ## تازه‌ترین قسمت‌ها
-
-- [امیدوارم امروز زودتر تمام شود](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3d8cdh){:target="_blank" rel="noopener"}
-- [فرمولی که زندگی شما را متحول می‌کند](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3cvtbp){:target="_blank" rel="noopener"}
-- [الکی نگید: بعدا انجامش می دهم](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3cnmag){:target="_blank" rel="noopener"}
+- [تو هم کمالگرا هستی](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3sc84n){:target="_blank" rel="noopener"}
+- [فکرم، آرامشم را گرفته](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3ri5vv){:target="_blank" rel="noopener"}
+- [هنوز نمی‌توانی فراموشش کنی](https://podcasters.spotify.com/pod/show/davood-khaki/episodes/ep-e3qvlp0){:target="_blank" rel="noopener"}
 
 ---
 

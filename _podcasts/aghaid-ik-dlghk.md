@@ -25,10 +25,9 @@ published: true
 اثر: هاینریش بل ترجمه:رضا زارعی و مرتضی سعیدی تبار گوینده:آرمان سلطان زاده
 
 ## تازه‌ترین قسمت‌ها
-
-- 17
-- 16
-- 15
+- [17](https://s3.castbox.fm/71/ba/f3/90decd44b0b6d0f2fe964497c7.mp3){:target="_blank" rel="noopener"}
+- [16](https://s3.castbox.fm/58/18/b1/aa2edc447580a4c8fdddaccf97.mp3){:target="_blank" rel="noopener"}
+- [15](https://s3.castbox.fm/5d/cf/9a/30dc2445e8b687f8223cc1708f.mp3){:target="_blank" rel="noopener"}
 
 ---
 

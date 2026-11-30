@@ -27,7 +27,6 @@ published: true
 «زیستن از نو» روایت ساده‌ی زندگی کسانی است که تسلیم ناملایمات زندگی نمی‌شوند و اجازه نمی‌دھند موانع ناخواسته سد راه رسیدن آنھا به آرزوھای‌شان شود. روایت آنھا آنقدر آشناست که گویی خود ما به جای آنھا زندگی‌شان را تجربه کرده‌ایم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۲. بهادر](https://share.transistor.fm/s/7c4618d1){:target="_blank" rel="noopener"}
 - [۱۱. سینا](https://share.transistor.fm/s/cd52092b){:target="_blank" rel="noopener"}
 - [۱۰. سپهر](https://share.transistor.fm/s/c95c223d){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 روستاگردی می کنم و برای کودکان کتاب می خوانم،بازی می کنم. . دانا می شویم تا توانا شویم
 
 ## تازه‌ترین قسمت‌ها
-
 - [ایا من خسته میشم؟ انرژی از کجا میاد؟](https://podcasters.spotify.com/pod/show/smaeel-azari/episodes/ep-e2jdmo2){:target="_blank" rel="noopener"}
 - [معرفی و تحلیل کتاب ماهی ماهی است](https://podcasters.spotify.com/pod/show/smaeel-azari/episodes/ep-e2jc27m){:target="_blank" rel="noopener"}
 - [گفتگو با کودکان روستای لیرکک در موضوع زیبایی روستا](https://podcasters.spotify.com/pod/show/smaeel-azari/episodes/ep-e2ing3s){:target="_blank" rel="noopener"}

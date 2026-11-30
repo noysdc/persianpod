@@ -26,10 +26,9 @@ published: true
 روایت آدم‌ها از فاصله‌ای که با دیگران احساس می‌کنند
 
 ## تازه‌ترین قسمت‌ها
-
+- [رادیو مرز ۹۴ - ارث](https://shows.acast.com/radio-marz-or/episodes/6b00b262d0e980d0cfea02ba){:target="_blank" rel="noopener"}
+- [رادیو مرز ۹۳ - پسوریازیس](https://shows.acast.com/radio-marz-or/episodes/6adfb063b50147298bcd9a46){:target="_blank" rel="noopener"}
 - [رادیو مرز ۹۲ - پریود](https://shows.acast.com/radio-marz-or/episodes/6ac5564029b9fbfbe20ce84f){:target="_blank" rel="noopener"}
-- [رادیو مرز ۹۱ - تعدیل](https://shows.acast.com/radio-marz-or/episodes/6aa932265d36baebf19a133d){:target="_blank" rel="noopener"}
-- [رادیو مرز ۹۰ - آزار آنلاین زنان](https://shows.acast.com/radio-marz-or/episodes/6a7f313cf8e81c4395f0cc47){:target="_blank" rel="noopener"}
 
 ---
 

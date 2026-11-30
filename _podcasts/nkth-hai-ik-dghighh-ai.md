@@ -27,7 +27,6 @@ published: true
 نکته های یک دقیقه ای مجموعه ای است که در آن ها نکاتی در مورد راه اندازی، رشد و توسعه کسب و کار صحبت می شود. برای دسترسی روزانه و سریعتر می توانید به اینستگرام به آیدی zionlogos مراجعه کنید و همچنین برای یادگیری بیشتر به بلاگ شخصیم به آدرس www.aminiranpanah.com مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [حضور در لحظه مشتری](https://podcasters.spotify.com/pod/show/oneminutetips/episodes/ep-es3g7f){:target="_blank" rel="noopener"}
 - [دلیل اهمیت استراتژی](https://podcasters.spotify.com/pod/show/oneminutetips/episodes/ep-es0807){:target="_blank" rel="noopener"}
 - [استراتژی چیست؟](https://podcasters.spotify.com/pod/show/oneminutetips/episodes/ep-erbdml){:target="_blank" rel="noopener"}

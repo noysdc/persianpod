@@ -26,10 +26,9 @@ published: true
 Radioeshgh رادیو عشق
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست شماره ۸۵](https://podcasters.spotify.com/pod/show/Radioeshgh/episodes/ep-e3ovjnf){:target="_blank" rel="noopener"}
-- [پادکست شماره ۸۴](https://podcasters.spotify.com/pod/show/Radioeshgh/episodes/ep-e3oj2hp){:target="_blank" rel="noopener"}
-- [پادکست شماره ۸۴](https://podcasters.spotify.com/pod/show/Radioeshgh/episodes/ep-e3ltcpt){:target="_blank" rel="noopener"}
+- [پادکست شماره ۸۲](https://podcasters.spotify.com/pod/show/Radioeshgh/episodes/ep-e3eooim){:target="_blank" rel="noopener"}
+- [پادکست شماره ۷۹](https://podcasters.spotify.com/pod/show/Radioeshgh/episodes/ep-e39speq){:target="_blank" rel="noopener"}
 
 ---
 

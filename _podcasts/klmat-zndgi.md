@@ -27,10 +27,9 @@ published: true
 "کلمات زندگی" ؛ "خبر خوب" ؛ "انجیل آهنگ ها" - زبانهای اصلی در ایران صحبت می شود (فارسی، فارسی، آذربایجانی، کردی، کرمانجی، گیلکی، مازندرانی، لری (لر، لری)، عربی، بلوچی، تالشی، ترکمنستان) Words of Life", "Good News", "Gospel Songs" - Major Languages Spoken in Iran" ,Farsi, Persian, Azerbaijani, Kurdish, Kurmanji, Gilaki, Mazandarani, Lori(Lur, Luri), Arabic, Baluchi ) (Talysh, Turkmence
 
 ## تازه‌ترین قسمت‌ها
-
-- ["فارسی (غرب) - "دعوت به شناخت شخصی حضرت مسیح](https://www.podomatic.com/podcasts/iranwordsoflife/episodes/2021-01-15T09_23_28-08_00){:target="_blank" rel="noopener"}
+- [Episode 63: "فارسی (غرب) - "دعوت به شناخت شخصی حضرت مسیح](https://www.podomatic.com/podcasts/iranwordsoflife/episodes/2021-01-15T09_23_28-08_00){:target="_blank" rel="noopener"}
 - [اشتیاق در قلب ما نسبت به شما وجود دارد." ای عیسی"](https://www.podomatic.com/podcasts/iranwordsoflife/episodes/2020-11-14T05_38_37-08_00){:target="_blank" rel="noopener"}
-- [=====/ کلمات زندگی" ؛ "خبر خوب" ؛ "انجیل آهنگ ها" - زبانهای اصلی در ایران صحبت می شود / / "Words of Life"; "Good News"; "Gospel Songs" Major](https://www.podomatic.com/podcasts/iranwordsoflife/episodes/2020-06-24T19_52_38-07_00){:target="_blank" rel="noopener"}
+- [=====/ کلمات زندگی" ؛ "خبر خوب" ؛ "انجیل آهنگ ها" - زبانهای اصلی در ایران صحبت می شود / / "Words of Life";  "Good News"; "Gospel Songs"  Major Languages Spoken](https://www.podomatic.com/podcasts/iranwordsoflife/episodes/2020-06-24T19_52_38-07_00){:target="_blank" rel="noopener"}
 
 ---
 

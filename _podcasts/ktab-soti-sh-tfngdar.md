@@ -26,10 +26,9 @@ published: true
 کتاب سه تفنگدار اثر الکساندر دوما یکی از رمان های شاهکار دنیا ترجمه ذبیح الله منصوری انتشارات نگارستان کتاب
 
 ## تازه‌ترین قسمت‌ها
-
-- [تریلر سیزن پنجم پادکست سه تفنگدار](https://shows.acast.com/threemusketeers/episodes/6ac3fe947c84f5d4dd6b66a2){:target="_blank" rel="noopener"}
-- [قسمت آخر سیزن چهارم](https://shows.acast.com/threemusketeers/episodes/6aa6dbca1563582c05a44feb){:target="_blank" rel="noopener"}
-- [قسمت ویژه (انتقام 🥀🔥)](https://shows.acast.com/threemusketeers/episodes/6a9c42482a7730b896c3969b){:target="_blank" rel="noopener"}
+- [قسمت صد و بیست و سوم](https://shows.acast.com/threemusketeers/episodes/6b09bc077055afc83865cf06){:target="_blank" rel="noopener"}
+- [قسمت صد و بیست و دوم](https://shows.acast.com/threemusketeers/episodes/6b009ec74f7f96174da24a68){:target="_blank" rel="noopener"}
+- [قسمت صد و بیست و یکم](https://shows.acast.com/threemusketeers/episodes/6afcb63fbc3a834741124a65){:target="_blank" rel="noopener"}
 
 ---
 

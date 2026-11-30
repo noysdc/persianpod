@@ -27,7 +27,6 @@ published: true
 لطفا پیج اینستاگرام خانواده صلح رو هم فالو کنید. https://instagram.com/khanevade_solh?utm_medium=copy_link
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیو موج قسمت چهاردهم](https://podcasters.spotify.com/pod/show/khanevade-solh/episodes/ep-e2mgmiu){:target="_blank" rel="noopener"}
 - [رادیو موج صلح برنامه سیزدهم](https://podcasters.spotify.com/pod/show/khanevade-solh/episodes/ep-e2m030o){:target="_blank" rel="noopener"}
 - [رادیو موج صلح قسمت دوازدهم](https://podcasters.spotify.com/pod/show/khanevade-solh/episodes/ep-e2lnsq8){:target="_blank" rel="noopener"}

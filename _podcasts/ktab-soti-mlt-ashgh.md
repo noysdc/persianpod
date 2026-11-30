@@ -25,10 +25,9 @@ published: true
 ملت عشق اثر الیف شافاک ترجمه ارسلان فصیحی با صدای امید تقوی امین دانلود نسخه pdf کتاب https://uploadbox.io/oj9c02si5axw
 
 ## تازه‌ترین قسمت‌ها
-
-- ملت عشق
-- 95
-- 94
+- [ملت عشق](https://s3.castbox.fm/87/30/6b/d873644b229dbe882eb161bed8.mp3){:target="_blank" rel="noopener"}
+- [95](https://s3.castbox.fm/9c/88/b1/3e238f4e05996c593543422486.mp3){:target="_blank" rel="noopener"}
+- [94](https://s3.castbox.fm/c1/67/ec/dd3ba040478a9f389949c06a39.mp3){:target="_blank" rel="noopener"}
 
 ---
 

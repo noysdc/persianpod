@@ -26,10 +26,9 @@ published: true
 اولین پادکست تخصصی فیتنس و بدنسازی
 
 ## تازه‌ترین قسمت‌ها
-
-- کراتین! ترس یا واقعیت؟
-- حجم تمرین کافی
-- تمرین هوشمندانه
+- [کراتین! ترس یا واقعیت؟](https://s3.castbox.fm/23/e2/cf/3498d74f0488c70a1f2f6f8e2e.mp3){:target="_blank" rel="noopener"}
+- [حجم تمرین کافی](https://s3.castbox.fm/26/2a/3f/0ae0464222b613e6355f55f769.mp3){:target="_blank" rel="noopener"}
+- [تمرین هوشمندانه](https://s3.castbox.fm/e8/1f/4d/59721e4c00a0e959029160b1f1.mp3){:target="_blank" rel="noopener"}
 
 ---
 

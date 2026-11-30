@@ -26,7 +26,6 @@ published: true
 Mofid University
 
 ## تازه‌ترین قسمت‌ها
-
 - [نکاتی پیرامون زبان قرآن](https://www.mofidu.ac.ir/podcast/p0244-nokati-piramoon-zaban-qouran/){:target="_blank" rel="noopener"}
 - [وضعیت اسلام و مسلمانان در کشور هلند](https://www.mofidu.ac.ir/podcast/p0235-vazeeyat-eslam-va-mosalmanan-dar-keshvar-holand/){:target="_blank" rel="noopener"}
 - [همزیستی مسالمت آمیز در متون مقدس یهود](https://www.mofidu.ac.ir/podcast/p0230-hamzisti-mosalematamiz-dar-moton-moqadas-yahood-mp3/){:target="_blank" rel="noopener"}

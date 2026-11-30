@@ -26,10 +26,9 @@ published: true
 با من و تجربیاتم از سئو، دیجیتال مارکتینگ، وردپرس و ارزهای دیجیتال
 
 ## تازه‌ترین قسمت‌ها
-
-- [اصول انتشار رپرتاژ آگهی با هدف بهبود سئو](https://anchor.fm/yek-webmaster/episodes/ep-ej7goi){:target="_blank" rel="noopener"}
-- [تخمین میزان مجاز اگزکت مچ exact match](https://anchor.fm/yek-webmaster/episodes/exact-match-ej7gla){:target="_blank" rel="noopener"}
-- [روش درست توزیع انکرتکست برای سئو](https://anchor.fm/yek-webmaster/episodes/ep-ej7ghs){:target="_blank" rel="noopener"}
+- [اصول انتشار رپرتاژ آگهی با هدف بهبود سئو](https://podcasters.spotify.com/pod/show/yek-webmaster/episodes/ep-ej7goi){:target="_blank" rel="noopener"}
+- [تخمین میزان مجاز اگزکت مچ exact match](https://podcasters.spotify.com/pod/show/yek-webmaster/episodes/exact-match-ej7gla){:target="_blank" rel="noopener"}
+- [روش درست توزیع انکرتکست برای سئو](https://podcasters.spotify.com/pod/show/yek-webmaster/episodes/ep-ej7ghs){:target="_blank" rel="noopener"}
 
 ---
 

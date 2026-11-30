@@ -27,10 +27,9 @@ published: true
 در این مجموعه با سری فایل‌های صوتیِ مرتبط با حوزه حسابداری و مدیریت کسب‌وکار همراه شما هستیم و قرار است با کمک اساتید برجسته، مطالب کاربردی را در این صفحه به اشتراک بگذاریم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو پارسا قسمت شصتم](https://shenoto.com/album/podcast/62210/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%BE%D8%A7%D8%B1%D8%B3%D8%A7%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B4%D8%B5%D8%AA%D9%85){:target="_blank" rel="noopener"}
 - [رادیو مالی شصت و دوم](https://shenoto.com/album/podcast/62212/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%85%D8%A7%D9%84%DB%8C%20%D8%B4%D8%B5%D8%AA%20%D9%88%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
 - [رادیو مالی قسمت شصت و یکم](https://shenoto.com/album/podcast/62211/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%85%D8%A7%D9%84%DB%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B4%D8%B5%D8%AA%20%D9%88%20%DB%8C%DA%A9%D9%85){:target="_blank" rel="noopener"}
+- [رادیو پارسا قسمت شصتم](https://shenoto.com/album/podcast/62210/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%BE%D8%A7%D8%B1%D8%B3%D8%A7%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B4%D8%B5%D8%AA%D9%85){:target="_blank" rel="noopener"}
 
 ---
 

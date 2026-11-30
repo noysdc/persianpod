@@ -27,10 +27,9 @@ published: true
 آموزش صفر تا صد حسابداری در کمتر از 5 دقیقه
 
 ## تازه‌ترین قسمت‌ها
-
 - [استاندارد حسابداری 15 - طبقه بندی سرمایه گذاری‌ها](https://shenoto.com/album/podcast/64147/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%2015%20-%20%D8%B7%D8%A8%D9%82%D9%87%20%D8%A8%D9%86%D8%AF%DB%8C%20%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%20%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%E2%80%8C%D9%87%D8%A7){:target="_blank" rel="noopener"}
 - [استاندارد حسابداری شماره 15 - حسابداری سرمایه گذاری‌ها](https://shenoto.com/album/podcast/64144/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%B4%D9%85%D8%A7%D8%B1%D9%87%2015%20-%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%20%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%E2%80%8C%D9%87%D8%A7){:target="_blank" rel="noopener"}
-- [استاندارد حسابداری 13 - حسابداری مخارج تامین - قسمت اول](https://shenoto.com/album/podcast/112137/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%2013%20-%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%20%D9%85%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%AA%D8%A7%D9%85%DB%8C%D9%86%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%A7%D9%88%D9%84){:target="_blank" rel="noopener"}
+- [استاندارد حسابداری 13 - حسابداری مخارج تامین - قسمت دوم](https://shenoto.com/album/podcast/112216/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%2013%20-%20%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1%DB%8C%20%D9%85%D8%AE%D8%A7%D8%B1%D8%AC%20%D8%AA%D8%A7%D9%85%DB%8C%D9%86%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
 
 ---
 

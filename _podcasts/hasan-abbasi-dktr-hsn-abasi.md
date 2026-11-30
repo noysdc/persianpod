@@ -26,7 +26,6 @@ published: true
 سخنرانی های به روز دکتر حسن عباسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [از سنگ تا موشک](https://shows.acast.com/hasan-abbasi/episodes/654b4ef918fa1000129994ca){:target="_blank" rel="noopener"}
 - [ارکان زندگی روی دقت است](https://shows.acast.com/hasan-abbasi/episodes/65092f18253b200011aa9bf1){:target="_blank" rel="noopener"}
 - [راه هادی](https://shows.acast.com/hasan-abbasi/episodes/64f55ffba68c3400119f80c4){:target="_blank" rel="noopener"}

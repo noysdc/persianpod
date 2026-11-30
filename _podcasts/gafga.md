@@ -26,7 +26,6 @@ published: true
 چند نفر می شینیم دور هم، راجع به فیلم ها و سینما و هرچیز دیگه ای که پیش بیاد حرف می زنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [مرد بازنده](https://shows.acast.com/gaafgaa-or-f/episodes/62cd329579bd410014f1763b){:target="_blank" rel="noopener"}
 - [سریال یاغی: قسمت های اول و دوم](https://anchor.fm/gaafgaamoviepod/episodes/ep-e1jffhe){:target="_blank" rel="noopener"}
 - [قسمت اول: درخت گردو](https://anchor.fm/gaafgaamoviepod/episodes/ep-e1a83fk){:target="_blank" rel="noopener"}

@@ -25,7 +25,6 @@ published: true
 داروهای شیمی درمانی یک
 
 ## تازه‌ترین قسمت‌ها
-
 - [2D6 DD Interaction](https://podcasters.spotify.com/pod/show/ali-nasiri66/episodes/2D6-DD-Interaction-evu7es){:target="_blank" rel="noopener"}
 - [تکمیلی TGN](https://podcasters.spotify.com/pod/show/ali-nasiri66/episodes/TGN-evu72j){:target="_blank" rel="noopener"}
 - [Trigeminal neuralgia](https://podcasters.spotify.com/pod/show/ali-nasiri66/episodes/Trigeminal-neuralgia-evu6jb){:target="_blank" rel="noopener"}

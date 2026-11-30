@@ -26,7 +26,6 @@ published: true
 مجله‌ای تصویری که با حضور کارشناسان مطرح، جام جهانی و رویدادهای روز دنیای فوتبال را از زوایای مختلف و با نگاهی دقیق و علمی، مورد بررسی قرار می دهد.فوتبال پارادیزو، پاتوقی برای عاشقان فوتبال
 
 ## تازه‌ترین قسمت‌ها
-
 - [کشف عجیب‌ترین گنج مخفی جام‌جهانی | فوتبال پارادیزو ۲۱](https://www.spreaker.com/episode/kshf-jyb-tryn-gnj-mkhfy-jam-jhany-fwtbal-paradyzw-21--74941137){:target="_blank" rel="noopener"}
 - [این قرار عاشقانه را عدد بده آقای بلینگام | اپیزود 20 فوتبال پارادیزو](https://www.spreaker.com/episode/ayn-qrar-ashqanh-ra-dd-bdh-aqay-blyngam-apyzwd-20-fwtbal-paradyzw--74941089){:target="_blank" rel="noopener"}
 - [آنچه صداوسیما پخش نکرد! | جنجال فینال جام جهانی در فوتبال پارادیزو ۲۸](https://www.spreaker.com/episode/anchh-sdawsyma-pkhsh-nkrd-jnjal-fynal-jam-jhany-dr-fwtbal-paradyzw-28--74940351){:target="_blank" rel="noopener"}

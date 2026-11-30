@@ -27,7 +27,6 @@ published: true
 موفقیت، کارآفرینی و زندهگی رویایی
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیسود 11: روباط های با مغز چت جی پی تی، مشکلات دیپفیک](https://podcasters.spotify.com/pod/show/amozesh/episodes/11-e2hp35b){:target="_blank" rel="noopener"}
 - [اپیسود 10: پادکست آموزش توسعه های جدید در زمینه هوش مصنوعی و تغییر جهت شرکت اپل](https://podcasters.spotify.com/pod/show/amozesh/episodes/10-e2hgibg){:target="_blank" rel="noopener"}
 - [اپیسود 9: هوش مصنوعی و جنگ قدرت ها](https://podcasters.spotify.com/pod/show/amozesh/episodes/9-e2grq2d){:target="_blank" rel="noopener"}

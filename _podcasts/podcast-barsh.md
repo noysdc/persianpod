@@ -28,7 +28,6 @@ published: true
 من آرشم و در این کانال قراره داستان هام را برای شما با صدای خودم بخونم، امیدوارم که لذت ببرید خوشحالم اگر این کانال بتونه به دل شما بنشینه پادکست بارش در شبکه های اجتماعی یوتیوب: https://www.youtube.com/@BareshPodcast اینستاگرام: https://www.instagram.com/baresh_podcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [رمان ایرانشهر پاییز | قسمت سیزدهم (پایانی)](https://podcasters.spotify.com/pod/show/seyed-hosseini6/episodes/ep-e3io30g){:target="_blank" rel="noopener"}
 - [رمان ایرانشهر پاییز | قسمت دوازدهم](https://podcasters.spotify.com/pod/show/seyed-hosseini6/episodes/ep-e3io2uu){:target="_blank" rel="noopener"}
 - [رمان ایرانشهر پاییز | قسمت یازدهم](https://podcasters.spotify.com/pod/show/seyed-hosseini6/episodes/ep-e3io2t3){:target="_blank" rel="noopener"}

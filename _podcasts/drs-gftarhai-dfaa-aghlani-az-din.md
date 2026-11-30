@@ -27,7 +27,6 @@ published: true
 سلسله جلسات پیش رو در باب موضوع دفاع عقلانی از دین است
 
 ## تازه‌ترین قسمت‌ها
-
 - [دفاع عقلانی ۴۴](https://podcasters.spotify.com/pod/show/searchingfortruth-defa/episodes/ep-evlfgi){:target="_blank" rel="noopener"}
 - [دفاع عقلانی ۴۳](https://podcasters.spotify.com/pod/show/searchingfortruth-defa/episodes/ep-evlfdt){:target="_blank" rel="noopener"}
 - [دفاع عقلانی ۴۲](https://podcasters.spotify.com/pod/show/searchingfortruth-defa/episodes/ep-ehcniu){:target="_blank" rel="noopener"}

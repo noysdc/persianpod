@@ -27,10 +27,9 @@ published: true
 تو این کانال کتابای صوتی ای رو میذارم، امیدوارم به دردتون بخوره کتابای صوتی بیشتر رو میتونید تو کانال تلگراممون بشنوید: https://t.me/soner_voice این هم پیچ اینستاگرامم: https://instagram.com/alighasemi.artist?igshid=1cbukh44pw22f
 
 ## تازه‌ترین قسمت‌ها
-
-- 22- سخن پایانی
-- 21- فصل ششم قسمت دوم
-- 20- فصل ششم قسمت اول
+- [22- سخن پایانی](https://s3.castbox.fm/ea/d5/5a/787e0c45b8b92ca511d32643dc.mp3){:target="_blank" rel="noopener"}
+- [21- فصل ششم قسمت دوم](https://s3.castbox.fm/96/48/50/51a36f42d193e2e786812899f0.mp3){:target="_blank" rel="noopener"}
+- [20- فصل ششم قسمت اول](https://s3.castbox.fm/bb/8b/8f/faf29a4cb7807e09c7f580f3cc.mp3){:target="_blank" rel="noopener"}
 
 ---
 

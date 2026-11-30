@@ -25,10 +25,9 @@ published: true
 داستان‌هایی برای رویا
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان خمره - قسمت یازدهم](https://anchor.fm/soroush-torkzadeh/episodes/--e1793mo){:target="_blank" rel="noopener"}
-- [داستان خمره - قسمت دهم](https://anchor.fm/soroush-torkzadeh/episodes/--e16kj1r){:target="_blank" rel="noopener"}
-- [داستان خمره - قسمت نهم](https://anchor.fm/soroush-torkzadeh/episodes/--e16ggsi){:target="_blank" rel="noopener"}
+- [داستان خمره - قسمت یازدهم](https://podcasters.spotify.com/pod/show/soroush-torkzadeh/episodes/--e1793mo){:target="_blank" rel="noopener"}
+- [داستان خمره - قسمت دهم](https://podcasters.spotify.com/pod/show/soroush-torkzadeh/episodes/--e16kj1r){:target="_blank" rel="noopener"}
+- [داستان خمره - قسمت نهم](https://podcasters.spotify.com/pod/show/soroush-torkzadeh/episodes/--e16ggsi){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 این پادکست سعی می‌کند تا بخشی مهمی از حرف‌های مطرح شده در طول «10 روز با عکاسان هشتم» را به صورت مختصر و خلاصه بازگو کند و همین‌طور ذهنیت مخاطبان حاضر و فعال در این دوره و مسئولان برگزاری و اعضای شورای هنری را در مورد کارهای انجام شده در هشتمین دوره «10 روز با عکاسان ایران» مشخص کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [سیف‌الله صمدیان](https://podcasters.spotify.com/pod/show/begoush-nips/episodes/ep-ear80v){:target="_blank" rel="noopener"}
 - [اسماعیل عباسی - دبیر هشتمین دوره ۱۰ روز با عکاسان](https://podcasters.spotify.com/pod/show/begoush-nips/episodes/--ear7lr){:target="_blank" rel="noopener"}
 - [محمدمهدی رحیمیان](https://podcasters.spotify.com/pod/show/begoush-nips/episodes/ep-ear7kp){:target="_blank" rel="noopener"}

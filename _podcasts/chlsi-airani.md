@@ -27,7 +27,6 @@ published: true
 کانون رسمی هواداران چلسی www.chelsealondon.ir
 
 ## تازه‌ترین قسمت‌ها
-
 - [چلسی ایرانی | سری ۲ قسمت ۱۸](https://podcasters.spotify.com/pod/show/chelsealondon/episodes/ep-e14au3m){:target="_blank" rel="noopener"}
 - [چلسی ایرانی | سری ۲ قسمت ۱۷](https://podcasters.spotify.com/pod/show/chelsealondon/episodes/ep-e10qtta){:target="_blank" rel="noopener"}
 - [چلسی ایرانی | سری ۲ قسمت ۱۶](https://podcasters.spotify.com/pod/show/chelsealondon/episodes/ep-evid3k){:target="_blank" rel="noopener"}

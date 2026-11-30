@@ -26,7 +26,6 @@ published: true
 قول اول: قول ایاز نویسنده: رضا براهنی 1349 خوانش: علی احدی رضا براهنی نگارش "روزگار دوزخی آقای ایاز" را در 1349 به پایان می‌برد. تمامی نسخ چاپ شده‌ی کتاب در همان سال، پیش از پخش، خمیر می شوند ...
 
 ## تازه‌ترین قسمت‌ها
-
 - [روزگارِ دوزخیِ آقایِ اَیاز - قسمت پانزدهم](https://podcasters.spotify.com/pod/show/ali-ahadi0/episodes/--enqv12){:target="_blank" rel="noopener"}
 - [روزگارِ دوزخیِ آقایِ اَیاز - قسمت چهاردهم](https://podcasters.spotify.com/pod/show/ali-ahadi0/episodes/--enqupa){:target="_blank" rel="noopener"}
 - [روزگارِ دوزخیِ آقایِ اَیاز - قسمت سیزدهم](https://podcasters.spotify.com/pod/show/ali-ahadi0/episodes/--enqujd){:target="_blank" rel="noopener"}

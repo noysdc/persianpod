@@ -27,10 +27,9 @@ published: true
 دکلمه‌ کردنِ یک زندگیِ جریان‌یافته در شعر و ترانه!
 
 ## تازه‌ترین قسمت‌ها
-
+- [امیر خوشاوی - آهکلان(دکلمه)](https://shenoto.com/album/podcast/1845168/%D8%A7%D9%85%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D8%A7%D9%88%DB%8C%20-%20%D8%A2%D9%87%DA%A9%D9%84%D8%A7%D9%86%28%D8%AF%DA%A9%D9%84%D9%85%D9%87%29){:target="_blank" rel="noopener"}
+- [امیر خوشاوی - زیرِ آسمونِ دودی](https://shenoto.com/album/podcast/497895/%D8%A7%D9%85%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D8%A7%D9%88%DB%8C%20-%20%D8%B2%DB%8C%D8%B1%D9%90%20%D8%A2%D8%B3%D9%85%D9%88%D9%86%D9%90%20%D8%AF%D9%88%D8%AF%DB%8C){:target="_blank" rel="noopener"}
 - [امیر خوشاوی - سمفونی مردگان](https://shenoto.com/album/podcast/302663/%D8%A7%D9%85%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D8%A7%D9%88%DB%8C%20-%20%D8%B3%D9%85%D9%81%D9%88%D9%86%DB%8C%20%D9%85%D8%B1%D8%AF%DA%AF%D8%A7%D9%86){:target="_blank" rel="noopener"}
-- [امیر خوشاوی - ترس (دکلمه)](https://shenoto.com/album/podcast/289759/%D8%A7%D9%85%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D8%A7%D9%88%DB%8C%20-%20%D8%AA%D8%B1%D8%B3%20(%D8%AF%DA%A9%D9%84%D9%85%D9%87)){:target="_blank" rel="noopener"}
-- [امیر خوشاوی - شب همیشه نمی‌مونه](https://shenoto.com/album/podcast/220019/%D8%A7%D9%85%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D8%A7%D9%88%DB%8C%20-%20%D8%B4%D8%A8%20%D9%87%D9%85%DB%8C%D8%B4%D9%87%20%D9%86%D9%85%DB%8C%E2%80%8C%D9%85%D9%88%D9%86%D9%87){:target="_blank" rel="noopener"}
 
 ---
 

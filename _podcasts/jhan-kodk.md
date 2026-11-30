@@ -26,7 +26,6 @@ published: true
 در هر قسمت از این پادکست، یه کودک مهمون ماست. با پرسیدن سوال‌های غیرکلیشه‌ای و در قالب یه گپ دوستانه تلاش می‌کنیم شناخت بیشتری نسبت به دنیای بچه‌ها پیدا کنیم. هویت بچه‌هایی که مهمون هر اپیزود هستند اعلام نمیشه
 
 ## تازه‌ترین قسمت‌ها
-
 - [یازده: سخنی با بچه](https://shows.acast.com/jahanekoodak/episodes/670657a8ed8ff5205e2a4a46){:target="_blank" rel="noopener"}
 - [دَه: مثلاً چِیس](https://shows.acast.com/jahanekoodak/episodes/67065337895ea409ead9db98){:target="_blank" rel="noopener"}
 - [نُه: مثلاً مک‌کویین](https://shows.acast.com/jahanekoodak/episodes/67065111ed8ff5205e287a96){:target="_blank" rel="noopener"}

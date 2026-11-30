@@ -27,7 +27,6 @@ published: true
 درباره این صفحه : این کانال صفحه آموزشی تیم بست سلرس وان هست در این کانال ما نحوه ی کسب درآمد دلاری به صورت کاملا تخصصی :کسب در آمد از وبسایت آمازون رو به شما آموزش میدیم ممنون که مارو دنبال می کنید https://bestsellers.one
 
 ## تازه‌ترین قسمت‌ها
-
 - [راز آمازون"واین" برای فروشندگان | گرفتن ریویو برای محصولات](https://podcasters.spotify.com/pod/show/bestsellers-one/episodes/ep-e37hn6e){:target="_blank" rel="noopener"}
 - [چطوراز تمام دنیا داخل آمازون ژاپن فروش داشته باشیم](https://podcasters.spotify.com/pod/show/bestsellers-one/episodes/ep-e3612ge){:target="_blank" rel="noopener"}
 - [نقطه ی شروع بیزینس آمازون کجاست ؟](https://podcasters.spotify.com/pod/show/bestsellers-one/episodes/ep-e35nv68){:target="_blank" rel="noopener"}

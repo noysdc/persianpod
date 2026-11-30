@@ -27,7 +27,6 @@ published: true
 برنامه کودک نماشوم که توسط نسرین جوانفر تهیه و اجرا می شود تا کنون بیش از 240 تولید داشته است. نسرین جوانفر در برنامه کودک خود نخست با کودکان به زبان ملموس آنان سخن می گوید، اغلب قطعه شعری می خواند و سپس قصه تعریف می کند. خانم جوانفر در هر سه این مراحل در اندیشه آموختن درسی ارزنده به کودکان است. برنامه کودک نماشوم گرچه در اتاوا، کانادا تولید و پخش می شود اما در همه دنیا به ویژه ایران شنوندگان علاقمند و پر و پا قرصی دارد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [برنامه کودک ۲۱۲ - عیدی عمو نوروز](https://podcasters.spotify.com/pod/show/namashoum-koodak/episodes/--e3gi4fl){:target="_blank" rel="noopener"}
 - [برنامه کودک ۲۱۱ - آرش کمانگیر](https://podcasters.spotify.com/pod/show/namashoum-koodak/episodes/--e3eshci){:target="_blank" rel="noopener"}
 - [برنامه کودک ۲۱۰ - نسرین جوانفر - وقت قارقار](https://podcasters.spotify.com/pod/show/namashoum-koodak/episodes/------e38jabb){:target="_blank" rel="noopener"}

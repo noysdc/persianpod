@@ -27,10 +27,9 @@ published: true
 کتاب‌ها، مقالات، خودآموزها و به‌طور کلی منابع آموزشی معتبر صوتی در حوزه بیت کوین، اقتصاد و حریم خصوصی
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۳. بیتکوین، حریم خصوصی، و آزادی](https://podcasters.spotify.com/pod/show/bitcoind-me/episodes/ep-e1mtbsq){:target="_blank" rel="noopener"}
-- [۱۲. راهنمای مقدماتی شبکه لایتنینگ (ر.فرد) | گوینده: coinlet_hodler@](https://anchor.fm/bitcoind-me/episodes/coinlet_hodler-e1ge6rt){:target="_blank" rel="noopener"}
-- [۱۱. در جست‌وجوی بیت‌کوین بعدی | گوینده: coinlet_hodler@](https://anchor.fm/bitcoind-me/episodes/coinlet_hodler-e1ersac){:target="_blank" rel="noopener"}
+- [۱۲. راهنمای مقدماتی شبکه لایتنینگ (ر.فرد) | گوینده: coinlet_hodler@](https://podcasters.spotify.com/pod/show/bitcoind-me/episodes/coinlet_hodler-e1ge6rt){:target="_blank" rel="noopener"}
+- [۱۱. در جست‌وجوی بیت‌کوین بعدی | گوینده: coinlet_hodler@](https://podcasters.spotify.com/pod/show/bitcoind-me/episodes/coinlet_hodler-e1ersac){:target="_blank" rel="noopener"}
 
 ---
 

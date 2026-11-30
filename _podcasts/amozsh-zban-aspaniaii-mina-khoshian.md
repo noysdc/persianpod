@@ -25,10 +25,9 @@ published: true
 #اسپانیایی #آموزش_اسپانیایی
 
 ## تازه‌ترین قسمت‌ها
-
-- صرف افعال بی قاعده در زمان حال ساده قسمت دوم.
-- تدریس کتاب پریسما توسط میناخشیان
-- Ser o Estar
+- [صرف افعال بی قاعده در زمان حال ساده قسمت دوم.](https://s3.castbox.fm/bc/9e/f8/bb87c84c5392368d7969c65cd4.mp3){:target="_blank" rel="noopener"}
+- [تدریس کتاب پریسما توسط میناخشیان](https://s3.castbox.fm/53/2e/2c/83c22c4cdb96ef43e7c8342475.mp3){:target="_blank" rel="noopener"}
+- [Ser o Estar](https://s3.castbox.fm/73/2a/6f/ccd56e41c6afa8a2901441fb93.mp3){:target="_blank" rel="noopener"}
 
 ---
 

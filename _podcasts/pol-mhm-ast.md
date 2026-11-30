@@ -27,10 +27,9 @@ published: true
 "پول مهم است" مجموعه پادکست هایی است که در آن سعی می کنیم موضوعات مالی مانند وام، کارت های اعتباری، بازنشستگی و غیره را بررسی کنیم. در هر قسمت، ما در مورد اصول مالی شخصی و ایجاد یک پایگاه مالی قوی، نکات و ترفندهایی برای بودجه بندی موثر و مدیریت هزینه ها یا دستیابی به اهداف مالی در آینده با یک کارشناس صحبت می کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [هوش مصنوعی، پول و آینده کار در استرالیا؛ فرصت‌ها، تهدیدها و مهارت‌هایی که باید از امروز آموخت](https://www.sbs.com.au/language/persian/fa/podcast-episode/artificial-intelligence-money-and-the-future-of-work-in-australia-opportunities-threats-and-skills-to-learn-today/t9r4qm2wb){:target="_blank" rel="noopener"}
-- [افزایش نرخ بهره و فشار هزینه های زندگی در استرالیا؛ راهکارهای عملی یک کارشناس مالیاتی برای خانوارها و کسب و کارهای کوچک](https://www.sbs.com.au/language/persian/fa/podcast-episode/rising-interest-rates-in-australia-an-accounting-and-tax-experts-practical-tips-for-households-and-small-businesses/scwdm789t){:target="_blank" rel="noopener"}
-- [به‌ دنبال بیشترین سود بانکی در استرالیا هستید؟ اول باید این نکته را بدانید](https://www.sbs.com.au/language/persian/fa/podcast-episode/want-the-highest-possible-savings-rate-you-might-find-theres-a-catch/kxxo42514){:target="_blank" rel="noopener"}
+- [بحران تورم در استرالیا دوباره شدت گرفته است؛ چه زمانی می‌توان انتظار کاهش فشارها را داشت؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-inflation-problem-is-growing-again-when-can-we-expect-relief/8mixaesiw){:target="_blank" rel="noopener"}
+- [چرا فرمول «رکود اقتصادی» به جا مانده از دوران جنگ جهانی دوم دیگر واقعیت امروز استرالیا را توضیح نمی‌دهد؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/why-does-the-economic-recession-formula-left-over-from-world-war-ii-no-longer-explain-todays-reality/p808gckud){:target="_blank" rel="noopener"}
+- [افت بی سابقه قیمت مسکن در استرالیا؛ فرصت طلایی خرید یا تله ای برای خریداران خانه اولی؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-fastest-house-price-fall-in-40-years-opportunity-or-trap-for-home-buyers/y40vl97v3){:target="_blank" rel="noopener"}
 
 ---
 

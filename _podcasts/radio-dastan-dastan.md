@@ -26,8 +26,7 @@ published: true
 صدای ماست اما حرف ،حرف شماست!
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو داستانِ داستان / اپیزودِ دهم / آدم‌ها بعد از خداحافظی کجا می‌روند؟](https://www.spreaker.com/episode/radyw-dastani-dastan-apyzwdi-dhm-adm-ha-b-d-az-khdahafzy-kja-my-rwnd--68695059){:target="_blank" rel="noopener"}
+- [رادیو داستانِ داستان /  اپیزودِ دهم / آدم‌ها بعد از خداحافظی کجا می‌روند؟](https://www.spreaker.com/episode/radyw-dastani-dastan-apyzwdi-dhm-adm-ha-b-d-az-khdahafzy-kja-my-rwnd--68695059){:target="_blank" rel="noopener"}
 - [رادیو_داستانِ داستان / اپیزود نهم / بهترین فیلم زندگیت و چرا؟](https://www.spreaker.com/episode/radyw-dastani-dastan-apyzwd-nhm-bhtryn-fylm-zndgyt-w-chra--67392098){:target="_blank" rel="noopener"}
 - [رادیو داستانِ داستان / اپیزود هشتم / علیرضا قربانی](https://www.spreaker.com/episode/radyw-dastani-dastan-apyzwd-hshtm-lyrda-qrbany--66366871){:target="_blank" rel="noopener"}
 

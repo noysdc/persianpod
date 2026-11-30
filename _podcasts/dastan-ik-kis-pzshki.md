@@ -26,7 +26,6 @@ published: true
 سلام، من دینا هستم، پزشک عمومی. اگر موضوعات پزشکی براتون جالبه و یا خودتون پزشکید و تو حیطه پزشکی کار میکنید این پادکست برای شماست. تمرکز ما تو این پادکست روی کیس‌های پزشکیه، کیس‌های جالب و همینطور کیس‌های آموزشی. البته کیس های آموزشی با مارک "آموزشی" جدا شدن و قطعا مخاطب اصلی اون فعالین این حوزه‌اند، هر چند گوش دادنش برای شیفتگان پزشکی خالی از لطف نیست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۱۴: ضایعه پوستیِ آقای بنسن (نسخه کم حجم)](https://podcasters.spotify.com/pod/show/dina-moradi/episodes/ep-e25p30l){:target="_blank" rel="noopener"}
 - [اپیزود ۱۴_ضایعه پوستیِ آقای بنسون](https://podcasters.spotify.com/pod/show/dina-moradi/episodes/_-e25j7a9){:target="_blank" rel="noopener"}
 - [اپیزود ۱۳_ سلیاک‌سرا](https://podcasters.spotify.com/pod/show/dina-moradi/episodes/_-e1pb0ku){:target="_blank" rel="noopener"}

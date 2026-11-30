@@ -26,10 +26,9 @@ published: true
 گپ و گفت روان‌شناسان حالی‌نو
 
 ## تازه‌ترین قسمت‌ها
-
-- [نیازهای خانواده](https://podcasters.spotify.com/pod/show/halinoclinic/episodes/ep-ej8m0a){:target="_blank" rel="noopener"}
 - [استرس](https://podcasters.spotify.com/pod/show/halinoclinic/episodes/ep-ej0uhi){:target="_blank" rel="noopener"}
 - [درمان اکت یا درمان مبتنی بر پذیرش و تعهد چیست؟](https://podcasters.spotify.com/pod/show/halinoclinic/episodes/ep-eidho8){:target="_blank" rel="noopener"}
+- [عشق و دوست داشتن](https://podcasters.spotify.com/pod/show/halinoclinic/episodes/ep-ei7b99){:target="_blank" rel="noopener"}
 
 ---
 

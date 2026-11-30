@@ -26,7 +26,6 @@ published: true
 کاری مشترک از سیاوش صفاریان پور و اسماعیل میرفخرایی
 
 ## تازه‌ترین قسمت‌ها
-
 - [میرکت - قسمت ۲۰ / به یاد اکبر عالمی](https://www.spreaker.com/episode/myrkt-qsmt-20-bh-yad-akbr-almy--72946729){:target="_blank" rel="noopener"}
 - [میرکت - قسمت 19 / تولد و مرگ چقدر نزدیک است](https://www.spreaker.com/episode/myrkt-qsmt-19-twld-w-mrg-chqdr-nzdyk-ast--72946694){:target="_blank" rel="noopener"}
 - [میرکت - قسمت 18](https://www.spreaker.com/episode/myrkt-qsmt-18--72946707){:target="_blank" rel="noopener"}

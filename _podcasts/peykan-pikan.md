@@ -26,10 +26,9 @@ published: true
 Peykan Podcast is about the happenings of the Iranian auto industry and tries to show new angles to the audience. پادکست پیکان درباره صنعت خودرو ایران است و توسط خبرنگاران این حوزه تولید می شود.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست پیکان- اپیزود هفتم- جواد نجم‌الدین](https://anchor.fm/iranian-podcast/episodes/-----e13dq73){:target="_blank" rel="noopener"}
-- [پادکست پیکان_ فصل دوم_ اپیزود پنجم_ مروری بر صنعت خودرو در سال ۹۹](https://anchor.fm/iranian-podcast/episodes/_--_--_-etv15t){:target="_blank" rel="noopener"}
-- [پادکست پیکان- فصل دوم- اپیزود چهارم- سه‌گانه جمالی، جهرودی، سروش](https://anchor.fm/iranian-podcast/episodes/--------eqkgi6){:target="_blank" rel="noopener"}
+- [پادکست پیکان- اپیزود هفتم- جواد نجم‌الدین](https://podcasters.spotify.com/pod/show/iranian-podcast/episodes/-----e13dq73){:target="_blank" rel="noopener"}
+- [پادکست پیکان_ فصل دوم_ اپیزود پنجم_ مروری بر صنعت خودرو در سال ۹۹](https://podcasters.spotify.com/pod/show/iranian-podcast/episodes/_--_--_-etv15t){:target="_blank" rel="noopener"}
+- [پادکست پیکان- فصل دوم- اپیزود چهارم- سه‌گانه جمالی، جهرودی، سروش](https://podcasters.spotify.com/pod/show/iranian-podcast/episodes/--------eqkgi6){:target="_blank" rel="noopener"}
 
 ---
 

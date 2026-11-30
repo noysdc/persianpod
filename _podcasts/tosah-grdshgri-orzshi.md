@@ -25,10 +25,9 @@ published: true
 my books
 
 ## تازه‌ترین قسمت‌ها
-
-- [توسعه گردشگری ورزشی فصل یازدهم](https://anchor.fm/kaveh-sedghi/episodes/ep-e1a3t9e){:target="_blank" rel="noopener"}
-- [توسعه گردشگری ورزشی فصل دهم](https://anchor.fm/kaveh-sedghi/episodes/ep-e1a3smr){:target="_blank" rel="noopener"}
-- [توسعه گردشگری ورزشی فصل نهم](https://anchor.fm/kaveh-sedghi/episodes/ep-e1a3sif){:target="_blank" rel="noopener"}
+- [توسعه گردشگری ورزشی فصل یازدهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi/episodes/ep-e1a3t9e){:target="_blank" rel="noopener"}
+- [توسعه گردشگری ورزشی فصل دهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi/episodes/ep-e1a3smr){:target="_blank" rel="noopener"}
+- [توسعه گردشگری ورزشی فصل نهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi/episodes/ep-e1a3sif){:target="_blank" rel="noopener"}
 
 ---
 

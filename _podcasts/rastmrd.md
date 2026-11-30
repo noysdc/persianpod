@@ -27,7 +27,6 @@ published: true
 ما در راستمرد فایل های صوتی خودهیپنوتیزم با تلقینات آشکار و پنهان تولید می کنیم. همین طور اساتید راستمرد، خصوصا استاد کاظم پور، با پیشینه ای که در زمیه های مختلف خودشناسی و روانشناسی دارن گهگاه سخنرانی ها و پادکست هایی با موضوعات متفاوت رو ارائه میدن که امید داریم مورد قبول عزیزان واقع بشه. همین طوری برای اطلاعات بیشتر هم میتونید به وبسایت ما سر بزنید: rastmard.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [زندگی در سطح یا زندگی در عمق - سخنرانی کوتاه از مدیر راستمرد](https://podcasters.spotify.com/pod/show/rastmard/episodes/--e1ab1h1){:target="_blank" rel="noopener"}
 - [مراقبه شادمانی با خانم روناک](https://podcasters.spotify.com/pod/show/rastmard/episodes/ep-e14tiiu){:target="_blank" rel="noopener"}
 - [عوارض و خطرات سابلیمینال و پشتوانه علمی اثربخشی این فایل ها - سخنران آقای کاظم پور](https://podcasters.spotify.com/pod/show/rastmard/episodes/--e14lj72){:target="_blank" rel="noopener"}

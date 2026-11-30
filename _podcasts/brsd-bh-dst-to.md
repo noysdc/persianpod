@@ -27,7 +27,6 @@ published: true
 مجموعه ی شنیداری 13 قسمتی «برسد به دست تو» نویسنده: ستاره بیضایی؛ اجرا: شبنم طلوعی؛ صدا بردار: علی بهنام؛ صداگذاری و میکس: شبنم طلوعی؛ سال تهیه: 2008 - 2009
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۳. ماسک](https://share.transistor.fm/s/16e54662){:target="_blank" rel="noopener"}
 - [۱۲. کُره](https://share.transistor.fm/s/915172a6){:target="_blank" rel="noopener"}
 - [۱۱. کلاس زبان](https://share.transistor.fm/s/17315a12){:target="_blank" rel="noopener"}

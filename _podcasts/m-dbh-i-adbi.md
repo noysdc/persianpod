@@ -28,10 +28,9 @@ published: true
 شرح آثار ادبی به کوشش دکتر محمّدامین احمدپور کلیله و دمنه شاهنامه بوستان https://t.me/Madobahadabi
 
 ## تازه‌ترین قسمت‌ها
-
-- [شرح کلیله و دمنه جلسه‌ی پنجاه و نهم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e1rlop7){:target="_blank" rel="noopener"}
-- [شرح کلیله و دمنه جلسه‌ی پنجاه و هشتم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e1rbc1p){:target="_blank" rel="noopener"}
-- [شرح کلیله و دمنه جلسه‌ی پنجاه و هفتم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e1r0vq4){:target="_blank" rel="noopener"}
+- [شرح کلیله و دمنه جلسه‌ی هشتادم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e3b69jc){:target="_blank" rel="noopener"}
+- [شرح کلیله و دمنه جلسه‌ی هفتاد و نهم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e3b69ii){:target="_blank" rel="noopener"}
+- [شرح کلیله و دمنه جلسه‌ی هفتاد و هشتم](https://podcasters.spotify.com/pod/show/ashkankiani75/episodes/ep-e3b69ib){:target="_blank" rel="noopener"}
 
 ---
 

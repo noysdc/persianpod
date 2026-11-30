@@ -26,10 +26,9 @@ published: true
 پادکست باران سفریست به درون ذهن. اینکه ذهن ما چطور تصمیم می گیره، چطور انتخاب می کنه، چطور فریب می خوره و چطور برامون باور می سازه.در این پادکست، تلاش خواهم کرد که این مکانیزمها و راههای نجات از اشتباهات ذهن رو معرفی کنم.من پوریا احمدی پور هستم و به پادکست باران خوش اومدید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود شانزدهم: اطلاعیه دوره جهش 4 و دوره جریان](https://shows.acast.com/baran-or-brn/episodes/4){:target="_blank" rel="noopener"}
-- [اپیزود پانزدهم: چطور تغییر قصه شما، زندگی شما رو عوض می کنه](https://shows.acast.com/baran-or-brn/episodes/6890355ac6d705dd3a6a250a){:target="_blank" rel="noopener"}
-- [اپیزود چهاردهم: یاهو؛ غولی که همه چیز داشتن به جز دل سپردن به مسیر](https://shows.acast.com/baran-or-brn/episodes/687c8b4dba3cbb938c1ae539){:target="_blank" rel="noopener"}
+- [اپیزود هفتم: شیب لغزنده](https://shows.acast.com/baran-or-brn/episodes/6b01db394f7f96174d1e860c){:target="_blank" rel="noopener"}
+- [اپیزود ششم: چطور لویاتان را مهار کنیم؟](https://shows.acast.com/baran-or-brn/episodes/6aed6fa32cf7bf4244877827){:target="_blank" rel="noopener"}
+- [اپیزود پنجم: دولت قدرتمند یا هنجارها؟](https://shows.acast.com/baran-or-brn/episodes/6abc4b33e1bd8d0f19b88dbe){:target="_blank" rel="noopener"}
 
 ---
 

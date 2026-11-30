@@ -26,10 +26,9 @@ published: true
 غزل حافظ
 
 ## تازه‌ترین قسمت‌ها
-
-- [شعری زیبا از پروین](https://anchor.fm/bahaar/episodes/ep-etkl0c){:target="_blank" rel="noopener"}
-- [خورشید آرزو](https://anchor.fm/bahaar/episodes/ep-epigkr){:target="_blank" rel="noopener"}
-- [خاطره](https://anchor.fm/bahaar/episodes/ep-eotp9i){:target="_blank" rel="noopener"}
+- [شعری زیبا از پروین](https://podcasters.spotify.com/pod/show/bahaar/episodes/ep-etkl0c){:target="_blank" rel="noopener"}
+- [خورشید آرزو](https://podcasters.spotify.com/pod/show/bahaar/episodes/ep-epigkr){:target="_blank" rel="noopener"}
+- [خاطره](https://podcasters.spotify.com/pod/show/bahaar/episodes/ep-eotp9i){:target="_blank" rel="noopener"}
 
 ---
 

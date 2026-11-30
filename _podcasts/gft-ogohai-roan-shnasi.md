@@ -27,7 +27,6 @@ published: true
 در برنامه گفت و گوهای روانشناسی دکتر ملک‌افضلی هر هفته درباره‌ی یک از مفاهیم و مشکلات روان‌شناختی صحبت می‌کنند و راه‌کارهایی ارئه می‌دهند
 
 ## تازه‌ترین قسمت‌ها
-
 - [#82 - هنر عشق ورزیدن - قسمت ششم](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgND-3aGpCwyiAQdsaWJyYXJ5/episodes/bf43d310-2369-4e29-a680-d2548cee8247){:target="_blank" rel="noopener"}
 - [#81 - هنر عشق ورزیدن - قسمت پنجم](https://www.radiobamdad.com/drmalekafzali){:target="_blank" rel="noopener"}
 - [#80 - هنر عشق ورزیدن - قسمت چهارم](https://www.radiobamdad.com/drmalekafzali){:target="_blank" rel="noopener"}

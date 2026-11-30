@@ -26,10 +26,9 @@ published: true
 مجموعه کامل کتاب صوتی هری پاتر هری پاتر و سنگ جادو هری پاتر و تالار اسرار هری پاتر و زندانی آزکابان هری پاتر و جام آتش هری پاتر و محفل ققنوس هری پاتر و شاهزاده هری پاتر و یادگاران مرگ
 
 ## تازه‌ترین قسمت‌ها
-
-- [توضیحات درباره هری پاتر و جام آتش بخش اول](https://podcasters.spotify.com/pod/show/begoshcast/episodes/ep-e2avuj4){:target="_blank" rel="noopener"}
-- [هری پاتر و زندانی آزکابان فصل بیست و دوم (قسمت پایانی)](https://podcasters.spotify.com/pod/show/begoshcast/episodes/ep-e28g2gg){:target="_blank" rel="noopener"}
-- [هری پاتر و زندانی آزکابان فصل بیست و یکم قسمت دو](https://podcasters.spotify.com/pod/show/begoshcast/episodes/ep-e28a9rg){:target="_blank" rel="noopener"}
+- [هری پاتر و جام آتش - فصل شانزدهم](https://podcasters.spotify.com/pod/show/begoshcast/episodes/--e374lgl){:target="_blank" rel="noopener"}
+- [هری پاتر و جام آتش - فصل پانزدهم](https://podcasters.spotify.com/pod/show/begoshcast/episodes/--e36rnmr){:target="_blank" rel="noopener"}
+- [هری پاتر و جام آتش - فصل چهاردهم](https://podcasters.spotify.com/pod/show/begoshcast/episodes/--e36itbo){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 یکی از بخش‌های مختلف بولتن آیه‌های ملکوت است که در آن تلاش می‌شود در مورد موضوع هر شماره یک یا چند بیان از آثار بهائی عرضه شود تا بیشتر با نظرات و ایده‌های آیین بهائی آشنا شوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [آیه‌های ملکوت - قسمت۵۴](https://share.transistor.fm/s/77191ce5){:target="_blank" rel="noopener"}
 - [آیه‌های ملکوت - قسمت۵۳](https://share.transistor.fm/s/0f78ab09){:target="_blank" rel="noopener"}
 - [آیه‌های ملکوت - قسمت۵۲](https://share.transistor.fm/s/dfbea38b){:target="_blank" rel="noopener"}

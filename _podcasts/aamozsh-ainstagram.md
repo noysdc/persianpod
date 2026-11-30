@@ -26,7 +26,6 @@ published: true
 آموزش اقیانوسه و ما میخواییم قطره ای از این اقیانوس باشیم... وبسایت ما: https://inbo.ir
 
 ## تازه‌ترین قسمت‌ها
-
 - [امنیت اینستاگرام](https://shenoto.com/album/podcast/44190/%D8%A7%D9%85%D9%86%DB%8C%D8%AA%20%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85){:target="_blank" rel="noopener"}
 - [فالوور اینستاگرام - فالوور فیک برای کسب و کار ها چه سودی دارد؟](https://shenoto.com/album/podcast/134962/%D9%81%D8%A7%D9%84%D9%88%D9%88%D8%B1%20%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%20-%20%D9%81%D8%A7%D9%84%D9%88%D9%88%D8%B1%20%D9%81%DB%8C%DA%A9%20%D8%A8%D8%B1%D8%A7%DB%8C%20%DA%A9%D8%B3%D8%A8%20%D9%88%20%DA%A9%D8%A7%D8%B1%20%D9%87%D8%A7%20%DA%86%D9%87%20%D8%B3%D9%88%D8%AF%DB%8C%20%D8%AF%D8%A7%D8%B1%D8%AF%D8%9F){:target="_blank" rel="noopener"}
 - [فالوور اینستاگرام - فالوور فیک اینستاگرام چیست؟](https://shenoto.com/album/podcast/134569/%D9%81%D8%A7%D9%84%D9%88%D9%88%D8%B1%20%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%20-%20%D9%81%D8%A7%D9%84%D9%88%D9%88%D8%B1%20%D9%81%DB%8C%DA%A9%20%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%20%DA%86%DB%8C%D8%B3%D8%AA%D8%9F){:target="_blank" rel="noopener"}

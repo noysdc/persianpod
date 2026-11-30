@@ -26,7 +26,6 @@ published: true
 اینجا نکات و اتفاقاتِ جذاب و شنیدنیِ پشتِ پرده‌ی هر فیلم رو تعریف میکنیم. برای گوش دادن لطفا فیلترشکن روشن کنید ❤️⚡️ ریحانه | امیرحسین
 
 ## تازه‌ترین قسمت‌ها
-
 - [Adolescence | نوجوانی](https://podcasters.spotify.com/pod/show/cinemaspoiler/episodes/Adolescence-e36jphu){:target="_blank" rel="noopener"}
 - [The Silence of the Lambs | سکوت بره‌ها](https://podcasters.spotify.com/pod/show/cinemaspoiler/episodes/The-Silence-of-the-Lambs-e35qgqd){:target="_blank" rel="noopener"}
 - [The Dark Knight | شوالیه تاریکی](https://podcasters.spotify.com/pod/show/cinemaspoiler/episodes/The-Dark-Knight-e35qglu){:target="_blank" rel="noopener"}

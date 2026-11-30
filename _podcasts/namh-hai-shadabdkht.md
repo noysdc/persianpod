@@ -27,7 +27,6 @@ published: true
 شاداب‌دخت چند سالی می‌شود که با چمدانی پر از خاطره از شهرش کوچ کرده‌. در این مجموعه، او از روزهایی که گذشته، از غربت خودش و آدم‌های اطرافش در سرزمین‌اش می‌گوید؛ از خاطراتی که شاید شما هم تجربه‌اش را داشته‌اید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۶. غزل خداحافظی](https://share.transistor.fm/s/68e96e88){:target="_blank" rel="noopener"}
 - [۲۵. نوروز (قسمت دوم)](https://share.transistor.fm/s/b42249df){:target="_blank" rel="noopener"}
 - [۲۴. نوروز (قسمت اول)](https://share.transistor.fm/s/c6593712){:target="_blank" rel="noopener"}

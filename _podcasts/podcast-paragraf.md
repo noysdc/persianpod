@@ -27,7 +27,6 @@ published: true
 در هر قسمت از پاراگراف خیلی کوتاه در مورد موضوع روز بولتن صحبت می‌شود. پاراگراف دریچه‌ای است برای ورود به موضوع روز بولتن.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۵۴ - فقر فرهنگی](https://share.transistor.fm/s/492b4aeb){:target="_blank" rel="noopener"}
 - [قسمت ۵۳ - مدرسه](https://share.transistor.fm/s/b468f0f7){:target="_blank" rel="noopener"}
 - [قسمت ۵۲ - تولد](https://share.transistor.fm/s/e5bce386){:target="_blank" rel="noopener"}

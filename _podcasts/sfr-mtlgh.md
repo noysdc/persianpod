@@ -26,7 +26,6 @@ published: true
 سفر مطلق، گفت و گویی درونی است که هرکدام از ما شاید هر روز با خودمان داریم. گفت و گو برای سوالی که پاسخ به آن ساده نیست. چگونه سفری ترتیب دهیم تا صفر را که یک دایره بی معناست، به عددی قابل شمارش تبدیل کنیم. صفر، همان صدا یا خواسته درونی است که همواره در وجود ما در حال چرخش است و تنها با سفر است که میتوان از خیال صفر به واقعیت رسید
 
 ## تازه‌ترین قسمت‌ها
-
 - [سفر بیست و ششم، همسفر با زهره کمساری](https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2p8rh5){:target="_blank" rel="noopener"}
 - [سفر بیست و پنجم، همسفر با رضا سحرخیز](https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2nn12q){:target="_blank" rel="noopener"}
 - [سفر بیست و چهار، همسفر با موسی ربانی](https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2msvkp){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 داستان بتهوون، تاریخ کوچک ”شنیدن موسیقی” در روزگار پرآشوب ایران است.پیشکش گروه همیشه در میان به هر آن‌ کس که فرهنگ وطن اوست
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیو بتهوون | آداجیو، آهسته با خاطرات (۲)](https://www.spreaker.com/episode/radyw-bthwwn-adajyw-ahsth-ba-khatrat-2--72964811){:target="_blank" rel="noopener"}
 - [رادیو بتهوون | آداجیو، آهسته با خاطرات (۱)](https://www.spreaker.com/episode/radyw-bthwwn-adajyw-ahsth-ba-khatrat-1--72964810){:target="_blank" rel="noopener"}
 - [رادیو بتهوون | اورتور، ترجمه تصویر به موسیقی](https://www.spreaker.com/episode/radyw-bthwwn-awrtwr-trjmh-tswyr-bh-mwsyqy--72964815){:target="_blank" rel="noopener"}

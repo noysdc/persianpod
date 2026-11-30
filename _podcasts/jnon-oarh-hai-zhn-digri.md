@@ -26,7 +26,6 @@ published: true
 جنون‌واره‌های ذهن دیگری
 
 ## تازه‌ترین قسمت‌ها
-
 - [سودای شنیده شدن](https://podcasters.spotify.com/pod/show/amir-peimanfard/episodes/ep-e13445l){:target="_blank" rel="noopener"}
 - [عشق در یک نگاه](https://podcasters.spotify.com/pod/show/amir-peimanfard/episodes/ep-ei30gc){:target="_blank" rel="noopener"}
 - [ترک شده](https://podcasters.spotify.com/pod/show/amir-peimanfard/episodes/ep-eh0ohs){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 Masoud Behnoud's podcast which began in 2005, produced by Hossein Derakhshan.
 
 ## تازه‌ترین قسمت‌ها
-
 - [«نوارهای نور» (نوار دوازدهم)](https://podcasters.spotify.com/pod/show/behnoud-digar/episodes/ep-e2nb45h){:target="_blank" rel="noopener"}
 - [«چشم‌ها به آسمان» (نوار یازدهم)](https://podcasters.spotify.com/pod/show/behnoud-digar/episodes/ep-e2muhhq){:target="_blank" rel="noopener"}
 - [«سینه‌سرخ‌های خاموش» (نوار دهم)](https://podcasters.spotify.com/pod/show/behnoud-digar/episodes/ep-e2mkei6){:target="_blank" rel="noopener"}

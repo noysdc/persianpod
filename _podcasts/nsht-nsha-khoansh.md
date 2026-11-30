@@ -25,10 +25,9 @@ published: true
 جستاری در پدیده فرار مغزها
 
 ## تازه‌ترین قسمت‌ها
-
-- نشت نشا، پایان (نشاطنامه)
-- نشت نشا، سخن آخر و موخره-16
-- نشت نشا، چه باید کرد؟-15
+- [نشت نشا، پایان (نشاطنامه)](https://s3.castbox.fm/7a/b1/33/7023f94d1982253d5f12ead93b.m4a){:target="_blank" rel="noopener"}
+- [نشت نشا، سخن آخر و موخره-16](https://s3.castbox.fm/e9/17/87/56decd49d9979db1dfe64c143e.m4a){:target="_blank" rel="noopener"}
+- [نشت نشا، چه باید کرد؟-15](https://s3.castbox.fm/07/a2/cb/fab70b4bbbbbcc6cde3bc85073.m4a){:target="_blank" rel="noopener"}
 
 ---
 

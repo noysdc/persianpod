@@ -27,10 +27,9 @@ published: true
 اینجا شعرهای علی اکبر یاغی تبار را با صدای خودش خواهیم شنید.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzkبرای تبلیغات صوتی و اسپانسرینگ پادکست‌های فارسی، به شنوتو مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
+- [علی‌اکبر یاغی‌تبار | واژه‌ها واژه‌های بی مصرف](https://shenoto.com/album/podcast/1899828/%D8%B9%D9%84%DB%8C%E2%80%8C%D8%A7%DA%A9%D8%A8%D8%B1%20%DB%8C%D8%A7%D8%BA%DB%8C%E2%80%8C%D8%AA%D8%A8%D8%A7%D8%B1%20%7C%20%D9%88%D8%A7%DA%98%D9%87%E2%80%8C%D9%87%D8%A7%20%D9%88%D8%A7%DA%98%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A8%DB%8C%20%D9%85%D8%B5%D8%B1%D9%81){:target="_blank" rel="noopener"}
 - [علی اکبر یاغی‌تبار | رواق | نسخه اول](https://shenoto.com/album/podcast/1848761/%D8%B9%D9%84%DB%8C%20%D8%A7%DA%A9%D8%A8%D8%B1%20%DB%8C%D8%A7%D8%BA%DB%8C%E2%80%8C%D8%AA%D8%A8%D8%A7%D8%B1%20%7C%20%D8%B1%D9%88%D8%A7%D9%82%20%7C%20%D9%86%D8%B3%D8%AE%D9%87%20%D8%A7%D9%88%D9%84){:target="_blank" rel="noopener"}
-- [علی اکبر یاغی‌تبار | گور دسته‌جمعی انسان](https://shenoto.com/album/podcast/1848751/%D8%B9%D9%84%DB%8C%20%D8%A7%DA%A9%D8%A8%D8%B1%20%DB%8C%D8%A7%D8%BA%DB%8C%E2%80%8C%D8%AA%D8%A8%D8%A7%D8%B1%20%7C%20%DA%AF%D9%88%D8%B1%20%D8%AF%D8%B3%D8%AA%D9%87%E2%80%8C%D8%AC%D9%85%D8%B9%DB%8C%20%D8%A7%D9%86%D8%B3%D8%A7%D9%86){:target="_blank" rel="noopener"}
-- [علی اکبر یاغی‌تبار | وصیت](https://shenoto.com/album/podcast/1848757/%D8%B9%D9%84%DB%8C%20%D8%A7%DA%A9%D8%A8%D8%B1%20%DB%8C%D8%A7%D8%BA%DB%8C%E2%80%8C%D8%AA%D8%A8%D8%A7%D8%B1%20%7C%20%D9%88%D8%B5%DB%8C%D8%AA){:target="_blank" rel="noopener"}
+- [علی اکبر یاغی‌تبار | داش آکل](https://shenoto.com/album/podcast/1848760/%D8%B9%D9%84%DB%8C%20%D8%A7%DA%A9%D8%A8%D8%B1%20%DB%8C%D8%A7%D8%BA%DB%8C%E2%80%8C%D8%AA%D8%A8%D8%A7%D8%B1%20%7C%20%D8%AF%D8%A7%D8%B4%20%D8%A2%DA%A9%D9%84){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 ه قول آتاتورک:" یک زبان جدید یعنی یک انسان جدید" و هر انسان جدید یعنی یک زندگی جدید. و من اینجام که در مورد زبان ترکی تموم اونچه که تو این بیست و خورده‌ای سال اندوختم با شما درمیون بزارم. نمیتونم سختی و موانع رو به طور کل از بین ببرم ولی برای اینکه بتونید راحت‌تر از پس موانع بربیاید تمام تلاشم رو میکنم.
 
 ## تازه‌ترین قسمت‌ها
-
-- اپیزد دوازدهم - babamı istiyorum
-- bugün pazar-اپیزد یازدهم
-- GEÇ KALMAYIN اپیزد دهم _ بازخوانی داستان
+- [اپیزد دوازدهم - babamı istiyorum](https://s3.castbox.fm/6b/d5/b4/3a8f2841928f605e976961c93a.mp3){:target="_blank" rel="noopener"}
+- [bugün pazar-اپیزد یازدهم](https://s3.castbox.fm/6b/02/34/5e3d854c3ba58d73a3d3bd6d2d.mp3){:target="_blank" rel="noopener"}
+- [GEÇ KALMAYIN اپیزد دهم _ بازخوانی داستان](https://s3.castbox.fm/65/18/78/ebf7ed48febc62fb9cfa6b28ed.mp3){:target="_blank" rel="noopener"}
 
 ---
 

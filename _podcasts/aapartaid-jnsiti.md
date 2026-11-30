@@ -24,10 +24,9 @@ published: true
 # آپارتاید جنسیتی
 
 ## تازه‌ترین قسمت‌ها
-
-- [پنج سال پس از بازگشت طالبان؛ روایت خالده نصیری از دو دوره سرکوب و مقاومت](https://podcast.thermmedia.com/podcast/%d9%be%d9%86%d8%ac-%d8%b3%d8%a7%d9%84-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%b7%d8%a7%d9%84%d8%a8%d8%a7%d9%86%d8%9b-%d8%b1%d9%88%d8%a7%db%8c%d8%aa-%d8%ae%d8%a7%d9%84%d8%af/){:target="_blank" rel="noopener"}
-- [زنان ورزشکار افغانستان؛ از زمین بازی تا میدان مبارزه](https://podcast.thermmedia.com/podcast/%d8%b2%d9%86%d8%a7%d9%86-%d9%88%d8%b1%d8%b2%d8%b4%da%a9%d8%a7%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d8%9b-%d8%a7%d8%b2-%d8%b2%d9%85%db%8c%d9%86-%d8%a8%d8%a7%d8%b2%db%8c-%d8%aa/){:target="_blank" rel="noopener"}
-- [«اصولنامه تفریق زوجین»؛ محدودسازی حقوق زنان با پوشش قانون](https://podcast.thermmedia.com/podcast/%d8%a7%d8%b5%d9%88%d9%84%d9%86%d8%a7%d9%85%d9%87-%d8%aa%d9%81%d8%b1%db%8c%d9%82-%d8%b2%d9%88%d8%ac%db%8c%d9%86%d8%9b-%d9%85%d8%ad%d8%af%d9%88%d8%af%d8%b3%d8%a7%d8%b2%db%8c-%d8%ad%d9%82/){:target="_blank" rel="noopener"}
+- [خشونت علیه زنان در افغانستان | از شنیده‌شدن تا حق تصمیم‌گیری](https://podcast.thermmedia.com/podcast/%d8%ae%d8%b4%d9%88%d9%86%d8%aa-%d8%b9%d9%84%db%8c%d9%87-%d8%b2%d9%86%d8%a7%d9%86-%d8%af%d8%b1-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86-%d8%a7%d8%b2-%d8%b4%d9%86%db%8c%d8%af%d9%87/){:target="_blank" rel="noopener"}
+- [خشونت خانوادگی و دسترسی زنان به عدالت | از فشار برای سکوت تا دادخواهی](https://podcast.thermmedia.com/podcast/%d8%ae%d8%b4%d9%88%d9%86%d8%aa-%d8%ae%d8%a7%d9%86%d9%88%d8%a7%d8%af%da%af%db%8c-%d9%88-%d8%af%d8%b3%d8%aa%d8%b1%d8%b3%db%8c-%d8%b2%d9%86%d8%a7%d9%86-%d8%a8%d9%87-%d8%b9%d8%af%d8%a7%d9%84%d8%aa/){:target="_blank" rel="noopener"}
+- [زنان تجارت‌پیشهٔ افغانستان؛ فاصلهٔ کار تا آزادی اقتصادی](https://podcast.thermmedia.com/podcast/%d8%b2%d9%86%d8%a7%d9%86-%d8%aa%d8%ac%d8%a7%d8%b1%d8%aa%d9%be%db%8c%d8%b4%d9%87%d9%94-%d8%a7%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86%d8%9b-%d9%81%d8%a7%d8%b5%d9%84%d9%87%d9%94-%da%a9/){:target="_blank" rel="noopener"}
 
 ---
 

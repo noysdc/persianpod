@@ -27,10 +27,9 @@ published: true
 «راز»و«مه» دو باد هستند؛یکی از جنوب شرق می آید و دیگری از فراز کوه های البرز و در یک جا به هم می رسند که خاطرات مشترکی از آنجا دارند ...🌬🎙در فصل اول به داستانهای که در منطقه دشت قزوین اتفاق افتاده و در تاریخ ایران تاثیر داشته می‌گوییم و به زودی در فصل دوم داستانهایی از سراسر ایران و یا حتی جهان روایت می‌کنیم.Instagram: https://instagram.com/razomehcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سیزدهم؛ اهل هـوا](https://shows.acast.com/razomehcast/episodes/641863ac272dc50011e8b4e5){:target="_blank" rel="noopener"}
 - [اپیزود دوازدهم؛ پسران سندباد](https://shows.acast.com/razomehcast/episodes/pesaransandbad){:target="_blank" rel="noopener"}
-- [زن،زندگی،آزادی](https://shows.acast.com/razomehcast/episodes/634083b870ee480012884b7c){:target="_blank" rel="noopener"}
+- [میان اپیزود اول؛ نشتیفان](https://shows.acast.com/razomehcast/episodes/nshtifan){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 مهم نیست قبلا آموزش زبان فرانسه رو شروع کردید یا نه. شما می‌تونید با مصطفی شالچی قدم به قدم و به صورت کاربردی زبان فرانسه رو یاد بگیرید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [آب‌وهوا به زبان فرانسه: واژگان و جملات ساده برای مکالمه – درس ۱۸ (A1)](https://redcircle.com/shows/62175cf4-ef36-424f-a73a-52bd3775511c/episodes/75be5680-a297-4073-8a0a-5ecd1aec713f){:target="_blank" rel="noopener"}
 - [چطور آدرس بپرسیم یا مسیر رو پیدا کنیم؟ راهنمای مکالمه در خیابان – درس ۱۷ (A1)](https://redcircle.com/shows/62175cf4-ef36-424f-a73a-52bd3775511c/episodes/d520aad9-dbed-448f-8715-7e9fd358996f){:target="_blank" rel="noopener"}
 - [چطور در کافه یا رستوران فرانسوی سفارش بدیم؟ – درس ۱۶ (A1)](https://redcircle.com/shows/62175cf4-ef36-424f-a73a-52bd3775511c/episodes/4414271e-cd66-4803-bd8f-4f34862c14b6){:target="_blank" rel="noopener"}

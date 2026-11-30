@@ -26,7 +26,6 @@ published: true
 پادکست معرفی و نقد فیلم
 
 ## تازه‌ترین قسمت‌ها
-
 - [بررسی فیلم های اسکاری - قسمت 2 | Academy Award Nominees](https://podcasters.spotify.com/pod/show/cinema-overdose/episodes/---2--Academy-Award-Nominees-e2hfavj){:target="_blank" rel="noopener"}
 - [S2-E7) قسمت اول بررسی فیلم های اسکار 2024](https://podcasters.spotify.com/pod/show/cinema-overdose/episodes/S2-E7-------2024-e2gvcu2){:target="_blank" rel="noopener"}
 - [S2-E6) Society of the Snow (2023) | انجمن برف](https://podcasters.spotify.com/pod/show/cinema-overdose/episodes/S2-E6-Society-of-the-Snow-2023-e2gn45m){:target="_blank" rel="noopener"}

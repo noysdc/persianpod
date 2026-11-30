@@ -26,10 +26,9 @@ published: true
 اینجا قرار است موسیقی متن های ایرانی و خارجی را با شما به اشتراک بگذاریم
 
 ## تازه‌ترین قسمت‌ها
-
-- [موسیقی فیلم وداع The Farewell](https://anchor.fm/mosighimatn/episodes/The-Farewell-e19ue9u){:target="_blank" rel="noopener"}
-- [موسیقی متن فیلم عصبانی نیستم](https://anchor.fm/mosighimatn/episodes/ep-e19j07b){:target="_blank" rel="noopener"}
-- [( Manchester by the sea ) موسیقی فیلم منچستر کنار دریا](https://anchor.fm/mosighimatn/episodes/Manchester-by-the-sea-e199cu4){:target="_blank" rel="noopener"}
+- [جعبه موزیکال سریال بازماندگان \[ The Leftovers \]](https://podcasters.spotify.com/pod/show/mosighimatn/episodes/The-Leftovers-e1mk3q9){:target="_blank" rel="noopener"}
+- [موسیقی متن فیلم یه حبه قند](https://podcasters.spotify.com/pod/show/mosighimatn/episodes/ep-e1j5a0f){:target="_blank" rel="noopener"}
+- [موسیقی فیلم وداع The Farewell](https://podcasters.spotify.com/pod/show/mosighimatn/episodes/The-Farewell-e19ue9u){:target="_blank" rel="noopener"}
 
 ---
 

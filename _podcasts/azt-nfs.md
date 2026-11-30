@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 7
-- تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 6
-- تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 5
+- [تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 7](https://s3.castbox.fm/23/e4/87/08d8d64f709340ad60abc79a04.mp3){:target="_blank" rel="noopener"}
+- [تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 6](https://s3.castbox.fm/ba/1f/c5/1691fa4554ba3110794dc2c0dd.mp3){:target="_blank" rel="noopener"}
+- [تقویت تضمینی عزت نفس و اعتماد به نفس قسمت 5](https://s3.castbox.fm/84/2e/0e/edf694437a8d7368429d31d684.mp3){:target="_blank" rel="noopener"}
 
 ---
 

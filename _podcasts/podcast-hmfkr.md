@@ -27,7 +27,6 @@ published: true
 Hadi and Hamidreza talking about entrepreneurship
 
 ## تازه‌ترین قسمت‌ها
-
 - [وحید کریمانه - فول فکر](https://hearthis.at/hamfekr/hamfekrs04e01/){:target="_blank" rel="noopener"}
 - [سیامک مختاری](https://hearthis.at/hamfekr/hamfekrs04e0final/){:target="_blank" rel="noopener"}
 - [برادران شاهبندی - بامارو](https://hearthis.at/hamfekr/hamfekrs04e02v11/){:target="_blank" rel="noopener"}

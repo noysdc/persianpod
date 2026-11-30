@@ -26,7 +26,6 @@ published: true
 در این برنامه، خسرو معتضد وقایع شهریور ماه سال 1320 را بررسی و اِشغال ایران توسط متّفقین را روایت می‌كند.زمان پخش برنامه از رادیو ایران: جمعه‌ها ساعت 11:30 به مدت 25 دقیقه تهیه كننده: ریحانه یزدان دوستكارشناس: خسرو معتضدhttp://iranseda.irhttp://radioiran.ir
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۰](http://iranseda.ir){:target="_blank" rel="noopener"}
 - [۹](http://iranseda.ir){:target="_blank" rel="noopener"}
 - [۸](http://iranseda.ir){:target="_blank" rel="noopener"}

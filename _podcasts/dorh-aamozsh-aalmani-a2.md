@@ -26,7 +26,6 @@ published: true
 دوره A2 | آلمانی برای نوآموزان: در قسمت دوم هم نیکو که جوانی اهل اسپانیاست با چالش‌های مختلف زندگی روزمره در آلمان روبروست. او را همراهی کن و از طریق ویدیو، فایل‌های صوتی و تمرین‌های ویژه دستور زبان و واژگان می‌توانی به راحتی آلمانی بیاموز.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Auf Wohnungssuche](https://learngerman.dw.com/fa-ir/auf-wohnungssuche/l-48168207?maca=per-DKpodcast_nicosweg_A2_video_per-35813-xml-mrss){:target="_blank" rel="noopener"}
 - [Kinder](https://learngerman.dw.com/fa-ir/kinder/l-47639589?maca=per-DKpodcast_nicosweg_A2_video_per-35813-xml-mrss){:target="_blank" rel="noopener"}
 - [Mein Bankkonto](https://learngerman.dw.com/fa-ir/mein-bankkonto/l-47287701?maca=per-DKpodcast_nicosweg_A2_video_per-35813-xml-mrss){:target="_blank" rel="noopener"}

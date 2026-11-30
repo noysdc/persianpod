@@ -26,7 +26,6 @@ published: true
 اگر انتقاد یا پیشنهادی داشتید به آیدی تلگرام @rez_abdoli ارسال کنید.ممنون
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل آخر](https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi416){:target="_blank" rel="noopener"}
 - [فصل ۱۲](https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi40u){:target="_blank" rel="noopener"}
 - [فصل ۱۱](https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi40e){:target="_blank" rel="noopener"}

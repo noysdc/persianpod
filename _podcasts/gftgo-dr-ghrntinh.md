@@ -27,7 +27,6 @@ published: true
 در این مجموعه برنامه که به صورت نمایش‌های ساده رادیویی تهیه شده نوه و پدربزرگش درباره یکی از روش‌های مخصوص بهائیان یعنی رهیز از مداخله در امور سیاسی به گفتگو می نشینند. و دلیل این نوع تفکر مورد بررسی قرار می گردد. شنبه ها از رادیو پیام دوست
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۳ - مدیریت پول](https://share.transistor.fm/s/5532c765){:target="_blank" rel="noopener"}
 - [قسمت ۱۲ - سیاست و زندگی مردم](https://share.transistor.fm/s/eb1533f9){:target="_blank" rel="noopener"}
 - [قسمت ۱۱ - جنگ یا صلح](https://share.transistor.fm/s/cde0f23a){:target="_blank" rel="noopener"}

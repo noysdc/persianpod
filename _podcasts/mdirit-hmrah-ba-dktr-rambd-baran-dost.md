@@ -26,7 +26,6 @@ published: true
 به عنوان یک محقق ، مشاور تائید صلاحیت دار (CMC) استاد دانشگاه و سخنران حرفه ای در حوزه موضوعات مدیریتی مایلم نتیجه سالها تلاشم را در اختیار شما قرار بدهم. یقین دارم که از آنها بهره مند شده و با بکارگیری آنها دستاوردهایی عالی خواهید داشت.
 
 ## تازه‌ترین قسمت‌ها
-
 - [لایو اینستاگرام ۹۹۰۱۱۳ نقش کارتیمی در بهبود کسب و کارهای کوچک](https://podcasters.spotify.com/pod/show/rambod-barandoust/episodes/ep-euhk41){:target="_blank" rel="noopener"}
 - [قسمت سوم گفتگوی کار تیمی با رضا جوشن](https://podcasters.spotify.com/pod/show/rambod-barandoust/episodes/ep-eu2jr2){:target="_blank" rel="noopener"}
 - [فایل صوتی برنامه زنده( لایو ) اینستاگرامی تاریخ ۹۹۱۲۰۴](https://podcasters.spotify.com/pod/show/rambod-barandoust/episodes/ep-eton8u){:target="_blank" rel="noopener"}

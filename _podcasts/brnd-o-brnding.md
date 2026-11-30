@@ -27,10 +27,9 @@ published: true
 آموزش برندسازی به زبان ساده و کاربردی از انتخاب نام تا طلوع برند www.brandoxin.com insta: @rezazarini.ir Dr. R.Xarini
 
 ## تازه‌ترین قسمت‌ها
-
-- [چرا دوره کارآموزی در ایران حذف شد؟](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e2usshh){:target="_blank" rel="noopener"}
-- [انتخاب اسم در سی دقیقه](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e2tplts){:target="_blank" rel="noopener"}
-- [افزایش فروش با ریبرندینگ](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e2kvhps){:target="_blank" rel="noopener"}
+- [انقراض امپراطوری حاجی‌ها!](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e3kru4t){:target="_blank" rel="noopener"}
+- [آموزش مدیریت رشد برند در شرایط جنگ و بحران](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e3jliif){:target="_blank" rel="noopener"}
+- [خلق نام برند با هوش مصنوعی](https://podcasters.spotify.com/pod/show/brandoxin/episodes/ep-e381jqu){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 این پادکست اطلاعات جامعی درباره ی معماری ایرانی به شنونده می دهد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [معماری ایرانی: بخش سیزدهم: آتشکده](https://anchor.fm/minoo-salmanian/episodes/ep-e1dh803){:target="_blank" rel="noopener"}
-- [معماری ایرانی: بخش دوازدهم: کلیسا](https://anchor.fm/minoo-salmanian/episodes/ep-e1cl7hc){:target="_blank" rel="noopener"}
-- [معماری ایرانی: بخش یازدهم: معبد آناهید، پادیاو و مهرابه](https://anchor.fm/minoo-salmanian/episodes/ep-e1c3654){:target="_blank" rel="noopener"}
+- [معماری ایرانی: بخش سیزدهم: آتشکده](https://podcasters.spotify.com/pod/show/minoo-salmanian/episodes/ep-e1dh803){:target="_blank" rel="noopener"}
+- [معماری ایرانی: بخش دوازدهم: کلیسا](https://podcasters.spotify.com/pod/show/minoo-salmanian/episodes/ep-e1cl7hc){:target="_blank" rel="noopener"}
+- [معماری ایرانی: بخش یازدهم: معبد آناهید، پادیاو و مهرابه](https://podcasters.spotify.com/pod/show/minoo-salmanian/episodes/ep-e1c3654){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 فرصت گفتگو
 
 ## تازه‌ترین قسمت‌ها
-
+- [تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی](https://www.spreaker.com/episode/tsmym-skht-bray-sg-w-grbh-ha-bh-smt-hnd-ya-alman-hshtak-ba-dktr-pyam-mhby--76681647){:target="_blank" rel="noopener"}
+- [چرا باید مصرف تریاک در ایران آزاد شود؟| هشت‌تاک باعباس دیلمی‌زاده، مدیرعامل جمعیت خیریه تولد دوباره](https://www.spreaker.com/episode/chra-bayd-msrf-tryak-dr-ayran-azad-shwd-hsht-tak-ba-bas-dylmy-zadh-mdyr-aml-jm-yt-khyryh-twld-dwbarh--76400916){:target="_blank" rel="noopener"}
 - [بالاخره پرواز کردم | هشتاک با فاطمه توسلی؛ ژیمناستیک‌کار ترامپولین بازی‌های آسیایی ناگویا](https://www.spreaker.com/episode/balakhrh-prwaz-krdm-hshtak-ba-fatmh-twsly-zhymnastyk-kar-trampwlyn-bazy-hay-asyayy-nagwya--76133766){:target="_blank" rel="noopener"}
-- [اعتیاد چه بر سینمای ما آورد؟ | هشتاک با با احمد طالبی‌نژاد منتقد سینما](https://www.spreaker.com/episode/a-tyad-chh-br-synmay-ma-awrd-hshtak-ba-ba-ahmd-talby-nzhad-mntqd-synma--75960288){:target="_blank" rel="noopener"}
-- [مشت زنی در رینگ ترجمه | هشتاک درباره ی ذبیح الله منصوری](https://www.spreaker.com/episode/msht-zny-dr-ryng-trjmh-hshtak-drbarh-y-dhbyh-allh-mnswry--75692251){:target="_blank" rel="noopener"}
 
 ---
 

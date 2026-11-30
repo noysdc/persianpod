@@ -26,10 +26,9 @@ published: true
 ما قصد داریم با کمک شما همراهان عزیز،در هر قسمت به موضوعی خاص در علم روانشناسی بپردازیم و در هر قسمت جواب بعضی از سوالات متداول را از .نگاه متخصصین این رشته به شما انتقال بدهیم www.behravangroup.com
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 14 Betrayal خیانت
-- Episode 13 Dividing tasks تقسیم وظایف بین زن و مرد
-- Episode 12 suicide خودکشی
+- [Episode 14  Betrayal خیانت](https://s3.castbox.fm/00/03/e9/c82e944a38a6a9b9cac280507e.mp3){:target="_blank" rel="noopener"}
+- [Episode 13 Dividing tasks تقسیم وظایف بین زن و مرد](https://s3.castbox.fm/2d/04/e7/ccee08442b8496463886612235.mp3){:target="_blank" rel="noopener"}
+- [Episode 12  suicide خودکشی](https://s3.castbox.fm/67/e6/dc/a3f7244eea8fb7e1e1817507b1.mp3){:target="_blank" rel="noopener"}
 
 ---
 

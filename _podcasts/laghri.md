@@ -25,10 +25,9 @@ published: true
 ما تیم آموزشی در این وبسایت قصد داریم جدید‌ترین و به روز ترین مباحث آموزش مهارت‌های ده گانه زندگی ، مدیریت بدن ، حل مشکل چاقی ، لاغری ، کاهش وزن را با شما به اشتراک بگذاریم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چطور پایان خوش برای زندگی مان رقم بزنیم](https://aliazad.ir/%da%86%d8%b7%d9%88%d8%b1-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%ae%d9%88%d8%b4-%d8%a8%d8%b1%d8%a7%db%8c-%d8%b2%d9%86%d8%af%da%af%db%8c-%d9%85%d8%a7%d9%86-%d8%b1%d9%82%d9%85-%d8%a8%d8%b2%d9%86%db%8c%d9%85/){:target="_blank" rel="noopener"}
-- [ساختن عادت های روزانه](https://aliazad.ir/%d8%b3%d8%a7%d8%ae%d8%aa%d9%86-%d8%b9%d8%a7%d8%af%d8%aa-%d9%87%d8%a7%db%8c-%d8%b1%d9%88%d8%b2%d8%a7%d9%86%d9%87/){:target="_blank" rel="noopener"}
-- [شاه کلید شناخت دیگران](https://aliazad.ir/%d8%b4%d8%a7%d9%87-%da%a9%d9%84%db%8c%d8%af-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa-%d8%af%db%8c%da%af%d8%b1%d8%a7%d9%86/){:target="_blank" rel="noopener"}
+- [چاقی نماد زیبایی](https://aliazad.ir/%da%86%d8%a7%d9%82%db%8c-%d9%86%d9%85%d8%a7%d8%af-%d8%b2%db%8c%d8%a8%d8%a7%db%8c%db%8c/){:target="_blank" rel="noopener"}
+- [کتاب خشم و هیاهو](https://aliazad.ir/%da%a9%d8%aa%d8%a7%d8%a8-%d8%ae%d8%b4%d9%85-%d9%88-%d9%87%db%8c%d8%a7%d9%87%d9%88/){:target="_blank" rel="noopener"}
 
 ---
 

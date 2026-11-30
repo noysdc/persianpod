@@ -28,10 +28,9 @@ published: true
 .دلژین یعنی امیدِ زندگیما در دلژین داستان زندگی آدم‌هایی را روایت می‌کنیم که در دوره‌ایی‌ از زندگی خود اقدام به خودکشی کرده‌اند یا به‌طور خیلی جدی قصد خودکشی داشتند ولی الان امیدوارانه به زندگی خود ادامه می‌دهند.https://www.instagram.com/delzhin.suicideprevention?igsh=Znp3ZHA4OGd4ZHJqآیدی تلگرام: @Masoudbabaeee
 
 ## تازه‌ترین قسمت‌ها
-
+- [روایت بیست‌و‌سوم: سارا](https://www.spreaker.com/episode/rwayt-byst-w-swm-sara--76702235){:target="_blank" rel="noopener"}
 - [روایت بیست‌و‌دوم: نگار قسمت پایانی](https://www.spreaker.com/episode/rwayt-byst-w-dwm-ngar-qsmt-payany--68917562){:target="_blank" rel="noopener"}
 - [روایت بیست‌ودوم: نگار قسمت سوم](https://www.spreaker.com/episode/rwayt-byst-wdwm-ngar-qsmt-swm--68886348){:target="_blank" rel="noopener"}
-- [روایت بیست‌ودوم: نگار قسمت دوم](https://www.spreaker.com/episode/rwayt-byst-wdwm-ngar-qsmt-dwm--68849246){:target="_blank" rel="noopener"}
 
 ---
 

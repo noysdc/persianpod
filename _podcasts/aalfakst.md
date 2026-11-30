@@ -26,10 +26,9 @@ published: true
 در پادکست آلفاکست، صحبت نوجوانان نسل آلفا را درباره‌ی رخدادهای ایران و جهان می‌شنویم. آلفاکست در برنامه‌ی صبح به خیر لندن پرژن میکش پخش می‌شود.In the Alphacast podcast, you'll hear Generation Alpha teenagers sharing their thoughts on current events and developments in Iran and around the world. Alphacast is featured as part of the Good Morning London program on Persian Mix Radio.
 
 ## تازه‌ترین قسمت‌ها
-
-- [آلفاکست | قسمت ۱۲](https://shows.acast.com/alphacast/episodes/6a7468bb237988582e41a254){:target="_blank" rel="noopener"}
-- [آلفاکست | قسمت ۱۱](https://shows.acast.com/alphacast/episodes/6a67321e3e2f0b6f92d69cdf){:target="_blank" rel="noopener"}
-- [آلفاکست | قسمت ۱۰](https://shows.acast.com/alphacast/episodes/6a5a04644d4b991ebefa08ed){:target="_blank" rel="noopener"}
+- [گوشی، لباس و مدرسه‌ی رؤیایی](https://shows.acast.com/alphacast/episodes/6a7468bb237988582e41a254){:target="_blank" rel="noopener"}
+- [جنگ، اینترنت و مدرسه از نگاه نسل آلفا](https://shows.acast.com/alphacast/episodes/6a67321e3e2f0b6f92d69cdf){:target="_blank" rel="noopener"}
+- [کارت سفید جوانمردی و پیش‌بینی فیفا](https://shows.acast.com/alphacast/episodes/6a5a04644d4b991ebefa08ed){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 توی این پادکست دکلمه های نابی رو با شما به اشتراک میزارم. دکلمه های ناب رو میتونید در پادگیرهای معتبر دنبال کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- زیبا - خسرو شکیبایی
-- فصل سرد - فروغ فرخزاد
-- حاصل عشق - هوشنگ ابتهاج
+- [زیبا - خسرو شکیبایی](https://s3.castbox.fm/0f/7b/db/4a84fa4ec6a66c9d6ea7b84484.mp3){:target="_blank" rel="noopener"}
+- [فصل سرد - فروغ فرخزاد](https://s3.castbox.fm/d7/c2/4f/b140a14066bd5ea56377570b53.mp3){:target="_blank" rel="noopener"}
+- [حاصل عشق - هوشنگ ابتهاج](https://s3.castbox.fm/f8/2e/7b/a56b934ebbb059e58bdba3df5b.mp3){:target="_blank" rel="noopener"}
 
 ---
 

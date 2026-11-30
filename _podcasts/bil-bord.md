@@ -26,10 +26,9 @@ published: true
 گفت‌وگوهای کوتاه و کاربردی درباره‌ی مارکتینگ، تبلیغات گوگل، سئو، هوش مصنوعی و تکنولوژی برای صاحبان بیزینس در کانادا و آمریکا، به فارسی. هر قسمت می‌گوید چه چیزی عوض شده، برای بیزینس شما یعنی چه و همین امروز چه کاری بکنید. از Semicolon Marketing، آژانس دیجیتال مارکتینگ در ونکوور. سایت: semicolon.live/fa · کانال تلگرام: t.me/semicolon_marketing
 
 ## تازه‌ترین قسمت‌ها
-
+- [مهلت وام سیبا تا ۳۱ دسامبر، سایت مجانی اوبر ایتس برای رستوران‌ها و صفحه‌ی «زود برمی‌گردیم» در بلک فرایدی | قسمت ۱۳](https://podcasters.spotify.com/pod/show/semicolon-marketing2/episodes/ep-e3t19vu){:target="_blank" rel="noopener"}
 - [۸۳ درصد کانادایی‌ها محلی می‌خرند، بزرگ‌ترین آپگرید سرچ گوگل و فروشگاه شما در Copilot | قسمت ۱۲](https://podcasters.spotify.com/pod/show/semicolon-marketing2/episodes/Copilot-e3shvq2){:target="_blank" rel="noopener"}
 - [آپدیت گوگل درست قبل از بلک فرایدی، هزینه‌ی ۶۹۹ دلاری کارت‌خوان و Business Hub در ChatGPT | قسمت ۱۱](https://podcasters.spotify.com/pod/show/semicolon-marketing2/episodes/Business-Hub--ChatGPT-e3sc2g2){:target="_blank" rel="noopener"}
-- [بودجه‌ی کانادا برای بیزینس‌های کوچک، تخفیفی که گوگل به اسم شما نشان می‌دهد و هوش مصنوعی که بیزینس محلی را انتخاب می‌کند | قسمت ۱۰](https://podcasters.spotify.com/pod/show/semicolon-marketing2/episodes/ep-e3s7hr0){:target="_blank" rel="noopener"}
 
 ---
 

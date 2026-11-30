@@ -26,7 +26,6 @@ published: true
 غزلیات شعرا، غذای روح شما
 
 ## تازه‌ترین قسمت‌ها
-
 - [نمی‌دانم](https://podcasters.spotify.com/pod/show/radiosher/episodes/ep-ema0uu){:target="_blank" rel="noopener"}
 - [من از آن روز که در بند توام آزادم](https://podcasters.spotify.com/pod/show/radiosher/episodes/ep-ema0m5){:target="_blank" rel="noopener"}
 - [شرح پریشانی](https://podcasters.spotify.com/pod/show/radiosher/episodes/ep-ema0b3){:target="_blank" rel="noopener"}

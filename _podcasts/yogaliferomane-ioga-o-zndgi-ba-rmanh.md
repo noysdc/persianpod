@@ -26,7 +26,6 @@ published: true
 سلام من رمانه خلیلی پور هستم مربی یوگا در هر اپیزود پادکست یوگا و زندگی با رمانه برای شما در مورد یوگا، تغذیه، تنفس، مراقبه، مدیتیشن ، آرامش و زندگی بهتر صحبت می کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [شاواسانا 3](https://shows.acast.com/yogaliferomane-o-o-znd-b-rmnh/episodes/3){:target="_blank" rel="noopener"}
 - [سه اصل پایانی یاما](https://shows.acast.com/yogaliferomane-o-o-znd-b-rmnh/episodes/6906ef5a3906f8011a3227b5){:target="_blank" rel="noopener"}
 - [من و یوگا](https://shows.acast.com/yogaliferomane-o-o-znd-b-rmnh/episodes/68ef6f9451a2f46134a2da28){:target="_blank" rel="noopener"}

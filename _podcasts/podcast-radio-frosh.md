@@ -26,10 +26,9 @@ published: true
 در پادکست رادیو فروش من علی یغمایی به همراه پژمان بزازی درباره دنیای فروش حرف میزنیم؛ در مورد اصطلاحات فنی فروش یاد میگیریم با داستان بزرگان صنعت پخش و سرگذشت شرکتهای بزرگ و موفق ایرانی و خارجی آشنا میشویم و با صدها فرد خبره و متخصص که به نوعی مدیریت فروش در صنعت پخش تجربه دارند و نام آوران دنیای فروش هستند صحبت میکنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل دوم - انواع مدل کسب وکار - قسمت اول](https://radioforoush.com){:target="_blank" rel="noopener"}
-- [فصل دوم - کلید واژه های فروش - مارجین و مارک آپ](https://radioforoush.com){:target="_blank" rel="noopener"}
-- [CCR فصل اول - شاخص های عملکردی فروش - نرخ ریزش مشتری](https://radioforoush.com){:target="_blank" rel="noopener"}
+- [انواع مدل کسب وکار - قسمت سوم](https://radioforoush.com){:target="_blank" rel="noopener"}
+- [انواع مدل کسب وکار - قسمت دوم](https://radioforoush.com){:target="_blank" rel="noopener"}
+- [انواع مدل کسب وکار - قسمت اول](https://radioforoush.com){:target="_blank" rel="noopener"}
 
 ---
 

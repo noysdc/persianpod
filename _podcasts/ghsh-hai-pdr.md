@@ -26,7 +26,6 @@ published: true
 سفر را با من از بدایت عمر آغاز کنید کتاب های محمدرضا خسروی با صدای خاطره خسروی
 
 ## تازه‌ترین قسمت‌ها
-
 - [آذرخشی بود انگار-فصل ۴۰](https://podcasters.spotify.com/pod/show/khatere-khosravi/episodes/--e15pfle){:target="_blank" rel="noopener"}
 - [آذرخشی بود انگار-فصل ۳۹](https://podcasters.spotify.com/pod/show/khatere-khosravi/episodes/--e15hj1j){:target="_blank" rel="noopener"}
 - [آذرخشی بود انگار-فصل ۳۸](https://podcasters.spotify.com/pod/show/khatere-khosravi/episodes/--e15dnt5){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 صادرات یعنی چی؟ از کجا باید صادرات رو شروع کنم؟ برای صادرات به چه چیزهایی نیاز دارم؟ چه کالایی برای صادرات بهتر هست؟ چه طور کسب و کار صادراتی راه بندازم؟ چه طور صادراتم رو گسترش بدم؟ و و و پادکست صادراتی به هر سوالی که ممکن هست درباره ی صادرات داشته باشید پاسخ خواهد داد و همه ی ابزارهای لازم برای این کار را در اختیار شما قرار می دهد Instagram: @saderati_podcast Likedin: https://www.linkedin.com/in/ashkanbahrami-saderatipodcast Telegram: https://t.me/Saderati_podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- [صادرات معنوي - در باب صادرات خدمات و دانش در گفت و گو با آقاي عباسي صادركننده ي خدمات فني و مهندسي](https://podcasters.spotify.com/pod/show/ashkan-bahrami1/episodes/--e28og4l){:target="_blank" rel="noopener"}
-- [آیا عراق و سوریه ی پیشرفته، بازاری برای صادرات ایران خواهد بود؟! — گفت و گو با آقاي هوشنگ عباسي](https://podcasters.spotify.com/pod/show/ashkan-bahrami1/episodes/ep-e26es44){:target="_blank" rel="noopener"}
-- [Exportar - در باب صادرات به كشورهاي آمريكاي لاتين](https://podcasters.spotify.com/pod/show/ashkan-bahrami1/episodes/Exportar---e25homu){:target="_blank" rel="noopener"}
+- [کار بی استاد خواهی ساختن؟](https://shows.acast.com/saderati/episodes/6aef3f6d9272884e5790c9e5){:target="_blank" rel="noopener"}
+- [بزم در رزم ۲](https://shows.acast.com/saderati/episodes/6ac9ba5e39599f7c568e49f5){:target="_blank" rel="noopener"}
+- [بزم در رزم ۱](https://shows.acast.com/saderati/episodes/s2e9){:target="_blank" rel="noopener"}
 
 ---
 

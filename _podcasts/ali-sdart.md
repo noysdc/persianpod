@@ -27,10 +27,9 @@ published: true
 خوش آمدید! این هم رسانه دیگری است برای گفتگو با یکدیگر کانونی برای سیر آزاد و مستقل خبر و نظر، برای شکستن انواع سانسورها، و برای نفی و رفع خودسانسوری، برای دفاع از حقوق خود و حقوق همه مردم، در جنگ روانی قدرتهای دولتی و غیردولتی علیه ما مردم بدین وسیله نیز، هر کدام از همه ما مردم، میتوانیم برای مشارکت در ساختن سرنوشتهای خوب و خوب‌تر، نقش‌آفرین باشیم باید با خودانگیختگی، و با اعتماد به نفس فردی و با اعتماد به نفس ملی، در جنبش خودجوش برای برون‌رفت از این وضعیت فاجعه‌آمیز، که پیوسته بد وبدتر و باز هم بدتر شده و میشود، مشارکت کنیم شما و من و هرکدام از همه ما، هر یک به سهم خود و به نوبه خود، بای
 
 ## تازه‌ترین قسمت‌ها
-
-- [صدارت⁠- رویکرد مردم به خشونت، وضعیت ما را از این هم بدتر خواهد کرد](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3pveug){:target="_blank" rel="noopener"}
-- [صدارت-ایران کانون موضوعات اجلاس ۸۱ سازمان ملل](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3phg3c){:target="_blank" rel="noopener"}
-- [صدارت⁠- سرنوشت تنگه‌های هرمز و باب‌المندب، سرنوشت دنیا را رقم خواهد زد](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3p6ua3){:target="_blank" rel="noopener"}
+- [صدارت⁠- افزایش تجاوزهای قدرت‌ها به حقوق، و پاندمی انقلاب](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3t6eab){:target="_blank" rel="noopener"}
+- [⁠ ⁠صدارت⁠- سلطه‌سالاری و تبعیض، ریشهٌ بحران‌ها](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3sujko){:target="_blank" rel="noopener"}
+- [⁠ ⁠صدارت⁠- نقش‌آفرینی عقاید «دینی» در رژیم اسرائیل و ایران و امریکا، نفی لائیسیته](https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3sjepb){:target="_blank" rel="noopener"}
 
 ---
 

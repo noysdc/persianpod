@@ -27,10 +27,9 @@ published: true
 آینده چگونه خواهد بود؟ عیسی چه موقع باز خواهد گشت؟ پیامهای 3 فرشته کدامند؟ تغییر روز سبت از شنبه به یکشنبه مرگ چیست؟ نشان وحش چگونه میتوانم زندگی سالمی داشته باشم؟ در این سری برنامه ها موضوعات بیشتری با شما به اشتراک خواهیم گذاشت.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فرقه های منحرف2 | درد آرتروز](https://www.awr.org/program/FASBE_ROHx_20241026_7){:target="_blank" rel="noopener"}
 - [فرقه های منحرف 1 | چاقی دوران کودکی](https://www.awr.org/program/FASBE_ROHx_20241025_6){:target="_blank" rel="noopener"}
-- [داوری نهایی مکاشفه 2 | مزیت ادونتیست](https://www.awr.org/program/FASBE_ROHx_20241024_5){:target="_blank" rel="noopener"}
+- [داوری  نهایی مکاشفه 2 | مزیت ادونتیست](https://www.awr.org/program/FASBE_ROHx_20241024_5){:target="_blank" rel="noopener"}
 
 ---
 

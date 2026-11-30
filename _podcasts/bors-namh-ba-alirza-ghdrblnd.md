@@ -26,7 +26,6 @@ published: true
 من علیرضا قدربلند،تحلیل گر و مدرس بازار سرمایه ایران هستم. بدون استفاده از لغات سخت و تخصصی،می خواهیم با بازار سرمایه ایران آشنا شویم زیرا معتقدم که تنها راه موفقیت بلندمدت در بورس،آموزش مستمر است. پس با من همراه باشید. 09173714577
 
 ## تازه‌ترین قسمت‌ها
-
 - [چگونه سندروم فومو موفقیت سرمایه گذاری ما را به خطر می اندازد؟](https://podcasters.spotify.com/pod/show/ali-ghadrboland/episodes/ep-eiubt3){:target="_blank" rel="noopener"}
 - [سهام ارزنده را چطور شناسایی کنیم؟](https://podcasters.spotify.com/pod/show/ali-ghadrboland/episodes/ep-ehn4kv){:target="_blank" rel="noopener"}
 - [چرا سود من در بورس از دیگران کمتر است؟](https://podcasters.spotify.com/pod/show/ali-ghadrboland/episodes/ep-ehacu7){:target="_blank" rel="noopener"}

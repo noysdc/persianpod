@@ -27,7 +27,6 @@ published: true
 Ottawa Persian Radio ( Namaashoum). Run by volunteers from 2001 رادیو نماشوم که از اکتبر 2001 تا کنون بدون وقفه به تولید و پخش برنامه های هفتگی خود ادامه داده است رادیویی است که داوطلبانه از سوی گروهی افراد علاقمند تهیه و اجرا می شود. شنیدن برنامه های ما را به دوستان تان توصیه کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [آزاده طباطبائی: استرس مثبت و منفی](https://podcasters.spotify.com/pod/show/persianradio/episodes/ep-e2b1o4i){:target="_blank" rel="noopener"}
 - [حقوق پایمال شده بومیان کانادا - دکتر لیلا ضیامجدی و دکتر محمود مسائلی - بخش اول](https://podcasters.spotify.com/pod/show/persianradio/episodes/-----------e2ammsp){:target="_blank" rel="noopener"}
 - [ماری نجیب - سووشون - سیمین دانشور - قسمت هشتاد و چهارم](https://podcasters.spotify.com/pod/show/persianradio/episodes/---------e2aml34){:target="_blank" rel="noopener"}

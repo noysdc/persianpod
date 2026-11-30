@@ -25,7 +25,6 @@ published: true
 سلام به پاس خوش اومدین ازتون خیلی ممنونم که به ما گوش میدین امیدوارم همیشه سالم و سلامت باشین🌼.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود دهم/پیاده روی](https://shows.acast.com/pas/episodes/67f95b546e56bbcda3e0e4b2){:target="_blank" rel="noopener"}
 - [اپیزود نهم/انواع روغن های خوراکی](https://shows.acast.com/pas/episodes/67cdbe4f55101d96443581e7){:target="_blank" rel="noopener"}
 - [اپیزود هشتم/درمان اختلالات چربی](https://shows.acast.com/pas/episodes/67ab7e5d505cb2a0a3002d67){:target="_blank" rel="noopener"}

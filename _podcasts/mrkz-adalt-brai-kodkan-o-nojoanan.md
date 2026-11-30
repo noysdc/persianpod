@@ -26,10 +26,9 @@ published: true
 مرکز عدالت برای کودکان و نوجوانان هدف دارد تا برای نوجوانان در منطقه، سیاست گذاران، وکلای مدافع، متخصصین، ارایه دهندگان خدمات و علاقمندان خدمات آموزشی و اطلاع رسانی درخصوص فرایندهای رو به ظهور در منطقه ارائه دهد. این تلاش با هدف بهبود پایبندی به کنوانسیون حقوق کودک و دیگر استانداردهای بین المللی حقوق بشردر منطقه صورت می گیرد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اسلام و ممنوعیت شکنجه - بخش دوم](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/--e1vk2rn){:target="_blank" rel="noopener"}
-- [اسلام و ممنوعیت شکنجه - بخش اول](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/--e1v6ku5){:target="_blank" rel="noopener"}
-- [خودکشی پس از آزادی از زندان - بخش سوم](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/--e1uolbt){:target="_blank" rel="noopener"}
+- [کودکان ایران در معرض خطر؛ از کار کودک و سرکوب تا جنگ و بی‌عدالتی](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/ep-e3kgp0u){:target="_blank" rel="noopener"}
+- [تحلیلی بر وضعیت کانون وکلای دادگستری در ایران: چالش‌ها و راهکارها](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/ep-e2schph){:target="_blank" rel="noopener"}
+- [فرهنگ حقوق بشر - بخش دوم](https://podcasters.spotify.com/pod/show/juvenile-justice-centre/episodes/--e2qr5ql){:target="_blank" rel="noopener"}
 
 ---
 

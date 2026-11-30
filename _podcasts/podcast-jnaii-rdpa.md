@@ -26,10 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [شکار و تاریکی.قسمت آخر](https://shows.acast.com/agata/episodes/6a72fd8d2ad3094117046775){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۱۱](https://shows.acast.com/agata/episodes/6a72fabd35f6dd01fb19cc10){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۱۰](https://shows.acast.com/agata/episodes/6a704efe0cbc3e73ce14a0c1){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت آخر](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/b569628b-e728-4f19-984f-3b3eb01ec7ac/play.mp3){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۱۱](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/35e92d92-239c-4127-8dd0-01e444438b0b/play.mp3){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۱۰](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/cdfca97d-4cdf-4a9e-a4ee-d0348796a929/play.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 پادکست تاریخ پروژه ای برای روایت کردن تاریخ ایران است . به صورت یک‌ روند و با تعریف کردن اتفاقاتی که به طور همزمان در سایر نقاط جهان رخ میداد . در هر قسمت بیست سال را پوشش میدیم و در کنار روایت تاریخ درباره اندیشمندان بزرگ، دست آوردهای تمدن انسانی و شخصیت های تاثیر‌گذار هم صحبت خواهیم کرد. tttttarikh is a project for narrating history of iran, since the begining up untill today. in each episode we cover 20 years besides important global events & bold figures . we also talk about philosophy , science , art & else . produced by Benyamin Diba.
 
 ## تازه‌ترین قسمت‌ها
-
 - [گلستان سعدی](https://podcasters.spotify.com/pod/show/tttttarikh/episodes/ep-e381je8){:target="_blank" rel="noopener"}
 - [42 - اسپارتاکوس منم](https://podcasters.spotify.com/pod/show/tttttarikh/episodes/42---e35md9g){:target="_blank" rel="noopener"}
-- [چه اتفاقی برام افتاد](https://podcasters.spotify.com/pod/show/tttttarikh/episodes/ep-e35m4mh){:target="_blank" rel="noopener"}
+- [41 - سولا](https://podcasters.spotify.com/pod/show/tttttarikh/episodes/41---e3556nd){:target="_blank" rel="noopener"}
 
 ---
 

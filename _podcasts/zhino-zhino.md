@@ -25,10 +25,9 @@ published: true
 برنامه ای در خصوص پوست، مو و سلامتی آن
 
 ## تازه‌ترین قسمت‌ها
-
-- Zhino E43 علت افتادگی پوست چیست و چگونه می‌توان آن را درمان کرد؟
-- Zhino E42 مشکلات پوستی که نشان می دهد پوست شما به کمک و مراقبت نیاز دارد!
-- Zhino E41 نشانه های پوست سالم
+- [Zhino E43 علت افتادگی پوست چیست و چگونه می‌توان آن را درمان کرد؟](https://s3.castbox.fm/c5/d1/4c/737d0f41848476d796fede8c77.mp3){:target="_blank" rel="noopener"}
+- [Zhino E42  مشکلات پوستی که نشان می دهد پوست شما به کمک و مراقبت نیاز دارد!](https://s3.castbox.fm/6d/58/66/fdadcf4820a2f21f382e4fa096.mp3){:target="_blank" rel="noopener"}
+- [Zhino E41 نشانه های پوست سالم](https://s3.castbox.fm/a1/50/15/bc4576432f8df80301041df824.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,8 +25,9 @@ published: true
 آموزشگاه مجازی زبان انگلیسی ایلرنی: آیلتس تافل مکالمه کنکور زبان مهاجرت
 
 ## تازه‌ترین قسمت‌ها
-
 - [خرید سیمکارت در کانادا](https://elearne.com/notes/%d8%ae%d8%b1%db%8c%d8%af-%d8%b3%db%8c%d9%85%da%a9%d8%a7%d8%b1%d8%aa-%d8%af%d8%b1-%da%a9%d8%a7%d9%86%d8%a7%d8%af%d8%a7.html){:target="_blank" rel="noopener"}
+- [ترجمه مقاله گرایش مقالات آموزشی](https://elearne.com/notes/%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d9%85%d9%82%d8%a7%d9%84%d9%87-%da%af%d8%b1%d8%a7%db%8c%d8%b4-%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c.html){:target="_blank" rel="noopener"}
+- [11جمله ی کاربردی در مورد اطلاعات شخصی و ازدواج در انگلیسی](https://elearne.com/notes/%d8%ac%d9%85%d9%84%d8%a7%d8%aa-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c-%d8%a7%d9%86%da%af%d9%84%db%8c%d8%b3%db%8c-%d8%af%d8%b1-%d9%85%d9%88%d8%b1%d8%af-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%d8%a7%d8%aa.html){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 پخش سخنرانی های حسن مسعود با موضوع معنویت
 
 ## تازه‌ترین قسمت‌ها
-
-- [مناجات خمس عشر - جلسه ششم](https://anchor.fm/spiritual-lectures/episodes/--e1gci61){:target="_blank" rel="noopener"}
-- [مناجات خمس عشر - جلسه پنجم](https://anchor.fm/spiritual-lectures/episodes/--e1gci3o){:target="_blank" rel="noopener"}
-- [مناجات خمس عشر - جلسه چهارم](https://anchor.fm/spiritual-lectures/episodes/--e1gci15){:target="_blank" rel="noopener"}
+- [سرشت معنویت - گفتار هشتم](https://podcasters.spotify.com/pod/show/spiritual-lectures/episodes/--e2edi7q){:target="_blank" rel="noopener"}
+- [سرشت معنویت - گفتار هفتم](https://podcasters.spotify.com/pod/show/spiritual-lectures/episodes/--e2edi6t){:target="_blank" rel="noopener"}
+- [سرشت معنویت - گفتار ششم](https://podcasters.spotify.com/pod/show/spiritual-lectures/episodes/--e2edi60){:target="_blank" rel="noopener"}
 
 ---
 

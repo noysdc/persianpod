@@ -27,10 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
-
-- [آرامش نسبی اوراق، نگرانی سهام؛ چرا نزدک همچنان زیر فشار است؟](https://dotcast.org/p/bozvcayr/omvzd0kh3s/){:target="_blank" rel="noopener"}
-- [از تنش‌های انرژی تا تورم آمریکا؛ محرک‌های هفته پیش‌روی بازار](https://dotcast.org/p/bozvcayr/zf64ghkypo/){:target="_blank" rel="noopener"}
-- [عقب‌نشینی نفت و بازیابی طلا؛ آیا آرامش بازار دوام می‌آورد؟](https://dotcast.org/p/bozvcayr/kh5t5u565u/){:target="_blank" rel="noopener"}
+- [وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا](https://dotcast.org/p/bozvcayr/3fbs7hn6pp/){:target="_blank" rel="noopener"}
+- [آیا رالی شکرگزاری با بازگشت نقدینگی دوام می‌آورد؟](https://dotcast.org/p/bozvcayr/p64na1mc2b/){:target="_blank" rel="noopener"}
+- [آیا بازگشت نزدک و طلا دوام می‌آورد؟](https://dotcast.org/p/bozvcayr/r150zg22vy/){:target="_blank" rel="noopener"}
 
 ---
 

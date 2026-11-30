@@ -26,7 +26,6 @@ published: true
 نسخه صوتی «احضار دوال پای رسوایی با پای سیب»از سپیده قلیانبا صدای تهمینه رستمیایران‌وایر«سپیده قلیان» در کتاب «احضار دوال پای رسوایی با پای سیب»، رنج و مقاومت زنان را در زندان به تصویر کشیده است. این فعال مدنی سرشناس که سال‌هاست در زندان‌های مختلف ایران محبوس است، دستورپخت شیرینی‌های خود را به این زنان تقدیم کرده و روایت‌هایی از تداوم زندگی در زندان را زیر سایه تهدید، شکنجه و بدرفتاری ماموران با زندانیان، بازگو کرده است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۲ - کارگاه قنادی پنگ](https://shows.acast.com/davalpa-sepideh-gholian/episodes/6642219be18d8b001313f5ac){:target="_blank" rel="noopener"}
 - [۱۱ - مادلن برای تو](https://shows.acast.com/davalpa-sepideh-gholian/episodes/664220ed7c2bf1001325cb8d){:target="_blank" rel="noopener"}
 - [۱۰ - سندی از نامه](https://shows.acast.com/davalpa-sepideh-gholian/episodes/66421fd57c2bf10013258095){:target="_blank" rel="noopener"}

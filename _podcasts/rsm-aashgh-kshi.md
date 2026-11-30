@@ -27,10 +27,9 @@ published: true
 اگر تا امروز کسی را بیشتر از خودتان دوست نداشته اید ، این پادکست برای شما مناسب نیست ، اگر از خودتان دور نشده اید و از دایره بسته احساسات فردی فاصله نگرفته اید ، یعنی هنوز عاشق نشده اید و عشق را درک نکرده اید . من طلبنی ، وجدنی و من وجدنی ، عرفنی و من عرفنی ، احبنی و من احبنی ، عشقنی و من عشقنی ، عشقته ...و من عشقته ، قتلته و من قتلته ، فعلی دیته و من علی دیته ، فانا دیته ....
 
 ## تازه‌ترین قسمت‌ها
-
-- [چگونه به امام حسین علیه السلام شبیه می شویم؟](https://anchor.fm/kachooee/episodes/ep-e17qrdi){:target="_blank" rel="noopener"}
-- [ماجرای شنیدنی رحم به بچه گربه ها](https://anchor.fm/kachooee/episodes/ep-e13eejh){:target="_blank" rel="noopener"}
-- [کاری کن که حتی دشمنانت اگر خواستند از خوبی حرف بزنند، تو را مثال بزنند.](https://anchor.fm/kachooee/episodes/ep-e12ind5){:target="_blank" rel="noopener"}
+- [دیدن آدم خوب ، اثر دارد ، شنیدن حرف های خوب کافی نیست](https://podcasters.spotify.com/pod/show/kachooee/episodes/ep-e28iblk){:target="_blank" rel="noopener"}
+- [جام جم...](https://podcasters.spotify.com/pod/show/kachooee/episodes/ep-e1kppul){:target="_blank" rel="noopener"}
+- [خدای فقیهان دلربا نیست.](https://podcasters.spotify.com/pod/show/kachooee/episodes/ep-e1ic9c4){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 مادران جوان در اول راه خود دوست دارند که بهترین ها را به کودک خود هدیه بدهند. در اینجا سعی کردم که بهترین و مفید ترین اطلاعات مورد نیازتون رو به طور خلاصه و کاربردی در اختیارتون بگذارم و توی این سفر طولانی همراه خوبی براتون باشم. امیدورام این مطالب به کمکتون بیاد. فیروزه دالکی
 
 ## تازه‌ترین قسمت‌ها
-
 - [روابط با همتایان از شیرخوارگی تا چهار سالگی](https://podcasters.spotify.com/pod/show/firoozeh-daleki/episodes/ep-e1oea1n){:target="_blank" rel="noopener"}
 - [روبه رویی با غریبه ها](https://podcasters.spotify.com/pod/show/firoozeh-daleki/episodes/ep-e1oea0t){:target="_blank" rel="noopener"}
 - [هنجار های سنی برای مهارت های حرکتی ظریف](https://podcasters.spotify.com/pod/show/firoozeh-daleki/episodes/ep-e1oe9v9){:target="_blank" rel="noopener"}

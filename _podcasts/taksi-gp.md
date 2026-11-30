@@ -27,7 +27,6 @@ published: true
 برنامه‌ای است به زبان طنز که در فضای درون تاکسی و در مسیر، بعضی مفاهیم مورد بحث در جامعه را به نقد می‌کشد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۰ – زن](https://share.transistor.fm/s/b8348919){:target="_blank" rel="noopener"}
 - [قسمت ۹ – سنت و مدرنیته](https://share.transistor.fm/s/614a3d2a){:target="_blank" rel="noopener"}
 - [قسمت 8 - مشاوره](https://share.transistor.fm/s/0cde1de1){:target="_blank" rel="noopener"}

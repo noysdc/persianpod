@@ -26,10 +26,9 @@ published: true
 کتاب صوتی کیمیاگر نوشته پائلو کوئیلو با صدای ابراهیم اسدی, گوینده مهمان: مژگان قنواتی.
 
 ## تازه‌ترین قسمت‌ها
-
-- کیمیاگر قسمت پایانی - گنج
-- کیمیاگر قسمت 28 - اهرام
-- کیمیاگر قسمت 27 - پسر خدا
+- [کیمیاگر قسمت پایانی - گنج](https://chrt.fm/track/AC5792/https://s3.castbox.fm/37/f9/7f/d7af07439bbf16464753e2b6b9.mp3){:target="_blank" rel="noopener"}
+- [کیمیاگر قسمت 28 - اهرام](https://chrt.fm/track/AC5792/https://s3.castbox.fm/61/82/ef/7441494f498de1ed943cf428d4.mp3){:target="_blank" rel="noopener"}
+- [کیمیاگر قسمت 27 - پسر خدا](https://chrt.fm/track/AC5792/https://s3.castbox.fm/90/6b/bd/2b20cb4db4bf0c8e04027b2a67.mp3){:target="_blank" rel="noopener"}
 
 ---
 

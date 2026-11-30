@@ -26,7 +26,6 @@ published: true
 کاری از مرکز نوآوری صنایع خلاق پارک علم وفناوری سیستان وبلوچستان تهیه شده در دپارتمان تولید محتوای ایما
 
 ## تازه‌ترین قسمت‌ها
-
 - [مجله صوتی نوگام قسمت بیستم](https://podcasters.spotify.com/pod/show/novgam/episodes/ep-eb0u9g){:target="_blank" rel="noopener"}
 - [مجله صوتی نوگام قسمت نوزدهم](https://podcasters.spotify.com/pod/show/novgam/episodes/ep-eappi9){:target="_blank" rel="noopener"}
 - [مجله صوتی نوگام قسمت هفدهم](https://podcasters.spotify.com/pod/show/novgam/episodes/ep-ea4o16){:target="_blank" rel="noopener"}

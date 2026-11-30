@@ -25,10 +25,9 @@ published: true
 روزمره های یک دختر گیمر D:
 
 ## تازه‌ترین قسمت‌ها
-
-- [Movie – 12 Angry Men](http://sahardiary.ir/movie-12-angry-men/){:target="_blank" rel="noopener"}
-- [Final Fantasy XV: Kingsglaive](http://sahardiary.ir/final-fantasy-xv-kingsglaive/){:target="_blank" rel="noopener"}
-- [Movie – Lincoln](http://sahardiary.ir/movie-lincoln/){:target="_blank" rel="noopener"}
+- [Movie 1408 – توهم یا واقعیت؟](http://sahardiary.ir/movie-1408-%d8%aa%d9%88%d9%87%d9%85-%db%8c%d8%a7-%d9%88%d8%a7%d9%82%d8%b9%db%8c%d8%aa%d8%9f/){:target="_blank" rel="noopener"}
+- [Movie – John Wick](http://sahardiary.ir/movie-john-wick/){:target="_blank" rel="noopener"}
+- [Movie – Whiplash](http://sahardiary.ir/movie-whiplash/){:target="_blank" rel="noopener"}
 
 ---
 

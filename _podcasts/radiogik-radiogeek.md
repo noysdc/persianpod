@@ -25,10 +25,9 @@ published: true
 رادیوگیک / تقاطع تکنولوژی و جامعه و البته خیلی چیزهای دیگه. از جوراب شلواری تا شماره های ویژه
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو جادی ۱۸۰ - 20,000,000,000,000,000,000,000,000,000,000,000 دلار](https://podcasters.spotify.com/pod/show/radiojadi/episodes/--20-000-000-000-000-000-000-000-000-000-000-000-e2qcce5){:target="_blank" rel="noopener"}
-- [رادیوجادی ۱۷۹، کیلومتر آخر](https://podcasters.spotify.com/pod/show/radiojadi/episodes/ep-e2pumpk){:target="_blank" rel="noopener"}
-- [رادیو جادی ۱۷۸ - فرود چاپ استیکی، از خاطرات تقلبی جی پی تی تا باگ لینوکس و ایلان ماسک و داستان‌هاش](https://podcasters.spotify.com/pod/show/radiojadi/episodes/--e2pmk2r){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۸ - من و جی تی ای و اونلی فنز رو کجا می برین؟](https://podcasters.spotify.com/pod/show/radiojadi/episodes/--e3sobgp){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۷ - کامپیوترها قدیم ها از ما دستور می گرفتن](https://podcasters.spotify.com/pod/show/radiojadi/episodes/--e3qu9cv){:target="_blank" rel="noopener"}
+- [رادیوجادی ۲۶۶ – کتاب برای پیروزی – قسمت ۶۰ و ۶۱ – کوری دکترو](https://podcasters.spotify.com/pod/show/radiojadi/episodes/ep-e3qeqdp){:target="_blank" rel="noopener"}
 
 ---
 

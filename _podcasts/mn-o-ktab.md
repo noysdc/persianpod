@@ -26,10 +26,9 @@ published: true
 اینجا من شیما اسانلو شما را با کتاب هایی که میخوانم همراه میکنم🌸☕ 📖 🌸
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان.فصل چهارم قسمت اول](https://anchor.fm/manoketab/episodes/ep-e11odm2){:target="_blank" rel="noopener"}
-- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان. فصل سوم](https://anchor.fm/manoketab/episodes/ep-e1144p1){:target="_blank" rel="noopener"}
-- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان. فصل دوم](https://anchor.fm/manoketab/episodes/ep-e10b295){:target="_blank" rel="noopener"}
+- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان.فصل چهارم قسمت اول](https://podcasters.spotify.com/pod/show/manoketab/episodes/ep-e11odm2){:target="_blank" rel="noopener"}
+- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان. فصل سوم](https://podcasters.spotify.com/pod/show/manoketab/episodes/ep-e1144p1){:target="_blank" rel="noopener"}
+- [کتاب صوتی نمادهای اسطوره ای و روانشناسی زنان. فصل دوم](https://podcasters.spotify.com/pod/show/manoketab/episodes/ep-e10b295){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 در #شنبه_ها_با_سینما هر هفته با یک مهمان درباره یک فیلم مطرح سینمای جهان در لایوِ اینستاگرام حرف می‌زنیم و وویس اون گفتگو رو اینجا منتشر می‌کنم. من در اینستاگرام: https://www.instagram.com/hadi.azimi/ من در تلگرام: https://t.me/haadiazimi
 
 ## تازه‌ترین قسمت‌ها
-
-- 28. Uncut Gems (2019) I جواهرات تراش نخورده
-- 27. Her (2013) I او
-- 26. Scent of a Woman I بوی خوش زن
+- [28. Uncut Gems (2019) I جواهرات تراش نخورده](https://s3.castbox.fm/55/28/a7/abf5df452b9e42589af9e21613.mp3){:target="_blank" rel="noopener"}
+- [27. Her (2013) I او](https://s3.castbox.fm/f6/7c/85/830bd94d39b5115a0c2e67be9e.mp3){:target="_blank" rel="noopener"}
+- [26. Scent of a Woman I بوی خوش زن](https://s3.castbox.fm/35/bd/30/55a4984002bf1afef04acbfdbe.mp3){:target="_blank" rel="noopener"}
 
 ---
 

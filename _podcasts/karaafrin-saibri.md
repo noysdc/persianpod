@@ -27,7 +27,6 @@ published: true
 کارآفرین سایبری؛ پادکستی هفتگی با مرور کتاب‌هایی از کسب‌کار و کارآفرینان موفق
 
 ## تازه‌ترین قسمت‌ها
-
 - [خلاصه کتاب صوتی کارآفرین درونگرا](https://www.spreaker.com/episode/khlash-ktab-swty-karafryn-drwngra--69148777){:target="_blank" rel="noopener"}
 - [خلاصه کتاب صوتی نپرسیم چگونه بپرسیم چه کسی](https://www.spreaker.com/episode/khlash-ktab-swty-nprsym-chgwnh-bprsym-chh-ksy--68993840){:target="_blank" rel="noopener"}
 - [خلاصه کتاب صوتی زمان خود را بخرید](https://www.spreaker.com/episode/khlash-ktab-swty-zman-khwd-ra-bkhryd--68833252){:target="_blank" rel="noopener"}

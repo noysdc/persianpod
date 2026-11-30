@@ -26,7 +26,6 @@ published: true
 پادکستی درباره‌ی بازی‌های رومیزیبازی فقط دسته و کنسول نیست
 
 ## تازه‌ترین قسمت‌ها
-
 - [در بازکن وینتیج - بازیگوش فصل دوم قسمت پنج](https://www.spreaker.com/episode/dr-bazkn-wyntyj-bazygwsh-fsl-dwm-qsmt-pnj--46282770){:target="_blank" rel="noopener"}
 - [در بازکن کلاغ پر - بازیگوش فصل دوم قسمت چهار](https://www.spreaker.com/episode/dr-bazkn-klagh-pr-bazygwsh-fsl-dwm-qsmt-chhar--45735230){:target="_blank" rel="noopener"}
 - [قسمت سوم فصل دو - صد دقیقه چهار نفره](https://www.spreaker.com/episode/qsmt-swm-fsl-dw-sd-dqyqh-chhar-nfrh--45647352){:target="_blank" rel="noopener"}

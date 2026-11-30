@@ -27,7 +27,6 @@ published: true
 رادیو شب تهران ،مجله آوایی فرهنگ وهنر برای شب های بلند تهران به روایت علی جعفری فوتمی است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پاسپورت](https://shenoto.com/album/podcast/306374/%D9%BE%D8%A7%D8%B3%D9%BE%D9%88%D8%B1%D8%AA){:target="_blank" rel="noopener"}
 - [شبی که از جنگ برگشتیم](https://shenoto.com/album/podcast/292156/%D8%B4%D8%A8%DB%8C%20%DA%A9%D9%87%20%D8%A7%D8%B2%20%D8%AC%D9%86%DA%AF%20%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA%DB%8C%D9%85){:target="_blank" rel="noopener"}
 - [زندگی در بیداد موریانه ها](https://shenoto.com/album/podcast/253821/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A8%DB%8C%D8%AF%D8%A7%D8%AF%20%D9%85%D9%88%D8%B1%DB%8C%D8%A7%D9%86%D9%87%20%D9%87%D8%A7){:target="_blank" rel="noopener"}

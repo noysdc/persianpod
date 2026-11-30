@@ -27,10 +27,9 @@ published: true
 پادکست سینمایی کلوزآپ، با امین هوشمند و سینا فراهانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [سکانس دوازدهم - قصیده فیلم‌سوزی‌ها](https://podcasters.spotify.com/pod/show/closeuppodcast/episodes/--e1esi2m){:target="_blank" rel="noopener"}
 - [سکانس یازدهم - قهرمانی در غبار](https://podcasters.spotify.com/pod/show/closeuppodcast/episodes/--e1eiunk){:target="_blank" rel="noopener"}
-- [نقد و بررسی فیلم Army of the Dead](https://anchor.fm/closeuppodcast/episodes/Army-of-the-Dead-e11ulr6){:target="_blank" rel="noopener"}
+- [نقد و بررسی فیلم The Mitchells vs the Machines](https://podcasters.spotify.com/pod/show/closeuppodcast/episodes/The-Mitchells-vs-the-Machines-e11ulki){:target="_blank" rel="noopener"}
+- [نقد و بررسی سریال Ted Lasso](https://podcasters.spotify.com/pod/show/closeuppodcast/episodes/Ted-Lasso-e11ulin){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 در این کانال، مطالب زیست کنکور به صورت پادکست های خلاصه در اختیار داوطلبان کنکور تجربی قرار داده شده است. مدرس: روح اله ابوالحسنی، فارغ التحصیل پزشکی از دانشگاه تهران و مدرس زیست کنکور برای آموزش های بشتر به سایت "نکته زیست" مراجعه کنید: www.noktezist.ir کانال تلگرام: nokte_zist کانال یوتیوب: noktezist
 
 ## تازه‌ترین قسمت‌ها
-
 - [رفتارشناسی جانوران زیست دوازدهم](https://podcasters.spotify.com/pod/show/noktezist/episodes/ep-e1ccsic){:target="_blank" rel="noopener"}
 - [تخمیر زیست دوازدهم](https://podcasters.spotify.com/pod/show/noktezist/episodes/ep-e1bo7uv){:target="_blank" rel="noopener"}
 - [دفع و تنظیم اسمزی جانداران زیست دهم](https://podcasters.spotify.com/pod/show/noktezist/episodes/ep-e1avion){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 شعبان جعفری مستقل از این که شما چه حسی نسبت به او دارید یک چهره مهم و مطرح در تاریخ معاصر ایران است. وی در جریان تحولات پایان دهه 1320 و پس از آن بوده و در بسیاری از رخدادهای این دوره نقشی موثر و کارساز داشته است. هما سرشار که ژورنالیستی کارکشته و باتجربه است با شعبان جعفری به گفتگو نشسته و حاصل گفتگوهای خود را در کتابی ارزشمند به عنوان یک سند تاریخی ارزشمند ارائه می کند. رادیو نماشوم (سارا سرامگر و مهدی فلاحی) با کسب اجازه از خانم سرشار اقدام به خوانش این کتاب کرده است
 
 ## تازه‌ترین قسمت‌ها
-
 - [پیوست ها - ۹](https://podcasters.spotify.com/pod/show/namashoum-shabanjafari/episodes/--e3d83fg){:target="_blank" rel="noopener"}
 - [پیوست ها - ۸](https://podcasters.spotify.com/pod/show/namashoum-shabanjafari/episodes/--e3cnaup){:target="_blank" rel="noopener"}
 - [پیوست ها - ۷](https://podcasters.spotify.com/pod/show/namashoum-shabanjafari/episodes/--e3cdk65){:target="_blank" rel="noopener"}

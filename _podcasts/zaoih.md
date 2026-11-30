@@ -27,7 +27,6 @@ published: true
 توی هر فصل از پادکست زاویه چندتا از اتفاقات مهم و واقعی رو که به هم مربوط میشن روایت می کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ویژه | حساسیت در زمانه خشونت](https://shows.acast.com/zaviehpodcast/episodes/6a32e3f70eff83152186baae){:target="_blank" rel="noopener"}
 - [مجموعه شوروی و فروپاشی | اپیزود پنجم](https://shows.acast.com/zaviehpodcast/episodes/69442e14f13209aaa3da5eb5){:target="_blank" rel="noopener"}
 - [مجموعه شوروی و فروپاشی | اپیزود چهارم](https://shows.acast.com/zaviehpodcast/episodes/691f2fd7d35aa096b54c1351){:target="_blank" rel="noopener"}

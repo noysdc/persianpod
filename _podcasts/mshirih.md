@@ -26,7 +26,6 @@ published: true
 مشیریه نامه‌ای‌ست در بابِ تاریخ و حقوق در این پادکست‌ها تحولات حقوقی و تاریخیِ حقوق خانواده و حقوق کیفری مورد توجه قرار می‌گیرد و در حوزه‌ی تاریخ تنها به تاریخ معاصر ایران در دوره قاجاریه و پهلوی پرداخته می‌شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت پنجم: سرنوشت](https://podcasters.spotify.com/pod/show/moshirieh/episodes/ep-e2n15h8){:target="_blank" rel="noopener"}
 - [قسمت چهارم: فعالیت‌های اجتماعی و سیاسی بخش دوم](https://podcasters.spotify.com/pod/show/moshirieh/episodes/ep-e2n15dv){:target="_blank" rel="noopener"}
 - [قسمت سوم: فعالیت‌های اجتماعی و سیاسی بخش اول](https://podcasters.spotify.com/pod/show/moshirieh/episodes/ep-e2n15b2){:target="_blank" rel="noopener"}

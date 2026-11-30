@@ -27,10 +27,9 @@ published: true
 کانال رسمی گروه موتوراسپورت (فرمول یک) ایران 🚦 https://F1iran.com 🔻 ✅ https://t.me/motorsportir ✅ https://instagram.com/Motorsportircom ✅ https://twitter.com/motorsportir
 
 ## تازه‌ترین قسمت‌ها
-
-- پیت وال پلاس؛ کیمی رایکونن - مرد یخی فرمول یک
-- پادکست پیت وال - اپیزود بیست و سوم
-- پیت وال پلاس؛ سر فرانک ویلیامز - مدیر فرمول یک
+- [مسابقه فرمول یک استرالیا 2023 - جنگ تایرها](https://s3.castbox.fm/0b/9f/90/1200614943aad2b874dd89b079.mp3){:target="_blank" rel="noopener"}
+- [از مارکز تا شوماخر؛ اهمیت برقراری ارتباط صحیح](https://s3.castbox.fm/4b/1c/81/1ef1d1433bac7bd81d680d4a17.mp3){:target="_blank" rel="noopener"}
+- [استون مارتین پدیده فصل 2023 فرمول یک؛ پادکست فرمول یک بحرین](https://s3.castbox.fm/6f/bb/5b/f4b2944c7facf40efaf65acb33.mp3){:target="_blank" rel="noopener"}
 
 ---
 

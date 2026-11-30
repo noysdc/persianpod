@@ -26,10 +26,9 @@ published: true
 در پادکست گفتگو، مجموعه‌ای از گفتگوها درباره مسائل روز را منتشر می‌کنیم. این گفتگوها در برنامه‌های پرژن میکس پخش شده‌اند.Persian Mix Radio conducts dozens of interviews everyday. Here is a selection of the daily talks and interviews.
 
 ## تازه‌ترین قسمت‌ها
-
+- [«گفت‌وگو با ایران توحدی، نویسندهٔ کتاب «ایراناز](https://persianmixradio.com){:target="_blank" rel="noopener"}
 - [گفتگو | کنسرت نامیتو در لندن ۷ نوامبر](https://traintotehran.com/london.html){:target="_blank" rel="noopener"}
 - [گفتگو با وارش | UNMASKED A Masquerade Gathering](https://www.eventbrite.co.uk/e/unmasked-a-masquerade-gathering-tickets-1998454844236){:target="_blank" rel="noopener"}
-- [گفتگو با ارغوان حاجی‌وندی](https://persianmixradio.com){:target="_blank" rel="noopener"}
 
 ---
 

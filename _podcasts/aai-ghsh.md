@@ -27,10 +27,9 @@ published: true
 آی‌قصه؛ جایی برای قصه گفتن و قصه شنفتن! www.iGhe3.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [آی‌قصه چطور از پادکست تبدیل به استارت‌آپ شد](https://podcasters.spotify.com/pod/show/ighe3/episodes/ep-e1n71n5){:target="_blank" rel="noopener"}
-- [قصه‌های سیاره گردو | قسمت ۱](https://anchor.fm/ighe3/episodes/ep-eo2m0d){:target="_blank" rel="noopener"}
-- [🍉 شب‌نشینی یلدایی آی‌قصه](https://anchor.fm/ighe3/episodes/ep-eo1j18){:target="_blank" rel="noopener"}
+- [قصه‌های سیاره گردو | قسمت ۱](https://podcasters.spotify.com/pod/show/ighe3/episodes/ep-eo2m0d){:target="_blank" rel="noopener"}
+- [🍉 شب‌نشینی یلدایی آی‌قصه](https://podcasters.spotify.com/pod/show/ighe3/episodes/ep-eo1j18){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 ❝ عشق… جایی بین یک جمله و یک صدا جا می‌گیرد ❞ 🎙️ اینجا، عشق نقطه به نقطه روایت می‌شه… 💌 یه جمله که هیچ‌وقت جرأت نکردی بگی؟ کامنت کن 👇 🎧 گوش بده، شاید قصه‌ی تو باشه… یك روایـت عاشـقانه از آن نقطه، در آن نقـطه، برای آن نقـطه . پخش اپیزود جدید، هر دوشنبه ساعت 21 ing: https://www.instagram.com/lovepoint.podcast
 
 ## تازه‌ترین قسمت‌ها
-
+- [شب برهنه](https://podcasters.spotify.com/pod/show/-98896/episodes/ep-e3mc54o){:target="_blank" rel="noopener"}
 - [۵ - ستاره‌ی دنباله‌دار](https://podcasters.spotify.com/pod/show/-98896/episodes/--e35r4t2){:target="_blank" rel="noopener"}
 - [۴ - هزاره‌ی هفتم](https://podcasters.spotify.com/pod/show/-98896/episodes/--e35r4pi){:target="_blank" rel="noopener"}
-- [۳ - ایران زمین](https://podcasters.spotify.com/pod/show/-98896/episodes/--e35r4mj){:target="_blank" rel="noopener"}
 
 ---
 

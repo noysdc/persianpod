@@ -26,7 +26,6 @@ published: true
 این پادکست روایتی صوتی از رمان «همه زنان شعر فروغ» نوشته بی‌نظیر جلالی است. روایتی از زندگی، صدای زنانه و تجربه‌های شاعرانه فروغ فرخزاد در بستر ادبیات معاصر ایران.
 
 ## تازه‌ترین قسمت‌ها
-
 - [همه ی زنان شعر فروغ](https://podcasters.spotify.com/pod/show/firzz-latifi/episodes/ep-e3crne2){:target="_blank" rel="noopener"}
 - [همه ی زنان شعر فروغ](https://podcasters.spotify.com/pod/show/firzz-latifi/episodes/ep-e3crndi){:target="_blank" rel="noopener"}
 - [همه ی زنان شعر فروغ](https://podcasters.spotify.com/pod/show/firzz-latifi/episodes/ep-e3crnct){:target="_blank" rel="noopener"}

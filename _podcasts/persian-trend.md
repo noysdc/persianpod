@@ -64,10 +64,10 @@ published: true
 پرشین ترند در کنار پوشش خبری، به تولید اینفوگرافی و گزارش‌های ویژه نیز می‌پردازد. این قالب‌ها کمک می‌کنند داده‌ها و رویدادهای پیچیده، ساده‌تر و قابل‌فهم‌تر به مخاطب ارائه شوند و تصویری جامع‌تر از موضوع شکل بگیرد.
 
 ## تازه‌ترین قسمت‌ها
-
-- **اتاق جنگ دوشنبه ۱۳ مهر | پیمان مکه فعال شد!** — بررسی اخبار ایران و جهان در قالب اتاق جنگ. [شنیدن در اسپاتیفای](https://podcasters.spotify.com/pod/show/-85272/episodes/13-e3pvmip){:target="_blank" rel="noopener"}
-- **اتاق جنگ یکشنبه ۲۴ خرداد — توافق شد؟ چطور و چرا؟ (لایو دوم)** — بررسی ابعاد احتمالی توافق و پیامدهای آن. [شنیدن در اسپاتیفای](https://podcasters.spotify.com/pod/show/-85272/episodes/24----e3kpo0i){:target="_blank" rel="noopener"}
-- **اتاق جنگ یکشنبه ۲۴ خرداد — حمله به اسرائیل یا عقب‌گرد از تهدید** — تحلیل سناریوهای پیش‌روی تنش منطقه‌ای. [شنیدن در اسپاتیفای](https://podcasters.spotify.com/pod/show/-85272/episodes/24----e3kplec){:target="_blank" rel="noopener"}
+- [اتاق جنگ دوشنبه 13 مهر | پیمان مکه فعال شد !](https://podcasters.spotify.com/pod/show/-85272/episodes/13-e3pvmip){:target="_blank" rel="noopener"}
+- [اتاق جنگ یکشنبه 24 خرداد - توافق شد ؟ چطور و چرا ؟
+لایو دوم](https://podcasters.spotify.com/pod/show/-85272/episodes/24----e3kpo0i){:target="_blank" rel="noopener"}
+- [اتاق جنگ یکشنبه 24 خرداد - حمله به اسرائیل یا عقبگرد از تهدید](https://podcasters.spotify.com/pod/show/-85272/episodes/24----e3kplec){:target="_blank" rel="noopener"}
 
 ---
 

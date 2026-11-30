@@ -27,10 +27,9 @@ published: true
 .نگهبان ایران و بیدار باش بیدار صدای فرهنگ، ادبیات و ایرانپادپخش «بیدار» پیشکش گروه همیشه در میان برای ایران دوستان و کسانی که فرهنگ وطن آن‌هاست
 
 ## تازه‌ترین قسمت‌ها
-
-- [بیدار(۱۲)| نمونه‌ای درخشان از خودنگاری ایرانی](https://www.spreaker.com/podcast/bydar--6601916){:target="_blank" rel="noopener"}
-- [بیدار (۱۱)| شجاعت خود بودن](https://www.spreaker.com/podcast/bydar--6601916){:target="_blank" rel="noopener"}
-- [بیدار(۱۰)| در ستایش آشوب!](https://www.spreaker.com/podcast/bydar--6601916){:target="_blank" rel="noopener"}
+- [بیدار (۱۳) | جشن سده](https://www.spreaker.com/episode/bydar-13-jshn-sdh--72946913){:target="_blank" rel="noopener"}
+- [بیدار(۱۲)| نمونه‌ای درخشان از خودنگاری ایرانی](https://www.spreaker.com/episode/bydar-12-nmwnh-ay-drkhshan-az-khwdngary-ayrany--72946920){:target="_blank" rel="noopener"}
+- [بیدار (۱۱)| شجاعت خود بودن](https://www.spreaker.com/episode/bydar-11-shja-t-khwd-bwdn--72946919){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 ما اینجا فوتبال رو حرفه ای میبینیم و یاد میگیریم.آنالیز و بررسی بازیای مهم ، تاکتیک مربیا ، سیستم های متفاوت ، آموزش های لازم برای مربیگری و غیره! Telegram : radiohattrick
 
 ## تازه‌ترین قسمت‌ها
-
 - [آنالیز مربیگری زیدان](https://podcasters.spotify.com/pod/show/radio-hat-trick/episodes/ep-e1lguij){:target="_blank" rel="noopener"}
 - [فلش بک : آنالیز آرسنال ۲۰۰۳/۴](https://podcasters.spotify.com/pod/show/radio-hat-trick/episodes/ep-e1l7io1){:target="_blank" rel="noopener"}
 - [آنالیز تیم ملی آرژانتین با سرمربیگری اسکالونی](https://podcasters.spotify.com/pod/show/radio-hat-trick/episodes/ep-e1kb6rk){:target="_blank" rel="noopener"}

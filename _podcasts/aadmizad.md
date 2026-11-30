@@ -27,10 +27,9 @@ published: true
 پادکست آدمیزادروایت آدم‌‌هاست درمورد زندگیروایت دردهایی که فهمیده شدنشنیدن داستان جبر، رنج، انتخاب‌ها و مسیرهای آدم‌ها به ما کمک میکنه تا خودمون رو بهتر درک کنیم در این پادکست به دور از بزک‌ دوزک‌ شبکه‌های اجتماعی به "آدمیزاد" نگاه می‌کنیم. داستان‌هایی رو میشنویم که گفته نشدن، بدون سانسور و کاملا واقعی حتی اگر تلخ باشن میزبان : سامان دادمندیان اگر دوست دارید مهمان پادکست آدمیزاد باشید خلاصه ای از داستان خودتون رو به شکل ویس برای پیج اینستاگرام آدمیزاد ارسال کنید instagram.com/Adamizadpodcast
 
 ## تازه‌ترین قسمت‌ها
-
+- [مدوسا](https://shenoto.com/channel/podcast/Adamizadpodcast){:target="_blank" rel="noopener"}
 - [لئو](https://shenoto.com/channel/podcast/Adamizadpodcast){:target="_blank" rel="noopener"}
 - [ثمین](https://shenoto.com/channel/podcast/Adamizadpodcast){:target="_blank" rel="noopener"}
-- [نیوشا (۲)](https://shenoto.com/channel/podcast/Adamizadpodcast){:target="_blank" rel="noopener"}
 
 ---
 

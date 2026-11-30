@@ -26,7 +26,6 @@ published: true
 سلام من مرتضی محمدخانی هستم. در رادیو ترسیم میخوام در رابطه با متریالهای مورد استفاده در معماری ساختمان و طراحی داخلی وجزییات دکوراسیون و هزینه هاشون و موارد اجرایی ساختمان صحبت کنم
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیستم. پادکست ترسیم. چطور وارد شغل بازسازی بشیم؟](https://podcasters.spotify.com/pod/show/tarsim/episodes/ep-emfbqf){:target="_blank" rel="noopener"}
 - [نوزدهم. چهارده سبک طراحی داخلی. قسمت دو از دو](https://podcasters.spotify.com/pod/show/tarsim/episodes/ep-elsgvm){:target="_blank" rel="noopener"}
 - [هجدهم. چهارده سبک طراحی داخلی. قسمت یک از دو](https://podcasters.spotify.com/pod/show/tarsim/episodes/ep-el6sju){:target="_blank" rel="noopener"}

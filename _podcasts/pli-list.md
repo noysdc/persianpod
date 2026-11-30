@@ -26,10 +26,9 @@ published: true
 بررسی فرهنگ ایرانی: داستان کوتاه، موسیقی، سینما و تئاتر سه پادکست متفاوت: پادکست شب‌های کتاب، پادکست هایپرفرهنگ و پادکست روزنه آبی تئاتر کتابخوانان: ندا کوهی، سید حسین رسولی عرفان آیتی منتقدان: سید حسین رسولی، احسان زیوعالم، محمدحسن خدایی، علی اکبری و دیگران تاریخ و مکان اولین قسمت: تهران، 7 تیر 1400 درگاه ارتباط seyyed.hossein.rasouli@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [نقد نمایش «باغ» به کارگردانی حسن معجونی - پادکست روزنه آبی تئاتر](https://podcasters.spotify.com/pod/show/hossein-rasouli-podcast/episodes/--e1kmkol){:target="_blank" rel="noopener"}
-- [نقد شکوفه‌های گیلاس به کارگردانی محمد مساوات - پادکست روزنه آبی تئاتر](https://podcasters.spotify.com/pod/show/hossein-rasouli-podcast/episodes/--e1ka0q8){:target="_blank" rel="noopener"}
-- [نقد نمایش مخاطب به کارگردانی جابر رمضانی - پادکست روزنه آبی تئاتر](https://podcasters.spotify.com/pod/show/hossein-rasouli-podcast/episodes/--e1k9p8d){:target="_blank" rel="noopener"}
+- [Naser Saboori - To Doroghatam Ghashanghe](https://podcasters.spotify.com/pod/show/hossein-rasouli-podcast/episodes/Naser-Saboori---To-Doroghatam-Ghashanghe-e1f8t3g){:target="_blank" rel="noopener"}
+- [نقد و بررسی احتمالات علی شمس | پادکست روزنه آبی تئاتر](https://podcasters.spotify.com/pod/show/hossein-rasouli-podcast/episodes/ep-e1cliuh){:target="_blank" rel="noopener"}
 
 ---
 

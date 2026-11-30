@@ -28,7 +28,6 @@ last_episode_date: "1404/11/15"
 کافه گپ، گپ و گفتی خودمانی پارسا فنائیان با میهمان برنامه است؛ بدون روتوش، راحت و صریح پیرامون هر موضوعی که به ذهنتان خطور کند. از موضوعات عرفانی تا موضوعات تربیتی و … با اساتید مختلفی که صدای همگی آنها برای شما آشناست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [محفل ملی، حکومت جهانی](https://share.transistor.fm/s/7921dc97){:target="_blank" rel="noopener"}
 - [دخالت در سیاست](https://share.transistor.fm/s/6994bf2d){:target="_blank" rel="noopener"}
 - [اجرای احکام بهائی](https://share.transistor.fm/s/a7b16c3d){:target="_blank" rel="noopener"}

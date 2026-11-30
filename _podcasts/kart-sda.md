@@ -27,10 +27,9 @@ published: true
 پادکستی درباره پادکست‌هاپادکستی با سه میزبان: سحر نحوی، سیاوش صفاریان‌پور و حسین نصیریکاری از استودیو به‌نحوی دیگرتهیه کننده: سحر نحوی برای پخش تبلیغات در پادکست‌های فارسی به ربط‌هاست مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- کارت دوم، فصل دوم
-- [کارت اول فصل دوم](https://shows.acast.com/cartseda/episodes/6aa2d908c939da27955acfbc){:target="_blank" rel="noopener"}
-- کارت اول فصل دوم
+- [دیدن یا شنیدن؟ مسیله این است](https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/4ffdae6e-eb8b-47e8-a39c-2f2bd2c9b4d9/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [کارت دوم، فصل دوم](https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/2be7fdf1-839c-4bb2-9465-7cfc065895d6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [کارت اول فصل دوم](https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/1d05c9fa-530b-43d1-899f-85f5aa82d66b/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

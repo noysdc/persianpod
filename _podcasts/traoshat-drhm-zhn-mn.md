@@ -26,7 +26,6 @@ published: true
 با پادکست«تراوشات درهم ذهن من » می فهمی که تنها آدم عجیب و غریب این سیاره نیستی وببخشی خودت رو شاید٫بابت ؛تموم احساسات متناقض٫فکر های شلوغ وتردیدهای پی در پی!؟!
 
 ## تازه‌ترین قسمت‌ها
-
 - [کشتی تسئوس](https://podcasters.spotify.com/pod/show/mali30/episodes/ep-e3ntq0t){:target="_blank" rel="noopener"}
 - [بختک](https://podcasters.spotify.com/pod/show/mali30/episodes/ep-e3nk9mj){:target="_blank" rel="noopener"}
 - [فراموشی](https://podcasters.spotify.com/pod/show/mali30/episodes/ep-e3nha8d){:target="_blank" rel="noopener"}

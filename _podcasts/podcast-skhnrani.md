@@ -27,10 +27,9 @@ published: true
 در مجموعه پادکست سخنرانی بخش‌هایی از سخنرانی‌های اندیشمندان و پژوهشگرانی که هر ساله در کنفرانس‌های جامعه بهائی سخنرانی می‌کنند را می‌شنوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [مشارکت بهائیان در پیشبرد فرهنگ صلح (بخش ۲)](https://share.transistor.fm/s/c45bfc1a){:target="_blank" rel="noopener"}
-- [مشارکت بهائیان در پیشبرد فرهنگ صلح (بخش ۱)](https://share.transistor.fm/s/acbcc6a4){:target="_blank" rel="noopener"}
-- [هویت روح؛ چگونه موسیقی خلاقیت را برمی‌انگیزد؟](https://share.transistor.fm/s/6062e5ed){:target="_blank" rel="noopener"}
+- [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران - (بخش۲)](https://share.transistor.fm/s/642b6b72){:target="_blank" rel="noopener"}
+- [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۱)](https://share.transistor.fm/s/d9a4171f){:target="_blank" rel="noopener"}
+- [نقش فعال جامعه بهائی در روند تدوین «اعلامیه جهانی حقوق بشر» ۱۹۴۶ - ۱۹۴۸- ق۳](https://share.transistor.fm/s/f2d32878){:target="_blank" rel="noopener"}
 
 ---
 

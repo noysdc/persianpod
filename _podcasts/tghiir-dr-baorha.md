@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- یک روش قوی برای حذف باورهای منفی درباره خودتان
-- قدرت باور
-- قدرت باور و نقش آن در زندگي
+- [یک روش قوی برای حذف باورهای منفی درباره خودتان](https://s3.castbox.fm/9c/61/31/20f7e040c8b1e75281bc561b9e.mp3){:target="_blank" rel="noopener"}
+- [قدرت باور](https://s3.castbox.fm/74/db/7f/c893434f8987d4f26112c493ce.mp3){:target="_blank" rel="noopener"}
+- [قدرت باور و نقش آن در زندگي](https://s3.castbox.fm/14/1e/2e/4a261a4127bb1241456d6893c4.mp3){:target="_blank" rel="noopener"}
 
 ---
 

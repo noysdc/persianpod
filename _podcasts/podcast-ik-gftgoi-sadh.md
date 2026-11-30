@@ -27,10 +27,9 @@ published: true
 در یک گفتگوی ساده هربار با مهمان برنامه در خصوص یکی از دغدغه های اجتماعی انسان امروز گپی میزنیم و سعی خواهیم کرد از زاویه‌ای تازه به این پدیده ها نگاهی بیاندازیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [‌مشورت راهی برای دست‌یابی به وحدت نظر](https://share.transistor.fm/s/1a839cac){:target="_blank" rel="noopener"}
-- [ویژه برنامه درگذشت حضرت بهاءالله](https://share.transistor.fm/s/7a3b2cbf){:target="_blank" rel="noopener"}
 - [تغییر مکان پادکست یک گفتگوی ساده در پادگیرها](https://share.transistor.fm/s/829c36ed){:target="_blank" rel="noopener"}
+- [بازتعریف مفهوم عدالت](https://share.transistor.fm/s/d7d0abb1){:target="_blank" rel="noopener"}
+- [نوروز فرصتی برای هم‌بستگی](https://share.transistor.fm/s/de4478e7){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 پادکست جنایی صادقی پرونده های جنایی، کیفری و حقوقی را که موسسه حقوقی دادپویان با آن دست و پنجه نرم کرده است را برای شما روایت میکند. با شنیدن این پادکست میتوانید دید بهتری نسبت به مسائل کیفری و حقوقی داشته باشید. تمام اپیزودها واقعی هستند پادکست جنایی صادقی، شنبه ها، یک هفته درمیون در کانال های مختلف منتشر میشود موسسه حقوقی صادقی با بیش از سی وکیل مجرب و متخصص در زمینه های مختلف از قبیل ملکی، داوری، خانوادگی، کیفری (قتل، کلاهبرداری، خیانت در امانت، مواد مخدر، مشروبات الکلی، جرایم مالی و اقتصادی، ضرب و شتم و دیه، جرایم پزشکی، جرایم سایبری) اداره کار، وصول مطالبات، ارث، دیوان عدالت اداری، ثبت شرکتها، دعاوی بین المللی، جرایم اقتصادی، شهرداری، بیمه و .... است که هر وکیل در زمینه تخصصی خود به انجام وکالت میپردازد مشاوره حقوقی فوری آنلاین تلفنی و حضوری، اعطای وکالت به وکلای پایه یک دادگستری، تنظیم انواع اظهارنامه، دادخواست، لایحه، شکواییه و قراردادها 09127373934 09046447276 تماس با صادقی (82807833 - 021) گوینده: محمد صادقی
 
 ## تازه‌ترین قسمت‌ها
-
-- [چه کسی ضربه آخر رو زد](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/90.mp3){:target="_blank" rel="noopener"}
-- [خیال یک بوسه خونین](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/89.mp3){:target="_blank" rel="noopener"}
-- [صدای آخر در خیابان خلوت](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/88.mp3){:target="_blank" rel="noopener"}
+- [اپیزود نود و چهار | سایه یک اسلحه روی داروخانه](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/94.mp3){:target="_blank" rel="noopener"}
+- [اپیزود نود و سه _ قتل عمد یا خطای محض](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/93.mp3){:target="_blank" rel="noopener"}
+- [اپیزود نود و دو ـ دفاع مشروط یا قتل؟](https://media.blubrry.com/dadpouyan/content.blubrry.com/dadpouyan/92.mp3){:target="_blank" rel="noopener"}
 
 ---
 

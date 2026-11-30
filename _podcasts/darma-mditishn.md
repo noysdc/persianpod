@@ -27,10 +27,9 @@ published: true
 دارما، سفری است به درون، جایی که علم و فلسفه و عرفان به هم می‌پیوندند. ماموریتی که تیم دارما از ابتدا برای خودش در نظر گرفته است پر کردن خلاهای آموزشی بوده و امیدواریم در این مسیر تا اندازه ای به این مهم نزدیک شده باشیم.---برای آشنایی بیشتر با دارما و همچنین اطلاع از مراجع و منابع مورد استفاده‌ در مدیتیشن ها، به وب سایت دارما پادکست مراجعه کنید : www.dharmapodcast.com..Darma Meditationدارما، داما، دارمها.#دارما#مدیتیشن#مراقبه#دارمامدیتیشن
 
 ## تازه‌ترین قسمت‌ها
-
-- [سازوکار قدردانی](http://app.dharmaschool.org/){:target="_blank" rel="noopener"}
 - [مدیتیشن پساجنگ - بخش چهارم: افکار پنهان (مونا)](https://shows.acast.com/dharma-meditation/episodes/6a39214c054cf438c4ee8e03){:target="_blank" rel="noopener"}
 - [مدیتیشن پساجنگ - بخش سوم: در کنار جای خالی (سارا)](https://shows.acast.com/dharma-meditation/episodes/6a3cdd5c5bb8a7996821f4cf){:target="_blank" rel="noopener"}
+- [آغاز مسیر جدید دارما](https://shows.acast.com/dharma-meditation/episodes/6a144e4db9ac1c860c44e0fa){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 در هر قسمت مطالب مفیدی از کتاب یا منابع دیگه بصورت خلاصه توضیح داده میشن Support this podcast: https://podcasters.spotify.com/pod/show/matinpodcast/support
 
 ## تازه‌ترین قسمت‌ها
-
 - [ده - خلاصه فصل دهم Never Split The Difference](https://podcasters.spotify.com/pod/show/matinpodcast/episodes/-----Never-Split-The-Difference-e1cmrr5){:target="_blank" rel="noopener"}
 - [نه - خلاصه فصل نهم Never Split The Difference](https://podcasters.spotify.com/pod/show/matinpodcast/episodes/-----Never-Split-The-Difference-e1cek56){:target="_blank" rel="noopener"}
 - [هشت - خلاصه فصل هشتم Never Split The Difference](https://podcasters.spotify.com/pod/show/matinpodcast/episodes/-----Never-Split-The-Difference-e16spnf){:target="_blank" rel="noopener"}

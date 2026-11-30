@@ -25,7 +25,6 @@ published: true
 ...
 
 ## تازه‌ترین قسمت‌ها
-
 - [تفسیر نهج البلاغه جلسه ششم](https://podcasters.spotify.com/pod/show/hasan-mousawi/episodes/ep-edg3lm){:target="_blank" rel="noopener"}
 - [دانش خانواده جلسه ششم](https://podcasters.spotify.com/pod/show/hasan-mousawi/episodes/ep-edg3ks){:target="_blank" rel="noopener"}
 - [تفسیر نهج البلاغه جلسه پنجم](https://podcasters.spotify.com/pod/show/hasan-mousawi/episodes/ep-edg3jv){:target="_blank" rel="noopener"}

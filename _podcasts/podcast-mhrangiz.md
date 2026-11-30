@@ -26,10 +26,9 @@ published: true
 من رضاامیرم و در این پادکست به بعضی ویژگی‌های آدمیزاد سرک می‌کشم، با این هدف که خودمون رو کمی بهتر بشناسیم. «مهرانگیز» اسم مادر منه و علت این که اسم مادرم رو گذاشتم روی پادکست اینه که ما از نظر زیستی در واقع بیشتر بچه‌ی مادرمون هستیم، مثلا ژنهایی که از مادرمون گرفتیم کمی بیشتر از پدرمون بوده و این موضوع رو در قسمتهای اول پادکست توضیح دادم. من سی سال معلم زیست‌شناسی بودم و سعی میکنم از تجربیات دوران معلمیم برای ساده کردن موضوعات زیستی و انتقالشون استفاده کنم و امیدوارم کارم برای شما که می‌شنویدش مفید باشه
 
 ## تازه‌ترین قسمت‌ها
-
+- [ساپولسکی‌خوانی با رضاامیر](https://shows.acast.com/mehrangizpodcast/episodes/6ae7a1a3339f23a7265c95cf){:target="_blank" rel="noopener"}
+- [پژوهش‌های تامل‌برانگیز: یه‌قلوی دوتخمی!](https://shows.acast.com/mehrangizpodcast/episodes/6ade76a4025813dc0c3221a0){:target="_blank" rel="noopener"}
 - [اپیزود مهمان از پادکست گاوگیجه: خلاصۀ کتاب «مغز ایدئولوژی‌زده»](https://shows.acast.com/mehrangizpodcast/episodes/6accd10b7c5c47f85e9a22ec){:target="_blank" rel="noopener"}
-- [خلاصۀ کتاب «زندگی پنهان ضمیرها»](https://shows.acast.com/mehrangizpodcast/episodes/6aa774aa1563582c05beba02){:target="_blank" rel="noopener"}
-- [چرا همکاری می‌کنیم؟/شش: به سلامتی گاو!](https://shows.acast.com/mehrangizpodcast/episodes/6a8f0d31d8ffec4c41e96c48){:target="_blank" rel="noopener"}
 
 ---
 

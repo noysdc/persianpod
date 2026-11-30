@@ -26,10 +26,9 @@ published: true
 چهل قاعده عشق از حضرت شمس تبریزی رح. Forty Rules of Love by Shams Tabrizi Shaeristan.Com
 
 ## تازه‌ترین قسمت‌ها
-
-- قاعده چهلم - شمس تبریزی
-- قاعده سی و نهم - شمس تبریزی
-- قاعده سی و هشتم - شمس تبریزی
+- [قاعده چهلم - شمس تبریزی](https://s3.castbox.fm/84/30/a3/300c564488be0c772318c1a28c.mp3){:target="_blank" rel="noopener"}
+- [قاعده سی و نهم - شمس تبریزی](https://s3.castbox.fm/2a/d7/c6/7b9e9342f78d29c7e9304773b0.mp3){:target="_blank" rel="noopener"}
+- [قاعده سی و هشتم - شمس تبریزی](https://s3.castbox.fm/8f/8e/d2/08dee649fca1eeb742eea9cbc3.mp3){:target="_blank" rel="noopener"}
 
 ---
 

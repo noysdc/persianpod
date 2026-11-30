@@ -26,10 +26,9 @@ published: true
 Welcome to Hezar v yek dastan, a podcast dedicated to bringing a diverse range of books to Persian listeners. Each episode features engaging readings of both contemporary and classic works from various genres, including fiction, non-fiction, self-help, and more. Our mission is to create a cozy auditory experience that encourages a love for reading and fosters a sense of community among Persian speakers. Whether you’re commuting, relaxing at home, or looking for inspiration, join us as we explore the world of literature in Persian, one story at a time.به هزار و یک داستان خوش آمدید، پادکستی که به ارائه مجموعه‌ای متنوع از کتاب‌ها برای شنوندگان فارسی‌زبان اختصاص دارد. هر قسمت شامل خوانش‌های جذاب از آثار معاصر و کلاسیک در ژانرهای مختلف، از داستان‌نویسی و غیر داستانی گرفته تا کتاب‌های خودیاری و بیشتر است. هدف ما ایجاد یک تجربه شنیداری دلپذیر است که عشق به کتاب‌خوانی را تشویق کند و حس جامعه را بین فارسی‌زبانان تقویت نماید. چه در حال رفت و آمد باشید، چه در خانه در حال استراحت، یا به دنبال الهام باشید، به ما بپیوندید تا دنیای ادبیات را به زبان فارسی، داستان به داستان، کشف کنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [انتخاب - داستان دهم](https://shows.acast.com/hezar-v-yek-dastan/episodes/6726147898db6b72947228d5){:target="_blank" rel="noopener"}
-- [انتخاب - داستان نهم](https://shows.acast.com/hezar-v-yek-dastan/episodes/67260db684407ac82e472074){:target="_blank" rel="noopener"}
-- [انتخاب - داستان هشتم](https://shows.acast.com/hezar-v-yek-dastan/episodes/672602c798db6b72946edf73){:target="_blank" rel="noopener"}
+- [عروسی عباس خان - فصل بیستم](https://shows.acast.com/hezar-v-yek-dastan/episodes/6a4e6a1681fe1f6460d296f8){:target="_blank" rel="noopener"}
+- [عروسی عباس خان - فصل نوزدهم](https://shows.acast.com/hezar-v-yek-dastan/episodes/6a4e69ee2b60482dd2eda753){:target="_blank" rel="noopener"}
+- [عروسی عباس خان - فصل هجدهم](https://shows.acast.com/hezar-v-yek-dastan/episodes/6a4e692ff8a80edf85deef30){:target="_blank" rel="noopener"}
 
 ---
 

@@ -28,7 +28,6 @@ published: true
 ما همیشه یاد میگیریم و هرآنچه یاد گرفتیم رو یاد میدیم که برای درک عمیق تر خود، اطرافیان و دنیا درباره روانشناسی، هنر ، جامعه شناسی، فرهنگ شناسی و فلسفه گپ و گفت هایی گرم داریمسپاسگذاریم که پادکست پی‌کیو رو برای گوش دادن انتخاب کردین، ما همیشه با آغوش باز نظر های شما رو پذیرفته و خودمون رو تقویت و یا اصلاح میکنیم، همونطور که گفتم ما همیشه یاد میگیریمراه های ارتباطی با ما ایمیل و صفحات سوشال مدیای ما هستن| zilink: zil.ink/pqjandp| Email: Parcique@yahoo.com| Instagram: instagram.com/pqcast| Twitter: twitter.com/pqcast| LinkedIn: linkedin.com/company/pqjandp/You are able to find our podcast episodes in all the pod-catchers you could possibly discover, plus, our RSS link is unrestricted to you as well.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فلسفه گفت و گو](https://www.instagram.com/pqcast/){:target="_blank" rel="noopener"}
 - [سوشال مدیا، اسب تروا](https://zil.ink/pqjandp){:target="_blank" rel="noopener"}
 - [عشق، علم، ذهن و مغز](https://zil.ink/pqcast){:target="_blank" rel="noopener"}

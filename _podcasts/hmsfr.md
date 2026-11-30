@@ -26,10 +26,9 @@ published: true
 همسفر پادکستیه درمورد سفر، تغییر و داستان واقعی آدم‌ها. از جهانگردی، مهاجرت تا تصمیم‌هایی که مسیر یک زندگی را عوض می‌کنند. در هر اپیزود با آدم‌هایی همراه می‌شیم که سفر بیرونی یا درونی متفاوتی را تجربه کرده‌اندهمسفر جاییه برای شروع یک مسیر تازه
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان زندگی دختری که سفر و نجوم رو هنرمندانه با هم ترکیب کرده](https://shows.acast.com/hamsafar/episodes/6aba538558bacc11cbb671e8){:target="_blank" rel="noopener"}
-- [اپیزود ۸۲ | داستان پسری که سفر، زندگیش رو به طور کلی دگرگون کرد](https://shows.acast.com/hamsafar/episodes/6a9ea21d89f0f48b88dce0c4){:target="_blank" rel="noopener"}
-- [اپیزود ۸۱ | تغییر مسیر از دنیای مهندسی تا دنیای پادکست و روانشناسی](https://shows.acast.com/hamsafar/episodes/6a8c66e32fe0b9d0780577f7){:target="_blank" rel="noopener"}
+- [آناتومی یک دگرگونی بزرگ از تاریک‌ترین روزها تا دوران رویایی](https://shows.acast.com/hamsafar/episodes/6b0d8ccbad7c08b037c34084){:target="_blank" rel="noopener"}
+- [داستان پسری که در ۲۰ سالگی توانایی راه‌ رفتن رو از دست داد ولی …](https://shows.acast.com/hamsafar/episodes/6ae87323d64a96f0f34bfec7){:target="_blank" rel="noopener"}
+- [داستان زندگی دختری که یک مکالمه زندگیش رو دگرگون کرده](https://shows.acast.com/hamsafar/episodes/6ad6214e1df7d2f5683dfcc3){:target="_blank" rel="noopener"}
 
 ---
 

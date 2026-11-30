@@ -27,10 +27,9 @@ published: true
 وقتشه با خودمون صمیمی بشیم 🌿 فائزه لی لا عمادی- مشاوره ثبت شده از بی ای سی پی انگلستان London, https://leelaemadi.co.uk مریم سنجری هاشمی
 
 ## تازه‌ترین قسمت‌ها
-
+- [لایو معرفی ۷ چاکراه](https://podcasters.spotify.com/pod/show/samimibakhod/episodes/ep-e3rj91p){:target="_blank" rel="noopener"}
+- [لایو مقصر یا مسئول](https://podcasters.spotify.com/pod/show/samimibakhod/episodes/ep-e3rc00g){:target="_blank" rel="noopener"}
 - [لایو- فراتر از دوگانگی](https://podcasters.spotify.com/pod/show/samimibakhod/episodes/--e3p853b){:target="_blank" rel="noopener"}
-- [لایو جریانِ جاری بودن](https://podcasters.spotify.com/pod/show/samimibakhod/episodes/ep-e3ndmj2){:target="_blank" rel="noopener"}
-- [دو قلپ کتاب-۱۶- زندگی رازآلود آقایان](https://podcasters.spotify.com/pod/show/samimibakhod/episodes/---e3mvih7){:target="_blank" rel="noopener"}
 
 ---
 

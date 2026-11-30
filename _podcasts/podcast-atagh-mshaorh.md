@@ -27,7 +27,6 @@ published: true
 گفتگو با یک روانشناس در مورد خانواده
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۳۰ - لج‌بازی در فرزندان](https://share.transistor.fm/s/4cd31dea){:target="_blank" rel="noopener"}
 - [قسمت ۲۹ - شیوه‌های فرزندپروری](https://share.transistor.fm/s/317ccad8){:target="_blank" rel="noopener"}
 - [قسمت ۲۸ - نوجوانی و رابطه با جنس مخالف](https://share.transistor.fm/s/a485ff9c){:target="_blank" rel="noopener"}

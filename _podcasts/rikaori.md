@@ -27,10 +27,9 @@ published: true
 ریکاوری - پادکستی با موضوع اعتیاد به انواع مواد و رفتار جایگزین با رویکرد علمی، روانشناسی، فرهنگی، قضایی و تجربی
 
 ## تازه‌ترین قسمت‌ها
-
+- [ریکاوری یازدهم - حفظ آرامش روان در شرایط جنگی](https://podkadeh.com/podcast/Recovery/6850090c012961cc2651caa9){:target="_blank" rel="noopener"}
 - [ریکاوری دهم - نیکوتین - بخش دو](https://podkadeh.com/podcast/Recovery/67257900232a12f151d3411b){:target="_blank" rel="noopener"}
 - [ریکاوری نهم - نیکوتین - بخش یک](https://podkadeh.com/podcast/Recovery/666b2354d7be25d06f0898c3){:target="_blank" rel="noopener"}
-- [ریکاوری هشتم - دوپامین - بخش آخر +18](https://podkadeh.com/podcast/Recovery/6630585947f40aee9479903a){:target="_blank" rel="noopener"}
 
 ---
 

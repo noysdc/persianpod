@@ -26,7 +26,6 @@ published: true
 بررسی نظریات یونگ
 
 ## تازه‌ترین قسمت‌ها
-
 - [عقده ادیپ](https://shows.acast.com/mahcas/episodes/6502c0fc5e6fb3001100a2a1){:target="_blank" rel="noopener"}
 - [از هر چیزی اندکی در ما باقی می ماند](https://shows.acast.com/mahcas/episodes/64ad39d243ce3d0011a3ed8d){:target="_blank" rel="noopener"}
 - [زندگی نامه ملانی کلین](https://shows.acast.com/mahcas/episodes/648ac283d96a300011d079e7){:target="_blank" rel="noopener"}

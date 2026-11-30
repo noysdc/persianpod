@@ -27,7 +27,6 @@ published: true
 گفتگو با ایرانی‌های موفق در زمینه‌‌های هنری، علمی، اجتماعی، یا اقتصادی
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۴. پرویز کاردان (قسمت دوم)](https://share.transistor.fm/s/d1f6b57c){:target="_blank" rel="noopener"}
 - [۲۳. پرویز کاردان (قسمت اول)](https://share.transistor.fm/s/66cf123f){:target="_blank" rel="noopener"}
 - [۲۲. مهدی آقازمانی](https://share.transistor.fm/s/2b79707b){:target="_blank" rel="noopener"}

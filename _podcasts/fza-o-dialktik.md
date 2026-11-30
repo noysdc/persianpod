@@ -27,7 +27,6 @@ published: true
 نشریه‌ی انتقادیِ آنلاین در حوزه‌ی مطالعات شهری، نظریه‌ی معماری، جغرافیای انسانی، و جغرافیای سیاسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [جلسه چهاردهم موخره](https://podcasters.spotify.com/pod/show/dialecticalspace/episodes/ep-e1g2538){:target="_blank" rel="noopener"}
 - [جلسه سیزدهم بخش دوم](https://podcasters.spotify.com/pod/show/dialecticalspace/episodes/ep-e1g251e){:target="_blank" rel="noopener"}
 - [جلسه سیزدهم بخش اول](https://podcasters.spotify.com/pod/show/dialecticalspace/episodes/ep-e1g24tf){:target="_blank" rel="noopener"}

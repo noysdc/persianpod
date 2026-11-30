@@ -27,10 +27,9 @@ published: true
 پادکست دیتکت پادکستی است از تیم تکنولوژی دیجی‌کالا و به موضوعات مرتبط با تکنولوژی در این تیم می‌پردازد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [تیم فرانت‌اند دیجی کالا از گذشته تا حال](https://shows.acast.com/digikala-technoloy-talk-podcast/episodes/643aa2aa0f085a00118f28c0){:target="_blank" rel="noopener"}
 - [دیزاین سیستم در دیجی‌کالا](https://podcasters.spotify.com/pod/show/digikala-technology-team/episodes/ep-e21m2je){:target="_blank" rel="noopener"}
-- [تیم موبایل - قسمت ۱ - تیم موبایل دیجی‌کالا؛ از شکل‌گیری، دانش و تجربه](https://anchor.fm/digikala-technology-team/episodes/------e1nnb0l){:target="_blank" rel="noopener"}
+- [تیم موبایل - قسمت ۱ - تیم موبایل دیجی‌کالا؛ از شکل‌گیری، دانش و تجربه](https://podcasters.spotify.com/pod/show/digikala-technology-team/episodes/------e1nnb0l){:target="_blank" rel="noopener"}
 
 ---
 

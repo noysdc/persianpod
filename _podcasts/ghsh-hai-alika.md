@@ -26,7 +26,6 @@ published: true
 قصه‌های کوتاه برای لحظه‌هایی که دلت می‌خواهد کمی از هیاهوی دنیا فاصله بگیری. اینجا با صدای الیکا، قصه‌هایی برای آرامش، خواب، خیال و سفر به دنیای درون می‌شنوی. گاهی یک قصه، فقط یک قصه نیست… شاید چیزی در آن منتظر تو باشد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [آه مادر](https://podcasters.spotify.com/pod/show/farbod1/episodes/ep-e3ns2fl){:target="_blank" rel="noopener"}
 - [رقص بسمل](https://podcasters.spotify.com/pod/show/farbod1/episodes/ep-e3ns2db){:target="_blank" rel="noopener"}
 - [شیطان](https://podcasters.spotify.com/pod/show/farbod1/episodes/ep-e3ns2cf){:target="_blank" rel="noopener"}

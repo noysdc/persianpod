@@ -26,7 +26,6 @@ published: true
 در اینجا به بررسی باورهای رایج پزشکی، تندرستی، تغذیه، گوارش و بسیاری مسائل دیگر می پردازیم. هدف ما این است که با زبان ساده و با دانش روز، باورهای رایج مربوط به سلامتی را بررسی و باورهای صحیح را جایگزین آنها نماییم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۱۵ - رفلاکس](https://podcasters.spotify.com/pod/show/healthfactsandfiction/episodes/--e2sav4b){:target="_blank" rel="noopener"}
 - [اپیزود ۱۴ - پرفشاری خون (بخش دوم)](https://podcasters.spotify.com/pod/show/healthfactsandfiction/episodes/--e2rvt8t){:target="_blank" rel="noopener"}
 - [اپیزود ۱۳ - پرفشاری خون (بخش اول)](https://podcasters.spotify.com/pod/show/healthfactsandfiction/episodes/--e2rm1q0){:target="_blank" rel="noopener"}

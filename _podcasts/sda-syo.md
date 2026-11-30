@@ -26,7 +26,6 @@ published: true
 توی این پادکست سئو به میزبانی پوریا جاسمیان در هر اپیزود یک مهمان متخصص سئو داریم که در مورد مسیر کاری و تجربه های ناب صحبت می کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود 21 : هادی خضرپور](https://poriajasemian.ir/podcast/hadi-khezrpur/){:target="_blank" rel="noopener"}
 - [اپیزود 20: حسین یوسفی](https://poriajasemian.ir/podcast/hossein-yousefi/){:target="_blank" rel="noopener"}
 - [اپیزود 19: مهدی صفوی](https://poriajasemian.ir/podcast/mehdi-safavi/){:target="_blank" rel="noopener"}

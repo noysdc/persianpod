@@ -26,7 +26,6 @@ published: true
 کارزی به معنای تجربه کاری و زیسته آدمهاست؛ اینجا باهم هر هفته داستان پشت پرده یکی از کسب و کارهای دنیای اطرافمون رو میشنویم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [S2_E05 | نگاهی به پر مدال ترین رشته المپیک](https://www.spreaker.com/episode/s2-e05-ngahy-bh-pr-mdal-tryn-rshth-almpyk--63888210){:target="_blank" rel="noopener"}
 - [S2_E4 | قهرمانی های روزمره](https://www.spreaker.com/episode/s2-e4-qhrmany-hay-rwzmrh--63571355){:target="_blank" rel="noopener"}
 - [S2_E3 | پدر بودن برای یک برند](https://www.spreaker.com/episode/s2-e3-pdr-bwdn-bray-yk-brnd--63425116){:target="_blank" rel="noopener"}

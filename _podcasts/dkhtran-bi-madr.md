@@ -26,7 +26,6 @@ published: true
 خوانش کتابِ «دخترانِ بی مادر»؛ نوشتهٔ هوپ ادلمن، مترجم مهرشید متولی؛ انتشارات نشرعلم؛ عنوان اصلی کتاب Motherless daughters:the legacy of loss
 
 ## تازه‌ترین قسمت‌ها
-
 - [سخن آخر](https://podcasters.spotify.com/pod/show/sanaz-parham/episodes/ep-e2ck65r){:target="_blank" rel="noopener"}
 - [قسمت انتهایی فصل دوازدهم: شجاعت رهروی به تنهایی](https://podcasters.spotify.com/pod/show/sanaz-parham/episodes/ep-e29rveb){:target="_blank" rel="noopener"}
 - [فصل دوازدهم: ققنوس ماده ( خلاقیت، پیشرفت و موفقیت)](https://podcasters.spotify.com/pod/show/sanaz-parham/episodes/ep-e2872mc){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 جلوه‌های فرهنگ مردمی ما
 
 ## تازه‌ترین قسمت‌ها
-
-- [#20 - آب در فرهنگ مردم ما - بخش اول](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
-- [#19 - آجیل مشکل‌گشا](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
-- [#18 - اهمیت نان و نمک - بخش دوم](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
+- [#23 - آب در فرهنگ مردم ما - بخش چهارم](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
+- [#22 - آب در فرهنگ مردم ما - بخش سوم](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
+- [#21 - آب در فرهنگ مردم ما - بخش دوم](https://www.radiobamdad.com/drkaavefeyzi){:target="_blank" rel="noopener"}
 
 ---
 

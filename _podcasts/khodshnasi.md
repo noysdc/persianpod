@@ -27,7 +27,6 @@ published: true
 آقای جعفر زیوه از نگاه عرفانی و خانم دکتر فریده نیرومند از نگاه علمی به انسان می‌نگرند و نقطه‌ی مشترکی بین علم عرفان پیدا می‌کنند تا به مردمان راه بهتر شناختن خود را نشان بدهند که خودشناسی اولین و آخرین قدم خداشناسی و رسیدن به آرامش است
 
 ## تازه‌ترین قسمت‌ها
-
 - [#135 - تفاوت تواضع و مهرطلبی](https://www.radiobamdad.com/khodshenaasi){:target="_blank" rel="noopener"}
 - [#134 - فروتنی](https://www.radiobamdad.com/adabe-parsi){:target="_blank" rel="noopener"}
 - [#133 - غرور بیجا](https://www.radiobamdad.com/khodshenaasi){:target="_blank" rel="noopener"}

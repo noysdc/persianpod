@@ -27,10 +27,9 @@ published: true
 Khoresht-e Tech is a podcast in Persian about the world of tech. We discuss recently introduced gadgets or devices, the latest technical innovations, even the top viral videos hitting social media. Presented by Peyman Jamali, Executive Producer of SBS Persian and longtime tech nerd. - "خورشت تکنولوژی" یک پادکست هفتگی به زبان فارسی است. پادکستی که در آن از گجت ها یا ابزار تکنولوژیکی جدید گرفته تا نوآوری های جدید در جهان فن آوری و یا حتی ویدئوها و اخبار داغ در شبکه های اجتماعی می پردازیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رفتاری «غیرقابل پیشبینی و خطرناک»؛ هوش مصنوعی چگونه به سیستم‌های دولتی استرالیا نفوذ کرد؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/unpredictable-and-dangerous-behaviour-what-happened-when-ai-hacked-australian-government-systems/978k08wqo){:target="_blank" rel="noopener"}
-- [دو خطر اصلی برای انقراض انسان تا پایان قرن جدید چه هستند؟ یک مطالعه جدید پاسخ می‌دهد](https://www.sbs.com.au/language/persian/fa/podcast-episode/these-threats-could-spell-the-end-of-humanity-by-the-end-of-the-century-a-new-study-warns/jv7ymse2g){:target="_blank" rel="noopener"}
-- [«وقت آزمون و خطا به پایان رسیده است»؛ یادداشت استعفای یکی از کارمندان سازنده چت‌جی‌پی‌تی](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-time-for-trial-and-error-is-over-resignation-note-from-an-openai-employee/8cl69doqw){:target="_blank" rel="noopener"}
+- [اسپیس‌اکس استفاده نظامی ایران از استارلینک علیه آمریکا را تکذیب کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/spacex-denies-iran-used-starlink-for-military-operations-against-the-us/wgy7h62di){:target="_blank" rel="noopener"}
+- [بازگشت به روش‌های سنتی؛ یک تغییر اساسی در راه مدارس استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/back-to-basics-australian-schools-to-turn-away-from-screens/fdnbgvffr){:target="_blank" rel="noopener"}
+- [رکورد شکنی بازی جی‌تی‌ای شش در روز اول انتشار](https://www.sbs.com.au/language/persian/fa/podcast-episode/gta-6-breaks-records-with-4-billion-milestone/es4y8sg7p){:target="_blank" rel="noopener"}
 
 ---
 

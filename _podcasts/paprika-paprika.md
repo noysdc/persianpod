@@ -27,10 +27,9 @@ published: true
 پادکست گفت و گو محور هنر و سینما
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود ۱۷ - اسماعیل آذری نژاد](https://anchor.fm/paprikapodcast/episodes/--e8875l){:target="_blank" rel="noopener"}
 - [اپیزود ۱۶ - آناهید آباد](https://podcasters.spotify.com/pod/show/paprikapodcast/episodes/--e8875m){:target="_blank" rel="noopener"}
 - [اپیزود ۱۵ - بهرام بدخشانی : مدیر فیلم برداری](https://podcasters.spotify.com/pod/show/paprikapodcast/episodes/--e8875n){:target="_blank" rel="noopener"}
+- [اپیزود ۱۴ - سینا قویدل : جلوه های ویژه بصری](https://podcasters.spotify.com/pod/show/paprikapodcast/episodes/--e88760){:target="_blank" rel="noopener"}
 
 ---
 

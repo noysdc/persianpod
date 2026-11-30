@@ -26,7 +26,6 @@ published: true
 شعر و کتاب فارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۴ :](https://podcasters.spotify.com/pod/show/danial-asiri/episodes/ep-e16kh63){:target="_blank" rel="noopener"}
 - [اپیزود : دوم](https://podcasters.spotify.com/pod/show/danial-asiri/episodes/ep-e167aat){:target="_blank" rel="noopener"}
 - [اپیزود سوم ازسینوهه :](https://podcasters.spotify.com/pod/show/danial-asiri/episodes/ep-e1677p2){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 زروان خالق اهورا مزدا و اهریمن؛خدای زمان⌛️ زروان اینجاست تا بار دیگه با روایت ها خود ویژگی ها نیروی خیر دنیا کریپتو را معرفی کند...🎙️🎙️
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سی و دوم زروان تعصب ممنوع،ترید درآمدی ممکن📉](https://podcasters.spotify.com/pod/show/zurvan-podcast/episodes/ep-e292thb){:target="_blank" rel="noopener"}
 - [اپیزود سی و یکُم(ترید دروازه ای به ثروت یا چاهی در غفلت)](https://podcasters.spotify.com/pod/show/zurvan-podcast/episodes/ep-e282p8e){:target="_blank" rel="noopener"}
 - [اپیزود سی اُم (وعده تلخ کمونیسم)](https://podcasters.spotify.com/pod/show/zurvan-podcast/episodes/ep-e26mcqt){:target="_blank" rel="noopener"}

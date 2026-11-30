@@ -25,10 +25,9 @@ published: true
 پادکستی پیرامون انتخابات ریاست‌جمهوری آمریکا در سال 2024A podcast by Chista: Reflecting on American Democracy Through Political Thought and Philosophy
 
 ## تازه‌ترین قسمت‌ها
-
+- [سیاست‌نما - نشست شانزدهم](https://shows.acast.com/siasatnama/episodes/6804abda3605ee881c938305){:target="_blank" rel="noopener"}
 - [سیاست‌نما - نشست پانزدهم](https://shows.acast.com/siasatnama/episodes/66ce45a163da55a6602915c5){:target="_blank" rel="noopener"}
 - [سیاست‌نما - نشست چهاردهم](https://shows.acast.com/siasatnama/episodes/66c48a5fc657d26e5d40635d){:target="_blank" rel="noopener"}
-- [سیاست‌نما - نشست سیزدهم](https://chista.de){:target="_blank" rel="noopener"}
 
 ---
 

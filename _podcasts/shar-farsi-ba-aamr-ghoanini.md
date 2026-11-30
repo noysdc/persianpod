@@ -26,10 +26,9 @@ published: true
 این پادکست تلاش دارد تا شعر های فارسی را برای شنیدن در اختیار همگان بگذارد
 
 ## تازه‌ترین قسمت‌ها
-
-- [مرثیه ای برای جوانان، آمر قوانینی](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/ep-e3i524m){:target="_blank" rel="noopener"}
-- [وطن، میرزاده عشقی](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/ep-e3h6tpf){:target="_blank" rel="noopener"}
-- [با دل خونین لب خندان بیاور، حافظ](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/ep-e3h3ln6){:target="_blank" rel="noopener"}
+- [رثای صبا - شهریار](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3t80bb){:target="_blank" rel="noopener"}
+- [یک روز به شیدایی در زلف تو آویزم - سعدی](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3t6g81){:target="_blank" rel="noopener"}
+- [ساقی نامه - حافظ](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3sr155){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 چَمْ‌اُسطوره، پادکستی‌ست که اسطوره‌های ایرانی را روایت می‌کندبه سراغ متن‌ها و کتاب‌های کهن و باستانی می‌رود . و اسطوره‌ها را از لابه‌لای آن‌ها می‌یابد و نقل می‌کند
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل سوم شماره‌ی ۲۶ | کی‌خسرو سیاوشان](https://www.spreaker.com/episode/fsl-swm-shmarh-y-26-ky-khsrw-syawshan--74697004){:target="_blank" rel="noopener"}
 - [فصل سوم، قسمت بیست‌وپنجم: کَی‌اوسن یا کاووس](https://www.spreaker.com/episode/fsl-swm-qsmt-byst-wpnjm-kay-awsn-ya-kawws--73840011){:target="_blank" rel="noopener"}
 - [فصل سوم، قسمت بیست‌وچهارم: کیانیان](https://www.spreaker.com/episode/fsl-swm-qsmt-byst-wchharm-kyanyan--73230662){:target="_blank" rel="noopener"}

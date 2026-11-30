@@ -26,10 +26,9 @@ published: true
 قرآن مجید - کلام الله مجید Quran Majeed - God's Message تلاوت استاد شاطری Reciter : Abu Bakr Shatry همراه با ترجمه صوتی فارسی Persian Translation+Audio به انضمام ترجمه متنی انگلیسی English Translation+Text
 
 ## تازه‌ترین قسمت‌ها
-
-- Azan by Mehdi Yarrahi | اذان با صدای مهدی یراحی
-- 114 - An-Nas
-- 113 - Al-Falaq
+- [Azan by Mehdi Yarrahi | اذان با صدای مهدی یراحی](https://s3.castbox.fm/44/7e/cb/4ed89a418dacb6fc904205a952.mp3){:target="_blank" rel="noopener"}
+- [114 - An-Nas](https://s3.castbox.fm/22/bf/9e/342187485eac6ab7cb29704251.mp3){:target="_blank" rel="noopener"}
+- [113 - Al-Falaq](https://s3.castbox.fm/79/e2/cd/c1dbd24032bd955a6439057ac7.mp3){:target="_blank" rel="noopener"}
 
 ---
 

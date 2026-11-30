@@ -26,10 +26,9 @@ published: true
 نزدیک‌تر از خواب، نزدیک‌تر از غم، نزدیک‌تر از برخورد. #جدی
 
 ## تازه‌ترین قسمت‌ها
-
-- [جدی هجدهم](https://anchor.fm/jeddi-podcasts/episodes/ep-e1d1jsp){:target="_blank" rel="noopener"}
-- [جدی هفدهم](https://anchor.fm/jeddi-podcasts/episodes/ep-eq08kr){:target="_blank" rel="noopener"}
-- [جدی شانزده](https://anchor.fm/jeddi-podcasts/episodes/ep-epbk1q){:target="_blank" rel="noopener"}
+- [جدی هجدهم](https://podcasters.spotify.com/pod/show/jeddi-podcasts/episodes/ep-e1d1jsp){:target="_blank" rel="noopener"}
+- [جدی هفدهم](https://podcasters.spotify.com/pod/show/jeddi-podcasts/episodes/ep-eq08kr){:target="_blank" rel="noopener"}
+- [جدی شانزده](https://podcasters.spotify.com/pod/show/jeddi-podcasts/episodes/ep-epbk1q){:target="_blank" rel="noopener"}
 
 ---
 

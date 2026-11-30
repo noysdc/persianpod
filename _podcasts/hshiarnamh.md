@@ -28,10 +28,9 @@ published: true
 اپیزودهای کوتاه و کاربردی برای آگاهی و هشیاری 🌱 ❤️ توسعه‌ی فردی و تقویت مهارت‌های زندگی در دنیای جدید سجاد نوروزیان | نویسنده و پژوهشگر میان‌رشته‌ای آکادمی سجاد نوروزیان https://norouzian.ir اینستاگرام https://instagram.com/sajjad.norouzian یوتویب https://youtube.com/@norouzian
 
 ## تازه‌ترین قسمت‌ها
-
-- ایپزود ۷۴ - نقش پنیر پیتزا در روابط
-- ایپزود ۷۳ - فرگشت و نوروساینس
-- ایپزود ۷۲ - بازی‌های موبایلی
+- [S02E03 - مراقبت از حرف‌های سرِ کاری](https://s3.castbox.fm/e4/a1/08/c38cc74003b8e76ce6a6f51c31.mp3){:target="_blank" rel="noopener"}
+- [S02E02 - اهمیت پیش‌بینی در زندگی](https://s3.castbox.fm/c1/43/07/85dbda4a719000a8a1fb6fddc1.mp3){:target="_blank" rel="noopener"}
+- [اپیزود اول - آیا شاهنامه برای بچه‌ها مناسبه؟](https://s3.castbox.fm/1d/33/b5/759ea84b7d93ed7a0f761f9edc.mp3){:target="_blank" rel="noopener"}
 
 ---
 

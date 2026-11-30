@@ -26,10 +26,9 @@ published: true
 این پادکست یک لیست شخصی از داستانهای کوتاه انتخابی است که توسط بهروز رضوی برای سایت ایرانصدا و تحت عنوان کتاب شب خوانده شده اند
 
 ## تازه‌ترین قسمت‌ها
-
-- [علی کوچیکه](https://anchor.fm/ketabeshab/episodes/ep-e11kpg3){:target="_blank" rel="noopener"}
-- [یک گل سرخ برای امیلی](https://anchor.fm/ketabeshab/episodes/ep-e117k1c){:target="_blank" rel="noopener"}
-- [گداها همیشه با ما هستند](https://anchor.fm/ketabeshab/episodes/ep-e10mg8p){:target="_blank" rel="noopener"}
+- [کنار ایستگاه](https://podcasters.spotify.com/pod/show/ketabeshab/episodes/ep-e3d3t5k){:target="_blank" rel="noopener"}
+- [زیرگذر](https://podcasters.spotify.com/pod/show/ketabeshab/episodes/ep-e3d1k75){:target="_blank" rel="noopener"}
+- [مدیر](https://podcasters.spotify.com/pod/show/ketabeshab/episodes/ep-e3d1506){:target="_blank" rel="noopener"}
 
 ---
 

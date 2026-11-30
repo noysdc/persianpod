@@ -25,10 +25,9 @@ published: true
 برنامه ای ترکیبی
 
 ## تازه‌ترین قسمت‌ها
-
-- Shakhe Nabat E19 شاخه نبات
-- Shakhe Nabat E18 شاخه نبات
-- Shakhe Nabat E17 شاخه نبات
+- [Shakhe Nabat E19 شاخه نبات](https://s3.castbox.fm/0f/71/ff/af2c8441eba37289096a8e711e.mp3){:target="_blank" rel="noopener"}
+- [Shakhe Nabat E18 شاخه نبات](https://s3.castbox.fm/e7/e4/37/8909af42bda31a0136ad185b56.mp3){:target="_blank" rel="noopener"}
+- [Shakhe Nabat E17 شاخه نبات](https://s3.castbox.fm/82/c5/f8/c245144adfb21547f08b0edd1b.mp3){:target="_blank" rel="noopener"}
 
 ---
 

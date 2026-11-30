@@ -26,10 +26,9 @@ published: true
 روان تحلیل‌گر و مدرس خودتحلیل‌گری
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت 1
-- قسمت 2
-- قسمت 19
+- [خودشناسی با مرتضی رجب نیا - قسمت 21](https://shenoto.com/album/podcast/141346/%D8%AE%D9%88%D8%AF%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%AA%D8%B6%DB%8C%20%D8%B1%D8%AC%D8%A8%20%D9%86%DB%8C%D8%A7%20-%20%D9%82%D8%B3%D9%85%D8%AA%2021){:target="_blank" rel="noopener"}
+- [خودشناسی با مرتضی رجب نیا - قسمت 20](https://shenoto.com/album/podcast/141351/%D8%AE%D9%88%D8%AF%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%AA%D8%B6%DB%8C%20%D8%B1%D8%AC%D8%A8%20%D9%86%DB%8C%D8%A7%20-%20%D9%82%D8%B3%D9%85%D8%AA%2020){:target="_blank" rel="noopener"}
+- [خودشناسی با مرتضی رجب نیا - قسمت 19](https://shenoto.com/album/podcast/141396/%D8%AE%D9%88%D8%AF%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%AA%D8%B6%DB%8C%20%D8%B1%D8%AC%D8%A8%20%D9%86%DB%8C%D8%A7%20-%20%D9%82%D8%B3%D9%85%D8%AA%2019){:target="_blank" rel="noopener"}
 
 ---
 

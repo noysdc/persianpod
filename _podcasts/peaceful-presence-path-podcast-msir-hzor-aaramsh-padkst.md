@@ -25,7 +25,6 @@ published: true
 دنبال لحظه‌ای آرامش در دنیای پر از هیاهو هستید؟ به پادکست “مسیر حضور آرامش‌بخش” بپیوندید. پادکستی روزانه طراحی شده تا به شما در پرورش آرامش درونی و کاهش استرس کمک کند. هر قسمت شامل یک مدیتیشن کوتاه هدایت شده، نکات ذهن آگاهی و نقل قول های الهام بخش است.چه به مدیتیشن آشنا باشید یا تازه سفر خود را آغاز کرده باشید، “دقیقه آرامش بخش” یک دور روزانه برای ایجاد صلح درونی و آرامش را برای شما فراهم می کند.قدرت تحول بخش ذهن آگاهی را کشف کنید و مزایای حضور آرامش بخش در زندگی خود را تجربه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [مدیتیشن :لذت‌بخش برای زمان انتظار در مطب پزشک/‏Pleasure Meditation : for Waiting in a Doctor's office](https://shows.acast.com/peaceful-presence-path-podcast/episodes/676ed7085ca4d7b0d72c6ad4){:target="_blank" rel="noopener"}
 - [مدیتیشن : آرامش سریع قبل ازجلسه/ Meditation: Quick pre meditation relaxation before Meeting](https://shows.acast.com/peaceful-presence-path-podcast/episodes/676ed6aa5ca4d7b0d72c5cbe){:target="_blank" rel="noopener"}
 - [مدیتیشن :ذهن اگاهی درحال استراحت در کافه/ Meditation: Mindfulness Cafe break](https://shows.acast.com/peaceful-presence-path-podcast/episodes/676ed662a5aeb35e7ce7cb5d){:target="_blank" rel="noopener"}

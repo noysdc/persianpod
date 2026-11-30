@@ -26,10 +26,9 @@ published: true
 سلام عزیزانم٬ من در پادکست خواب کودکانه تلاش دارم که با خوانش داستان٬ فرزندان نازنینم رو برای خوابی آروم آماده کنم و در عین حال اون ها رو با مفاهیم ساده آموزشی آشنا کنم. بزرگترین حمایت شما عزیزان گوش دادن به داستان های من و پخش کردن اونها برای دلبندان نازنینمون هست. همچین در صورت تمایل٬ شما میتونید با استفاده از لینک زیر٬ با حمایت مالی از طریق پلتفورم حامی باش٬ من رو به ادامه این فعالیت و تولید محتوا دلگرم٬ و در جهت ارتقای کیفی محتوای تولیدی٬ همراهی و حمایت کنید. با سپاس از شما همراهان٬ و آرزوی خواب آروم کودکانه برای تمامی فرزندان نازنینمون. https://hamibash.com/khabekoudakaneh
 
 ## تازه‌ترین قسمت‌ها
-
-- [پپا و مهمانی پر ماجرا](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3qn9ld){:target="_blank" rel="noopener"}
-- [روز بازیافت](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3qbmbd){:target="_blank" rel="noopener"}
-- [پپا با کامپیوتر بازی می کند](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3pt0r2){:target="_blank" rel="noopener"}
+- [دایناسور جدید جرج](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3t7tod){:target="_blank" rel="noopener"}
+- [پپا و ماجرا جویی در روز پاییزی](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3sem6o){:target="_blank" rel="noopener"}
+- [چه کسی برف ها رو دزدیده](https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3s1e9c){:target="_blank" rel="noopener"}
 
 ---
 

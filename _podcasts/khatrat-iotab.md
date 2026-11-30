@@ -27,7 +27,6 @@ published: true
 «خاطرات یوتاب» در قالب داستان، از زندگی یک دختر جوان بهائی که چندان تجربه‌ای در دنیای غریبه‌ها، «سرزمین عجایب» و مردان نامرئی ندارد و بیشتر در فکر تحصیل و نقاشی است گزارش می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۳۱. پایان](https://share.transistor.fm/s/8dea3a48){:target="_blank" rel="noopener"}
 - [۳۰. جشن عروسی](https://share.transistor.fm/s/9e96dba0){:target="_blank" rel="noopener"}
 - [۲۹. جلسه‌ی دعا](https://share.transistor.fm/s/7f3b73f6){:target="_blank" rel="noopener"}

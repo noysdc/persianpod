@@ -26,10 +26,9 @@ published: true
 گفتارهای کوتاه
 
 ## تازه‌ترین قسمت‌ها
-
-- [نقدی بر تحرکات فائزه هاشمی](https://anchor.fm/Salam%20o%20Drood/episodes/ep-ev14tn){:target="_blank" rel="noopener"}
-- [پاسخ‌ به چند سئوال](https://anchor.fm/Salam%20o%20Drood/episodes/ep-eumvt2){:target="_blank" rel="noopener"}
-- [نفوذ در سازمانها چگونه است ؟](https://anchor.fm/Salam%20o%20Drood/episodes/ep-eufdri){:target="_blank" rel="noopener"}
+- [نقدی بر تحرکات فائزه هاشمی](https://podcasters.spotify.com/pod/show/Salam%20o%20Drood/episodes/ep-ev14tn){:target="_blank" rel="noopener"}
+- [پاسخ‌ به چند سئوال](https://podcasters.spotify.com/pod/show/Salam%20o%20Drood/episodes/ep-eumvt2){:target="_blank" rel="noopener"}
+- [نفوذ در سازمانها چگونه است ؟](https://podcasters.spotify.com/pod/show/Salam%20o%20Drood/episodes/ep-eufdri){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 مشاور و مدرس اصول و فنون مذاکره در این کانال در خصوص مذاکره و فروش نکات ارزشمندی را خواهم گفت که سراسر تجربه هست. راههای ارتباطی با اینجانب تلفن مرکز مذاکره ایران 88919311 همراه مدیر برنامه: 09381450505
 
 ## تازه‌ترین قسمت‌ها
-
+- [تحلیل سناریوی مذاکره](https://shenoto.com/album/podcast/1791326/%D8%AA%D8%AD%D9%84%DB%8C%D9%84%20%D8%B3%D9%86%D8%A7%D8%B1%DB%8C%D9%88%DB%8C%20%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87){:target="_blank" rel="noopener"}
 - [رهبری قسمت چهارم](https://shenoto.com/album/podcast/339806/%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%DA%86%D9%87%D8%A7%D8%B1%D9%85){:target="_blank" rel="noopener"}
 - [رهبری قسمت سوم](https://shenoto.com/album/podcast/337353/%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B3%D9%88%D9%85){:target="_blank" rel="noopener"}
-- [رهبری قسمت دوم](https://shenoto.com/album/podcast/335487/%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
 
 ---
 

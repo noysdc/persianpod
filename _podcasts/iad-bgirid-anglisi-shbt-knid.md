@@ -26,7 +26,6 @@ published: true
 در کوتاه‌ترین زمان ممکن، مثل بلبل انگلیسی صحبت کنید! با استفاده از مکالمات، عبارات پرکاربرد و داستان‌های کوتاه — حتی وقتی در خودرو هستید — گرامر و دایره واژگان خود را تقویت کنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [انگلیسی 1 - درس 30](https://www.spreaker.com/episode/anglysy-1-drs-30--76464480){:target="_blank" rel="noopener"}
 - [انگلیسی 1 - درس 29](https://www.spreaker.com/episode/anglysy-1-drs-29--76464482){:target="_blank" rel="noopener"}
 - [انگلیسی 1 - درس 28](https://www.spreaker.com/episode/anglysy-1-drs-28--76464468){:target="_blank" rel="noopener"}

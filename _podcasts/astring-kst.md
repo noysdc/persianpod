@@ -24,10 +24,9 @@ published: true
 # استرینگ‌کست
 
 ## تازه‌ترین قسمت‌ها
-
-- [ژن خوب](https://stringcast.ir/podcast/good-gene/){:target="_blank" rel="noopener"}
 - [پایان همه‌چیز](https://stringcast.ir/podcast/end/){:target="_blank" rel="noopener"}
 - [تئوری توطئه](https://stringcast.ir/podcast/conspiracy-theory/){:target="_blank" rel="noopener"}
+- [انتخاب (غیر)طبیعی](https://stringcast.ir/podcast/eugenics/){:target="_blank" rel="noopener"}
 
 ---
 

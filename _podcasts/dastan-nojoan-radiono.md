@@ -27,10 +27,9 @@ published: true
 اینجا داستان‌های خوبی که برای نونهالان و نوجوانان نوشته شده رو یافته و میخونیم https://zil.ink/radiono https://hamibash.com/daryush #قصه #ایرانی #کانون #پند #آموزنده #بخونیم #بشنویم #نابینا #مهر #شبانه #خواب‌آور #سرما #قصه‌گویی #داستان #داستان_فارسی #فارسی #کودک #قصه_کودک #نونهالان #نونهال #نوجوان #قصه_صوتی_کودکانه #قصه_گویی #قصه_صوتی #صوتی #کودکانه #قدیمی #رایگان #خواب_آور #بلند #کوتاه #مادر #پرورش #فکر #نوجوانان #فکری #گویش #خوانش #نونهال #شب #جنگل #شبانه #persian #kids #story #iranian RadioNo | A new podcast of reading tales stories and novels in Persian or Iranian for kids and adults
 
 ## تازه‌ترین قسمت‌ها
-
-- [قصه کودک - چرا دعوا می‌کنی؟ - نوشته بریجیت ونینگر - ترجمه بهمن رستم‌آبادی](https://anchor.fm/daryush/episodes/------------e1jem8u){:target="_blank" rel="noopener"}
-- [داستان نوجوان - هرمزد و اهریمن - برگردان از زبان باستانی پهلوی، به تلاش استاد زنده یاد احسان یارشاطر](https://anchor.fm/daryush/episodes/-------e1cbm6l){:target="_blank" rel="noopener"}
-- [فصل نو از «رادیونو» - داستان‌های ایران باستان برای نوجوانان](https://anchor.fm/daryush/episodes/--e1btc0g){:target="_blank" rel="noopener"}
+- [قصه کودک - چرا دعوا می‌کنی؟ - نوشته بریجیت ونینگر - ترجمه بهمن رستم‌آبادی](https://podcasters.spotify.com/pod/show/daryush/episodes/------------e1jem8u){:target="_blank" rel="noopener"}
+- [داستان نوجوان - هرمزد و اهریمن - برگردان از زبان باستانی پهلوی، به تلاش استاد زنده یاد احسان یارشاطر](https://podcasters.spotify.com/pod/show/daryush/episodes/-------e1cbm6l){:target="_blank" rel="noopener"}
+- [23 - قصه کودک - روباه دم بریده - بازنوشته خانم زهره پریرخ](https://podcasters.spotify.com/pod/show/daryush/episodes/23------------e166gkt){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 ترجمه صوتی قرآن مسعود ریاعی این پادکست غیر رسمی بوده و برای استفاده راحت خودمون ساخته شده
 
 ## تازه‌ترین قسمت‌ها
-
-- 114-Naas - سوره ناس
-- 113-Falagh - سوره فلق
-- 112-Ekhlas - سوره اخلاص
+- [114-Naas - سوره ناس](https://s3.castbox.fm/6b/0e/6d/b3a41441c49e912d0325d67c6f.mp3){:target="_blank" rel="noopener"}
+- [113-Falagh - سوره فلق](https://s3.castbox.fm/44/6c/f5/5f3f574e58b41afa4212543a8d.mp3){:target="_blank" rel="noopener"}
+- [112-Ekhlas - سوره اخلاص](https://s3.castbox.fm/32/fd/92/649d0749fd8dfe96add9a60430.mp3){:target="_blank" rel="noopener"}
 
 ---
 

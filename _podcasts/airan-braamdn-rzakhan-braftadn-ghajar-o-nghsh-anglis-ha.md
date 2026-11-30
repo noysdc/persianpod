@@ -27,10 +27,9 @@ published: true
 کتاب «ایران، برآمدن رضاخان، برافتادن قاجار و نقش انگلیسی‌ها» نوشتهٔ دکتر سیروس غنی و ترجمه دکتر حسن کامشاد، یکی از مهم‌ترین و مستندترین پژوهش‌ها دربارهٔ سال‌های 1299 تا 1305 و چگونگی ظهور رضاشاه است. این کتاب بر پایهٔ اسناد وزارت خارجهٔ بریتانیا و آمریکا نوشته شده و از معتبرترین منابع دربارهٔ کودتای 3 اسفند و آغاز دورهٔ پهلوی به شمار می‌رود. عنوان کتاب "ایران، برآمدن رضاخان، برافتادن قاجار و نقش انگلیسی‌ها" می باشد. غنی تا قبل از تاسیس سلسله پهلوی از عنوان "رضاخان" و سپس از "رضاشاه" استفاده می کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل ششم - بخش اول - مقدمه کودتا](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/---------------e3q3bc1){:target="_blank" rel="noopener"}
-- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل پنجم - بخش ششم و آخر - نخست وزیری سپهدار](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/-----------------e3p72lp){:target="_blank" rel="noopener"}
-- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل پنجم - بخش چهارم - نخست وزیری سپهدار](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/---------------e3p3j9q){:target="_blank" rel="noopener"}
+- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل هفتم - بخش دوم - رضا خان و کودتای سوم اسفند](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/---------------e3sh5a1){:target="_blank" rel="noopener"}
+- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل هفتم - بخش اول - رضا خان و کودتای سوم اسفند](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/---------------e3s5574){:target="_blank" rel="noopener"}
+- [ایران و برآمدن رضا شاه - دکتر سیروس غنی - فصل ششم - بخش سوم و آخر - مقدمه کودتا](https://podcasters.spotify.com/pod/show/namashoum-ghani-rezashah/episodes/-----------------e3rkm7a){:target="_blank" rel="noopener"}
 
 ---
 

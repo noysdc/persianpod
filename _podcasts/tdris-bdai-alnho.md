@@ -25,10 +25,9 @@ published: true
 بسم الله الرحمن الرحیمتدریس کتاب بداية النحو ، تألیف حجت الاسلام صفائی بوشهریحوزه علمیه امام خمینی رحمت الله ، استاد معظم هادی جباری و همراهی طلاب محترمدر طول ایام کرونا 1399 - 1400
 
 ## تازه‌ترین قسمت‌ها
-
-- [درس 151](https://anchor.fm/goodgod-better/episodes/151-e14tbll){:target="_blank" rel="noopener"}
-- [درس 150](https://anchor.fm/goodgod-better/episodes/150-e14tbl9){:target="_blank" rel="noopener"}
-- [درس 149 - اسماء العدد](https://anchor.fm/goodgod-better/episodes/149---e14tbl1){:target="_blank" rel="noopener"}
+- [درس 151](https://podcasters.spotify.com/pod/show/goodgod-better/episodes/151-e14tbll){:target="_blank" rel="noopener"}
+- [درس 150](https://podcasters.spotify.com/pod/show/goodgod-better/episodes/150-e14tbl9){:target="_blank" rel="noopener"}
+- [درس 149 - اسماء العدد](https://podcasters.spotify.com/pod/show/goodgod-better/episodes/149---e14tbl1){:target="_blank" rel="noopener"}
 
 ---
 

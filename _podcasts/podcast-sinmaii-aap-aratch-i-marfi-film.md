@@ -25,10 +25,9 @@ published: true
 معرفی فیلم هایی که از دیدنشون پشیمون نمیشین #movie#cinema#film #فیلم#سینما#معرفی فیلم
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 11 - V for Vendeta 2005 معرفی فیلم
-- Episode 10 - Shall we dance ? 2004 معرفی فیلم
-- Episode 9 - The platform 2019 معرفی فیلم
+- [Episode 11 - V for Vendeta 2005 معرفی فیلم](https://s3.castbox.fm/1f/79/5c/3f2bcf42649f8b9843fe67579e.mp3){:target="_blank" rel="noopener"}
+- [Episode 10 - Shall we dance ? 2004 معرفی فیلم](https://s3.castbox.fm/6c/7e/6c/552aaa414e8dbb222033f51191.mp3){:target="_blank" rel="noopener"}
+- [Episode 9 - The platform 2019 معرفی فیلم](https://s3.castbox.fm/9e/82/6e/c73b1e46cd814b64ef7995e8f4.mp3){:target="_blank" rel="noopener"}
 
 ---
 

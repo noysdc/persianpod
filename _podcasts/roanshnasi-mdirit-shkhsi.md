@@ -25,10 +25,9 @@ published: true
 سیر وسلوک به سبک جنودعقل وجهل:اعرفوا العقل وجنده والجهل وجنوده تهتدوا.
 
 ## تازه‌ترین قسمت‌ها
-
-- خدای جلالی
-- خوردنی و انس
-- کد دادن کتاب اسمانی
+- [خدای جلالی](https://s3.castbox.fm/3e/36/05/9e1d944aa8a3df353be5f9b60d.mp3){:target="_blank" rel="noopener"}
+- [خوردنی و انس](https://s3.castbox.fm/ba/17/00/e57b504973a8b3da575a5822e9.mp3){:target="_blank" rel="noopener"}
+- [کد دادن کتاب اسمانی](https://s3.castbox.fm/ff/2d/1c/3f0e0f4e6b94584c9f47f8be0b.aac){:target="_blank" rel="noopener"}
 
 ---
 

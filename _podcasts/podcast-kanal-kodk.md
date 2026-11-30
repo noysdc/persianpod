@@ -26,10 +26,9 @@ published: true
 پادکست تعلیم و تربیت کودک و نوجوان
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود سیزدهم : اولین روز مدرسه ؛ با اضطراب جدایی و اضطراب از غریبه ها چه باید کرد؟](https://podcasters.spotify.com/pod/show/research-proposal/episodes/ep-emekun){:target="_blank" rel="noopener"}
-- [اپیزود دوازدهم : نوجوانان و مصرف دراگ ، الکل ، مخدر ؛ پدر ! مادر ! شما متهمید !](https://podcasters.spotify.com/pod/show/research-proposal/episodes/ep-emekuk){:target="_blank" rel="noopener"}
 - [اپیزود یازدهم : پیشگیری از اعتیاد به بازیهای ویدیئویی و گیمینگ و مواجهه با آن](https://podcasters.spotify.com/pod/show/research-proposal/episodes/ep-emeku8){:target="_blank" rel="noopener"}
+- [اپیزود دهم : کودکان و نوجوانان چگونه باید با یک «مرگ» در خانواده روبرو شوند؟](https://podcasters.spotify.com/pod/show/research-proposal/episodes/ep-emekuq){:target="_blank" rel="noopener"}
+- [اپیزود نهم : یک «انجیل» درباره آموزش کودکان مبتلا به اوتیسم (قسمت دوم)](https://podcasters.spotify.com/pod/show/research-proposal/episodes/ep-emeku6){:target="_blank" rel="noopener"}
 
 ---
 

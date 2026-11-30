@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- طراحی مدل کسب و کار
-- چطور شروع کنم و ادامه بدم؟
-- من یک دهه شصتی ام
+- [طراحی مدل کسب و کار](https://s3.castbox.fm/45/06/75/04de154d968cfbddd54c215413.mp3){:target="_blank" rel="noopener"}
+- [چطور شروع کنم و ادامه بدم؟](https://s3.castbox.fm/53/9c/28/112e504742b5e451a65bdc52bf.mp3){:target="_blank" rel="noopener"}
+- [من یک دهه شصتی ام](https://s3.castbox.fm/99/5e/a3/4b8ac14e88aedd5e9b3560b602.mp3){:target="_blank" rel="noopener"}
 
 ---
 

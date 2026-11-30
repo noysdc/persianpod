@@ -27,10 +27,9 @@ published: true
 هر از گاهی شعر و قصه و مقاله و چیزای دیگه براتون می‌خونم.. من در تلگرام: https://t.me/haadiazimi من در اینستاگرام: https://www.instagram.com/hadi.azimi/
 
 ## تازه‌ترین قسمت‌ها
-
-- 32. لایو ویژه درباره "هفت پیکر" نظامی
-- 31. جانا به جان رسید... - انوری (ابیوردی)
-- 30. لایو ویژه درباره "شاهنامه" فردوسی
+- [32. لایو ویژه درباره "هفت پیکر" نظامی](https://s3.castbox.fm/0b/cc/63/22ea724bf59ba4ad4d1ef48e83.mp3){:target="_blank" rel="noopener"}
+- [31.  جانا به جان رسید... - انوری (ابیوردی)](https://s3.castbox.fm/04/e2/1d/6afe3548659a4f20be8138cbc3.mp3){:target="_blank" rel="noopener"}
+- [30. لایو ویژه درباره "شاهنامه" فردوسی](https://s3.castbox.fm/85/e6/64/a4c27a4e79a9dc65b1a82597d4.mp3){:target="_blank" rel="noopener"}
 
 ---
 

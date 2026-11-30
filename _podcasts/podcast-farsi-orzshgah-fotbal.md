@@ -27,7 +27,6 @@ published: true
 داستان‌ها و اخباری از فوتبال که شاید نشنیده باشید؛ به روایت رسول مجیدی
 
 ## تازه‌ترین قسمت‌ها
-
 - [ترانسفر مارکت: تیم‌های انگلیسی در تابستان ۲۰۲۶ چه کردند؟](https://shows.acast.com/varzeshgah/episodes/6a99c6aea389b713aef0b087){:target="_blank" rel="noopener"}
 - [ترانسفر مارکت هفته چهارم مرداد](https://shows.acast.com/varzeshgah/episodes/6a8491c99cb9faa61aeebc0a){:target="_blank" rel="noopener"}
 - [جف بزوس در لیگ برتر](https://shows.acast.com/varzeshgah/episodes/6a80a092f8e81c43954b6642){:target="_blank" rel="noopener"}

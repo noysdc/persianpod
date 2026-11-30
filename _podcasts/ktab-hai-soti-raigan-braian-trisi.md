@@ -24,7 +24,6 @@ published: true
 # کتاب های صوتی رایگانِ برایان تریسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتاب صوتی رایگان برایان تریسی کامیابی به ۱۰۰ سالگی](https://www.spreaker.com/episode/ktab-swty-raygan-brayan-trysy-kamyaby-bh-100-salgy--51003732){:target="_blank" rel="noopener"}
 - [کتاب صوتی رایگان برایان تریسی قورباغه‌ات را قورت بده](https://www.spreaker.com/episode/ktab-swty-raygan-brayan-trysy-qwrbaghh-at-ra-qwrt-bdh--51003731){:target="_blank" rel="noopener"}
 - [کتاب صوتی رایگان برایان تریسی مذاکره](https://www.spreaker.com/episode/ktab-swty-raygan-brayan-trysy-mdhakrh--51003715){:target="_blank" rel="noopener"}

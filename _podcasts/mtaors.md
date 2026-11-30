@@ -26,10 +26,9 @@ published: true
 پادکستی درباره دنیای متاورس و آینده پیش روتهیه کننده: میلاد اصانلوکارگردان: سیاوش صفاریان پورصدابردار:وحید بقراط پورتدوین صدا: احسان مهرجوطراح نشانه: خورشید آزادی
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود شماره 26 - پادکست متاورس](https://shows.acast.com/metavers){:target="_blank" rel="noopener"}
-- [اپیزود شماره 25 - پادکست متاورس](https://shows.acast.com/metavers){:target="_blank" rel="noopener"}
-- [اپیزود شماره 24 - پادکست متاورس](https://shows.acast.com/metavers){:target="_blank" rel="noopener"}
+- [اپیزود شماره 26 - پادکست متاورس](https://rss.audiyacreators.one/cmhw3l57vhokoz8w80iaa){:target="_blank" rel="noopener"}
+- [اپیزود شماره 25 - پادکست متاورس](https://rss.audiyacreators.one/cmhw3l57vhokoz8w80iaa){:target="_blank" rel="noopener"}
+- [اپیزود شماره 24 - پادکست متاورس](https://rss.audiyacreators.one/cmhw3l57vhokoz8w80iaa){:target="_blank" rel="noopener"}
 
 ---
 

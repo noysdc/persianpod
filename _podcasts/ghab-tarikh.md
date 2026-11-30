@@ -26,10 +26,9 @@ published: true
 تاریخ، روایت کارهای درست و اشتباه بشره که با مرورش شاید محکوم به تکرارش نباشیم. در قاب تاریخ، شخصیتهای مهم ملی معرفی میشن و برهه‌ای از زندگی و فعالیتشون مورد بررسی قرار می‌گیره. به چراهایی از تاریخ معاصر ایران پاسخ میدیم و بخشهایی از کتاب خاطرات شخصیتهای معرفی شده رو می‌خونیم.
 
 ## تازه‌ترین قسمت‌ها
-
+- [احسان طبری ؛ پایان سیاه نظریه‌پرداز سرخ](https://shows.acast.com/kb-trkh/episodes/6aedb023dabcb4d1f2d3a83e){:target="_blank" rel="noopener"}
+- [چرا انقلاب پنجاه و هفت اتفاق افتاد؟](https://shows.acast.com/kb-trkh/episodes/6ad3af2bd3bfab176e26d086){:target="_blank" rel="noopener"}
 - [منوچهر اقبال ؛ پزشکی حاذق و نخست‌وزیری مطیع](https://shows.acast.com/kb-trkh/episodes/6aa40f90564171e32a682d21){:target="_blank" rel="noopener"}
-- [چرا کودتای نوژه شکست خورد؟](https://shows.acast.com/kb-trkh/episodes/6a7025bff7c2060a1fe6faa5){:target="_blank" rel="noopener"}
-- [سید حسن آیت ؛ معمار اصل ولایت فقیه در قانون اساسی](https://shows.acast.com/kb-trkh/episodes/6a7022ae0cbc3e73ce080ee1){:target="_blank" rel="noopener"}
 
 ---
 

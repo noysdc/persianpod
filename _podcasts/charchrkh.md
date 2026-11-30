@@ -26,7 +26,6 @@ published: true
 قصه شیرین ماشین ها
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت 23 - سریال جنرال موتورز - بخش سوم - کادیلاک](https://charcharkh.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa23%d8%b3%d8%b1%db%8c%d8%a7%d9%84%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b2%d8%a8%d8%ae%d8%b4/){:target="_blank" rel="noopener"}
 - [قسمت 22 - سریال جنرال موتورز - بخش دوم - الدزمبیل](https://charcharkh.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa22%d8%b3%d8%b1%db%8c%d8%a7%d9%84%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b2%d8%a8%d8%ae%d8%b4/){:target="_blank" rel="noopener"}
 - [قسمت 21 - سریال جنرال موتورز - بخش اول - بیوک](https://charcharkh.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa21%d8%b3%d8%b1%db%8c%d8%a7%d9%84%d8%ac%d9%86%d8%b1%d8%a7%d9%84-%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b2%d8%a8%d8%ae%d8%b4/){:target="_blank" rel="noopener"}

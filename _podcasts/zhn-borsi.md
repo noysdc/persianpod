@@ -25,7 +25,6 @@ published: true
 اینکه آیا تکنیکال و یا فاندامنتال و یا روش های جدید هوش مصنوعی و یا … می توانند تضمینی برای موفقیت در بورس باشند و یا اینکه از ابزار و تجهیزات دیگری برای موفقیت در این مسیر باید استفاده شود، رویکردی است که در این سایت مجدانه پیگیری خواهد شد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [درک محدودیت در دنیای بورس یعنی کسب سود مستمر در معامله گری](https://podcasters.spotify.com/pod/show/zehne/episodes/ep-eq01c8){:target="_blank" rel="noopener"}
 - [تطابق ویژگی های ذاتی انسان با بورس](https://podcasters.spotify.com/pod/show/zehne/episodes/ep-eorstg){:target="_blank" rel="noopener"}
 - [کوری ذهن در بازار معامله گری داخلی و خارجی](https://podcasters.spotify.com/pod/show/zehne/episodes/ep-eo7gma){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 در پادکست جملت ما راوی تجربه‌ایم. اینجا قرار است در هر اپیزود درباره موضوعاتی متفاوت گفت‌گو کنیم و ببینیم آدم‌های مختلف نسبت به یک موضوع چه تجربیات متفاوتی دارند.شکوفه موسوی میزبان پادکست جملت است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [دنیای فوتبال؛ حالا و بعد](https://shows.acast.com/jomlet/episodes/6845e922a13d33737320bc56){:target="_blank" rel="noopener"}
 - [اشک‌ها و لبخندها](https://shows.acast.com/jomlet/episodes/67b494b15033e3e15a99e2e0){:target="_blank" rel="noopener"}
 - [جان سخت](https://shows.acast.com/jomlet/episodes/67a302880ef429ce22c925ed){:target="_blank" rel="noopener"}

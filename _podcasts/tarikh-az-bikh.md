@@ -26,7 +26,6 @@ published: true
 🇮🇷IRAN🇮🇷 zil.ink/tarikhazbikh : لینکهای مورد نیازوراههای ارتباطی
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل سوم - بخش بیست و چهار - نبرد ترموپیل](https://tarikhazbikh.podbean.com/e/%d9%81%d8%b5%d9%84-%d8%b3%d9%88%d9%85%d8%a8%d8%ae%d8%b4-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88%da%86%d9%87%d8%a7%d8%b1%d9%86%d8%a8%d8%b1%d8%af-%d8%aa%d8%b1/){:target="_blank" rel="noopener"}
 - [فصل سوم - بخش بیست و سه - خشایارشا در اروپا](https://tarikhazbikh.podbean.com/e/%d9%81%d8%b5%d9%84-%d8%b3%d9%88%d9%85%d8%a8%d8%ae%d8%b4-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88%d8%b3%d9%87%d8%ae%d8%b4%d8%a7%db%8c%d8%a7%d8%b1%d8%b4%d8%a7/){:target="_blank" rel="noopener"}
 - [فصل سوم - بخش بیست و دو - خشایارشا](https://tarikhazbikh.podbean.com/e/%d9%81%d8%b5%d9%84-%d8%b3%d9%88%d9%85-%d8%a8%d8%ae%d8%b4-%d8%a8%db%8c%d8%aa-%d9%88-%d8%af%d9%88-%d8%ae%d8%b4%d8%a7%db%8c%d8%a7%d8%b1%d8%b4%d8%a7/){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 سلام من هر شب نیم ساعت کتاب میخونم و اینجا با شما به اشتراک میگذارم ؛ البته ابزار ضبط و محیط و البته خود من کاملا مبتدی هستیم . امیدوارم لذت ببرید . نظراتتون باعث دلگرمی بنده میشه ، پس لطفا دریغ نفرمایید . Email : mousawi55@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [آتش بدون دود ؛ درخت مقدس اپیزود دوم](https://anchor.fm/majid-mousawi/episodes/ep-ebviva){:target="_blank" rel="noopener"}
-- [آتش بدون دود ؛ درخت مقدس اپیزود اول](https://anchor.fm/majid-mousawi/episodes/ep-ebsj9g){:target="_blank" rel="noopener"}
-- [آتش بدون دود؛ گالان و سولماز اپیزود شانزدهم](https://anchor.fm/majid-mousawi/episodes/ep-ebr2p2){:target="_blank" rel="noopener"}
+- [آتش بدون دود ؛ درخت مقدس اپیزود دوم](https://podcasters.spotify.com/pod/show/majid-mousawi/episodes/ep-ebviva){:target="_blank" rel="noopener"}
+- [آتش بدون دود ؛ درخت مقدس اپیزود اول](https://podcasters.spotify.com/pod/show/majid-mousawi/episodes/ep-ebsj9g){:target="_blank" rel="noopener"}
+- [آتش بدون دود؛ گالان و سولماز اپیزود شانزدهم](https://podcasters.spotify.com/pod/show/majid-mousawi/episodes/ep-ebr2p2){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکستی برای علاقمندان نجوم و فضا؛ کاری از سیاوش صفاریان‌پور
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود شماره 48 - لایه اُزُن](https://www.spreaker.com/episode/apyzwd-shmarh-48-layh-auzun--75261317){:target="_blank" rel="noopener"}
 - [اپیزود شماره 47 - گرد و غبار](https://www.spreaker.com/episode/apyzwd-shmarh-47-grd-w-ghbar--74730886){:target="_blank" rel="noopener"}
-- [اپیزود شماره 46 - ارتباط با موجودات فضایی و فرازمینی](https://www.spreaker.com/episode/apyzwd-shmarh-46-artbat-ba-mwjwdat-fdayy-w-frazmyny--72889636){:target="_blank" rel="noopener"}
+- [اپیزود شماره 46 -  ارتباط با موجودات فضایی و فرازمینی](https://www.spreaker.com/episode/apyzwd-shmarh-46-artbat-ba-mwjwdat-fdayy-w-frazmyny--72889636){:target="_blank" rel="noopener"}
 
 ---
 

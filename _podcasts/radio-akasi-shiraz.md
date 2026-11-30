@@ -25,10 +25,9 @@ published: true
 پادکست های صوتی در ارتباط با هنر عکاسی وابسته به سایت عکاسی شیراز
 
 ## تازه‌ترین قسمت‌ها
-
-- دوئین مایکلز
-- فلیکس نادار
-- شیرین نشاط
+- [دوئین مایکلز](https://s3.castbox.fm/81/27/0c/f04ef94092b34f40433d7e672e.mp3){:target="_blank" rel="noopener"}
+- [فلیکس نادار](https://s3.castbox.fm/5e/82/4f/7ebb36439ea071c71eb80548a0.mp3){:target="_blank" rel="noopener"}
+- [شیرین نشاط](https://s3.castbox.fm/ce/ad/6c/cc3a3d47d89f1b97d0817f309e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

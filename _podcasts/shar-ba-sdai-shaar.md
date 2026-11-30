@@ -27,10 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-
-- [عالمتاج قائم مقامی | پیام به ناآمدگان | صدای مریم کوشا](https://shows.acast.com/sedaye-shaer/episodes/691c19f667ed28baec0cf456){:target="_blank" rel="noopener"}
-- [هوشنگ ابتهاج | جمع پراکنده](https://shows.acast.com/sedaye-shaer/episodes/691c1afc589629f7d6b0a008){:target="_blank" rel="noopener"}
-- [نصرت رحمانی | میعاد در لجن](https://shows.acast.com/sedaye-shaer/episodes/691c1aaab958098159a3aa9a){:target="_blank" rel="noopener"}
+- [ایرج میرزا | تصویر زن](https://shows.acast.com/sedaye-shaer/episodes/691c1c87295fc6e848983f90){:target="_blank" rel="noopener"}
+- [احمدرضا احمدی | بر این جاده‌ها](https://shows.acast.com/sedaye-shaer/episodes/699ac2e20e5c959d59ca3296){:target="_blank" rel="noopener"}
+- [مهدی حمیدی شیرازی | بت شکن بابل](https://shows.acast.com/sedaye-shaer/episodes/691c1989295fc6e8489793a5){:target="_blank" rel="noopener"}
 
 ---
 

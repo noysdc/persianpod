@@ -26,10 +26,9 @@ published: true
 پادکست نوار زرد قصد داره قتل های سریالی که در ایران اتفاق افتادن رو در کنار یک بستر تاریخی و اجتماعی روایت .کنه حتما به ترتیب و از قسمت اول گوش بدین تا سیر تغیراتی که برای کاراگاها در زمان های مختلف بوجود اومده رو متوجه بشید.zil.ink/navarezard
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت۴۷.بخش دوم](https://hamibash.com/radepapodcast){:target="_blank" rel="noopener"}
-- [قسمت ۴۷.بخش اول](https://shows.acast.com/nor-zrd/episodes/6aad931f3544546cb8722890){:target="_blank" rel="noopener"}
-- [قسمت ۴۶.بخش دوم](https://shows.acast.com/nor-zrd/episodes/6a9a9dfeffe0e2749135c060){:target="_blank" rel="noopener"}
+- [قسمت ۵۰.گردن زنی](https://daramet.com/navarezardpodcast){:target="_blank" rel="noopener"}
+- [قسمت ۴۹.فاطمه حقیقت پژوه](https://daramet.com/navarezardpodcast){:target="_blank" rel="noopener"}
+- [قسمت ۴۸.پایان شوم عشق](https://daramet.com/navarezardpodcast){:target="_blank" rel="noopener"}
 
 ---
 

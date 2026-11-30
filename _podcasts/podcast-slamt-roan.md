@@ -26,7 +26,6 @@ published: true
 این پادکست با همکاری مرکز مشاوره دانشگاه تهران و دانشجویان همیار سلامت روان دانشگاه تهران یعنی علیرضا تمیزی و مهرسا معظمی جهت افزایش آگاهی عمومی نسبت به مسئله فوق تهیه گردیده
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت بیستم: اهمال کاری(قسمت دو)| پادکست سلامت روان](https://podcasters.spotify.com/pod/show/alireza-tamizi9/episodes/ep-e1i5thv){:target="_blank" rel="noopener"}
 - [قسمت نوزدهم: اهمال کاری (قسمت یک)| پادکست سلامت روان](https://podcasters.spotify.com/pod/show/alireza-tamizi9/episodes/ep-e1i5tgg){:target="_blank" rel="noopener"}
 - [قسمت هجدهم: شادی/خوشبختی(قسمت دوم)| پادکست سلامت روان](https://podcasters.spotify.com/pod/show/alireza-tamizi9/episodes/ep-e1etrk4){:target="_blank" rel="noopener"}

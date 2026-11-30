@@ -26,7 +26,6 @@ published: true
 بررسی تاریخ موسیقی دستگاهی ایران از دید استاد محمدرضا لطفی
 
 ## تازه‌ترین قسمت‌ها
-
 - [شصت و هفتم - گروه کامکارها بخش دوم](https://podcasters.spotify.com/pod/show/shahrouz-kabiri2/episodes/--e1gv5g2){:target="_blank" rel="noopener"}
 - [شصت و ششم - گروه کامکارها بخش اول](https://podcasters.spotify.com/pod/show/shahrouz-kabiri2/episodes/--e1gv5df){:target="_blank" rel="noopener"}
 - [شصت و پنجم - کانون چاووش بخش پنجم](https://podcasters.spotify.com/pod/show/shahrouz-kabiri2/episodes/--e1gv54m){:target="_blank" rel="noopener"}

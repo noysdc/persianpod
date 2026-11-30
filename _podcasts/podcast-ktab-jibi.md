@@ -27,10 +27,9 @@ published: true
 خلاصه کتاب با مهدی بهمنیاسپانسر کتاب جیبی شوید: KetabJibiPodcast.com/Sponsorshipحمایت مالی: KetabJibiPodcast.com/Donateارتباط با ما: KetabJibiPodcast.com/Contact-usاینستاگرام: Instagram.com/KetabJibiPodcastتلگرام: T.me/KetabJibiPodcastکانال یوتیوب: YouTube.com/@KetabJibi
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود ۱۴۰: خلاصه کتاب بیژن](https://shows.acast.com/ketabjibi/episodes/140){:target="_blank" rel="noopener"}
-- [اپیزود ۱۳۹: خلاصه کتاب کلیدهای رویارویی با خشونت در کودکان](https://shows.acast.com/ketabjibi/episodes/139){:target="_blank" rel="noopener"}
-- [اپیزود ۱۳۸: خلاصه کتاب مایکل فلپس (قسمت سوم)](https://shows.acast.com/ketabjibi/episodes/138){:target="_blank" rel="noopener"}
+- [اپیزود ۱۴۳: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت سوم)](https://shows.acast.com/ketabjibi/episodes/143){:target="_blank" rel="noopener"}
+- [اپیزود ۱۴۲: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت دوم)](https://shows.acast.com/ketabjibi/episodes/142){:target="_blank" rel="noopener"}
+- [اپیزود ۱۴۱: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت اول)](https://shows.acast.com/ketabjibi/episodes/141){:target="_blank" rel="noopener"}
 
 ---
 

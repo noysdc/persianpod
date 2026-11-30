@@ -26,10 +26,9 @@ published: true
 پادکست پرونده باز درباره پرونده‌هایی با ماهیت جنایی و براساس واقعیت است. در هر پرونده از این پادکست سراغ یک ماجرای واقعی جنایی می‌ریم و اون پرونده رو باز می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پرونده بیلی میلیگان - قسمت ۴: اتاق ۹‌بی](https://shows.acast.com/parvandebaz/episodes/6adc54cf02b9e3b2593c06d1){:target="_blank" rel="noopener"}
-- [پرونده بیلی میلیگان - قسمت ۳: ده نفر در یک سلول](https://shows.acast.com/parvandebaz/episodes/6ad9ee772ae01c30d91d1c0e){:target="_blank" rel="noopener"}
-- [پرونده بیلی میلیگان - قسمت ۲: پسری که زمان را گم می‌کرد](https://shows.acast.com/parvandebaz/episodes/6ad5b0a23243d006bbe13b88){:target="_blank" rel="noopener"}
+- [چهار پنی برای یک شب - جک ریپر - قسمت ۱](https://shows.acast.com/parvandebaz/episodes/6afecef78f8ad2908f6f2122){:target="_blank" rel="noopener"}
+- [پرونده نانسی گاتری: مرد ایوان - ۲](https://shows.acast.com/parvandebaz/episodes/6af93ed07d5cb93e7d695882){:target="_blank" rel="noopener"}
+- [پرونده نانسی گاتری: شبی که دوربین خاموش شد - ۱](https://shows.acast.com/parvandebaz/episodes/6af0620abaaf18ccf94028b7){:target="_blank" rel="noopener"}
 
 ---
 

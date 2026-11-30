@@ -26,10 +26,9 @@ published: true
 هر شماره‌ی صداهای عامه‌پسند در مورد یه آهنگ یا خواننده‌ی پرمخاطب حرف می‌زنه، و به بهونه‌ی اون آهنگ/خواننده هم در مورد مسائل دیگه
 
 ## تازه‌ترین قسمت‌ها
-
+- [صداهای عامه‌پسند، فصل دوم، شماره‌ی اول، وصله](https://pulpvoices.podbean.com/e/%d8%b5%d8%af%d8%a7%d9%87%d8%a7%db%8c-%d8%b9%d8%a7%d9%85%d9%87%e2%80%8c%d9%be%d8%b3%d9%86%d8%af%d8%8c-%d9%81%d8%b5%d9%84-%d8%af%d9%88%d9%85/){:target="_blank" rel="noopener"}
 - [صداهای عامه‌پسند، شماره‌ی پانزدهم، منطقی (لذت خجالت‌آور)](https://pulpvoices.podbean.com/e/%d8%b5%d8%af%d8%a7%d9%87%d8%a7%db%8c-%d8%b9%d8%a7%d9%85%d9%87%e2%80%8c%d9%be%d8%b3%d9%86%d8%af%d8%8c-%d8%b4%d9%85%d8%a7%d8%b1%d9%87%e2%80%8c%db%8c-1638686506/){:target="_blank" rel="noopener"}
 - [صداهای عامه‌پسند، شماره‌ی چهاردهم، تهران](https://pulpvoices.podbean.com/e/%d8%b5%d8%af%d8%a7%d9%87%d8%a7%db%8c-%d8%b9%d8%a7%d9%85%d9%87%e2%80%8c%d9%be%d8%b3%d9%86%d8%af%d8%8c-%d8%b4%d9%85%d8%a7%d8%b1%d9%87%e2%80%8c%db%8c-1621231970/){:target="_blank" rel="noopener"}
-- [صداهای عامه‌پسند، شماره‌ی سیزدهم، غیرمستقیم](https://pulpvoices.podbean.com/e/%d8%b5%d8%af%d8%a7%d9%87%d8%a7%db%8c-%d8%b9%d8%a7%d9%85%d9%87%e2%80%8c%d9%be%d8%b3%d9%86%d8%af%d8%8c-%d8%b4%d9%85%d8%a7%d8%b1%d9%87%e2%80%8c%db%8c-1608085886/){:target="_blank" rel="noopener"}
 
 ---
 

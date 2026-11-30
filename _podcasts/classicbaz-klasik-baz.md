@@ -26,7 +26,6 @@ published: true
 پادکستی برای کسانی که عاشق موسیقی کلاسیک‌اند یا تازه می‌خواهند با آن آشنا شوند. در هر قسمت، من رضا طاهری با شور و کنجکاوی از زندگی و آثار آهنگ‌سازان بزرگ می‌گویم؛ از ویوالدی و باخ تا بتهوون و شوپن. کلاسیک‌باز سفری‌ست میان صداها، احساس‌ها و داستان‌هایی که موسیقی در دل خود پنهان کرده است. ClassicBaz is a Persian-language podcast for anyone who loves classical music — or wants to discover it for the first time. In each episode, I, Reza Taheri, share the stories behind the great composers and their timeless blending passion, curiosity, and a deep love for music.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سیزدهم: کلودیو مونته‌وردی](https://podcasters.spotify.com/pod/show/hov776k81l8/episodes/ep-e3o7gov){:target="_blank" rel="noopener"}
 - [اپیزود دوازدهم: فوتبال و موسیقی](https://podcasters.spotify.com/pod/show/hov776k81l8/episodes/ep-e3lgs43){:target="_blank" rel="noopener"}
 - [اپیزود یازدهم: موسیقی کلاسیک و ایده وطن](https://podcasters.spotify.com/pod/show/hov776k81l8/episodes/ep-e3huj43){:target="_blank" rel="noopener"}

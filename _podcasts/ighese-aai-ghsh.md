@@ -26,10 +26,9 @@ published: true
 در این پادکست میخواهم قصه های شیرین و آموزنده براتون تعریف کنم. امیدوارم همراه من باشید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [عنوان داستان: بچه ی آدم، قسمت دهم: بچه ی آدم و زبان و فرهنگ](https://anchor.fm/ghazal-pourrafati/episodes/ep-e1an7vl){:target="_blank" rel="noopener"}
-- [عنوان داستان: بچه ی آدم، قسمت نهم بچه ی آدم و ارتباط با ادم ها](https://anchor.fm/ghazal-pourrafati/episodes/ep-e1agrnn){:target="_blank" rel="noopener"}
-- [عنوان داستان: بچه ی آدم، قسمت هشتم: بچه ی آدم با آدم ها](https://anchor.fm/ghazal-pourrafati/episodes/ep-e1a7rc3){:target="_blank" rel="noopener"}
+- [داستان های شیرین ایرانی، قسمت یازدهم: دزد و نوکر باهوش](https://podcasters.spotify.com/pod/show/ghazal-pourrafati/episodes/ep-e2k26pj){:target="_blank" rel="noopener"}
+- [داستان های شیرین ایرانی، قسمت دهم: ماهی فروش و دخالت مردم](https://podcasters.spotify.com/pod/show/ghazal-pourrafati/episodes/ep-e2k26m2){:target="_blank" rel="noopener"}
+- [داستان های شیرین ایرانی، قسمت نهم: صیاد زیرک](https://podcasters.spotify.com/pod/show/ghazal-pourrafati/episodes/ep-e2k26ig){:target="_blank" rel="noopener"}
 
 ---
 

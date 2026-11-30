@@ -27,10 +27,9 @@ published: true
 🔴 خوانش کتاب برای انسان خردمند 🔴 برای آن‌ها که فرصت کتاب خواندن ندارند برای وقت‌هایی که در ترافیک گیر کرده‌اید برای زمان انتظار نوبت بانک 📚 کتاب‌هایی از یووال نوح هراری، مارک منسن، میچیو کاکو، ریچارد داوکینز، استیون هاوکینگ، ایزاک آسیموف، نیل دگرس تایسون، جرج گاموف، رودی راکر، سوزان بلک‌مور و بسیاری دیگر.‌.. ⁦🎙️⁩ کانال تلگرامی: t.me/HomoSapiensFA
 
 ## تازه‌ترین قسمت‌ها
-
-- [اسباب‌کشی کردیم... 🫡](https://podcasters.spotify.com/pod/show/farhad-arkani/episodes/ep-e1trv32){:target="_blank" rel="noopener"}
 - [3🧠 خطاهای شناختی در تصمیم‌گیری](https://podcasters.spotify.com/pod/show/farhad-arkani/episodes/3-e1qmk43){:target="_blank" rel="noopener"}
-- [2🧠 خطاهای شناختی در تصمیم‌گیری](https://podcasters.spotify.com/pod/show/farhad-arkani/episodes/2-e1q2579){:target="_blank" rel="noopener"}
+- [5🧠 هفت‌ونیم درس دربارۀ مغز](https://podcasters.spotify.com/pod/show/farhad-arkani/episodes/5-e1nsqbc){:target="_blank" rel="noopener"}
+- [💸 حرف‌هایی با دخترم دربارۀ اقتصاد 1️⃣](https://podcasters.spotify.com/pod/show/farhad-arkani/episodes/1-e1lfpaf){:target="_blank" rel="noopener"}
 
 ---
 

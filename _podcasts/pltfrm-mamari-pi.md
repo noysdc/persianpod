@@ -26,7 +26,6 @@ published: true
 پِی ؛ یه پلتفرمه که هدفش ایجاد یه فونداسیون فکری محکم و استواره برای ارتقا سطح دانش و شناختمون نسبت به معماری اینجا قراره با هم دیگه بخونیم ، بشنویم ، گپ بزنیم ، یاد بگیریم ، نقد کنیم و یجورایی ترسمون رو برای ورود عمیق تر به مسائل گسترده و مختلفی که به معمار شدنمون کمک میکنه از بین ببریم اینجا بهترین جاست برای معمارایی که از کنار هیچ چیز به سادگی عبور نمیکنن چه برسه به هنر اصلیشون من نیما میرزاصادقی هستم و اینجا پلتفرم معماری پی ... ! اینستاگرام : PeyPlatform
 
 ## تازه‌ترین قسمت‌ها
-
 - [E09 - سرچشمه های فرم معماری - پسامدرنیسم](https://podcasters.spotify.com/pod/show/nimamirzasadeghiyahoocom/episodes/E09---------e3sqj6s){:target="_blank" rel="noopener"}
 - [E08 - سرچشمه های فرم معماری - دوران مدرن](https://podcasters.spotify.com/pod/show/nimamirzasadeghiyahoocom/episodes/E08---------e3pcugj){:target="_blank" rel="noopener"}
 - [E07 - سرچشمه های فرم معماری - قرن نوزدهم](https://podcasters.spotify.com/pod/show/nimamirzasadeghiyahoocom/episodes/E07---------e3oqtjf){:target="_blank" rel="noopener"}

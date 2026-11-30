@@ -27,10 +27,9 @@ published: true
 در پرسه، من از کنجکاوی‌هام، گشت‌وگذارهام و پرسه‌هام لابلای کتاب‌ها میگم
 
 ## تازه‌ترین قسمت‌ها
-
-- [64- Limits of Justice III (حدود عدالت ۳)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/64-limits-of-justice-iii){:target="_blank" rel="noopener"}
-- [63- Limits of Justice II (حدود عدالت ۲)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/63-limits-of-justice-ii){:target="_blank" rel="noopener"}
-- [62- Limits of Justice I (حدود عدالت ۱)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/62-limits-of-justice-i){:target="_blank" rel="noopener"}
+- [پلی‌لیست پرسه ۱ (حدود عدالت)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/6b0831f2ae6c02a8688d71e2){:target="_blank" rel="noopener"}
+- [68- The Human Chain III (زنجیره‌ی انسانی ۳)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/68-the-human-chain-iii){:target="_blank" rel="noopener"}
+- [67- The Human Chain II (زنجیره انسانی ۲)](https://youtu.be/E1M9O9l8xAs){:target="_blank" rel="noopener"}
 
 ---
 

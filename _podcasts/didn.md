@@ -26,7 +26,6 @@ published: true
 دیدن دنیا با عینک فلسفه
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیستم | اپیکوروس - لذّت‌گرایی](https://didantosee.podbean.com/e/%d8%a8%db%8c%d8%b3%d8%aa%d9%85-%d8%a7%d9%be%db%8c%da%a9%d9%88%d8%b1%d9%88%d8%b3-%d9%84%d8%b0%d9%91%d8%aa%e2%80%8c%da%af%d8%b1%d8%a7%db%8c%db%8c/){:target="_blank" rel="noopener"}
 - [نوزدهم | رواقی‌گری (قسمت دوم) - رواقی مردن](https://didantosee.podbean.com/e/19/){:target="_blank" rel="noopener"}
 - [هجدهم | رواقی‌گری (قسمت اول) - رواقی زیستن](https://didantosee.podbean.com/e/18/){:target="_blank" rel="noopener"}

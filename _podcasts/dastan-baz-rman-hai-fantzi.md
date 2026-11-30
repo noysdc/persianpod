@@ -27,7 +27,6 @@ published: true
 سلاممن آیلینم و براتون رمان می خونم. می تونین خوانش کتاب های کودک که تصویر محور هستند رو از یوتیوب مون دنبال کنید:https://www.youtube.com/@dastan_baz_videocastبرای شنیدن بقیه کتاب های صوتی هم می تونین روی اسم داستان باز کلیک کنید و کتاب های دیگه رو ببینید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ماجراهای کارلسون پشت بومی ۲ - کارلسون دوباره پرواز می کند - مقدمه](https://shows.acast.com/robotjangali/episodes/2-14){:target="_blank" rel="noopener"}
 - [ماجراهای کارلسون پشت بومی ۱ - حقه بازی های کارلسون 8 - بخش 2](https://shows.acast.com/robotjangali/episodes/2-13){:target="_blank" rel="noopener"}
 - [ماجراهای کارلسون پشت بومی ۱ - حقه بازی های کارلسون 8 - بخش 1](https://shows.acast.com/robotjangali/episodes/2-12){:target="_blank" rel="noopener"}

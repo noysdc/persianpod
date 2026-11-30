@@ -26,7 +26,6 @@ published: true
 درود به همه شما دوستان اینجا پادکست رادیو طبیعته (Nature radio) من اینجام تا براتون از طبیعت و حیات وحش بگماز حیوون های خاص تا عادیاز طبیعت عجیب و غریب و دوست داشتنیتا بیشتر بدونیم راجبشون و بتونیم بیشتر مراقبشون باشیم.ممنون که گوش میکنین.
 
 ## تازه‌ترین قسمت‌ها
-
 - [WoooooWW / واااااوو - S02.E11](https://shows.acast.com/natureradio/episodes/woooooww-s02e11){:target="_blank" rel="noopener"}
 - [Long Tongue / زبون درازی - S02.E10](https://shows.acast.com/natureradio/episodes/long-tongue-s02e10){:target="_blank" rel="noopener"}
 - [Neighborhood competition / مسابقه محله - S02.E09](https://shows.acast.com/natureradio/episodes/neighborhood-competition-s02e09){:target="_blank" rel="noopener"}

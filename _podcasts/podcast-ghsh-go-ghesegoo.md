@@ -27,10 +27,9 @@ published: true
 جایی برای شنیدن قصه ها و افسانه های ایران و جهان
 
 ## تازه‌ترین قسمت‌ها
-
-- [جیسون و پشم زرین](https://www.youtube.com/watch?v=5V00F2z9AvI){:target="_blank" rel="noopener"}
-- [مرگ رستم](https://www.youtube.com/watch?v=B1AGkjs8lcI&t=2s){:target="_blank" rel="noopener"}
-- [سیمرغ](https://www.youtube.com/watch?v=fYyG2aH1kRU){:target="_blank" rel="noopener"}
+- [دختر رستم](https://www.youtube.com/watch?v=g3lQYPViV1Y){:target="_blank" rel="noopener"}
+- [یزدگرد و بهرام](https://www.youtube.com/watch?v=9cUcpiubcWA){:target="_blank" rel="noopener"}
+- [بهرام گور و هفت پیکر](https://www.youtube.com/watch?v=3XnKRRqvpiI%26t=1s){:target="_blank" rel="noopener"}
 
 ---
 

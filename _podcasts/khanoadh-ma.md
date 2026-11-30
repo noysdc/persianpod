@@ -27,10 +27,9 @@ published: true
 خانواده ما مانند شاخه‌های یک درخت است، ممکن است در جهت‌های مختلف رشد کنیم اما هنوز ریشه‌های ما یکی است #رادیومسیحی #رادیوجهانی #رادیوپارس #رادیو_جهانی_پارس #کتاب_مقدس #کتاب_مقدس_مسیحیان #خانواده #خانواده_ما #مسیحیان_ایران
 
 ## تازه‌ترین قسمت‌ها
-
-- [خانواده ما قسمت 35- همنشین](https://pod.co/khanevadeh-ma/35){:target="_blank" rel="noopener"}
-- [خانواده ما قسمت 34- سخاوتمندی](https://pod.co/khanevadeh-ma/34){:target="_blank" rel="noopener"}
-- [خانواده ما قسمت 33- دخالت والدین در مسائل زناشویی فرزند](https://pod.co/khanevadeh-ma/33){:target="_blank" rel="noopener"}
+- [2025- سلامت روان](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [2024- نا امیدی در مورد آینده](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [2023- کارکردها و تاثیرات فضای مجازی](https://persianworldradio.com/){:target="_blank" rel="noopener"}
 
 ---
 

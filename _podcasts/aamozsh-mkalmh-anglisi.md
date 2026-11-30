@@ -25,7 +25,6 @@ published: true
 دانلود منابع آموزش زبان انگلیسی، آلمانی، زبان فرانسه، زبان عربی، زبان ترکی و اسپانیایی
 
 ## تازه‌ترین قسمت‌ها
-
 - [مکالمه انگلیسی درباره دعوت کردن از افراد – درس 6](https://languagedownload.ir/%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B9%D9%88%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A7%D8%B2-%D8%A7%D9%81%D8%B1/){:target="_blank" rel="noopener"}
 - [دانلود مجموعه ویدیویی آموزش زبان انگلیسی Word in the News – BBC Learning](https://languagedownload.ir/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-word-in-the-news-bbc-learning/){:target="_blank" rel="noopener"}
 - [دانلود فیلم آموزش زبان انگلیسی Learn English with Mister Duncan](https://languagedownload.ir/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D9%81%DB%8C%D9%84%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-learn-english-with-mister-duncan/){:target="_blank" rel="noopener"}

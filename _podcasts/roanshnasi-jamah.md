@@ -27,10 +27,9 @@ published: true
 روان شناسی جامعه، با شعار روان شناسی به زبان ساده برای همه، به مدیریت دکتر علی شمیسا نویسنده و روان درمانگر به همراه تیمی حرفه ای گویندگان، مترجمان ، در تمام حوزه های روان شناسی از جمله کودک و نوجوان و بزرگسالان اثرهای مکتوب از سال 1380 تا به اکنون و اثرهای صوتی از سال 1398 تولید می کند و آثار روان شناسی جامعه در تمام پلتفرم های فیدیبو، طاقچه، کتابراه و نوار و شنوتو عرضه می گردد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست ترور شخصیت](https://shenoto.com/album/podcast/871186/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AA%D8%B1%D9%88%D8%B1%20%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA){:target="_blank" rel="noopener"}
-- [پادکست چهار قدرت زنانه](https://shenoto.com/album/podcast/859544/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%DA%86%D9%87%D8%A7%D8%B1%20%D9%82%D8%AF%D8%B1%D8%AA%20%D8%B2%D9%86%D8%A7%D9%86%D9%87){:target="_blank" rel="noopener"}
 - [پادکست هوش مالی](https://shenoto.com/album/podcast/866570/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D9%87%D9%88%D8%B4%20%D9%85%D8%A7%D9%84%DB%8C){:target="_blank" rel="noopener"}
+- [پادکست صدای خِـرَد](https://shenoto.com/album/podcast/866544/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%B5%D8%AF%D8%A7%DB%8C%20%D8%AE%D9%90%D9%80%D8%B1%D9%8E%D8%AF){:target="_blank" rel="noopener"}
 
 ---
 

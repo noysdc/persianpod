@@ -27,7 +27,6 @@ published: true
 مودت از آنجا ادامه میباد که به دیگران احترام بگداری و مهربانی کنی
 
 ## تازه‌ترین قسمت‌ها
-
 - [MAV-Mavedat50](https://pod.co/mav/mav-mavedat50){:target="_blank" rel="noopener"}
 - [MAV-Mavedat49](https://pod.co/mav/mav-mavedat49){:target="_blank" rel="noopener"}
 - [MAV-Mavedat48](https://pod.co/mav/mav-mavedat48){:target="_blank" rel="noopener"}

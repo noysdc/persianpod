@@ -26,8 +26,7 @@ published: true
 مثنوی زیبای «لیلی و مجنون» با عنوان «شب‌های لیلی» اثر نظامی گنجوی است که با هم‌آوایی (مهتاب حاجی‌محمدی، ژاله افشار، سیروس ملکی و احسان شادمان و هدایت ساجدی نیا) خوانده می‌شود.
 
 ## تازه‌ترین قسمت‌ها
-
-- [کاملترین و صحیح ترین خوانش تمام داستان لیلی و مجنون از نظامی گنجوی](https://podcasters.spotify.com/pod/show/-665158/episodes/ep-e2opfv7){:target="_blank" rel="noopener"}
+- [لیلی و مجنون ۱-راز لیلی](https://podcasters.spotify.com/pod/show/-665158/episodes/--e38pt1u){:target="_blank" rel="noopener"}
 - [شب های لیلی۱۲ قسمت پایانی](https://podcasters.spotify.com/pod/show/-665158/episodes/ep-e2kj7lm){:target="_blank" rel="noopener"}
 - [شب های لیلی قسمت ۱۱](https://podcasters.spotify.com/pod/show/-665158/episodes/ep-e2kdnjj){:target="_blank" rel="noopener"}
 

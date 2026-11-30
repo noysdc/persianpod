@@ -27,7 +27,6 @@ published: true
 سلام به پادکست داستان خوانی ما خوش آمدید ما برای گوش های شما احترام زیادی قائلیم و سعی می کنیم با خواندن قصه های زیبا، سهمی کوچک در سرگرمی و 😍آرامشتان داشته باشیم کتابی که هم اکنون دارم صوتی می کنم: کتاب قتل در قطار سریع السیر شرق
 
 ## تازه‌ترین قسمت‌ها
-
 - [قتل راجر آکروید- قسمت 27 و آخر](https://podcasters.spotify.com/pod/show/pghessehgoosh/episodes/---27-e2flr05){:target="_blank" rel="noopener"}
 - [قتل راجر آکروید- قسمت 26](https://podcasters.spotify.com/pod/show/pghessehgoosh/episodes/---26-e2flqun){:target="_blank" rel="noopener"}
 - [قتل راجر آکروید- قسمت 25](https://podcasters.spotify.com/pod/show/pghessehgoosh/episodes/---25-e2flqso){:target="_blank" rel="noopener"}

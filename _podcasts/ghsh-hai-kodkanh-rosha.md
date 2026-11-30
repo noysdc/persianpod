@@ -26,7 +26,6 @@ published: true
 با من نفس بکش دخترم ، من تو را آزاد به دنیا آوردم مثل دریا مثل موج… تو هر روز از نو در من متولد میشوی ….. زيباي من هرشب برايت قصه اي ميخوانم با عشق تا بداني تا ابد دوستت دارم
 
 ## تازه‌ترین قسمت‌ها
-
 - [وقت خواب خرس](https://podcasters.spotify.com/pod/show/mar-yam4/episodes/ep-etgrdc){:target="_blank" rel="noopener"}
 - [یک روز در طبیعت](https://podcasters.spotify.com/pod/show/mar-yam4/episodes/ep-es4a4k){:target="_blank" rel="noopener"}
 - [کلوچه توت فرنگی به مدرسه بر می گردد](https://podcasters.spotify.com/pod/show/mar-yam4/episodes/ep-es4a6t){:target="_blank" rel="noopener"}

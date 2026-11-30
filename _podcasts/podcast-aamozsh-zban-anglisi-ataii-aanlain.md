@@ -27,10 +27,9 @@ published: true
 در پادکست آموزش زبان انگلیسی عطایی آنلاین سعی میکنم راهنمای مطمئنی برای شما زبان دوستان باشم تا بتونید مسیر درستی رو برای یادگیری زبان در پیش بگیرید و حتی اگر مسیر رو درست نرفتید بتونید از مشاوره ها و مطالب آموزشی رایگان این پادکست استفاده کنید تا زبان رو بهتر یاد بگیرید. تاکید میکنم که یک پادکست هیچ وقت جای یک کلاس و یک استاد رو نمیگیره و اینجا صرفا جایی برای کمک به یادگیری بهتر شماست.
 
 ## تازه‌ترین قسمت‌ها
-
-- [#91 - مجموعه شماره ۷ از ۳۰ درس کوتاه زبان انگلیسی](https://podcasters.spotify.com/pod/show/ataeionline/episodes/91---e3o9s5s){:target="_blank" rel="noopener"}
-- [#97 - مکالمه انگلیسی با موضوع سرما خوردگی](https://podcasters.spotify.com/pod/show/ataeionline/episodes/97---e3nqn24){:target="_blank" rel="noopener"}
-- [#96 - مکالمه انگلیسی موقع تصادف](https://podcasters.spotify.com/pod/show/ataeionline/episodes/96---e3nh84d){:target="_blank" rel="noopener"}
+- [#101 - مجموعه شماره ۸ از ۳۰ درس کوتاه زبان انگلیسی](https://podcasters.spotify.com/pod/show/ataeionline/episodes/101---e3smef0){:target="_blank" rel="noopener"}
+- [#100 - ده اصطلاح محاوره ای انگلیسی با عدد یک](https://podcasters.spotify.com/pod/show/ataeionline/episodes/100---e3s8m4j){:target="_blank" rel="noopener"}
+- [#99 - دوازده اصطلاح انگلیسی با عدد صفر برای تقویت مکالمه](https://podcasters.spotify.com/pod/show/ataeionline/episodes/99---e3rjkpa){:target="_blank" rel="noopener"}
 
 ---
 

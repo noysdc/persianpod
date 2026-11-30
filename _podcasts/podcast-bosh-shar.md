@@ -25,10 +25,9 @@ published: true
 اینجا سعی میکنم تا در هر اپیزود به موضوعی خاص بپردازیم و همچنان کتاب معرفی کنیم و ترانه های خوب بشنویم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [هدف شما از زندگی چیست ؟](https://anchor.fm/ali-soroush0/episodes/ep-e1n549v){:target="_blank" rel="noopener"}
-- [آخرین بار چه وقت احساس خوشبختی کردید ؟](https://anchor.fm/ali-soroush0/episodes/ep-e1lfukc){:target="_blank" rel="noopener"}
-- [این اپیزود در دل طبیعت کوه های سوئیس](https://anchor.fm/ali-soroush0/episodes/ep-e1kojmu){:target="_blank" rel="noopener"}
+- [آهستگی](https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e3p2dl6){:target="_blank" rel="noopener"}
+- [لذت های کوچک زندگی](https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e306sf4){:target="_blank" rel="noopener"}
+- [مرز های بی پایان خیال](https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e2sse6e){:target="_blank" rel="noopener"}
 
 ---
 

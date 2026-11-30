@@ -26,10 +26,9 @@ published: true
 امید است که این کانال برای علاقه مندان به جامعه شناسی و دانشجویان رشته های علوم اجتماعی مفید واقع شود همواره علاقه مند به دیدن نظرات و پیشنهادات شما هستیم راه ارتباطی: Telegram: @EhsanMK777
 
 ## تازه‌ترین قسمت‌ها
-
-- [رانندگی در ایران](https://podcasters.spotify.com/pod/show/ehsan-mokhtari1/episodes/ep-e13j8u3){:target="_blank" rel="noopener"}
-- [در خدمت و خیانت اینستاگرام](https://podcasters.spotify.com/pod/show/ehsan-mokhtari1/episodes/ep-eusg12){:target="_blank" rel="noopener"}
 - [چرا باید جامعه شناسی بدانیم؟](https://podcasters.spotify.com/pod/show/ehsan-mokhtari1/episodes/ep-eu9n5f){:target="_blank" rel="noopener"}
+- [Frankfurt School مکتب فرانکفورت](https://podcasters.spotify.com/pod/show/ehsan-mokhtari1/episodes/Frankfurt-School-es6err){:target="_blank" rel="noopener"}
+- [Antonio Gramsci آنتونیو گرامشی](https://podcasters.spotify.com/pod/show/ehsan-mokhtari1/episodes/Antonio-Gramsci-erl08l){:target="_blank" rel="noopener"}
 
 ---
 

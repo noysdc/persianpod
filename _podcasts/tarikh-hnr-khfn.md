@@ -25,10 +25,9 @@ published: true
 تاریخ هنر می‌تواند حوصله سر بر باشد اگر صرفا تاریخ تولید اثر و نام هنرمند را از حفظ کنید. اما وقتی مثل یک کارآگاه، نخ‌های رنگی از روایات چند لایه را بین دو نقطه از حقیقت تاریخی‌ ببندید. دنبال کردن تاریخ هنر جذاب، سرگرم کننده و دوست داشتنی می‌شود. ما اینجا به دنبال همان نخ‌های رنگی می‌رویم. این تاریخ خفن هنر است.
 
 ## تازه‌ترین قسمت‌ها
-
+- [ساکن شدن خدایان](https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3s2jge){:target="_blank" rel="noopener"}
+- [فصل سوم، مقدمه](https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3r4877){:target="_blank" rel="noopener"}
 - [انسان خردمند - قسمت دوم](https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/--e3psehi){:target="_blank" rel="noopener"}
-- [انسان خردمند - قسمت اول](https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/--e3p6381){:target="_blank" rel="noopener"}
-- [انسان نئاندرتال: دو انسان، یک میراث](https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3o9md7){:target="_blank" rel="noopener"}
 
 ---
 

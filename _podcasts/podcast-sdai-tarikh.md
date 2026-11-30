@@ -26,10 +26,9 @@ published: true
 ما در این پادکست در هر اپیزود ، روایتگر برگی از دفتر تاریخ هستیم هر اپیزود یه سفر جذاب به گذشته‌س جایی که رویدادهای بزرگ، زندگی شخصیت های تاثیرگذار و اتفاقات سرنوشت‌ساز تاریخ رو مرور می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پارادوکس](https://shows.acast.com/sedayetarikh/episodes/6ab82e10079b46c819495d23){:target="_blank" rel="noopener"}
-- [اثر پِلاسیبو](https://shows.acast.com/sedayetarikh/episodes/6ab82cd562a47b6bec4ae338){:target="_blank" rel="noopener"}
-- [مالیات بر درآمد](https://shows.acast.com/sedayetarikh/episodes/6ab82c0216ca37c5a0f43828){:target="_blank" rel="noopener"}
+- [زنان آوار بردار](https://shows.acast.com/sedayetarikh/episodes/6b0769eb37fa8fa0c4b37d5d){:target="_blank" rel="noopener"}
+- [تجاوز فاتحان بِرلین](https://shows.acast.com/sedayetarikh/episodes/6b0625b18e063f5b51d3aee7){:target="_blank" rel="noopener"}
+- [قوانین جیم کُرو](https://shows.acast.com/sedayetarikh/episodes/6af1ea6ace118fd5b57e1e3f){:target="_blank" rel="noopener"}
 
 ---
 

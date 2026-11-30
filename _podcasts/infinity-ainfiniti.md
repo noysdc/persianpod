@@ -26,7 +26,6 @@ published: true
 من سجادم و در پادکست اینفینیتی هر هفته به داستان موفقیت یا شکست یکی از معروف‌ترین کسب وکارهای دنیا می‌پردازم و از نگاه بیزنسی آن را مورد بررسی قرار خواهم داد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Ep 11 : SnapChat | اسنپ‌چت](https://podcasters.spotify.com/pod/show/sajjad-tavassoli-asl/episodes/Ep-11--SnapChat-e1vdmbd){:target="_blank" rel="noopener"}
 - [Ep 10 : Tesla | تسلا](https://podcasters.spotify.com/pod/show/sajjad-tavassoli-asl/episodes/Ep-10--Tesla-e1ui5b4){:target="_blank" rel="noopener"}
 - [Ep 9 : Louis Vuitton | لویی ویتون](https://podcasters.spotify.com/pod/show/sajjad-tavassoli-asl/episodes/Ep-9--Louis-Vuitton-e1tro4c){:target="_blank" rel="noopener"}

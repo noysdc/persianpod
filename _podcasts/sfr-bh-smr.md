@@ -25,7 +25,6 @@ published: true
 واقعیتی که از رویاهایم ساختم
 
 ## تازه‌ترین قسمت‌ها
-
 - [سفر به ثمر فصل یازدهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi0/episodes/ep-e1cc4fe){:target="_blank" rel="noopener"}
 - [سفر به ثمر فصل دهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi0/episodes/ep-e1cc2dv){:target="_blank" rel="noopener"}
 - [سفر به ثمر فصل نهم](https://podcasters.spotify.com/pod/show/kaveh-sedghi0/episodes/ep-e1cc275){:target="_blank" rel="noopener"}

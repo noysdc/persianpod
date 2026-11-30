@@ -27,10 +27,9 @@ published: true
 . دنیای روانکاوی دنیای عمیقیه، سایکودید بهت عمق میده.درباره مشاوره، روانشناسی فردی و خانواده و روانکاویtel:09022005021.محمد مهرگان
 
 ## تازه‌ترین قسمت‌ها
-
 - [زبان . روان زخم . درمان | با حضور دکتر نادر منیرپور](https://dotcast.org/p/ybxaq83v/s23a7e1y0k/){:target="_blank" rel="noopener"}
-- [زبان . روان زخم . درمان | با حضور دکتر نادر منیرپور](https://dotcast.org/p/ybxaq83v/utczh5l20w/){:target="_blank" rel="noopener"}
 - [طرحواره از سه منظر | با حضور دکتر مجید ابراهیم پور و دکتر پارسا](https://dotcast.org/p/ybxaq83v/t13ejekk5i/){:target="_blank" rel="noopener"}
+- [قسمت دهم | بازی درمانی در روانشناسی | با همراهی خانم مهسا روح افزا](https://dotcast.org/p/ybxaq83v/5gzsbs8bet/){:target="_blank" rel="noopener"}
 
 ---
 

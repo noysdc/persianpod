@@ -28,7 +28,6 @@ published: true
 این سری جلسات مراقبه ای بخشی از دوره ی کارگاه ذهن آرام کاری از "مدرسه ی ذهن آرام" می باشد.سایتwww.maahdian.irاینستاگرام https://www.instagram.com/maahdian.irکانال اختصاصی مدرسه https://t.me/themindschool
 
 ## تازه‌ترین قسمت‌ها
-
 - [گستره ی وسیع](https://shows.acast.com/midrkhop/episodes/69a190d90e309558510a92df){:target="_blank" rel="noopener"}
 - [در مسیر گشت و گذار کنیم](https://shows.acast.com/midrkhop/episodes/699c64d90e5c959d5940d111){:target="_blank" rel="noopener"}
 - [پرسه ذهنی](https://shows.acast.com/midrkhop/episodes/699b1da2240b4a2d757eed09){:target="_blank" rel="noopener"}

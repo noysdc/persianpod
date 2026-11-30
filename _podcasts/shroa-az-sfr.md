@@ -26,7 +26,6 @@ published: true
 جایی برای شنیدن داستان زندگی ‌و کسب و کار آدمها
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 9 - Morteza Hajebi](https://shows.acast.com/startfromzero/episodes/69013aeed1baee58aa120ece){:target="_blank" rel="noopener"}
 - [Episode 8 - Fatemeh shamadini](https://shows.acast.com/startfromzero/episodes/690134f691e8d679a08ed4ba){:target="_blank" rel="noopener"}
 - [Episode 7 - mehrnosh irankhah & behroz abbasi](https://shows.acast.com/startfromzero/episodes/68dfea825f95c3d4195e640e){:target="_blank" rel="noopener"}

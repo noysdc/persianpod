@@ -27,7 +27,6 @@ published: true
 چکیده‌ای از شاهنامه به روایت دکتر شهیره شریف عناوین مرتبط: https://www.instagram.com/p/B-pJfMpp1BC/?igshid=i8gudeno4jr2 #دوستان_شاهنامه #شهیره_سنگریزه #شاهنامه #هفت_خوان #رستم #چکیده‌ی_شاهنامه #FriendsOfShahnameh
 
 ## تازه‌ترین قسمت‌ها
-
 - [اباذر با داستان بهرام گودرز در شاهنامه](https://podcasters.spotify.com/pod/show/FriendsOfShahnameh/episodes/ep-e23oqr2){:target="_blank" rel="noopener"}
 - [زنان و عشق در شاهنامه. دکتر ثریا فیلی به مناسبت سیزدهمین بزرگداشت فردوسی در منچستر. ۲۰۲۳](https://podcasters.spotify.com/pod/show/FriendsOfShahnameh/episodes/ep-e23cp3j){:target="_blank" rel="noopener"}
 - [Women and Love in Shahnameh, by Soraya Feili](https://podcasters.spotify.com/pod/show/FriendsOfShahnameh/episodes/Women-and-Love-in-Shahnameh--by-Soraya-Feili-e23cok6){:target="_blank" rel="noopener"}

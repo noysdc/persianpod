@@ -26,7 +26,6 @@ published: true
 باشگاه کتاب افق
 
 ## تازه‌ترین قسمت‌ها
-
 - [در انتظار یک زندگی طبیعی](https://podcasters.spotify.com/pod/show/radiofandoq/episodes/ep-e2if0ek){:target="_blank" rel="noopener"}
 - [پشت پرده‌های سرخ](https://podcasters.spotify.com/pod/show/radiofandoq/episodes/ep-e28bjfp){:target="_blank" rel="noopener"}
 - [مردی از تبار اژدها](https://podcasters.spotify.com/pod/show/radiofandoq/episodes/ep-e24i3s3){:target="_blank" rel="noopener"}

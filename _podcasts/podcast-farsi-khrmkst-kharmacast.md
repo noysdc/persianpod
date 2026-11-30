@@ -25,10 +25,9 @@ published: true
 تاریخ فلسفه‌ی غرب به زبان ساده
 
 ## تازه‌ترین قسمت‌ها
-
+- [سیزده؛ افلاطون-بخش اول](https://podcasters.spotify.com/pod/show/kharmacast){:target="_blank" rel="noopener"}
 - [دوازده؛ سقراط](https://podcasters.spotify.com/pod/show/kharmacast){:target="_blank" rel="noopener"}
 - [یازده؛ سوفسطایی‌ها](https://podcasters.spotify.com/pod/show/kharmacast/episodes/ep-e165hsm){:target="_blank" rel="noopener"}
-- [ده؛ مرور پیشاسقراطی‌ها](https://podcasters.spotify.com/pod/show/kharmacast/episodes/ep-e10aek0){:target="_blank" rel="noopener"}
 
 ---
 

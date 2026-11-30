@@ -25,10 +25,9 @@ published: true
 این سری پادکست ها جهت معرفی کتاب های مشهور در جهان تولید و پخش می شود
 
 ## تازه‌ترین قسمت‌ها
-
-- خداحافظ گاری کوپر
-- قربانی
-- پوست گردو
+- [خداحافظ گاری کوپر](https://s3.castbox.fm/5f/52/67/43787248c58f5dcf7f602b3f34.mp3){:target="_blank" rel="noopener"}
+- [قربانی](https://s3.castbox.fm/ef/75/94/36a76a4e5e9403c36a6c79e6b9.mp3){:target="_blank" rel="noopener"}
+- [پوست گردو](https://s3.castbox.fm/47/95/41/5bf96746fa95371abb7fc29e80.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -28,10 +28,9 @@ published: true
 دورنما دریچه‌ای به واکاوی رهیافتهای نو در مطالعات اسلام در هر قسمت از این پادکست‌ به معرفی و گزارش یک کتاب یا یک مقاله در حوزه مطالعات اسلام می‌پردازیم که عمدتا رهیافتی نواندیشانه و محققانه به اسلام و مسائل اسلامی داشته‌اند. این پژوهش‌ها معمولا یا در حوزه اسلام‌شناسی نواندیشان و اصلاح‌گران جهان اسلام جای می‌گیرند یا به مجموعه مطالعات اسلام‌پژوهی محققان غربی تعلق دارند و عموما دور از فضای فکری ایران و به زبانهای عربی یا انگلیسی تالیف شده‌اند. https://doornamaamag.ir https://t.me/doornamaa حمایت از رادیو دورنما در «حامی‌باش«. https://hamibash.com/doornamaa
 
 ## تازه‌ترین قسمت‌ها
-
+- [نشست چهارم دورنما: روایات دینی و تاریخ ذهنیات](https://podcasters.spotify.com/pod/show/doornamaa/episodes/ep-e3rp844){:target="_blank" rel="noopener"}
+- [عطف، قسمت دوم: «تجدیدنظر طلبی» در تاریخ قرآن؛ از ونسبرا تا شومیکر](https://podcasters.spotify.com/pod/show/doornamaa/episodes/ep-e3micrl){:target="_blank" rel="noopener"}
 - [راوی، قسمت دهم (پایانی): مشق تاریخ](https://podcasters.spotify.com/pod/show/doornamaa/episodes/ep-e3caacm){:target="_blank" rel="noopener"}
-- [راوی، قسمت نهم: مصر در نخستین سده‌های اسلامی](https://podcasters.spotify.com/pod/show/doornamaa/episodes/ep-e39d1ks){:target="_blank" rel="noopener"}
-- [نشست سوم دورنما: ایهام کیهان‌شناختی در قرآن](https://podcasters.spotify.com/pod/show/doornamaa/episodes/ep-e38nvqs){:target="_blank" rel="noopener"}
 
 ---
 

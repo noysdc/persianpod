@@ -27,10 +27,9 @@ published: true
 تکنیک های تقویت مهارتهای فردی و اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
-- [دریچه سبز - نیازهای روحی و روانی](https://radioiranshahr.org/item/psychology-series-psychological-needs/?la=fa){:target="_blank" rel="noopener"}
 - [دریچه سبز - نیازهای روحی و روانی](https://radioiranshahr.org/item/psychology-series-psychological-needs/?la=fa){:target="_blank" rel="noopener"}
 - [دریچه سبز - نیازهای روحی - قسمت دو](https://radioiranshahr.org/item/psychology-series-psychological-needs-2/?la=fa){:target="_blank" rel="noopener"}
+- [دریچه سبز - اعتماد به نفس، قسمت هشتم](https://radioiranshahr.org/item/psychology-series-self-confidence-8/?la=fa){:target="_blank" rel="noopener"}
 
 ---
 

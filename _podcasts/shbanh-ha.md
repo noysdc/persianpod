@@ -27,7 +27,6 @@ published: true
 «شبانه‌‌ها» مجموعه‌ای است از داستان‌های صوتی که برای کودکان تهیه شده است. در هر یک از این داستان‌ها که از منابع مختلف برگرفته شده، پند یا نکته‌ای نهفته است که کودکان می‌توانند از آن بهره‌مند شوند. کاری از شبنم معینی‌پور
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۳. راز در باغ (بخش دوم)](https://share.transistor.fm/s/85b424e5){:target="_blank" rel="noopener"}
 - [۱۲. راز در باغ (بخش اول)](https://share.transistor.fm/s/d287c8f8){:target="_blank" rel="noopener"}
 - [۱۱. زندگی](https://share.transistor.fm/s/c1f17399){:target="_blank" rel="noopener"}

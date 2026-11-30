@@ -26,7 +26,6 @@ published: true
 این مجموعه از اپیزود ها برای پاسخگویی به بعضی از پرسش‌ها و دل نگرانی های معمولی دانش آموزان تدارک دیده شده و تلاش می‌کند تا دیدگاه و طرز فکر مناسبی را ایجاد کند که بتونیم در رویارویی با مشکلات و پیچیدگی های ذهنی و شناختی تا زمان کنکور بهتر عمل کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [شش راهبرد مطالعه اثربخش](https://podcasters.spotify.com/pod/show/sajjad23/episodes/ep-ef3rv8){:target="_blank" rel="noopener"}
 - [سرسره بازی روی منحنی هایپ](https://podcasters.spotify.com/pod/show/sajjad23/episodes/ep-eeaq7m){:target="_blank" rel="noopener"}
 - [سیزیف زندگی خود باشید](https://podcasters.spotify.com/pod/show/sajjad23/episodes/ep-edps98){:target="_blank" rel="noopener"}

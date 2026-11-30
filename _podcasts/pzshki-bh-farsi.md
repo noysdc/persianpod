@@ -26,7 +26,6 @@ published: true
 به پزشکی به فارسی | MedVibe خوش آمدید 🩺 – مرجع مهارت‌های بالینی شما! 🎙️ هر دوشنبه و پنجشنبه، فراتر از کتاب‌ها به عمق بالین می‌رویم: ✅ تحلیل کامل کیس‌های واقعی از پاتوفیزیولوژی تا درمان. ✅ تسلط بر جدیدترین گایدلاین‌های بین‌المللی بر بالین بیمار. ✅ آموزش تفکر بالینی و مدیریت مریض در اورژانس و بخش. 📈 مسیر میان‌بر شما برای تسلط حرفه‌ای! 💡 ارتقای سطح یادگیری: ▪️ دریافت جزوات اختصاصی و خلاصه گایدلاین‌ها در پتریون: patreon.com/MedVibe ▪️ اگر در مسیر مهاجرت هستید، سایر کانال‌های ما را از دست ندهید: MedVib ▫️ Medizin auf Deutsch ▫️ Medicine in English ▫️ FSP Klinik-Boost همین حالا فالو کنید! ⏰🤍
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۲۷: گاستریت (انواع A، B و C) – پزشکی به فارسی | MedVibe](https://podcasters.spotify.com/pod/show/medvibe3/episodes/A-B--C------MedVibe-e3gcc4p){:target="_blank" rel="noopener"}
 - [قسمت ۲۶: بیماری رفلاکس معده به مری (GERD) – پزشکی به فارسی | MedVibe](https://podcasters.spotify.com/pod/show/medvibe3/episodes/GERD------MedVibe-e3gcc2n){:target="_blank" rel="noopener"}
 - [قسمت ۲۵: افیوژن پریکارد و تامپوناد قلبی (Perikarderguss & Tamponade) – پزشکی به فارسی | MedVibe](https://podcasters.spotify.com/pod/show/medvibe3/episodes/Perikarderguss--Tamponade------MedVibe-e3gcc0h){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 آقای ناصر گنجی که از روان‌شناسان معتبر و باسابقه ساکرامنتو کالیفرنیا هستند هر هفته به یکی از مسائل همه‌گیر روان‌شناسی می‌پردازند و آن را از زاویه‌ای جدید و با نگاهی متفاوت بررسی می‌کنند
 
 ## تازه‌ترین قسمت‌ها
-
-- #139 - زیبایی در حضور
-- #138 - گذشنه و نیروی حال
-- #137 - انتظار
+- [#139 - زیبایی در حضور](https://podcast.zenomedia.com/public/podcasts/media/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgLCShoi9CQyiAQdsaWJyYXJ5/b237a7b2-6a65-4577-9354-59a312882f37.mp3){:target="_blank" rel="noopener"}
+- [#138 - گذشنه و نیروی حال](https://podcast.zenomedia.com/public/podcasts/media/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgLCShoi9CQyiAQdsaWJyYXJ5/9a314c4d-867a-4a36-a439-c591f3421809.mp3){:target="_blank" rel="noopener"}
+- [#137 - انتظار](https://podcast.zenomedia.com/public/podcasts/media/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgLCShoi9CQyiAQdsaWJyYXJ5/1def7d12-2fa4-4656-ac8e-b5e0ebbb6ef6.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 داستان های فارسی و حقایق جالب از تاریخداستان زندگی - زندگینامه - تاریخ ایران - تاریخ اسلامhttps://youtube.com/@prophets_kings پادکست پیامبران و پادشاهان را در یوتیوب دنبال کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [حضرت محمد | داستان زندگی پیامبر | تاریخ اسلام](https://hubhopper.com/episode/dastan-w-zndgy-namh-hdrt-mhmd-pyambr-aslam-1713208791/32538457){:target="_blank" rel="noopener"}
-- [زندگینامه حضرت محمد ص](https://hubhopper.com/episode/zndgynamh-hdrt-mhmd-s-1713060743/32538142){:target="_blank" rel="noopener"}
-- [زندگینامه | حضرت محمد | داستان تاریخ](https://hubhopper.com/episode/zndgynamh-hdrt-mhmd-dastan-tarykh-1713035953/32538109){:target="_blank" rel="noopener"}
+- [داستان شگفت انگیز امام علی از تاریخ اسلام](https://hubhopper.com/episode/padkst-pyambran-w-padshahan-amam-ly-1712186429/32530463){:target="_blank" rel="noopener"}
+- [فرعون | حضرت موسی](https://hubhopper.com/episode/hdrt-mwsy-padkst-pbambran-w-padshahan-dr-tarykh-1709592086/32504631){:target="_blank" rel="noopener"}
 
 ---
 

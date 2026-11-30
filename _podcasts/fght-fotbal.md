@@ -27,8 +27,7 @@ published: true
 فقط فوتبال، تنها و تنها در مورد فوتبال هست؛ تا فارغ از حواشی و هرگونه سخنی خارج از مستطیل سبز، در مورد دلخواسته‌مان حرف بزنیم. با آرزوی این که روز به روز بهتر باشیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [لیگ برتر انگلستان در سال جدید و کابوس هایی که ماندگارند](https://rss.com/podcasts/faghatfootball2/2419072){:target="_blank" rel="noopener"}
+- [لیگ برتر انگلستان در سال جدید و کابوس هایی که ماندگارند](https://rss.com/podcasts/faghatfootball2/2419072){:target="_blank" rel="noopener"}
 - [بررسی هفته‌ی هفدهم لیگ برتر انگلستان، فصل ۲۶-۲۰۲۵](https://rss.com/podcasts/faghatfootball2/2416699){:target="_blank" rel="noopener"}
 - [آموریم: آقای داور شماره گلها رو داری؟](https://rss.com/podcasts/faghatfootball2/2396785){:target="_blank" rel="noopener"}
 

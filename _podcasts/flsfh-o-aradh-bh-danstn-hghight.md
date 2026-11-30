@@ -26,10 +26,9 @@ published: true
 فلسفه و اراده به دانستن حقیقت - امین قضایی
 
 ## تازه‌ترین قسمت‌ها
-
-- [جدل فلسفی](https://anchor.fm/iran.podcast/episodes/ep-ejhjcm){:target="_blank" rel="noopener"}
-- [جلسه پانزدهم (آخر)](https://anchor.fm/iran.podcast/episodes/ep-ejhj2n){:target="_blank" rel="noopener"}
-- [جلسه چهاردهم](https://anchor.fm/iran.podcast/episodes/ep-ejhipp){:target="_blank" rel="noopener"}
+- [جدل فلسفی](https://podcasters.spotify.com/pod/show/iran.podcast/episodes/ep-ejhjcm){:target="_blank" rel="noopener"}
+- [جلسه پانزدهم (آخر)](https://podcasters.spotify.com/pod/show/iran.podcast/episodes/ep-ejhj2n){:target="_blank" rel="noopener"}
+- [جلسه چهاردهم](https://podcasters.spotify.com/pod/show/iran.podcast/episodes/ep-ejhipp){:target="_blank" rel="noopener"}
 
 ---
 

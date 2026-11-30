@@ -26,7 +26,6 @@ published: true
 دکتری تخصصی روانشناسی شخصیت متخصص شخصیت و اختلالات خلقی 🌱 به رسم آگاهی، برای آرامش، در کنار هم جمع شده‌ایم 🌱
 
 ## تازه‌ترین قسمت‌ها
-
 - [افسردگی - قسمت 4](https://podcasters.spotify.com/pod/show/dr-elham-abdi/episodes/---4-e12ddh6){:target="_blank" rel="noopener"}
 - [افسردگی - قسمت 3](https://podcasters.spotify.com/pod/show/dr-elham-abdi/episodes/---3-e12dd8b){:target="_blank" rel="noopener"}
 - [افسردگی - قسمت 2](https://podcasters.spotify.com/pod/show/dr-elham-abdi/episodes/---2-e12dbrc){:target="_blank" rel="noopener"}

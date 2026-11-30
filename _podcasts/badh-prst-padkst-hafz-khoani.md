@@ -26,7 +26,6 @@ published: true
 اینجا براتون حافظ می‌خونم و معنی می‌کنم ولی قول میدم شبیه کلاس‌های حوصله‌ سر بر ادبیاتتون نباشه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت شانزدهم (سرو چمان من چرا میل چمن نمی‌کند)](https://podcasters.spotify.com/pod/show/badeh_parast/episodes/ep-e18ibhk){:target="_blank" rel="noopener"}
 - [قسمت پانزدهم (گل در بر و می در کف و معشوق به کام است)](https://podcasters.spotify.com/pod/show/badeh_parast/episodes/ep-etieg8){:target="_blank" rel="noopener"}
 - [قسمت چهاردهم (چو بشنوی سخن اهل دل مگو که خطاست)](https://podcasters.spotify.com/pod/show/badeh_parast/episodes/ep-erspv7){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 سلام. من سمیرا هستم—پژوهشگر علوم داده با دکتری در تقاطع هوش مصنوعی و نجوم. به فهمیدن بدن و تجربه‌های زنان علاقه‌مندم. توی این پادکست، با هم سراغ سوال‌هایی می‌ریم که شاید کمتر درباره‌شون حرف زده شده؛ از علم گرفته تا تجربه‌های واقعی، از بدن تا ذهن. اینجا جاییه برای کنجکاوی و دیدن چیزها از زاویه‌ای متفاوت. پایان.
 
 ## تازه‌ترین قسمت‌ها
-
 - [دَه: نکنه من مادر بدی‌ام؟](https://podcasters.spotify.com/pod/show/thescienceofher/episodes/ep-e3pednc){:target="_blank" rel="noopener"}
 - [نُه: ترس از تنهایی](https://podcasters.spotify.com/pod/show/thescienceofher/episodes/ep-e3ooq02){:target="_blank" rel="noopener"}
 - [هشت: بچه‌دار شدن؛ انتظار و واقعیت](https://podcasters.spotify.com/pod/show/thescienceofher/episodes/ep-e3oh9mv){:target="_blank" rel="noopener"}

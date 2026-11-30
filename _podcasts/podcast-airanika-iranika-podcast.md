@@ -25,7 +25,6 @@ published: true
 مجموعه داستان های ترسناک با روایتی متفاوت
 
 ## تازه‌ترین قسمت‌ها
-
 - [جنگل ابر قسمت2 پایانی](https://shows.acast.com/iranika-podcast/episodes/2){:target="_blank" rel="noopener"}
 - [جنگل ابر قسمت1](https://shows.acast.com/iranika-podcast/episodes/1){:target="_blank" rel="noopener"}
 - [اذیت و آزار اجنه](https://shows.acast.com/iranika-podcast/episodes/680f541c175ad62710240c85){:target="_blank" rel="noopener"}

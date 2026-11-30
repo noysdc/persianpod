@@ -27,10 +27,9 @@ published: true
 فانتزی آو پرژیا نگاهیست تحلیل گرانه و ژرف به ترانه های ماندگار موسیقی ایرانی همراه با ماجرای به وجود آمدن آن ها
 
 ## تازه‌ترین قسمت‌ها
-
 - [فانتزی آو پرژیا ۲۰ - آلما رحمانی - سرگشته](https://podcasters.spotify.com/pod/show/namashoum-fantesyofpersia/episodes/------e30q7v7){:target="_blank" rel="noopener"}
 - [فانتزی آو پرژیا ۱۹ - آلما رحمانی - از من بگذر (غمگین چو پاییزم)](https://podcasters.spotify.com/pod/show/namashoum-fantesyofpersia/episodes/------e30q7ub){:target="_blank" rel="noopener"}
-- [فانتزی آو پرژیا ۱۸ - آلما رحمانی - بازگشته](https://podcasters.spotify.com/pod/show/namashoum-fantesyofpersia/episodes/------e30q7t4){:target="_blank" rel="noopener"}
+- [فانتزی آو پرژیا ۱۷ - آلما رحمانی - درد عشق و انتظار](https://podcasters.spotify.com/pod/show/namashoum-fantesyofpersia/episodes/------e30q7n1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 #شاخه_گلی_از_شاهنامه درودهای بی پایانمان را ، تقدیم میداریم بر سینه هایِ پر از مِهرتان که آوا در آوا نجابت و مِهرید ، کَد بانوانِ مهر آفرین و کَدخدایان مهرآیین. اینک بر آن شدیم که ؛ تَک آهنگِ " بانگ باستان " #شاهنامه_خوانی_و_تصنیف" به شما خِردمندان راه راستی ، و هرآنكس که دِلش به مِهر ایران ،
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان سیاوخش ۲۴ گفتار اندر بردنِ پیران کیخسرو را به نزدیکِ افراسیاب](https://podcasters.spotify.com/pod/show/bangbastan/episodes/ep-e1kaeje){:target="_blank" rel="noopener"}
 - [داستان سیاوخش ۲۳ گفتار اندر زادنِ کیخسرو از مادر](https://podcasters.spotify.com/pod/show/bangbastan/episodes/ep-e1kaegd){:target="_blank" rel="noopener"}
 - [داستان سیاوخش ۲۲ گفتار اندر کشته شدنِ سیاوَخش](https://podcasters.spotify.com/pod/show/bangbastan/episodes/ep-e1kaed9){:target="_blank" rel="noopener"}

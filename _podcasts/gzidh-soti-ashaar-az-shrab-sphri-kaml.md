@@ -26,10 +26,9 @@ published: true
 مجموعه ای شامل 21 قطعه شعر منتخب با دکلمه زیبای: مصطفی خلاق ؛ احمد موسوی؛ م. مقدسی و زنده یاد #خسرو_شکیبایی کانال تلگرام پادکست های کتاب پدیا 📚 https://t.me/ketabpedia_podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- قایقی خواهم ساخت- با صدای خسرو شکیبایی
-- ابری نیست بادی نیست- با صدای خسرو شکیبایی
-- زمین مال من است- با صدای خسرو شکیبایی
+- [قایقی خواهم ساخت- با صدای خسرو شکیبایی](https://pod.lilshira.com/episodes/sohrab-sepehri-24-20.mp3){:target="_blank" rel="noopener"}
+- [ابری نیست بادی نیست- با صدای خسرو شکیبایی](https://pod.lilshira.com/episodes/sohrab-sepehri-24-19.mp3){:target="_blank" rel="noopener"}
+- [زمین مال من است- با صدای خسرو شکیبایی](https://pod.lilshira.com/episodes/sohrab-sepehri-24-18.mp3){:target="_blank" rel="noopener"}
 
 ---
 

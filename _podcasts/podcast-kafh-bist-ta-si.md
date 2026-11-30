@@ -27,10 +27,9 @@ published: true
 ما در بیست‌تاسی می‌کوشیم به این سؤال بپردازیم که «چرا بیست‌تاسی‌سالگی مهم است؟» و چه می‌توان کرد تا این دوره‌ی مهم و کلیدی زندگی افراد، پربارتر و غنی‌تر از آن چیزی شود که می‌توان تصور کرد. بخش اصلی پادکست کافه بیست‌تاسی، در بر گیرنده‌ی گفت‌وگوهای لایو با حضور میهمان‌های گوناگون و مخاطبان بیست‌تاسی است درباره‌ی موضوعات کاربردی و مفیدی که به کار مخاطبان بیست‌تاسی می‌آید همراه با به اشتراک گذاشتن تجربه‌های زیسته‌ی میهمان‌های کافه بیست‌تاسی. 20TA30.com t.me/i20TA30 instagram.com/20TA30 twitter.com/20TA30 aparat.com/20TA30 webyad.com/20TA30
 
 ## تازه‌ترین قسمت‌ها
-
-- [جامعه‌ی ایران در چه وضعیتیه؟](https://shows.acast.com/20ta30/episodes/6335f0f2a204e20014144767){:target="_blank" rel="noopener"}
-- [از نیویورک برای خانه‌ی پدری](https://shows.acast.com/20ta30/episodes/631f335265fa55001214c7f3){:target="_blank" rel="noopener"}
-- [چرا رنج‌ها در زندگی مهم‌اند؟](https://shows.acast.com/20ta30/episodes/a-mehrani){:target="_blank" rel="noopener"}
+- [چرا برای گفت‌وگو منتظر دیگری بمانیم؟](https://shows.acast.com/20ta30/episodes/s4e1-why-wait-for-dialogue){:target="_blank" rel="noopener"}
+- [چرا شاخص‌ها همه‌چیز را نمی‌گویند؟](https://shows.acast.com/20ta30/episodes/nabehengam-3-12){:target="_blank" rel="noopener"}
+- [از مسئولیت تا عاملیت: ما چقدر در زندگی‌مان نقش داریم؟](https://shows.acast.com/20ta30/episodes/nabehengam-3-11){:target="_blank" rel="noopener"}
 
 ---
 

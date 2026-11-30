@@ -26,7 +26,6 @@ published: true
 خوانشی از سفرنامه جهانگردان و کویرنوردان مشهور به کویرهای ایرانفصل اول «کویرهای ایران» نویسنده «سون هدین»فصل دوم «عبور از صحاری ایران» نویسنده آلفونس گابریل»خوانش حمید صفی زاده
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ویژه - بررسی سفر آلفونس گابریل](https://shows.acast.com/kavirhayeiran/episodes/68e4f10b484c2d338c9cbad3){:target="_blank" rel="noopener"}
 - [قسمت دهم - سر‌حدِ ایران](https://shows.acast.com/kavirhayeiran/episodes/68b0c6b146792aead14b5118){:target="_blank" rel="noopener"}
 - [قسمت نهم - شهر لوت](https://shows.acast.com/kavirhayeiran/episodes/689ae4585edc63baa3d9ec87){:target="_blank" rel="noopener"}

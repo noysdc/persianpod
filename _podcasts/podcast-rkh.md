@@ -26,10 +26,9 @@ published: true
 داستان زندگی کسانی که قسمتی از تاریخ ایران و جهان را رقم زدند
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان زندگی راسپوتین قسمت اول](https://shows.acast.com/padkst-rkh/episodes/6ac65f5a8f340788896dbc18){:target="_blank" rel="noopener"}
-- [خاورمیانه جدید، پیمان ابراهیم و مکه](https://shows.acast.com/padkst-rkh/episodes/6ab63d2a432e34fa4519347f){:target="_blank" rel="noopener"}
-- [داستان زندگی دالایی لاما قسمت سوم](https://shows.acast.com/padkst-rkh/episodes/6a9b05373559f174787ab45b){:target="_blank" rel="noopener"}
+- [خلاصه کتاب تاریخچه بلاهت](https://shows.acast.com/padkst-rkh/episodes/6afb063dabfa3ac1310a4ef4){:target="_blank" rel="noopener"}
+- [داستان زندگی راسپوتین قسمت سوم](https://shows.acast.com/padkst-rkh/episodes/6ad37cea3b4184313738f5de){:target="_blank" rel="noopener"}
+- [داستان زندگی راسپوتین قسمت دوم](https://shows.acast.com/padkst-rkh/episodes/6aca28da9fea6e0a64715454){:target="_blank" rel="noopener"}
 
 ---
 

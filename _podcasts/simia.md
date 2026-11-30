@@ -26,10 +26,9 @@ published: true
 ادبیات مثل آب خوردنه...
 
 ## تازه‌ترین قسمت‌ها
-
-- [سانسور](https://podcasters.spotify.com/pod/show/simiya-podcast/episodes/ep-e2ekkg1){:target="_blank" rel="noopener"}
 - [کافه](https://podcasters.spotify.com/pod/show/simiya-podcast/episodes/ep-e2co7nj){:target="_blank" rel="noopener"}
 - [آزادی](https://podcasters.spotify.com/pod/show/simiya-podcast/episodes/ep-e2a3tcp){:target="_blank" rel="noopener"}
+- [تابستان](https://podcasters.spotify.com/pod/show/simiya-podcast/episodes/ep-e28ebcc){:target="_blank" rel="noopener"}
 
 ---
 

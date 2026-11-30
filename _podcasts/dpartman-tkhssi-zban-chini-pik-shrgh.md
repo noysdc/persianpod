@@ -25,10 +25,9 @@ published: true
 تدریس خصوصی، گروهی و آنلاين 👨🏻‍🏫 اعزام مترجم و لیدر جهت پروژه های مختلف👩‍💼 ... ترجمه کتبی کاتالوگ، متون تجاری📑
 
 ## تازه‌ترین قسمت‌ها
-
-- 汉语不太难(22)
-- 汉语不太难(21)
-- 汉语不太难 （20）
+- [汉语不太难(22)](https://s3.castbox.fm/5e/03/65/aabca44ca2a0a10cb75e40e35b.mp3){:target="_blank" rel="noopener"}
+- [汉语不太难(21)](https://s3.castbox.fm/8a/41/bb/b038334fb0af6a1fd61a6c104b.mp3){:target="_blank" rel="noopener"}
+- [汉语不太难 （20）](https://s3.castbox.fm/3f/da/29/f83c7c4442983e24afa043e969.mp3){:target="_blank" rel="noopener"}
 
 ---
 

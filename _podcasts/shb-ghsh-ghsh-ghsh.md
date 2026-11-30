@@ -26,7 +26,6 @@ published: true
 هر شب قبل از خواب، ما به دنیای قصه ها سفر می کنیم! اینجا پادکستیه پر از ماجراهای شگفت انگیز، اتفاقات بامزه و داستان هایی که خیال رو پرواز میده. با ما و دختر کوچولومون همراه بشید تا هر شب با یک قصه تازه، لبخند به لب هامون بیاد و خواب هامون رنگی بشن!
 
 ## تازه‌ترین قسمت‌ها
-
 - [شنگول و منگول و حبه انگور](https://www.spreaker.com/episode/shngwl-w-mngwl-w-hbh-angwr--72744922){:target="_blank" rel="noopener"}
 - [لاک پشت و خرگوش](https://www.spreaker.com/episode/lak-psht-w-khrgwsh--72593408){:target="_blank" rel="noopener"}
 - [گل بو و گل رو](https://www.spreaker.com/episode/gl-bw-w-gl-rw--70213253){:target="_blank" rel="noopener"}

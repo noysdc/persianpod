@@ -27,7 +27,6 @@ published: true
 دکتر فاخر بر اساس سالیان سال تجربیات خود در زمینه گیاه‌شناسی و باغداری، هر هفته یک گیاه را معرفی می‌کنند و شیوه‌های کاشت و نگهداری آن را آموزش می‌دهند Radio Bamdad
 
 ## تازه‌ترین قسمت‌ها
-
 - [#120 - خرفه یا پر پهن](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNC_9o_0CwyiAQdsaWJyYXJ5/episodes/6cfa9e12-7c54-40ac-bf5c-93c906006446){:target="_blank" rel="noopener"}
 - [#119 - گل محمدی و تولید گلاب](https://zeno.fm/show/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNC_9o_0CwyiAQdsaWJyYXJ5/episodes/1e4a50a1-7d0a-48b7-a1f4-5d948794a803){:target="_blank" rel="noopener"}
 - [#118 - فندق خامه ای](https://www.radiobamdad.com/baagheirani){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 توجه بیشتر روی اشعار کلاسیک
 
 ## تازه‌ترین قسمت‌ها
-
-- [غزلِ حافظ / هفت](https://podcasters.spotify.com/pod/show/masoud-heidarkhan6/episodes/ep-e32o739){:target="_blank" rel="noopener"}
-- [غزلِ حافظ / پنج](https://podcasters.spotify.com/pod/show/masoud-heidarkhan6/episodes/ep-e32o6js){:target="_blank" rel="noopener"}
-- [غزلِ حافظ / چهار](https://podcasters.spotify.com/pod/show/masoud-heidarkhan6/episodes/ep-e32lng4){:target="_blank" rel="noopener"}
+- [حافظ‌خوانی | غزل‌های ۱ تا ۱۰](https://www.spreaker.com/episode/hafz-khwany-ghzl-hay-1-ta-10--74874330){:target="_blank" rel="noopener"}
+- [گرداب صادق هدایت؛ وقتی حقیقت دیر می‌رسد](https://www.spreaker.com/episode/grdab-sadq-hdayt-wqty-hqyqt-dyr-my-rsd--74863296){:target="_blank" rel="noopener"}
+- [سه قطره خون؛ صادق هدایت | خلاصه و بررسی داستان](https://www.spreaker.com/episode/sh-qtrh-khwn-sadq-hdayt-khlash-w-brrsy-dastan--74758266){:target="_blank" rel="noopener"}
 
 ---
 

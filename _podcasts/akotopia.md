@@ -26,10 +26,9 @@ published: true
 در اکوتوپیا ما سعی می‌کنیم دنیا را با عینک اقتصادی ببینیم و مسائل سخت و پیچیده اقتصادی را به زبان ساده کنار هم یاد بگیریماکوتوپیا یعنی آرمان‌شهر اقتصادیecotopia.ir
 
 ## تازه‌ترین قسمت‌ها
-
+- [سکولاریسم](https://shows.acast.com/ecotopia/episodes/6ae7956a043d1c282f493c63){:target="_blank" rel="noopener"}
+- [رانت، پاداش وفاداری](https://shows.acast.com/ecotopia/episodes/6ad215e17ce338e8cdf75b07){:target="_blank" rel="noopener"}
 - [توتالیتاریسم](https://shows.acast.com/ecotopia/episodes/69a015e0ed94f5e3268e115e){:target="_blank" rel="noopener"}
-- [وینستون چرچیل](https://shows.acast.com/ecotopia/episodes/68e0a49a035190b6f0a008c2){:target="_blank" rel="noopener"}
-- [سقوط اصفهان](https://shows.acast.com/ecotopia/episodes/68c2c56bd842f06200fa974c){:target="_blank" rel="noopener"}
 
 ---
 

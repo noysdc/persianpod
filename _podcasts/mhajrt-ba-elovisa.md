@@ -27,10 +27,9 @@ published: true
 مهاجرت اسان از روش های چون ویزای کار، ویزای تحصیل، ثبت شرکت، سرمایه گذاری ...
 
 ## تازه‌ترین قسمت‌ها
-
-- [زندگی در اسپانیا - اپیزود 3](https://shenoto.com/album/podcast/156011/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%203){:target="_blank" rel="noopener"}
-- [زندگی در کانادا - اپیزود 3](https://shenoto.com/album/podcast/156015/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%203){:target="_blank" rel="noopener"}
-- [زندگی در اسپانیا - اپیزود 2](https://shenoto.com/album/podcast/156009/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%202){:target="_blank" rel="noopener"}
+- [زندگی در انگلیس - اپیزود 3](https://shenoto.com/album/podcast/156018/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%203){:target="_blank" rel="noopener"}
+- [زندگی در انگلیس - اپیزود 2](https://shenoto.com/album/podcast/156017/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%202){:target="_blank" rel="noopener"}
+- [زندگی در انگلیس - اپیزود 1](https://shenoto.com/album/podcast/156016/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D8%AF%D8%B1%20%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%20-%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%201){:target="_blank" rel="noopener"}
 
 ---
 

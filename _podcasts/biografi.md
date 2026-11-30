@@ -25,10 +25,9 @@ published: true
 سلام من مونا هستم و اینجا براتون بیوگرافی تعریف میکنم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پرنسس دایانا (قسمت آخر)✨](https://shows.acast.com/biografi/episodes/6acb957137f0bd18ccd9bf6c){:target="_blank" rel="noopener"}
-- [پرنسس دایانا (قسمت سوم)✨](https://shows.acast.com/biografi/episodes/6acb93f8e53019e8903cd141){:target="_blank" rel="noopener"}
-- [پرنسس دایانا (قسمت دوم)✨](https://shows.acast.com/biografi/episodes/6acb917037f0bd18ccd96ed0){:target="_blank" rel="noopener"}
+- [وندربیلت‌ها :قسمت دوم؛ مرگ امپراطور و میراثی خونین](https://shows.acast.com/biografi/episodes/6afea644543098e2b81a4f8b){:target="_blank" rel="noopener"}
+- [وندربیلت‌ها :قسمت اول؛ تولد یک امپراتوری](https://shows.acast.com/biografi/episodes/6afd56d2da978fb09069d985){:target="_blank" rel="noopener"}
+- [مقدمه‌ای بر عصر طلایی آمریکا](https://shows.acast.com/biografi/episodes/6afd5275bc3a834741527436){:target="_blank" rel="noopener"}
 
 ---
 

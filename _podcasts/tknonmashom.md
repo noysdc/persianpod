@@ -27,10 +27,9 @@ published: true
 مهندس فاطمه کشوری تازه های تکنولوژی و همچنین محیط تکنولوژیک اطراف ما را بررسی می کند و با تشریح برخی موارد مبهم اطلاعات ارزشمندی ارائه می کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۷۰ - ایمیل های اسپم](https://podcasters.spotify.com/pod/show/namashoum-techno/episodes/--e3d83dc){:target="_blank" rel="noopener"}
-- [۶۹ - اثرات خاموش نکردن کامپیوتر](https://podcasters.spotify.com/pod/show/namashoum-techno/episodes/--e3a4urr){:target="_blank" rel="noopener"}
 - [۶۸ - ورود به حساب‌های کاربری با گوگل و فیسبوک](https://podcasters.spotify.com/pod/show/namashoum-techno/episodes/--e37vgvr){:target="_blank" rel="noopener"}
+- [۶۷ - تایید هویت دو مرحله‌ای](https://podcasters.spotify.com/pod/show/namashoum-techno/episodes/--e37137i){:target="_blank" rel="noopener"}
 
 ---
 

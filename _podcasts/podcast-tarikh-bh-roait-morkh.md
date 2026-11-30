@@ -27,10 +27,9 @@ published: true
 در فصل دوم این برنامه که به مناسبت دویستمین سال تولد حضرت باب به صورت نمایش رادیویی تهیه شده ماندانا دختر ایرانی، تاریخ نبیل را که از دوست بهائیش ترنم گرفته مطالعه می‌کند. دوباره نبیل زرندی خود تاریخش را روایت می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادمردان جاوید: ابوالفضائل گلپایگانی (بخش ۴)](https://share.transistor.fm/s/8f54f59e){:target="_blank" rel="noopener"}
-- [رادمردان جاوید: ابوالفضائل گلپایگانی (بخش ۳)](https://share.transistor.fm/s/580a8e56){:target="_blank" rel="noopener"}
-- [رادمردان جاوید: ابوالفضائل گلپایگانی (بخش ۲)](https://share.transistor.fm/s/541c3c68){:target="_blank" rel="noopener"}
+- [رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۴)](https://share.transistor.fm/s/426eecc2){:target="_blank" rel="noopener"}
+- [رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۳)](https://share.transistor.fm/s/6e9066b9){:target="_blank" rel="noopener"}
+- [رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۲)](https://share.transistor.fm/s/48131e4b){:target="_blank" rel="noopener"}
 
 ---
 

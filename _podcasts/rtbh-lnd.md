@@ -27,7 +27,6 @@ published: true
 سلام محمدرضا خدابخشی هستم ،فارغ التحصیل رادیولوژی از دانشگاه علوم پزشکی ایران در این اودیوبلاگ در مورد کنکور و تمام رمز و رازهای موفقیت در کنکور صبحت میکنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [درمان وسواس مطالعاتی کنکوری ها](https://podcasters.spotify.com/pod/show/rotbe-land/episodes/ep-enaldr){:target="_blank" rel="noopener"}
 - [۵ تکنیک افزایش ساعت مطالعه](https://podcasters.spotify.com/pod/show/rotbe-land/episodes/ep-en96p4){:target="_blank" rel="noopener"}
 - [راهکارهای افزایش سرعت تست زنی](https://podcasters.spotify.com/pod/show/rotbe-land/episodes/ep-en7n8f){:target="_blank" rel="noopener"}

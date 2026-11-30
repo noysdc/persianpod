@@ -25,7 +25,6 @@ published: true
 ما هیچ مرزی برای خنده نداریم حتی شما دوست عزیز! این پادکست شامل پوزخند به اخبار هفته و کمدی نیمه نشسته میباشد. یه اپیسود گوش کن، اگر دوس نداشتی برو دوراتو بزن ،برگرد😘
 
 ## تازه‌ترین قسمت‌ها
-
 - [گروپ همسری](https://podcasters.spotify.com/pod/show/dr.x/episodes/ep-e8rlqo){:target="_blank" rel="noopener"}
 - [غیرت کوچک](https://podcasters.spotify.com/pod/show/dr.x/episodes/ep-e85a7v){:target="_blank" rel="noopener"}
 - [چند خطی به زبان جاسوسی](https://podcasters.spotify.com/pod/show/dr.x/episodes/ep-e7tl40){:target="_blank" rel="noopener"}

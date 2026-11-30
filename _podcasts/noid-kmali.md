@@ -27,10 +27,9 @@ published: true
 درس گفتارهای نوید کمالی/ یک مدرس، پژوهشگر و مولف حوزه رسانه و قدرت نرم ...
 
 ## تازه‌ترین قسمت‌ها
-
-- [راه‌اندازی بندر فاو و تحمیل انزوای کریدوری به ایران](https://shenoto.com/album/podcast/278569/%D8%B1%D8%A7%D9%87%E2%80%8C%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C%20%D8%A8%D9%86%D8%AF%D8%B1%20%D9%81%D8%A7%D9%88%20%D9%88%20%D8%AA%D8%AD%D9%85%DB%8C%D9%84%20%D8%A7%D9%86%D8%B2%D9%88%D8%A7%DB%8C%20%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1%DB%8C%20%D8%A8%D9%87%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86){:target="_blank" rel="noopener"}
-- [رسانه‌ها چگونه شورش به پا می کنند؟ (بخش دوم)](https://shenoto.com/album/podcast/207846/%D8%B1%D8%B3%D8%A7%D9%86%D9%87%E2%80%8C%D9%87%D8%A7%20%DA%86%DA%AF%D9%88%D9%86%D9%87%20%D8%B4%D9%88%D8%B1%D8%B4%20%D8%A8%D9%87%20%D9%BE%D8%A7%20%D9%85%DB%8C%20%DA%A9%D9%86%D9%86%D8%AF%D8%9F%20(%D8%A8%D8%AE%D8%B4%20%D8%AF%D9%88%D9%85)){:target="_blank" rel="noopener"}
-- [رسانه‌ها چگونه شورش به پا می کنند؟ (بخش اول)](https://shenoto.com/album/podcast/207845/%D8%B1%D8%B3%D8%A7%D9%86%D9%87%E2%80%8C%D9%87%D8%A7%20%DA%86%DA%AF%D9%88%D9%86%D9%87%20%D8%B4%D9%88%D8%B1%D8%B4%20%D8%A8%D9%87%20%D9%BE%D8%A7%20%D9%85%DB%8C%20%DA%A9%D9%86%D9%86%D8%AF%D8%9F%20(%D8%A8%D8%AE%D8%B4%20%D8%A7%D9%88%D9%84)){:target="_blank" rel="noopener"}
+- [ژئوپلیتیک و ژئواستراتژی چیست؟](https://shenoto.com/album/podcast/1876086/%DA%98%D8%A6%D9%88%D9%BE%D9%84%DB%8C%D8%AA%DB%8C%DA%A9%20%D9%88%20%DA%98%D8%A6%D9%88%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%20%DA%86%DB%8C%D8%B3%D8%AA%D8%9F){:target="_blank" rel="noopener"}
+- [منافع ملی چیست و چرا باید اولویت اول سیاست‌گذاری باشد؟](https://shenoto.com/album/podcast/1876083/%D9%85%D9%86%D8%A7%D9%81%D8%B9%20%D9%85%D9%84%DB%8C%20%DA%86%DB%8C%D8%B3%D8%AA%20%D9%88%20%DA%86%D8%B1%D8%A7%20%D8%A8%D8%A7%DB%8C%D8%AF%20%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA%20%D8%A7%D9%88%D9%84%20%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA%E2%80%8C%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%20%D8%A8%D8%A7%D8%B4%D8%AF%D8%9F){:target="_blank" rel="noopener"}
+- [امنیت ملی چیست؟ (آشنایی با مفهوم و ابعاد امنیت ملی)](https://shenoto.com/album/podcast/1875660/%D8%A7%D9%85%D9%86%DB%8C%D8%AA%20%D9%85%D9%84%DB%8C%20%DA%86%DB%8C%D8%B3%D8%AA%D8%9F%20%28%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C%20%D8%A8%D8%A7%20%D9%85%D9%81%D9%87%D9%88%D9%85%20%D9%88%20%D8%A7%D8%A8%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%85%D9%86%DB%8C%D8%AA%20%D9%85%D9%84%DB%8C%29){:target="_blank" rel="noopener"}
 
 ---
 

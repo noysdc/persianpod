@@ -26,7 +26,6 @@ published: true
 فاطمه دلیل گو، مشاور فردی و زوج درمانگراینجا، در رادیو روان آموزی، کنار شما هستم تا کمی بیشتر از خودمون آگاه بشیم🌱
 
 ## تازه‌ترین قسمت‌ها
-
 - [وقتی ذهن فقط روی سایه‌ها زوم می‌کنه](https://shows.acast.com/fatemehdailgoo/episodes/695e1a01d1ba84fb8f463270){:target="_blank" rel="noopener"}
 - [وقتی نیازت به دیده‌شدن تبدیل به اضطراب می‌شه!](https://shows.acast.com/fatemehdailgoo/episodes/695a726efcfcf09e55cfdf8a){:target="_blank" rel="noopener"}
 - [چرا همیشه نوبتِ منِ؟](https://shows.acast.com/fatemehdailgoo/episodes/69552ddce3c8c736bd75c4ce){:target="_blank" rel="noopener"}

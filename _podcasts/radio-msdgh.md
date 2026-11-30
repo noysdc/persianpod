@@ -25,10 +25,9 @@ published: true
 رادیو مصدق پادکستی است تاریخی با محوریت دکتر محمد مصدق و حوادث زمانه او برای اطلاعات بیشتر به کانال تلگرام مصدق به روایت تاریخ و اسناد مراجعه کنید. t.me/mohammadmosaddegh
 
 ## تازه‌ترین قسمت‌ها
-
-- مصدق-عماد-رام
-- ملی شدن صنعت نفت به روایت مهندس بازرگان
-- نقش مطبوعات در ملی شدن صنعت نفت با صدای دکتر حسین فاطمی
+- [نفت ملی یا دولتی](https://s3.castbox.fm/97/e5/55/7c397e4f0a85edf1c7b74e4882.mp3){:target="_blank" rel="noopener"}
+- [استاد](https://s3.castbox.fm/fa/03/bd/8c709145fe89abece4a3bbd9f3.mp3){:target="_blank" rel="noopener"}
+- [خشم بزدلانه](https://s3.castbox.fm/9d/80/0b/2e50bf42a8a86a00ca28e156db.mp3){:target="_blank" rel="noopener"}
 
 ---
 

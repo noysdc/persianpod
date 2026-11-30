@@ -25,7 +25,6 @@ published: true
 اگاهی، راه نجات است . سهم من میتواند، خواندن چند صفحه کتاب و شریک شدنش با شما باشد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [111.نگاهی به زندگی شاه](https://podcasters.spotify.com/pod/show/ali-jafari5/episodes/111-e2a3ut8){:target="_blank" rel="noopener"}
 - [110.نگاهی به زندگی شاه](https://podcasters.spotify.com/pod/show/ali-jafari5/episodes/110-e29mbl3){:target="_blank" rel="noopener"}
 - [109.نگاهی به زندگی شاه](https://podcasters.spotify.com/pod/show/ali-jafari5/episodes/109-e29503c){:target="_blank" rel="noopener"}

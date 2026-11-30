@@ -26,7 +26,6 @@ published: true
 بلندخوانی کتاب مادی نمره بیست نوشته مریم سطوت
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل پایانی](https://podcasters.spotify.com/pod/show/arash-sadeghy/episodes/ep-edjb9f){:target="_blank" rel="noopener"}
 - [فصل بیست و دوم](https://podcasters.spotify.com/pod/show/arash-sadeghy/episodes/ep-edi4cv){:target="_blank" rel="noopener"}
 - [فصل بیست و یکم](https://podcasters.spotify.com/pod/show/arash-sadeghy/episodes/ep-edgvdr){:target="_blank" rel="noopener"}

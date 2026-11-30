@@ -27,10 +27,9 @@ published: true
 قرآن صوتی به فارسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [قرآن صوتی به فارسی ۳۷ سوره ی ۷ برزخ (الاعراف) از آیات ۱ تا ۳۴](https://podcasters.spotify.com/pod/show/quran-in-farsi/episodes/ep-e2ge446){:target="_blank" rel="noopener"}
+- [⁨قرآن صوتی به فارسی ۳۸ سوره ی ۷ برزخ (الاعراف) از آیات ۳۵  - ۵۸](https://podcasters.spotify.com/pod/show/quran-in-farsi/episodes/--e2or9ie){:target="_blank" rel="noopener"}
+- [قرآن صوتی به فارسی ۳۷ سوره ی ۷ برزخ (الاعراف) از آیات ۱  تا ۳۴](https://podcasters.spotify.com/pod/show/quran-in-farsi/episodes/ep-e2ge446){:target="_blank" rel="noopener"}
 - [قرآن صوتی به فارسی ۳۶ سوره ۶ چارپايان اهلی (الانعام) از آیات ۱۴۵ تا آخر](https://podcasters.spotify.com/pod/show/quran-in-farsi/episodes/ep-e2fcd7k){:target="_blank" rel="noopener"}
-- [قرآن صوتی به فارسی ۳۵ سوره ۶ چارپايان اهلی (الانعام) از آیات ۱۲۵ تا ۱۴۴](https://podcasters.spotify.com/pod/show/quran-in-farsi/episodes/ep-e2d31tm){:target="_blank" rel="noopener"}
 
 ---
 

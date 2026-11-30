@@ -26,10 +26,9 @@ published: true
 به روایت کاف‌صاد در این پادکست، با نگاهی شاعرانه و نگاهی اجتماعی، به زندگی و آدم‌ها می‌نگریم. گاهی با شعری آرام، گاهی با گفت‌وگویی صمیمی، و گاهی با خوانش کتاب‌هایی که حرف دل ما را می‌زنند. اگر به ادبیات، گفتگوهای متفاوت، و دیدن جهان از زاویه‌ای دیگر علاقه‌مندید، اینجا برای شماست. لحن صدا، انتخاب واژه‌ها، و آرامشی که در دل هر اپیزود جریان دارد، امضای ماست. «به روایت کاف‌صاد» دعوتی‌ست برای مکث، تأمل، و لمس دوباره‌ی جهان.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپيزود ١٤ - كى از همه بد بخت تره | به راويت كاف صاد](https://podcasters.spotify.com/pod/show/kamran03/episodes/--e3647n2){:target="_blank" rel="noopener"}
-- [اپیزود ۱۳ – غرق شدن در دایرکت | به روایت کاف‌صاد](https://podcasters.spotify.com/pod/show/kamran03/episodes/ep-e35dsru){:target="_blank" rel="noopener"}
-- [اپیزود ۱۲ : جواب سلام واجبه | به روایت کاف صاد](https://podcasters.spotify.com/pod/show/kamran03/episodes/ep-e34plbr){:target="_blank" rel="noopener"}
+- [بخش شانزدهم کنار رود پیدرا نشستم و گریستم](https://podcasters.spotify.com/pod/show/kamran03/episodes/ep-e3es0n1){:target="_blank" rel="noopener"}
+- [بخش پانزدهم کنار رود پیدرا نشستم و گریستم](https://podcasters.spotify.com/pod/show/kamran03/episodes/ep-e3es0ku){:target="_blank" rel="noopener"}
+- [بخش چهاردهم کنار رود پیدرا نشستم و گریستم](https://podcasters.spotify.com/pod/show/kamran03/episodes/ep-e3es0in){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکست های Cool Talk علی نیک زاد به همراه مهمان های باحال که در مورد زبان انگلیسی، آموزش انگلیسی و هرچیزی که به انگلیسی مربوطه صحبت می کنند
 
 ## تازه‌ترین قسمت‌ها
-
-- Cool Talk - Episode 70 (Voice Acting in English)
-- Cool Talk - Episode 69 (The Last of Us Series, GTA VI Gets Delayed)
-- Cool Talk - Episode 68 (Girl's Night Out, The Joker and The Chinese Trump)
+- [Cool Talk - Episode 72 (Sony Kills Physical Discs with Parmida Sabagh)](https://s3.castbox.fm/dc/29/4f/38893d45d8aae7b33eb3412937.mp3){:target="_blank" rel="noopener"}
+- [Cool Talk - Episode 71 (How to Speak Better English)](https://s3.castbox.fm/a1/d2/2e/981f014708b3ebcb39ebf0ef25.mp3){:target="_blank" rel="noopener"}
+- [Cool Talk - Episode 70 (Voice Acting in English)](https://s3.castbox.fm/47/68/fb/7f730945668c7e121f534e5d64.mp3){:target="_blank" rel="noopener"}
 
 ---
 

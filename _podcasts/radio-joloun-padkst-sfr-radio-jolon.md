@@ -27,10 +27,9 @@ published: true
 پادکست سفر رادیو جولون در مورد سفر و گردشگریه. توی هر اپیزود از این پادکست در مورد یک مقصد خاص یا یک موضوع مرتبط با گردشگری صحبت می‌کنیم .علاوه بر پادکست اگه دوست دارید بیشتر از سفر رفتن به مقاصد مختلف و راه و چاه سفر بدونید به وبسایت ما سر بزنید RadioJoloun.com تهیه کنندگان : کیمیا خسروی و سالار موسوی
 
 ## تازه‌ترین قسمت‌ها
-
+- [E95 - مایورکا در سی و شش دقیقه](https://shows.acast.com/radiojoloun/episodes/mallorca){:target="_blank" rel="noopener"}
 - [E94 - تعامل با جامعه محلی | گفتگو با میثم امامی](https://shows.acast.com/radiojoloun/episodes/e94){:target="_blank" rel="noopener"}
 - [E93 - در جست و جوی خانه | گفتگو با نگین نصیری](https://shows.acast.com/radiojoloun/episodes/e93){:target="_blank" rel="noopener"}
-- [E92 - سفرهای ماجراجویانه | گفتگو با مسلم ایران‌نژاد](https://shows.acast.com/radiojoloun/episodes/e92){:target="_blank" rel="noopener"}
 
 ---
 

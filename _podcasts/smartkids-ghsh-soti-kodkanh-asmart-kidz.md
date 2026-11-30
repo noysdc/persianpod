@@ -25,10 +25,9 @@ published: true
 پادکست فارسی کودکانه اسمارت کیدز: تکه های خوشمزه ی قصه صوتی کودکانه با طعم آگاهی برای بچه های شما و به خوشمزگی اسمارتیز در قالب پادکست کودک و قصه صوتی کودک اسمارت کیدز
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت پانزدهم ـ اعتماد به نفس کودکان](https://anchor.fm/smartkidspodcast/episodes/ep-e1ga278){:target="_blank" rel="noopener"}
-- [قسمت چهاردهم ـ سخنی با والدین در خصوص اعتماد به نفس کودکان](https://anchor.fm/smartkidspodcast/episodes/ep-e1eabor){:target="_blank" rel="noopener"}
-- [قسمت سیزدهم _ ترس های کودکانه](https://anchor.fm/smartkidspodcast/episodes/_-e1dnrbs){:target="_blank" rel="noopener"}
+- [قسمت پانزدهم ـ اعتماد به نفس کودکان](https://podcasters.spotify.com/pod/show/smartkidspodcast/episodes/ep-e1ga278){:target="_blank" rel="noopener"}
+- [قسمت چهاردهم ـ سخنی با والدین در خصوص اعتماد به نفس کودکان](https://podcasters.spotify.com/pod/show/smartkidspodcast/episodes/ep-e1eabor){:target="_blank" rel="noopener"}
+- [قسمت سیزدهم _ ترس های کودکانه](https://podcasters.spotify.com/pod/show/smartkidspodcast/episodes/_-e1dnrbs){:target="_blank" rel="noopener"}
 
 ---
 

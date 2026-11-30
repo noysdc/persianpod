@@ -25,10 +25,9 @@ published: true
 رسانه آموزشی و انگیزشی شهر موفقیت.پادکست#مصاحبه#آدرس سایت: shahre-movafaghiat.com
 
 ## تازه‌ترین قسمت‌ها
-
-- تصمیم گیری
-- افزایش بهره‌وری در زندگی
-- چگونه سریع به خواب برویم
+- [تصمیم گیری](https://s3.castbox.fm/bf/91/cf/7e641a4a15b0fb6b30d88cbcc2.mp3){:target="_blank" rel="noopener"}
+- [افزایش بهره‌وری در زندگی](https://s3.castbox.fm/97/11/a4/b35f3142a6b27a80f7faadd846.mp3){:target="_blank" rel="noopener"}
+- [چگونه سریع به خواب برویم](https://s3.castbox.fm/2c/aa/e2/1f517c4555b1bd10c2c70ca608.mp3){:target="_blank" rel="noopener"}
 
 ---
 

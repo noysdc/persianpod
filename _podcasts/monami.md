@@ -26,7 +26,6 @@ published: true
 Mon Ami Podcast«مونامی به زبان فرانسوی یعنی "دوست من"؛ در هر اپیزود از پادکست، با تحلیل استراتژی‌ها و الگوهای موفق جهانی و مصداق‌یابی در صنایع داخلی، مسائل واقعی کسب‌وکارها رو واکاوی می‌کنیم.»Take the first step; Be Mon Ami
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 26 - Berkshire Hathaway(برکشایر: اعجازِ صبر!)](https://shows.acast.com/monami/episodes/6a2da616252d86e846adca31){:target="_blank" rel="noopener"}
 - [Episode 25 - Walmart(والمارت: گسترش قلمرو!)](https://shows.acast.com/monami/episodes/6957fa991002b08bc84e66d7){:target="_blank" rel="noopener"}
 - [Episode 24 - NASA(ناسا: هوش زمانی!)](https://shows.acast.com/monami/episodes/693a043934867e026d580aa4){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 سلام. من سحر هستم و اینجا قراره براتون کتاب هایی که خودم میخونم و بذارم. قراره تو این مسیر کنار هم رشد کنیم و یاد بگیریم. پس لطفا نظرات خودتونو برام تو کامنت بنویسید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [نیمه تاریک وجود- شناخت سایه 1](https://www.spreaker.com/episode/nymh-taryk-wjwd-shnakht-sayh-1--74521913){:target="_blank" rel="noopener"}
 - [نیمه تاریک وجود- یادآوری مجدد خود 3](https://www.spreaker.com/episode/nymh-taryk-wjwd-yadawry-mjdd-khwd-3--73568867){:target="_blank" rel="noopener"}
 - [نیمه تاریک وجود- یادآوری مجدد خود 2](https://www.spreaker.com/episode/nymh-taryk-wjwd-yadawry-mjdd-khwd-2--72964902){:target="_blank" rel="noopener"}

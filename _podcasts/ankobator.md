@@ -27,10 +27,9 @@ published: true
 یک بحث ماهانه در مورد مطالعات و شواهد جدید در علم مراقبت از نوزادان و افراد بینظیری که این پیشرفت را ممکن می‌سازند. این پادکست توسط دکتر بن کورچیا و دکتر دافنا یاسووا باربو ایجاد شده و میزبان بخش فارسی آن دکتر مریم بختیاری و دکتر آیلار آهنگری هستند
 
 ## تازه‌ترین قسمت‌ها
-
-- Pulse and Perfusion series - part 4 - bedside echocardiography - Dr Golenaz Adeli Kohbodi
-- Pulse and Perfusion series - part 3 - right choice of inotropes - Dr Golenaz Adeli Kohbodi
-- Pulse and Perfusion series - part 2 - PDA management - Dr Amir Ashrafi
+- [Pulse and Perfusion series - part 4 - bedside echocardiography - Dr Golenaz Adeli Kohbodi](https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2158130/episodes/18193812-pulse-and-perfusion-series-part-4-bedside-echocardiography-dr-golenaz-adeli-kohbodi.mp3){:target="_blank" rel="noopener"}
+- [Pulse and Perfusion series - part 3 - right choice of inotropes - Dr Golenaz Adeli Kohbodi](https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2158130/episodes/17913550-pulse-and-perfusion-series-part-3-right-choice-of-inotropes-dr-golenaz-adeli-kohbodi.mp3){:target="_blank" rel="noopener"}
+- [Pulse and Perfusion series - part 2 - PDA management - Dr Amir Ashrafi](https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2158130/episodes/17827898-pulse-and-perfusion-series-part-2-pda-management-dr-amir-ashrafi.mp3){:target="_blank" rel="noopener"}
 
 ---
 

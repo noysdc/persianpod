@@ -27,7 +27,6 @@ published: true
 در پادکست پادوک خوانشی متفاوت از داستان‌ها و کتاب‌ها را بشنوید به‌همراه معرفی کتاب و نویسنده‌ی اثر.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادوک ویژه‌ی روز جهانی زبان مادری - به زبان مادری](https://podcasters.spotify.com/pod/show/podook/episodes/--eb02s9){:target="_blank" rel="noopener"}
 - [پادوک ویژه‌ی شب چله - قصه‌ی حسین کرد شبستری](https://podcasters.spotify.com/pod/show/podook/episodes/--e9mnp5){:target="_blank" rel="noopener"}
 - [پادوک دوازده - مرد بدون وطن](https://podcasters.spotify.com/pod/show/podook/episodes/--e988dl){:target="_blank" rel="noopener"}

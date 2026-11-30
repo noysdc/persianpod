@@ -25,10 +25,9 @@ published: true
 کتاب صوتی بیشعوری نوشته خاویر کرمنت
 
 ## تازه‌ترین قسمت‌ها
-
-- 5-3-Final-Kalam
-- 5-2-Vasael-Darman
-- 5-1-Marahel-Darman
+- [5-3-Final-Kalam](https://s3.castbox.fm/4d/73/f3/c665624157a4284c7038a25247.mp3){:target="_blank" rel="noopener"}
+- [5-2-Vasael-Darman](https://s3.castbox.fm/e7/e5/4a/09ca454215b284f7ddb5ee1cd0.mp3){:target="_blank" rel="noopener"}
+- [5-1-Marahel-Darman](https://s3.castbox.fm/35/15/71/b7a9d54f4ea68bb03c2a7bc2bb.mp3){:target="_blank" rel="noopener"}
 
 ---
 

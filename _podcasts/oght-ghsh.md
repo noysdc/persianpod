@@ -27,10 +27,9 @@ published: true
 داستانهایی واقعی از شهادتها و کارهای عظیم خداوند که در زندگی هر روزه ما رغم خورده و میخورد با کلامی آشنا و دلنشین وقت قصه است، قصه‌ای که تو نویسنده‌اش هستی. پس بنویس، بنویس تا زندگی‌ات را به یک اثر هنری تبدیل کنی. #رادیو_پارسی #رادیومسیحی #رادیوجهانی #رادیوپارس #قصه #قصة #داستان #داستان_مسیحی #رمان #قصه_مسیحی #منوتو #عیسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [مونا](https://pod.co/vaghte-ghese/vaghte-ghese-3007-mona){:target="_blank" rel="noopener"}
-- [ژیلا](https://pod.co/vaghte-ghese/vaghte-ghese-3006-zhila){:target="_blank" rel="noopener"}
-- [وارث](https://pod.co/vaghte-ghese/vaghte-ghese-3005-vares){:target="_blank" rel="noopener"}
+- [شهرفرنگی](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [نامه های میلادی](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [حاجی فیروز 2](https://persianworldradio.com/){:target="_blank" rel="noopener"}
 
 ---
 

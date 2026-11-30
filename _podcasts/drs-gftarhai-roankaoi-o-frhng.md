@@ -26,7 +26,6 @@ published: true
 این درس‌ها در دانشگاه تهران بین سال‌های 1385 تا 1392 برگزار شده‌اند. در این درس‌ها کوشش شده مبانی روان‌کاوی و کاربرد آن در مسائل انسانی بیان شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [جلسه 100](https://podcasters.spotify.com/pod/show/searching-for-truth/episodes/100-ekk4qr){:target="_blank" rel="noopener"}
 - [جلسه 99](https://podcasters.spotify.com/pod/show/searching-for-truth/episodes/99-ekk4pl){:target="_blank" rel="noopener"}
 - [جلسه 98](https://podcasters.spotify.com/pod/show/searching-for-truth/episodes/98-ekk4p4){:target="_blank" rel="noopener"}

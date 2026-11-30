@@ -27,10 +27,9 @@ published: true
 قصه های شبانه روز ، داستان های شبانه میلانه که همراه مامانش تعریف می کنه 🥰😇همچنین اتفاق ها و تعریف های جالب میلان که از سن چهار سال و سه ماهگی جمع آوری شده 😍
 
 ## تازه‌ترین قسمت‌ها
-
-- [شیطنت های شیرین😅😇💕](https://anchor.fm/diba-esmaeilipour/episodes/ep-e119c4r){:target="_blank" rel="noopener"}
-- [تلودت مبارک🎉🎊🎂پنج سالگی](https://anchor.fm/diba-esmaeilipour/episodes/ep-evkqt5){:target="_blank" rel="noopener"}
-- [ازتعارفات تا وصف عروسک میلان ایش ویش🐶](https://anchor.fm/diba-esmaeilipour/episodes/ep-eueaj6){:target="_blank" rel="noopener"}
+- [شیطنت های شیرین😅😇💕](https://podcasters.spotify.com/pod/show/diba-esmaeilipour/episodes/ep-e119c4r){:target="_blank" rel="noopener"}
+- [تلودت مبارک🎉🎊🎂پنج سالگی](https://podcasters.spotify.com/pod/show/diba-esmaeilipour/episodes/ep-evkqt5){:target="_blank" rel="noopener"}
+- [ازتعارفات تا وصف عروسک میلان ایش ویش🐶](https://podcasters.spotify.com/pod/show/diba-esmaeilipour/episodes/ep-eueaj6){:target="_blank" rel="noopener"}
 
 ---
 

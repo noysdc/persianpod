@@ -25,10 +25,9 @@ published: true
 داستان سقوط ، به روایت فیلسوف خیابان
 
 ## تازه‌ترین قسمت‌ها
-
-- AudioCutter_کلابهاوس مورخ ۱۴۰۲.۰۸.۰۸
-- آنچه که در سیاست خارجی آمریکا اتفاق افتاده و می‌افتد
-- قسمتی از جلسه سوم کلاس شناخت ریشه‌های شر در ایران
+- [AudioCutter_کلابهاوس مورخ ۱۴۰۲.۰۸.۰۸](https://s3.castbox.fm/38/c5/32/4ca9cf43ec9b4df88fe43b3fb3.mp3){:target="_blank" rel="noopener"}
+- [آنچه که در سیاست خارجی آمریکا اتفاق افتاده و می‌افتد](https://s3.castbox.fm/11/09/8a/706fc641809b7e9f0ca1658bc8.m4a){:target="_blank" rel="noopener"}
+- [قسمتی از جلسه سوم کلاس شناخت ریشه‌های شر در ایران](https://s3.castbox.fm/a4/78/28/a24ed640ee857a49d25694d6ad.m4a){:target="_blank" rel="noopener"}
 
 ---
 

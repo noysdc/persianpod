@@ -25,7 +25,6 @@ published: true
 شما را به سفری در دنیای رمان‌ها دعوت می‌کنم. با صدای من، سمیرا. هر کتاب، یک داستان جدید؛ هر صدا، یک تجربه‌ی خاص. با من همراه باشید تا لحظات آرام و پر از احساس را تجربه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - ["تمامن مخصوص" عباس معروفی](https://shows.acast.com/samira/episodes/66b6e9defade109817cf551e){:target="_blank" rel="noopener"}
 - ["تمامن مخصوص" عباس معروفی](https://shows.acast.com/samira/episodes/66b6e9dba20d945cbccb273f){:target="_blank" rel="noopener"}
 - ["تمامن مخصوص" عباس معروفی](https://shows.acast.com/samira/episodes/66b6e99eeda70b6bfd38af3e){:target="_blank" rel="noopener"}

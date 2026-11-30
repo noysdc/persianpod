@@ -26,7 +26,6 @@ published: true
 دست نوشته های حمیدرضا هرندی شامل شعرها و داستان های کوتاه https://t.me/radio_istgah_shab
 
 ## تازه‌ترین قسمت‌ها
-
 - [همراهی](https://podcasters.spotify.com/pod/show/hamid%20harandi/episodes/ep-e1581kk){:target="_blank" rel="noopener"}
 - [طرح زندگی](https://podcasters.spotify.com/pod/show/hamid%20harandi/episodes/ep-e14q9pc){:target="_blank" rel="noopener"}
 - [غربت](https://podcasters.spotify.com/pod/show/hamid%20harandi/episodes/ep-e14akv6){:target="_blank" rel="noopener"}

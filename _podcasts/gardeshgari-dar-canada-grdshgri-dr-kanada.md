@@ -25,10 +25,9 @@ published: true
 برنامه ای جهت آشنایی با جاذبه های گردشگری کانادا
 
 ## تازه‌ترین قسمت‌ها
-
-- جزیره مانیتولین
-- ادمونتون
-- پارک ملی گروس مورن
+- [جزیره مانیتولین](https://s3.castbox.fm/db/f6/6d/d416814180a1fda60e90e0e13e.mp3){:target="_blank" rel="noopener"}
+- [ادمونتون](https://s3.castbox.fm/53/71/3c/495553405cbf56c31cf73b46a3.mp3){:target="_blank" rel="noopener"}
+- [پارک ملی گروس مورن](https://s3.castbox.fm/d1/a6/d0/8f9aa74a7983101d84778891cd.mp3){:target="_blank" rel="noopener"}
 
 ---
 

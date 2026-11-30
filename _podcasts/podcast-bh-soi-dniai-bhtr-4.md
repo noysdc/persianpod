@@ -27,7 +27,6 @@ published: true
 در این قسمت، واژه اقتصاد تعریف شده و به جایگاه آن در خانواده و همچنین به اهمیت نقش خانواده در اقتصاد پرداخته می‌شود و چهار اصل کلیدی اقتصاد که از خانواده آغاز می‌شود بیان می‌شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۶ - اعتدال در اقتصاد](https://share.transistor.fm/s/81c1c1c6){:target="_blank" rel="noopener"}
 - [قسمت ۱۵ - مصرف معقول](https://share.transistor.fm/s/5e2d0a60){:target="_blank" rel="noopener"}
 - [قسمت ۱۴ - مصرف گرایی](https://share.transistor.fm/s/f926f0b2){:target="_blank" rel="noopener"}

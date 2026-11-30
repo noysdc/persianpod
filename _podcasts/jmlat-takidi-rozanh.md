@@ -26,10 +26,9 @@ published: true
 با این جملات تاکیدی روزانه، ذهنت را برای انگیزه، انرژی مثبت و شکرگزاری برنامه‌ریزی کن. تکرار آگاهانه این عبارات به تو کمک می‌کند تمرکزت را بالا ببری، نگرش مثبت بسازی و احساس سپاسگزاری را در طول روز حفظ کنی. اگر می‌خواهی روزت را با حالِ خوب، اعتمادبه‌نفس و آرامش شروع کنی، این جملات تاکیدی را هر روز گوش بده و اجازه بده ذهنت همسو با خواسته‌هایت شود. ✨🌿#جملات_تاکیدی#انگیزشی#انرژی_مثبت#شکرگزاری#قدرت_ذهن#حال_خوب#اعتمادبه‌نفس#قانون_جذب#موفقیت#آرامش
 
 ## تازه‌ترین قسمت‌ها
-
-- [جملات تأکیدی جذب ثروت و رفاه 💰 | ذهنیت فراوانی، برکت و گشایش مالی](https://shows.acast.com/jomalatetakidi/episodes/6a9c1635d024784c99eab34c){:target="_blank" rel="noopener"}
-- [جملات تاکیدی برای مصاحبه کاری | تسلط، تمرکز و اعتمادبه‌نفس](https://shows.acast.com/jomalatetakidi/episodes/6a9c177ff8f4d425894e5a20){:target="_blank" rel="noopener"}
-- [صدای درونت را بشنو… 🤍 | جملات تأکیدی عشق به خود و آشتی با دنیای درون](https://shows.acast.com/jomalatetakidi/episodes/6ab293eeb8c4cddd7559fa98){:target="_blank" rel="noopener"}
+- [جملات تأکیدی مثبت شبانه قبل از خواب 🌙 | آرامش ذهن، رهایی از افکار منفی و خواب عمیق](https://shows.acast.com/jomalatetakidi/episodes/6b03c9043ad67ecda2f81b15){:target="_blank" rel="noopener"}
+- [جملات تأکیدی قدرتمند برای اعتمادبه‌نفس و عزت‌نفس 🌟 | خودت را باور کن، بدرخش و قدرتمند باش!](https://shows.acast.com/jomalatetakidi/episodes/6b03cab83ad67ecda2f885ae){:target="_blank" rel="noopener"}
+- [روزت را با قدرت و حال خوب شروع کن!](https://shows.acast.com/jomalatetakidi/episodes/6b03cadd8e8174f983bdc932){:target="_blank" rel="noopener"}
 
 ---
 

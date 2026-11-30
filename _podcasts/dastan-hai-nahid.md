@@ -26,7 +26,6 @@ published: true
 داستان‌های ناهید انواری https://t.me/Naanahita
 
 ## تازه‌ترین قسمت‌ها
-
 - [رمان کوتاه “سفر به یونان با کشتی کروز” قسمت چهارم](https://podcasters.spotify.com/pod/show/nahid-anvari/episodes/ep-ekl11j){:target="_blank" rel="noopener"}
 - [رمان کوتاه “سفر به یونان با کشتی کروز” قسمت سوم](https://podcasters.spotify.com/pod/show/nahid-anvari/episodes/ep-ekk5rt){:target="_blank" rel="noopener"}
 - [رمان کوتاه ”سفر به یونان با کشتی کروز” قسمت دوم](https://podcasters.spotify.com/pod/show/nahid-anvari/episodes/ep-ekk33b){:target="_blank" rel="noopener"}

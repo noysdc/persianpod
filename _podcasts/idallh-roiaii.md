@@ -27,10 +27,9 @@ published: true
 اینجا شعرهای یدالله رویایی را با صدای خودش خواهیم شنید.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzk
 
 ## تازه‌ترین قسمت‌ها
-
-- [یدالله رویایی | دلتنگی‌ها ۲۰](https://shenoto.com/album/podcast/297269/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D8%AF%D9%84%D8%AA%D9%86%DA%AF%DB%8C%E2%80%8C%D9%87%D8%A7%20%DB%B2%DB%B0){:target="_blank" rel="noopener"}
-- [یدالله رویایی | میوه‌های ملال](https://shenoto.com/album/podcast/297196/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D9%85%DB%8C%D9%88%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%85%D9%84%D8%A7%D9%84){:target="_blank" rel="noopener"}
-- [یدالله رویایی | منِ گذشته‌امضا](https://shenoto.com/album/podcast/294475/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D9%85%D9%86%D9%90%20%DA%AF%D8%B0%D8%B4%D8%AA%D9%87%E2%80%8C%D8%A7%D9%85%D8%B6%D8%A7){:target="_blank" rel="noopener"}
+- [یدالله رویایی | دلتنگی شماره ۱۴](https://shenoto.com/album/podcast/1782539/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D8%AF%D9%84%D8%AA%D9%86%DA%AF%DB%8C%20%D8%B4%D9%85%D8%A7%D8%B1%D9%87%20%DB%B1%DB%B4){:target="_blank" rel="noopener"}
+- [یدالله رویایی | دلتنگی شماره ۱۲](https://shenoto.com/album/podcast/1773011/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D8%AF%D9%84%D8%AA%D9%86%DA%AF%DB%8C%20%D8%B4%D9%85%D8%A7%D8%B1%D9%87%20%DB%B1%DB%B2){:target="_blank" rel="noopener"}
+- [یدالله رویایی | از پنجره](https://shenoto.com/album/podcast/1726423/%DB%8C%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%B1%D9%88%DB%8C%D8%A7%DB%8C%DB%8C%20%7C%20%D8%A7%D8%B2%20%D9%BE%D9%86%D8%AC%D8%B1%D9%87){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 در برنامه بک‌گراند قرار است عمیق‌تر به داستان چهره‌ها، رسانه‌ها و اتفاقات خبری بپردازیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [بکگراند انتخابات اسرائیل](https://www.spreaker.com/episode/bkgrand-antkhabat-asrayyl--76037410){:target="_blank" rel="noopener"}
 - [چرا نتیجه انتخابات کنگره مسیر جنگ با ایران را عوض نمی‌کند؟ | بک‌گراند ۱۵ با امیرعلی ابوالفتح](https://www.spreaker.com/episode/chra-ntyjh-antkhabat-kngrh-msyr-jng-ba-ayran-ra-wd-nmy-knd-bk-grand-15-ba-amyr-ly-abwalfth--75917487){:target="_blank" rel="noopener"}
 - [خلع سلاح مقاومت عراق و تاثیر آن بر تحولات منطقه | گفتگو با قیس قریشی](https://www.spreaker.com/episode/khl-slah-mqawmt-raq-w-tathyr-an-br-thwlat-mntqh-gftgw-ba-qys-qryshy--75363043){:target="_blank" rel="noopener"}

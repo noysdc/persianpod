@@ -25,10 +25,9 @@ published: true
 در مجموعه صوتی چند دقیقه سلامتی با ایفسا، ما باهم مهم‌ترین موضوعات سلامتی و بیماری هایی که میشه با داشتن آگاهی نسبت بهشون، از خطرشون کم کرد رو با پشتوانه علمی مرور می کنیم. بیاین باهم سلامت جامعمون را افزایش بدیم و مراقب خودمون و بقیه باشیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فراموشی، قسمت آخر](https://anchor.fm/iphsa-health/episodes/ep-e19ee3r){:target="_blank" rel="noopener"}
-- [فراموشی، قسمت نهم](https://anchor.fm/iphsa-health/episodes/ep-e197867){:target="_blank" rel="noopener"}
-- [فراموشی، قسمت هشتم](https://anchor.fm/iphsa-health/episodes/ep-e1905vh){:target="_blank" rel="noopener"}
+- [فراموشی، قسمت آخر](https://podcasters.spotify.com/pod/show/iphsa-health/episodes/ep-e19ee3r){:target="_blank" rel="noopener"}
+- [فراموشی، قسمت نهم](https://podcasters.spotify.com/pod/show/iphsa-health/episodes/ep-e197867){:target="_blank" rel="noopener"}
+- [فراموشی، قسمت هشتم](https://podcasters.spotify.com/pod/show/iphsa-health/episodes/ep-e1905vh){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 سخنرانی های محمد مجتهد شبستری این پادکست غیر رسمی بوده و تنها برای دسترسی راحت تر خودمون ایجاد شده. لینک سایت http://mohammadmojtahedshabestari.com/ محمد مجتهد شبستری - mohammad mojtahed shabestari هرمنوتیک معنوی زیستن معنای زندگی معناگرا زیستن
 
 ## تازه‌ترین قسمت‌ها
-
-- خدا راز جهان 68 - Khoda raze jahan
-- خدا راز جهان 67 - Khoda raze jahan
-- خدا راز جهان 66 - Khoda raze jahan
+- [خدا راز جهان  68 - Khoda raze jahan](https://s3.castbox.fm/e8/ec/92/7bc96d4bd0a819a68788d4719e.mp3){:target="_blank" rel="noopener"}
+- [خدا راز جهان  67 - Khoda raze jahan](https://s3.castbox.fm/0c/f7/5f/10655c44789ef866b38bc9dca6.mp3){:target="_blank" rel="noopener"}
+- [خدا راز جهان  66 - Khoda raze jahan](https://s3.castbox.fm/24/c5/02/ee37984b91840b502ab12ea394.mp3){:target="_blank" rel="noopener"}
 
 ---
 

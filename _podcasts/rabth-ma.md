@@ -26,10 +26,9 @@ published: true
 «رابطه‌ ما» پادکستی درباره‌ی رابطه‌های انسانی است؛ درباره‌ی چیزهایی که بین ما اتفاق می‌افتند، اما همیشه به زبان نمی‌آیند. درباره‌ی نزدیک شدن و فاصله گرفتن، سوءتفاهم‌ها، ترس‌ها، تعارض‌ها و چرخه‌هایی که گاهی بدون اینکه متوجه باشیم، بین ما شکل می‌گیرند. در هر قسمت تلاش می‌کنیم دقیق‌تر به رفتار خودمان و طرف مقابلمان نگاه کنیم، اتفاق را از تفسیری که از آن ساخته‌ایم جدا کنیم و بفهمیم چه چیزی پشت واکنش‌های ما قرار دارد؛ بدون قضاوت عجولانه، برچسب‌زنی یا توجیه رفتار آسیب‌زننده. چون فهمیدن یک رفتار، لزوماً به معنی پذیرفتن یا توجیه آن نیست.
 
 ## تازه‌ترین قسمت‌ها
-
-- [چرا تو رابطه با یه اتفاق ساده، یا غیب می‌شم یا دیوونه؟ | سبک دلبستگی](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3s698q){:target="_blank" rel="noopener"}
-- [چرا همیشه عاشق یک جور آدم می‌شم؟ | تکرار الگو در انتخاب پارتنر](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3rphjq){:target="_blank" rel="noopener"}
-- [نشانه‌های علاقه | از کجا بفهمم دوستم داره؟](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3qjlv1){:target="_blank" rel="noopener"}
+- [چرا سرد شده؟ | رابطه عاطفی سالم](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3t50bh){:target="_blank" rel="noopener"}
+- [حتی وقتی کنارشی، بازم تنهایی](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3sptkp){:target="_blank" rel="noopener"}
+- [تا گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3sc738){:target="_blank" rel="noopener"}
 
 ---
 

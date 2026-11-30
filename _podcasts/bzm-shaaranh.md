@@ -27,7 +27,6 @@ published: true
 بررسی زندگی و آثار شعرای فارسی زبان، کاری از نیکی پورحسینی
 
 ## تازه‌ترین قسمت‌ها
-
 - [#14 - فریدون مشیری](https://www.radiobamdad.com/niki){:target="_blank" rel="noopener"}
 - [#13 - شهریار](https://www.radiobamdad.com/niki){:target="_blank" rel="noopener"}
 - [#12 - رهی معیری - بخش دوم](https://www.radiobamdad.com/niki){:target="_blank" rel="noopener"}

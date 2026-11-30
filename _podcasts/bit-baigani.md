@@ -25,10 +25,9 @@ published: true
 بیت دیس لاو , بیت فروشی , بیت رایگان , متن آهنگ , تکست آهنگ , شعر آهنگ , سایت آهنگ, دانلود بیت رایگان , تکست رپ, تکست گنگ , تکست دیس لاو سنگین
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانلود آهنگ جدید مازیار پاکدل به نام شب بارونی ۲](https://textmaker.ir/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%a2%d9%87%d9%86%da%af-%d8%ac%d8%af%db%8c%d8%af-%d9%85%d8%a7%d8%b2%db%8c%d8%a7%d8%b1-%d9%be%d8%a7%da%a9%d8%af%d9%84-%d8%a8%d9%87-%d9%86%d8%a7%d9%85-%d8%a8%d8%a7/){:target="_blank" rel="noopener"}
-- [تکست پاپ عاشقانه به نام ردی به همراه بیت شاد](https://textmaker.ir/%d8%aa%da%a9%d8%b3%d8%aa-%d9%be%d8%a7%d9%be-%d8%b9%d8%a7%d8%b4%d9%82%d8%a7%d9%86%d9%87-%d8%a8%d9%87-%d9%86%d8%a7%d9%85-%d8%b1%d8%af%db%8c-%d8%a8%d9%87-%d9%87%d9%85%d8%b1%d8%a7%d9%87-%d8%a8%db%8c%d8%aa/){:target="_blank" rel="noopener"}
-- [بیت دیس لاو آهنگ علی بابا خیابون](https://textmaker.ir/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%a8%db%8c%d8%aa-%d8%af%db%8c%d8%b3-%d9%84%d8%a7%d9%88-%d8%a2%d9%87%d9%86%da%af-%d8%b9%d9%84%db%8c-%d8%a8%d8%a7%d8%a8%d8%a7-%d8%a8%d9%87-%d9%86%d8%a7%d9%85/){:target="_blank" rel="noopener"}
+- [متن ترانه ملودیک ترپ دژاوو](https://textmaker.ir/%d9%85%d8%aa%d9%86-%d8%aa%d8%b1%d8%a7%d9%86%d9%87-%d9%85%d9%84%d9%88%d8%af%db%8c%da%a9-%d8%aa%d8%b1%d9%be-%d8%af%da%98%d8%a7%d9%88%d9%88/){:target="_blank" rel="noopener"}
+- [بیت رپ اولد اسکول خیابونی](https://textmaker.ir/%d8%a8%db%8c%d8%aa-%d8%b1%d9%be-%d8%a7%d9%88%d9%84%d8%af-%d8%a7%d8%b3%da%a9%d9%88%d9%84-%d8%ae%db%8c%d8%a7%d8%a8%d9%88%d9%86%db%8c/){:target="_blank" rel="noopener"}
+- [بیت رپ اولد اسکول رایگان](https://textmaker.ir/%d8%a8%db%8c%d8%aa-%d8%b1%d9%be-%d8%a7%d9%88%d9%84%d8%af-%d8%a7%d8%b3%da%a9%d9%88%d9%84-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86/){:target="_blank" rel="noopener"}
 
 ---
 

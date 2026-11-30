@@ -25,7 +25,6 @@ published: true
 سایت اشعار شمس تبریزی و مولانا
 
 ## تازه‌ترین قسمت‌ها
-
 - [مثنوی مولانا – دفتر اوّل – بخش ۹ – فرستادنِ پادشاهْ رَسولانْ به سَمَرقَند به آوردنِ زَرگَر](http://shamsrumi.com/molana/poem/masnavi/first-book/part-9){:target="_blank" rel="noopener"}
 - [مثنوی مولانا – دفتر اوّل – بخش ۸ – دَریافتنِ آن وَلیْ رَنج را و عَرض کردنْ رنجِ او را پیشِ پادشاه](http://shamsrumi.com/molana/poem/masnavi/first-book/part-8){:target="_blank" rel="noopener"}
 - [مثنوی مولانا – دفتر اوّل – بخش ۷ – خَلوَت طَلبیدنِ آن وَلی از پادشاه جِهَتِ دَریافتنِ رَنجِ کَنیزک](http://shamsrumi.com/molana/poem/masnavi/first-book/part-7){:target="_blank" rel="noopener"}

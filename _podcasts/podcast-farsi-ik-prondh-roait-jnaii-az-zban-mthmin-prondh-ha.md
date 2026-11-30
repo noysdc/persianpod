@@ -27,7 +27,6 @@ published: true
 خلاصه ای از پرونده های جنایات رخ داده در تهران بزرگ و کرج قتل و جنایات تجاوز زورگیری خیانت اعتیاد مصرف مواد مخدر شیشه هریون تریاک آدم ربایی دزدی و... ( تنها صفحه رسمی برنامه ) جهت مشاهده تصاویر فیلم ها و توضیحات بیشتر پرونده ها حتمی به کانال ما در یوتوب سر بزنید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قاتل نابغه](https://podcasters.spotify.com/pod/show/yekparvande/episodes/ep-e2crmnq){:target="_blank" rel="noopener"}
 - [خفتگیری دلال دلار منجر به قتل](https://podcasters.spotify.com/pod/show/yekparvande/episodes/ep-e2cae2i){:target="_blank" rel="noopener"}
 - [قتل عمه ثروتمند](https://podcasters.spotify.com/pod/show/yekparvande/episodes/ep-e2c54n4){:target="_blank" rel="noopener"}

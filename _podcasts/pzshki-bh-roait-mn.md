@@ -26,7 +26,6 @@ published: true
 دنیای کوچیکی که توش از هم یاد می‌گیریم و به هم یاد می‌دیم که چطور پزشک بهتری باشیم و قدم‌های صحیح تری در این مسیر برداریم. اینجا از مسائلی که یک پزشک یا دانشجو پزشکی در زندگی شخصی و کارش تجربه می‌کنه صحبت می‌کنم. به روایت من، ریحانه دشتیانه. حرفی، سخنی بود: Sun.flowr99@gmail.com https://t.me/Medstory
 
 ## تازه‌ترین قسمت‌ها
-
 - [E9- پزشکی روایی](https://podcasters.spotify.com/pod/show/157/episodes/E9--e13vnks){:target="_blank" rel="noopener"}
 - [E8-رقص در لبه پرتگاه(قسمت اول)](https://podcasters.spotify.com/pod/show/157/episodes/E8--evu4id){:target="_blank" rel="noopener"}
 - [E7-مسیر پزشکی با طعم دلدادگی](https://podcasters.spotify.com/pod/show/157/episodes/E7--epvf6a){:target="_blank" rel="noopener"}

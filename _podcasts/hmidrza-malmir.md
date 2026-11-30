@@ -26,7 +26,6 @@ published: true
 برای مدیران و کارآفرینان 🏗️
 
 ## تازه‌ترین قسمت‌ها
-
 - [سود کردم ولی پولم کو؟ | راز صورت سود و زیان که مدیران باید بدانند](https://www.spreaker.com/episode/swd-krdm-wly-pwlm-kw-raz-swrt-swd-w-zyan-kh-mdyran-bayd-bdannd--68694028){:target="_blank" rel="noopener"}
 - [از تناسب بنیان‌گذار با مشکل تا تناسب محصول با بازار](https://www.spreaker.com/episode/az-tnasb-bnyan-gdhar-ba-mshkl-ta-tnasb-mhswl-ba-bazar--68694029){:target="_blank" rel="noopener"}
 - [تله تخصص](https://www.spreaker.com/episode/tlh-tkhss--68694034){:target="_blank" rel="noopener"}

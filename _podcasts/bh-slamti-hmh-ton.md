@@ -26,10 +26,9 @@ published: true
 سلامتی مهم ترین سرمایه همه ماست که 2 قسمت داره: سلامت جسم و سلامت روان. آرزوی قلبی ما اینست که همگی سالم باشیم. کاری از درمانکده
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت سی و نهم : ترک اعتیاد، فرار از تاریکی به روشنایی](https://anchor.fm/darmankade/episodes/ep-e1bq7v5){:target="_blank" rel="noopener"}
-- [قسمت سی و هشتم : ایدز، اپیدمی‌ای به بزرگی جهان!](https://anchor.fm/darmankade/episodes/ep-e1b4rn8){:target="_blank" rel="noopener"}
-- [قسمت سی و هفتم : قوی، مثل انسان سنگی!](https://anchor.fm/darmankade/episodes/ep-e1afbvu){:target="_blank" rel="noopener"}
+- [قسمت 40: تاثیر اتفاقات کودکی بر روان](https://podcasters.spotify.com/pod/show/darmankade/episodes/40-e1ujg3s){:target="_blank" rel="noopener"}
+- [قسمت سی و نهم : ترک اعتیاد، فرار از تاریکی به روشنایی](https://podcasters.spotify.com/pod/show/darmankade/episodes/ep-e1bq7v5){:target="_blank" rel="noopener"}
+- [قسمت سی و هفتم : قوی، مثل انسان سنگی!](https://podcasters.spotify.com/pod/show/darmankade/episodes/ep-e1afbvu){:target="_blank" rel="noopener"}
 
 ---
 

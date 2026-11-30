@@ -26,7 +26,6 @@ published: true
 با هوش مصنوعی، از دنیای هوش مصنوعی این یک پادکست نیست، در اینجا شما خوانش‌هایی از اخبار، گزارش‌ها و مقالات مرتبط با هوش مصنوعی و تحول دیجیتال را خواهید شنید، روایت‌‌هایی که با هوش مصنوعی تهیه شده‌اند
 
 ## تازه‌ترین قسمت‌ها
-
 - [امنیتِ شکست‌ناپذیر وجود ندارد؛ روایت رمزنگاران از حفره‌های همیشگی هوش مصنوعی](https://nextmindir.podbean.com/e/%d8%a7%d9%85%d9%86%db%8c%d8%aa%d9%90-%d8%b4%da%a9%d8%b3%d8%aa%e2%80%8c%d9%86%d8%a7%d9%be%d8%b0%db%8c%d8%b1-%d9%88%d8%ac%d9%88%d8%af-%d9%86/){:target="_blank" rel="noopener"}
 - [موزه گردی با هوش مصنوعی](https://nextmindir.podbean.com/e/%d9%85%d9%88%d8%b2%d9%87-%da%af%d8%b1%d8%af%db%8c-%d8%a8%d8%a7-%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c/){:target="_blank" rel="noopener"}
 - [هوش مصنوعی در خدمت کشف تاریخ](https://nextmindir.podbean.com/e/%d9%87%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c-%d8%af%d8%b1-%d8%ae%d8%af%d9%85%d8%aa-%da%a9%d8%b4%d9%81-%d8%aa%d8%a7%d8%b1%db%8c%d8%ae/){:target="_blank" rel="noopener"}

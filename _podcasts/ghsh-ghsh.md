@@ -26,10 +26,9 @@ published: true
 .کتابها و داستانهای کودک که دستچین می کنم، خودم ترجمه می‌کنم و برای بچه‌ها روایت می‌کنم. برای دیدن تصویرصفحات کتاب و همزمان شنیدن اونها و دسترسی به کتابهای بیشتر به کانال یوتیوب من سربزنید https://www.youtube.com/nazlihb
 
 ## تازه‌ترین قسمت‌ها
-
-- [The bigbad mood - حال بد بزرگه](https://anchor.fm/nazlihb/episodes/The-bigbad-mood---e1hjjjt){:target="_blank" rel="noopener"}
-- [Last stop on market street - آخرین ایستگاه در خیابان بازار](https://anchor.fm/nazlihb/episodes/Last-stop-on-market-street---e1fl6c2){:target="_blank" rel="noopener"}
-- [Strictly no elephants - ورود فیلها اکیدا ممنوع](https://anchor.fm/nazlihb/episodes/Strictly-no-elephants---e1eq45l){:target="_blank" rel="noopener"}
+- [The lonely penny- دوزاری تنها](https://podcasters.spotify.com/pod/show/nazlihb/episodes/The-lonely-penny--e39h1lv){:target="_blank" rel="noopener"}
+- [Spider in the well - عنکبوت توی چاه](https://podcasters.spotify.com/pod/show/nazlihb/episodes/Spider-in-the-well---e2obkim){:target="_blank" rel="noopener"}
+- [you can change the world - تو می تونی دنیا رو تغییر بدی](https://podcasters.spotify.com/pod/show/nazlihb/episodes/you-can-change-the-world---e2nm139){:target="_blank" rel="noopener"}
 
 ---
 

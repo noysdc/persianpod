@@ -25,10 +25,9 @@ published: true
 این کانال توسط یکی از دوستداران دکتر سرگلزایی ایجاد شده برای شنیدن راحتتر فایل های صوتی ایشان در پادکست
 
 ## تازه‌ترین قسمت‌ها
-
-- تیپ شناسی - دیمیتر
-- تیپ شناسی - آفرودیت
-- تیپ شناسی - هستیا
+- [تیپ شناسی - دیمیتر](https://s3.castbox.fm/e3/a5/6d/175e454473937dd59c9b5fe796.mp3){:target="_blank" rel="noopener"}
+- [تیپ شناسی - آفرودیت](https://s3.castbox.fm/8f/8c/c1/3f0c5247ccb632ed92f9b3b5bc.mp3){:target="_blank" rel="noopener"}
+- [تیپ شناسی - هستیا](https://s3.castbox.fm/ae/57/34/8ac8c54eee8136d48b869d8044.mp3){:target="_blank" rel="noopener"}
 
 ---
 

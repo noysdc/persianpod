@@ -27,7 +27,6 @@ published: true
 الف قاف دکلمه با هدف زنده کردن اشعار قدیمی و زیبا 4 سال است که به فعالیت خود ادمه می دهد همچنین با ساخت پادکست با موضوعات متفاوت مهمان گوش مردمان عزیز کشور بوده است
 
 ## تازه‌ترین قسمت‌ها
-
 - [شتاب کردم که آفتاب بیاید ....](https://shenoto.com/album/podcast/210286/%D8%B4%D8%AA%D8%A7%D8%A8%20%DA%A9%D8%B1%D8%AF%D9%85%20%DA%A9%D9%87%20%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%20%D8%A8%DB%8C%D8%A7%DB%8C%D8%AF%20....){:target="_blank" rel="noopener"}
 - [دکلمه بی تو مهتاب شبی ...](https://shenoto.com/album/podcast/156010/%D8%AF%DA%A9%D9%84%D9%85%D9%87%20%D8%A8%DB%8C%20%D8%AA%D9%88%20%D9%85%D9%87%D8%AA%D8%A7%D8%A8%20%D8%B4%D8%A8%DB%8C%20...){:target="_blank" rel="noopener"}
 - [در ستون تسلیت ها، نامی از ما یادگاری...](https://shenoto.com/album/podcast/68491/%D8%AF%D8%B1%20%D8%B3%D8%AA%D9%88%D9%86%20%D8%AA%D8%B3%D9%84%DB%8C%D8%AA%20%D9%87%D8%A7%D8%8C%20%D9%86%D8%A7%D9%85%DB%8C%20%D8%A7%D8%B2%20%D9%85%D8%A7%20%DB%8C%D8%A7%D8%AF%DA%AF%D8%A7%D8%B1%DB%8C...){:target="_blank" rel="noopener"}

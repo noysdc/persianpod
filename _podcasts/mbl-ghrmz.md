@@ -27,10 +27,9 @@ published: true
 پادکست مبل قرمز برای بهبود روابط زوجین، آرامش روان و فراگیری مهارت ارتباط موثر در هر شماره از این پادکست، با کارشناسان خبره این حوزه به بحث درباره ی خودشناسی، توسعه فردی و بهبود روابط فردی و زوجی می پردازیم. اگر به دنبال بهبود روابط خود و فراگیری مهارت زندگی هستید، پادکست مبل قرمز را بشنوید. ارتباط با پادکست مبل قرمز: podcast@shenoto.com .
 
 ## تازه‌ترین قسمت‌ها
-
-- [S09E08: چرا حال ما خوب نیست؟](https://shenoto.com/album/podcast/179356/S09E08:%20%DA%86%D8%B1%D8%A7%20%D8%AD%D8%A7%D9%84%20%D9%85%D8%A7%20%D8%AE%D9%88%D8%A8%20%D9%86%DB%8C%D8%B3%D8%AA%D8%9F){:target="_blank" rel="noopener"}
-- [S09E07: قضاوت نکنید (2)](https://shenoto.com/album/podcast/166311/S09E07:%20%D9%82%D8%B6%D8%A7%D9%88%D8%AA%20%D9%86%DA%A9%D9%86%DB%8C%D8%AF%20(2)){:target="_blank" rel="noopener"}
-- [S09E06: قضاوت نکنید (1)](https://shenoto.com/album/podcast/165551/S09E06:%20%D9%82%D8%B6%D8%A7%D9%88%D8%AA%20%D9%86%DA%A9%D9%86%DB%8C%D8%AF%20(1)){:target="_blank" rel="noopener"}
+- [S10E03: سرگشته میان جنگ و تنش](https://shenoto.com/album/podcast/1894690/S10E03:%20%D8%B3%D8%B1%DA%AF%D8%B4%D8%AA%D9%87%20%D9%85%DB%8C%D8%A7%D9%86%20%D8%AC%D9%86%DA%AF%20%D9%88%20%D8%AA%D9%86%D8%B4){:target="_blank" rel="noopener"}
+- [S10E02: دست خودم نیست! (2)](https://shenoto.com/album/podcast/1891605/S10E02:%20%D8%AF%D8%B3%D8%AA%20%D8%AE%D9%88%D8%AF%D9%85%20%D9%86%DB%8C%D8%B3%D8%AA!%20%282%29){:target="_blank" rel="noopener"}
+- [S10E01: دست خودم نیست! (1)](https://shenoto.com/album/podcast/1888083/S10E01:%20%D8%AF%D8%B3%D8%AA%20%D8%AE%D9%88%D8%AF%D9%85%20%D9%86%DB%8C%D8%B3%D8%AA!%20%281%29){:target="_blank" rel="noopener"}
 
 ---
 

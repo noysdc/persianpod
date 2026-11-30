@@ -26,7 +26,6 @@ published: true
 اسپانیایی کاربردی را از دل موقعیت‌هایی یاد بگیرید که واقعاً در اسپانیا با آن‌ها روبه‌رو می‌شوید. در هر قسمت، واژه‌های روزمره، جمله‌های کاربردی، مکالمه‌های طبیعی، فرهنگ اسپانیا، موقعیت‌های سفر، نکات تلفظ و فکت‌های جالب در قالب یک روایت دوستانه کنار هم قرار می‌گیرند. از کافه و بازار و قطار تا ساحل، خیابان و کارهای روزمره
 
 ## تازه‌ترین قسمت‌ها
-
 - [E03: (blanco vs blanca؟) راز صفت‌ها، رنگ‌ها و هماهنگی در اسپانیایی](https://spanish-in-motion-farsi.captivate.fm){:target="_blank" rel="noopener"}
 - [E02: un و una ,unos و unas — چطور اسپانیایی را درست جمع ببندیم؟](https://spanish-in-motion-farsi.captivate.fm){:target="_blank" rel="noopener"}
 - [E01: در اسپانیایی یعنی مؤنث؟ نه همیشه a فکر می‌کنی](https://spanish-in-motion-farsi.captivate.fm){:target="_blank" rel="noopener"}

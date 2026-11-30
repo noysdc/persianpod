@@ -26,10 +26,9 @@ published: true
 تولید محتوای صوتی ، تیزر صوتی و تصویری ، انیمیشن ، دوبلاژ ، کتاب صوتی ، نمایشنامه صوتی ، پادکست و آهنگسازی
 
 ## تازه‌ترین قسمت‌ها
-
-- [موج ایران باستان شماره ۸ “کلیک کنید”](https://accvs.com/2020/02/11/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-8-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
-- [موج ایران باستان شماره ۹ “کلیک کنید”](https://accvs.com/2020/02/10/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-9-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
-- [موج ایران باستان شماره ۱۱ “کلیک کنید”](https://accvs.com/2020/02/09/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-11-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
+- [موج ایران باستان شماره 8 “کلیک کنید”](https://accvs.com/2020/02/11/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-8-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
+- [موج ایران باستان شماره 9 “کلیک کنید”](https://accvs.com/2020/02/10/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-9-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
+- [موج ایران باستان شماره 11 “کلیک کنید”](https://accvs.com/2020/02/09/%d9%85%d9%88%d8%ac-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a8%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-11-%da%a9%d9%84%db%8c%da%a9-%da%a9%d9%86%db%8c%d8%af/){:target="_blank" rel="noopener"}
 
 ---
 

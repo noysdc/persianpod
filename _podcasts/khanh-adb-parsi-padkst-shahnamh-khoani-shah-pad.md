@@ -26,7 +26,6 @@ published: true
 سلسله نشستهای شاهنامه خوانی در باشگاه ادب پارسی در کلاب هاوس.:
 
 ## تازه‌ترین قسمت‌ها
-
 - [نشست شاهنامه خوانی۱۴۵ -ادامه پادشاهی کسری نوشین روان](https://podcasters.spotify.com/pod/show/persianliterature/episodes/--e24o18u){:target="_blank" rel="noopener"}
 - [نشست شاهنامه خوانی۱۴۳ -ادامه پادشاهی کسری نوشین روان در روز خیام](https://podcasters.spotify.com/pod/show/persianliterature/episodes/--e24bemv){:target="_blank" rel="noopener"}
 - [نشست شاهنامه خوانی ۱۴۲ -ادامه پادشاهی کسری نوشین روان در روز فردوسی.](https://podcasters.spotify.com/pod/show/persianliterature/episodes/--e2461af){:target="_blank" rel="noopener"}

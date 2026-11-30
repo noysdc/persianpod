@@ -28,10 +28,9 @@ published: true
 خلاصه تحلیلی صوتی و تصویری کتابهای بزرگ علوم انسانی تاریخی سیاسی، توسط اسفندیار خدایی، دکترای مطالعات آمریکا از دانشگاه تهران در قالب چکیده صوتی کوتاه شماره کارت بانک ملی جهت حمایت داوطلبانه: 6037997457030725 ارتباط (ایمیل) دکتر خدایی: khodaee2@gmail.com کانال تلگرام چکیده ماندگار: https://t.me/EsfandiarKhodaee
 
 ## تازه‌ترین قسمت‌ها
-
-- [خلاصه کتاب راه بردگی، فردریش هایک در ۵۶ دقیقه](https://omny.fm/shows/abstract/b6e019f9-fcd1-42d8-a7af-b4f20131aec9){:target="_blank" rel="noopener"}
-- [خلاصه کتاب ظهور و افول قدرتهای بزرگ، نوشته: پل کندی](https://omny.fm/shows/abstract/2e3b901b-1215-45ba-a4e1-b4ea01485fbe){:target="_blank" rel="noopener"}
-- [خلاصه صوتی کتاب ریشه‌های دیکتاتوری و دموکراسی، برینگتون مور در ۵۷ دقیقه](https://omny.fm/shows/abstract/91864069-229a-4fcc-bc7e-b4e30109f588){:target="_blank" rel="noopener"}
+- [خلاصه صوتی کتاب گریز از آزادی، اریک فروم، در ۵۵ دقیقه](https://omny.fm/shows/abstract/e8d164bc-3343-4f70-91c2-b50d012552b6){:target="_blank" rel="noopener"}
+- [خلاصه صوتی کتاب نظام سیاسی آمریکا به زبان ساده، در ۷۵ دقیقه](https://omny.fm/shows/abstract/a4bb7cb5-69fd-4349-9724-b50600cef24e){:target="_blank" rel="noopener"}
+- [خلاصه کتاب فراجامعه، نوشته پیتر تورچین در ۶۳ دقیقه](https://omny.fm/shows/abstract/ccf15e51-bddb-4fb6-9f7c-b4ff00b2f563){:target="_blank" rel="noopener"}
 
 ---
 

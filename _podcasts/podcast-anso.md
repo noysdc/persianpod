@@ -26,7 +26,6 @@ published: true
 پادکست انسو حول پرسش‌هایی است که می‌تواند به عمیق‌تر فکر کردن ما درباره خود و دنیای اطراف ما مطرح شود. ما در پادکست انسو باور داریم که صحبت کردن از این موضوعات و دغدغه‌ها می‌تواند به ساخت جامعه‌ای بهتر کمک کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [کوله پشتی ۱۴۰۰ - ویژه برنامه پادکست اِنسوُ](https://shows.acast.com/dst-nso-or-enso-podcast/episodes/62caea3d4fbc1e001190513e){:target="_blank" rel="noopener"}
 - [احتمال نادقیق در زندگی](https://shows.acast.com/dst-nso-or-enso-podcast/episodes/62caea3d4fbc1e001190513f){:target="_blank" rel="noopener"}
 - [از رنج‌هایی که می‌کشیم](https://shows.acast.com/dst-nso-or-enso-podcast/episodes/62caea3d4fbc1e0011905140){:target="_blank" rel="noopener"}

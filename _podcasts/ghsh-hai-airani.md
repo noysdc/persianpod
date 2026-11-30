@@ -26,10 +26,9 @@ published: true
 قصه‌های شفاهی که تا امروز دوام آورده‌اند میراث فرهنگی، هنری و خیال‌پردازی اجداد ما هستند. باید آواها، معناها و روایت‌های جان‌سختی باشند که هنوز از خلال قرن‌ها بر زبان آدم‌ها جاری می‌شوند. ما در این پادکست برخی از آنها را که بازمانده‌اند، انتخاب و برای شما نقل می‌کنیم.این پایان ماجرا نخواهد بود. از فصل چهارم یعنی از اپیزود 125 به بعد، دربارۀ کارکردها، مضامین، ویژگی‌های زبانی، هنجارها و ناهنجاری‌ها و در برخی موارد ریشه‌های اساطیری این قصه‌ها صحبت خواهیم کرد. گاهی ویژگی‌های فرهنگی و فکری ساکنان این سرزمین از میان کلمات این قصه‌ها بهتر قابل ردیابی و شناسایی است تا از خلال ابیات شاهنامه، رباعیات خیام، بوستان یا گلستان سعدی. پس این شما و این خیال و اندیشۀ اجداد عوام ما.www.giyomebaz.ir
 
 ## تازه‌ترین قسمت‌ها
-
-- [حیدربیگ و سمن‌بر](https://giyomebaz.ir/){:target="_blank" rel="noopener"}
-- [روباهی که شیر شد!](https://shenoto.com/album/podcast/1862687/%D8%B1%D9%88%D8%A8%D8%A7%D9%87%DB%8C%20%DA%A9%D9%87%20%D8%B4%DB%8C%D8%B1%20%D8%B4%D8%AF%21){:target="_blank" rel="noopener"}
-- [گرگ آوازخوان](https://shenoto.com/album/podcast/1776733/%DA%AF%D8%B1%DA%AF%20%D8%A2%D9%88%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86){:target="_blank" rel="noopener"}
+- [حیدربیگ و سمن‌بر](https://play.rabt.host/podcast/b49446fc-8b49-48ea-a989-cce22d734adc/episode/f2ba8776-4284-4eb3-90dc-387cac4f915f/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [روباهی که شیر شد!](https://play.rabt.host/podcast/b49446fc-8b49-48ea-a989-cce22d734adc/episode/7422abba-a68d-4e0d-a4e2-add82f4b3e9d/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [گرگ آوازخوان](https://play.rabt.host/podcast/b49446fc-8b49-48ea-a989-cce22d734adc/episode/585bf0e9-9171-4189-b873-5d7e76ed8ea9/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

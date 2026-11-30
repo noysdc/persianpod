@@ -26,10 +26,9 @@ published: true
 دنیای کتاب محل معرفی کتاب های است که خوانده ام.در حال ضبط ویدیو معرفی بعضی از این کتاب ها هستم که فایل صوتی آن ویدیوها در اینجا قرار می گیرد.هدف از انتشار فایل صوتی ویدیوها دسترسی راحتتر و معرفی به دوست داران کتاب و پادکست است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی کتاب مدل کسب و کار اشتراکی](https://anchor.fm/book-land/episodes/ep-e109j9h){:target="_blank" rel="noopener"}
-- [معرفی کتاب گاو بنفش ست گادین](https://anchor.fm/book-land/episodes/ep-evoppg){:target="_blank" rel="noopener"}
-- [معرفی کتاب علویه خانم صادق هدایت](https://anchor.fm/book-land/episodes/ep-et0asb){:target="_blank" rel="noopener"}
+- [معرفی کتاب مدل کسب و کار اشتراکی](https://podcasters.spotify.com/pod/show/book-land/episodes/ep-e109j9h){:target="_blank" rel="noopener"}
+- [معرفی کتاب گاو بنفش ست گادین](https://podcasters.spotify.com/pod/show/book-land/episodes/ep-evoppg){:target="_blank" rel="noopener"}
+- [معرفی کتاب علویه خانم صادق هدایت](https://podcasters.spotify.com/pod/show/book-land/episodes/ep-et0asb){:target="_blank" rel="noopener"}
 
 ---
 

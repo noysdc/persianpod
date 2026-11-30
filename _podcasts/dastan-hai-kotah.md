@@ -26,7 +26,6 @@ published: true
 برای شنیدن داستان های کوتاه از نویسندگان مطرح دنیا همراه من باشید علاوه بر این همراه شما هستیم با اطلاعاتی نظیر زندگینامه نویسندگان ، حس خوب ، شعر و ... از اینکه شنونده من هستید سپاسگذارم .. Instagram :shide.ghorbani
 
 ## تازه‌ترین قسمت‌ها
-
 - [گدای میلیونر (اسکار وایلد )](https://podcasters.spotify.com/pod/show/shide-ghorbani/episodes/ep-e1f6g5i){:target="_blank" rel="noopener"}
 - [با اولین زندگی نامه از نویسندگان نامدار همراه من باشید](https://podcasters.spotify.com/pod/show/shide-ghorbani/episodes/ep-e1d5eim){:target="_blank" rel="noopener"}
 - [بچه مردم (جلال ال احمد)](https://podcasters.spotify.com/pod/show/shide-ghorbani/episodes/ep-e1cac8m){:target="_blank" rel="noopener"}

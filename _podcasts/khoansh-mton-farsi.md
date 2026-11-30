@@ -26,7 +26,6 @@ published: true
 منظور ما از «خوانش» متن آن‌گونه خواندنِ متن است که بایسته است و شایسته -در محدوده‌ی توان و دانسته‌های اندک‌مان-؛ خواندنی که معنا و لحن و حس و حالِ متن را به دُرُست‌ترین و بهترین گونه‌ی ممکن -تا آن‌جا که می‌دانیم و می‌توانیم- بِنُماید و به شنونده باز دهد. ‌ ‌ خوانش متون فارسی را با «تذکرة‌الاولیا» آغاز می‌کنیم که بی‌تردید از قلّه‌های سربه‌آسمان برکشیده‌ی ادبیّات فارسی‌ست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [خوانش متون فارسی | اسرارالتوحید | صد | باب دوم، فصل اول، حکایت ۱۰۳](https://podcasters.spotify.com/pod/show/adabcelibrary/episodes/ep-e2ra38b){:target="_blank" rel="noopener"}
 - [خوانش متون فارسی | اسرارالتوحید | صد | باب دوم، فصل اول، حکایت ۱۰۲](https://podcasters.spotify.com/pod/show/adabcelibrary/episodes/ep-e2qva6e){:target="_blank" rel="noopener"}
 - [خوانش متون فارسی | اسرارالتوحید | صد | باب دوم، فصل اول، حکایت ۱۰۱](https://podcasters.spotify.com/pod/show/adabcelibrary/episodes/ep-e2qlvaq){:target="_blank" rel="noopener"}

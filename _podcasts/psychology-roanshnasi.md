@@ -26,7 +26,6 @@ published: true
 پادکست روانشناسی پروفسور فیروزه سپهریان آذرBecome a supporter of this podcast: https://www.spreaker.com/podcast/psychology-rwanshnasy--6150971/support.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Mewlana last Episode](https://www.spreaker.com/episode/mewlana-last-episode--67570852){:target="_blank" rel="noopener"}
 - [Mewlana and Carl Jung/Ep3](https://www.spreaker.com/episode/mewlana-and-carl-jung-ep3--66993411){:target="_blank" rel="noopener"}
 - [Mewlana and psychology|Ep2](https://www.spreaker.com/episode/mewlana-and-psychology-ep2--66887527){:target="_blank" rel="noopener"}

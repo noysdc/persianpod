@@ -26,7 +26,6 @@ published: true
 جامعه اندیشکده‌ها، از سال 1396 با هدف ایجاد و استقرار سازوکارهایی جهت معرفی، برجسته‌‌سازی و رتبه‌بندی پژوهش‌‌ها و اقدامات برتر اندیشکده‌‌های کشور راه‌‌اندازی شده است. در سلسله پادکست‌های «سیاست‌خوانی» با پژوهش برتر هر هفته سایت جامعه اندیشکده‌ها آشنا می‌شوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [شایسته‌سالاری را از آموزش شروع کنیم](https://podcasters.spotify.com/pod/show/iranthinktanks/episodes/ep-e1mcmh1){:target="_blank" rel="noopener"}
 - [چگونه می‌توان رسیدی به پرونده‌های تصادف را سرعت بخشید؟](https://podcasters.spotify.com/pod/show/iranthinktanks/episodes/ep-e1m2q40){:target="_blank" rel="noopener"}
 - [رشد اقتصادی بندر کُنگ با وجود بحران آب](https://podcasters.spotify.com/pod/show/iranthinktanks/episodes/ep-e1lq61a){:target="_blank" rel="noopener"}

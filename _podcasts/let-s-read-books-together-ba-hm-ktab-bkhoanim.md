@@ -27,10 +27,9 @@ published: true
 در هر برنامه یک داستان فارسی را می شنوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [با هم کتاب بخوانیم - معرفی کتاب جانستان کابلستان](https://radioiranshahr.org/item/bookreading568/?la=fa){:target="_blank" rel="noopener"}
-- [با هم کتاب بخوانیم - معرفی کتاب جانستان کابلستان](https://radioiranshahr.org/item/bookreading568/?la=fa){:target="_blank" rel="noopener"}
-- [با هم کتاب بخوانیم - معرفی کتاب جانستان کابلستان](https://radioiranshahr.org/item/bookreading568/?la=fa){:target="_blank" rel="noopener"}
+- [با هم کتاب بخوانیم - نمایشنامه متولد هزار و سیصد و شصت و یک، اثر از نغمه ثمینی](https://radioiranshahr.org/item/bookreading553/?la=fa){:target="_blank" rel="noopener"}
+- [با هم کتاب بخوانیم - شوهر آمریکایی](https://radioiranshahr.org/item/bookreading550/?la=fa){:target="_blank" rel="noopener"}
 
 ---
 

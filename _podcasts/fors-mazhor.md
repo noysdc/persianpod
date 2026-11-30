@@ -26,7 +26,6 @@ published: true
 می‌خواهیم نشان دهیم که در میانه جنگ، زندگی جریان دارد. هشت شب فورس‌ماژور, نسخه لایت مجله خبری هشت شب است که در قطعی اینترنت و شرایط جنگی به صورت آنلاین ضبط و...
 
 ## تازه‌ترین قسمت‌ها
-
 - [بازهم ترامپ و ضرب‌العجل تکراری برای توافق یا جنگ | مجله خبری هشت‌ شب](https://www.spreaker.com/episode/bazhm-tramp-w-drb-al-jl-tkrary-bray-twafq-ya-jng-mjlh-khbry-hsht-shb--74941157){:target="_blank" rel="noopener"}
 - [جهنم تیم ملی در سیاتل | مجله خبری هشت شب](https://www.spreaker.com/episode/jhnm-tym-mly-dr-syatl-mjlh-khbry-hsht-shb--74940372){:target="_blank" rel="noopener"}
 - [حل اختلافات با چاقوکشی | مجله خبری هشت شب](https://www.spreaker.com/episode/hl-akhtlafat-ba-chaqwkshy-mjlh-khbry-hsht-shb--74940369){:target="_blank" rel="noopener"}

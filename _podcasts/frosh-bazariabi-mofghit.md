@@ -25,7 +25,6 @@ published: true
 ارائه مطالب و پادکست های آموزشی، با ما همراه باشید تا بصورت هفتگی و قدم به قدم با هنر فروش، بازاریابی، مذاکره و موفقیت فردی آشنا شویم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [تکنیک تایید اجتماعی در مذاکره فروش و متقاعد سازی](https://podcasters.spotify.com/pod/show/mahdimohseni/episodes/ep-edgam8){:target="_blank" rel="noopener"}
 - [تکنیک فروشندگی و بازاریابی جواب های مثبت پی در پی](https://podcasters.spotify.com/pod/show/mahdimohseni/episodes/ep-ecrnup){:target="_blank" rel="noopener"}
 - [آموزش بازاریابی - قسمت دوم](https://podcasters.spotify.com/pod/show/mahdimohseni/episodes/--ecp3nn){:target="_blank" rel="noopener"}

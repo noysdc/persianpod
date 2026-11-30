@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- نميتونم کسي که دوسش داشتم رو فراموش کنم
-- ناتوانی در خروج از رابطه عاطفی
-- معنی عشق چیست
+- [نميتونم کسي که دوسش داشتم رو فراموش کنم](https://s3.castbox.fm/fd/35/1f/220d10412cbf574ff0b83c4a19.mp3){:target="_blank" rel="noopener"}
+- [ناتوانی در خروج از رابطه عاطفی](https://s3.castbox.fm/11/f7/24/3cc4064ee5921ceb3f1faf287b.mp3){:target="_blank" rel="noopener"}
+- [معنی عشق چیست](https://s3.castbox.fm/c9/a2/59/ba5f5344969707a0cee1a497a3.mp3){:target="_blank" rel="noopener"}
 
 ---
 

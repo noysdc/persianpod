@@ -26,7 +26,6 @@ published: true
 ما در پادکست بازجو، هر بار داستان یک پرونده جنایی واقعی را برای شما تعریف می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [سینمای شیطان ۳ - خاطرات مکتوب!](https://shows.acast.com/bazjoo-podcast/episodes/devils-cinema-3){:target="_blank" rel="noopener"}
 - [سینمای شیطان ۲ - نزدیک بود!](https://shows.acast.com/bazjoo-podcast/episodes/devils-cinema-2){:target="_blank" rel="noopener"}
 - [سینمای شیطان ۱ - آن که فرار کرد](https://shows.acast.com/bazjoo-podcast/episodes/devils-cinema-1){:target="_blank" rel="noopener"}

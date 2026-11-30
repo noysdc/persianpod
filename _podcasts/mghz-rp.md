@@ -25,10 +25,9 @@ published: true
 تفسیر | فول آرشیو | بیوگرافی | رپ فارسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بیلیط از فدائی](https://www.maqzrap.com/bilit-fadaei/){:target="_blank" rel="noopener"}
-- [کولی از فدائی](https://www.maqzrap.com/koli-fadaei/){:target="_blank" rel="noopener"}
-- [آبی قرمز از فدائی](https://www.maqzrap.com/abi-ghermez-fadaei/){:target="_blank" rel="noopener"}
+- [مجموعه رند از فدائی](https://www.maqzrap.com/fadaei-rend/){:target="_blank" rel="noopener"}
+- [ما یادمون نمی‌ره از فدائی](https://www.maqzrap.com/fadaei-ma-yademoon-nemire/){:target="_blank" rel="noopener"}
+- [کمین از فدائی و شاپور](https://www.maqzrap.com/fadaei-shapur-kamin/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 «اینجا می‌ریم سراغ جنایات واقعی. با هم دنبال این می‌گردیم که چی باعث می‌شه یه نفر دست به جنایت بزنه و همه‌چی از کجا شروع می‌شه.»
 
 ## تازه‌ترین قسمت‌ها
-
-- [بیست و چهار | فرشته ی مرگ](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/e522547e-e904-4fb1-a3d8-fdfd636c3647){:target="_blank" rel="noopener"}
-- [بیست و سه | خانه ی دروغ](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/23c3bc61-5d01-4395-8794-0a024c2f11dc){:target="_blank" rel="noopener"}
-- [بیست و دو | سریال دوگانگی،قسمت آخر : جولیا](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/50419490-aebc-4ece-ba0e-e81b096aef5f){:target="_blank" rel="noopener"}
+- [بیست و هشت | سریال پروفایل | فصل اول ، قسمت اخر : کنترل](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/6d77dfdb-d4d5-43dc-960e-3c57b371dd6f){:target="_blank" rel="noopener"}
+- [بیست و هفت | سریال پروفایل | فصل اول ، قسمت دوم : انباری](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/fbe5f0b6-6655-4c62-bf34-b0025e40f3d7){:target="_blank" rel="noopener"}
+- [بیست و شش | سریال پروفایل | فصل اول ، قسمت اول: دختران](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/551af2bb-b27d-4303-93ee-258aad18ca0a){:target="_blank" rel="noopener"}
 
 ---
 

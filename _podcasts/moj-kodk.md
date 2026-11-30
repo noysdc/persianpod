@@ -27,7 +27,6 @@ published: true
 دنیا را کودکانه ببینیم...
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست هجدهم - مادر شاغل؛ چالش برنامه های شخصی و برنامه بچه ها](https://podcasters.spotify.com/pod/show/mojekoodak/episodes/--evr2sb){:target="_blank" rel="noopener"}
 - [پادکست هفدهم - کلاس اول، نقطه‌ی عطفی در زندگی بچه‌ها](https://podcasters.spotify.com/pod/show/mojekoodak/episodes/--etaij2){:target="_blank" rel="noopener"}
 - [پادکست شانزدهم - یاد بگیریم چطوری برای خودمون و بچه ها برنامه ریزی مشترک داشته باشیم...](https://podcasters.spotify.com/pod/show/mojekoodak/episodes/--ertiht){:target="_blank" rel="noopener"}

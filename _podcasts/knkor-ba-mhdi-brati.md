@@ -26,7 +26,6 @@ published: true
 این قسمت در مورد داشتن هدف در کنکور با شما صحبت کردیم .و اینکه هدف واقعی چگونه باید باشد و چرا باید دلایل هدف نوشته شود
 
 ## تازه‌ترین قسمت‌ها
-
 - [اهمیت خواب در کنکور و چگونگی تنظیم خواب در سال کنکور](https://podcasters.spotify.com/pod/show/konkourmehdibarati/episodes/ep-eobefg){:target="_blank" rel="noopener"}
 - [چگونه خلاصه نویسی و مرور کنیم](https://podcasters.spotify.com/pod/show/konkourmehdibarati/episodes/ep-eoa628){:target="_blank" rel="noopener"}
 - [تبلیغات کنکوری تا چه اندازه درست هستند؟](https://podcasters.spotify.com/pod/show/konkourmehdibarati/episodes/ep-emi59t){:target="_blank" rel="noopener"}

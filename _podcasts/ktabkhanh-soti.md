@@ -27,10 +27,9 @@ published: true
 کتابخانه صوتی راتا، هر هفته سه‌شنبه‌ها و پنج‌شنبه‌ها یک کتاب صوتی را منتشر می‌کند. کتاب‌ها با اجازه‌ ناشر منتشر می‌شود و می‌توانید آن را به صورت قانونی گوش دهید. تماس برای اطلاعات بیشتر:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [فیل - بخش ۲](https://www.spreaker.com/episode/fyl-bkhsh-2--75478512){:target="_blank" rel="noopener"}
-- [فیل - بخش ۱](https://www.spreaker.com/episode/fyl-bkhsh-1--75478517){:target="_blank" rel="noopener"}
-- [من؟ من با همه فرق می‌کنم](https://www.spreaker.com/episode/mn-mn-ba-hmh-frq-my-knm--75478519){:target="_blank" rel="noopener"}
+- [آنجا که تمام می‌شود، پیدایم کن (بخش سوم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-swm--76280881){:target="_blank" rel="noopener"}
+- [آنجا که تمام می‌شود، پیدایم کن (بخش دوم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-dwm--76280874){:target="_blank" rel="noopener"}
+- [آنجا که تمام می‌شود، پیدایم کن (بخش اول)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-awl--76280869){:target="_blank" rel="noopener"}
 
 ---
 

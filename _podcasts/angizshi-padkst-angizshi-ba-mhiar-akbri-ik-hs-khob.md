@@ -27,10 +27,9 @@ published: true
 دانلود انبوهی از پادکست های انگیزشی مهیار اکبری فایل های صوتی انگیزشی و ویس های انگیزشی از سایت و چنل تلگرام یک حس خوب. وبسایت حس با انبوهی از مطالب الهام بخش : website : yekhesekhob.com کانال رویایی حس در تلگرام : telegram : t.me/yekhesekhob اینستاگرام حس با کلی عکس نوشته شیک الهام بخش :‌ insta : instagram.com/yekhesekhob
 
 ## تازه‌ترین قسمت‌ها
-
+- [انتهای شب وقت تصمیم های بزرگ جسورانس پادکست انگیزشی](https://podcasters.spotify.com/pod/show/yekhesekhob/episodes/ep-e3t13se){:target="_blank" rel="noopener"}
 - [پاشو همین حالا واسه همیشه از منطقه امنت بزن بیرون! پادکست انگیزشی درجه یک](https://podcasters.spotify.com/pod/show/yekhesekhob/episodes/ep-e2nu1uh){:target="_blank" rel="noopener"}
 - [تلاشتو بکن کافیتو بخور و همه چیو بسپار به زمان... پادکست انگیزشی بی نظیر](https://podcasters.spotify.com/pod/show/yekhesekhob/episodes/ep-e26dfq5){:target="_blank" rel="noopener"}
-- [رهایی... واسه وقتایی که حالت بده بهش گوش کن... پادکست انگیزشی احساسی](https://podcasters.spotify.com/pod/show/yekhesekhob/episodes/ep-e1raecs){:target="_blank" rel="noopener"}
 
 ---
 

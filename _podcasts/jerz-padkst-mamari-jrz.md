@@ -27,10 +27,9 @@ published: true
 گفتگویی دوستانه با مهمانان راجع به معماری و مسائل پیرامونش با میزبانی محمدرضا کهزادی و آرش اسعدی نسخه ویدئویی پادکست ها در یوتیوب https://www.youtube.com/channel/UCpjXczV4qnGINzdK-sFzXGw
 
 ## تازه‌ترین قسمت‌ها
-
-- JERZ 2-8 | کارفرمای جهنمی
-- JERZ 2-7 | هجرت
-- JERZ 2-6 | ویلای امروز
+- [JERZ 2-8 |  کارفرمای جهنمی](https://s3.castbox.fm/cb/fd/0d/7d3c9448c0bf7bb15402b38385.mp3){:target="_blank" rel="noopener"}
+- [JERZ 2-7 |  هجرت](https://s3.castbox.fm/10/d9/36/c7c8e84d3290e92a164363ed91.mp3){:target="_blank" rel="noopener"}
+- [JERZ 2-6 |  ویلای امروز](https://s3.castbox.fm/d1/14/20/81e4f5439399d9b14acc3a5158.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 جایی برای به اشتراک گذاشتن نظرات، تجربه ها و ایده ها گفتگوهایی ساده اما عمیق بدون قضاوت، بدون تعصب و بدون نصیحت
 
 ## تازه‌ترین قسمت‌ها
-
-- [عکاسی](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3cl8p2){:target="_blank" rel="noopener"}
-- [روابط سمی](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3bbm7c){:target="_blank" rel="noopener"}
-- [ترس](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3aduls){:target="_blank" rel="noopener"}
+- [تاجر مرگ](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3p1hnf){:target="_blank" rel="noopener"}
+- [فریدا کالو](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3o9muk){:target="_blank" rel="noopener"}
+- [نیکولا تسلا](https://podcasters.spotify.com/pod/show/nimchasht6/episodes/ep-e3nkbej){:target="_blank" rel="noopener"}
 
 ---
 

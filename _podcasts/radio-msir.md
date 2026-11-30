@@ -27,10 +27,9 @@ published: true
 رادیو مسیر پادکستی راجع به مدرنیته و صورت بندی های جوامع مدرن با نگاهی جامعه است.”Radio Masir” is a podcast that explores modernity and the structures of modern societies, with a sociological perspective.تهیه متن و اجرا: علی بیغش
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو مسیر ۱۳: هنر وجدان جمعی (۳)](https://www.spreaker.com/podcast/radio-masir-radyw-msyr--6601338){:target="_blank" rel="noopener"}
-- [رادیو مسیر۱۲: هنر و وجدان جمعی (۲)](https://www.spreaker.com/podcast/radio-masir-radyw-msyr--6601338){:target="_blank" rel="noopener"}
-- [رادیو مسیر۱۱: هنر و وجدان جمعی (۱)](https://www.spreaker.com/podcast/radio-masir-radyw-msyr--6601338){:target="_blank" rel="noopener"}
+- [رادیو مسیر (۱۵): هنر و وجدان جمعی (۵)](https://rss.audiyacreators.one/cmirqtt2n505fp7x9hdrj){:target="_blank" rel="noopener"}
+- [رادیو مسیر (14)؛ هنر و وجدان جمعی (4)](https://rss.audiyacreators.one/cmirqtt2n505fp7x9hdrj){:target="_blank" rel="noopener"}
+- [رادیو مسیر ۱۳: هنر وجدان جمعی (۳)](https://rss.audiyacreators.one/cmirqtt2n505fp7x9hdrj){:target="_blank" rel="noopener"}
 
 ---
 

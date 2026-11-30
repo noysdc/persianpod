@@ -26,7 +26,6 @@ published: true
 پادکست رپاپ، خلاصه کتاب هایی در حوزه تاریخ
 
 ## تازه‌ترین قسمت‌ها
-
 - [تاریخچه بلاهت](https://shows.acast.com/wrapup-podcast/episodes/6adcf142d39b76001f540924){:target="_blank" rel="noopener"}
 - [شهر فرنگ اروپا](https://shows.acast.com/wrapup-podcast/episodes/6aac01914cef87591d880bc8){:target="_blank" rel="noopener"}
 - [سیاست](https://shows.acast.com/wrapup-podcast/episodes/6a7085032031aa1a28d4fa2c){:target="_blank" rel="noopener"}

@@ -25,10 +25,9 @@ published: true
 سایت کودکان و مادران
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانلود قصه صوتی شغال رنگین از سری قصه های مثنوی](http://www.istgahekoodak.ir/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d9%82%d8%b5%d9%87-%d8%b5%d9%88%d8%aa%db%8c-%d8%b4%d8%ba%d8%a7%d9%84-%d8%b1%d9%86%da%af%db%8c%d9%86-%d8%a7%d8%b2-%d8%b3%d8%b1%db%8c-%d9%82%d8%b5%d9%87-%d9%87%d8%a7/){:target="_blank" rel="noopener"}
-- [قصه صوتی لانه جدید سنجاب کوچولو](http://www.istgahekoodak.ir/%d9%82%d8%b5%d9%87-%d8%b5%d9%88%d8%aa%db%8c-%d9%84%d8%a7%d9%86%d9%87-%d8%ac%d8%af%db%8c%d8%af-%d8%b3%d9%86%d8%ac%d8%a7%d8%a8-%da%a9%d9%88%da%86%d9%88%d9%84%d9%88/){:target="_blank" rel="noopener"}
-- [قصه صوتی مرغ تخم طلا با صدای فاطمه عرب](http://www.istgahekoodak.ir/%d9%82%d8%b5%d9%87-%d8%b5%d9%88%d8%aa%db%8c-%d9%85%d8%b1%d8%ba-%d8%aa%d8%ae%d9%85-%d8%b7%d9%84%d8%a7-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d9%81%d8%a7%d8%b7%d9%85%d9%87-%d8%b9%d8%b1%d8%a8/){:target="_blank" rel="noopener"}
+- [دانلود قصه صوتی آوازه‌ خوان‌های شهر قصه؛ نوارقصه قدیمی ۴۸ داستان(سوپر اسکوپ)](https://www.istgahekoodak.ir/avazkhanhaye-shahre-ghese/){:target="_blank" rel="noopener"}
+- [دانلود قصه صوتی زورو 48 داستان (قدیمی و نوستالژیک)](https://www.istgahekoodak.ir/zorro-48-dastan-audio-story/){:target="_blank" rel="noopener"}
+- [دانلود قصه صوتی شغال رنگین از سری قصه های مثنوی](https://www.istgahekoodak.ir/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d9%82%d8%b5%d9%87-%d8%b5%d9%88%d8%aa%db%8c-%d8%b4%d8%ba%d8%a7%d9%84-%d8%b1%d9%86%da%af%db%8c%d9%86-%d8%a7%d8%b2-%d8%b3%d8%b1%db%8c-%d9%82%d8%b5%d9%87-%d9%87%d8%a7/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 اینجا شعرهای دکتر رضا براهنی را با صدای خودش خواهیم شنید.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzk
 
 ## تازه‌ترین قسمت‌ها
-
+- [رضا براهنی | مختاری (مرثیه)](https://shenoto.com/album/podcast/1855213/%D8%B1%D8%B6%D8%A7%20%D8%A8%D8%B1%D8%A7%D9%87%D9%86%DB%8C%20%7C%20%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C%20%28%D9%85%D8%B1%D8%AB%DB%8C%D9%87%29){:target="_blank" rel="noopener"}
+- [رضا براهنی | نیامد](https://shenoto.com/album/podcast/1070202/%D8%B1%D8%B6%D8%A7%20%D8%A8%D8%B1%D8%A7%D9%87%D9%86%DB%8C%20%7C%20%D9%86%DB%8C%D8%A7%D9%85%D8%AF){:target="_blank" rel="noopener"}
 - [رضا براهنی | دست‌هایی شبیه بوسه](https://shenoto.com/album/podcast/323842/%D8%B1%D8%B6%D8%A7%20%D8%A8%D8%B1%D8%A7%D9%87%D9%86%DB%8C%20%7C%20%D8%AF%D8%B3%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%DB%8C%20%D8%B4%D8%A8%DB%8C%D9%87%20%D8%A8%D9%88%D8%B3%D9%87){:target="_blank" rel="noopener"}
-- [رضا براهنی | زلال](https://shenoto.com/album/podcast/319172/%D8%B1%D8%B6%D8%A7%20%D8%A8%D8%B1%D8%A7%D9%87%D9%86%DB%8C%20%7C%20%D8%B2%D9%84%D8%A7%D9%84){:target="_blank" rel="noopener"}
-- [رضا براهنی | آرابا (گاری)](https://shenoto.com/album/podcast/319147/%D8%B1%D8%B6%D8%A7%20%D8%A8%D8%B1%D8%A7%D9%87%D9%86%DB%8C%20%7C%20%D8%A2%D8%B1%D8%A7%D8%A8%D8%A7%20(%DA%AF%D8%A7%D8%B1%DB%8C)){:target="_blank" rel="noopener"}
 
 ---
 

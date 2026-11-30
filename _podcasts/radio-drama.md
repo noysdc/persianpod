@@ -25,10 +25,9 @@ published: true
 روی موج پردیس تئاتر تهران... 🎭" رادیو دراما "از جمله فعالیت های پردیس تئاتر تهران در فضای مجازی با هدف ارتقا سطح کیفی و کمی اوقات فراغت مخاطبین خود می باشد.
 
 ## تازه‌ترین قسمت‌ها
-
-- نمایش رادیوئی
-- نمایش رادیوئی
-- نمایش رادیوئی
+- [نمایش رادیوئی](https://s3.castbox.fm/dc/b6/4a/18fe7c41b79300acef8bb071a2.mp3){:target="_blank" rel="noopener"}
+- [نمایش رادیوئی](https://s3.castbox.fm/9b/70/fa/e007ae43e6bb6df60a3058e32b.mp3){:target="_blank" rel="noopener"}
+- [نمایش رادیوئی](https://s3.castbox.fm/16/fc/36/05434b45339efba3882d22bf12.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 به پادکست بخش فارسی کلیسای FeG خوش آمدید. هدف از این درسها، شناخت بیشتر و‌عمیقتر شخص عیسی مسیح هست و همچنین آشنایی با نحوه مطالعه کتاب مقدس. این درسها طی سالهای 2011 تاکنون در بخش فارسی کلیسای إ FeG گیسن جمع آوری شده است. آدرس کلیسا: Freie evangelische Gemeinde Gießen Talstraße 14-16 35394 Gießen Telegram: @feggiessen
 
 ## تازه‌ترین قسمت‌ها
-
 - [ادونت و شاه جلال](https://podcasters.spotify.com/pod/show/feggiessenbakhshefarsi/episodes/ep-e2s13op){:target="_blank" rel="noopener"}
 - [امید امن- اوّل پطرس باب ۱ آیات ۳ تا ۵](https://podcasters.spotify.com/pod/show/feggiessenbakhshefarsi/episodes/--e2s11b7){:target="_blank" rel="noopener"}
 - [رستاخیز مسیح- اول قرنتیان باب ۱۵ آیات ۳ تا ۸](https://podcasters.spotify.com/pod/show/feggiessenbakhshefarsi/episodes/--e2s1181){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 کتاب صوتی «تنهای تنها» به کوشش مرتضی قاضی کاری از دانش آموزان دبیرستان مفید قم تقدیم به 68 شهید دبیرستان مفید
 
 ## تازه‌ترین قسمت‌ها
-
 - [معرفی کتاب صوتی تنهای تنها](https://podcasters.spotify.com/pod/show/tanhatanhasoti/episodes/ep-eoljou){:target="_blank" rel="noopener"}
 - [تنهای تنها (قسمت آخر)](https://podcasters.spotify.com/pod/show/tanhatanhasoti/episodes/ep-ehrq5b){:target="_blank" rel="noopener"}
 - [تنهای تنها (قسمت ۶۴)](https://podcasters.spotify.com/pod/show/tanhatanhasoti/episodes/ep-ehrq3k){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 پادکست مشاوره روانشناسی ارائه شده توسط دکتر فهیمه رضایی متخصص روانشناس با مدرک دکترای روانشناسی بالینی از دهلی نو پادکست های صوتی در زمینه های سلامتی روحی روانی، بهزیستی و درمان مشکلات و مسائل خلقی شیوه های فرزندپروری، شیوه های خود مراقبتی، بهبود عزت نفس و اعتماد به نفس راهکارها و تکنیک های کاهش اضطراب، وسواس و استرس و ... برطرف کردن مشکلات فردی، خانواده و اجتماعی مشکلات جنسی، اعتیاد ، مشکلات جوانان و نوجوانان زوج درمانی، روانشناسی رابطه، مشاوره ازدواج، روانشناسی خیانت
 
 ## تازه‌ترین قسمت‌ها
-
-- [چگونه از خیانت در زندگی مشترک خود پیشگیری کنیم](https://anchor.fm/drfahimeh-rezaei/episodes/ep-e1f4o99){:target="_blank" rel="noopener"}
-- [پادکست مشاوره با موضوع عواقب شرمگین کردن فرزندان](https://anchor.fm/drfahimeh-rezaei/episodes/ep-e1emt3e){:target="_blank" rel="noopener"}
-- [عشق یک طرفه | آیا عشق یک طرفه باعث حفظ رابطه می شود](https://anchor.fm/drfahimeh-rezaei/episodes/ep-e1e408a){:target="_blank" rel="noopener"}
+- [چگونه از خیانت در زندگی مشترک خود پیشگیری کنیم](https://podcasters.spotify.com/pod/show/drfahimeh-rezaei/episodes/ep-e1f4o99){:target="_blank" rel="noopener"}
+- [پادکست مشاوره با موضوع عواقب شرمگین کردن فرزندان](https://podcasters.spotify.com/pod/show/drfahimeh-rezaei/episodes/ep-e1emt3e){:target="_blank" rel="noopener"}
+- [عشق یک طرفه | آیا عشق یک طرفه باعث حفظ رابطه می شود](https://podcasters.spotify.com/pod/show/drfahimeh-rezaei/episodes/ep-e1e408a){:target="_blank" rel="noopener"}
 
 ---
 

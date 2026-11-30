@@ -26,10 +26,9 @@ published: true
 اینجا قراره با خودمون آشتی کنیم، ذهنمون رو آروم کنیم و شادی و آرامش واقعی رو از درون تجربه کنیم. 💛
 
 ## تازه‌ترین قسمت‌ها
-
+- [شش ستون عزت نفس، جلسه ششم ؛ صداقت با خودم](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b000a7e322405712c94dcda){:target="_blank" rel="noopener"}
+- [شش ستون عزت نفس، جلسه پنجم ؛ هدف زندگیم](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0005ca357d3a43adf8ddaf){:target="_blank" rel="noopener"}
 - [شش ستون عزت نفس، جلسه چهارم ؛ ابراز وجود](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0000fa11cce4ba9637ec75){:target="_blank" rel="noopener"}
-- [شش ستون عزت نفس، جلسه سوم ؛ مسئولیتش با منه](https://shows.acast.com/thhn-aram-o-khlak/episodes/6afdb775f1d98ec6b531d86f){:target="_blank" rel="noopener"}
-- [شش ستون عزت نفس، جلسه دوم؛ پذیرفتن و بغل کردن خودِ واقعی‌مون](https://shows.acast.com/thhn-aram-o-khlak/episodes/6afb26a34d3a0f0d90d40e4c){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 پاسکال یه پادکسته که تو هر اپیزود به معرفی یکی از افراد جوون که در حرفه‌ی خودش موفقه می‌پردازه.
 
 ## تازه‌ترین قسمت‌ها
-
-- [Election 2020 Special Live with StringCast](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/Election-2020-Special-Live-with-StringCast-em4ja1){:target="_blank" rel="noopener"}
-- [Jelena Ostapenko | یلنا اوستاپنکو](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/Jelena-Ostapenko-ekkmbg){:target="_blank" rel="noopener"}
-- [Nick D'Aloisio | نیک دالویسیو](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/Nick-DAloisio-ejtdcv){:target="_blank" rel="noopener"}
+- [Election 2020 Special \[Live with StringCast\]](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/Election-2020-Special-Live-with-StringCast-em4ja1){:target="_blank" rel="noopener"}
+- [Malala Yousafzai | ملاله یوسف‌زی](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/Malala-Yousafzai-ejlkhi){:target="_blank" rel="noopener"}
+- [PewDiePie | پیودی‌پای](https://podcasters.spotify.com/pod/show/pascalpodcast/episodes/PewDiePie-ejlkhf){:target="_blank" rel="noopener"}
 
 ---
 

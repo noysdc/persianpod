@@ -27,10 +27,9 @@ published: true
 نور را به جامعه میبخشند
 
 ## تازه‌ترین قسمت‌ها
-
-- [WOH-Women of Hope - 612](https://pod.co/pwr/woh-women-of-hope-612){:target="_blank" rel="noopener"}
-- [WOH-Women of Hope - 611](https://pod.co/pwr/woh-women-of-hope-611){:target="_blank" rel="noopener"}
-- [WOH-Women of Hope - 610](https://pod.co/pwr/woh-women-of-hope-610){:target="_blank" rel="noopener"}
+- [تسلی خداوند](https://persianworldradio.com/index.php/podcasts/){:target="_blank" rel="noopener"}
+- [زن تنهای روستایی](https://persianworldradio.com/index.php/podcasts/){:target="_blank" rel="noopener"}
+- [سالاد شیرازی](https://persianworldradio.com/index.php/podcasts/){:target="_blank" rel="noopener"}
 
 ---
 

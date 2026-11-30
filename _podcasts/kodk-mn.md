@@ -26,10 +26,9 @@ published: true
 شعر، قصه و مطالب قشنگ برای فرشته‌های کوچیکمون 😍
 
 ## تازه‌ترین قسمت‌ها
-
-- قصه موش و شتر
-- قصه ماهی دیل
-- قصه پر کاه - زغال و لوبیا
+- [قصه موش و شتر](https://s3.castbox.fm/1d/f1/4c/a0b7ea4542b957dac0319ce215.mp3){:target="_blank" rel="noopener"}
+- [قصه ماهی دیل](https://s3.castbox.fm/0c/da/d1/7c2ac7462a9ebdfee9a73bfedb.mp3){:target="_blank" rel="noopener"}
+- [قصه پر کاه - زغال و لوبیا](https://s3.castbox.fm/ee/04/ee/7092734f7c8853fd94182b16b7.mp3){:target="_blank" rel="noopener"}
 
 ---
 

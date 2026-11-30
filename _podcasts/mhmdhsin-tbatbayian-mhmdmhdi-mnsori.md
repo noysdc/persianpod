@@ -27,10 +27,9 @@ published: true
 گوش بده یاد بگیر حرف بزن
 
 ## تازه‌ترین قسمت‌ها
-
-- S2 E06.mp3
-- S2 E05.mp3
-- S2 E04.mp3
+- [Useful Phrases Season 2 - S2 E06.mp3](https://shenoto.com/album/podcast/123114/Useful%20Phrases%20Season%202%20-%20S2%20E06.mp3){:target="_blank" rel="noopener"}
+- [Useful Phrases Season 2 - S2 E05.mp3](https://shenoto.com/album/podcast/123202/Useful%20Phrases%20Season%202%20-%20S2%20E05.mp3){:target="_blank" rel="noopener"}
+- [Useful Phrases Season 2 - S2 E04.mp3](https://shenoto.com/album/podcast/123178/Useful%20Phrases%20Season%202%20-%20S2%20E04.mp3){:target="_blank" rel="noopener"}
 
 ---
 

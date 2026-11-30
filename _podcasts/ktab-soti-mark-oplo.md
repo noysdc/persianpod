@@ -26,7 +26,6 @@ published: true
 باشنیدن این کتاب لذتی دلنشین راتجربه کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [لبنان](https://podcasters.spotify.com/pod/show/samira-mohammadi5/episodes/ep-e180mmu){:target="_blank" rel="noopener"}
 - [بخش دوم/لبنان](https://podcasters.spotify.com/pod/show/samira-mohammadi5/episodes/ep-e17uobn){:target="_blank" rel="noopener"}
 - [لبنان](https://podcasters.spotify.com/pod/show/samira-mohammadi5/episodes/ep-e17pqgv){:target="_blank" rel="noopener"}

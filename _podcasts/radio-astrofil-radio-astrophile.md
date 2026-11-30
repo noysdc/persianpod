@@ -27,7 +27,6 @@ published: true
 پادکست رادیواستروفیل؛ تهیه‌شده توسط کانون نجوم دانشگاه صنعتی امیرکبیر استروفیل از دو کلمه astro و phile تشکیل شده و به معنای «شخص عاشق نجوم» است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهاردهم - ارباب حلقه‌ها](https://podcasters.spotify.com/pod/show/radioastrophile/episodes/--e17pu2j){:target="_blank" rel="noopener"}
 - [قسمت سیزدهم - خدای خدایان (۲)](https://podcasters.spotify.com/pod/show/radioastrophile/episodes/--evdtk4){:target="_blank" rel="noopener"}
 - [قسمت دوازدهم - خدای خدایان (۱)](https://podcasters.spotify.com/pod/show/radioastrophile/episodes/--emu6hc){:target="_blank" rel="noopener"}

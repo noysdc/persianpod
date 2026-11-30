@@ -27,7 +27,6 @@ published: true
 رادیو روایت تحلیل و روایت رخدادهای جامعه از منظر امام
 
 ## تازه‌ترین قسمت‌ها
-
 - [خدمت به مردم، ذات طلبگی](https://shenoto.com/album/podcast/288095/%D8%AE%D8%AF%D9%85%D8%AA%20%D8%A8%D9%87%20%D9%85%D8%B1%D8%AF%D9%85%D8%8C%20%D8%B0%D8%A7%D8%AA%20%D8%B7%D9%84%D8%A8%DA%AF%DB%8C){:target="_blank" rel="noopener"}
 - [نقش الگو در هویت طلبه](https://shenoto.com/album/podcast/285006/%D9%86%D9%82%D8%B4%20%D8%A7%D9%84%DA%AF%D9%88%20%D8%AF%D8%B1%20%D9%87%D9%88%DB%8C%D8%AA%20%D8%B7%D9%84%D8%A8%D9%87){:target="_blank" rel="noopener"}
 - [پادکست حجره - 2|7 : نُقْطِه سَرِ خَطْ](https://shenoto.com/album/podcast/266406/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AD%D8%AC%D8%B1%D9%87%20-%202%7C7%20:%20%D9%86%D9%8F%D9%82%D9%92%D8%B7%D9%90%D9%87%20%D8%B3%D9%8E%D8%B1%D9%90%20%D8%AE%D9%8E%D8%B7%D9%92){:target="_blank" rel="noopener"}

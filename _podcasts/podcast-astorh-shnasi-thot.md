@@ -26,10 +26,9 @@ published: true
 پادکست "تحوت" سفری اسرارآمیز به دنیای اسطوره‌هاست؛ جایی که افسانه‌های کهن با تحلیل‌های تخصصی گره می‌خورند. از خدایان فراموش‌شده تا رمز و رازهای پنهان در داستان‌های اساطیری، هر قسمت پرده از لایه‌های ناشناخته‌ی اسطوره‌شناسی برمی‌دارد. اگر به تاریخ، روایت‌های نمادین و رمزگشایی از اسطوره‌ها علاقه‌مندید، این پادکست برای شماست.آدرس سایت پادکست: thothpodcast.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [تاریخ جادوگری - قسمت پایانی - جادو در سینما](https://thothpodcast.com/){:target="_blank" rel="noopener"}
-- [فصل پنجم - اساطیر هند - رامایانا : نجات 3](https://thothpodcast.com/){:target="_blank" rel="noopener"}
-- [فصل پنجم - اساطیر هند - رامایانا : نجات 2](https://thothpodcast.com/){:target="_blank" rel="noopener"}
+- [فصل پنجم - اساطیر هند - رامایانا : پایان](https://thothpodcast.com/){:target="_blank" rel="noopener"}
+- [فصل پنجم - اساطیر هند - رامایانا : آزادی 2](https://thothpodcast.com/){:target="_blank" rel="noopener"}
+- [فصل پنجم - اساطیر هند - رامایانا : آزادی 1](https://thothpodcast.com/){:target="_blank" rel="noopener"}
 
 ---
 

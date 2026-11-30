@@ -28,7 +28,6 @@ published: true
 ما شکست را نه به عنوان پایان، بلکه به عنوان بخشی از مسیر موفقیت می‌بینیم. با من، مصطفی توحیدی، همراه باشید تا درک جدیدی از شکست‌ها و قدرت نهفته در آن‌ها پیدا کنیم. ما را در شبکه‌های اجتماعی دنبال کنید اینستاگرام: https://www.instagram.com/winratepodcast?igsh=MTduODNrd3VmZHJwcg== تلگرام: https://t.me/+QxUvgdNroUc3Yzk0
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۱۱- رومانی(قسمت اول)؛ سرزمین دراکولا](https://podcasters.spotify.com/pod/show/mostafa-tohidinasab/episodes/--e3ejh9a){:target="_blank" rel="noopener"}
 - [اپیزود ۱۰- جول(قسمت دوم)؛ وقتی شیطان می‌رقصد](https://podcasters.spotify.com/pod/show/mostafa-tohidinasab/episodes/--e3civmf){:target="_blank" rel="noopener"}
 - [اپیزود ۱۰- جول(قسمت اول)؛ دنیای شیرین نیکوتین](https://podcasters.spotify.com/pod/show/mostafa-tohidinasab/episodes/--e3c9kg5){:target="_blank" rel="noopener"}

@@ -28,10 +28,9 @@ published: true
 This is an educational radio to teach people how they can take control of their health. This podcast is for you if you are tired of all the things that you have done for short and temporarily relief and looking for a better answer. Instagram: https://www.instagram.com/superstarmomsYoutube: https://youtube.com/c/DrFarnaz
 
 ## تازه‌ترین قسمت‌ها
-
-- Everything about Menopause | واقعیت ها و افسانه های یائسگی
-- مدیتیشن | Meditation for Pain
-- افسانه های عضلات مرکزی | Myths and Facts about Core Muscles
+- [Everything about Menopause | واقعیت ها و افسانه های یائسگی](https://www.buzzsprout.com/1941797/episodes/10780679-everything-about-menopause.mp3){:target="_blank" rel="noopener"}
+- [مدیتیشن | Meditation for Pain](https://www.buzzsprout.com/1941797/episodes/10666368-meditation-for-pain.mp3){:target="_blank" rel="noopener"}
+- [افسانه های عضلات مرکزی | Myths and Facts about Core Muscles](https://www.buzzsprout.com/1941797/episodes/10585245-myths-and-facts-about-core-muscles.mp3){:target="_blank" rel="noopener"}
 
 ---
 

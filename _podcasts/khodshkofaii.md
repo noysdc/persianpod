@@ -27,10 +27,9 @@ published: true
 دکتر هومن سپنتامهر هر روز صبح در رادیو بامداد یکی از مفاهیم روان‌شناسی را به طور خلاصه توضیح می‌دهند
 
 ## تازه‌ترین قسمت‌ها
-
-- [در یک جلسه تیپیکال روان درمانی چه می گذرد - بخش دوم](http://www.RadioBamdad.com){:target="_blank" rel="noopener"}
-- [در یک جلسه تیپیکال روان درمانی چه می گذرد - بخش اول](http://www.RadioBamdad.com){:target="_blank" rel="noopener"}
-- [ناهنجاری روان تنی](http://www.RadioBamdad.com){:target="_blank" rel="noopener"}
+- [در یک جلسه تیپیکال روان درمانی چه می گذرد - بخش دوم](https://www.radiobamdad.com/khodshekoofaaei){:target="_blank" rel="noopener"}
+- [در یک جلسه تیپیکال روان درمانی چه می گذرد - بخش اول](https://www.radiobamdad.com/khodshekoofaaei){:target="_blank" rel="noopener"}
+- [ناهنجاری روان تنی](https://www.radiobamdad.com/khodshekoofaaei){:target="_blank" rel="noopener"}
 
 ---
 

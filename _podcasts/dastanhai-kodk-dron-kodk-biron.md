@@ -25,10 +25,9 @@ published: true
 داستانهای کوتاه و شیرین با صدای الهام عنبری
 
 ## تازه‌ترین قسمت‌ها
-
-- دوچرخه سواری خانم آرمیتاژ
-- کفشهای گیلاسی
-- پرنده نشسته روی سرت
+- [دوچرخه سواری خانم آرمیتاژ](https://s3.castbox.fm/e7/e8/02/d4553e4548a1c0a18594edaab0.mp3){:target="_blank" rel="noopener"}
+- [کفشهای گیلاسی](https://s3.castbox.fm/6e/f6/12/eaa8e2479e850c2f18e8d4fbe4.mp3){:target="_blank" rel="noopener"}
+- [پرنده نشسته روی سرت](https://s3.castbox.fm/5f/4e/53/88fea84c68bccb47a95a932012.mp3){:target="_blank" rel="noopener"}
 
 ---
 

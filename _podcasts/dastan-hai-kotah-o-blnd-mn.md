@@ -26,7 +26,6 @@ published: true
 اگر به داستان های کوتاه، رمان های مشهور و شنیدنی،کتب انگیزشی منحصربفرد وبالاخص فن شگفت انگیز رمان نویسی علاقه دارید .این پادکست را از دست ندهید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان کوتاه قایق سفید مادرم](https://podcasters.spotify.com/pod/show/saba-mkh/episodes/ep-esii6g){:target="_blank" rel="noopener"}
 - [داستان کوتاه اشکها و لبخندها](https://podcasters.spotify.com/pod/show/saba-mkh/episodes/ep-esonvi){:target="_blank" rel="noopener"}
 - [هنر خوب زندگی کردن(۱)](https://podcasters.spotify.com/pod/show/saba-mkh/episodes/ep-esoq3l){:target="_blank" rel="noopener"}

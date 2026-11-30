@@ -27,7 +27,6 @@ published: true
 بگذار در خلسه ای پوشیده از برزخ که آغشته است به عشق و تنهایی حرف هایی بزنیم و سکوت های مطلق را بشکنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP70 I قهرمان](https://podcasters.spotify.com/pod/show/amir-hossein76/episodes/EP70-I-e2n1157){:target="_blank" rel="noopener"}
 - [EP69 I شیدا](https://podcasters.spotify.com/pod/show/amir-hossein76/episodes/EP69-I-e2mtjhf){:target="_blank" rel="noopener"}
 - [EP68 I صوبر](https://podcasters.spotify.com/pod/show/amir-hossein76/episodes/EP68-I-e2m4tv1){:target="_blank" rel="noopener"}

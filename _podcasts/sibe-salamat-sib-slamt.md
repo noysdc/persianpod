@@ -25,10 +25,9 @@ published: true
 در این پادکست به دانستنیها و تازه های پزشکی می پردازیم
 
 ## تازه‌ترین قسمت‌ها
-
-- Sibe Salamat E90 توهم
-- Sibe Salamat E89 بیماری های عفونی چشم
-- Sibe Salamat E88 واریس
+- [Sibe Salamat E90 توهم](https://s3.castbox.fm/d6/2a/91/addc804ce6809a876c5f8fc6ff.mp3){:target="_blank" rel="noopener"}
+- [Sibe Salamat E89 بیماری های عفونی چشم](https://s3.castbox.fm/cc/63/c8/a6f7b24d7a81f60e380c9560a5.mp3){:target="_blank" rel="noopener"}
+- [Sibe Salamat E88 واریس](https://s3.castbox.fm/3a/fc/9c/a22a2d4613aba1a84cc02c6939.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 ما در لیل داستان کافه‌ها رو از زبون کافه باز‌ترین کافه باز‌ها تعریف می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Cafe Karbon by Paria | کافه کاربُن، پریا](https://podcasters.spotify.com/pod/show/lil-stories/episodes/Cafe-Karbon-by-Paria-e2kmg6o){:target="_blank" rel="noopener"}
 - [Mevon Cafe by Faeghe | کافه موون، فائقه](https://podcasters.spotify.com/pod/show/lil-stories/episodes/Mevon-Cafe-by-Faeghe-e2gsbic){:target="_blank" rel="noopener"}
 - [Persian Cat Museum by Samin | میوزهٔ گربهٔ ایرانی، ثمین](https://podcasters.spotify.com/pod/show/lil-stories/episodes/Persian-Cat-Museum-by-Samin-e2esucb){:target="_blank" rel="noopener"}

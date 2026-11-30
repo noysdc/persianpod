@@ -26,10 +26,9 @@ published: true
 در وسواس جنایت، داستانهای جنایی واقعی را می شنوید. اما نه فقط تحقیقات و مقاله ها، بلکه روایتی داستانی که قصه ای در دل جنایات تاریک داشته باشد. بررسی روانشناسی قاتلها و پیدا کردن مسیری که منتهی به قتل شده است. با من، مهسا، همراه باشید تا در دل تاریکی، روایتی شنیدی و عحیب را شاهد باشید.
 
 ## تازه‌ترین قسمت‌ها
-
+- [اپیزود 12- مردی که از تاریکی می آمد](https://shows.acast.com/crime-obsession/episodes/6b02b50fd0e980d0cfa6e06c){:target="_blank" rel="noopener"}
 - [اپیزود 11- دو جسد، یک قاتل نامرئی- قسمت دوم و پایانی](https://shows.acast.com/crime-obsession/episodes/6adcc25afe64430a935e64bc){:target="_blank" rel="noopener"}
 - [اپیزود 10- دو جسد، یک قاتل نامرئی- قسمت اول](https://shows.acast.com/crime-obsession/episodes/6ad30bd2b9a0305b85833184){:target="_blank" rel="noopener"}
-- [اپیزود 9- من نباید به دنیا می آمدم](https://shows.acast.com/crime-obsession/episodes/6aa64949b54f356fc75301df){:target="_blank" rel="noopener"}
 
 ---
 

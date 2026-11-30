@@ -26,10 +26,9 @@ published: true
 پادکست ویدیو چک با نگاهی طنز به اتفاقات سیاسی و اجتماعی در ایران و جهان جمعه هر هفته از رادیو اس بی سی استرالیا
 
 ## تازه‌ترین قسمت‌ها
-
 - [طنز ویدیوچک-قسمت صد و چهل و هفتم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e205fei){:target="_blank" rel="noopener"}
-- [طنز ویدیوچک-قسمت صد و چهل و ششم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1vptb1){:target="_blank" rel="noopener"}
 - [طنز ویدیوچک-قسمت صد و چهل و پنجم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1vet93){:target="_blank" rel="noopener"}
+- [طنز ویدیوچک-قسمت صد و سی و هشتم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1t57ct){:target="_blank" rel="noopener"}
 
 ---
 

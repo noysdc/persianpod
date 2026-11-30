@@ -26,7 +26,6 @@ published: true
 این پادکست همراه تیچر های خوب ایرانی یا خارجی همراهی میشه و مهمون پادکست ما هستند.ما در این پادکست در دنیایه زبان انگلیسی سفر میکنیم و هدف ما این است که با تبادل نظر و ایده، به درک عمیق‌تری از دنیای اطرافمان برسیم.اینستاگـــــرام آقای زبانیوتیــــــــــوب آقای زبانسایـــــــــــــت آقای زبانکانال تلگرامی آقای زبانaghaye.zabann@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 06 season 2 (گفت و گو با محوریت زبان انگلیسی)](https://www.spreaker.com/episode/episode-06-season-2-gft-w-gw-ba-mhwryt-zban-anglysy--62003359){:target="_blank" rel="noopener"}
 - [Episode 05 season 2 (گفت و گو با محوریت زبان انگلیسی)](https://www.spreaker.com/episode/episode-05-season-2-gft-w-gw-ba-mhwryt-zban-anglysy--62003325){:target="_blank" rel="noopener"}
 - [Episode 04 season 2 (گفت و گو با محوریت زبان انگلیسی)](https://www.spreaker.com/episode/episode-04-season-2-gft-w-gw-ba-mhwryt-zban-anglysy--62003269){:target="_blank" rel="noopener"}

@@ -25,10 +25,9 @@ published: true
 آموزش ان ال پي و مهارت هاي زندگي را با راديو ان ال پي بصورت رايگان تجربه کنيد، لطفا براي دنبال کردن برنامه هاي آموزشي راديو (ان ال پي) اپليکيشن هاي راديو ان ال پی را از طریق اپ استور و گوگل پلی به روي تلفن همراه يا تبلت خود نصب کنيد APP Store: https://apps.apple.com/ee/app/nlp-radio/id1478112458 Google Play Store: https://play.google.com/store/apps/details?id=com.nlp.radio&hl=en_US
 
 ## تازه‌ترین قسمت‌ها
-
-- مهارت های ارتباطی و متقاعد کردن
-- متقاعد کردن و فروش به مشتری های بی پول
-- فروش و متقاعد سازی در خیابان
+- [مهارت های ارتباطی و متقاعد کردن](https://s3.castbox.fm/e9/ce/92/8bbae24868a34bcf55b81fe466.mp3){:target="_blank" rel="noopener"}
+- [متقاعد کردن و فروش به مشتری های بی پول](https://s3.castbox.fm/b1/50/d6/ff987e4388b607a61eb305ff81.mp3){:target="_blank" rel="noopener"}
+- [فروش و متقاعد سازی در خیابان](https://s3.castbox.fm/2d/6e/fb/0bd6004d61ab479dd908276a14.mp3){:target="_blank" rel="noopener"}
 
 ---
 

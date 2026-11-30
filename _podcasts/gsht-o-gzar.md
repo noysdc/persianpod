@@ -27,7 +27,6 @@ published: true
 مینو میرزایی هر هفته در یک گشت و گذار بامدادی، شما را به یک گوشه از جهان می‌برد و از دیدنی‌های آن می‌گوید و از شنیدنی‌هایش، از خوردنی‌ها و خریدنی‌هایش، از تاریخش و از شنیدنی‌هایش
 
 ## تازه‌ترین قسمت‌ها
-
 - [#44 - انگلستان - بخش دوم](https://www.radiobamdad.com/minoo){:target="_blank" rel="noopener"}
 - [#43 - انگلستان - بخش اول](https://www.radiobamdad.com/minoo){:target="_blank" rel="noopener"}
 - [#42 - اتریش - بخش سوم](https://www.radiobamdad.com/minoo){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 سوگنامه: نامه‌ای که در آن اوصاف ماتم و مرثیه ای نوشته باشد. سوگ مادر یادداشت‌های شاهرخ مسکوب برای ادای دین او به مادرش، از میان دفترهای خاطراتِ منتشر نشده و نوشته‌های دیگرش گزیده شده است. این پادکست با روایت دانیال اسماعیلیان از ابتدای زمستان 99 تهیه و تولید شده است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [یادداشت شانزدهم](https://podcasters.spotify.com/pod/show/danialesmaeilian/episodes/ep-epgm73){:target="_blank" rel="noopener"}
-- [یادداشت پانزدهم](https://podcasters.spotify.com/pod/show/danialesmaeilian/episodes/ep-epcusc){:target="_blank" rel="noopener"}
 - [یادداشت چهاردهم](https://podcasters.spotify.com/pod/show/danialesmaeilian/episodes/ep-epb1rc){:target="_blank" rel="noopener"}
+- [یادداشت سیزدهم](https://podcasters.spotify.com/pod/show/danialesmaeilian/episodes/ep-ep7v18){:target="_blank" rel="noopener"}
+- [یادداشت نهم](https://podcasters.spotify.com/pod/show/danialesmaeilian/episodes/ep-ep79j1){:target="_blank" rel="noopener"}
 
 ---
 

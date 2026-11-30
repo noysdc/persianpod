@@ -25,10 +25,9 @@ published: true
 این پادکست ها تعریف اسناد رایج داخل ایران هستش که ما هر کدوم رو جز به جزبراتون تشریح می کنیم...
 
 ## تازه‌ترین قسمت‌ها
-
-- سند المثنی
-- سند تفکیکی
-- سند رهنی
+- [سند المثنی](https://s3.castbox.fm/f7/05/8f/d56a5a4438ac4a597d3bd5eb42.mp3){:target="_blank" rel="noopener"}
+- [سند تفکیکی](https://s3.castbox.fm/73/79/c8/e06d364f3cb4471ea2115dce22.mp3){:target="_blank" rel="noopener"}
+- [سند رهنی](https://s3.castbox.fm/5d/6f/f1/313bfe439c9ebbb6a8b514d80d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

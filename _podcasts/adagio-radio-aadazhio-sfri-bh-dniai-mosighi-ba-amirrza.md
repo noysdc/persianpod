@@ -26,10 +26,9 @@ published: true
 سفر به سرزمین‌های دور و نزدیک در دنیای موسیقی
 
 ## تازه‌ترین قسمت‌ها
-
-- [تور سفر موسیقی_ قسمت چهاردهم_ بخش دوم](https://anchor.fm/amirezabonakdar/episodes/_--_-e18m6tg){:target="_blank" rel="noopener"}
-- [تور سفر موسیقی_ قسمت چهاردهم_ بخش اول](https://anchor.fm/amirezabonakdar/episodes/_--_-e18m6ki){:target="_blank" rel="noopener"}
-- [تور سفر موسیقی_ قسمت سیزدهم_ بخش دوم](https://anchor.fm/amirezabonakdar/episodes/_--_-e13fkuc){:target="_blank" rel="noopener"}
+- [تور سفر موسیقی _ قسمت نوزدهم _بخش اول](https://podcasters.spotify.com/pod/show/amirezabonakdar/episodes/_---_-e1jrb2e){:target="_blank" rel="noopener"}
+- [تور سفر موسیقی _ قسمت هجدهم _بخش دوم](https://podcasters.spotify.com/pod/show/amirezabonakdar/episodes/_---_-e1jravc){:target="_blank" rel="noopener"}
+- [تور سفر موسیقی _ قسمت هجدهم _بخش اول](https://podcasters.spotify.com/pod/show/amirezabonakdar/episodes/_---_-e1jrao2){:target="_blank" rel="noopener"}
 
 ---
 

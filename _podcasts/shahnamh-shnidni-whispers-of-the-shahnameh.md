@@ -26,10 +26,9 @@ published: true
 با خواندن و گزارش از سیروس ملکی With reading and narration by Sirus Maleki
 
 ## تازه‌ترین قسمت‌ها
-
+- [۳۲ لذتِ شعر از کجاست؟ چهار لایهٔ لذت ادبیات شاهنامه خوانی نشست ۳۲ هفت خان رستم](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/ep-e3setg8){:target="_blank" rel="noopener"}
 - [۳۱ - هفت خوان رستم در شاهنامه](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3qmvdj){:target="_blank" rel="noopener"}
 - [حماسه مازندران در شاهنامه۳۰ -کاووس، دیو سپید و کوری سپاه ایران | شاهنامه‌خوانی، نشست سی‌ام](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3qmq52){:target="_blank" rel="noopener"}
-- [شکوه شاهنامه ۲۹--شاهنامه‌خوانی، نشست ۲۹ | پایان پادشاهی کیقباد و آغاز کار کیکاووس؛ آوازِ مازندران](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/---e3ptfjg){:target="_blank" rel="noopener"}
 
 ---
 
