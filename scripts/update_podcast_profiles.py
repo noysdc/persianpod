@@ -314,11 +314,18 @@ def gemini(meta, body, sources, episodes):
     known_ids = {source["id"] for source in sources}
     if not isinstance(addition, str) or not isinstance(used, list) or not used:
         return None, "پیشنهاد فاقد متن تکمیلی یا ارجاع منبع است"
+    if any(not isinstance(item, str) for item in used) or len(set(used)) != len(used):
+        return None, "فهرست شناسه‌های منابع نامعتبر یا تکراری است"
     if not set(used).issubset(known_ids):
         return None, "پیشنهاد به منبع ناشناخته ارجاع داده است"
-    markers = set(re.findall(r"\[(S\d{2})\]", addition))
-    if not markers or not markers.issubset(set(used)):
-        return None, "ارجاع درون‌متنی معتبر در متن تکمیلی وجود ندارد"
+    citation_groups = re.findall(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", addition)
+    markers = set()
+    for group in citation_groups:
+        markers.update(re.findall(r"S\d{2}", group))
+    if not markers or markers != set(used):
+        return None, "ارجاع‌های درون‌متنی با فهرست منابع استفاده‌شده مطابقت ندارند"
+    if re.search(r"(?m)^#{1,6}\s", addition):
+        return None, "بخش تکمیلی نباید عنوان یا ساختار صفحه را بازنویسی کند"
     if URL.search(addition):
         return None, "متن تکمیلی شامل URL است"
     if re.search(r"(?i)\b(?:rss|feed)\b|فید|فایل صوتی|\.mp3|\.m4a", addition):
@@ -332,8 +339,13 @@ def gemini(meta, body, sources, episodes):
     new_words = set(re.findall(r"[\wآ-ی]{4,}", addition.lower()))
     if new_words and len(existing_words & new_words) / max(1, len(new_words)) > 0.72:
         return None, "متن پیشنهادی بیش از حد با معرفی فعلی هم‌پوشانی دارد"
-    for source in sources:
-        addition = addition.replace(f"[{source['id']}]", f"[منبع]({source['url']})")
+    source_urls = {source["id"]: source["url"] for source in sources}
+    def link_citations(match):
+        ids = re.findall(r"S\d{2}", match.group(1))
+        return "، ".join(f"[منبع]({source_urls[source_id]})" for source_id in ids)
+    addition = re.sub(r"\[((?:S\d{2})(?:\s*,\s*S\d{2})*)\]", link_citations, addition)
+    if re.search(r"\bS\d{2}\b", addition):
+        return None, "شناسه خام منبع در متن باقی مانده است"
     return {
         "decision": "update",
         "additional_markdown": addition.strip(),
