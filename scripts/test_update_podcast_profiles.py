@@ -369,6 +369,35 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         second = parse_rss_metadata(SAMPLE_RSS)
         self.assertEqual(first["snapshot_hash"], second["snapshot_hash"])
 
+    def test_short_quote_is_rejected_for_non_name_facts(self):
+        source = {
+            "channel_metadata": [{"label": "توضیح", "value": "موضوع برنامه تاریخ و فرهنگ است."}],
+            "episodes": [],
+        }
+        facts = [{
+            "id": "F001", "kind": "topic", "value": "تاریخ",
+            "text": "محور برنامه", "episode_id": "CHANNEL",
+            "field": "description", "quote": "تاریخ",
+        }]
+        accepted, rejected = validate_fact_records(facts, source, "")
+        self.assertEqual(accepted, [])
+        self.assertEqual(len(rejected), 1)
+        self.assertIn("حداقل ۱۲ کاراکتر", rejected[0]["reason"])
+
+    def test_name_fact_may_use_short_exact_quote(self):
+        source = {
+            "channel_metadata": [],
+            "episodes": [{"id": "E001", "title": "با سارا", "description": ""}],
+        }
+        facts = [{
+            "id": "F001", "kind": "guest", "value": "سارا",
+            "text": "مهمان", "episode_id": "E001",
+            "field": "title", "quote": "با سارا",
+        }]
+        accepted, rejected = validate_fact_records(facts, source, "")
+        self.assertEqual(len(accepted), 1)
+        self.assertEqual(rejected, [])
+
     def test_prompt_injection_text_does_not_create_supported_fact(self):
         source = {
             "channel_metadata": [],
