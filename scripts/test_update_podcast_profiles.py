@@ -527,6 +527,30 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         error.read.return_value = b'{"error":{"details":[{"retryDelay":"121s"}]}}'
         self.assertEqual(retry_after_seconds(error, 15), 121.0)
 
+    def test_verified_intro_prioritizes_channel_and_newest_episode_facts(self):
+        facts = [
+            {"id": "F001", "kind": "topic", "value": "موضوع قدیمی", "text": "موضوع قسمت قدیمی", "status": "accepted",
+             "source": {"scope": "episode", "episode_id": "E_OLD"}},
+            {"id": "F002", "kind": "topic", "value": "محور فصل", "text": "موضوع اعلام‌شده در توضیح کانال", "status": "accepted",
+             "source": {"scope": "channel", "episode_id": "CHANNEL"}},
+            {"id": "F003", "kind": "topic", "value": "موضوع تازه", "text": "موضوع قسمت تازه", "status": "accepted",
+             "source": {"scope": "episode", "episode_id": "E_NEW"}},
+        ]
+        source = {"episodes": [
+            {"id": "E_OLD", "published_at": "2020-01-01T00:00:00Z"},
+            {"id": "E_NEW", "published_at": "2025-12-20T00:00:00Z"},
+        ]}
+        prose = {"sentences": [{"text": "این فصل به موضوع تازه می‌پردازد.", "fact_ids": ["F002", "F003"]}]}
+        verified = {"results": [{"supported": True, "reason": ""}]}
+        with patch("update_podcast_profiles.gemini_request_json", side_effect=[prose, verified]) as mocked:
+            text, mapping = verified_intro_and_format(facts, source)
+        submitted = mocked.call_args_list[0].args[1]["facts"]
+        self.assertEqual([row["id"] for row in submitted], ["F002", "F003", "F001"])
+        self.assertIn("۶ تا ۸ جمله", mocked.call_args_list[0].args[0])
+        self.assertIn("قسمت‌های تازه‌تر", mocked.call_args_list[0].args[0])
+        self.assertIn("موضوع تازه", text)
+        self.assertEqual(len(mapping), 1)
+
     def test_sentence_verification_is_batched_into_one_request(self):
         facts = [
             {"id": "F001", "kind": "topic", "value": "تاریخ", "text": "موضوع تاریخ", "status": "accepted"},
