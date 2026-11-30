@@ -1,7 +1,7 @@
 ## ممیزی تکراری‌ها
 
-- فایل‌های بررسی‌شده: **1332** (`_podcasts/`: 1102 · `_drafts/`: 15 · `_blocked/`: 215)
-- جفت‌های تکراریِ قطعی: **28**
+- فایل‌های بررسی‌شده: **1411** (`_podcasts/`: 1147 · `_drafts/`: 44 · `_blocked/`: 220)
+- جفت‌های تکراریِ قطعی: **33**
 - جفت‌های هم‌نام با سازنده‌ی متفاوت (احتمالاً دو پادکستِ جدا؛ فقط برای اطلاع): **14**
 
 ### تکراری (باید یکی‌شان حذف یا بلاک شود)
@@ -19,14 +19,19 @@
 - `_blocked/frdai-aghtsad-8017032.md` «فردای اقتصاد» ⟷ `_blocked/frdai-aghtsad-8075873.md` «فردای اقتصاد» — عنوان و سازنده یکسان
 - `_blocked/frdai-aghtsad-8017038.md` «فردای اقتصاد» ⟷ `_blocked/frdai-aghtsad-8075873.md` «فردای اقتصاد» — عنوان و سازنده یکسان
 - `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
+- `_drafts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» — عنوان و سازنده یکسان
+- `_drafts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-1268484.md` «قصه‌های ایرانی» ⟷ `_podcasts/ghsh-hai-airani.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-2451663.md` «قصه‌های ایرانی» ⟷ `_podcasts/ghsh-hai-airani.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-1268484.md` «قصه‌های ایرانی» ⟷ `_blocked/ghsh-hai-airani-2451663.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
 - `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
 - `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» — عنوان و سازنده یکسان
+- `_drafts/sot-archives.md` «صوت Archives» ⟷ `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» — عنوان و سازنده یکسان
 - `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
+- `_drafts/sot-archives.md` «صوت Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
+- `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_drafts/sot-archives.md` «صوت Archives» — عنوان و سازنده یکسان
 - `_podcasts/kadi-podcast.md` «پادکست کادی؛ پشتِ صدای کتاب‌ها» ⟷ `_podcasts/kadi.md` «کتاب‌های کادی» — عنوان و سازنده یکسان
-- `_podcasts/narvan.md` «نارون» ⟷ `_podcasts/noys.md` «نویز؛ روایت‌های واقعی از گوشه‌و کنار دنیا» — عنوان و سازنده یکسان
+- `_podcasts/narvan.md` «نارون» ⟷ `_podcasts/noys.md` «نویز (NOYS)؛ پادکست مستند از داستان‌های واقعی» — عنوان و سازنده یکسان
 - `_podcasts/peaceful-presence-path-msir-hzor-aaramsh-padkst-mditishn.md` «Peaceful.Presence.Path- مسیر حضور آرامش ( پادکست مدیتیشن-مراقبه کوتاه فارسی با شبنم-)» ⟷ `_podcasts/peaceful-presence-path-podcast-msir-hzor-aaramsh-padkst.md` «Peaceful Presence path podcast- مسیر حضور آرامش پادکست» — عنوان و سازنده یکسان
 - `_blocked/casa-milan-persian-podcast-kaza-milan.md` «Casa Milan Persian Podcast کازا میلان» ⟷ `_podcasts/podcast-kaza-milan.md` «پادکست کازا میلان» — عنوان و سازنده یکسان
 - `_blocked/podcast-roanshnasi-saikopad-3427358.md` «پادکست روانشناسی سایکوپاد» ⟷ `_podcasts/podcast-roanshnasi-saikopad.md` «پادکست روانشناسی سایکوپاد» — عنوان و سازنده یکسان
