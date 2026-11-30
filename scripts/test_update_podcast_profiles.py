@@ -299,16 +299,16 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
 
 
     def test_v2_managed_block_is_idempotent_and_keeps_manual_text(self):
-        manual_before = "## معرفی\\n\\nاین متن دستی باید دقیقاً حفظ شود.\\n\\n"
-        legacy = "## اطلاعات تکمیلی\\n\\nمتن قدیمی نباید حذف شود.\\n\\n"
-        links = "## لینک‌های مرتبط\\n\\n- [وب‌سایت](https://example.test)\\n"
+        manual_before = "## معرفی\n\nاین متن دستی باید دقیقاً حفظ شود.\n\n"
+        legacy = "## اطلاعات تکمیلی\n\nمتن قدیمی نباید حذف شود.\n\n"
+        links = "## لینک‌های مرتبط\n\n- [وب‌سایت](https://example.test)\n"
         body = manual_before + legacy + links
-        updated, changed = insert_managed_section(body, "### موضوعات\\n\\n- تاریخ")
+        updated, changed = insert_managed_section(body, "### موضوعات\n\n- تاریخ")
         self.assertTrue(changed)
         self.assertIn(manual_before, updated)
         self.assertIn(legacy, updated)
         self.assertIn(links, updated)
-        updated_again, changed_again = insert_managed_section(updated, "### موضوعات\\n\\n- تاریخ")
+        updated_again, changed_again = insert_managed_section(updated, "### موضوعات\n\n- تاریخ")
         self.assertFalse(changed_again)
         self.assertEqual(updated_again, updated)
 
