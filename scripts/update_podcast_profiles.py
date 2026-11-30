@@ -639,6 +639,11 @@ def select_test(pages, limit):
     return chosen[:limit]
 
 
+def should_apply(mode, test_mode):
+    """Test mode is always a dry run, even when mode=apply was selected."""
+    return mode == "apply" and not test_mode
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=("preview", "apply"), default=os.getenv("PROFILE_MODE", "preview"))
@@ -646,6 +651,7 @@ def main():
     parser.add_argument("--test", action="store_true", default=os.getenv("PROFILE_TEST", "true").lower() == "true")
     args = parser.parse_args()
     limit = max(1, min(50, args.limit))
+    apply_changes = should_apply(args.mode, args.test)
     stats = load(STATS, {})
     state = load(STATE, {})
     if not isinstance(stats, dict):
@@ -687,7 +693,7 @@ def main():
     report = [
         "# گزارش بررسی معرفی پادکست‌ها", "",
         f"- زمان: {stamp()}",
-        f"- حالت: {args.mode}",
+        f"- حالت: {args.mode}{' (آزمایشی؛ فقط پیش‌نمایش)' if args.test else ''}",
         f"- تعداد انتخاب‌شده: {len(selected)} از سقف {limit}",
         f"- مدل: {MODEL if os.getenv('GEMINI_API_KEY') else 'کلید Gemini تنظیم نشده'}",
         "- محدوده تغییر متن: فقط بخش اختصاصی «اطلاعات تکمیلی»؛ متن دستی و فهرست اپیزودها حفظ می‌شوند.",
@@ -703,7 +709,8 @@ def main():
             rss_stats = {}
         proposed_raw, stat_changes = patch_stats(raw, rss_stats)
         sources, source_errors = get_sources(meta)
-        episodes = (sources[0].get("episodes", []) if sources else []) or get_episodes(slug)
+        # RSS is the only evidence source; never supplement it with a local episode cache.
+        episodes = sources[0].get("episodes", []) if sources else []
         proposal, error = None, None
 
         if not os.getenv("GEMINI_API_KEY"):
@@ -735,7 +742,7 @@ def main():
         if fm_match:
             proposed_page = proposed_page[:fm_match.end()] + final_body
         did_change = proposed_page != raw
-        if args.mode == "apply" and did_change:
+        if apply_changes and did_change:
             page["path"].write_text(proposed_page, encoding="utf-8")
             changed_files.append(str(page["path"].relative_to(ROOT)))
 
@@ -743,7 +750,7 @@ def main():
             proposal is None and bool(error and ("QUOTA_429" in error or "پس از سه تلاش ناموفق" in error))
         )
         # Preview must not advance the review cursor or block a later Apply of the same sample.
-        if args.mode == "apply":
+        if apply_changes:
             entry = state.setdefault(slug, {})
             entry["last_mode"] = "apply"
             entry["last_attempt_at"] = stamp()
@@ -760,7 +767,7 @@ def main():
             "stats_decision": "update" if stat_changes else "no_change",
             "summary": summary,
             "proposed_stats_changes": stat_changes,
-            "applied_stats_changes": stat_changes if args.mode == "apply" else [],
+            "applied_stats_changes": stat_changes if apply_changes else [],
             "retryable_failure": retryable_failure,
             "additional_section_changed": section_changed,
             "source_ids": used_sources,
@@ -768,7 +775,7 @@ def main():
             "source_errors": source_errors,
             "error": error,
             "proposed_markdown": final_body if section_changed else None,
-            "applied": bool(args.mode == "apply" and did_change),
+            "applied": bool(apply_changes and did_change),
         })
         report.extend([
             f"### {index}. {meta.get('title', slug)}",
@@ -787,17 +794,17 @@ def main():
             report.extend(["**توقف ایمن:** Gemini خطای سهمیه 429 داد؛ پادکست‌های باقی‌مانده انتخاب یا پردازش نشدند.", ""])
             break
 
-    if args.mode == "preview":
+    if not apply_changes:
         report.extend([
             "## توجه درباره پیش‌نمایش", "",
-            "در حالت preview هیچ فایل معرفی پادکستی تغییر نمی‌کند. تصمیم no_change فقط یعنی برای بخش متنی «اطلاعات تکمیلی» تغییری پیشنهاد نشده است؛ آمار RSS مستقل از این تصمیم بررسی می‌شود و در صورت تفاوت، جداگانه در فهرست تغییرات آماری پیشنهادی می‌آید. هیچ‌کدام تا اجرای apply و تأیید Pull Request منتشر نمی‌شوند.", "",
+            "در حالت preview یا حالت تست، هیچ فایل معرفی پادکستی و هیچ وضعیت صفی تغییر نمی‌کند. تصمیم no_change فقط یعنی برای بخش متنی «اطلاعات تکمیلی» تغییری پیشنهاد نشده است؛ آمار RSS مستقل از این تصمیم بررسی می‌شود و در صورت تفاوت، جداگانه در فهرست تغییرات آماری پیشنهادی می‌آید. هیچ‌کدام تا اجرای apply و تأیید Pull Request منتشر نمی‌شوند.", "",
         ])
     else:
         report.extend(["## فایل‌های تغییرکرده در این اجرا", ""])
         report.extend([f"- {path}" for path in changed_files] if changed_files else ["- هیچ فایلی تغییر نکرد."])
         report.append("")
 
-    if args.mode == "apply":
+    if apply_changes:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     PROPOSALS.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
