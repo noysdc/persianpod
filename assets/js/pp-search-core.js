@@ -196,7 +196,7 @@
     if (opts.intents === false) { parsed = { intents: parsed.intents, rest: qn }; res.ignoredIntents = parsed.intents.length > 0; res.intents = parsed.intents; }
     else res.intents = intents;
     var terms = tokens(parsed.rest, false);
-    if (!terms.length && !intents.length) terms = tokens(qn, true);          // فقط کلمه‌های کم‌ارزش نوشته شده
+    if (!terms.length && !intents.length && opts.intents === false && parsed.intents.length) terms = tokens(qn, false); // با خاموش‌کردن برداشت خودکار، واژه‌ی اصلی حفظ شود؛ کلمات عمومی همچنان نادیده بمانند
     res.terms = terms;
     var phrase = terms.join(" ");
 
