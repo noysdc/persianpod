@@ -358,38 +358,6 @@ def has_retryable_source_failure(source_errors):
     return any("TEMPORARY:" in str(error) for error in source_errors)
 
 
-def has_redundant_sentence(body, addition):
-    """Reject additions that merely restate existing intro/episode information."""
-    stopwords = {
-        "این", "آن", "برای", "درباره", "دربارۀ", "است", "هست", "باشد", "میباشد",
-        "شود", "شده", "کرده", "میکند", "می‌کند", "می‌شود", "یک", "از", "به",
-        "در", "با", "و", "یا", "که", "را", "تا", "هم", "نیز", "اما", "اگر",
-        "the", "and", "for", "with", "from", "this", "that", "are", "was",
-        "پادکست", "برنامه", "محتوا", "قسمت", "فصل", "مجموعه", "انتشار", "تولید",
-    }
-
-    def tokens(value):
-        value = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", value)
-        value = re.sub(r"\[[^]]+\]", "", value)
-        return {
-            word.lower()
-            for word in re.findall(r"[\wآ-ی]{3,}", value)
-            if word.lower() not in stopwords
-        }
-
-    old_sentences = [tokens(part) for part in re.split(r"(?<=[.!؟])\s+|\n+", body)]
-    for sentence in re.split(r"(?<=[.!؟])\s+|\n+", addition):
-        candidate = tokens(sentence)
-        if len(candidate) < 4:
-            continue
-        for previous in old_sentences:
-            if len(previous) < 4:
-                continue
-            if len(candidate & previous) / len(candidate) >= 0.58:
-                return True
-    return False
-
-
 def remove_redundant_sentences(body, addition):
     """Keep genuinely new sentences while dropping paraphrases of existing page text."""
     stopwords = {
