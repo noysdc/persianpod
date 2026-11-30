@@ -6,6 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from update_podcast_profiles import (
+    MAX_429_WAIT_SECONDS,
     apply_cooldown_active,
     should_apply,
     get_sources,
