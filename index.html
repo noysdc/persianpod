@@ -32,7 +32,6 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
           <a class="pd-card pd-card--{{ card_status_class }}" data-podcast-slug="{{ p.slug }}" href="{{ p.url | relative_url }}" title="{{ p.description | strip_html | escape }}">
             <span class="pd-logo">{% if logo_url != '' %}<img src="{{ logo_url }}" alt="" loading="lazy" decoding="async" width="160" height="160">{% else %}<i>{{ p.title | slice: 0 }}</i>{% endif %}</span>
             <span class="pd-body"><h3>{{ p.title }}</h3><span class="pd-meta"><span class="pd-b">{{ p.category }}</span></span></span>
-            
           </a>
           {% endfor %}
         </div>
