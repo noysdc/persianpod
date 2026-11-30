@@ -64,12 +64,12 @@ class RSSMetadataTests(unittest.TestCase):
         episode = parsed["episodes"][0]
 
         values = [item["value"] for item in channel]
-        self.assertIn("نمونه پادکست", values.values())
-        self.assertIn("توضیح اصلی پادکست برای معرفی و شناخت موضوع برنامه.", values.values())
-        self.assertIn("سازنده نمونه", values.values())
-        self.assertIn("serial", values.values())
-        self.assertIn("Education", values.values())
-        self.assertIn("urn:uuid:1234", values.values())
+        self.assertIn("نمونه پادکست", values)
+        self.assertIn("توضیح اصلی پادکست برای معرفی و شناخت موضوع برنامه.", values)
+        self.assertIn("سازنده نمونه", values)
+        self.assertIn("serial", values)
+        self.assertIn("Education", values)
+        self.assertIn("urn:uuid:1234", values)
         self.assertEqual(episode["title"], "قسمت نخست")
         self.assertEqual(episode["episode_number"], "1")
         self.assertEqual(episode["season_number"], "1")
