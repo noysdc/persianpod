@@ -27,9 +27,9 @@ published: true
 " با زبان انگلیسی و فرهنگ آسترالیایی احساس راحتی کنید. ما یادگیری انگلیسی را آسان، سرگرم‌کننده و کاربردی می کنیم. زبان را تنها یاد نگیرید، عاشق زبان شوید. "
 
 ## تازه‌ترین قسمت‌ها
+- [#124 Asking about accessibility (Med) - قسمت SBS Learn English ۱۲۴؛ پرسیدن درباره دسترس‌پذیری](https://www.sbs.com.au/language/persian/fa/podcast-episode/124-asking-about-accessibility-med/2wb8qnrwo){:target="_blank" rel="noopener"}
 - [#123 Talking about a big night (Med) - قسمت SBS Learn English ۱۲۳؛ چطور به انگلیسی درباره یک شب به‌یادماندنی صحبت کنیم؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/123-talking-about-a-big-night-med/k2wt9ib3o){:target="_blank" rel="noopener"}
 - [#122 Asking someone to take your photo (Med) - قسمت SBS Learn English ۱۲۲: چطور از دیگران بخواهیم از ما عکس بگیرند؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/122-asking-someone-to-take-your-photo-med/bj4pdea57){:target="_blank" rel="noopener"}
-- [#121 Picking up a prescription (Med) - قسمت SBS Learn English ۱۲۱؛ دریافت دارو از داروخانه](https://www.sbs.com.au/language/persian/fa/podcast-episode/121-picking-up-a-prescription/gjpwrr2ha){:target="_blank" rel="noopener"}
 
 ---
 
