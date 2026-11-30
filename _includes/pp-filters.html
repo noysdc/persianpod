@@ -209,6 +209,12 @@
 
 <script>
 (function(){
+  /* باز و بسته شدن پنل مستقل از بارگذاری search.json است. */
+  var toggle=document.getElementById("pd-ftoggle"),aside=document.getElementById("pd-aside");
+  if(toggle&&aside)toggle.addEventListener("click",function(){
+    var open=aside.classList.toggle("open");
+    toggle.setAttribute("aria-expanded",String(open));
+  });
   function toEn(s){return String(s).replace(/[\u06F0-\u06F9]/g,function(d){return d.charCodeAt(0)-1776}).replace(/[\u0660-\u0669]/g,function(d){return d.charCodeAt(0)-1632})}
   function parse(v){var m=toEn(v).match(/\d+/);return m?parseInt(m[0],10):null}
   var syncs=[];
