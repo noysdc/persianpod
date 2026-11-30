@@ -690,11 +690,7 @@
     $("#pd-chips").addEventListener("click", function (e) {
       var b = e.target.closest(".pd-chip"); if (b) clearChip(b.getAttribute("data-k"));
     });
-    var tg = $("#pd-ftoggle"), aside = $("#pd-aside");
-    if (tg) tg.addEventListener("click", function () {
-      var open = aside.classList.toggle("open");
-      tg.setAttribute("aria-expanded", String(open));
-    });
+    // کنترل باز و بسته شدن پنل در خود pp-filters.html ثبت می‌شود تا منتظر بارگذاری داده نماند.
     var initial = read();
     render(!isFiltered(initial) && initial.group);
   }
