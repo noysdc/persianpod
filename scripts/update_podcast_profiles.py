@@ -705,6 +705,27 @@ Return only facts directly supported by one quoted source field. Never infer. Fo
         result = gemini_request_json(prompt, {"scope": "episodes", "episodes": batch}, FACT_SCHEMA)
         if isinstance(result, dict) and isinstance(result.get("facts"), list):
             facts.extend(result["facts"])
+    # Podcasting 2.0 person/location tags are structured RSS evidence; keep them local and exact.
+    for ep in source.get("episodes", []):
+        for person in ep.get("people", []):
+            name = str(person.get("name") or "").strip()
+            role = str(person.get("role") or "").strip()
+            if name:
+                facts.append({
+                    "kind": "guest" if role.lower() in {"guest", "host", "co-host"} else "person",
+                    "value": name,
+                    "text": role or "فرد معرفی‌شده در اطلاعات قسمت",
+                    "episode_id": ep.get("id", ""),
+                    "field": "person",
+                    "quote": name,
+                })
+        if ep.get("location"):
+            location = str(ep["location"]).strip()
+            facts.append({
+                "kind": "place", "value": location,
+                "text": "مکان ثبت‌شده برای این قسمت",
+                "episode_id": ep.get("id", ""), "field": "location", "quote": location,
+            })
     for index, fact in enumerate(facts, 1):
         fact["id"] = f"F{index:03d}"
         fact["source"] = {
@@ -744,14 +765,24 @@ def validate_fact_records(facts, source, existing_body=""):
         elif re.search(r"(?i)\b(?:subscribe|buy now|limited offer|sponsor)\b|همین حالا بخرید|فرصت محدود|تبلیغ", value + " " + text_value):
             reason = "متن تبلیغاتی یا دعوت به اقدام است"
         elif scope == "channel":
-            if normalize_evidence_text(quote) not in [normalize_evidence_text(v) for v in channel_values]:
+            if not any(normalize_evidence_text(quote) in normalize_evidence_text(v) for v in channel_values):
                 reason = "نقل‌قول در فیلد کانال پیدا نشد"
         elif scope == "episode":
             ep = episode_map.get(episode_id)
-            if not ep or field not in ("title", "description"):
-                reason = "شناسه قسمت یا فیلد منبع وجود ندارد"
-            elif normalize_evidence_text(quote) not in normalize_evidence_text(ep.get(field, "")):
-                reason = "نقل‌قول در همان فیلد قسمت پیدا نشد"
+            if not ep:
+                reason = "شناسه قسمت وجود ندارد"
+            elif field in ("title", "description"):
+                if normalize_evidence_text(quote) not in normalize_evidence_text(ep.get(field, "")):
+                    reason = "نقل‌قول در همان فیلد قسمت پیدا نشد"
+            elif field == "person":
+                names = [normalize_evidence_text(p.get("name", "")) for p in ep.get("people", [])]
+                if normalize_evidence_text(quote) not in names:
+                    reason = "نام شخص در داده ساختاریافته همان قسمت پیدا نشد"
+            elif field == "location":
+                if normalize_evidence_text(quote) != normalize_evidence_text(ep.get("location", "")):
+                    reason = "مکان در داده ساختاریافته همان قسمت پیدا نشد"
+            else:
+                reason = "فیلد منبع قسمت نامعتبر است"
         else:
             reason = "دامنه منبع نامعتبر است"
         if not reason and kind in {"guest", "person", "book", "work", "place"}:
