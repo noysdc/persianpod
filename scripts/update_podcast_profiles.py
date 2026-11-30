@@ -662,6 +662,22 @@ def strip_sensitive_rss_text(value):
     return value[:4000]
 
 
+def retry_after_seconds(error, fallback):
+    """Return Retry-After/retryDelay when supplied, otherwise the backoff delay."""
+    header = error.headers.get("Retry-After") if getattr(error, "headers", None) else None
+    if header:
+        try:
+            return max(0.0, float(header.strip()))
+        except (TypeError, ValueError):
+            pass
+    try:
+        detail = error.read(1200).decode(errors="replace")
+    except Exception:
+        detail = ""
+    match = re.search(r'"retryDelay"\\s*:\\s*"([0-9.]+)s"', detail)
+    return max(0.0, float(match.group(1))) if match else (fallback, detail)
+
+
 def gemini_request_json(prompt, payload, schema, max_tokens=5000):
     key = os.getenv("GEMINI_API_KEY", "")
     if not key:
@@ -678,30 +694,42 @@ def gemini_request_json(prompt, payload, schema, max_tokens=5000):
     }
     endpoint = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key=" + urllib.parse.quote(key)
     request = urllib.request.Request(endpoint, data=json.dumps(request_data).encode("utf-8"), headers={"Content-Type": "application/json"})
-    last_error = None
-    for attempt in range(3):
+    quota_retries = 0
+    transient_retries = 0
+    backoff = (15, 30, 60, 120, 240)
+    while True:
         try:
             with urllib.request.urlopen(request, timeout=90) as response:
                 data = json.loads(response.read().decode("utf-8"))
             raw = "".join(part.get("text", "") for part in data["candidates"][0]["content"]["parts"])
             return json.loads(raw)
         except urllib.error.HTTPError as exc:
-            detail = exc.read(1000).decode(errors="replace")
             if exc.code == 429:
-                raise RuntimeError("QUOTA_429 " + detail)
-            if exc.code in RETRYABLE_HTTP and attempt < 2:
-                time.sleep((3, 8)[attempt])
+                fallback = backoff[min(quota_retries, len(backoff) - 1)]
+                retry_value = retry_after_seconds(exc, fallback)
+                if isinstance(retry_value, tuple):
+                    wait_seconds, detail = retry_value
+                else:
+                    wait_seconds, detail = retry_value, ""
+                if quota_retries >= 5:
+                    raise RuntimeError("QUOTA_429 پس از پنج تلاش مجدد: " + detail[:1000])
+                time.sleep(wait_seconds)
+                quota_retries += 1
+                continue
+            detail = exc.read(1000).decode(errors="replace")
+            if exc.code in RETRYABLE_HTTP and transient_retries < 2:
+                time.sleep((3, 8)[transient_retries])
+                transient_retries += 1
                 continue
             raise RuntimeError(f"Gemini HTTP {exc.code}: {detail[:250]}")
         except (TimeoutError, urllib.error.URLError) as exc:
-            last_error = exc
-            if attempt < 2:
-                time.sleep((3, 8)[attempt])
+            if transient_retries < 2:
+                time.sleep((3, 8)[transient_retries])
+                transient_retries += 1
                 continue
+            raise RuntimeError(f"ارتباط با Gemini پس از سه تلاش ناموفق بود: {exc}")
         except Exception as exc:
             raise RuntimeError(f"پاسخ Gemini نامعتبر بود: {type(exc).__name__}: {exc}")
-    raise RuntimeError(f"ارتباط با Gemini پس از سه تلاش ناموفق بود: {last_error}")
-
 
 FACT_SCHEMA = {
     "type": "OBJECT",
