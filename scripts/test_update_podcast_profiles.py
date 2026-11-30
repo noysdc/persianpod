@@ -250,10 +250,12 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         self.assertEqual(stats["episode_type_counts"]["trailer"], 1)
 
     def test_sensitive_urls_and_emails_are_removed_before_ai_payload(self):
-        text = "توضیح با https://example.test/secret.mp3 و owner@example.test"
+        text = "توضیح با https://example.test/secret.mp3 و owner@example.test و سایت example.org/page"
         cleaned = strip_sensitive_rss_text(text)
         self.assertNotIn("https://", cleaned)
         self.assertNotIn("owner@example.test", cleaned)
+        self.assertNotIn("owner@", cleaned)
+        self.assertNotIn("example.org", cleaned)
         self.assertIn("[نشانی حذف شد]", cleaned)
         self.assertIn("[ایمیل حذف شد]", cleaned)
 
@@ -296,6 +298,7 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         joined = " ".join(captured)
         self.assertNotIn("https://", joined)
         self.assertNotIn("@example.test", joined)
+        self.assertNotIn("example.test", joined)
 
 
     def test_v2_managed_block_is_idempotent_and_keeps_manual_text(self):
