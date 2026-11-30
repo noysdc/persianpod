@@ -492,7 +492,7 @@ def insert_managed_section(body, markdown):
     """Replace only the v2 managed block; preserve all legacy/manual text verbatim."""
     start_marker = "<!-- pp-profile:start v2 -->"
     end_marker = "<!-- pp-profile:end -->"
-    block = start_marker + "\\n\\n" + markdown.strip() + "\\n\\n" + end_marker
+    block = start_marker + "\n\n" + markdown.strip() + "\n\n" + end_marker
     start = body.find(start_marker)
     if start >= 0:
         end = body.find(end_marker, start + len(start_marker))
@@ -501,11 +501,11 @@ def insert_managed_section(body, markdown):
         end += len(end_marker)
         updated = body[:start] + block + body[end:]
         return updated, updated != body
-    links = re.search(r"(?m)^##\\s+لینک‌های مرتبط", body)
+    links = re.search(r"(?m)^##\s+لینک‌های مرتبط", body)
     if links:
-        updated = body[:links.start()].rstrip() + "\\n\\n" + block + "\\n\\n" + body[links.start():]
+        updated = body[:links.start()].rstrip() + "\n\n" + block + "\n\n" + body[links.start():]
     else:
-        updated = body.rstrip() + "\\n\\n" + block + "\\n"
+        updated = body.rstrip() + "\n\n" + block + "\n"
     return updated, updated != body
 
 
@@ -715,7 +715,7 @@ def validate_fact_records(facts, source, existing_body=""):
             reason = "نوع Fact ناشناخته است"
         elif not value or not text_value or not quote:
             reason = "فیلد الزامی خالی است"
-        elif URL.search(value + " " + text_value) or re.search(r"(?i)[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}", value + " " + text_value):
+        elif URL.search(value + " " + text_value) or re.search(r"(?i)[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", value + " " + text_value):
             reason = "Fact شامل URL یا ایمیل است"
         elif re.search(r"(?i)\b(?:subscribe|buy now|limited offer|sponsor)\b|همین حالا بخرید|فرصت محدود|تبلیغ", value + " " + text_value):
             reason = "متن تبلیغاتی یا دعوت به اقدام است"
