@@ -1132,6 +1132,7 @@ def run_v2_pipeline(meta, body, source, slug):
                 "rejected_facts": previous.get("facts_rejected", []),
                 "sentence_map": previous.get("sentence_fact_map", []),
                 "evidence_ledger": str(ledger_file.relative_to(ROOT)),
+                "fact_analysis_coverage": previous.get("fact_analysis_coverage", {}),
             }
     raw_facts = extract_rss_facts(source)
     accepted, rejected = validate_fact_records(raw_facts, source, body)
@@ -1159,6 +1160,7 @@ def run_v2_pipeline(meta, body, source, slug):
         "rejected_facts": rejected,
         "sentence_map": sentence_map,
         "evidence_ledger": ledger_path,
+        "fact_analysis_coverage": coverage,
     }
 
 
@@ -1389,36 +1391,6 @@ def should_apply(mode, test_mode):
 
 
 
-def score_profile_sample(proposal, source, markdown):
-    """Transparent 0-2 heuristic indicators for human review, not an approval decision."""
-    facts = proposal.get("facts", []) if isinstance(proposal, dict) else []
-    rejected = proposal.get("rejected_facts", []) if isinstance(proposal, dict) else []
-    accepted_count = sum(1 for item in facts if item.get("status") == "accepted")
-    stats = (source or {}).get("deterministic_stats", {})
-    latest = rss_collector.parse_date(stats.get("last_published_at") or "")
-    age_days = None
-    if latest:
-        if latest.tzinfo is None:
-            latest = latest.replace(tzinfo=dt.timezone.utc)
-        age_days = max(0, (dt.datetime.now(dt.timezone.utc) - latest).days)
-    sentences = [x for x in re.split(r"(?<=[.!؟])\s+|\n+", markdown) if x.strip()]
-    headings = len(re.findall(r"(?m)^###\s+", markdown))
-    return {
-        "accuracy": 2 if accepted_count and not rejected else (1 if accepted_count else 0),
-        "recency": 2 if age_days is not None and age_days <= 90 else (1 if age_days is not None and age_days <= 365 else 0),
-        "usefulness": 2 if accepted_count >= 5 else (1 if accepted_count else 0),
-        "readability": 2 if sentences and len(sentences) <= 4 and markdown.startswith("### معرفی") else (1 if markdown.strip() else 0),
-        "structure": 2 if headings >= 4 else (1 if headings else 0),
-        "coverage": {
-            "episodes_in_snapshot": len((source or {}).get("episodes", [])),
-            "channel_fields": len((source or {}).get("channel_metadata", [])),
-            "accepted_facts": accepted_count,
-            "rejected_facts": len(rejected),
-            "latest_age_days": age_days,
-        },
-    }
-
-
 def existing_managed_content(body):
     """Return the old managed section or v2 block for a side-by-side review."""
     start_marker, end_marker = "<!-- pp-profile:start v2 -->", "<!-- pp-profile:end -->"
@@ -1550,8 +1522,22 @@ def main():
             entry["last_result"] = decision
             entry["last_error"] = error or ""
         proposed_content = proposal.get("additional_markdown", "") if proposal else ""
-        score = score_profile_sample(proposal, sources[0] if sources else None, proposed_content)
         current_managed = existing_managed_content(body)
+        coverage = proposal.get("fact_analysis_coverage", {}) if proposal else {}
+        if not coverage:
+            coverage = {
+                "analyzed_episode_count": 0,
+                "snapshot_episode_count": len(episodes),
+                "episode_ids": [],
+                "selection_strategy": "استخراج Fact انجام نشد",
+                "episode_batch_calls": 0,
+                "channel_calls": 0,
+                "total_fact_calls": 0,
+            }
+        accepted_count = sum(1 for item in (proposal.get("facts", []) if proposal else []) if item.get("status") == "accepted")
+        already_present_count = sum(1 for item in (proposal.get("facts", []) if proposal else []) if item.get("status") == "already_present")
+        rejected_items = proposal.get("rejected_facts", []) if proposal else []
+        added_sections = re.findall(r"(?m)^###\\s+(.+)$", proposed_content)
         results.append({
             "slug": slug,
             "file": str(page["path"].relative_to(ROOT)),
@@ -1574,8 +1560,11 @@ def main():
             "facts_rejected": proposal.get("rejected_facts", []) if proposal else [],
             "sentence_fact_map": proposal.get("sentence_map", []) if proposal else [],
             "evidence_ledger": proposal.get("evidence_ledger", "") if proposal else "",
-            "score_0_to_2": score,
-            "coverage": score["coverage"],
+            "sections_added": added_sections,
+            "accepted_fact_count": accepted_count,
+            "already_present_fact_count": already_present_count,
+            "rejected_fact_count": len(rejected_items),
+            "fact_analysis_coverage": coverage,
             "applied": bool(apply_changes and did_change),
         })
         report.extend([
@@ -1590,8 +1579,13 @@ def main():
             f"- منابع استفاده‌شده: {', '.join(used_sources) if used_sources else 'هیچ‌کدام'}",
             f"- منابع قابل‌خواندن: {len(sources)}",
             f"- خطا/محدودیت: {error or 'ندارد'}",
-            f"- پوشش: {score['coverage']['episodes_in_snapshot']} قسمت، {score['coverage']['channel_fields']} فیلد کانال، {score['coverage']['accepted_facts']} Fact پذیرفته، {score['coverage']['rejected_facts']} Fact ردشده",
-            f"- امتیازهای مقدماتی ۰ تا ۲ (فقط شاخص کمکی برای بازبینی): دقت {score['accuracy']} | تازگی {score['recency']} | فایده {score['usefulness']} | خوانایی {score['readability']} | ساختار {score['structure']}",
+            f"- پوشش استخراج Fact: {coverage.get('analyzed_episode_count', 0)} از {coverage.get('snapshot_episode_count', len(episodes))} قسمت برای استخراج Fact تحلیل شد",
+            f"- تعداد Fact پذیرفته: {accepted_count} | از قبل موجود: {already_present_count} | ردشده: {len(rejected_items)}",
+            f"- بخش‌های افزوده‌شده: {', '.join(added_sections) if added_sections else 'هیچ بخش تازه‌ای ساخته نشد'}",
+            "",
+            "#### دلیل رد Factها",
+            "",
+            *([f"- {item.get('fact', {}).get('id', 'بدون شناسه')}: {item.get('reason', 'بدون توضیح')}" for item in rejected_items] or ["- موردی ثبت نشد."]),
             "",
             "#### بخش مدیریت‌شده‌ی فعلی",
             "",
@@ -1601,13 +1595,7 @@ def main():
             "",
             (proposed_content or "پیشنهاد متنی تازه‌ای تولید نشد."),
             "",
-            "#### Factهای ردشده",
-            "",
         ])
-        report.extend([
-            f"- {item.get('fact', {}).get('id', 'بدون شناسه')}: {item.get('reason', 'بدون توضیح')}"
-            for item in (proposal.get("rejected_facts", []) if proposal else [])
-        ] or ["- موردی ثبت نشد."])
         report.append("")
         if quota_stop:
             report.extend(["**توقف ایمن:** Gemini خطای سهمیه 429 داد؛ پادکست‌های باقی‌مانده انتخاب یا پردازش نشدند.", ""])
