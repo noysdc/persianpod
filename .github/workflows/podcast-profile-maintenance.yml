@@ -59,15 +59,15 @@ jobs:
 
   gemini-review:
     name: Gemini review (manual dispatch only)
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
     needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
       PROFILE_MODE: ${{ inputs.mode || 'preview' }}
       PROFILE_LIMIT: ${{ inputs.limit || '10' }}
-      PROFILE_TEST: ${{ format('{0}', inputs.test_mode) }}
-      PROFILE_SLUGS: ${{ inputs.slugs || '' }}
+      PROFILE_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode) || 'true' }}
+      PROFILE_SLUGS: ${{ github.event_name == 'pull_request' && 'krn' || inputs.slugs || '' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
     steps:
