@@ -1477,6 +1477,7 @@ def main():
     parser.add_argument("--mode", choices=("preview", "apply"), default=os.getenv("PROFILE_MODE", "preview"))
     parser.add_argument("--limit", type=int, default=int(os.getenv("PROFILE_LIMIT", "10")))
     parser.add_argument("--test", action="store_true", default=os.getenv("PROFILE_TEST", "true").lower() == "true")
+    parser.add_argument("--slugs", default=os.getenv("PROFILE_SLUGS", ""))
     args = parser.parse_args()
     limit = max(1, min(50, args.limit))
     apply_changes = should_apply(args.mode, args.test)
@@ -1498,7 +1499,18 @@ def main():
             continue
         pages.append({"path": path, "raw": raw, "meta": meta, "body": body, "slug": slug, "words": word_count(body)})
 
-    if args.test:
+    requested_slugs = [item.strip() for item in args.slugs.split(",") if item.strip()]
+    missing_slugs = []
+    if requested_slugs:
+        by_slug = {page["slug"]: page for page in pages}
+        selected = []
+        for requested in requested_slugs:
+            if requested in by_slug and by_slug[requested] not in selected:
+                selected.append(by_slug[requested])
+            elif requested not in by_slug:
+                missing_slugs.append(requested)
+        selected = selected[:limit]
+    elif args.test:
         selected = select_test(pages, limit)
     else:
         now = dt.datetime.now(dt.timezone.utc)
