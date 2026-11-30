@@ -707,39 +707,67 @@
     var h = $("#pd-results"); if (h) h.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  var url = document.body.getAttribute("data-search");
+  var searchUrl = document.body.getAttribute("data-search") || "/search.json";
   var ssrCount = out.querySelectorAll(".pd-card").length;     // تعداد کارت‌های HTML تازه‌ی همین صفحه، مرجع درستی داده
-  function loadData(bust) {
-    var u = bust ? url + (url.indexOf("?") > -1 ? "&" : "?") + "r=" + Date.now() : url;
-    return fetch(u, bust ? { cache: "no-store", credentials: "same-origin" } : { credentials: "same-origin" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("Search index HTTP " + r.status);
-        return r.json();
-      })
-      .then(function (d) {
-        if (!Array.isArray(d)) throw new Error("Search index is not an array");
-        return d;
+  var searchLoadError = null;
+  function withCacheBust(value) {
+    return value + (value.indexOf("?") > -1 ? "&" : "?") + "_pp=" + Date.now();
+  }
+  function loadData() {
+    /* همیشه از کش عبور می‌کنیم؛ در انتشارهای پیاپی، HTML و JSON ممکن است موقتاً از دو نسخه‌ی متفاوت CDN برسند. */
+    var candidates = [searchUrl, "/search.json"];
+    var urls = [];
+    candidates.forEach(function (candidate) {
+      if (!candidate) return;
+      var absolute;
+      try { absolute = new URL(candidate, window.location.href).href; }
+      catch (e) { return; }
+      if (urls.indexOf(absolute) < 0) urls.push(absolute);
+    });
+    function tryUrl(index) {
+      if (index >= urls.length) return Promise.reject(searchLoadError || new Error("No search index URL available"));
+      return fetch(withCacheBust(urls[index]), {
+        cache: "no-store",
+        credentials: "same-origin",
+        headers: { "Accept": "application/json" }
+      }).then(function (response) {
+        if (!response.ok) throw new Error("Search index HTTP " + response.status + " (" + urls[index] + ")");
+        return response.text();
+      }).then(function (body) {
+        var parsed;
+        try { parsed = JSON.parse(body); }
+        catch (e) { throw new Error("Search index returned invalid JSON (" + urls[index] + "): " + e.message); }
+        if (!Array.isArray(parsed)) throw new Error("Search index is not a JSON array (" + urls[index] + ")");
+        if (ssrCount && parsed.length < ssrCount * 0.9) {
+          throw new Error("Search index is incomplete: " + parsed.length + " records for " + ssrCount + " server-rendered cards");
+        }
+        return parsed;
+      }).catch(function (error) {
+        searchLoadError = error;
+        if (index + 1 < urls.length) return tryUrl(index + 1);
+        throw error;
       });
+    }
+    return tryUrl(0);
   }
   function loadWithRetry(attempt) {
-    return loadData(attempt > 0).catch(function (err) {
+    return loadData().catch(function (err) {
+      searchLoadError = err;
       if (attempt >= 2) throw err;
-      /* انتشار GitHub Pages یا پاسخ CDN ممکن است لحظه‌ای ناپایدار باشد؛ با کش‌گریزی دوباره امتحان می‌کنیم. */
-      return new Promise(function (resolve) { setTimeout(resolve, attempt === 0 ? 450 : 1100); })
+      /* بعد از خطای CDN/انتشار، با URL تازه و بدون کش دوباره امتحان می‌کنیم. */
+      return new Promise(function (resolve) { setTimeout(resolve, attempt === 0 ? 500 : 1400); })
         .then(function () { return loadWithRetry(attempt + 1); });
     });
   }
   loadWithRetry(0)
-    .then(function (d) {
-      /* اگر داده‌ی جست‌وجو از کش قدیمی آمده باشد (مثلاً فقط ۲۰ پادکست)، شمارنده‌ها غلط می‌شوند؛ یک بار از شبکه تازه می‌گیریم */
-      if (ssrCount && d.length < ssrCount * 0.9) return loadData(true).then(function (d2) { return d2.length >= d.length ? d2 : d; }).catch(function () { return d; });
-      return d;
-    })
     .then(function (d) { data = d.map(prep); init(); })
-    .catch(function () {
+    .catch(function (error) {
+      /* علت دقیق در ابزار توسعه‌ی مرورگر ثبت می‌شود تا خطای بعدی قابل تشخیص باشد. */
+      if (window.console && console.error) console.error("[PersianPod] Advanced search index failed:", error);
       var note = document.createElement("p");
       note.className = "pd-empty";
-      note.textContent = "بارگذاری جست‌وجوی پیشرفته انجام نشد؛ فهرست ساده‌ی پادکست‌ها در همین صفحه در دسترس است.";
+      note.setAttribute("role", "status");
+      note.textContent = "جست‌وجوی پیشرفته موقتاً در دسترس نیست؛ فهرست پادکست‌ها همچنان قابل مشاهده است.";
       out.parentNode.insertBefore(note, out);
     });
 })();
