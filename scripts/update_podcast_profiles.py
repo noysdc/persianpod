@@ -230,6 +230,19 @@ def rss_channel_metadata(channel):
 def rss_episode_metadata(channel, limit=12):
     """Extract show-relevant metadata from recent RSS items; never read enclosure/audio URLs."""
     items = [node for node in list(channel) if local_tag(node) == "item"]
+
+    def published_timestamp(item):
+        published = rss_child_text(item, ("pubdate", "date", "published"), 100)
+        parsed = rss_collector.parse_date(published)
+        if parsed is None:
+            return float("-inf")
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.timestamp()
+
+    indexed = list(enumerate(items))
+    indexed.sort(key=lambda pair: (published_timestamp(pair[1]), -pair[0]), reverse=True)
+    items = [item for _, item in indexed]
     output = []
     for item in items[:limit]:
         row = {}
