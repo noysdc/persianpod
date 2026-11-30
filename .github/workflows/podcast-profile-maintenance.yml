@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - scripts/update_podcast_profiles.py
-      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
@@ -23,8 +22,6 @@ on:
         type: boolean
         default: true
         required: true
-  schedule:
-    - cron: "40 5 * * *"
 
 permissions:
   contents: write
