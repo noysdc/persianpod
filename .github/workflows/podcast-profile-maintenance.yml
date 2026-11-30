@@ -7,6 +7,11 @@ on:
       - scripts/update_podcast_profiles.py
       - scripts/test_update_podcast_profiles.py
       - .github/workflows/podcast-profile-maintenance.yml
+  pull_request:
+    paths:
+      - scripts/update_podcast_profiles.py
+      - scripts/test_update_podcast_profiles.py
+      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
@@ -35,17 +40,33 @@ permissions:
   contents: read
 
 concurrency:
-  group: podcast-profile-maintenance
+  group: podcast-profile-maintenance-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
-  maintain:
+  unit-tests:
+    name: Unit tests only
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependency
+        run: pip install pyyaml
+      - name: Test profile maintenance helpers
+        run: python -m unittest discover -s scripts -p "test_update_podcast_profiles.py" -v
+
+  gemini-review:
+    name: Gemini review (manual dispatch only)
+    if: github.event_name == 'workflow_dispatch'
+    needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
       PROFILE_MODE: ${{ inputs.mode || 'preview' }}
       PROFILE_LIMIT: ${{ inputs.limit || '10' }}
-      PROFILE_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode) || 'true' }}
+      PROFILE_TEST: ${{ format('{0}', inputs.test_mode) }}
       PROFILE_SLUGS: ${{ inputs.slugs || '' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
@@ -66,8 +87,6 @@ jobs:
             echo "This v2 workflow is locked to preview + test_mode=true pending owner approval."
             exit 1
           fi
-      - name: Test profile maintenance helpers
-        run: python -m unittest discover -s scripts -p "test_update_podcast_profiles.py" -v
       - name: Run safe profile review
         run: python scripts/update_podcast_profiles.py --slugs "$PROFILE_SLUGS"
       - name: Upload review report
