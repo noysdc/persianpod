@@ -24711,21 +24711,26 @@
     "status": "active"
   },
   "fraaind-rabth": {
-    "avg_gap_days": 7.9,
+    "avg_gap_days": 7.8,
     "avg_length": 38,
-    "episodes": 43,
-    "eps_365": 43,
-    "eps_90": 3,
+    "episodes": 44,
+    "eps_365": 44,
+    "eps_90": 4,
     "first_at": "2025-12-30",
     "first_year": 1404,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T17:20:28Z",
-    "last_link": "https://www.spreaker.com/episode/mqdmh-ay-br-fraynd-rabth--76664625",
-    "last_title": "مقدمه‌ای بر فرایند رابطه",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T05:15:28Z",
+    "last_link": "https://www.spreaker.com/episode/dywar-dr-ansan-ha--76693993",
+    "last_title": "دیوار در انسان‌ها",
     "max_length": 88,
     "median_length": 45,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76693993/utf_8_b_2k_bjnmi2kfyssdyr9ixinin2ybys9in2ybigizzh9inlm1wmw.mp3",
+        "at": "2026-11-30T05:15:28Z",
+        "t": "دیوار در انسان‌ها"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76664625/utf_8_b_2yxzgtiv2yxzh_kajnin24wg2kjyssdzgdix_utf_8_b_2kfbjnmg2k8g2lhyp9io2lfzhy5tcdm.mp3",
         "at": "2026-11-28T17:20:28Z",
@@ -24760,14 +24765,14 @@
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72936424/9fe67f95_3709_44cd_a0ec_24409ed3b541.mp3",
         "at": "2026-07-12T08:32:43Z",
         "t": "فصل چهارم_بمیرید پیش‌از آنکه بمیرید"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72926056/1ff1d820_af30_4d0f_9ca9_34cf6e216075.mp3",
-        "at": "2026-07-11T05:03:34Z",
-        "t": "فصل سوم_بخش دوم_امتناع از پذیرفتن"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T05:15:28Z",
+        "link": "https://www.spreaker.com/episode/dywar-dr-ansan-ha--76693993",
+        "title": "دیوار در انسان‌ها"
+      },
       {
         "at": "2026-11-28T17:20:28Z",
         "link": "https://www.spreaker.com/episode/mqdmh-ay-br-fraynd-rabth--76664625",
@@ -24777,11 +24782,6 @@
         "at": "2026-11-27T12:57:05Z",
         "link": "https://www.spreaker.com/episode/fraynd-rabth-ba-qlb-khwd--76644143",
         "title": "فرایند رابطه با قلب خود"
-      },
-      {
-        "at": "2026-11-26T21:34:47Z",
-        "link": "https://www.spreaker.com/episode/fraynd-rabth-pyshgftar--76628378",
-        "title": "فرایند رابطه_ پیشگفتار"
       }
     ],
     "recent_30d": [
@@ -24796,7 +24796,7 @@
       0,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
@@ -68815,8 +68815,8 @@
       0,
       3,
       4,
-      5,
-      1,
+      6,
+      0,
       0,
       0,
       0,
@@ -77457,20 +77457,44 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 203,
-    "episodes": 156,
-    "eps_365": 156,
-    "eps_90": 156,
+    "avg_length": 211,
+    "episodes": 160,
+    "eps_365": 160,
+    "eps_90": 160,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T23:47:45Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Azod-Qadjar--Abounasr-e3t534d",
-    "last_title": "Azod-Qadjar, Abounasr",
-    "max_length": 250,
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T03:43:11Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-4-e3t8c3s",
+    "last_title": "Rambod, Holakou Part 4",
+    "max_length": 251,
     "median_length": 119,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130346556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Ff6ddac1d-5863-d766-720f-5c93bfb85366.mp3",
+        "at": "2026-11-30T03:43:11Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796010059498-999a4d61794ec8.jpg",
+        "t": "Rambod, Holakou Part 4"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130346465/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fe784a99c-6fa7-2c74-3772-953b0a95819a.mp3",
+        "at": "2026-11-30T03:40:43Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009930915-aac3658888fdd.jpg",
+        "t": "Rambod, Holakou Part 3"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130346352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F1ef2691d-9a8a-2a01-4393-f7d115cfcdba.mp3",
+        "at": "2026-11-30T03:38:35Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009783855-8508b5829797b.jpg",
+        "t": "Rambod, Holakou Part 2"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130346271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb91f9ebf-6b49-2182-e8a5-2654adf3a1c0.mp3",
+        "at": "2026-11-30T03:36:07Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009645245-d666e69e610708.jpg",
+        "t": "Rambod, Holakou Part 1"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/130239053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2Ff86e508b-b395-56d6-2270-b2d895de3600.mp3",
         "at": "2026-11-27T23:47:45Z",
@@ -77494,50 +77518,26 @@
         "at": "2026-11-27T17:23:52Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795800216651-d3e661f5d02e3.jpg",
         "t": "Ladjevardi, Mahmoud"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/129992739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fdff34c33-5902-1e35-27e4-657715c1cd54.mp3",
-        "at": "2026-11-24T02:24:40Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795486882979-f38cd9ee90723.jpg",
-        "t": "Baghaie-Kermani, Mozaffar Part 7"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/129992659/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F8cea12bf-aff7-ca9f-406b-ddcd67bd0a63.mp3",
-        "at": "2026-11-24T02:21:03Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795486735766-2eb84749ddb34.jpg",
-        "t": "Baghaie-Kermani, Mozaffar Part 6"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/129992573/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fa24f1c20-83c6-29e8-e2df-a2aa5f969d42.mp3",
-        "at": "2026-11-24T02:18:32Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795486587235-f8a73957d38e3.jpg",
-        "t": "Baghaie-Kermani, Mozaffar Part 5"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/129992462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fad153cb5-5fcd-1d92-9381-828c678a651a.mp3",
-        "at": "2026-11-24T02:16:04Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795486417763-2ee7fa65866c.jpg",
-        "t": "Baghaie-Kermani, Mozaffar Part 4"
       }
     ],
     "recent": [
       {
-        "at": "2026-11-27T23:47:45Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795823211142-fd403e4f474c3.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Azod-Qadjar--Abounasr-e3t534d",
-        "title": "Azod-Qadjar, Abounasr"
+        "at": "2026-11-30T03:43:11Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796010059498-999a4d61794ec8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-4-e3t8c3s",
+        "title": "Rambod, Holakou Part 4"
       },
       {
-        "at": "2026-11-27T21:29:08Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795814849492-58394a6c6de0e8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Kashani--Kamran-e3t4uhn",
-        "title": "Kashani, Kamran"
+        "at": "2026-11-30T03:40:43Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009930915-aac3658888fdd.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-3-e3t8c11",
+        "title": "Rambod, Holakou Part 3"
       },
       {
-        "at": "2026-11-27T19:26:51Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795807517922-af3a915f4c76f.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Ladjevardi--Ghassem-e3t4puj",
-        "title": "Ladjevardi, Ghassem"
+        "at": "2026-11-30T03:38:35Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009783855-8508b5829797b.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-2-e3t8btg",
+        "title": "Rambod, Holakou Part 2"
       }
     ],
     "recent_30d": [
@@ -77552,7 +77552,7 @@
       0,
       0,
       0,
-      156
+      160
     ],
     "status": "active"
   },
@@ -99911,7 +99911,7 @@
     "avg_gap_days": 1.4,
     "avg_length": 21,
     "episodes": 441,
-    "eps_365": 258,
+    "eps_365": 257,
     "eps_90": 102,
     "first_at": "2024-08-22",
     "first_year": 1403,
