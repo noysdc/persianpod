@@ -707,7 +707,13 @@ def main():
             if not retryable_failure and apply_cooldown_active(entry, now):
                 continue
             due.append(page)
-        due.sort(key=lambda page: (state.get(page["slug"], {}).get("last_reviewed_at", ""), page["words"], page["slug"]))
+        due.sort(key=lambda page: (
+            state.get(page["slug"], {}).get("last_reviewed_at", "")
+            if isinstance(state.get(page["slug"]), dict) and state[page["slug"]].get("last_mode") == "apply"
+            else "",
+            page["words"],
+            page["slug"],
+        ))
         selected = due[:limit]
 
     report = [
