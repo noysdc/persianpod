@@ -567,9 +567,12 @@ def insert_managed_section(body, markdown):
         return updated, updated != body
     links = re.search(r"(?m)^##\s+لینک‌های مرتبط", body)
     if links:
-        updated = body[:links.start()].rstrip() + "\n\n" + block + "\n\n" + body[links.start():]
+        prefix = body[:links.start()]
+        separator = "" if prefix.endswith("\n\n") else ("\n" if prefix.endswith("\n") else "\n\n")
+        updated = prefix + separator + block + "\n\n" + body[links.start():]
     else:
-        updated = body.rstrip() + "\n\n" + block + "\n"
+        separator = "" if body.endswith("\n\n") else ("\n" if body.endswith("\n") else "\n\n")
+        updated = body + separator + block + "\n"
     return updated, updated != body
 
 
