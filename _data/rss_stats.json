@@ -54327,21 +54327,27 @@
     "status": "active"
   },
   "naaji": {
-    "avg_gap_days": 7.1,
-    "avg_length": 38,
-    "episodes": 111,
-    "eps_365": 51,
-    "eps_90": 11,
+    "avg_gap_days": 7.0,
+    "avg_length": 37,
+    "episodes": 112,
+    "eps_365": 52,
+    "eps_90": 12,
     "first_at": "2020-04-16",
     "first_year": 1399,
-    "last": "1405/09/04",
-    "last_at": "2026-11-25T17:56:11Z",
-    "last_link": "https://shows.acast.com/naaji/episodes/6b07213c37fa8fa0c48c3a78",
-    "last_title": "Ep 147 - از بقیه عقب موندم - Social Comparison",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T19:00:00Z",
+    "last_link": "https://shows.acast.com/naaji/episodes/6b0d11e6b8b5c405f4d6c771",
+    "last_title": "اطلاعیه (موقت) - یه خبر خوب",
     "max_length": 71,
     "median_length": 32,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b0d11e6b8b5c405f4d6c771/media.mp3",
+        "at": "2026-11-30T19:00:00Z",
+        "i": "https://assets.pippa.io/shows/67ca6c9effae9c0f4e3e7637/1796018562120-d9cc8076-7656-4f72-b51d-e065aa8da4ed.jpeg",
+        "t": "اطلاعیه (موقت) - یه خبر خوب"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b07213c37fa8fa0c48c3a78/media.mp3",
         "at": "2026-11-25T17:56:11Z",
@@ -54376,14 +54382,15 @@
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6acfa426937a3c900fdd8147/media.mp3",
         "at": "2026-10-14T15:47:49Z",
         "t": "Ep 141 - فرزندآوری؛ عشق یا خودخواهی؟ - Having a child"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6abc970be1bd8d0f19caac94/media.mp3",
-        "at": "2026-09-30T04:58:50Z",
-        "t": "Ep 140 - اعتیاد به خودارضایی - Masturbation"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T19:00:00Z",
+        "i": "https://assets.pippa.io/shows/67ca6c9effae9c0f4e3e7637/1796018562120-d9cc8076-7656-4f72-b51d-e065aa8da4ed.jpeg",
+        "link": "https://shows.acast.com/naaji/episodes/6b0d11e6b8b5c405f4d6c771",
+        "title": "اطلاعیه (موقت) - یه خبر خوب"
+      },
       {
         "at": "2026-11-25T17:56:11Z",
         "link": "https://shows.acast.com/naaji/episodes/6b07213c37fa8fa0c48c3a78",
@@ -54393,11 +54400,6 @@
         "at": "2026-11-18T17:24:30Z",
         "link": "https://shows.acast.com/naaji/episodes/6afddf4ea057dc83f045c1a1",
         "title": "Ep 146 - کمال‌گرایی: پس کی میخوای شروع کنی؟ - Perfectionism"
-      },
-      {
-        "at": "2026-11-11T17:10:08Z",
-        "link": "https://shows.acast.com/naaji/episodes/6af4a173280bc7461ace79f0",
-        "title": "Ep 145 - میترسی بقیه ازت ناراحت بشن ؟ - People Pleasing"
       }
     ],
     "recent_30d": [
@@ -54412,7 +54414,7 @@
       5,
       4,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -97836,7 +97838,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4304,
-    "eps_365": 773,
+    "eps_365": 772,
     "eps_90": 233,
     "first_at": "2023-09-13",
     "first_year": 1402,
