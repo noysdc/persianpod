@@ -454,6 +454,25 @@ def main():
     for slug, feed, res, err in results:
         if err:
             errors[slug] = {"rss": feed, "error": err}
+            # خطای RSS نباید وضعیت را برای همیشه روی مقدار روز اجرای موفق قفل کند.
+            # تاریخ آخرین قسمت از داده‌ی ذخیره‌شده خوانده می‌شود و وضعیت با تاریخ امروز دوباره محاسبه می‌شود.
+            old = stats.get(slug) or {}
+            last_at = old.get("last_at")
+            if last_at:
+                try:
+                    last_dt = dt.datetime.fromisoformat(str(last_at).replace("Z", "+00:00"))
+                    if last_dt.tzinfo is not None:
+                        last_dt = last_dt.astimezone(dt.timezone.utc).replace(tzinfo=None)
+                    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+                    if last_dt > year_cutoff(now, INACTIVE_AFTER_YEARS):
+                        old["status"] = "active"
+                    elif last_dt > year_cutoff(now, STOPPED_AFTER_YEARS):
+                        old["status"] = "inactive"
+                    else:
+                        old["status"] = "stopped"
+                    stats[slug] = old
+                except (TypeError, ValueError, OverflowError):
+                    pass
             print(f"FAIL {slug}: {err}", file=sys.stderr)
             continue
         stats[slug] = res
