@@ -716,6 +716,36 @@ FACT_SCHEMA = {
 }
 
 
+
+def select_fact_analysis_episodes(episodes, max_episodes=108):
+    """Select a deterministic archive sample within nine 12-episode batches."""
+    episodes = list(episodes or [])
+    if len(episodes) <= max_episodes:
+        return episodes
+    selected, seen = [], set()
+
+    def add(rows, limit):
+        added = 0
+        for row in rows:
+            episode_id = row.get("id")
+            if episode_id and episode_id not in seen and added < limit:
+                selected.append(row)
+                seen.add(episode_id)
+                added += 1
+
+    add(episodes, min(60, max_episodes))
+    add(list(reversed(episodes)), min(10, max_episodes - len(selected)))
+    remaining = max_episodes - len(selected)
+    longest = sorted(
+        (ep for ep in episodes if ep.get("id") not in seen),
+        key=lambda ep: (len(str(ep.get("description") or "")), len(str(ep.get("title") or ""))),
+        reverse=True,
+    )
+    add(longest, remaining)
+    return selected
+
+
+
 def extract_rss_facts(source):
     """Extract structured facts from channel text and bounded episode batches."""
     channel_rows = []
@@ -724,8 +754,19 @@ def extract_rss_facts(source):
         value = strip_sensitive_rss_text(item.get("value", ""))
         if value and value != "[نشانی حذف شد]" and not re.search(r"\[ایمیل حذف شد\]", value):
             channel_rows.append({"label": label, "value": value})
+    all_episodes = source.get("episodes", [])
+    selected_episodes = select_fact_analysis_episodes(all_episodes)
+    source["fact_analysis_coverage"] = {
+        "analyzed_episode_count": len(selected_episodes),
+        "snapshot_episode_count": len(all_episodes),
+        "episode_ids": [ep.get("id", "") for ep in selected_episodes],
+        "selection_strategy": "۶۰ قسمت تازه‌تر، ۱۰ قسمت قدیمی‌تر و سپس قسمت‌های دارای توضیح بلندتر؛ سقف ۱۰۸ قسمت",
+        "episode_batch_calls": (len(selected_episodes) + 11) // 12,
+        "channel_calls": 1,
+        "total_fact_calls": 1 + (len(selected_episodes) + 11) // 12,
+    }
     episodes = []
-    for ep in source.get("episodes", []):
+    for ep in selected_episodes:
         row = {"id": ep.get("id", "")}
         for field in ("title", "description"):
             clean = strip_sensitive_rss_text(ep.get(field, ""))
@@ -743,7 +784,7 @@ Return only facts directly supported by one quoted source field. Never infer. Fo
         fact["episode_id"] = "CHANNEL"
         facts.append(fact)
     # A hard ceiling of ten episode-batch calls per podcast.
-    for offset in range(0, min(len(episodes), 120), 12):
+    for offset in range(0, len(episodes), 12):
         batch = episodes[offset:offset + 12]
         result = gemini_request_json(prompt, {"scope": "episodes", "episodes": batch}, FACT_SCHEMA)
         if isinstance(result, dict) and isinstance(result.get("facts"), list):
@@ -1001,6 +1042,15 @@ def write_profile_evidence(slug, source, facts, rejected, sentence_map, snapshot
         "rss_address": source.get("url", ""),
         "snapshot_at": source.get("snapshot_at", ""),
         "snapshot_hash": snapshot_hash or source.get("snapshot_hash", ""),
+        "fact_analysis_coverage": source.get("fact_analysis_coverage", {
+            "analyzed_episode_count": 0,
+            "snapshot_episode_count": len(source.get("episodes", [])),
+            "episode_ids": [],
+            "selection_strategy": "استخراج Fact اجرا نشد",
+            "episode_batch_calls": 0,
+            "channel_calls": 0,
+            "total_fact_calls": 0,
+        }),
         "public_links": source.get("public_links", []),
         "facts_accepted": [f for f in facts if f.get("status") in ("accepted", "already_present")],
         "facts_rejected": rejected,
@@ -1041,7 +1091,8 @@ def run_v2_pipeline(meta, body, source, slug):
     ledger_path = write_profile_evidence(
         slug, source, accepted, rejected, sentence_map, source.get("snapshot_hash", "")
     )
-    summary = f"{len(accepted)} Fact پذیرفته/ازقبل‌موجود، {len(rejected)} Fact ردشده"
+    coverage = source.get("fact_analysis_coverage", {})
+    summary = f"{len(accepted)} Fact پذیرفته/ازقبل‌موجود، {len(rejected)} Fact ردشده؛ {coverage.get('analyzed_episode_count', 0)} از {coverage.get('snapshot_episode_count', len(source.get('episodes', [])))} قسمت برای استخراج Fact تحلیل شد"
     return {
         "decision": "update" if markdown else "no_change",
         "additional_markdown": markdown,
