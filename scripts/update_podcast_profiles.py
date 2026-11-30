@@ -315,7 +315,6 @@ def get_sources(meta):
                 "id": "S01",
                 "url": feed_url,
                 "source_type": "podcast_rss",
-                "excerpt": json.dumps(data, ensure_ascii=False)[:18000],
                 "channel_metadata": data["channel"],
                 "episodes": data["episodes"],
             }
