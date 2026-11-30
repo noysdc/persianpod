@@ -4,7 +4,8 @@ import urllib.error
 from unittest.mock import patch
 
 from update_podcast_profiles import (
-    classify_source_type, has_redundant_sentence, has_retryable_source_failure, public_source,
+    classify_source_type, has_independent_source_support, has_redundant_sentence,
+    has_retryable_source_failure, public_source,
 )
 
 
@@ -27,6 +28,36 @@ class FakeResponse:
 
     def __exit__(self, *_args):
         return False
+
+
+class IndependentSourceEvidenceTests(unittest.TestCase):
+    def test_requires_two_distinct_hosts(self):
+        sources = [
+            {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
+            {"id": "S02", "url": "https://podcasts.apple.com/show/2"},
+        ]
+        self.assertFalse(has_independent_source_support(["S01", "S02"], sources))
+
+    def test_treats_subdomains_as_one_source_domain(self):
+        sources = [
+            {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
+            {"id": "S02", "url": "https://www.apple.com/podcasts"},
+        ]
+        self.assertFalse(has_independent_source_support(["S01", "S02"], sources))
+
+    def test_accepts_two_independent_hosts(self):
+        sources = [
+            {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
+            {"id": "S02", "url": "https://example.com/podcast"},
+        ]
+        self.assertTrue(has_independent_source_support(["S01", "S02"], sources))
+
+    def test_only_cited_sources_count(self):
+        sources = [
+            {"id": "S01", "url": "https://podcasts.apple.com/show/1"},
+            {"id": "S02", "url": "https://example.com/podcast"},
+        ]
+        self.assertFalse(has_independent_source_support(["S01"], sources))
 
 
 class PublicSourceRetryTests(unittest.TestCase):
