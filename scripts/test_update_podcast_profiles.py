@@ -1,4 +1,3 @@
-import io
 import unittest
 import urllib.error
 from unittest.mock import patch
@@ -11,7 +10,7 @@ from update_podcast_profiles import (
 )
 
 
-SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
+SAMPLE_RSS = """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
  xmlns:podcast="https://podcastindex.org/namespace/1.0"
@@ -39,7 +38,7 @@ SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
    <enclosure url="https://example.test/audio.mp3" type="audio/mpeg"/>
   </item>
  </channel>
-</rss>"""
+</rss>""".encode("utf-8")
 
 
 class FakeResponse:
