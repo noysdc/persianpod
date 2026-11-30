@@ -29,6 +29,8 @@ concurrency:
 
 jobs:
   post:
+    # Never post or mutate Telegram state from unmerged feature/PR branches.
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

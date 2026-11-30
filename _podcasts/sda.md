@@ -3,9 +3,9 @@ title: "صدا"
 title_en: "VGMAG"
 slug: "sda"
 description: "آنباکسینگ تریلر پادکست بازی گیم ویدئو نقدوبررسی مجله‌تصویری"
-category: "بازی و گیمینگ"
-subcategories: []
-tags: ["بازی و گیمینگ"]
+category: "طنز و سرگرمی"
+subcategories: ["بازی‌های ویدیویی"]
+tags: ["طنز و سرگرمی","بازی‌های ویدیویی"]
 status: "متوقف شده"
 language: "فارسی"
 episode_count: 10

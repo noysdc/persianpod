@@ -20,6 +20,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1403/05/22"
 ---
 
 # مدیتیشن
@@ -33,6 +34,11 @@ published: true
 - [#60 - مدیتیشن و خودآگاهی](https://podcasters.spotify.com/pod/show/radio-bamdad/episodes/ep-e2k7ga3){:target="_blank" rel="noopener"}
 
 ---
+
+## اطلاعات تکمیلی
+
+این پادکست تحت عنوان «فنون مهار ذهن» شناخته می‌شود [منبع](https://podcast.zenomedia.com/api/public/podcasts/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/rss).
+تمامی قسمت‌های این مجموعه توسط «رادیو بامداد» تولید و منتشر می‌شوند [منبع](https://podcast.zenomedia.com/api/public/podcasts/agxzfnplbm8tc3RhdHNyKwsSCkF1dGhFbnRpdHkYgICQk8rG9goMCxIHUG9kY2FzdBiAgNCp8KX4CQyiAQdsaWJyYXJ5/rss).
 
 ## لینک‌های مرتبط و ارتباطات
 

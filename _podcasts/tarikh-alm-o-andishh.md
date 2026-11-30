@@ -9,7 +9,7 @@ tags: ["علم و فناوری","تاریخ علم"]
 status: "فعال"
 language: "فارسی"
 creator: "Amir Gamini"
-episode_count: 41
+episode_count: 43
 logo: "/assets/img/podcasts/tarikh-alm-o-andishh.webp"
 rss: "http://rss.castbox.fm/everest/2429f32b32914c4bad3baafb63af9e59.xml"
 apple_podcasts: "https://podcasts.apple.com/podcast/id1501341554"
@@ -19,6 +19,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1405/08/30"
 ---
 
 # تاریخ علم و اندیشه

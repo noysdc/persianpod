@@ -19,6 +19,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1405/03/05"
 ---
 
 # شعاع کست

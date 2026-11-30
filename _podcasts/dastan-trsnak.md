@@ -9,7 +9,7 @@ tags: ["طنز و سرگرمی","داستان ترسناک"]
 status: "فعال"
 language: "فارسی"
 creator: "Creepy Zone"
-episode_count: 15
+episode_count: 17
 logo: "/assets/img/podcasts/dastan-trsnak.webp"
 rss: "https://feeds.redcircle.com/3388813b-bb45-448b-9541-e9f7c4e63c2f"
 website: "https://redcircle.com/shows/creepy-zone-dstn-trsnkh"
@@ -19,6 +19,7 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+last_episode_date: "1405/09/04"
 ---
 
 # داستان ترسناک

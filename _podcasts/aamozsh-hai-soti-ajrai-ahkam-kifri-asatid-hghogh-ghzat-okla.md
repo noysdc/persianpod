@@ -3,9 +3,9 @@ title: "آموزش های صوتی اجرای احکام کیفری اساتید
 title_en: ""
 slug: "aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla"
 description: "پایگاه آموزش و نشر الکترونیکی حقوق در قالب متن، صوت، ویدیو، نرم‌افزار، خدمات مشاوره و وکالت"
-category: "قانون و حقوق"
-subcategories: ["حقوق کیفری","آموزش حقوق"]
-tags: ["قانون و حقوق","حقوق کیفری","آموزش حقوق"]
+category: "جامعه و سیاست"
+subcategories: ["حقوق و عدالت اجتماعی"]
+tags: ["جامعه و سیاست","حقوق و عدالت اجتماعی"]
 status: "متوقف شده"
 language: "فارسی"
 episode_count: 10
