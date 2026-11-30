@@ -67,7 +67,9 @@ def patch_front_matter(raw, key, value):
         fm = pattern.sub(lambda _: line, fm, count=1)
     else:
         fm = fm.rstrip() + "\n" + line
-    return "---\n" + fm + "\n---" + raw[match.end():]
+    # The front-matter regex consumes the delimiter's newline; restore it so
+    # repeated scalar patches keep the closing fence on its own line.
+    return "---\n" + fm + "\n---\n" + raw[match.end():]
 
 
 def patch_stats(raw, stats):
