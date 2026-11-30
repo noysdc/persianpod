@@ -337,6 +337,30 @@ class ProfileEnrichmentV2Tests(unittest.TestCase):
         self.assertEqual(len(rejected), 1)
         self.assertIn("نام شخص/اثر/مکان", rejected[0]["reason"])
 
+    def test_fact_extraction_uses_at_most_ten_calls_for_300_episode_archive(self):
+        source = {
+            "channel_metadata": [{"label": "توضیح", "value": "برنامه درباره تاریخ و فرهنگ است."}],
+            "episodes": [
+                {"id": f"E{i:03d}", "title": f"قسمت {i}", "description": ("شرح بلند موضوعی " * 20 if i == 150 else "شرح کوتاه")}
+                for i in range(299, -1, -1)
+            ],
+        }
+        captured = []
+        def fake_request(prompt, payload, schema, max_tokens=5000):
+            captured.append(payload)
+            return {"facts": []}
+        with patch("update_podcast_profiles.gemini_request_json", side_effect=fake_request):
+            extract_rss_facts(source)
+        self.assertEqual(len(captured), 10)
+        coverage = source["fact_analysis_coverage"]
+        self.assertEqual(coverage["analyzed_episode_count"], 108)
+        self.assertEqual(coverage["snapshot_episode_count"], 300)
+        self.assertLessEqual(coverage["total_fact_calls"], 10)
+        selected_ids = set(coverage["episode_ids"])
+        self.assertIn("E150", selected_ids)
+        self.assertTrue({f"E{i:03d}" for i in range(240, 300)}.issubset(selected_ids))
+        self.assertTrue({f"E{i:03d}" for i in range(10)}.issubset(selected_ids))
+
     def test_ai_extraction_payload_never_contains_urls_or_emails(self):
         source = {
             "channel_metadata": [
