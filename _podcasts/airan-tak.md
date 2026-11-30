@@ -28,9 +28,9 @@ published: true
 محمد فاضلی در این پادکست با متخصصان عرصه‌های مختلف درباره مشکلات و مسائل ایران گفت‌وگو می‌کند تا ایران را از زوایای مختلف بشناسد و بشناساند.کانال یوتوب ایران‌تاک:https://www.youtube.com/@irantalks روش‌های حمایت مالی:🔸 حمایت ریالی از طریق ریمیت:https://reymit.ir/irantalk🔸 حمایت ریالی کارت به کارت:5041721070999579به نام مسعود امجدیان🔸 حمایت ارزی از طریق پتریون:https://www.patreon.com/daghdaghetalkحمایت با ارز دیجیتال (تتر-ولت خصوصی):USDT (TRC20)TXgFzo7cNeyKkMiWJPKyyzaUeBvTN52SQPUSDT (ERC20)0x64c883ce33474f586272ffb759154d5d9985d9a7USDT (BEP20)0x64C883ce33474f586272ffb759154d5D9985D9a7 برای پیشنهادها و تبلیغات در پادکست فارسی با ما در ارتباط باشید:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
-- [قسمت ۱ | جامعه-حکومت ناخوش (بخش اول)](https://www.spreaker.com/episode/qsmt-1-jam-h-hkwmt-nakhwsh-bkhsh-awl--75058387){:target="_blank" rel="noopener"}
-- [قسمت ۲ | جامعه-حکومت ناخوش (بخش دوم)](https://www.spreaker.com/episode/qsmt-2-jam-h-hkwmt-nakhwsh-bkhsh-dwm--75058384){:target="_blank" rel="noopener"}
-- [قسمت ۵۵ | نظریه شکست  در جنگ با آمریکا | دیاکو حسینی](https://www.spreaker.com/episode/qsmt-55-nzryh-shkst-dr-jng-ba-amryka-dyakw-hsyny--74735553){:target="_blank" rel="noopener"}
+- [قسمت ۱ | جامعه-حکومت ناخوش (بخش اول)](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/7d7b12b5-1d1a-4870-b6cf-5c169d67de9e/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [قسمت ۲ | جامعه-حکومت ناخوش (بخش دوم)](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/4e3542cc-eb61-41d4-bfa0-01320938c323/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [قسمت ۵۵ | نظریه شکست  در جنگ با آمریکا | دیاکو حسینی](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/35bde3f3-6942-4b10-b1be-9172aec0da19/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
