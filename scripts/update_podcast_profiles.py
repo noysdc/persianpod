@@ -361,47 +361,6 @@ def has_redundant_sentence(body, addition):
     return False
 
 
-def get_sources(meta):
-    sources, errors, seen = [], [], set()
-    keys = ("website", "castbox_channel", "apple_podcasts", "spotify", "youtube", "instagram", "telegram", "threads")
-    entries = []
-    for key in keys:
-        url = normalize_public_url(meta.get(key))
-        if url and url not in seen:
-            seen.add(url)
-            entries.append((key, url))
-    # Fetch independent public pages concurrently; keep source IDs deterministic in metadata order.
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        fetched = list(pool.map(lambda item: public_source(item[1]), entries))
-    for (key, _), (source, error) in zip(entries, fetched):
-        if source:
-            source["id"] = f"S{len(sources) + 1:02d}"
-            source["platform"] = key
-            source["source_type"] = classify_source_type(key, source["url"])
-            sources.append(source)
-            if len(sources) >= MAX_SOURCE_COUNT:
-                break
-        elif error:
-            errors.append(f"{key}: {error}")
-    return sources, errors
-
-
-def get_episodes(slug):
-    """Use only titles/descriptions; never read or send enclosure/audio URLs."""
-    rows = load(ROOT / "assets" / "eps" / (slug + ".json"), [])
-    result = []
-    if not isinstance(rows, list):
-        return result
-    for row in rows[:12]:
-        if not isinstance(row, dict):
-            continue
-        title = str(row.get("t") or "").strip()[:180]
-        description = str(row.get("d") or "").strip()[:650]
-        if title or description:
-            result.append({"title": title, "description": description})
-    return result
-
-
 def managed_section(body):
     pattern = re.compile(r"(?m)^" + re.escape(MANAGED_HEADING) + r"\s*$")
     match = pattern.search(body)
@@ -672,7 +631,7 @@ def main():
             rss_stats = {}
         proposed_raw, stat_changes = patch_stats(raw, rss_stats)
         sources, source_errors = get_sources(meta)
-        episodes = get_episodes(slug)
+        episodes = (sources[0].get("episodes", []) if sources else []) or get_episodes(slug)
         proposal, error = None, None
 
         if not os.getenv("GEMINI_API_KEY"):
