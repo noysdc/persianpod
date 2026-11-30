@@ -90467,19 +90467,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 20,
-    "episodes": 506,
-    "eps_365": 86,
-    "eps_90": 46,
+    "episodes": 507,
+    "eps_365": 87,
+    "eps_90": 47,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T11:30:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/p64na1mc2b/",
-    "last_title": "آیا رالی شکرگزاری با بازگشت نقدینگی دوام می‌آورد؟",
+    "last": "1405/09/09",
+    "last_at": "2026-11-30T09:50:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/3fbs7hn6pp/",
+    "last_title": "وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/3fbs7hn6pp/2026-11-30-09-57-14.mp3",
+        "at": "2026-11-30T09:50:00Z",
+        "t": "وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/p64na1mc2b/2026-11-27-11-52-23.mp3",
         "at": "2026-11-27T11:30:00Z",
@@ -90514,14 +90519,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/mh7ah44d6g/2026-11-19-11-44-17.mp3",
         "at": "2026-11-19T11:30:00Z",
         "t": "افت اشتغال استرالیا و تقویت انتظار کاهش نرخ در ۲۰۲۷"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/c0p5yrrg63/2026-11-18-12-18-15.mp3",
-        "at": "2026-11-18T12:00:00Z",
-        "t": "صورت‌جلسهٔ فد دربارهٔ افزایش‌های بعدی نرخ بهره چه می‌گوید؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-30T09:50:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/3fbs7hn6pp/",
+        "title": "وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا"
+      },
       {
         "at": "2026-11-27T11:30:00Z",
         "link": "https://dotcast.org/p/bozvcayr/p64na1mc2b/",
@@ -90531,11 +90536,6 @@
         "at": "2026-11-26T11:10:00Z",
         "link": "https://dotcast.org/p/bozvcayr/r150zg22vy/",
         "title": "آیا بازگشت نزدک و طلا دوام می‌آورد؟"
-      },
-      {
-        "at": "2026-11-25T12:00:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/2ufmpjxqbo/",
-        "title": "از بازگشت نگرانی تعرفه‌ای تا آزمون تورم آمریکا"
       }
     ],
     "recent_30d": [
@@ -90550,7 +90550,7 @@
       0,
       6,
       20,
-      20
+      21
     ],
     "status": "active"
   },
