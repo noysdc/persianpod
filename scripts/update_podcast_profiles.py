@@ -122,7 +122,8 @@ def rss_channel_metadata(channel):
     fields = []
     simple = [
         ("عنوان فید", ("title",), 300),
-        ("توضیحات فید", ("description", "summary"), 3500),
+        ("توضیحات فید", ("description",), 3500),
+        ("خلاصه تکمیلی", ("summary",), 2500),
         ("عنوان وب‌سایت معرفی‌شده در فید", ("link",), 500),
         ("زبان", ("language",), 80),
         ("حق نشر", ("copyright",), 300),
@@ -130,7 +131,6 @@ def rss_channel_metadata(channel):
         ("آخرین به‌روزرسانی فید", ("lastbuilddate",), 100),
         ("نرم‌افزار سازنده فید", ("generator",), 200),
         ("زیرعنوان", ("subtitle",), 500),
-        ("خلاصه تکمیلی", ("summary",), 2500),
         ("نوع برنامه", ("type",), 100),
         ("محتوای صریح", ("explicit",), 80),
     ]
@@ -191,6 +191,16 @@ def rss_channel_metadata(channel):
             group = clean_rss_value(child.attrib.get("group"), 100)
             if name:
                 fields.append({"label": "شخص معرفی‌شده در فید", "value": " | ".join(x for x in (name, role, group) if x)})
+        elif tag == "location":
+            location = clean_rss_value(child.attrib.get("name") or " ".join(child.itertext()), 250)
+            if location:
+                fields.append({"label": "مکان معرفی‌شده در فید", "value": location})
+        elif tag == "txt":
+            value = clean_rss_value(" ".join(child.itertext()), 500)
+            purpose = clean_rss_value(child.attrib.get("purpose"), 100)
+            if value:
+                label = "اطلاعات تکمیلی فید" + (" (" + purpose + ")" if purpose else "")
+                fields.append({"label": label, "value": value})
 
     # Keep the feed's standard and Podcasting 2.0 identifiers/flags when present.
     for tag, label in (
