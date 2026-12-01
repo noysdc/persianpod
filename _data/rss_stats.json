@@ -39510,8 +39510,8 @@
       0,
       0,
       0,
-      43,
-      157
+      44,
+      156
     ],
     "status": "active"
   },
@@ -48534,21 +48534,27 @@
     "status": "stopped"
   },
   "majnoone-modern-padkst-mjnon-mdrn": {
-    "avg_gap_days": 3.5,
+    "avg_gap_days": 7.0,
     "avg_length": 40,
-    "episodes": 32,
-    "eps_365": 3,
-    "eps_90": 3,
+    "episodes": 33,
+    "eps_365": 4,
+    "eps_90": 4,
     "first_at": "2021-05-21",
     "first_year": 1400,
-    "last": "1405/08/25",
-    "last_at": "2026-11-16T23:58:10Z",
-    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e33",
-    "last_title": "Majnoone Modern - E33 - زندگی‌ و آثار استیون اسپیلبرگ",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T00:10:08Z",
+    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34",
+    "last_title": "Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک",
     "max_length": 87,
     "median_length": 32,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6b0e106040016c65377682ff/media.mp3",
+        "at": "2026-12-01T00:10:08Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796083687909-cf9af9ee-cb70-407c-b345-aed819dbd9af.jpeg",
+        "t": "Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6afb98931633e7cafb632d01/media.mp3",
         "at": "2026-11-16T23:58:10Z",
@@ -48590,15 +48596,15 @@
         "at": "2023-01-18T07:30:28Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467494236-669e2dd6-da3c-4ae2-a90d-7763f82af542.jpeg",
         "t": "Majnoone Modern - E27 - نمایش جلاپاد قسمت چهارم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/63bd0e3cee271800113f02f4/media.mp3",
-        "at": "2023-01-10T07:05:32Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467561326-87ea999d-64cf-4b90-a616-5ad6071827e9.jpeg",
-        "t": "Majnoone Modern - E26 - نمایش جلاپاد قسمت سوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T00:10:08Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796083687909-cf9af9ee-cb70-407c-b345-aed819dbd9af.jpeg",
+        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34",
+        "title": "Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک"
+      },
       {
         "at": "2026-11-16T23:58:10Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794873220666-6c9a8cd0-f722-4ca1-a773-5c1cdb99b99e.jpeg",
@@ -48610,12 +48616,6 @@
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794465601250-582641b9-ff79-4819-b680-9f7985a979e4.jpeg",
         "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e32",
         "title": "Majnoone Modern - E32 - شیوه های هنری عباس کیارستمی"
-      },
-      {
-        "at": "2026-11-09T18:27:57Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794248831946-9daaaf75-da87-466c-9f8c-e7b5de04040b.jpeg",
-        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e31",
-        "title": "Majnoone Modern - E31 - زندگی‌ دیوید لینچ"
       }
     ],
     "recent_30d": [
@@ -48630,7 +48630,7 @@
       0,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
@@ -49970,8 +49970,8 @@
     "recent_30d": [
       20,
       29,
-      28,
-      30,
+      29,
+      29,
       24,
       29,
       26,
