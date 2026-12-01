@@ -26,9 +26,9 @@ published: true
 دریچه‌ای گشودام تا ببینی جهان پر آشوب مرا، رقص حنجره‌ام با غبارهای ذهن مرا، ترک برداشتن بغض‌های مرا، ریختن اشکهای مرا، رویای مرا و مرا ©
 
 ## تازه‌ترین قسمت‌ها
+- [کبودر](https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3tbd75){:target="_blank" rel="noopener"}
 - [نیم‌دایره](https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3sc33p){:target="_blank" rel="noopener"}
 - [خاموش!](https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3s4keb){:target="_blank" rel="noopener"}
-- [گفته بودم](https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3qg8t3){:target="_blank" rel="noopener"}
 
 ---
 
