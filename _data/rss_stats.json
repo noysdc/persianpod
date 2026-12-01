@@ -90474,19 +90474,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 20,
-    "episodes": 507,
-    "eps_365": 87,
-    "eps_90": 47,
+    "episodes": 508,
+    "eps_365": 88,
+    "eps_90": 48,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T09:50:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/3fbs7hn6pp/",
-    "last_title": "وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T10:20:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/mb4lz84swz/",
+    "last_title": "آیا انتظارات انقباضی فدرال رزرو به اوج رسیده است؟",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/mb4lz84swz/2026-12-01-10-32-58.mp3",
+        "at": "2026-12-01T10:20:00Z",
+        "t": "آیا انتظارات انقباضی فدرال رزرو به اوج رسیده است؟"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/3fbs7hn6pp/2026-11-30-09-57-14.mp3",
         "at": "2026-11-30T09:50:00Z",
@@ -90521,14 +90526,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/av1p1np2yi/2026-11-20-09-15-06.mp3",
         "at": "2026-11-20T09:10:00Z",
         "t": "چرا خوش‌بینی به عرضهٔ آنتروپیک دوام نیاورد؟"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/mh7ah44d6g/2026-11-19-11-44-17.mp3",
-        "at": "2026-11-19T11:30:00Z",
-        "t": "افت اشتغال استرالیا و تقویت انتظار کاهش نرخ در ۲۰۲۷"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T10:20:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/mb4lz84swz/",
+        "title": "آیا انتظارات انقباضی فدرال رزرو به اوج رسیده است؟"
+      },
       {
         "at": "2026-11-30T09:50:00Z",
         "link": "https://dotcast.org/p/bozvcayr/3fbs7hn6pp/",
@@ -90538,11 +90543,6 @@
         "at": "2026-11-27T11:30:00Z",
         "link": "https://dotcast.org/p/bozvcayr/p64na1mc2b/",
         "title": "آیا رالی شکرگزاری با بازگشت نقدینگی دوام می‌آورد؟"
-      },
-      {
-        "at": "2026-11-26T11:10:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/r150zg22vy/",
-        "title": "آیا بازگشت نزدک و طلا دوام می‌آورد؟"
       }
     ],
     "recent_30d": [
@@ -90557,7 +90557,7 @@
       0,
       7,
       19,
-      21
+      22
     ],
     "status": "active"
   },
