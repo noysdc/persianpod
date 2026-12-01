@@ -13211,21 +13211,33 @@
     "status": "active"
   },
   "boutigha": {
-    "avg_gap_days": 7.5,
+    "avg_gap_days": 11.2,
     "avg_length": 46,
-    "episodes": 56,
-    "eps_365": 12,
-    "eps_90": 2,
+    "episodes": 58,
+    "eps_365": 14,
+    "eps_90": 4,
     "first_at": "2021-03-09",
     "first_year": 1399,
-    "last": "1405/06/12",
-    "last_at": "2026-09-03T11:28:00Z",
-    "last_link": "https://shows.acast.com/boutighapodcast/episodes/6b0e721c85a2d798d793880b",
-    "last_title": "47 – بادهٔ مغانه",
+    "last": "1405/08/14",
+    "last_at": "2026-11-05T03:30:00Z",
+    "last_link": "https://shows.acast.com/boutighapodcast/episodes/6b0e7258054da09190fcd1d9",
+    "last_title": "49 – گربهٔ خاموش",
     "max_length": 91,
     "median_length": 51,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624957f6f5bbfe0012f8de54/e/6b0e7258054da09190fcd1d9/media.mp3",
+        "at": "2026-11-05T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1796108247101-cd45ebe5-64a8-4a94-b2c9-dce781f3cb65.jpeg",
+        "t": "49 – گربهٔ خاموش"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624957f6f5bbfe0012f8de54/e/6b0e723e4877b703926e177c/media.mp3",
+        "at": "2026-10-07T11:30:00Z",
+        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1796108738276-772b044b-a673-4e1e-9440-ccbe31463b48.jpeg",
+        "t": "48 –  غصهٔ زمانه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624957f6f5bbfe0012f8de54/e/6b0e721c85a2d798d793880b/media.mp3",
         "at": "2026-09-03T11:28:00Z",
@@ -13261,38 +13273,26 @@
         "at": "2026-08-05T10:30:00Z",
         "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1785753089997-3ba27a51-8009-4dc6-aa90-3a062dedac46.jpeg",
         "t": "لن‌ترونی – قسمت چهارم [پیش‌نمایش]"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624957f6f5bbfe0012f8de54/e/6a6e3accc7cc27169d5e6fb6/media.mp3",
-        "at": "2026-08-03T10:29:30Z",
-        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1785608822448-799aab2d-784a-4bf1-9e3a-dfa5ececa731.jpeg",
-        "t": "لن‌ترونی – قسمت سوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624957f6f5bbfe0012f8de54/e/6a6e3a10f7c2060a1f63c734/media.mp3",
-        "at": "2026-08-01T18:25:19Z",
-        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1785606609796-56fd9f91-b074-4c35-978c-2775ea44e585.jpeg",
-        "t": "46 – صفت زلف"
       }
     ],
     "recent": [
+      {
+        "at": "2026-11-05T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1796108247101-cd45ebe5-64a8-4a94-b2c9-dce781f3cb65.jpeg",
+        "link": "https://shows.acast.com/boutighapodcast/episodes/6b0e7258054da09190fcd1d9",
+        "title": "49 – گربهٔ خاموش"
+      },
+      {
+        "at": "2026-10-07T11:30:00Z",
+        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1796108738276-772b044b-a673-4e1e-9440-ccbe31463b48.jpeg",
+        "link": "https://shows.acast.com/boutighapodcast/episodes/6b0e723e4877b703926e177c",
+        "title": "48 –  غصهٔ زمانه"
+      },
       {
         "at": "2026-09-03T11:28:00Z",
         "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1796108771794-a39179c5-986d-4eec-b55e-0f289d395a59.jpeg",
         "link": "https://shows.acast.com/boutighapodcast/episodes/6b0e721c85a2d798d793880b",
         "title": "47 – بادهٔ مغانه"
-      },
-      {
-        "at": "2026-09-02T13:58:56Z",
-        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1795096539551-2db39745-0254-4b8e-9f95-c9e8ee000f9c.jpeg",
-        "link": "https://shows.acast.com/boutighapodcast/episodes/6afeffe6dd60ec849fe57d72",
-        "title": "لن‌ترونی – قسمت هشتم [پیش‌نمایش]"
-      },
-      {
-        "at": "2026-09-01T06:01:39Z",
-        "i": "https://assets.pippa.io/shows/624957f6f5bbfe0012f8de54/1791179988489-3b3f24e1-8b8a-446e-8aa2-d26af005af0c.jpeg",
-        "link": "https://shows.acast.com/boutighapodcast/episodes/6ac33d431b614c9be09d9bcf",
-        "title": "لن‌ترونی – قسمت هفتم [پیش‌نمایش]"
       }
     ],
     "recent_30d": [
@@ -13306,8 +13306,8 @@
       4,
       5,
       2,
-      0,
-      0
+      1,
+      1
     ],
     "status": "active"
   },
@@ -41421,103 +41421,6 @@
       0
     ],
     "status": "stopped"
-  },
-  "krn": {
-    "avg_length": 32,
-    "episodes": 28,
-    "eps_365": 1,
-    "eps_90": 0,
-    "first_at": "2018-02-26",
-    "first_year": 1396,
-    "last": "1404/09/29",
-    "last_at": "2025-12-20T02:31:41Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-25---Dokhtarane-Cyrus-e3cjqul",
-    "last_title": "Episode 25 - Dokhtarane Cyrus",
-    "max_length": 74,
-    "median_length": 30,
-    "min_length": 2,
-    "play": [
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/112896405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-20%2Fd480078e-4e9e-2ef7-1f9d-3b0b1e9e228b.mp3",
-        "at": "2025-12-20T02:31:41Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/14558029-1766196718925-e6a2b6342423d.jpg",
-        "t": "Episode 25 - Dokhtarane Cyrus"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/111388067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-19%2F7b148f91-e7b9-f44b-f982-9b1f54dc3745.mp3",
-        "at": "2025-11-20T02:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/14558029-1763519588635-27a9c4df33b1b.jpg",
-        "t": "Episode 24 - Nadideh Rokhat"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/110773532/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-6%2Fb735f71d-3b18-6e8e-7f01-77c9c7caf439.mp3",
-        "at": "2025-11-06T03:58:54Z",
-        "t": "تیزر فصل جدید"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/110134132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-24%2Fe8c5959a-820b-3e7a-4461-dab96f9e1baa.mp3",
-        "at": "2025-10-24T05:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/14558029-1761326653174-7b717eb08a3c7.jpg",
-        "t": "Episode 23 - Kojaeed"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/110033624/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-22%2F6d8a8ebf-f4b6-c9dd-d59b-f72f8068de20.mp3",
-        "at": "2025-10-22T10:00:00Z",
-        "t": "سلام مجدد"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/31640719/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-17%2F176669202-48000-2-2d47cfe149b0df43.mp3",
-        "at": "2021-04-27T03:53:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/2738fdbdbd022e1f.jpeg",
-        "t": "Episode 22 - Torkaman"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/31640802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-17%2F176669787-48000-2-3d0485396917b623.mp3",
-        "at": "2020-11-06T11:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/24d07adc0db9c141.jpeg",
-        "t": "Episode 21 - Khosroe Khooban"
-      },
-      {
-        "a": "https://anchor.fm/s/575e6094/podcast/play/31640718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-17%2F176669211-48000-2-9f1bc6899f8cf7b5.mp3",
-        "at": "2020-07-28T12:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/d27e8b2dd8cb980f.jpeg",
-        "t": "Episode 20 - Kabouki"
-      }
-    ],
-    "recent": [
-      {
-        "at": "2025-12-20T02:31:41Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/14558029-1766196718925-e6a2b6342423d.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-25---Dokhtarane-Cyrus-e3cjqul",
-        "title": "Episode 25 - Dokhtarane Cyrus"
-      },
-      {
-        "at": "2025-11-20T02:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14558029/14558029-1763519588635-27a9c4df33b1b.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/koron-podcast/episodes/Episode-24---Nadideh-Rokhat-e3b5pv3",
-        "title": "Episode 24 - Nadideh Rokhat"
-      },
-      {
-        "at": "2025-11-06T03:58:54Z",
-        "link": "https://podcasters.spotify.com/pod/show/koron-podcast/episodes/ep-e3aj1qs",
-        "title": "تیزر فصل جدید"
-      }
-    ],
-    "recent_30d": [
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status": "active"
   },
   "kshor-shahnamh-khoansh-dastan-hai-shahnamh-frdosi": {
     "avg_gap_days": 10.9,
@@ -73909,8 +73812,8 @@
       0,
       0,
       2,
-      8,
-      7,
+      9,
+      6,
       5,
       8,
       8,
@@ -89529,7 +89432,7 @@
     "avg_length": 61,
     "episodes": 31,
     "eps_365": 4,
-    "eps_90": 3,
+    "eps_90": 2,
     "first_at": "2022-01-11",
     "first_year": 1400,
     "last": "1405/08/16",
@@ -89617,8 +89520,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       1,
       1
     ],
