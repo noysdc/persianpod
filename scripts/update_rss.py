@@ -325,12 +325,13 @@ def analyse(feed_url, paged=None):
             audio_eps.append((d, (it.findtext("title") or "").strip()[:160], au, item_desc(it), img))
     if not items:
         raise ValueError("no items in feed")
-    result = {"episodes": len(items)}
     now_utc = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     def utc(d):
         return d.replace(tzinfo=None) if d.tzinfo is None else d.astimezone(dt.timezone.utc).replace(tzinfo=None)
-    # انتشار با تاریخ آینده (اشتباه timezone یا RSS خراب) نباید به‌عنوان قسمت تازه ثبت شود.
-    dated = [(d, x) for d, x in items if d and utc(d) <= now_utc + dt.timedelta(minutes=5)]
+    # انتشار با تاریخ آینده (اشتباه timezone یا RSS خراب) نباید در آمار یا فهرست تازه‌ها شمرده شود.
+    valid_items = [(d, x) for d, x in items if not d or utc(d) <= now_utc + dt.timedelta(minutes=5)]
+    result = {"episodes": len(valid_items)}
+    dated = [(d, x) for d, x in valid_items if d]
     if dated:
         norm = [utc(d) for d, _ in dated]
         first, last = min(norm), max(norm)
@@ -377,7 +378,7 @@ def analyse(feed_url, paged=None):
     if all_list:
         result["_all"] = all_list[:ALL_EPS_MAX]
     # --- آمار تکمیلی برای صفحه‌ی «مقایسه»؛ همه از خود RSS و قابل بازتولید ---
-    durs = sorted(x for _, x in items if x > 0)
+    durs = sorted(x for _, x in valid_items if x > 0)
     if durs:
         mins = lambda sec: max(1, round(sec / 60))
         result["median_length"] = mins(statistics.median(durs))
