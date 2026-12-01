@@ -1,7 +1,6 @@
 ---
-layout: podcast
 title: "کُرُن | پادکست موسیقی ایران"
-slug: koron
+slug: "koron"
 logo: "/assets/img/podcasts/koron.webp"
 description: "پادکست کُرُن؛ روایتی شنیدنی از موسیقی ایران، از آواز زنان قاجار تا آثار ماندگار معاصر"
 host: "بردیا دوستی"
