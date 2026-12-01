@@ -438,7 +438,7 @@
    "file": "airan-tak.md",
    "dir": "_podcasts",
    "pi_id": 7598480,
-   "how": "url",
+   "how": "title",
    "index_title": "Iran Talk | ایران‌تاک"
   },
   {
@@ -3256,7 +3256,7 @@
    "index_title": "KoochCast کوچ‌کست"
   },
   {
-   "file": "krn.md",
+   "file": "koron.md",
    "dir": "_podcasts",
    "pi_id": 572226,
    "how": "url",
@@ -8002,6 +8002,20 @@
    "index_title": "11,000 جمله انگلیسی | مکالمه از صفر با ترجمه فارسی"
   },
   {
+   "file": "aaftab-hghight.md",
+   "dir": "_drafts",
+   "pi_id": 6607985,
+   "how": "url",
+   "index_title": "Aftabe Haghighat | آفتاب حقیقت"
+  },
+  {
+   "file": "aahng-o-mosighi-hai-mhli.md",
+   "dir": "_drafts",
+   "pi_id": 4558842,
+   "how": "url",
+   "index_title": "آهنگ و موسیقی های محلی - سیری در ایران"
+  },
+  {
    "file": "aamozsh-mdirit-ksb-o-karhai-snti-ba-tloa-fsl-aol.md",
    "dir": "_drafts",
    "pi_id": 8123870,
@@ -8009,11 +8023,25 @@
    "index_title": "آموزش مدیریت کسب و کارهای سنتی با تلواـ فصل اول"
   },
   {
+   "file": "afsrdgi-radio-hamrah.md",
+   "dir": "_drafts",
+   "pi_id": 7370668,
+   "how": "url",
+   "index_title": "افسردگی RADIO HAMRAH"
+  },
+  {
    "file": "assyrian-broadcast-radio-miah-alrah-albs-alaashori.md",
    "dir": "_drafts",
    "pi_id": 6958908,
    "how": "url",
    "index_title": "Assyrian Broadcast راديو مياه الراحة البث الآشوري"
+  },
+  {
+   "file": "bahosh-ama-prakndh.md",
+   "dir": "_drafts",
+   "pi_id": 6809335,
+   "how": "url",
+   "index_title": "باهوش اما پراکنده"
   },
   {
    "file": "baigani-ha-bit-rp.md",
@@ -8037,11 +8065,39 @@
    "index_title": "بنشین دمی | BENSHINDAMI"
   },
   {
+   "file": "danlod-oi-as-ti-vst-smpl-sample-lop-rp-trp-rap-trap-ba-link.md",
+   "dir": "_drafts",
+   "pi_id": 1991646,
+   "how": "url",
+   "index_title": "دانلود وی اس تی vst سمپل sample لوپ رپ ترپ rap trap با لینک مستقیم"
+  },
+  {
+   "file": "dastan-ba-bian.md",
+   "dir": "_drafts",
+   "pi_id": 6586777,
+   "how": "url",
+   "index_title": "Dastan Ba Bayan | داستان با بیان"
+  },
+  {
    "file": "dili-mod.md",
    "dir": "_drafts",
    "pi_id": 8053585,
    "how": "url",
    "index_title": "دیلی مود: پادکست روزانه‌ی روان‌شناسی فارسی | Daily Mood"
+  },
+  {
+   "file": "dniai-zban.md",
+   "dir": "_drafts",
+   "pi_id": 3042066,
+   "how": "url",
+   "index_title": "دنیای زبان"
+  },
+  {
+   "file": "film-fjr-roi-moj-aana.md",
+   "dir": "_drafts",
+   "pi_id": 7195611,
+   "how": "url",
+   "index_title": "فیلم فجر روی موج آنا"
   },
   {
    "file": "frosh-o-bazariabi.md",
@@ -8072,11 +8128,32 @@
    "index_title": "حقیقت دین و دین حقیقی : انسانیت الهی"
   },
   {
+   "file": "ik-o-ik-dghighh.md",
+   "dir": "_drafts",
+   "pi_id": 5250131,
+   "how": "url",
+   "index_title": "یک و یک دقیقه"
+  },
+  {
+   "file": "jng-hai-hsth-ai.md",
+   "dir": "_drafts",
+   "pi_id": 6684694,
+   "how": "url",
+   "index_title": "جنگ های هسته ای"
+  },
+  {
    "file": "khkshan.md",
    "dir": "_drafts",
    "pi_id": 7480556,
    "how": "url",
    "index_title": "کهکشان"
+  },
+  {
+   "file": "klisai-nor-o-lbkhnd.md",
+   "dir": "_drafts",
+   "pi_id": 6554787,
+   "how": "url",
+   "index_title": "kelisaye nor o labkhand - کلیسای نور و لبخند"
   },
   {
    "file": "mhmd-mkhtari.md",
@@ -8100,11 +8177,60 @@
    "index_title": "وصل نیوز » صوتی"
   },
   {
+   "file": "podcast-farsi-ktabgrd.md",
+   "dir": "_drafts",
+   "pi_id": 819787,
+   "how": "url",
+   "index_title": "پادکست فارسی کتابگرد | ketabgard"
+  },
+  {
    "file": "podcast-fraz-ghorchian.md",
    "dir": "_drafts",
    "pi_id": 7713931,
    "how": "url",
    "index_title": "پادکست فراز قورچیان | Faraz Ghoorchian Podcast"
+  },
+  {
+   "file": "podcast-goosh-govesh-podcast.md",
+   "dir": "_drafts",
+   "pi_id": 7007469,
+   "how": "url",
+   "index_title": "پادکست گُووِش- Govesh Podcast"
+  },
+  {
+   "file": "podcast-gram.md",
+   "dir": "_drafts",
+   "pi_id": 1824395,
+   "how": "url",
+   "index_title": "پادکست گرام | آموزش تولیدمحتوا در سوشال مدیا با مهدیس گرام"
+  },
+  {
+   "file": "podcast-karnaoal.md",
+   "dir": "_drafts",
+   "pi_id": 7955602,
+   "how": "url",
+   "index_title": "پادکست کارناوال | Carnaval Podcast"
+  },
+  {
+   "file": "podcast-roanshnasi-to-mashin.md",
+   "dir": "_drafts",
+   "pi_id": 7049127,
+   "how": "url",
+   "index_title": "پادکست روانشناسی تو ماشین"
+  },
+  {
+   "file": "podcast-tnz-kolian.md",
+   "dir": "_drafts",
+   "pi_id": 6894070,
+   "how": "url",
+   "index_title": "پادکست طنز کولیان | colian"
+  },
+  {
+   "file": "proanh-sho.md",
+   "dir": "_drafts",
+   "pi_id": 4010060,
+   "how": "url",
+   "index_title": "Parvaneh Sho - پروانه شو"
   },
   {
    "file": "ps-zhn.md",
@@ -8128,6 +8254,13 @@
    "index_title": "رادیو کاریزما"
   },
   {
+   "file": "radio-sdai-aabrng-airan.md",
+   "dir": "_drafts",
+   "pi_id": 8054587,
+   "how": "url",
+   "index_title": "رادیو صدای آبرنگ ایران"
+  },
+  {
    "file": "radio-sdai-aaramsh.md",
    "dir": "_drafts",
    "pi_id": 8132922,
@@ -8140,6 +8273,13 @@
    "pi_id": 4754057,
    "how": "url",
    "index_title": "رپ یاس"
+  },
+  {
+   "file": "sh-ta-gosh.md",
+   "dir": "_drafts",
+   "pi_id": 6677176,
+   "how": "url",
+   "index_title": "3 Ta Goosh | سه تا گوش"
   },
   {
    "file": "sot-archives.md",
