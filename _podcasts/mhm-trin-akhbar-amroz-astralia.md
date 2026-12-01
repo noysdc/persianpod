@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [ثبت یا سریع‌ترین روند کاهش قیمت مسکن در ۴۰ سال گذشته در استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-largest-or-fastest-decline-in-australian-house-prices-in-the-past-40-years/57pbo37ge){:target="_blank" rel="noopener"}
 - [شکست سنگین حزب کارگر در ویکتوریا؛ آلبانیزی وعده بازنگری داد](https://www.sbs.com.au/language/persian/fa/podcast-episode/labor-suffers-heavy-defeat-in-victoria-anthony-albanese-vows-to-review/u6bxl6qkt){:target="_blank" rel="noopener"}
 - [کارزار انتخاباتی ایالت ویکتوریا وارد آخرین روز خود شد](https://www.sbs.com.au/language/persian/fa/podcast-episode/victorias-election-campaign-enters-its-final-day/mmsah3pck){:target="_blank" rel="noopener"}
-- [اروپا در حمایت از اوکراین، آمریکا در جنگ تجاری و استرالیا زیر فشار تورم](https://www.sbs.com.au/language/persian/fa/podcast-episode/europe-in-support-of-ukraine-america-in-trade-war-and-australia-under-inflation-pressure/016382nvo){:target="_blank" rel="noopener"}
 
 ---
 
