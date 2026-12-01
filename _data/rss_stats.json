@@ -78022,8 +78022,8 @@
       0,
       0,
       0,
-      6,
-      6,
+      7,
+      5,
       5
     ],
     "status": "active"
@@ -99819,20 +99819,26 @@
   },
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
-    "avg_length": 20,
-    "episodes": 442,
-    "eps_365": 258,
-    "eps_90": 102,
+    "avg_length": 21,
+    "episodes": 443,
+    "eps_365": 259,
+    "eps_90": 103,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T08:30:00Z",
-    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b0c66af1318d7444c8eec71",
-    "last_title": "مدیتیشن | اگر دلت خسته است، این مدیتیشن را گوش کن 🤍",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T08:30:00Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b0beb7527c247dbfd4bc67b",
+    "last_title": ": ریست ذهن و بازیابی انرژی | مدیتیشن ۲۰ دقیقه‌ای",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0beb7527c247dbfd4bc67b/media.mp3",
+        "at": "2026-12-01T08:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795943013801-8f0e1602-71bd-46bc-9ecc-a182e926fdb3.jpeg",
+        "t": ": ریست ذهن و بازیابی انرژی | مدیتیشن ۲۰ دقیقه‌ای"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0c66af1318d7444c8eec71/media.mp3",
         "at": "2026-11-30T08:30:00Z",
@@ -99874,15 +99880,15 @@
         "at": "2026-11-24T14:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1794132318517-60fd58ab-8763-4f85-b737-e7c935c826bd.jpeg",
         "t": "به مسیر زندگی اعتماد کن ✨ | جملات تأکیدی قدرتمند"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b059d72062dc4efc03bf9a2/media.mp3",
-        "at": "2026-11-24T14:21:34Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795529921572-3262c504-8933-4d32-ac59-8590705302ac.jpeg",
-        "t": "مدیتیشن قبل از جلسه کاری و مذاکره 💼✨ | آرامش ذهن، وضوح فکر و اعتمادبه‌نفس برای تصمیم‌گیری درست"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T08:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795943013801-8f0e1602-71bd-46bc-9ecc-a182e926fdb3.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b0beb7527c247dbfd4bc67b",
+        "title": ": ریست ذهن و بازیابی انرژی | مدیتیشن ۲۰ دقیقه‌ای"
+      },
       {
         "at": "2026-11-30T08:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795974681094-ed48b339-8a78-4222-803e-352e37afb8e7.jpeg",
@@ -99894,12 +99900,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795971104498-8a850646-3c43-4d1c-b8df-54144741b00e.jpeg",
         "link": "https://shows.acast.com/tamrinemeditation/episodes/6b0c61b71318d7444c8d21d7",
         "title": "یک شب دنج پاییزی تا رسیدن کریسمس 🍂 | موسیقی جَز، باران و صدای دلنشین شومینه"
-      },
-      {
-        "at": "2026-11-28T15:07:43Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795877132151-b04bce04-c126-4ce0-9fed-4a88426b0589.jpeg",
-        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b0aead31318d7444c0c238c",
-        "title": ": اگر آخرین بار بود... | مدیتیشن عمیق و حضور"
       }
     ],
     "recent_30d": [
@@ -99914,7 +99914,7 @@
       40,
       42,
       33,
-      27
+      28
     ],
     "status": "active"
   },
