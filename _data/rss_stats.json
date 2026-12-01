@@ -22684,7 +22684,7 @@
     "avg_length": 46,
     "episodes": 21,
     "eps_365": 21,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2026-06-09",
     "first_year": 1405,
     "last": "1405/08/23",
@@ -22773,8 +22773,8 @@
       0,
       9,
       4,
-      4,
-      2,
+      5,
+      1,
       1,
       1
     ],
@@ -31938,19 +31938,24 @@
   "hr-aanchh-ghbl-az-sks-baid-bdani-padkst-roanshnasi-ghoanin": {
     "avg_gap_days": 6.0,
     "avg_length": 9,
-    "episodes": 72,
-    "eps_365": 60,
-    "eps_90": 5,
+    "episodes": 73,
+    "eps_365": 61,
+    "eps_90": 6,
     "first_at": "2025-10-18",
     "first_year": 1404,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T07:57:13Z",
-    "last_link": "https://shows.acast.com/sexradio/episodes/6b054359a1933fc906b5ef07",
-    "last_title": "چیزی که از بهترین سکست یادته",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T11:50:47Z",
+    "last_link": "https://shows.acast.com/sexradio/episodes/6b0eb497e95eb67022c82f14",
+    "last_title": "فِر، نه مایکروویو",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/68eb9705de9a2a62c4730f99/e/6b0eb497e95eb67022c82f14/media.mp3",
+        "at": "2026-12-01T11:50:47Z",
+        "t": "فِر، نه مایکروویو"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/68eb9705de9a2a62c4730f99/e/6b054359a1933fc906b5ef07/media.mp3",
         "at": "2026-11-24T07:57:13Z",
@@ -31985,14 +31990,14 @@
         "a": "https://sphinx.acast.com/p/open/s/68eb9705de9a2a62c4730f99/e/6a803361f8e81c439531e786/media.mp3",
         "at": "2026-08-15T09:37:36Z",
         "t": "امشب نه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/68eb9705de9a2a62c4730f99/e/6a74ce3b237988582e6339b3/media.mp3",
-        "at": "2026-08-06T18:11:07Z",
-        "t": "مشکلات جنسی رایج در خانم ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T11:50:47Z",
+        "link": "https://shows.acast.com/sexradio/episodes/6b0eb497e95eb67022c82f14",
+        "title": "فِر، نه مایکروویو"
+      },
       {
         "at": "2026-11-24T07:57:13Z",
         "link": "https://shows.acast.com/sexradio/episodes/6b054359a1933fc906b5ef07",
@@ -32002,11 +32007,6 @@
         "at": "2026-11-07T11:57:16Z",
         "link": "https://shows.acast.com/sexradio/episodes/6aef121d218f4807f27da1d7",
         "title": "قلکِ میل"
-      },
-      {
-        "at": "2026-10-27T17:30:49Z",
-        "link": "https://shows.acast.com/sexradio/episodes/6ae0dfc9664593f80607f3bc",
-        "title": "وقتی صمیمیت زیاد، ترسناک می‌شه"
       }
     ],
     "recent_30d": [
@@ -32015,13 +32015,13 @@
       9,
       10,
       11,
-      6,
-      4,
+      7,
+      3,
       3,
       3,
       1,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -49772,8 +49772,8 @@
       0,
       0,
       1,
-      1,
-      1,
+      2,
+      0,
       0,
       0,
       0,
@@ -64444,21 +64444,27 @@
     "status": "active"
   },
   "podcast-farsi-ansank": {
-    "avg_gap_days": 40.8,
+    "avg_gap_days": 50.3,
     "avg_length": 37,
-    "episodes": 69,
-    "eps_365": 6,
-    "eps_90": 0,
+    "episodes": 70,
+    "eps_365": 7,
+    "eps_90": 1,
     "first_at": "2020-03-07",
     "first_year": 1398,
-    "last": "1405/06/03",
-    "last_at": "2026-08-25T07:57:15Z",
-    "last_link": "https://shenoto.com/album/podcast/1878015/شصت و سه: گُستار عمل",
-    "last_title": "شصت و سه: گُستار عمل",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T11:51:26Z",
+    "last_link": "https://shenoto.com/album/podcast/1901437/شصت و چهار:  اُدرادِک",
+    "last_title": "شصت و چهار:  اُدرادِک",
     "max_length": 86,
     "median_length": 34,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/89a8fd4f-ed7d-11f1-aec4-8a814bb8b8d5.mp3",
+        "at": "2026-12-01T11:51:26Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/b53188e2-0e20-4507-8565-afec0e27e329/cover/3000.jpg",
+        "t": "شصت و چهار:  اُدرادِک"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/961d7041-a05a-11f1-afe3-fe131d34812e.mp3",
         "at": "2026-08-25T07:57:15Z",
@@ -64500,15 +64506,15 @@
         "at": "2025-08-30T16:29:56Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/2bbcc4a6-df02-48a0-b050-a0d93691cc8c/cover/3000.jpg",
         "t": "پنجاه و هفت: سال‌بلعیدگی ۳"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/591c163f-581b-11f0-b314-0242ac120014.mp3",
-        "at": "2025-07-03T14:38:13Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/7a965f0a-763f-46a5-9110-99269dfc084d/cover/3000.jpg",
-        "t": "پنجاه و شش: مراقبت - مقاومت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T11:51:26Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/b53188e2-0e20-4507-8565-afec0e27e329/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/1901437/شصت و چهار:  اُدرادِک",
+        "title": "شصت و چهار:  اُدرادِک"
+      },
       {
         "at": "2026-08-25T07:57:15Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/a3498480-65ff-4add-9aa9-8610c509db9f/cover/3000.jpg",
@@ -64520,12 +64526,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/73199eac-b6df-4323-a2e8-94a76f6cc8e7/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/1790167/اپیزود شصت‌ودوم - روش روشن",
         "title": "اپیزود شصت‌ودوم - روش روشن"
-      },
-      {
-        "at": "2026-05-18T13:51:35Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/537a7b93-732c-4943-8b5f-ebb73146b07c/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1781640/اپیزود شصت و یک - ادبیاتِ اندیشه",
-        "title": "اپیزود شصت و یک - ادبیاتِ اندیشه"
       }
     ],
     "recent_30d": [
@@ -64540,7 +64540,7 @@
       1,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -74276,9 +74276,9 @@
       9,
       10,
       11,
+      5,
       4,
-      4,
-      3,
+      2,
       2,
       2,
       1,
