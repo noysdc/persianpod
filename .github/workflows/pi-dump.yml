@@ -2,6 +2,8 @@ name: 03 Find podcasts - full dump [auto, monthly]
 # دامپ کامل Podcast Index (فایل SQLite، چند گیگابایت) را می‌گیرد و همه‌ی پادکست‌های فارسی را به _data/pi/feeds.json اضافه می‌کند.
 # اجرای روزانه‌ی pi-discover فقط با کلیدواژه می‌گردد و پادکست‌هایی مثل «رخ» یا «جافکری» را نمی‌بیند؛ این‌جا همه‌شان پیدا می‌شوند.
 on:
+  push:
+    branches: [master] # اجرای آزمایشی یک‌باره پس از اصلاح
   schedule:
     - cron: "0 2 1 * *"      # روز اول هر ماه
   workflow_dispatch:
