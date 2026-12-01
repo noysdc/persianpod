@@ -51202,8 +51202,8 @@
       0,
       9,
       13,
-      18,
-      15,
+      19,
+      14,
       11,
       26,
       18
@@ -86427,24 +86427,30 @@
   "rman-hai-jnaii-ba-noshin": {
     "avg_gap_days": 8.5,
     "avg_length": 31,
-    "episodes": 155,
-    "eps_365": 43,
-    "eps_90": 25,
+    "episodes": 156,
+    "eps_365": 44,
+    "eps_90": 26,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T06:51:20Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b092869c421126215ede80a",
-    "last_title": "راز رازها (فصل صدویازده تا صدودوازده)",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T17:04:54Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b0efe37054da09190352751",
+    "last_title": "راز رازها (فصل صدوسیزده تا صدوپانزده)",
     "max_length": 83,
     "median_length": 39,
     "min_length": 4,
     "play": [
       {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b0efe37054da09190352751/media.mp3",
+        "at": "2026-12-01T17:04:54Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796144572724-466aea74-d290-4d4d-b0a9-80a1b1cd8690.jpeg",
+        "t": "راز رازها (فصل صدوسیزده تا صدوپانزده)"
+      },
+      {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b092869c421126215ede80a/media.mp3",
         "at": "2026-11-27T06:51:20Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1795762201973-c7d0f3e8-e843-41a4-b72f-7f6ac98602ab.jpeg",
-        "t": "راز رازها (فصل صدویازده تا صدودوازده)"
+        "t": "راز رازها (فصل صدویازده وصدودوازده)"
       },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b030d9198701522401e9fc8/media.mp3",
@@ -86481,32 +86487,26 @@
         "at": "2026-11-07T12:07:21Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1794053183322-e66b9738-b118-4dce-9b20-054a8ee9689a.jpeg",
         "t": "راز رازها (فصل نودوسه تا نودو پنج)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6ae9a8fedc2860cef491737c/media.mp3",
-        "at": "2026-11-03T09:27:28Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1793697853417-54be29b8-7599-44af-a1fc-e18f25507825.jpeg",
-        "t": "راز رازها (فصل هشتادونه ونود و دو)"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-01T17:04:54Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796144572724-466aea74-d290-4d4d-b0a9-80a1b1cd8690.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b0efe37054da09190352751",
+        "title": "راز رازها (فصل صدوسیزده تا صدوپانزده)"
+      },
+      {
         "at": "2026-11-27T06:51:20Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1795762201973-c7d0f3e8-e843-41a4-b72f-7f6ac98602ab.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b092869c421126215ede80a",
-        "title": "راز رازها (فصل صدویازده تا صدودوازده)"
+        "title": "راز رازها (فصل صدویازده وصدودوازده)"
       },
       {
         "at": "2026-11-22T15:43:16Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1795362083141-6afb1d07-6af7-481a-97f7-278e71034d6b.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b030d9198701522401e9fc8",
         "title": "راز رازها (فصل صدوهشت تا صدوده)"
-      },
-      {
-        "at": "2026-11-20T15:14:29Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1795187537283-08546b6a-a9d2-4806-848b-8c1cc65c78a7.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b0063d3a94212ad7c21a70f",
-        "title": "راز رازها (فصل صدوشش و صدوهفت)"
       }
     ],
     "recent_30d": [
@@ -86521,7 +86521,7 @@
       11,
       9,
       8,
-      8
+      9
     ],
     "status": "active"
   },
