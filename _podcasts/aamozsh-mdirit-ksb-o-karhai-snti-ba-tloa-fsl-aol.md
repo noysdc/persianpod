@@ -25,7 +25,6 @@ published: true
 اگه مدیری به جای پریدن وسط همه کارها کمی صبر کن و به من گوش کن
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل اول-مدیر نخود هر آش 1](https://rss.com/podcasts/telva-hadisrouzbahani/3338573){:target="_blank" rel="noopener"}
 - [فصل اول-مدیر نخود هر آش](https://rss.com/podcasts/telva-hadisrouzbahani/3338581){:target="_blank" rel="noopener"}
 - [فصل اول-مدیر نخود هر آش4](https://rss.com/podcasts/telva-hadisrouzbahani/3338597){:target="_blank" rel="noopener"}

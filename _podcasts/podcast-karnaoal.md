@@ -27,7 +27,6 @@ published: true
 .کارناوال، روایت هنرمندانی که تن به شرایط موجود نداده‌اند.روایت‌هایی درباره‌ی هنرمندان و آثار هنری، درباره‌ی آن‌چه نامش را ”هنر اعتراض” گذاشته‌اند.روایت هنرمندانی که نخواسته‌اند هر چیزی بسازند
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل دوم، قسمت اول | از زخم‌های من بوی افتخار نمی‌آید](https://www.spreaker.com/episode/fsl-dwm-qsmt-awl-az-zkhm-hay-mn-bwy-aftkhar-nmy-ayd--75700381){:target="_blank" rel="noopener"}
 - [فصل اول، اپیزود هشتم | زندگی و دیگر هیچ؛ عباس کیارستمی، واقعیت و داستان‌های دیگر](https://www.spreaker.com/episode/fsl-awl-apyzwd-hshtm-zndgy-w-dygr-hych-bas-kyarstmy-waq-yt-w-dastan-hay-dygr--72963834){:target="_blank" rel="noopener"}
 - [فصل اول، اپیزود هفتم | آن‌سوی آینه، آندری تارکوفسکی، «آینه» و فیلم‌های دیگر](https://www.spreaker.com/episode/fsl-awl-apyzwd-hftm-an-swy-aynh-andry-tarkwfsky-aynh-w-fylm-hay-dygr--72963891){:target="_blank" rel="noopener"}

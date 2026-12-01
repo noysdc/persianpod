@@ -26,7 +26,6 @@ published: true
 🎧 یادگیری مکالمه انگلیسی از صفر با 11,000 جمله کاربردی در 220 درس رایگان! هر قسمت شامل 50 جمله انگلیسی همراه با ترجمه فارسی و تمرین شنیداری و گفتاری است. فقط گوش نکن! همراه گوینده با صدای بلند تکرار کن (Shadowing)، تلفظ و ریتم جمله‌ها رو تمرین کن و قدم‌به‌قدم به مکالمه روان انگلیسی نزدیک‌تر شو. 📱 برای تمرین بیشتر، اپلیکیشن English11000 رو با 500 جمله رایگان دریافت کن: https://abcxyz.ir/english11000 تهیه و تولید: انگلیسی مثل آب خوردن | Easy Peasy English
 
 ## تازه‌ترین قسمت‌ها
-
 - [درس ۰۰۷ | روتین روزمره به انگلیسی؛ ۵۰ جمله کاربردی برای کارهای هر روز](https://podcasters.spotify.com/pod/show/easy-peasy-english----0/episodes/ep-e3rdtdv){:target="_blank" rel="noopener"}
 - [درس ۶ | روتین صبحگاهی به انگلیسی؛ ۵۰ جمله کاربردی مکالمه روزمره | 11,000 جمله انگلیسی](https://podcasters.spotify.com/pod/show/easy-peasy-english----0/episodes/11-000-e3r4tnu){:target="_blank" rel="noopener"}
 - [🔥 فقط ۳ دقیقه انگلیسی حرف بزن! 🎤 | تمرین کوتاه درس ۲ از ۱۱٬۰۰۰ جمله ضروری انگلیسی](https://podcasters.spotify.com/pod/show/easy-peasy-english----0/episodes/ep-e3r2c71){:target="_blank" rel="noopener"}

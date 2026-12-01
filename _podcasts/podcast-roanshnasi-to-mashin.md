@@ -26,10 +26,9 @@ published: true
 ما راجب مسائل روانشناسی حرف میزنیم و تو بشین صندلی عقب پیشمون
 
 ## تازه‌ترین قسمت‌ها
-
 - [ما ناامیدیم؟](https://www.spreaker.com/episode/ma-naamydym--68217790){:target="_blank" rel="noopener"}
-- [ما نا امیدیم؟](https://www.spreaker.com/episode/ma-na-amydym--68217529){:target="_blank" rel="noopener"}
 - [من بی هدفم](https://www.spreaker.com/episode/mn-by-hdfm--68107017){:target="_blank" rel="noopener"}
+- [ریشه های تصمیم های من](https://www.spreaker.com/episode/ryshh-hay-tsmym-hay-mn--62382218){:target="_blank" rel="noopener"}
 
 ---
 

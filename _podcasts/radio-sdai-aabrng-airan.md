@@ -26,7 +26,6 @@ published: true
 رادیو صدای آبرنگ ایران، مجله‌ای شنیداری برای دوستداران آبرنگ است؛ از مقاله‌ها و خبرهای دنیای آبرنگ، رنگ‌ها و هنرمندان معاصر تا تکنیک و داستان زندگی استادان بزرگ نقاشی.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت نهم | ایزابلا استوارت گاردنر ـ زنی که می‌خواست زیبایی را از آنِ خود کند ـ بخش اول](https://shows.acast.com/radio-sedaye-abrange-iran/episodes/6b0401d595641a2da530abb4){:target="_blank" rel="noopener"}
 - [قسمت هشتم | پرسش و پاسخ آبرنگ؛ سبک شخصی، پیشرفت و انگیزه](https://shows.acast.com/radio-sedaye-abrange-iran/episodes/6aec7cfed4f8b3b748db93d4){:target="_blank" rel="noopener"}
 - [اپیزود هفتم | پرسش و پاسخ آبرنگ؛ از شروع یادگیری تا انتخاب مقوا؛ قسمت اول](https://shows.acast.com/radio-sedaye-abrange-iran/episodes/6ae1c8505a3cc3c4c43b67dc){:target="_blank" rel="noopener"}

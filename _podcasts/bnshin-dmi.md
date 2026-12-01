@@ -26,9 +26,8 @@ published: true
 شب ، هندزفری
 
 ## تازه‌ترین قسمت‌ها
-
 - [دیگر گُمت نمی‌کنم](https://www.spreaker.com/episode/dygr-gumt-nmy-knm--75209302){:target="_blank" rel="noopener"}
-- [8- و إنی أحبّک أنت](https://www.spreaker.com/episode/8-w-any-ahbk-ant--74574525){:target="_blank" rel="noopener"}
+- [8-  و إنی أحبّک أنت](https://www.spreaker.com/episode/8-w-any-ahbk-ant--74574525){:target="_blank" rel="noopener"}
 - [7- فال شب یلدا](https://www.spreaker.com/episode/7-fal-shb-ylda--71827279){:target="_blank" rel="noopener"}
 
 ---

@@ -23,8 +23,9 @@ published: true
 # رپ یاس
 
 ## تازه‌ترین قسمت‌ها
-
+- [ویدیوی صحبت های یاس](https://1yas.wordpress.com/2008/10/08/yas-video-about-activities/){:target="_blank" rel="noopener"}
 - [درباره‏ی مستند شوک](https://1yas.wordpress.com/2008/09/21/yas-about-shok/){:target="_blank" rel="noopener"}
+- [عکس های یاس در نیویورک](https://1yas.wordpress.com/2008/09/19/yas-in-new-york/){:target="_blank" rel="noopener"}
 
 ---
 

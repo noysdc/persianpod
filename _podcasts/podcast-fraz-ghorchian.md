@@ -27,10 +27,9 @@ published: true
 اینجا آغاز سفری عمیق از منِ امروز تا منِ حقیقی است. در این پادکست، همراه با آموزه‌ها و الهام‌های استاد فراز قورچیان، به دنیای ناخودآگاه، شفا، هیلینگ و رشد فردی وارد می‌شویم. اگر به دنبال رهایی از زخم‌های گذشته، ساختن آینده‌ای آگاهانه و تجربه‌ی تحولی واقعی در زندگی هستید، اینجا جای شماست.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رها کن | فراز قورچیان](https://tehranpodcast.ir/%d8%b1%d9%87%d8%a7-%da%a9%d9%86/){:target="_blank" rel="noopener"}
-- [پادکست زندگی | فراز قورچیان](https://tehranpodcast.ir/%d8%af%d9%82%db%8c%d9%82%d8%a7-%d8%a8%d8%a7-%d8%b2%d9%86%d8%af%da%af%db%8c%d8%aa-%da%86%db%8c%da%a9%d8%a7%d8%b1-%d9%85%db%8c%da%a9%d9%86%db%8c/){:target="_blank" rel="noopener"}
-- [ایمان و امید](https://tehranpodcast.ir/%d8%a7%db%8c%d9%85%d8%a7%d9%86-%d9%88-%d8%a7%d9%85%db%8c%d8%af/){:target="_blank" rel="noopener"}
+- [قرار نیست شاد باشی تا موفق بشی! | فراز قورچیان](https://tehranpodcast.ir/%d9%82%d8%b1%d8%a7%d8%b1-%d9%86%db%8c%d8%b3%d8%aa-%d8%b4%d8%a7%d8%af-%d8%a8%d8%a7%d8%b4%db%8c-%d8%aa%d8%a7-%d9%85%d9%88%d9%81%d9%82-%d8%a8%d8%b4%db%8c-%d9%81%d8%b1%d8%a7%d8%b2-%d9%82%d9%88%d8%b1/){:target="_blank" rel="noopener"}
+- [چرا وسط راه جا می‌زنی؟ | فراز قورچیان](https://tehranpodcast.ir/%da%86%d8%b1%d8%a7-%d9%88%d8%b3%d8%b7-%d8%b1%d8%a7%d9%87-%d8%ac%d8%a7-%d9%85%db%8c%d8%b2%d9%86%db%8c%d8%9f-%d9%81%d8%b1%d8%a7%d8%b2-%d9%82%d9%88%d8%b1%da%86%db%8c%d8%a7%d9%86/){:target="_blank" rel="noopener"}
+- [اگر مرگ نبود، زندگی چه معنایی داشت؟ | فراز قورچیان](https://tehranpodcast.ir/%d8%a7%da%af%d8%b1-%d9%85%d8%b1%da%af-%d9%86%d8%a8%d9%88%d8%af%d8%8c-%d8%b2%d9%86%d8%af%da%af%db%8c-%da%86%d9%87-%d9%85%d8%b9%d9%86%d8%a7%db%8c%db%8c-%d8%af%d8%a7%d8%b4%d8%aa%d8%9f-%d9%81%d8%b1/){:target="_blank" rel="noopener"}
 
 ---
 

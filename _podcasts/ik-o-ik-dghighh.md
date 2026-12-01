@@ -26,7 +26,6 @@ published: true
 نمیدونم کی داره صدای منو میشنوه ولی بدون تنها نیستی
 
 ## تازه‌ترین قسمت‌ها
-
 - [سیصد هفتاد پنجمین روز](https://shows.acast.com/onezerone/episodes/375day){:target="_blank" rel="noopener"}
 - [صد نهمین روز](https://shows.acast.com/onezerone/episodes/109days){:target="_blank" rel="noopener"}
 - [هشتادمین روز](https://shows.acast.com/onezerone/episodes/62a4e4cf38a7a80012fff05a){:target="_blank" rel="noopener"}

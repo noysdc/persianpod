@@ -26,7 +26,6 @@ published: true
 "سه تا گوش" یک پادکست خودمونی و متنوع است که هر روز به بحث و گفت‌وگو در مورد موضوعات مختلف می‌پردازه. ممکنه نتایج قطعی به دست نیاریم، ولی ما همچنان در حال بحث و گفت‌وگو هستیم. :) دعوت می‌کنیم که با ما در ساختن “سه تا گوش” همکاری کنید و نظرات خودتون رو با ما به اشتراک بگذارید. یادتون نره که نظراتتون برای ما ارزشمنده.
 
 ## تازه‌ترین قسمت‌ها
-
 - [(E2 بعد از صبحونه ) !آهنگ وایرالی که هممون بلد بودیم ولی نمیدونستیم فریدون فروغی نبوده](https://podcasters.spotify.com/pod/show/3tagoosh/episodes/E2-e2jcr0i){:target="_blank" rel="noopener"}
 - [(E1 بعد از صبحونه ) بابای مهران غفوریان ساواکی بوده؟!؟](https://podcasters.spotify.com/pod/show/3tagoosh/episodes/E1-e2ja2cm){:target="_blank" rel="noopener"}
 - [(E1 با این لیریکس فکر میکنی خواننده کیه؟! - (بگو کیه](https://podcasters.spotify.com/pod/show/3tagoosh/episodes/E1-----------e2j5tsq){:target="_blank" rel="noopener"}

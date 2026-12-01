@@ -26,7 +26,6 @@ published: true
 Depression
 
 ## تازه‌ترین قسمت‌ها
-
 - [Radio Hamrah زوج جوانی که در استرالیا زندگی میکنند سخت درگیر افسردگی هستند](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee33/episodes/Radio-Hamrah-e31sqv2){:target="_blank" rel="noopener"}
 - [Radio Hamrahدختری ۳۳ ساله به دلیل زمینه ارثی سخت دچار افسردگی و کمی حرمت نفس](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee33/episodes/Radio-Hamrah-e31sqsf){:target="_blank" rel="noopener"}
 - [Radio Hamrah بانوی ۴۶ ساله دچار افسردگی شدید و به دنبال چاره](https://podcasters.spotify.com/pod/show/dr-farhang-holakouee33/episodes/Radio-Hamrah-e31sqni){:target="_blank" rel="noopener"}

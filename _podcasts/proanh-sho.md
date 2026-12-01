@@ -26,7 +26,6 @@ published: true
 این پادکست رویکردی انسان‌شناسانه داره با تکیه بر نگاه به درون
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود دهم - جسارت عبور](https://podcasters.spotify.com/pod/show/parvanehsho/episodes/--e2o5fs5){:target="_blank" rel="noopener"}
 - [اپیزود نهم - خوانش کتاب فرزانگی در عصر تفرقه - قسمت دوم](https://podcasters.spotify.com/pod/show/parvanehsho/episodes/----------e1qtu1t){:target="_blank" rel="noopener"}
 - [اپیزود هشتم - خوانش کتاب فرزانگی در عصر تفرقه - قسمت اول](https://podcasters.spotify.com/pod/show/parvanehsho/episodes/----------e1pnbsj){:target="_blank" rel="noopener"}

@@ -26,8 +26,7 @@ published: true
 پَسِ ذهن؛ جایی برای تو و من. در این پادکست با نگاهی علمی و انسانی به روان انسان، درمان و تجربه‌های زندگی نزدیک می‌شویم.از تروما، هیجان‌ها و روابط تا موضوعاتی که گاهی گفتن درباره‌شان سخت است؛ اینجا تلاش می‌کنیم چیزهایی را بهتر بفهمیم که پشت رفتارها و احساسات ما پنهان مانده‌اند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود هشتم - بعد از بحران آیا می‌شود دوباره از نو ساخته شویم؟](https://www.spreaker.com/episode/apyzwd-hshtm-b-d-az-bhran-aya-my-shwd-dwbarh-az-nw-sakhth-shwym--74296860){:target="_blank" rel="noopener"}
+- [اپیزود هشتم - بعد از بحران آیا می‌شود  دوباره از نو ساخته شویم؟](https://www.spreaker.com/episode/apyzwd-hshtm-b-d-az-bhran-aya-my-shwd-dwbarh-az-nw-sakhth-shwym--74296860){:target="_blank" rel="noopener"}
 - [اپیزود هفتم - در اتاق درمان چه اتفاقی می‌افتد؟](https://www.spreaker.com/episode/apyzwd-hftm-dr-ataq-drman-chh-atfaqy-my-aftd--73836984){:target="_blank" rel="noopener"}
 - [اپیزود ششم - وقتی یک نفر می‌گوید دیگر نمی‌توانم](https://www.spreaker.com/episode/apyzwd-shshm-wqty-yk-nfr-my-gwyd-dygr-nmy-twanm--73475914){:target="_blank" rel="noopener"}
 

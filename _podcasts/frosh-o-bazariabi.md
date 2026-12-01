@@ -25,10 +25,9 @@ published: true
 سایت ساز , طراحی سایت ارزان , فروشگاه ساز , ثبت دامنه , خرید سایت , ساخت سایت
 
 ## تازه‌ترین قسمت‌ها
-
-- [ورود به دنیای کسب و کار آنلاین](https://sitesazz.ir/enter-to-world-of-online-business.php){:target="_blank" rel="noopener"}
-- [بازاریابی چریکی چیست؟](https://sitesazz.ir/what-is-guerrilla-marketing.php){:target="_blank" rel="noopener"}
-- [دو راهکار ویژه جهت افزایش فروش](https://sitesazz.ir/two-special-strategy-to-increase-sales.php){:target="_blank" rel="noopener"}
+- [چطوری در ایمالز محصولم رو بفروشم ؟](https://sitesazz.ir/how-sale-emalls.php){:target="_blank" rel="noopener"}
+- [چطوری در ترب محصولم رو بفروشم؟](https://sitesazz.ir/how-sale-torob.php){:target="_blank" rel="noopener"}
+- [آموزش افزایش فروش با خرید سایت فروشگاهی](https://sitesazz.ir/increase-sale-buy-site.php){:target="_blank" rel="noopener"}
 
 ---
 

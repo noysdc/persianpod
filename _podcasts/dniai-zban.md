@@ -26,7 +26,6 @@ published: true
 در پادکست دنیای زبان قصد داریم به تمام جنبه های زبانی از جمله چگونگی یادگیری زبان، تکنیک ها، انواع آزمون ها ،روانشناسی،جامعه شناسی،فلسفه،تاریخ و ادبیات بپردازیم که همگی رابطه ی تنگاتنگی با دانش زبانی ما دارند. شما هم اگر سوالی دارید حتما با ما به اشتراک بگذارید از طریق صفحه ی اینستاگرام giselle_IELTS یا قسمت کامنت ها. با معرفی این پادکست به علاقمندان و دانشجویان رشته های مرتبط زبانهای خارجی به گسترش دانش زبانی کمک کنید.💞💞
 
 ## تازه‌ترین قسمت‌ها
-
 - [چرا باید رمان بخوانیم؟](https://podcasters.spotify.com/pod/show/giselle-english-log/episodes/ep-e2in3a4){:target="_blank" rel="noopener"}
 - [چطور مغزمان را از نو بازنویسی کنیم، عادت هایمان را بسازیم، انگیزه مان را حفظ کنیم و به اهداف برسیم](https://podcasters.spotify.com/pod/show/giselle-english-log/episodes/ep-e2g7l0a){:target="_blank" rel="noopener"}
 - [بحث خود تویی.](https://podcasters.spotify.com/pod/show/giselle-english-log/episodes/ep-e2dcnte){:target="_blank" rel="noopener"}

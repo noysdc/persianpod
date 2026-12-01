@@ -25,7 +25,6 @@ published: true
 گزارش خبرنگار خبرگزاری آنا از جشنواره فیلم فجر
 
 ## تازه‌ترین قسمت‌ها
-
 - [خاطره بازی با سینمای ایران در برج میلاد](https://ana.ir/fa/news/957230/){:target="_blank" rel="noopener"}
 - [رونق شب هشتم جشنواره با «پیش مرگ» و «پیر پسر»](https://ana.ir/fa/news/957030/){:target="_blank" rel="noopener"}
 - [روزی که «موسی‌ کلیم الله» درخشید و «صددام» خبرساز شد](https://ana.ir/fa/news/956883/){:target="_blank" rel="noopener"}

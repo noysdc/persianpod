@@ -25,10 +25,9 @@ published: true
 نوشته‌های من درباره سینما، موسیقی و کتاب و چیزهای دیگه
 
 ## تازه‌ترین قسمت‌ها
-
-- [آخرین بازمانده ما](https://www.masoudz.com/%d8%a2%d8%ae%d8%b1%db%8c%d9%86-%d8%a8%d8%a7%d8%b2%d9%85%d8%a7%d9%86%d8%af%d9%87-%d9%85%d8%a7){:target="_blank" rel="noopener"}
-- [در ستایش یک موزیکال تکرار نشدنی](https://www.masoudz.com/%d8%af%d8%b1-%d8%b3%d8%aa%d8%a7%db%8c%d8%b4-%db%8c%da%a9-%d9%85%d9%88%d8%b2%db%8c%da%a9%d8%a7%d9%84-%d8%aa%da%a9%d8%b1%d8%a7%d8%b1-%d9%86%d8%b4%d8%af%d9%86%db%8c){:target="_blank" rel="noopener"}
-- [و سرانجام سَمسارا – چرخه بی انتهای پلشتی بشر](https://www.masoudz.com/%d9%88-%d8%b3%d8%b1%d8%a7%d9%86%d8%ac%d8%a7%d9%85-%d8%b3%d9%8e%d9%85%d8%b3%d8%a7%d8%b1%d8%a7-%da%86%d8%b1%d8%ae%d9%87-%d8%a8%db%8c-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d9%84%d8%b4){:target="_blank" rel="noopener"}
+- [دانکرک، در ستایش زندگی](https://masoudz.com/%d8%af%d8%a7%d9%86%da%a9%d8%b1%da%a9-%d8%af%d8%b1-%d8%b3%d8%aa%d8%a7%db%8c%d8%b4-%d8%b2%d9%86%d8%af%da%af%db%8c){:target="_blank" rel="noopener"}
+- [آخرین بازمانده ما](https://masoudz.com/%d8%a2%d8%ae%d8%b1%db%8c%d9%86-%d8%a8%d8%a7%d8%b2%d9%85%d8%a7%d9%86%d8%af%d9%87-%d9%85%d8%a7){:target="_blank" rel="noopener"}
+- [در ستایش یک موزیکال تکرار نشدنی](https://masoudz.com/%d8%af%d8%b1-%d8%b3%d8%aa%d8%a7%db%8c%d8%b4-%db%8c%da%a9-%d9%85%d9%88%d8%b2%db%8c%da%a9%d8%a7%d9%84-%d8%aa%da%a9%d8%b1%d8%a7%d8%b1-%d9%86%d8%b4%d8%af%d9%86%db%8c){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 رادیو کودک خاله سمینا تولید قصه صوتی و قصه گوی اختصاصی
 
 ## تازه‌ترین قسمت‌ها
-
-- [فری فرزه](https://someina.com/%d9%81%d8%b1%db%8c-%d9%81%d8%b1%d8%b2%d9%87/){:target="_blank" rel="noopener"}
-- [قل قلو دوقلوها](https://someina.com/%d9%82%d9%84-%d9%82%d9%84%d9%88-%d8%af%d9%88%d9%82%d9%84%d9%88%d9%87%d8%a7/){:target="_blank" rel="noopener"}
-- [دوستان جدید](https://someina.com/%d8%af%d9%88%d8%b3%d8%aa%d8%a7%d9%86-%d8%ac%d8%af%db%8c%d8%af/){:target="_blank" rel="noopener"}
+- [ماجرای فین فین و حباب‌های‌رنگی](https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%81%db%8c%d9%86-%d9%81%db%8c%d9%86-%d9%88-%d8%ad%d8%a8%d8%a7%d8%a8%d9%87%d8%a7%db%8c%d8%b1%d9%86%da%af%db%8c/){:target="_blank" rel="noopener"}
+- [ماجرای خرگوش کوچولو وگوش‌های بلندش](https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d8%ae%d8%b1%da%af%d9%88%d8%b4-%da%a9%d9%88%da%86%d9%88%d9%84%d9%88-%d9%88%da%af%d9%88%d8%b4%d9%87%d8%a7%db%8c-%d8%a8%d9%84%d9%86%d8%af%d8%b4/){:target="_blank" rel="noopener"}
+- [ویهان در سفر به کهکشان‌ها](https://someina.com/%d9%88%db%8c%d9%87%d8%a7%d9%86-%d8%af%d8%b1-%d8%b3%d9%81%d8%b1-%d8%a8%d9%87-%da%a9%d9%87%da%a9%d8%b4%d8%a7%d9%86%d9%87%d8%a7/){:target="_blank" rel="noopener"}
 
 ---
 

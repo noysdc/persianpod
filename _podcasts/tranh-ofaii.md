@@ -25,9 +25,9 @@ published: true
 فلسفه، ادبیات، ادبیات فلسفی
 
 ## تازه‌ترین قسمت‌ها
-
-- [زن و مرد آگاهی می آفریند. مقاله ای از ترانه وفایی](https://www.oupublic.com/%d8%b2%d9%86-%d9%88-%d9%85%d8%b1%d8%af-%d8%a2%da%af%d8%a7%d9%87%db%8c-%d9%85%db%8c-%d8%a2%d9%81%d8%b1%db%8c%d9%86%d8%af-%d9%85%d9%82%d8%a7%d9%84%d9%87-%d8%a7%db%8c-%d8%a7%d8%b2-%d8%aa%d8%b1%d8%a7/){:target="_blank" rel="noopener"}
-- [گریه ام میگیرد](https://www.oupublic.com/%da%af%d8%b1%db%8c%d9%87-%d8%a7%d9%85-%d9%85%db%8c%da%af%db%8c%d8%b1%d8%af/){:target="_blank" rel="noopener"}
+- [هانس کریستین اندرسن و من؛ قصه‌ها در عصر تکنولوژی](https://www.oupublic.com/hans-christian-andersen-va-man/){:target="_blank" rel="noopener"}
+- [فیلم یا داستان؟ پایان‌های غیرمنتظره و راز زندگی](https://www.oupublic.com/film-ya-dastan-payan-ghaafgir/){:target="_blank" rel="noopener"}
+- [معرفی کتاب ال – نوشته ترانه وفایی L: I do not seek, I find by Taraneh Vafaee](https://www.oupublic.com/%d9%85%d8%b9%d8%b1%d9%81%db%8c-%da%a9%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84-%d9%86%d9%88%d8%b4%d8%aa%d9%87-%d8%aa%d8%b1%d8%a7%d9%86%d9%87-%d9%88%d9%81%d8%a7%db%8c%db%8c-l-i-do-not-seek-i-find-by-taraneh/){:target="_blank" rel="noopener"}
 
 ---
 
