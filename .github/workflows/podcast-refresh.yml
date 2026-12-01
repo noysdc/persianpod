@@ -3,8 +3,8 @@ name: 21 Podcast refresh [auto, daily slice of a 90-day cycle]
 # تغییرات روی شاخه‌ی bot/podcast-refresh جمع می‌شود و یک PR باز همیشه آن را نشان می‌دهد؛ روی master چیزی مستقیم نوشته نمی‌شود.
 # Secret لازم: GEMINI_API_KEY  (اختیاری: متغیر GEMINI_MODEL)
 on:
-  schedule:
-    - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
+#  schedule:
+#   - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
   workflow_dispatch:
     inputs:
       dry_run:
