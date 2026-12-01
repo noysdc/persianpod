@@ -7,7 +7,7 @@ source: "راهنمای رسمی YouTube؛ Deliver podcasts using an RSS feed"
 source_url: "https://support.google.com/youtube/answer/13525207"
 tags: ["یوتیوب", "انتشار", "RSS", "آپلود", "ساخت ویدیو"]
 image_alt: "نماد پخش یوتیوب و عنوان آموزش انتشار پادکست در یوتیوب"
-image: "/assets/img/learn/publish-podcast-on-youtube.webp"
+image: "/assets/img/learn/youtube-podcast-guide-cover.webp"
 ---
 
 خیلی از پادکسترها هنوز فکر می‌کنند یوتیوب فقط جای ویدیوست. اما امروز یوتیوب یکی از بزرگ‌ترین جاها برای شنیدن پادکست است؛ مردم هنگام رانندگی، کار خانه یا حتی با صفحه‌ی خاموش گوشی به پادکست گوش می‌دهند. اگر پادکستت فقط در پادگیرها باشد، بخش بزرگی از مخاطب بالقوه را از دست می‌دهی.
