@@ -1,55 +1,47 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **44**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **36**
 - ردشده (تکراری یا از قبل موجود): 2
-- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **220**
+- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **226**
 
 ### منتقل‌شده
-- `aahng-hai-zban-anglisi.md`
-- `aamozsh-ghrayt.md`
-- `aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla.md`
-- `ahsan-ashrfi.md`
-- `amr-bh-marof-o-nhi-az-mnkr.md`
-- `baigani-ha-mdia.md`
-- `bazariabi-dr-ainstagram.md`
-- `borsaoai-ktab.md`
-- `compass.md`
-- `dorh-hai-aamozsh-zban-aalmani.md`
-- `film-o-srial.md`
-- `ghsh-o-tranh-kodkanh.md`
-- `hnr-shfaf-andishidn-aadl-frdosi-por.md`
-- `khoansh-hai-gnjor.md`
-- `ksri-aatmadi.md`
-- `mghz-rp.md`
-- `mhnds-khradpor.md`
-- `mhsolat-danlodi.md`
-- `mjmoah-ha.md`
-- `mjmoah-obinarhai-aamozsh-brai-bhran.md`
-- `moj-airan-bastan.md`
-- `mosighi-film.md`
-- `mozik-trki.md`
-- `nashta.md`
-- `ntaij-jst-ojo-brai-hfth-aol-roz-aol.md`
-- `padkst-mraghbh-i-farsi-mditishn-padkst.md`
-- `paskal.md`
-- `pltfrm-mamari-pi.md`
-- `podcast-hai-aamozshi.md`
-- `podcast-zist-ngah.md`
-- `radio-kafh.md`
-- `radio-sdai-zmin.md`
-- `radio-slh.md`
-- `rahkarhai-mofghit-ksb-o-kar-aanlain.md`
-- `roanshnasi-aaramsh-lzt-o-aazadi-shkhsi-mhmd-amin-tajor.md`
-- `roanshnasi-tghzih.md`
-- `s-al-o-joab.md`
-- `sda.md`
-- `sdahai-mn.md`
-- `shabe-mahtab-shb-mhtab.md`
-- `shb-aaoa.md`
-- `taksi-gp.md`
-- `tam-shirin-mofghit.md`
-- `zban-bdn.md`
+- `10-ashaar-soti.md`
+- `11-000-jmlh-anglisi.md`
+- `aahng-o-mosighi-hai-mhli.md`
+- `aamozsh-mdirit-ksb-o-karhai-snti-ba-tloa-fsl-aol.md`
+- `bahosh-ama-prakndh.md`
+- `baigani-ha-bit-rp.md`
+- `bizhn-alhi.md`
+- `bnshin-dmi.md`
+- `danlod-oi-as-ti-vst-smpl-sample-lop-rp-trp-rap-trap-ba-link.md`
+- `dastan-ba-bian.md`
+- `dili-mod.md`
+- `dniai-zban.md`
+- `film-fjr-roi-moj-aana.md`
+- `frosh-o-bazariabi.md`
+- `ghsh-hai-paoion.md`
+- `ik-o-ik-dghighh.md`
+- `jng-hai-hsth-ai.md`
+- `khkshan.md`
+- `klisai-nor-o-lbkhnd.md`
+- `mosighi.md`
+- `osl-nioz-soti.md`
+- `podcast-farsi-ktabgrd.md`
+- `podcast-fraz-ghorchian.md`
+- `podcast-goosh-govesh-podcast.md`
+- `podcast-gram.md`
+- `podcast-karnaoal.md`
+- `podcast-roanshnasi-to-mashin.md`
+- `podcast-tnz-kolian.md`
+- `proanh-sho.md`
+- `ps-zhn.md`
+- `radio-karizma.md`
+- `radio-sdai-aabrng-airan.md`
+- `radio-sdai-aaramsh.md`
+- `rp-ias.md`
+- `sh-ta-gosh.md`
+- `tranh-ofaii.md`
 
 ### ردشده
+- afsrdgi-radio-hamrah.md — تکراری (عنوان و سازنده یکسان) با `gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1
 - ghsh-kodkanh-mtn-archives.md — تکراری (عنوان و سازنده یکسان) با `ghsh-hai-fsghli-ha-archives.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1
-- sot-archives.md — تکراری (عنوان و سازنده یکسان) با `ghsh-hai-fsghli-ha-archives.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1

@@ -1,0 +1,43 @@
+---
+title: "پادکست فراز قورچیان"
+title_en: "Faraz Ghoorchian Podcast"
+slug: "podcast-fraz-ghorchian"
+description: "اینجا آغاز سفری عمیق از منِ امروز تا منِ حقیقی است. در این پادکست، همراه با آموزه‌ها و الهام‌های استاد فراز قورچیان، به دنیای ناخودآگاه، شفا، هیلینگ و رشد فردی وارد می‌شویم."
+category: "روانشناسی"
+subcategories: ["خودشناسی و رشد"]
+tags: ["روانشناسی","خودشناسی و رشد"]
+status: "فعال"
+language: "فارسی"
+creator: "فراز قورچیان"
+episode_count: 9
+logo: "/assets/img/podcasts/podcast-fraz-ghorchian.webp"
+rss: "https://tehranpodcast.ir/category/farazghoo/feed/"
+website: "https://tehranpodcast.ir/category/farazghoo/"
+apple_podcasts: "https://podcasts.apple.com/podcast/id1840140029"
+pi_id: 7713931
+source: "podcastindex"
+ai_category: true
+auto_imported: true
+reviewed: true
+published: true
+---
+
+# پادکست فراز قورچیان
+
+اینجا آغاز سفری عمیق از منِ امروز تا منِ حقیقی است. در این پادکست، همراه با آموزه‌ها و الهام‌های استاد فراز قورچیان، به دنیای ناخودآگاه، شفا، هیلینگ و رشد فردی وارد می‌شویم. اگر به دنبال رهایی از زخم‌های گذشته، ساختن آینده‌ای آگاهانه و تجربه‌ی تحولی واقعی در زندگی هستید، اینجا جای شماست.
+
+## تازه‌ترین قسمت‌ها
+
+- [رها کن | فراز قورچیان](https://tehranpodcast.ir/%d8%b1%d9%87%d8%a7-%da%a9%d9%86/){:target="_blank" rel="noopener"}
+- [پادکست زندگی | فراز قورچیان](https://tehranpodcast.ir/%d8%af%d9%82%db%8c%d9%82%d8%a7-%d8%a8%d8%a7-%d8%b2%d9%86%d8%af%da%af%db%8c%d8%aa-%da%86%db%8c%da%a9%d8%a7%d8%b1-%d9%85%db%8c%da%a9%d9%86%db%8c/){:target="_blank" rel="noopener"}
+- [ایمان و امید](https://tehranpodcast.ir/%d8%a7%db%8c%d9%85%d8%a7%d9%86-%d9%88-%d8%a7%d9%85%db%8c%d8%af/){:target="_blank" rel="noopener"}
+
+---
+
+## لینک‌های مرتبط و ارتباطات
+
+- [وب‌سایت پادکست فراز قورچیان](https://tehranpodcast.ir/category/farazghoo/){:target="_blank" rel="noopener"}
+- [شنیدن در اپل پادکست](https://podcasts.apple.com/podcast/id1840140029){:target="_blank" rel="noopener"}
+- [فید RSS](https://tehranpodcast.ir/category/farazghoo/feed/){:target="_blank" rel="noopener"}
+
+> این صفحه بر اساس اطلاعات عمومی منتشرشده‌ی پادکست شما (فید RSS) تهیه شده است. اگر صاحب یا نماینده‌ی این پادکست هستید، خوشحال می‌شویم با تکمیل [فرم معرفی پادکست](https://persianpod.ir/form/) به کامل‌تر و دقیق‌تر شدن این صفحه کمک کنید. برای هرگونه اصلاح، تکمیل یا حذف صفحه هم می‌توانید به contact@persianpod.ir پیام بدهید.
