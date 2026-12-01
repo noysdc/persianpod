@@ -51112,19 +51112,25 @@
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.7,
     "avg_length": 28,
-    "episodes": 165,
-    "eps_365": 133,
-    "eps_90": 54,
+    "episodes": 166,
+    "eps_365": 134,
+    "eps_90": 55,
     "first_at": "2025-08-07",
     "first_year": 1404,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T17:20:16Z",
-    "last_link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-swm--76683658",
-    "last_title": "رمان خون بر برف-بخش سوم",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T11:23:28Z",
+    "last_link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-chharm--76726274",
+    "last_title": "رمان خون بر برف-بخش چهارم",
     "max_length": 59,
     "median_length": 38,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76726274/utf_8_q_d8_ae_d9_88_d9_86_db_b4_mp3.mp3",
+        "at": "2026-12-01T11:23:28Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
+        "t": "رمان خون بر برف-بخش چهارم"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76683658/utf_8_q_d8_ae_d9_88_d9_86_db_b3_mp3.mp3",
         "at": "2026-11-29T17:20:16Z",
@@ -51166,15 +51172,15 @@
         "at": "2026-11-15T14:11:39Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bb7e6d45904a04f2b1084c2a1c8bf2df.jpg",
         "t": "رمان جنایی آدم‌برفی-بخش سی و سه"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76362362/utf_8_b_2kfyr9mfinio2lhzgduminuz27iubxaz.mp3",
-        "at": "2026-11-14T11:36:59Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bb7e6d45904a04f2b1084c2a1c8bf2df.jpg",
-        "t": "رمان جنایی آدم‌برفی-بخش سی و دو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T11:23:28Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
+        "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-chharm--76726274",
+        "title": "رمان خون بر برف-بخش چهارم"
+      },
       {
         "at": "2026-11-29T17:20:16Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
@@ -51186,12 +51192,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
         "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-dwm--76663912",
         "title": "رمان خون بر برف-بخش دوم"
-      },
-      {
-        "at": "2026-11-28T16:04:04Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-awl--76663880",
-        "title": "رمان خون بر برف-بخش اول"
       }
     ],
     "recent_30d": [
@@ -51206,7 +51206,7 @@
       15,
       11,
       26,
-      17
+      18
     ],
     "status": "active"
   },
