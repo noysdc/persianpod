@@ -64746,21 +64746,27 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 12.4,
+    "avg_gap_days": 12.1,
     "avg_length": 44,
-    "episodes": 241,
-    "eps_365": 30,
-    "eps_90": 17,
+    "episodes": 242,
+    "eps_365": 31,
+    "eps_90": 18,
     "first_at": "2019-07-06",
     "first_year": 1398,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T02:30:00Z",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T01:30:00Z",
     "last_link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-    "last_title": "قاتلی که نباید آزاد شود",
+    "last_title": "تخت‌خواب خونی",
     "max_length": 75,
     "median_length": 34,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/d986c4f25eee4778/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-01T01:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/d986c4f25eee4778/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "تخت‌خواب خونی"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/52b59876d4abe0b7/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-11-28T02:30:00Z",
@@ -64802,15 +64808,15 @@
         "at": "2026-11-07T01:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/465fa78620b1034b/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "شیفت شب"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/237697b2f212a633/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-03T05:27:53Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/237697b2f212a633/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "رقصیدن با مرگ"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T01:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/d986c4f25eee4778/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
+        "title": "تخت‌خواب خونی"
+      },
       {
         "at": "2026-11-28T02:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/52b59876d4abe0b7/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -64822,12 +64828,6 @@
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/908062899b44d8b5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
         "title": "قصاب دروغگو"
-      },
-      {
-        "at": "2026-11-21T09:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/f9ca1b80379e85d8/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-        "title": "چشمان آبی جسد"
       }
     ],
     "recent_30d": [
@@ -64842,7 +64842,7 @@
       1,
       3,
       6,
-      8
+      9
     ],
     "status": "active"
   },
