@@ -27876,8 +27876,8 @@
       0,
       0,
       0,
-      11,
-      2,
+      12,
+      1,
       1,
       1,
       1
@@ -37549,21 +37549,27 @@
     "status": "active"
   },
   "kadi-podcast": {
-    "avg_gap_days": 5.8,
+    "avg_gap_days": 6.0,
     "avg_length": 7,
-    "episodes": 6,
-    "eps_365": 6,
-    "eps_90": 6,
+    "episodes": 7,
+    "eps_365": 7,
+    "eps_90": 7,
     "first_at": "2026-10-26",
     "first_year": 1405,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T20:52:31Z",
-    "last_link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/675911d3-a1e9-47bb-88f1-60e0d12efae2/play.mp3?v=1",
-    "last_title": "اپیزود 05- آندری سدنیف  (جادوی بداهه گویی)",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T20:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/c193c547-ab5e-4a91-b01b-103d53d961d9/play.mp3?v=1",
+    "last_title": "اپیزود 06- فئودور داستایفسکی  (شب های روشن)",
     "max_length": 10,
-    "median_length": 7,
+    "median_length": 8,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/c193c547-ab5e-4a91-b01b-103d53d961d9/play.mp3?v=1",
+        "at": "2026-12-01T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/17b98529-6242-40b2-9b95-2761593d026b/episodes/c193c547-ab5e-4a91-b01b-103d53d961d9/artwork.jpg?v=1",
+        "t": "اپیزود 06- فئودور داستایفسکی  (شب های روشن)"
+      },
       {
         "a": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/675911d3-a1e9-47bb-88f1-60e0d12efae2/play.mp3?v=1",
         "at": "2026-11-24T20:52:31Z",
@@ -37603,6 +37609,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-01T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/17b98529-6242-40b2-9b95-2761593d026b/episodes/c193c547-ab5e-4a91-b01b-103d53d961d9/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/c193c547-ab5e-4a91-b01b-103d53d961d9/play.mp3?v=1",
+        "title": "اپیزود 06- فئودور داستایفسکی  (شب های روشن)"
+      },
+      {
         "at": "2026-11-24T20:52:31Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/17b98529-6242-40b2-9b95-2761593d026b/episodes/675911d3-a1e9-47bb-88f1-60e0d12efae2/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/675911d3-a1e9-47bb-88f1-60e0d12efae2/play.mp3?v=1",
@@ -37613,12 +37625,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/17b98529-6242-40b2-9b95-2761593d026b/episodes/0b72ae16-b31a-4bb7-8fdb-07d20fa9057e/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/0b72ae16-b31a-4bb7-8fdb-07d20fa9057e/play.mp3?v=1",
         "title": "اپیزود 04- او هنری  (آخرین برگ)"
-      },
-      {
-        "at": "2026-11-11T11:44:11Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/17b98529-6242-40b2-9b95-2761593d026b/episodes/1841dd28-8e86-4c68-bcb9-99a7b71f3c32/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/17b98529-6242-40b2-9b95-2761593d026b/episode/1841dd28-8e86-4c68-bcb9-99a7b71f3c32/play.mp3?v=1",
-        "title": "اپیزود 03- آنتون چخوف (تهمت)"
       }
     ],
     "recent_30d": [
@@ -37633,7 +37639,7 @@
       0,
       0,
       2,
-      4
+      5
     ],
     "status": "active"
   },
@@ -73686,8 +73692,8 @@
       2,
       1,
       1,
-      2,
-      1
+      3,
+      0
     ],
     "status": "active"
   },
@@ -79914,8 +79920,8 @@
       0,
       0,
       0,
-      4,
-      156
+      6,
+      154
     ],
     "status": "active"
   },
@@ -91996,19 +92002,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 68,
-    "eps_365": 68,
-    "eps_90": 68,
+    "episodes": 69,
+    "eps_365": 69,
+    "eps_90": 69,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0068-3dMzdCkG",
-    "last_title": "چرا خداوند دستور کشتار و نابودی کنعانی‌ها که شامل زنها و بچه‌ها نیز می‌شدند را صادر کرد؟ آیا خداوند نسل‌کش است؟",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0069-sh1vyoRN",
+    "last_title": "چرا خدا می‌خواهد او را پرستش کنیم؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/ceb253cc-3f66-490b-ab7f-0e2b44ef02e0/group-item/86c62996-f1cc-47d1-9a5b-1e19e48c436d/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-01T20:30:00Z",
+        "t": "چرا خدا می‌خواهد او را پرستش کنیم؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/1f42b9fe-4214-4f37-872a-b25ebfdf3bd3/group-item/bfb353ab-c6b5-4e7c-9eff-e87b48ac6c05/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-11-30T20:30:00Z",
@@ -92043,14 +92054,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/b9834c10-18ff-4eb1-8145-832574beee57/group-item/14b5bcd2-fe98-4958-90f9-48b4de995666/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-11-24T20:30:00Z",
         "t": "خدا کیست؟ خدا چیست؟ چطور می‌توانیم خدا را بشناسیم؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/bdbc895b-7399-4251-b8ea-9e1ca1ddc7bd/group-item/c44f9329-dd72-4450-b79d-b1e0a87fdac7/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-11-23T20:30:00Z",
-        "t": "اکنون خدا کجاست؟ وقتی زندگی رنج و درد دارد خدا کجاست؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0069-sh1vyoRN",
+        "title": "چرا خدا می‌خواهد او را پرستش کنیم؟"
+      },
       {
         "at": "2026-11-30T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0068-3dMzdCkG",
@@ -92060,11 +92071,6 @@
         "at": "2026-11-29T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0067-Fn2893Ae",
         "title": "آیا خدا اشتباه می‌کند؟"
-      },
-      {
-        "at": "2026-11-28T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0066-SvyRT0OS",
-        "title": "آیا ناامید شدن از خدا کار اشتباهی است؟"
       }
     ],
     "recent_30d": [
@@ -92077,7 +92083,7 @@
       0,
       0,
       0,
-      8,
+      9,
       30,
       30
     ],
@@ -102687,16 +102693,21 @@
     "episodes": 600,
     "eps_365": 261,
     "eps_90": 64,
-    "first_at": "2024-08-13",
+    "first_at": "2024-08-14",
     "first_year": 1403,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0017-nUNTD_nk",
-    "last_title": "پيدايش ۲: ۱۵ تا ۲۵",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0018-CwNSVqIs",
+    "last_title": "پيدايش ۳: ۱ تا ۷",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/8d01cf3f-74af-4f00-b9c9-310f189862bd/group-item/b80b3fc0-38d6-4879-a31d-f30d09ab5a7c/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-01T20:30:00Z",
+        "t": "پيدايش ۳: ۱ تا ۷"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/183e163c-80e3-4b80-b890-5e3e5da52fae/group-item/3a0a8dfb-585b-4ca2-9ad0-766553e3bc16/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-11-30T20:30:00Z",
@@ -102731,14 +102742,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/d2812d95-7347-4c50-a87d-19ceca1642ad/group-item/8370c55c-f2e7-4fee-89f7-a9a8f459e11b/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-11-22T20:30:00Z",
         "t": "معرفی کتاب پیدایش، قسمت اول"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/4411f7ea-3c58-479e-89e7-8a4b423bfb95/group-item/d844222f-0b3f-4845-8da9-5c3634540e9f/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-11-19T20:30:00Z",
-        "t": "مقدمه، قسمت دهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0018-CwNSVqIs",
+        "title": "پيدايش ۳: ۱ تا ۷"
+      },
       {
         "at": "2026-11-30T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0017-nUNTD_nk",
@@ -102748,18 +102759,9 @@
         "at": "2026-11-29T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0016-FBJWu69_",
         "title": "پيدايش ۲: ۱ تا ۱۴"
-      },
-      {
-        "at": "2026-11-26T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0015-qdqS7hpC-BzcSSJXv",
-        "title": "پيدايش ۱: ۲ تا ۳۱ قسمت دوم"
       }
     ],
     "recent_30d": [
-      21,
-      22,
-      22,
-      20,
       22,
       22,
       21,
@@ -102767,6 +102769,10 @@
       22,
       22,
       20,
+      22,
+      22,
+      21,
+      21,
       22
     ],
     "status": "active"
@@ -105723,7 +105729,7 @@
       }
     ],
     "recent_30d": [
-      5,
+      4,
       1,
       4,
       0,
