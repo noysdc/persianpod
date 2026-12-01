@@ -36,21 +36,46 @@
     return {};
   }
 
+  function validMs(value) {
+    var ms = value ? Date.parse(value) : 0;
+    return Number.isFinite(ms) && ms > 0 && ms <= Date.now() + 300000 ? ms : 0;
+  }
+
   function merge(stats) {
     rows = []; eps = [];
+    var seenEpisodes = Object.create(null);
     meta.forEach(function (p) {
       var st = statOf(stats, p.slug);
       var at = st.last_at || p.last_at;
-      rows.push({ p: p, ms: at ? Date.parse(at) : 0, title: st.last_title || p.last_title || "", link: safe(st.last_link || p.last_link) });
+      var ms = validMs(at);
+      rows.push({
+        p: p,
+        ms: ms,
+        title: ms ? (st.last_title || p.last_title || "") : "",
+        link: ms ? safe(st.last_link || p.last_link) : ""
+      });
+
       var rec = (st.recent && st.recent.length) ? st.recent : (p.recent && p.recent.length) ? p.recent
-        : (at ? [{ at: at, title: st.last_title || p.last_title, link: st.last_link || p.last_link }] : []);
+        : (ms ? [{ at: at, title: st.last_title || p.last_title, link: st.last_link || p.last_link }] : []);
       rec.forEach(function (x) {
-        var ms = x && x.at ? Date.parse(x.at) : 0;
-        if (ms && ms <= Date.now() + 3600000) eps.push({ p: p, ms: ms, title: x.title || "", link: safe(x.link), img: safe(x.i) });
+        var episodeMs = x && validMs(x.at);
+        if (!episodeMs) return;
+        var link = safe(x.link);
+        var title = String(x.title || "").trim();
+        if (!title && !link) return;
+        // یک RSS ممکن است یک قسمت را چند بار برگرداند؛ در فید نهایی فقط یک بار نشان بده.
+        var key = String(p.slug).toLowerCase() + "|" + (link ? link.replace(/#.*$/, "").toLowerCase() : title.toLowerCase() + "|" + episodeMs);
+        if (seenEpisodes[key]) return;
+        seenEpisodes[key] = true;
+        eps.push({ p: p, ms: episodeMs, title: title, link: link, img: safe(x.i) });
       });
     });
-    rows.sort(function (a, b) { return (b.ms || 0) - (a.ms || 0) || a.p.title.localeCompare(b.p.title, "fa"); });
-    eps.sort(function (a, b) { return b.ms - a.ms; });
+    rows.sort(function (a, b) {
+      return (b.ms || 0) - (a.ms || 0) || a.p.title.localeCompare(b.p.title, "fa") || String(a.p.slug).localeCompare(String(b.p.slug));
+    });
+    eps.sort(function (a, b) {
+      return b.ms - a.ms || a.p.title.localeCompare(b.p.title, "fa") || a.title.localeCompare(b.title, "fa");
+    });
   }
 
   function logoOf(p) {
