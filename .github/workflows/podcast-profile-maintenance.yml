@@ -2,18 +2,22 @@ name: 20 Podcast profile maintenance
 
 on:
   push:
+    branches: [master]
     paths:
       - scripts/update_podcast_profiles.py
       - scripts/test_update_podcast_profiles.py
-      - scripts/update_rss.py
-      - scripts/test_update_rss_recent.py
+      - .github/workflows/podcast-profile-maintenance.yml
+  pull_request:
+    paths:
+      - scripts/update_podcast_profiles.py
+      - scripts/test_update_podcast_profiles.py
       - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
-        description: "Preview only, or prepare a review pull request"
+        description: "V2 is review-only until the owner approves the sample report"
         type: choice
-        options: [preview, apply]
+        options: [preview]
         default: preview
         required: true
       limit:
@@ -22,43 +26,69 @@ on:
         default: 10
         required: true
       test_mode:
-        description: "Dry run only; deterministic sample, no podcast files or queue state are written"
+        description: "Dry run only; no podcast pages or queue state are written"
         type: boolean
         default: true
         required: true
+      slugs:
+        description: "Optional comma-separated podcast slugs; when set, only these podcasts are selected"
+        type: string
+        default: ""
+        required: false
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
-  group: podcast-profile-maintenance
-  cancel-in-progress: false
+  group: podcast-profile-maintenance-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  maintain:
+  unit-tests:
+    name: Unit tests only
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependency
+        run: pip install pyyaml
+      - name: Test profile maintenance helpers
+        run: python -m unittest discover -s scripts -p "test_update_podcast_profiles.py" -v
+
+  gemini-review:
+    name: Gemini review (PR preview only)
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
+    needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
       PROFILE_MODE: ${{ inputs.mode || 'preview' }}
       PROFILE_LIMIT: ${{ inputs.limit || '10' }}
       PROFILE_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test_mode) || 'true' }}
+      PROFILE_SLUGS: ${{ github.event_name == 'pull_request' && '1001-shb' || inputs.slugs || '' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install dependency
         run: pip install pyyaml
-      - name: Test profile maintenance helpers
-        run: python -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Enforce preview-only execution
+        shell: bash
+        run: |
+          if [[ "$PROFILE_MODE" != "preview" || "$PROFILE_TEST" != "true" ]]; then
+            echo "This v2 workflow is locked to preview + test_mode=true pending owner approval."
+            exit 1
+          fi
       - name: Run safe profile review
-        run: python scripts/update_podcast_profiles.py
+        run: python scripts/update_podcast_profiles.py --slugs "$PROFILE_SLUGS"
       - name: Upload review report
         if: always()
         uses: actions/upload-artifact@v4
@@ -67,22 +97,6 @@ jobs:
           path: |
             profile-maintenance-report.md
             profile-maintenance-proposals.json
+            _data/profile_evidence/*.json
           if-no-files-found: warn
           retention-days: 30
-      - name: Create review pull request for proposed page changes
-        if: success() && env.PROFILE_MODE == 'apply' && env.PROFILE_TEST != 'true'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: bot/podcast-profile-maintenance
-          base: master
-          delete-branch: true
-          commit-message: "content: improve podcast profile pages"
-          title: "Review: podcast profile updates"
-          body: |
-            این PR فقط بخش «اطلاعات تکمیلی» و فیلدهای آماری مجاز را تغییر می‌دهد.
-            متن دستی، فهرست اپیزودها و لینک‌های فعلی حفظ می‌شوند.
-            لطفاً متن‌ها و ارجاع منابع را بررسی کنید و فقط در صورت تأیید Merge کنید.
-          add-paths: |
-            _podcasts/*.md
-            _data/profile_maintenance_state.json
