@@ -3,6 +3,7 @@ layout: learn-post
 title: "ریکست پادکست؛ چطور قسمت‌های قدیمی را به‌روز، حرفه‌ای‌تر و دوباره‌دیدنی کنیم؟"
 description: "به‌روزرسانی، بازضبط، انتشار مجدد و قسمت ویژه؛ کدام قسمت‌های قدیمی ارزش ریکست دارند، هر روش چه زمانی مناسب است و چطور بدون خراب‌شدن فید و آمار انجامش بدهیم."
 date: 2026-12-01 00:00:00 +0330
+permalink: /learn/podcast-recast-refresh-old-episodes/
 source: "Apple Podcasts، Acast و PRX؛ راهنمای شناسه‌ی اپیزود (GUID) و به‌روزرسانی فید"
 source_url: "https://podcasters.apple.com/support/change-the-rss-feed-url"
 tags: ["ریکست", "قسمت‌های قدیمی", "بازضبط", "رشد پادکست", "RSS"]

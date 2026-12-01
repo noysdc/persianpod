@@ -3,6 +3,7 @@ layout: learn-post
 title: "کاورساز پادکست؛ از ایده تا کاور آماده انتشار"
 description: "با یک ابزار فارسی و رایگان، برای پادکست و هر اپیزود کاوری بساز؛ عکس، عنوان، لوگو و رنگ‌ها را کنار هم بچین و خروجی مناسب انتشار بگیر."
 date: 2026-11-15
+permalink: /learn/podcast-cover-maker/
 categories: [آموزش]
 tags: [ابزارهای تولید پادکست, کاور پادکست, طراحی, ابزار رایگان]
 image: /assets/img/learn/podcast-cover-site.webp

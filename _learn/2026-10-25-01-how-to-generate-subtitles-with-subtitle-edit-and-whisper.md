@@ -3,6 +3,7 @@ title: "چطور با Subtitle Edit و هوش مصنوعی Whisper، به صور
 description: "راهنمای گام‌به‌گام و کاملاً عملی برای تبدیل خودکار فایل‌های صوتی و ویدیویی به زیرنویس فارسی با نرم‌افزار رایگان Subtitle Edit و مدل قدرتمند Whisper."
 tags: ["زیرنویس", "هوش مصنوعی", "پادکست", "آموزش نرم‌افزار"]
 date: 2026-10-25 12:00:00 +0330
+permalink: /learn/how-to-generate-subtitles-with-subtitle-edit-and-whisper/
 image: "/assets/img/learn/how-to-generate-subtitles-with-subtitle-edit-and-whisper.webp"
 image_alt: "صفحه کامپیوتر که در حال پردازش ویدیو و تولید زیرنویس است"
 ---

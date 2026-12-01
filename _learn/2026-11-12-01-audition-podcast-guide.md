@@ -4,6 +4,7 @@ title: "از صدای خام تا پادکست حرفه‌ای: راهنمای �
 description: "آموزش کامل و قدم‌به‌قدم ضبط، تمیزکاری، ادیت، میکس، موزیک، افکت صوتی و مستر پادکست فارسی با Adobe Audition. همراه با تنظیم‌های دقیق، قالب آماده، تمرین، عیب‌یابی و معادل رایگان با Audacity. مناسب مبتدی‌ها."
 image: /assets/img/learn/audition-podcast-guide.webp
 date: 2026-11-12
+permalink: /learn/audition-podcast-guide/
 tags: [آموزش, پادکست, ادیت صدا, Adobe Audition, میکس, مستر, ضبط پادکست, Audacity]
 ---
 

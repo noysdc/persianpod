@@ -3,6 +3,7 @@ layout: learn-post
 title: "آکوستیک اتاق برای پادکست؛ چطور اکو و بازتاب صدا را کم کنیم؟"
 description: "تفاوت عایق صوتی و آکوستیک داخلی را بشناسید، محل بازتاب‌ها را پیدا کنید و با پرده، فرش، کتاب و چیدمان درست، صدای ضبط خانگی را بهتر کنید."
 date: 2026-11-27 00:00:00 +0330
+permalink: /learn/home-recording-room-acoustics/
 source: "Shure؛ راهنمای محیط ضبط پادکست"
 source_url: "https://www.shure.com/en-US/insights/home-recording-guide-for-beginners"
 tags: ["آکوستیک", "ضبط صدا", "استودیو خانگی", "نویز"]
