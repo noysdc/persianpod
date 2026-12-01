@@ -16,11 +16,22 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - name: دریافت و بازکردن دامپ
+      - name: دریافت و اعتبارسنجی دامپ
         run: |
+          set -euo pipefail
           df -h . | tail -1
-          curl -L --fail --retry 4 --retry-delay 20 https://public.podcastindex.org/podcastindex_feeds.db.tgz | tar -xz
-          ls -la podcastindex_feeds.db
+          archive="podcastindex_feeds.db.tgz"
+          trap 'rm -f "$archive"' EXIT
+          curl --location --fail --show-error \
+            --retry 4 --retry-delay 20 \
+            --user-agent "PersianPod/1.0 (+https://persianpod.ir)" \
+            --output "$archive" \
+            https://public.podcastindex.org/podcastindex_feeds.db.tgz
+          test -s "$archive" || { echo "::error::Podcast Index dump download returned an empty file."; exit 1; }
+          gzip -t "$archive" || { echo "::error::Downloaded Podcast Index dump is not a valid gzip archive."; exit 1; }
+          tar -tzf "$archive" > /dev/null || { echo "::error::Downloaded Podcast Index dump is not a valid tar archive."; exit 1; }
+          tar -xzf "$archive"
+          ls -lh podcastindex_feeds.db
       - name: بیرون کشیدن پادکست‌های فارسی
         run: |
           python3 scripts/pi-from-dump.py podcastindex_feeds.db | tee -a "$GITHUB_STEP_SUMMARY"
