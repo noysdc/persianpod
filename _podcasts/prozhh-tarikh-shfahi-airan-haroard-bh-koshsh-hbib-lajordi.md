@@ -26,9 +26,9 @@ published: true
 The Iranian Oral History Project is a unique resource for the study of modern Iranian history. The collection consists of the personal accounts of 134 individuals who played major roles in or were eyewitnesses to important political events in Iran from the 1920s to the 1980s. Of these, 118 narratives have been digitized and are available to researchers through this database.
 
 ## تازه‌ترین قسمت‌ها
-- [Azod-Qadjar, Abounasr](https://podcasters.spotify.com/pod/show/sayena5/episodes/Azod-Qadjar--Abounasr-e3t534d){:target="_blank" rel="noopener"}
-- [Kashani, Kamran](https://podcasters.spotify.com/pod/show/sayena5/episodes/Kashani--Kamran-e3t4uhn){:target="_blank" rel="noopener"}
-- [Ladjevardi, Ghassem](https://podcasters.spotify.com/pod/show/sayena5/episodes/Ladjevardi--Ghassem-e3t4puj){:target="_blank" rel="noopener"}
+- [Rambod, Holakou Part 4](https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-4-e3t8c3s){:target="_blank" rel="noopener"}
+- [Rambod, Holakou Part 3](https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-3-e3t8c11){:target="_blank" rel="noopener"}
+- [Rambod, Holakou Part 2](https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-2-e3t8btg){:target="_blank" rel="noopener"}
 
 ---
 
