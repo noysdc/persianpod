@@ -41722,19 +41722,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 20,
-    "episodes": 693,
-    "eps_365": 631,
-    "eps_90": 188,
+    "episodes": 694,
+    "eps_365": 632,
+    "eps_90": 189,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/10",
-    "last_at": "2026-12-01T16:35:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b0ef21ba251010def43caad",
-    "last_title": "من و تو، دوباره و دوباره - بخش چهاردهم",
+    "last_at": "2026-12-01T17:14:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b0ef358b0dda5c66ced0d12",
+    "last_title": "من و تو، دوباره و دوباره - بخش پانزدهم",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b0ef358b0dda5c66ced0d12/media.mp3",
+        "at": "2026-12-01T17:14:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796141641960-a8f3d56e-4b9d-4c6f-b05e-a095bed570a9.jpeg",
+        "t": "من و تو، دوباره و دوباره - بخش پانزدهم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b0ef21ba251010def43caad/media.mp3",
         "at": "2026-12-01T16:35:00Z",
@@ -41776,15 +41782,15 @@
         "at": "2026-11-28T18:53:04Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1795890936912-c1e61fee-83e1-444d-83c7-5fca9af4af02.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش نهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b09b43802fe9422bf8e8e5c/media.mp3",
-        "at": "2026-11-27T17:50:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1795797357481-df67711b-d37b-4a50-81f6-03eadfe7278d.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش هشتم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T17:14:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796141641960-a8f3d56e-4b9d-4c6f-b05e-a095bed570a9.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b0ef358b0dda5c66ced0d12",
+        "title": "من و تو، دوباره و دوباره - بخش پانزدهم"
+      },
       {
         "at": "2026-12-01T16:35:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796141468283-590d1d67-959c-4686-827e-3750a5a72e79.jpeg",
@@ -41796,12 +41802,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796063423549-1fcc400c-8037-44d6-a1ed-9a797db9db01.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b0dc0fc40016c653752ac7c",
         "title": "من و تو، دوباره و دوباره - بخش سیزدهم"
-      },
-      {
-        "at": "2026-11-30T18:30:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796063176224-d0b44c4e-e3c9-45e0-9ad4-39faa7140f9f.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b0dc094ac85fa8cb3d4e03e",
-        "title": "من و تو، دوباره و دوباره - بخش دوازدهم"
       }
     ],
     "recent_30d": [
@@ -41816,7 +41816,7 @@
       52,
       65,
       48,
-      75
+      76
     ],
     "status": "active"
   },
