@@ -3,6 +3,7 @@ layout: post
 title: "NOYS MD Reader؛ از متن خام تا اجرای روان نریشن"
 description: "یک ابزار رایگان و آفلاین از گروه نویز (NOYS) برای خواندن، مرتب‌کردن و اجرای متن‌های بلند؛ با تله‌پرامپتر، یادداشت‌گذاری و امکانات مخصوص کار با متن پادکست."
 date: 2026-11-27
+permalink: /learn/noys-md-reader/
 categories: [آموزش]
 tags: [ابزارهای تولید پادکست, تله‌پرامپتر, نریشن, ابزار رایگان, NOYS]
 image: /assets/img/learn/noys-md-reader.svg

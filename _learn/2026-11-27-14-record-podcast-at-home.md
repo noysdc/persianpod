@@ -3,6 +3,7 @@ layout: learn-post
 title: "چطور در خانه پادکست ضبط کنیم؟ راهنمای صدای تمیز با کمترین هزینه"
 description: "بدون استودیوی گران‌قیمت، فضای مناسب انتخاب کنید، میکروفون را درست قرار دهید، سطح ضبط را تنظیم کنید و پیش از ضبط اصلی صدای خود را آزمایش کنید."
 date: 2026-11-27 00:00:00 +0330
+permalink: /learn/record-podcast-at-home/
 source: "Shure؛ راهنمای ضبط پادکست"
 source_url: "https://www.shure.com/en-us/insights/how-to-start-a-podcast-recording-an-episode"
 tags: ["ضبط صدا", "تجهیزات", "میکروفون", "استودیو خانگی"]

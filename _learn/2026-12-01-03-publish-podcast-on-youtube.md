@@ -3,6 +3,7 @@ layout: learn-post
 title: "انتشار پادکست در یوتیوب؛ آموزش کامل از ثبت RSS تا آپلود دستی (حتی از داخل ایران)"
 description: "پادکست را چطور به یوتیوب ببریم؟ ثبت فید RSS، محدودیت‌های کاربران ایران، ساخت ویدیو از فایل صوتی، آپلود قدم‌به‌قدم، ترفندها و چک‌لیست انتشار."
 date: 2026-12-01 00:00:00 +0330
+permalink: /learn/publish-podcast-on-youtube/
 source: "راهنمای رسمی YouTube؛ Deliver podcasts using an RSS feed"
 source_url: "https://support.google.com/youtube/answer/13525207"
 tags: ["یوتیوب", "انتشار", "RSS", "آپلود", "ساخت ویدیو"]
