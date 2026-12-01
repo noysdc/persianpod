@@ -516,11 +516,13 @@ def main():
         old = stats.get(slug) or {}
         old_at = parse_date(old.get("last_at"))
         new_at = parse_date(res.get("last_at"))
-        if old_at and new_at:
+        if old_at:
             old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
-            new_utc = new_at.replace(tzinfo=dt.timezone.utc) if new_at.tzinfo is None else new_at.astimezone(dt.timezone.utc)
-            if new_utc < old_utc:
-                print(f"STALE {slug}: RSS snapshot {new_utc.isoformat()} older than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
+            new_utc = (new_at.replace(tzinfo=dt.timezone.utc) if new_at and new_at.tzinfo is None
+                       else new_at.astimezone(dt.timezone.utc) if new_at else None)
+            if new_utc is None or new_utc < old_utc:
+                incoming = new_utc.isoformat() if new_utc else "no valid publication date"
+                print(f"STALE {slug}: RSS snapshot {incoming} older/incomplete than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
                 continue
         stats[slug] = res
         sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
