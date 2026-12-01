@@ -267,10 +267,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
   },
-  "roanshnasi-bh-zban-sadh": {
-    "error": "ValueError: no items in feed",
-    "rss": "http://rss.castbox.fm/everest/2234ebfd58d34508827470b98f56c03b.xml"
-  },
   "roanshnasi-dktr-hlakoii": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/37c7e32c/podcast/rss"
