@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: podcast
 title: "کُرُن | پادکست موسیقی ایران"
 slug: koron
 logo: "/assets/img/podcasts/koron.webp"
@@ -25,8 +25,7 @@ auto_imported: true
 reviewed: true
 published: true
 last_episode_date: "1404/09/29"
-
-
+---
 
 # کُرُن | پادکست موسیقی ایران
 
