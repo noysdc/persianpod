@@ -95784,19 +95784,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 2.7,
     "avg_length": 5,
-    "episodes": 356,
+    "episodes": 357,
     "eps_365": 134,
     "eps_90": 28,
     "first_at": "2025-01-23",
     "first_year": 1403,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T19:30:00Z",
-    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/691c1c87295fc6e848983f90",
-    "last_title": "ایرج میرزا | تصویر زن",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T19:30:00Z",
+    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/691c2162589629f7d6b21f16",
+    "last_title": "شهریار | خان ننه | به زبان آذری",
     "max_length": 44,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c2162589629f7d6b21f16/media.mp3",
+        "at": "2026-12-01T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763451143754-047317a7-3b9d-4567-9cab-a89deb52ff2c.jpeg",
+        "t": "شهریار | خان ننه | به زبان آذری"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c1c87295fc6e848983f90/media.mp3",
         "at": "2026-11-28T19:30:00Z",
@@ -95838,15 +95844,15 @@
         "at": "2026-11-10T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450510379-a2d278a8-0420-498d-8e8a-e5ebcfa4b2b3.jpeg",
         "t": "رضا براهنی | موسیقی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c1e2c7cf1b7ec45a52c41/media.mp3",
-        "at": "2026-11-04T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450376464-7280b0aa-6449-45a8-815a-159c158e88d1.jpeg",
-        "t": "حسین منزوی | کسی نشناخت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763451143754-047317a7-3b9d-4567-9cab-a89deb52ff2c.jpeg",
+        "link": "https://shows.acast.com/sedaye-shaer/episodes/691c2162589629f7d6b21f16",
+        "title": "شهریار | خان ننه | به زبان آذری"
+      },
       {
         "at": "2026-11-28T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763449956687-9fde45e1-1286-423f-8452-f4fb7fc80349.jpeg",
@@ -95858,27 +95864,21 @@
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1794828709237-2244156a-f631-4dea-9ea2-1eebeb8bcf7c.jpeg",
         "link": "https://shows.acast.com/sedaye-shaer/episodes/699ac2e20e5c959d59ca3296",
         "title": "احمدرضا احمدی | بر این جاده‌ها"
-      },
-      {
-        "at": "2026-11-24T08:50:12Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763449178887-e49c9bef-7bc2-4146-a9ba-a56f60631d99.jpeg",
-        "link": "https://shows.acast.com/sedaye-shaer/episodes/691c1989295fc6e8489793a5",
-        "title": "مهدی حمیدی شیرازی | بت شکن بابل"
       }
     ],
     "recent_30d": [
       17,
-      13,
-      15,
-      3,
-      2,
+      14,
+      14,
+      4,
+      1,
       6,
       18,
-      15,
+      16,
       14,
-      12,
+      11,
       8,
-      8
+      9
     ],
     "status": "active"
   },
@@ -100802,7 +100802,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4306,
-    "eps_365": 769,
+    "eps_365": 768,
     "eps_90": 232,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -100873,7 +100873,7 @@
       }
     ],
     "recent_30d": [
-      116,
+      115,
       29,
       92,
       0,
@@ -100883,8 +100883,8 @@
       83,
       105,
       85,
-      74,
-      73
+      75,
+      72
     ],
     "status": "active"
   },
