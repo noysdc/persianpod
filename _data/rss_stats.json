@@ -91658,19 +91658,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 20,
-    "episodes": 126,
-    "eps_365": 126,
-    "eps_90": 68,
+    "episodes": 127,
+    "eps_365": 127,
+    "eps_90": 69,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T08:29:00Z",
-    "last_link": "https://bavexa.com/e/58846-dj-dynatonic-dynashow-02",
-    "last_title": "DJ Dynatonic - Dynashow Ep.02",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T13:50:00Z",
+    "last_link": "https://bavexa.com/e/58910-dj-wersy-agen-02",
+    "last_title": "DJ WERSY - Agen EP.02",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/58910/source.mp3",
+        "at": "2026-12-01T13:50:00Z",
+        "i": "https://cdn.bavexa.com/episodes/oLl3RUWycomIJpwLn4SDQ3McT4V7wmNxddrNFY0T.jpg",
+        "t": "DJ WERSY - Agen EP.02"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/58846/source.mp3",
         "at": "2026-11-30T08:29:00Z",
@@ -91712,15 +91718,15 @@
         "at": "2026-11-23T09:05:00Z",
         "i": "https://cdn.bavexa.com/episodes/wSjXlaatvNTxbsoHfk2ItBgvt3637P3zMsVcpdv5.jpg",
         "t": "Dj Pasha - PashaMix Ep.23"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/58365/source.mp3",
-        "at": "2026-11-22T06:14:00Z",
-        "i": "https://cdn.bavexa.com/episodes/Pchv9a6GuxtPgGPrz02uE0biGWiiPXYxxmfOPY1Q.jpg",
-        "t": "Seyyed - Autobahn Ep.14"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T13:50:00Z",
+        "i": "https://cdn.bavexa.com/episodes/oLl3RUWycomIJpwLn4SDQ3McT4V7wmNxddrNFY0T.jpg",
+        "link": "https://bavexa.com/e/58910-dj-wersy-agen-02",
+        "title": "DJ WERSY - Agen EP.02"
+      },
       {
         "at": "2026-11-30T08:29:00Z",
         "i": "https://cdn.bavexa.com/episodes/9NdoUDdfqYJrCstnbEEEnjYg4BqGo9DOUBzFxXWZ.jpg",
@@ -91732,12 +91738,6 @@
         "i": "https://cdn.bavexa.com/episodes/sAWd9yJULi8entlixVCbmRm1xhYsfKTsjK5r5fP9.jpg",
         "link": "https://bavexa.com/e/58811-seyyed-autobahn-10",
         "title": "Seyyed - Autobahn Ep.10"
-      },
-      {
-        "at": "2026-11-28T08:00:00Z",
-        "i": "https://cdn.bavexa.com/episodes/GGQXYscs7c3vR37PISCw3SLNwCGo7XfypB3NNNq3.jpg",
-        "link": "https://bavexa.com/e/58756-after-dark-06",
-        "title": "Ferovaal X Luna Casa – After Dark EP.06"
       }
     ],
     "recent_30d": [
@@ -91752,7 +91752,7 @@
       18,
       19,
       26,
-      23
+      24
     ],
     "status": "active"
   },
