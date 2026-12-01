@@ -99813,21 +99813,27 @@
     "status": "active"
   },
   "tmashai-ghrob": {
-    "avg_gap_days": 137.5,
-    "avg_length": 61,
-    "episodes": 10,
-    "eps_365": 3,
-    "eps_90": 1,
+    "avg_gap_days": 114.3,
+    "avg_length": 60,
+    "episodes": 11,
+    "eps_365": 4,
+    "eps_90": 2,
     "first_at": "2025-02-11",
     "first_year": 1403,
-    "last": "1405/07/02",
-    "last_at": "2026-09-24T14:05:00Z",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T12:20:00Z",
     "last_link": "https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1",
-    "last_title": "شماره‌ی ۶ | درد که کسی را نمی‌کشد",
+    "last_title": "شماره‌ی ۷ | خانه | آخرین سنگر",
     "max_length": 78,
-    "median_length": 58,
+    "median_length": 56,
     "min_length": 47,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/audio/0738a20e75636a16/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-01T12:20:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/0738a20e75636a16/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "شماره‌ی ۷ | خانه | آخرین سنگر"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/audio/fc593a48db3dc4bf/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-09-24T14:05:00Z",
@@ -99869,15 +99875,15 @@
         "at": "2025-08-27T17:28:41Z",
         "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/83318ddad62e49a4/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "شماره‌ی ۱ | ۱۲ روز بعد | صداهایی از ایران"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/audio/89abd86c05b1708f/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2025-07-27T16:58:23Z",
-        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/89abd86c05b1708f/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "بوشهر - کوچه‌های دریا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T12:20:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/0738a20e75636a16/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1",
+        "title": "شماره‌ی ۷ | خانه | آخرین سنگر"
+      },
       {
         "at": "2026-09-24T14:05:00Z",
         "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/fc593a48db3dc4bf/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -99889,12 +99895,6 @@
         "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/966f0a04a1376a23/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1",
         "title": "شماره ۵ | جنگ ما | چهل روز زیر بمب"
-      },
-      {
-        "at": "2025-12-22T15:02:36Z",
-        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/798d0bf913d537a5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1",
-        "title": "شماره‌ی ۴ | تهران من کجاست | انارستان و توتستان"
       }
     ],
     "recent_30d": [
@@ -99909,7 +99909,7 @@
       0,
       1,
       0,
-      0
+      1
     ],
     "status": "active"
   },
