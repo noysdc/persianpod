@@ -27,10 +27,9 @@ published: true
 کتـابخــانه و قرنطــینه رادیــو نمــانا بیانیست دیگرگونه از داستان ها، روایت های معماری و رازداران این هنر و...
 
 ## تازه‌ترین قسمت‌ها
-
-- [NamanaRadio](https://tehranpodcast.ir/episode-64-namanaradio/){:target="_blank" rel="noopener"}
-- [NamanaRadio](https://tehranpodcast.ir/episode-63-namanaradio/){:target="_blank" rel="noopener"}
-- [NamanaRadio](https://tehranpodcast.ir/episode-62-namanaradio/){:target="_blank" rel="noopener"}
+- [رادیو نمانا. اپیزود 071 . ارشد معماری و انتخاب گرایش](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d9%85%d8%a7%d9%86%d8%a7-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-071-%d8%a7%d8%b1%d8%b4%d8%af-%d9%85%d8%b9%d9%85%d8%a7%d8%b1%db%8c-%d9%88-%d8%a7%d9%86%d8%aa%d8%ae-2/){:target="_blank" rel="noopener"}
+- [رادیو نمانا. اپیزود 070 .سقوط معمار](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d9%85%d8%a7%d9%86%d8%a7-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-070-%d8%b3%d9%82%d9%88%d8%b7-%d9%85%d8%b9%d9%85%d8%a7%d8%b1/){:target="_blank" rel="noopener"}
+- [رادیو نمانا. اپیزود 069 . پشت پرده مذاکره با کارفرما](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d9%85%d8%a7%d9%86%d8%a7-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-069-%d9%be%d8%b4%d8%aa-%d9%be%d8%b1%d8%af%d9%87-%d9%85%d8%b0%d8%a7%da%a9%d8%b1%d9%87-%d8%a8%d8%a7-2/){:target="_blank" rel="noopener"}
 
 ---
 
