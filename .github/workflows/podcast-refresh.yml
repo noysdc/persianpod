@@ -1,0 +1,107 @@
+name: 21 Podcast refresh [auto, daily slice of a 90-day cycle]
+# هر ~۹۰ روز همه‌ی پادکست‌ها یک‌بار صف می‌شوند؛ هر روز فقط چند تا از سر صف پردازش می‌شود.
+# تغییرات روی شاخه‌ی bot/podcast-refresh جمع می‌شود و یک PR باز همیشه آن را نشان می‌دهد؛ روی master چیزی مستقیم نوشته نمی‌شود.
+# Secret لازم: GEMINI_API_KEY  (اختیاری: متغیر GEMINI_MODEL)
+on:
+  schedule:
+    - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry Run: فقط گزارش (چیزی نوشته نمی‌شود)"
+        type: boolean
+        default: true
+      limit:
+        description: "حداکثر تماس Gemini در این اجرا"
+        default: "25"
+      only:
+        description: "اختیاری: فقط این slugها (با ویرگول)، مثلاً noys,naaji"
+        default: ""
+      new_cycle:
+        description: "اگر صف خالی است، چرخه‌ی تازه همین حالا شروع شود"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: podcast-refresh
+  cancel-in-progress: false
+
+env:
+  BRANCH: bot/podcast-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+      DRY: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.only != '') && 'true' || 'false' }}   # با only همیشه Dry Run
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Tests
+        run: python -m unittest test_refresh_profiles -v
+        working-directory: scripts
+
+      - name: Prepare rolling branch
+        if: env.DRY != 'true' && inputs.only == ''
+        run: |
+          git config user.name  "persianpod-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            if ! git merge origin/master --no-edit -m "merge master into $BRANCH"; then
+              echo "::warning::merge conflict; restarting the branch from master (its pending slice is redone later)"
+              git merge --abort
+              git checkout -B "$BRANCH" origin/master
+            fi
+          else
+            git checkout -B "$BRANCH" origin/master
+          fi
+
+      - name: Refresh profiles
+        run: |
+          ARGS="--limit ${{ inputs.limit || '25' }} --max-feeds 80"
+          [ "$DRY" = "true" ] && ARGS="$ARGS --dry-run"
+          [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ inputs.new_cycle }}" = "true" ] && ARGS="$ARGS --new-cycle"
+          python scripts/refresh_profiles.py $ARGS
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podcast-refresh-report-${{ github.run_number }}
+          path: refresh-report.md
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Commit to rolling branch and keep one PR open
+        if: env.DRY != 'true' && inputs.only == ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add _podcasts _data/refresh_state.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "content: refresh podcast profiles ($(date -u +%F))"
+          git push --force-with-lease origin "HEAD:$BRANCH"
+          if [ "$(gh pr list --head "$BRANCH" --state open --json number --jq length)" = "0" ]; then
+            cat > /tmp/body.md <<'BODY'
+          این PR به‌صورت خودکار و تدریجی (هر روز چند پادکست) پر می‌شود.
+          فقط بین نشانگرهای `<!-- auto-profile:start -->` و `<!-- auto-profile:end -->` در `_podcasts/*.md` و فایل `_data/refresh_state.json` تغییر می‌کند.
+          Front Matter و متن دستی هیچ صفحه‌ای تغییر نمی‌کند. هر زمان خواستی چند نمونه را بخوان و Merge کن؛ بعد از Merge، PR بعدی خودکار ساخته می‌شود.
+          BODY
+            gh pr create --base master --head "$BRANCH" --title "Review: rolling podcast profile refresh" --body-file /tmp/body.md
+          fi
