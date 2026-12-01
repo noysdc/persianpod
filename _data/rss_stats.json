@@ -83620,21 +83620,26 @@
     "status": "active"
   },
   "radio-karizma": {
-    "avg_gap_days": 1.0,
+    "avg_gap_days": 1.2,
     "avg_length": 13,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 11,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 12,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T20:55:04Z",
-    "last_link": "https://shows.acast.com/karizma/episodes/6b0b3fa8adf59e39f7014455",
-    "last_title": "قسمت ۱۱: اول ببین همیشه چطوره؟",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T21:03:51Z",
+    "last_link": "https://shows.acast.com/karizma/episodes/6b0f3637a251010def6027f5",
+    "last_title": "قسمت ۱۲: نشونه‌های دروغ",
     "max_length": 27,
     "median_length": 11,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0f3637a251010def6027f5/media.mp3",
+        "at": "2026-12-01T21:03:51Z",
+        "t": "قسمت ۱۲: نشونه‌های دروغ"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0b3fa8adf59e39f7014455/media.mp3",
         "at": "2026-11-28T20:55:04Z",
@@ -83669,14 +83674,14 @@
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b017350c2063ef63081315c/media.mp3",
         "at": "2026-11-21T10:32:48Z",
         "t": "قسمت ۵: نه دماغ لو می‌ده، نه چشم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b01734ca94212ad7c8dfe5a/media.mp3",
-        "at": "2026-11-21T10:32:44Z",
-        "t": "قسمت ۴: از چشم‌ها بپرس"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T21:03:51Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b0f3637a251010def6027f5",
+        "title": "قسمت ۱۲: نشونه‌های دروغ"
+      },
       {
         "at": "2026-11-28T20:55:04Z",
         "link": "https://shows.acast.com/karizma/episodes/6b0b3fa8adf59e39f7014455",
@@ -83686,11 +83691,6 @@
         "at": "2026-11-26T21:07:42Z",
         "link": "https://shows.acast.com/karizma/episodes/6b089f9e184190a81825a5bf",
         "title": "قسمت ۱۰: راز قدرتمندی"
-      },
-      {
-        "at": "2026-11-24T20:58:19Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b05fa6badf1e02d02de0dfb",
-        "title": "قسمت ۹: چند ثانیه‌ی اول آشنایی"
       }
     ],
     "recent_30d": [
@@ -83705,7 +83705,7 @@
       0,
       0,
       0,
-      11
+      12
     ],
     "status": "active"
   },
@@ -104783,21 +104783,26 @@
     "status": "active"
   },
   "zban-bdn": {
-    "avg_gap_days": 1.0,
+    "avg_gap_days": 1.2,
     "avg_length": 13,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 11,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 12,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T20:54:58Z",
-    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b0b3fa227c247dbfd121661",
-    "last_title": "قسمت ۱۱: اول ببین همیشه چطوره؟",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T21:03:41Z",
+    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b0f362d1e44214042eca81c",
+    "last_title": "قسمت ۱۲: نشونه‌های دروغ",
     "max_length": 27,
     "median_length": 11,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b0f362d1e44214042eca81c/media.mp3",
+        "at": "2026-12-01T21:03:41Z",
+        "t": "قسمت ۱۲: نشونه‌های دروغ"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b0b3fa227c247dbfd121661/media.mp3",
         "at": "2026-11-28T20:54:58Z",
@@ -104832,14 +104837,14 @@
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b01735398701522408c03e4/media.mp3",
         "at": "2026-11-21T10:32:51Z",
         "t": "قسمت ۵: نه دماغ لو می‌ده، نه چشم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b01734e98701522408c01f9/media.mp3",
-        "at": "2026-11-21T10:32:46Z",
-        "t": "قسمت ۴: از چشم‌ها بپرس"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T21:03:41Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b0f362d1e44214042eca81c",
+        "title": "قسمت ۱۲: نشونه‌های دروغ"
+      },
       {
         "at": "2026-11-28T20:54:58Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b0b3fa227c247dbfd121661",
@@ -104849,11 +104854,6 @@
         "at": "2026-11-26T21:07:35Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b089f976f4fe95e2d1f2a01",
         "title": "قسمت ۱۰: راز قدرتمندی"
-      },
-      {
-        "at": "2026-11-24T20:58:14Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b05fa66ced26bb723282cee",
-        "title": "قسمت ۹: چند ثانیه‌ی اول آشنایی"
       }
     ],
     "recent_30d": [
@@ -104868,7 +104868,7 @@
       0,
       0,
       0,
-      11
+      12
     ],
     "status": "active"
   },
