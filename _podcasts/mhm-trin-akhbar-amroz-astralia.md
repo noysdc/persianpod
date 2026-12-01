@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [شکست سنگین حزب کارگر در ویکتوریا؛ آلبانیزی وعده بازنگری داد](https://www.sbs.com.au/language/persian/fa/podcast-episode/labor-suffers-heavy-defeat-in-victoria-anthony-albanese-vows-to-review/u6bxl6qkt){:target="_blank" rel="noopener"}
 - [کارزار انتخاباتی ایالت ویکتوریا وارد آخرین روز خود شد](https://www.sbs.com.au/language/persian/fa/podcast-episode/victorias-election-campaign-enters-its-final-day/mmsah3pck){:target="_blank" rel="noopener"}
 - [اروپا در حمایت از اوکراین، آمریکا در جنگ تجاری و استرالیا زیر فشار تورم](https://www.sbs.com.au/language/persian/fa/podcast-episode/europe-in-support-of-ukraine-america-in-trade-war-and-australia-under-inflation-pressure/016382nvo){:target="_blank" rel="noopener"}
-- [سناتور لیبرال به حزب وان نیشن پیوست](https://www.sbs.com.au/language/persian/fa/podcast-episode/south-australian-liberal-senator-defects-to-one-nation/xlb7kv7x7){:target="_blank" rel="noopener"}
 
 ---
 
