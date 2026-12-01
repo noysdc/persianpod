@@ -27,9 +27,9 @@ published: true
 «شوخی با تاریخ»، پادکستی است که با زبان طنز به رویدادهای تاریخی، خصوصاً زندگی دیکتاتورها، و تأثیری که بر مردم گذاشته‌اند، می‌پردازد. شوخی با تاریخ هر سه‌شنبه با مخاطبان رادیوفردا به اشتراک گذاشته می‌شود و تهیه‌کننده این پادکست جلال سعیدی است.
 
 ## تازه‌ترین قسمت‌ها
+- [صد قسمت و شِش ماجرای عجیب تاریخی](https://www.radiofarda.com/a/33908688.html){:target="_blank" rel="noopener"}
 - [ساسانیان؛ چهارصد سال قدرت، بیست سال سقوط](https://www.radiofarda.com/a/33904307.html){:target="_blank" rel="noopener"}
 - [ساسانیان؛ قباد، مزدک و زن‌های اشتراکی](https://www.radiofarda.com/a/33899745.html){:target="_blank" rel="noopener"}
-- [ساسانیان؛ امپراطور در مشت شاپور](https://www.radiofarda.com/a/sassanid-dynasty-history-jocking/33894499.html){:target="_blank" rel="noopener"}
 
 ---
 
