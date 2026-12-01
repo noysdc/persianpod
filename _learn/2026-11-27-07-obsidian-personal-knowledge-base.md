@@ -3,6 +3,7 @@ layout: learn-post
 title: "Obsidian چیست؟ راهنمای ساخت یک کتابخانه‌ی شخصی از یادداشت‌ها و ایده‌ها"
 description: "با Obsidian یادداشت‌ها، ایده‌ها، منابع تحقیق و طرح اپیزودهای پادکست را در یک فضای شخصی و به‌هم‌پیوسته نگه دارید. از نصب و ساخت Vault تا لینک‌دادن یادداشت‌ها و استفاده از گراف."
 date: 2026-11-27
+permalink: /learn/obsidian-personal-knowledge-base/
 source: "وب‌سایت رسمی Obsidian"
 source_url: "https://obsidian.md/"
 tags: [آموزش, ابزارهای تولید محتوا, یادداشت‌برداری, مدیریت دانش, Obsidian, پادکست]

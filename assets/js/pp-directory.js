@@ -620,11 +620,21 @@
   }
 
   /* ---------- رویدادها ---------- */
-  function resetAll() {
-    $("#pd-filters").reset();
+  /* پاک‌سازی فیلترهای پیشرفته مستقل از جست‌وجوی معمولی */
+  function resetAdvanced(renderNow) {
+    var form = $("#pd-filters");
+    if (form) form.reset();
     cat = ""; sub = ""; geo = null;
     if (els.category) els.category.value = "";
+    clearTimeout(timer);
+    if (renderNow !== false) render();
+  }
+
+  /* پاک‌کردن همه: جست‌وجوی معمولی + فیلترهای پیشرفته */
+  function resetAll() {
+    resetAdvanced(false);
     if (els.q) els.q.value = "";
+    noIntent = false;
     render();
   }
   function clearChip(k) {
@@ -671,7 +681,8 @@
     form.addEventListener("reset", function () { setTimeout(function () { fillCities(); render(); }, 0); });
     form.addEventListener("submit", function (e) { e.preventDefault(); applyFilters(); });
     var ap = $("#pd-apply"); if (ap) ap.addEventListener("click", applyFilters);
-    $("#f-reset").addEventListener("click", resetAll);
+    /* دکمه‌ی پاک‌کردن داخل پنل فقط فیلترهای پیشرفته را پاک می‌کند؛ متن سرچ معمولی حفظ می‌شود. */
+    $("#f-reset").addEventListener("click", function () { resetAdvanced(); });
     if (els.q) {
       els.q.addEventListener("input", schedule);
       var qf = els.q.form; if (qf) qf.addEventListener("submit", function (e) { e.preventDefault(); render(); scrollToResults(); });

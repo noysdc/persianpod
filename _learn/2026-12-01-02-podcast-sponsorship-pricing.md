@@ -3,6 +3,7 @@ layout: learn-post
 title: "قیمت‌دهی به اسپانسر پادکست؛ چطور بر اساس پادکست خودت نرخ تعیین کنی؟"
 description: "CPM چیست، دانلود واقعی را چطور بشماریم، نرخ تبلیغ را بر اساس مخاطب، موضوع و نوع آگهی چطور حساب کنیم و پیشنهاد قیمت، بسته‌ها و کیت رسانه‌ای را چطور آماده کنیم؟"
 date: 2026-12-01 00:00:00 +0330
+permalink: /learn/podcast-sponsorship-pricing/
 source: "Libsyn Ads، Acast و IAB Tech Lab؛ نرخ تبلیغات و شمارش دانلود پادکست"
 source_url: "https://advertising.libsyn.com/podcast-advertising-ultimate-guide"
 tags: ["اسپانسر", "قیمت‌گذاری", "CPM", "درآمدزایی", "کیت رسانه‌ای"]
