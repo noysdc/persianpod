@@ -282,6 +282,17 @@ def analyse(feed_url, paged=None):
     show_img = item_image(channel) if channel is not None else ""   # کاور خود پادکست؛ اگر کاور قسمت همین بود ذخیره نمی‌شود
     if paged:
         all_items = collect_pages(all_items, feed_url, paged)
+    # بعضی RSSها یک قسمت را چند بار با GUID یا enclosure یکسان برمی‌گردانند.
+    # حذف تکراری‌ها برای همه‌ی فیدها انجام می‌شود، نه فقط فیدهای صفحه‌بندی‌شده.
+    unique_items, seen_items = [], set()
+    for node in all_items:
+        key = item_key(node)
+        if key and key in seen_items:
+            continue
+        if key:
+            seen_items.add(key)
+        unique_items.append(node)
+    all_items = unique_items
     items = []
     eps = []      # (تاریخ، عنوان، لینک، کاور قسمت) برای صفحه‌ی «تازه‌ها»
     audio_eps = []  # (تاریخ، عنوان، آدرس فایل صوتی، توضیح، کاور قسمت) برای پلیر داخلی
@@ -315,10 +326,12 @@ def analyse(feed_url, paged=None):
     if not items:
         raise ValueError("no items in feed")
     result = {"episodes": len(items)}
-    dated = [(d, x) for d, x in items if d]
+    now_utc = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+    def utc(d):
+        return d.replace(tzinfo=None) if d.tzinfo is None else d.astimezone(dt.timezone.utc).replace(tzinfo=None)
+    # انتشار با تاریخ آینده (اشتباه timezone یا RSS خراب) نباید به‌عنوان قسمت تازه ثبت شود.
+    dated = [(d, x) for d, x in items if d and utc(d) <= now_utc + dt.timedelta(minutes=5)]
     if dated:
-        def utc(d):
-            return d.replace(tzinfo=None) if d.tzinfo is None else d.astimezone(dt.timezone.utc).replace(tzinfo=None)
         norm = [utc(d) for d, _ in dated]
         first, last = min(norm), max(norm)
         result["first_year"] = g2j(first.year, first.month, first.day)[0]
@@ -340,15 +353,15 @@ def analyse(feed_url, paged=None):
         result["status"] = "unknown"
     # --- صفحه‌ی «تازه‌ها»: آخرین قسمت‌ها با زمان دقیق (UTC) ---
     def utc2(d):
-        return d.replace(tzinfo=None) if d.tzinfo is None else d.astimezone(dt.timezone.utc).replace(tzinfo=None)
-    newest = sorted(((utc2(d), t, l, im) for d, t, l, im in eps if d), key=lambda x: x[0], reverse=True)[:3]
+        return utc(d)
+    newest = sorted(((utc2(d), t, l, im) for d, t, l, im in eps if d and utc2(d) <= now_utc + dt.timedelta(minutes=5)), key=lambda x: x[0], reverse=True)[:3]
     if newest:
         result["last_at"] = newest[0][0].strftime("%Y-%m-%dT%H:%M:%SZ")
         result["last_title"] = newest[0][1]
         result["last_link"] = newest[0][2]
         result["recent"] = [dict({"at": d.strftime("%Y-%m-%dT%H:%M:%SZ"), "title": t, "link": l}, **({"i": im} if im else {})) for d, t, l, im in newest]
     # --- پلیر داخلی: ۸ قسمت آخر که فایل صوتی دارند ---
-    play = sorted(((utc2(d), t, u, im) for d, t, u, _, im in audio_eps if d), key=lambda x: x[0], reverse=True)[:PLAY_COUNT]
+    play = sorted(((utc2(d), t, u, im) for d, t, u, _, im in audio_eps if d and utc2(d) <= now_utc + dt.timedelta(minutes=5)), key=lambda x: x[0], reverse=True)[:PLAY_COUNT]
     if play:
         result["play"] = [dict({"at": d.strftime("%Y-%m-%dT%H:%M:%SZ"), "t": t, "a": u}, **({"i": im} if im else {})) for d, t, u, im in play]
     # همه‌ی قسمت‌ها (جدیدترین اول؛ بدون تاریخ‌ها آخر). خروجی ثابت است تا بدون قسمت جدید، فایل تغییر نکند.
@@ -359,7 +372,7 @@ def analyse(feed_url, paged=None):
         if img:
             row["i"] = img           # کاور اختصاصی قسمت؛ فقط وقتی با کاور پادکست فرق دارد
         return row
-    dated_all = sorted(((utc2(d), t, u, x, im) for d, t, u, x, im in audio_eps if d), key=lambda x: x[0], reverse=True)
+    dated_all = sorted(((utc2(d), t, u, x, im) for d, t, u, x, im in audio_eps if d and utc2(d) <= now_utc + dt.timedelta(minutes=5)), key=lambda x: x[0], reverse=True)
     all_list = [ep_row(t, u, x, im) for _, t, u, x, im in dated_all] + [ep_row(t, u, x, im) for d, t, u, x, im in audio_eps if not d]
     if all_list:
         result["_all"] = all_list[:ALL_EPS_MAX]
@@ -498,6 +511,17 @@ def main():
             errors[slug] = {"rss": feed, "error": err}
             print(f"FAIL {slug}: {err}", file=sys.stderr)
             continue
+        # بعضی میزبان‌ها گاهی snapshot قدیمی‌تر RSS را برمی‌گردانند.
+        # چنین پاسخی نباید آخرین قسمت ثبت‌شده را عقب ببرد یا فایل‌های قسمت‌ها را به عقب برگرداند.
+        old = stats.get(slug) or {}
+        old_at = parse_date(old.get("last_at"))
+        new_at = parse_date(res.get("last_at"))
+        if old_at and new_at:
+            old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
+            new_utc = new_at.replace(tzinfo=dt.timezone.utc) if new_at.tzinfo is None else new_at.astimezone(dt.timezone.utc)
+            if new_utc < old_utc:
+                print(f"STALE {slug}: RSS snapshot {new_utc.isoformat()} older than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
+                continue
         stats[slug] = res
         sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
         all_eps = stats[slug].pop("_all", None)
