@@ -83,9 +83,7 @@ last_episode_date: "1404/09/29"
 
 بردیا دوستی از طریق ایمیل **koronpodcast@gmail.com** و کانال تلگرام **@koroncast** با مخاطبان در ارتباط است. همچنین کاورهای پادکست را میترا دوستی طراحی می‌کند که صفحه‌ی اینستاگرام او نیز در دسترس است. برای شنیدن قسمت‌های پادکست می‌توانید از کست‌باکس، اسپاتیفای، اپل پادکست، اورکست، یوتیوب موزیک و وب‌سایت رسمی پادکست استفاده کنید.
 
-## پلیر کست‌باکس
 
-<iframe src="https://castbox.fm/app/castbox/player/id1351861?v=8.22.11&autoplay=0" frameborder="0" width="100%" height="500"></iframe>
 
 ## هشتگ‌ها
 
@@ -98,7 +96,6 @@ last_episode_date: "1404/09/29"
 | 🏠 صفحه‌ی کُرُن در پرشین پاد | https://persianpod.ir/podcasts/koron/ |
 | 🎧 کست‌باکس | https://castbox.fm/channel/1351861 |
 | ✈️ تلگرام | https://t.me/koroncast |
-| 📡 RSS | https://anchor.fm/s/575e6094/podcast/rss |
 | ✉️ ایمیل | mailto:koronpodcast@gmail.com |
 | ▶️ YouTube Music | https://music.youtube.com/playlist?list=PLCMwsv3KOzRgPbgj3M2CYDoHkMgl5JA9E |
 | 🎵 اسپاتیفای | https://open.spotify.com/show/2BdBO9BBBeKcinP0u3DONi |
