@@ -27,9 +27,9 @@ published: true
 پادکست انسانک تاملی است در تجربیات زیسته و زندگی جاری به روایت حسام ایپکچی برای دسترسی به متن اپیزودها و یا درج نظرات و پیشنهادها می‌توانید به وب سایت انسانک مراجعه کنید: https://ensanak.com
 
 ## تازه‌ترین قسمت‌ها
+- [شصت و چهار:  اُدرادِک](https://shenoto.com/album/podcast/1901437/%D8%B4%D8%B5%D8%AA%20%D9%88%20%DA%86%D9%87%D8%A7%D8%B1:%20%20%D8%A7%D9%8F%D8%AF%D8%B1%D8%A7%D8%AF%D9%90%DA%A9){:target="_blank" rel="noopener"}
 - [شصت و سه: گُستار عمل](https://shenoto.com/album/podcast/1878015/%D8%B4%D8%B5%D8%AA%20%D9%88%20%D8%B3%D9%87:%20%DA%AF%D9%8F%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%B9%D9%85%D9%84){:target="_blank" rel="noopener"}
 - [اپیزود شصت‌ودوم - روش روشن](https://shenoto.com/album/podcast/1790167/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%B4%D8%B5%D8%AA%E2%80%8C%D9%88%D8%AF%D9%88%D9%85%20-%20%D8%B1%D9%88%D8%B4%20%D8%B1%D9%88%D8%B4%D9%86){:target="_blank" rel="noopener"}
-- [اپیزود شصت و یک - ادبیاتِ اندیشه](https://shenoto.com/album/podcast/1781640/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%B4%D8%B5%D8%AA%20%D9%88%20%DB%8C%DA%A9%20-%20%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA%D9%90%20%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87){:target="_blank" rel="noopener"}
 
 ---
 

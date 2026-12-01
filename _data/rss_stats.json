@@ -64444,21 +64444,27 @@
     "status": "active"
   },
   "podcast-farsi-ansank": {
-    "avg_gap_days": 40.8,
+    "avg_gap_days": 50.3,
     "avg_length": 37,
-    "episodes": 69,
-    "eps_365": 6,
-    "eps_90": 0,
+    "episodes": 70,
+    "eps_365": 7,
+    "eps_90": 1,
     "first_at": "2020-03-07",
     "first_year": 1398,
-    "last": "1405/06/03",
-    "last_at": "2026-08-25T07:57:15Z",
-    "last_link": "https://shenoto.com/album/podcast/1878015/شصت و سه: گُستار عمل",
-    "last_title": "شصت و سه: گُستار عمل",
+    "last": "1405/09/10",
+    "last_at": "2026-12-01T11:51:26Z",
+    "last_link": "https://shenoto.com/album/podcast/1901437/شصت و چهار:  اُدرادِک",
+    "last_title": "شصت و چهار:  اُدرادِک",
     "max_length": 86,
     "median_length": 34,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/89a8fd4f-ed7d-11f1-aec4-8a814bb8b8d5.mp3",
+        "at": "2026-12-01T11:51:26Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/b53188e2-0e20-4507-8565-afec0e27e329/cover/3000.jpg",
+        "t": "شصت و چهار:  اُدرادِک"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/961d7041-a05a-11f1-afe3-fe131d34812e.mp3",
         "at": "2026-08-25T07:57:15Z",
@@ -64500,15 +64506,15 @@
         "at": "2025-08-30T16:29:56Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/2bbcc4a6-df02-48a0-b050-a0d93691cc8c/cover/3000.jpg",
         "t": "پنجاه و هفت: سال‌بلعیدگی ۳"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/591c163f-581b-11f0-b314-0242ac120014.mp3",
-        "at": "2025-07-03T14:38:13Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/7a965f0a-763f-46a5-9110-99269dfc084d/cover/3000.jpg",
-        "t": "پنجاه و شش: مراقبت - مقاومت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-01T11:51:26Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/b53188e2-0e20-4507-8565-afec0e27e329/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/1901437/شصت و چهار:  اُدرادِک",
+        "title": "شصت و چهار:  اُدرادِک"
+      },
       {
         "at": "2026-08-25T07:57:15Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/a3498480-65ff-4add-9aa9-8610c509db9f/cover/3000.jpg",
@@ -64520,12 +64526,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/73199eac-b6df-4323-a2e8-94a76f6cc8e7/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/1790167/اپیزود شصت‌ودوم - روش روشن",
         "title": "اپیزود شصت‌ودوم - روش روشن"
-      },
-      {
-        "at": "2026-05-18T13:51:35Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/537a7b93-732c-4943-8b5f-ebb73146b07c/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1781640/اپیزود شصت و یک - ادبیاتِ اندیشه",
-        "title": "اپیزود شصت و یک - ادبیاتِ اندیشه"
       }
     ],
     "recent_30d": [
@@ -64540,7 +64540,7 @@
       1,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -74277,8 +74277,8 @@
       10,
       11,
       4,
-      4,
-      3,
+      5,
+      2,
       2,
       2,
       1,
