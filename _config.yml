@@ -27,4 +27,4 @@ exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, node_modules, scripts, tool
 # آمار RSS تازه‌ترین نسخه؛ صفحه‌ی «تازه‌ها» از اینجا می‌خواند تا منتظر دیپلوی دوباره نماند
 rss_stats_raw: https://raw.githubusercontent.com/noysdc/persianpod/master/_data/rss_stats.json
 # نسخه‌ی فایل‌های CSS/JS برای کش مرورگر. هر وقت CSS یا JS را عوض کردی این عدد را بالا ببر.
-asset_v: "20261201e"
+asset_v: "20261201f"
