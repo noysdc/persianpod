@@ -10,7 +10,9 @@ status: "active"
 language: "فارسی"
 creator: "محمد خلیلی"
 country: "ایران"
-city: "مشهد"
+city:
+-  "مشهد"
+-  "شیراز"
 start_year: 1405
 episode_count: 
 frequency: "هفتگی"
