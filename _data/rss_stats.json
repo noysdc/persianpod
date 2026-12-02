@@ -35640,8 +35640,8 @@
       0,
       0,
       3,
-      8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
@@ -56470,20 +56470,27 @@
     "status": "active"
   },
   "nadr-nadrpor": {
+    "avg_gap_days": 165.0,
     "avg_length": 5,
-    "episodes": 13,
-    "eps_365": 1,
-    "eps_90": 0,
+    "episodes": 14,
+    "eps_365": 2,
+    "eps_90": 1,
     "first_at": "2025-01-15",
     "first_year": 1403,
-    "last": "1405/03/30",
-    "last_at": "2026-06-20T12:24:24Z",
-    "last_link": "https://shenoto.com/album/podcast/1795478/نادر نادرپور | اسب، هواپیما، رودکی و من",
-    "last_title": "نادر نادرپور | اسب، هواپیما، رودکی و من",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T19:01:10Z",
+    "last_link": "https://shenoto.com/album/podcast/1901776/نادر نادرپور | آینده‌ای در گذشته",
+    "last_title": "نادر نادرپور | آینده‌ای در گذشته",
     "max_length": 9,
-    "median_length": 4,
+    "median_length": 5,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bcc0f09f-ee82-11f1-afee-263a9b15cde6.mp3",
+        "at": "2026-12-02T19:01:10Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9391977/317c7fb57190ab6e7b424e7e45e47851de4f559e96c4e7a008a7daf5f394b504/3000.png",
+        "t": "نادر نادرپور | آینده‌ای در گذشته"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/f91baa44-6ca2-11f1-a365-0ac643a531ba.mp3",
         "at": "2026-06-20T12:24:24Z",
@@ -56525,15 +56532,15 @@
         "at": "2025-01-21T10:34:29Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/b31f0e48-534b-479e-92f8-df4470a6eb4a/cover/3000.jpg",
         "t": "نادر نادرپور | کتاب پریشان"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/f98910a3-d700-11ef-919c-0242ac120015.mp3",
-        "at": "2025-01-20T07:34:25Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/522a18a1-8e17-4d1b-af8c-cce3f42b00b4/cover/3000.jpg",
-        "t": "نادر نادرپور | ستارهٔ دور"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T19:01:10Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9391977/317c7fb57190ab6e7b424e7e45e47851de4f559e96c4e7a008a7daf5f394b504/3000.png",
+        "link": "https://shenoto.com/album/podcast/1901776/نادر نادرپور | آینده‌ای در گذشته",
+        "title": "نادر نادرپور | آینده‌ای در گذشته"
+      },
       {
         "at": "2026-06-20T12:24:24Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/bce42ef6-a6e6-4935-b241-74d3a86f1234/cover/3000.jpg",
@@ -56545,12 +56552,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/e2f119b9-f672-42c1-ae6a-97a315e231b4/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/297265/نادر نادرپور | آشتی",
         "title": "نادر نادرپور | آشتی"
-      },
-      {
-        "at": "2025-01-25T19:04:20Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/09f07b78-aeef-496e-aa23-df18f0db7669/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/294185/نادر نادرپور | بت تراش (پیکر تراش)",
-        "title": "نادر نادرپور | بت تراش (پیکر تراش)"
       }
     ],
     "recent_30d": [
@@ -56565,7 +56566,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
