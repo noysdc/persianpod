@@ -88409,21 +88409,27 @@
     "status": "active"
   },
   "radiodoor": {
-    "avg_gap_days": 42.8,
+    "avg_gap_days": 39.8,
     "avg_length": 87,
-    "episodes": 62,
-    "eps_365": 9,
-    "eps_90": 4,
+    "episodes": 63,
+    "eps_365": 10,
+    "eps_90": 5,
     "first_at": "2023-12-25",
     "first_year": 1402,
-    "last": "1405/08/25",
-    "last_at": "2026-11-16T13:42:30Z",
-    "last_link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/675d3e79-ff4d-450a-999c-d5dcefc4d86b/play.mp3?v=4",
-    "last_title": "قسمت شصت‌ویکم، سامان _ آتن",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T17:03:27Z",
+    "last_link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/play.mp3?v=1",
+    "last_title": "قسمت شصت‌ودوم، غزل _ آدلاید",
     "max_length": 161,
     "median_length": 81,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/play.mp3?v=1",
+        "at": "2026-12-02T17:03:27Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/artwork.jpg?v=1",
+        "t": "قسمت شصت‌ودوم، غزل _ آدلاید"
+      },
       {
         "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/675d3e79-ff4d-450a-999c-d5dcefc4d86b/play.mp3?v=4",
         "at": "2026-11-16T13:42:30Z",
@@ -88465,15 +88471,15 @@
         "at": "2026-06-11T23:05:08Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/6bdc05a9-8ca9-4ee1-90ff-8e44aa78b73a/artwork.jpg?v=1",
         "t": "قسمت ۵۵، اسپین‌آف سوم _ جنگ دوم"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/884427f2-a255-444d-85b0-e5df9c5520f7/play.mp3?v=1",
-        "at": "2025-12-23T09:27:42Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/884427f2-a255-444d-85b0-e5df9c5520f7/artwork.jpg?v=1",
-        "t": "قسمت پنجاه‌وچهارم، بهارک _ هلسینکی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T17:03:27Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/play.mp3?v=1",
+        "title": "قسمت شصت‌ودوم، غزل _ آدلاید"
+      },
       {
         "at": "2026-11-16T13:42:30Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/675d3e79-ff4d-450a-999c-d5dcefc4d86b/artwork.jpg?v=1",
@@ -88485,12 +88491,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/4a2b6ca8-1dc3-400f-bd88-10043dd7ce7b/artwork.jpg?v=2",
         "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/4a2b6ca8-1dc3-400f-bd88-10043dd7ce7b/play.mp3?v=1",
         "title": "قسمت شصتم، سمیرا _ وکلابروک"
-      },
-      {
-        "at": "2026-10-05T03:19:19Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/81476547-28ac-446c-824e-e724cdbbd2d5/artwork.jpg?v=2",
-        "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/81476547-28ac-446c-824e-e724cdbbd2d5/play.mp3?v=1",
-        "title": "قسمت پنجاه‌و نهم، سورنا _ هلند"
       }
     ],
     "recent_30d": [
@@ -88505,7 +88505,7 @@
       1,
       1,
       2,
-      1
+      2
     ],
     "status": "active"
   },
