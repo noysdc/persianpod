@@ -6,6 +6,7 @@ date: 2026-12-02 00:00:00 +0330
 permalink: /learn/mike-russell-podcasting/
 tags: ["آموزش", "پادکست", "مایک راسل", "Mike Russell", "ادیت صدا", "ضبط صدا", "Adobe Audition", "Audacity"]
 image_alt: "فضای استودیویی ضبط و تدوین پادکست با میکروفون، هدفون و نمایشگر موج صوتی"
+image: /assets/images/learn/mike-russell-podcasting.webp
 ---
 
 # مایک راسل کیست؟ چرا پادکسترها باید کانالش را بشناسند؟
