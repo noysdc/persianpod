@@ -4,7 +4,7 @@ title: "چطور با گوشی اندرویدی پادکست بسازیم؟ را
 description: "راهنمای جامع ساخت پادکست با اندروید؛ از ضبط با میکروفن خود گوشی و انتخاب میکروفن USB-C یا یقه‌ای تا اتصال، مانیتورینگ، اپلیکیشن‌های ضبط و تدوین، بهبود صدا و خروجی گرفتن."
 date: 2026-12-02 00:00:00 +0330
 permalink: /learn/podcast-with-android-phone/
-image: /assets/img/learn/podcast-with-android-phone.svg
+image: /assets/img/learn/podcast-with-android-phone.webp
 tags: ["آموزش", "پادکست", "اندروید", "ضبط صدا", "میکروفن", "ادیت صدا", "تولید محتوا"]
 ---
 
