@@ -32,4 +32,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --check scripts/pi-build-pages.mjs && node --check scripts/pi-approve.mjs
       - run: python scripts/validate_categories.py --stats
