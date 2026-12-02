@@ -99,10 +99,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://qajartime.com/feed/podcast/historical-stories/"
   },
-  "dastan-soti-kodkan": {
-    "error": "ParseError: junk after document element: line 2, column 0",
-    "rss": "https://www.istgahekoodak.ir/category/childrens-audio-stories/feed/"
-  },
   "didar-ba-hafz": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/didarbahafez/feed.xml"
@@ -203,6 +199,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://www.aharri.ir/category/%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C/feed/"
   },
+  "mtaors": {
+    "error": "RuntimeError: HTTP 504 (Gateway Time-out) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://feeds.simplecast.com/U4MnbHBx"
+  },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
@@ -278,10 +278,6 @@
   "radio-oaj": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
-  },
-  "radio-pzshki-fankshnal": {
-    "error": "ParseError: syntax error: line 1, column 0",
-    "rss": "https://ketonia.life/feed/podcast/"
   },
   "radio-tion": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
