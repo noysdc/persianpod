@@ -2,8 +2,6 @@ name: Audit podcast city names
 
 on:
   push:
-    branches:
-      - feat/multi-city-podcast-map
     paths:
       - "scripts/audit_city_names.py"
       - "_podcasts/**"
@@ -27,14 +25,7 @@ jobs:
         if: always()
         run: |
           if [ -f city-audit-report.json ]; then
-            python - <<'PY'
-            import json, os
-            d=json.load(open("city-audit-report.json", encoding="utf-8"))
-            lines=["## ممیزی نام شهرهای پادکست‌ها", "", f"- فایل‌های بررسی‌شده: **{d['files_checked']}**", f"- مقدارهای مکانی بررسی‌شده: **{d['values_checked']}**", f"- موارد نیازمند اصلاح/بررسی: **{len(d['issues'])}**", ""]
-            for x in d["issues"]:
-                lines.append(f"- {x['path']} · {x['field']} · {x['value']} → {x.get('suggestion') or 'نیازمند بررسی دستی'}")
-            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f: f.write("\n".join(lines)+"\n")
-            PY
+            python -c 'import json,os; d=json.load(open("city-audit-report.json",encoding="utf-8")); rows=["## Podcast city audit", "", "Files checked: "+str(d["files_checked"]), "Values checked: "+str(d["values_checked"]), "Issues: "+str(len(d["issues"]))]; rows += ["- "+x["path"]+" | "+x["field"]+" | "+x["value"]+" -> "+str(x.get("suggestion") or "manual review") for x in d["issues"]]; open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8").write("\\n".join(rows)+"\\n")'
           fi
       - uses: actions/upload-artifact@v4
         if: always()
