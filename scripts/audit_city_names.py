@@ -124,6 +124,7 @@ def main():
     print(f"Distinct city values: {len(seen_values)}")
     print(f"Needs review/correction: {len(issues)}")
     print(f"Frontmatter parse errors: {len(parse_errors)}")
+    print("City values: " + ", ".join(f"{name} ({count})" for name, count in sorted(seen_values.items())))
     for item in issues:
         suggestion = item.get("suggestion") or "MANUAL REVIEW"
         print(f"{item['kind']} | {item['path']} | {item['field']} | {item['value']} -> {suggestion}")
