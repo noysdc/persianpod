@@ -1,25 +1,24 @@
-/* PersianPod: shuffle homepage category sections on every page load.
-   Runs independently of the directory data request so the server-rendered
-   homepage is reordered even if the search index is slow or unavailable. */
+/* PersianPod: ترتیب روزانه‌ی دسته‌های صفحه‌ی اصلی.
+   این فایل اجرا می‌شود بعد از ماژول PPOrder و ترتیب دسته‌ها در طول روز ثابت است. */
 (function () {
   "use strict";
   var root = document.getElementById("pd-results");
-  if (!root) return;
+  if (!root || !window.PPOrder) return;
 
   var sections = Array.prototype.filter.call(root.children, function (node) {
     return node.classList && node.classList.contains("pd-group");
   });
   if (sections.length < 2) return;
 
-  // Fisher-Yates: a fresh order for this page view, shared by desktop and mobile.
-  for (var i = sections.length - 1; i > 0; i--) {
-    var j = Math.floor(Math.random() * (i + 1));
-    var tmp = sections[i];
-    sections[i] = sections[j];
-    sections[j] = tmp;
-  }
+  var byCategory = {};
+  sections.forEach(function (section) {
+    byCategory[section.getAttribute("data-cat") || section.getAttribute("aria-label") || ""] = section;
+  });
 
+  var orderedKeys = window.PPOrder.orderKeys(Object.keys(byCategory), "home:categories");
   var fragment = document.createDocumentFragment();
-  sections.forEach(function (section) { fragment.appendChild(section); });
+  orderedKeys.forEach(function (key) {
+    if (byCategory[key]) fragment.appendChild(byCategory[key]);
+  });
   root.insertBefore(fragment, root.firstChild);
 })();
