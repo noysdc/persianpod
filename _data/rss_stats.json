@@ -48151,8 +48151,8 @@
       }
     ],
     "recent_30d": [
-      5,
-      9,
+      6,
+      8,
       0,
       0,
       0,
@@ -93088,21 +93088,27 @@
     "status": "active"
   },
   "saate-sefr": {
-    "avg_gap_days": 30.0,
+    "avg_gap_days": 22.5,
     "avg_length": 37,
-    "episodes": 96,
-    "eps_365": 4,
-    "eps_90": 3,
+    "episodes": 97,
+    "eps_365": 5,
+    "eps_90": 4,
     "first_at": "2019-09-29",
     "first_year": 1398,
     "last": "1405/09/11",
-    "last_at": "2026-12-02T11:04:44Z",
-    "last_link": "https://shows.acast.com/saatesefr/episodes/tizriranname",
-    "last_title": "ساعت صفر، وب سایت، ایران نامه و باقی قضایا...",
+    "last_at": "2026-12-02T14:00:00Z",
+    "last_link": "https://shows.acast.com/saatesefr/episodes/s4e15",
+    "last_title": "تلفن قرمز | قسمت 15 فصل4 ساعت صفر",
     "max_length": 81,
     "median_length": 34,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6b1020384d353a17b6a86112/media.mp3",
+        "at": "2026-12-02T14:00:00Z",
+        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1796218697649-32def9b0-5400-4107-bb20-8c6d292ba44a.jpeg",
+        "t": "تلفن قرمز | قسمت 15 فصل4 ساعت صفر"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6b0ffb4a054da091908cfcee/media.mp3",
         "at": "2026-12-02T11:04:44Z",
@@ -93142,15 +93148,15 @@
         "at": "2025-08-14T09:12:44Z",
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1755162556811-d8b5b353-3b2e-4dec-b81f-f0be67689ee7.jpeg",
         "t": "عنصر نامطلوب - قسمت10 فصل4 ساعت صفر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6883d3e72a38d6f5cbbafbe6/media.mp3",
-        "at": "2025-07-25T18:58:51Z",
-        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1753469875304-3c3e0a48-07e8-4684-a85a-b2cb2460877b.jpeg",
-        "t": "دیداردرآینه - قسمت9 فصل4 ساعت صفر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T14:00:00Z",
+        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1796218697649-32def9b0-5400-4107-bb20-8c6d292ba44a.jpeg",
+        "link": "https://shows.acast.com/saatesefr/episodes/s4e15",
+        "title": "تلفن قرمز | قسمت 15 فصل4 ساعت صفر"
+      },
       {
         "at": "2026-12-02T11:04:44Z",
         "link": "https://shows.acast.com/saatesefr/episodes/tizriranname",
@@ -93161,12 +93167,6 @@
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1790422994085-784d9d6c-3b74-48b5-b659-0d3448198e14.jpeg",
         "link": "https://shows.acast.com/saatesefr/episodes/s4e14",
         "title": "بازگشت به جهنم - قسمت14 فصل4 ساعت صفر"
-      },
-      {
-        "at": "2026-09-03T17:00:00Z",
-        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1788469122751-df04e82c-289d-4e45-b991-9133dd53a081.jpeg",
-        "link": "https://shows.acast.com/saatesefr/episodes/s4e13",
-        "title": "دربست - قسمت13 فصل4 ساعت صفر"
       }
     ],
     "recent_30d": [
@@ -93181,7 +93181,7 @@
       1,
       2,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -95614,8 +95614,8 @@
       28,
       19,
       19,
-      25,
-      25
+      26,
+      24
     ],
     "status": "active"
   },
