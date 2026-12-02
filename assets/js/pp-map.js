@@ -111,7 +111,21 @@
     var countryCount = {}, provCount = {}, provCities = {}, countryCities = {};
     podcasts.forEach(function (p) {
       var iso = p.country ? nameToIso[norm(p.country)] : "";
-      var rawCities = Array.isArray(p.cities) ? p.cities : (p.city ? [p.city] : []);
+      /* پشتیبانی از آرایه‌ی cities، رشته‌های جداشده با || و فیلد قدیمی city؛ هر شهر فقط یک‌بار شمرده شود. */
+      var rawCities = [];
+      function addCityValues(value) {
+        if (Array.isArray(value)) {
+          value.forEach(addCityValues);
+          return;
+        }
+        if (typeof value !== "string") return;
+        value.split(/\\s*(?:\\|\\||[,،])\\s*/).forEach(function (name) {
+          name = name.trim();
+          if (name && !rawCities.some(function (oldName) { return norm(oldName) === norm(name); })) rawCities.push(name);
+        });
+      }
+      addCityValues(p.cities);
+      addCityValues(p.city);
       var provinceSeen = {};
       rawCities.forEach(function (cityName) {
         var cityKey = norm(cityName), city = cityMap[cityKey];
@@ -175,8 +189,8 @@
       var cw = host.clientWidth || 800, ch = host.clientHeight || 450, sc = Math.min(cw / cur[2], ch / cur[3]);
       return { s: sc, cw: cw, ch: ch, ox: (cw - cur[2] * sc) / 2, oy: (ch - cur[3] * sc) / 2 };
     }
-    function sizes() { var narrow = (host.clientWidth || 800) < 520; return { pin: narrow ? 0.85 : 1, fc: narrow ? 10.5 : 11.5, fp: narrow ? 9.5 : 10.5 }; }
-    function pinR(c, z) { return Math.min(10, 4.5 + Math.sqrt(Math.max(c.count - 1, 0)) * 1.6) * z; }
+    function sizes() { var narrow = (host.clientWidth || 800) < 520; return { pin: narrow ? 0.68 : 0.9, fc: narrow ? 10.5 : 11.5, fp: narrow ? 9.5 : 10.5 }; }
+    function pinR(c, z) { return Math.min(7.5, 3.8 + Math.sqrt(Math.max(c.count - 1, 0)) * 1.2) * z; }
     function ui() {
       var v = viewScale(), k = 1 / v.s, z = sizes();
       host.style.setProperty("--fp", (z.fp * k).toFixed(3) + "px");
