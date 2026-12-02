@@ -4,6 +4,7 @@ title: "چطور کیفیت صدای ضبط‌شده با موبایل را به
 description: "راهنمای کاربردی بهبود کیفیت صدای پادکست با گوشی؛ از انتخاب محیط و تنظیم میکروفن تا کاهش نویز، حذف اکو، استفاده از Adobe Podcast Enhance Speech، ادیت، EQ و خروجی گرفتن."
 date: 2026-12-02 00:00:00 +0330
 permalink: /learn/improve-mobile-podcast-audio-quality/
+image: /assets/img/learn/learn-default-cover.svg
 tags: ["آموزش", "پادکست", "کیفیت صدا", "ضبط با موبایل", "Adobe Podcast", "کاهش نویز", "ادیت صدا"]
 ---
 
