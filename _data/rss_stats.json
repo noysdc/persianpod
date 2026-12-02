@@ -88290,21 +88290,27 @@
     "status": "stopped"
   },
   "rai-bn-mstnd": {
-    "avg_gap_days": 42.1,
+    "avg_gap_days": 38.1,
     "avg_length": 65,
-    "episodes": 29,
-    "eps_365": 9,
-    "eps_90": 3,
+    "episodes": 30,
+    "eps_365": 10,
+    "eps_90": 4,
     "first_at": "2022-08-05",
     "first_year": 1401,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T06:44:43Z",
-    "last_link": "https://s3.castbox.fm/bd/b0/b0/ced39c410c942b172c6bee61a1.mp3",
-    "last_title": "شماره‌ی بیست‌وهفتم: جنگ شد - روایت هفتم",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T05:21:36Z",
+    "last_link": "https://s3.castbox.fm/fb/fb/e8/6112fb4e5e9e616b5dfefa2935.mp3",
+    "last_title": "ٍشماره‌ی بیست‌وهشتم: جنگ شد - روایت هشتم",
     "max_length": 107,
-    "median_length": 63,
+    "median_length": 62,
     "min_length": 13,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/fb/fb/e8/6112fb4e5e9e616b5dfefa2935.mp3",
+        "at": "2026-12-02T05:21:36Z",
+        "i": "https://s3.castbox.fm/e5/a7/f9/dcc3f44d84a98c97339100a85c.jpg",
+        "t": "ٍشماره‌ی بیست‌وهشتم: جنگ شد - روایت هشتم"
+      },
       {
         "a": "https://s3.castbox.fm/bd/b0/b0/ced39c410c942b172c6bee61a1.mp3",
         "at": "2026-11-26T06:44:43Z",
@@ -88346,15 +88352,15 @@
         "at": "2026-06-14T10:18:53Z",
         "i": "https://s3.castbox.fm/75/76/97/e62b20442cae408f0f3012e07e.jpg",
         "t": "شماره‌ی بیست‌ویکم: جنگ شد - روایت نخست"
-      },
-      {
-        "a": "https://s3.castbox.fm/4d/87/9d/0c02314c6f82329653b4e27b71.mp4",
-        "at": "2026-06-13T05:15:23Z",
-        "i": "https://s3.castbox.fm/08/c3/59/d255ce44b8afc7f6fafe85716c.jpg",
-        "t": "از نگاه شما - ۰۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T05:21:36Z",
+        "i": "https://s3.castbox.fm/e5/a7/f9/dcc3f44d84a98c97339100a85c.jpg",
+        "link": "https://s3.castbox.fm/fb/fb/e8/6112fb4e5e9e616b5dfefa2935.mp3",
+        "title": "ٍشماره‌ی بیست‌وهشتم: جنگ شد - روایت هشتم"
+      },
       {
         "at": "2026-11-26T06:44:43Z",
         "i": "https://s3.castbox.fm/c3/30/52/f1f04d465d9ed606a8ac5cf056.jpg",
@@ -88366,12 +88372,6 @@
         "i": "https://s3.castbox.fm/7b/73/3d/8e6e67436e943315eb06fe394c.jpg",
         "link": "https://s3.castbox.fm/8c/4c/80/c9fb3142a2a26cb6099ee68af1.mp3",
         "title": "شماره‌ی بیست‌وششم: جنگ شد - روایت ششم"
-      },
-      {
-        "at": "2026-09-10T04:00:03Z",
-        "i": "https://s3.castbox.fm/c6/25/d0/1c4b2c461dacdcf4504148aa79.jpg",
-        "link": "https://s3.castbox.fm/e2/3f/07/5abab0472b9dea0bffe045b706.mp3",
-        "title": "شماره‌ی بیست‌وپنجم: جنگ شد - روایت پنجم"
       }
     ],
     "recent_30d": [
@@ -88386,7 +88386,7 @@
       0,
       1,
       0,
-      2
+      3
     ],
     "status": "active"
   },
