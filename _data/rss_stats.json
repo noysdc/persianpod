@@ -21089,9 +21089,9 @@
       0,
       0,
       0,
-      1,
+      2,
       30,
-      30
+      29
     ],
     "status": "active"
   },
@@ -62572,8 +62572,8 @@
       5,
       4,
       4,
-      1,
-      5
+      2,
+      4
     ],
     "status": "active"
   },
@@ -65815,7 +65815,7 @@
       }
     ],
     "recent_30d": [
-      5,
+      4,
       3,
       1,
       0,
@@ -76848,7 +76848,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       0,
       2,
       0,
@@ -77551,8 +77551,8 @@
       5,
       4,
       1,
-      0,
-      5
+      1,
+      4
     ],
     "status": "active"
   },
@@ -93528,10 +93528,10 @@
     "status": "active"
   },
   "sdai-mhajr": {
-    "avg_gap_days": 84.2,
+    "avg_gap_days": 105.3,
     "avg_length": 51,
     "episodes": 61,
-    "eps_365": 5,
+    "eps_365": 4,
     "eps_90": 2,
     "first_at": "2023-02-12",
     "first_year": 1401,
@@ -98850,8 +98850,8 @@
       0,
       0,
       0,
-      9,
-      13,
+      10,
+      12,
       10,
       6,
       2,
@@ -100879,8 +100879,8 @@
       }
     ],
     "recent_30d": [
-      116,
-      26,
+      117,
+      25,
       92,
       0,
       0,
@@ -103998,20 +103998,26 @@
   },
   "vidathereader": {
     "avg_gap_days": 7.6,
-    "avg_length": 34,
-    "episodes": 175,
-    "eps_365": 48,
-    "eps_90": 16,
+    "avg_length": 32,
+    "episodes": 176,
+    "eps_365": 49,
+    "eps_90": 17,
     "first_at": "2025-02-02",
     "first_year": 1403,
-    "last": "1405/09/04",
-    "last_at": "2026-11-25T07:00:57Z",
-    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/9ef5f53b-7aea-4889-a2bb-de5799414fd8/play.mp3?v=5",
-    "last_title": "رودین _بخش هفتم",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T02:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
+    "last_title": "رودین _بخش هشتم",
     "max_length": 78,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
+        "at": "2026-12-02T02:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/be2eb333-b619-47ac-b330-5808a587d4a4/artwork.jpg?v=1",
+        "t": "رودین _بخش هشتم"
+      },
       {
         "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/9ef5f53b-7aea-4889-a2bb-de5799414fd8/play.mp3?v=5",
         "at": "2026-11-25T07:00:57Z",
@@ -104053,15 +104059,15 @@
         "at": "2026-10-15T09:39:47Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/00be6fe3-94d9-4556-a9f2-115bd32bfbed/artwork.jpg?v=125",
         "t": "رودین_بخش اول"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/461ef1ea-4322-46d8-9cc0-81acf8d6e1bd/play.mp3?v=4",
-        "at": "2026-10-07T12:08:04Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/461ef1ea-4322-46d8-9cc0-81acf8d6e1bd/artwork.jpg?v=121",
-        "t": "فصل دوم_معرفی دو رمان از ایوان تورگنیف"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T02:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/be2eb333-b619-47ac-b330-5808a587d4a4/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
+        "title": "رودین _بخش هشتم"
+      },
       {
         "at": "2026-11-25T07:00:57Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/9ef5f53b-7aea-4889-a2bb-de5799414fd8/artwork.jpg?v=1",
@@ -104073,12 +104079,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/69a58ae0-c59b-41a7-bc20-9e6dd6f54f45/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/69a58ae0-c59b-41a7-bc20-9e6dd6f54f45/play.mp3?v=1",
         "title": "رودین_بخش ششم"
-      },
-      {
-        "at": "2026-11-10T20:36:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/4fec7242-6105-4733-a2e3-27cf2e2cc2cc/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/4fec7242-6105-4733-a2e3-27cf2e2cc2cc/play.mp3?v=1",
-        "title": "رودین_بخش پنجم"
       }
     ],
     "recent_30d": [
@@ -104091,9 +104091,9 @@
       4,
       4,
       3,
-      7,
-      5,
-      4
+      8,
+      4,
+      5
     ],
     "status": "active"
   },
