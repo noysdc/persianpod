@@ -59,6 +59,10 @@
     "error": "RuntimeError: HTTP 301 (Moved Permanently - Redirection to url 'm.https://occupationaltherapygo.com/' is not allowed) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://doodoops.com/category/beats/feed/"
   },
+  "baigani-ha-fail-hai-soti": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "https://ehsannasiri.com/category/podcast/feed/"
+  },
   "baigani-ha-mdia": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.bangeney.ir/category/%D9%85%D8%AF%DB%8C%D8%A7/feed/"
@@ -306,6 +310,10 @@
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/category/%D8%B5%D8%AF%D8%A7%D9%87%D8%A7%DB%8C-%D9%85%D9%86/feed/"
+  },
+  "sfrnamh-nasr-khsro": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",

@@ -26,10 +26,9 @@ published: true
 پاپ کورن گفت و گویی خودمانی است، درباره همه چیز! در بخش اول از هر قسمت، ما فیلمی که ندیده ایم، کتابی که نخوانده ایم و یا حتی بازی فوتبالی که هنوز برگزار نشده را انتخاب و درباره اش صحبت می کنیم. در بخش دوم، با دیدن فیلم، خواندن کتاب یا برگزار شدن بازی، مجدد بر می گردیم تا گفت و گویمان را ادامه دهیم. با ما همراه باشید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فیلم ۱۲ مرد خشمگین](https://podcasters.spotify.com/pod/show/artin-foroutan/episodes/ep-e1k9ibj){:target="_blank" rel="noopener"}
-- [کتاب Mindhunter / اثر جان داگلاس](https://podcasters.spotify.com/pod/show/artin-foroutan/episodes/Mindhunter-e1k44hj){:target="_blank" rel="noopener"}
-- [هفته پایانی لیگ برتر انگلستان و فینال لیگ قهرمانان اروپا](https://podcasters.spotify.com/pod/show/artin-foroutan/episodes/ep-e1jdqef){:target="_blank" rel="noopener"}
+- [هفته آخر لیگ برتر انگلستان](https://podcasters.spotify.com/pod/show/artin-foroutan/episodes/ep-e1irs70){:target="_blank" rel="noopener"}
+- [آلبوم Mr. Morale & the Big Steppers اثر کندریک لامار](https://podcasters.spotify.com/pod/show/artin-foroutan/episodes/Mr--Morale--the-Big-Steppers-e1iqpt6){:target="_blank" rel="noopener"}
 
 ---
 

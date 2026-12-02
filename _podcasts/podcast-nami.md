@@ -26,10 +26,9 @@ published: true
 داستان زندگی کسانی که اسمشون تو تاریخ ایران و جهان ثبت شده‌تو پادکست نامی، زندگینامه یا بیوگرافی واقعی و بی‌طرفانه‌ی بزرگان رو براتون تعریف می‌کنم..تا اینجا زندگینامه ابن سینا، زندگینامه لئوناردو داوینچی، زندگینامه سعدی، زندگینامه خواجه نصیرالدین طوسی و زندگینامه ارسطو رو براتون روایت کردم. در ادامه، زندگینامه ناصرالدین شاه رو تو سه قسمت براتون تعریف می‌کنم
 
 ## تازه‌ترین قسمت‌ها
-
-- [عیدی ویژه به مناسبت فرا رسیدن سال ۱۴۰۴](https://shows.acast.com/officialnamipodcast/episodes/67dbffaffe6b19f2d2ebb49b){:target="_blank" rel="noopener"}
 - [ناصرالدین شاه قاجار. قسمت آخر](https://shows.acast.com/officialnamipodcast/episodes/679d45db2a5cfef56261a0c2){:target="_blank" rel="noopener"}
 - [ناصرالدین شاه قاجار. قسمت دوم](https://shows.acast.com/officialnamipodcast/episodes/678ab5c016bc7a85452261d7){:target="_blank" rel="noopener"}
+- [ناصرالدین شاه قاجار. قسمت اول](https://shows.acast.com/officialnamipodcast/episodes/677a9441a1ad7348ebfd31eb){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 معرفی و خوانش کتاب
 
 ## تازه‌ترین قسمت‌ها
-
-- [اعتماد به نفس در نوجوانان. اپیزود چهارم](https://anchor.fm/shamsa-hasheminasab/episodes/ep-e19m1m6){:target="_blank" rel="noopener"}
-- [اعتماد به نفس در نوجوانان، اپیزود سوم](https://anchor.fm/shamsa-hasheminasab/episodes/ep-e19f2vc){:target="_blank" rel="noopener"}
-- [اعتماد به نفس در نوجوانان، اپیزود دوم](https://anchor.fm/shamsa-hasheminasab/episodes/ep-e19f3j7){:target="_blank" rel="noopener"}
+- [اعتماد به نفس در نوجوانان. اپیزود چهارم](https://podcasters.spotify.com/pod/show/shamsa-hasheminasab/episodes/ep-e19m1m6){:target="_blank" rel="noopener"}
+- [اعتماد به نفس در نوجوانان، اپیزود سوم](https://podcasters.spotify.com/pod/show/shamsa-hasheminasab/episodes/ep-e19f2vc){:target="_blank" rel="noopener"}
+- [اعتماد به نفس در نوجوانان، اپیزود دوم](https://podcasters.spotify.com/pod/show/shamsa-hasheminasab/episodes/ep-e19f3j7){:target="_blank" rel="noopener"}
 
 ---
 

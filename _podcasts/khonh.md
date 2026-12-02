@@ -26,10 +26,9 @@ published: true
 گفتگو درباره زندگی بعد از مهاجرت
 
 ## تازه‌ترین قسمت‌ها
-
 - [رابطه با غیر ایرانی](https://khoonehpodcast.podbean.com/e/%d8%b1%d8%a7%d8%a8%d8%b7%d9%87-%d8%a8%d8%a7-%d8%ba%db%8c%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c/){:target="_blank" rel="noopener"}
-- [گپ و گفتی با شما](https://khoonehpodcast.podbean.com/e/%da%af%d9%be-%d9%88-%da%af%d9%81%d8%aa%db%8c-%d8%a8%d8%a7-%d8%b4%d9%85%d8%a7/){:target="_blank" rel="noopener"}
 - [نسل دوم مهاجرت با نسرین و مهسا](https://khoonehpodcast.podbean.com/e/%d9%86%d8%b3%d9%84-%d8%af%d9%88%d9%85-%d9%85%d9%87%d8%a7%d8%ac%d8%b1%d8%aa-%d8%a8%d8%a7-%d9%86%d8%b3%d8%b1%db%8c%d9%86-%d9%88-%d9%85%d9%87%d8%b3%d8%a7/){:target="_blank" rel="noopener"}
+- [قاسم از آلمان](https://khoonehpodcast.podbean.com/e/%d9%82%d8%a7%d8%b3%d9%85-%d8%a7%d8%b2-%d8%a2%d9%84%d9%85%d8%a7%d9%86/){:target="_blank" rel="noopener"}
 
 ---
 
