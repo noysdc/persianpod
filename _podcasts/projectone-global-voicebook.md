@@ -12,7 +12,7 @@ creator: "محمد خلیلی"
 country: "ایران"
 city: "مشهد"
 start_year: 1405
-episode_count: 7
+episode_count: 
 frequency: "هفتگی"
 logo: "/assets/img/podcasts/projectone-global-voicebook.webp"
 rss: "https://api.rabt.host/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/rss"
