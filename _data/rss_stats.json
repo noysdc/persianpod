@@ -43704,19 +43704,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 20,
-    "episodes": 698,
-    "eps_365": 636,
-    "eps_90": 192,
+    "episodes": 699,
+    "eps_365": 637,
+    "eps_90": 193,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/11",
-    "last_at": "2026-12-02T16:45:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b104627b9e0d8fc7dd99409",
-    "last_title": "من و تو، دوباره و دوباره - بخش هفدهم",
+    "last_at": "2026-12-02T17:25:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b1049c9b9e0d8fc7ddb5bbe",
+    "last_title": "من و تو، دوباره و دوباره - بخش هجدهم",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b1049c9b9e0d8fc7ddb5bbe/media.mp3",
+        "at": "2026-12-02T17:25:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796228662279-a1f2e8aa-cce1-4d71-88cc-ccd3a138168c.jpeg",
+        "t": "من و تو، دوباره و دوباره - بخش هجدهم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b104627b9e0d8fc7dd99409/media.mp3",
         "at": "2026-12-02T16:45:00Z",
@@ -43758,15 +43764,15 @@
         "at": "2026-11-30T18:56:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796063423549-1fcc400c-8037-44d6-a1ed-9a797db9db01.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش سیزدهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b0dc094ac85fa8cb3d4e03e/media.mp3",
-        "at": "2026-11-30T18:30:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796063176224-d0b44c4e-e3c9-45e0-9ad4-39faa7140f9f.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش دوازدهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T17:25:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796228662279-a1f2e8aa-cce1-4d71-88cc-ccd3a138168c.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b1049c9b9e0d8fc7ddb5bbe",
+        "title": "من و تو، دوباره و دوباره - بخش هجدهم"
+      },
       {
         "at": "2026-12-02T16:45:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796228628147-06db6485-457f-4ddf-b808-b00dec566391.jpeg",
@@ -43778,12 +43784,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796142574763-1af77086-b868-4e8a-a86e-0c1d3aab3676.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b0f05c4054da09190383a99",
         "title": "معرفی پادکست جاسوسی - رابرت هانسن- خائن بزرگ به آمریکا - بخش دوم"
-      },
-      {
-        "at": "2026-12-01T18:20:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796142137285-e786c56a-3e2a-4567-b292-5f7ee7c982f2.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b0ef5e0054da0919031ac4a",
-        "title": "معرفی پادکست جاسوسی - رابرت هانسن- خائن بزرگ به آمریکا - بخش اول"
       }
     ],
     "recent_30d": [
@@ -43798,7 +43798,7 @@
       52,
       66,
       46,
-      80
+      81
     ],
     "status": "active"
   },
