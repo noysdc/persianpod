@@ -66,6 +66,9 @@ MAX_TITLES = 200          # عنوان همه‌ی قسمت‌ها برای «ن
 EP_DESC_CHARS = 700
 CHANNEL_DESC_CHARS = 4000
 BODY_CONTEXT_CHARS = 1500
+MANUAL_RICH_CHARS = 2500      # صفحه‌ای که بیرون از بلوک این‌قدر متن دستی دارد، دست‌نخورده می‌ماند
+MANUAL_RICH_HEADINGS = 4
+KEEP_OLD_RATIO = 0.8        # بلوک جدید کوتاه‌تر از ۸۰٪ بلوک قبلی، جایگزین نمی‌شود
 MAX_SECTIONS = 7
 POLISH = os.getenv("REFRESH_POLISH", "").lower() in ("1", "true", "yes")   # دور دومِ ویراستاری با قوی‌ترین مدل زنجیره
 MIN_TEXT, MAX_TEXT = 120, 2000
@@ -180,6 +183,16 @@ def apply_block(body, block):
         head = head.rstrip() + nl + nl
         return head + block + nl + nl + tail
     return body.rstrip() + nl + nl + block + nl
+
+
+def manual_stats(body):
+    """طول و تعداد سرتیترِ متن دستی (بدون بلوک خودکار، «تازه‌ترین قسمت‌ها» و «لینک‌ها»)."""
+    b = without_block(body)
+    m = LINKS_HEADING.search(b)
+    if m:
+        b = b[:m.start()]
+    b = re.sub(r"(?ms)^##[ \t]+تازه‌ترین قسمت‌ها.*?(?=^##[ \t]|^---[ \t]*$|\Z)", "", b)
+    return len(b.strip()), len(re.findall(r"^## ", b, re.M))
 
 
 def without_block(body):
@@ -532,6 +545,10 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         return "skipped", "RSS ندارد", None, 0
 
     cur = current_block(body)
+    if cur is None:
+        chars, heads = manual_stats(body)
+        if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
+            return "skipped", f"صفحه‌ی دستیِ غنی ({chars} نویسه، {heads} سرتیتر)؛ دست نمی‌زنیم", None, 0
     if cur is not None and ps.get("block_hash") and sha(cur.replace("\r\n", "\n")) != ps["block_hash"]:
         return "manual_edit", "بلوک خودکار دستی ویرایش شده؛ دست نمی‌زنیم", None, 0
 
@@ -606,6 +623,12 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         ps["fp"] = fp
         return "rejected", "؛ ".join(notes) or "مدل بخشی پیشنهاد نکرد", None, calls
     block = build_block(sections, clean_hashtags((resp or {}).get("hashtags"), without_block(body)))
+    if cur is not None:
+        old_total = sum(len(x) for x in re.findall(r"(?ms)^## .*?\n\n(.*?)(?=^## |<!-- auto-profile:end -->)", cur))
+        new_total = sum(len(x["text"]) for x in sections)
+        if old_total and new_total < KEEP_OLD_RATIO * old_total:
+            ps["fp"] = fp
+            return "unchanged", f"نسخه‌ی جدید ضعیف‌تر بود ({new_total} در برابر {old_total} نویسه)؛ نسخه‌ی قبلی ماند", None, calls
     if cur is not None and cur.replace("\r\n", "\n") == block:
         ps["fp"] = fp
         return "unchanged", "خروجی جدید با بلوک فعلی یکسان است", None, calls

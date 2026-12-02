@@ -277,6 +277,23 @@ class Polish(Base):
         self.assertIn("روایتی هفتگی از تاریخ", self.page.read_text(encoding="utf-8"))
 
 
+class Protection(Base):
+    def test_rich_manual_page_is_skipped(self):
+        rich = PAGE.replace("متن دستی من که نباید عوض شود.", "\n\n".join(f"## بخش {i}\n\nمتن دستی غنی شماره {i}. " * 1 for i in range(5)))
+        self.page.write_text(rich, encoding="utf-8")
+        self.go()
+        self.assertEqual(self.calls, 0)
+        self.assertEqual(self.page.read_text(encoding="utf-8"), rich)
+
+    def test_much_shorter_new_block_keeps_old_one(self):
+        long_ok = {**GOOD, "sections": [{**GOOD["sections"][0], "text": GOOD["sections"][0]["text"] * 3}]}
+        self.go(gen=self.gen(long_ok))
+        first = self.page.read_text(encoding="utf-8")
+        self.assertIn(R.BEGIN, first)
+        self.go(gen=self.gen(GOOD), now=dt.datetime(2027, 3, 5, tzinfo=dt.timezone.utc))
+        self.assertEqual(self.page.read_text(encoding="utf-8"), first)
+
+
 class Writing(Base):
     def test_only_the_block_changes_and_it_lands_before_links(self):
         self.assertEqual(self.go(), 0)
