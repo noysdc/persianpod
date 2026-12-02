@@ -7,7 +7,7 @@ permalink: /learn/podcast-study-2026-host-read-ads/
 source: "Barrett Media؛ Garrett Searight، The Podcast Study 2026"
 source_url: "https://barrettmedia.com/2026/10/13/the-podcast-study-host-read-ads/"
 tags: ["پژوهش پادکست", "تبلیغات", "اسپانسر", "درآمدزایی", "بازاریابی پادکست", "مخاطب"]
-image: "/assets/img/learn/l-19f5096306.webp"
+image: "/assets/img/learn/podcast-study-2026-cover.webp"
 ---
 
 # پژوهش ۲۰۲۶ درباره پادکست؛ تبلیغ با صدای میزبان چقدر اثرگذار است؟
@@ -57,7 +57,7 @@ image: "/assets/img/learn/l-19f5096306.webp"
 
 در بخش دیگری از پژوهش، از شرکت‌کنندگان پرسیده شده از چه راه‌هایی پادکست‌های تازه را پیدا می‌کنند. آن‌ها می‌توانستند حداکثر سه گزینه انتخاب کنند.
 
-![نمودار بازطراحی‌شده راه‌های کشف پادکست جدید بر اساس داده‌های The Podcast Study 2026.](/assets/img/learn/podcast-discovery-channels-study-2026.svg)
+![نمودار بازطراحی‌شده راه‌های کشف پادکست جدید بر اساس داده‌های The Podcast Study 2026.](/assets/img/learn/podcast-discovery-channels-2026.webp)
 
 <small>تصویر: نمودار منتشرشده در گزارش The Podcast Study 2026؛ منبع تصویر: Barrett Media / Strategic Solutions Research. <a href="https://barrettmedia.com/wp-content/uploads/2026/10/image-8-1024x567.png" target="_blank" rel="noopener noreferrer">مشاهده تصویر اصلی</a>.</small>
 
