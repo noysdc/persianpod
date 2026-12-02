@@ -153,7 +153,7 @@ class RichOutput(Base):
         self.assertIn("#پادکست_فارسی #تاریخ_ایران #شیراز", new)
         sp = R.system_prompt()
         self.assertIn("صفحه‌ی مرجع", sp)
-        self.assertIn("refresh-body-1", sp)
+        self.assertIn("refresh-body-2", sp)
 
 
 class Cascade(Base):
@@ -202,6 +202,43 @@ class Cascade(Base):
         self.assertTrue(len(R.source_text(R.extract(feed_root()))) < R.RICH_SOURCE_CHARS)
         self.go(gen=self.seq(GOOD, GOOD))
         self.assertEqual(self.models_seen, ["lite"])          # منبع کم‌حجم: خروجی کوتاه عادی است
+
+
+class Providers(Base):
+    def test_spec_parsing(self):
+        self.assertEqual(R.split_spec("deepseek:deepseek-chat"), ("deepseek", "deepseek-chat"))
+        self.assertEqual(R.split_spec("gemini:abc"), ("gemini", "abc"))
+        self.assertEqual(R.split_spec("gemini-3.5-flash-lite"), ("gemini", "gemini-3.5-flash-lite"))
+
+    def test_model_without_key_is_dropped_not_fatal(self):
+        import os
+        R.MODELS = ["deepseek:x", "g1"]
+        old = {k: os.environ.pop(k, None) for k in ("GEMINI_API_KEY", "DEEPSEEK_API_KEY")}
+        os.environ["GEMINI_API_KEY"] = "k"
+        called = []
+        orig = R.dispatch
+        R.dispatch = lambda p, spec, keys: (called.append(spec), GOOD)[1]
+        try:
+            R.run(self.args, get_feed=lambda u: feed_root(), now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        finally:
+            R.dispatch = orig
+            os.environ.pop("GEMINI_API_KEY", None)
+            for k, v in old.items():
+                if v is not None:
+                    os.environ[k] = v
+        self.assertEqual(called, ["g1"])
+
+
+class OlderTitles(Base):
+    def test_older_titles_reach_prompt_and_count_as_source(self):
+        items = "".join(f"<item><title>قسمت {i}: موضوع شماره {i}</title><pubDate>Tue, {1+i%27:02d} Jan 2025 10:00:00 GMT</pubDate></item>" for i in range(40))
+        root = R.ET.fromstring(FEED.replace("</channel>", items + "</channel>")) if hasattr(R, "ET") else None
+        import xml.etree.ElementTree as ET
+        root = ET.fromstring(FEED.replace("</channel>", items + "</channel>"))
+        info = R.extract(root)
+        self.assertTrue(info["older_titles"])
+        self.assertIn(info["older_titles"][0], R.build_prompt(info, {}, ""))
+        self.assertIn(R.norm(info["older_titles"][0]), R.norm(R.source_text(info)))
 
 
 class Writing(Base):

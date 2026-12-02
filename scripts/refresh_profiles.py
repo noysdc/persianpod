@@ -58,16 +58,17 @@ THIN_OUTPUT_CHARS = 700
 PROMPTS = ROOT / "prompts"
 PROMPT_FILE = Path(os.getenv("REFRESH_PROMPT_FILE") or PROMPTS / "refresh-body-prompt.md")
 REFERENCE_FILE = Path(os.getenv("REFRESH_REFERENCE_FILE") or PROMPTS / "style-reference-noys.md")
-PROMPT_VERSION = "body-1"   # با عوض شدنِ پرامپت، صفحه‌ها در چرخه‌ی بعد دوباره نوشته می‌شوند
+PROMPT_VERSION = "body-2"   # با عوض شدنِ پرامپت، صفحه‌ها در چرخه‌ی بعد دوباره نوشته می‌شوند
 
 MIN_SOURCE_CHARS = 200      # کمتر از این، متن کافی برای نوشتن چیزی نیست
-MAX_EPISODES = 15
+MAX_EPISODES = 30
+MAX_TITLES = 200          # عنوان همه‌ی قسمت‌ها برای «نقشه‌ی موضوعی» (حتی وقتی توضیح قسمت‌ها خالی است)
 EP_DESC_CHARS = 700
 CHANNEL_DESC_CHARS = 4000
 BODY_CONTEXT_CHARS = 1500
 MAX_SECTIONS = 6
-MIN_TEXT, MAX_TEXT = 120, 1600
-HYPE = re.compile("بهترین|برترین|محبوب‌ ?ترین|پربازدیدترین|پرمخاطب|پرشنونده|جایزه|برنده|رتبه‌ی اول|شماره‌ی? ?یک|معتبرترین|شناخته‌شده‌ترین")
+MIN_TEXT, MAX_TEXT = 120, 1900
+HYPE = re.compile("بهترین|برترین|محبوب‌ ?ترین|پربازدیدترین|پرمخاطب|پرشنونده|جایزه|برنده|رتبه‌ی اول|شماره‌ی? ?یک|معتبرترین|شناخته‌شده‌ترین|مشهورترین|معروف‌ترین|برجسته‌ترین")
 MAX_ATTEMPTS = 2            # فید خراب در همین چرخه حداکثر دو بار امتحان می‌شود
 
 
@@ -233,6 +234,8 @@ def extract(root):
         x["date"] = x["date"].date().isoformat() if x["date"] else ""
     info["episode_total"] = len(items)
     info["recent"] = [{k: x[k] for k in ("date", "title", "text")} for x in recent if x["title"]]
+    older = [x["title"] for x in items[MAX_EPISODES:MAX_EPISODES + MAX_TITLES] if x["title"]]
+    info["older_titles"] = [t[:120] for t in older]
     return info
 
 
@@ -240,6 +243,7 @@ def source_text(info):
     parts = [info["title"], info["description"], info["summary"], info["subtitle"]]
     for e in info["recent"]:
         parts += [e["title"], e["text"]]
+    parts += info.get("older_titles", [])
     return "\n".join(p for p in parts if p)
 
 
@@ -247,7 +251,7 @@ def fingerprint(info):
     return sha(json.dumps({
         "t": info["title"], "d": info["description"], "s": info["summary"],
         "n": info["episode_total"], "r": [e["title"] for e in info["recent"]],
-        "v": PROMPT_VERSION,
+        "o": len(info.get("older_titles", [])), "v": PROMPT_VERSION,
     }, ensure_ascii=False, sort_keys=True))
 
 
@@ -277,6 +281,7 @@ def build_prompt(info, meta, body):
     recent = "\n".join(
         f"- [{e['date']}] {e['title']}" + (f" — {e['text']}" if e["text"] else "")
         for e in info["recent"])
+    older = "\n".join(f"- {t}" for t in info.get("older_titles", []))
     status = str(meta.get("status") or "")
     last = str(meta.get("last_episode_date") or "")
     existing = strip_html(without_block(body), BODY_CONTEXT_CHARS)
@@ -297,7 +302,62 @@ def build_prompt(info, meta, body):
 
 === داده‌های RSS: قسمت‌های اخیر ===
 {recent or '(ندارد)'}
+
+=== داده‌های RSS: عنوان قسمت‌های قدیمی‌تر (برای دیدن طیف موضوعات) ===
+{older or '(ندارد)'}
 """
+
+
+def deepseek_call(prompt, key, model, timeout=180):
+    """DeepSeek با رابط سازگار با OpenAI. فقط داده‌ی عمومی RSS (بدون ایمیل و آدرس صوتی) می‌رود."""
+    url = os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com").rstrip("/") + "/chat/completions"
+    body = json.dumps({
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system_prompt() + "\n\nخروجی را فقط به‌صورت json معتبر بده."},
+            {"role": "user", "content": prompt},
+        ],
+        "temperature": 0.7, "max_tokens": 8000,
+        "response_format": {"type": "json_object"},
+    }).encode("utf-8")
+    last = None
+    for attempt in range(3):
+        req = urllib.request.Request(url, data=body, headers={
+            "Content-Type": "application/json", "Authorization": f"Bearer {key}"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            text = data["choices"][0]["message"]["content"]
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+            return json.loads(text)
+        except urllib.error.HTTPError as e:
+            if e.code in (402, 429):          # موجودی/سقف تمام شد
+                if e.code == 429 and attempt == 0:
+                    time.sleep(20)
+                    continue
+                raise QuotaExceeded(f"HTTP {e.code}")
+            if e.code in (400, 401, 403, 404):
+                raise GeminiFatal(f"HTTP {e.code}")
+            last = f"HTTP {e.code}"
+        except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError) as e:
+            last = f"{type(e).__name__}: {e}"
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(last or "DeepSeek failed")
+
+
+def split_spec(spec):
+    """«deepseek:deepseek-chat» → ("deepseek", "deepseek-chat")؛ بدون پیشوند یعنی Gemini."""
+    if ":" in spec and spec.split(":", 1)[0].lower() in ("gemini", "deepseek"):
+        prov, name = spec.split(":", 1)
+        return prov.lower(), name.strip()
+    return "gemini", spec
+
+
+def dispatch(prompt, spec, keys):
+    prov, name = split_spec(spec or MODEL)
+    if prov == "deepseek":
+        return deepseek_call(prompt, keys["deepseek"], name)
+    return gemini_call(prompt, keys["gemini"], name)
 
 
 def gemini_call(prompt, key, model=MODEL, timeout=120):
@@ -498,7 +558,9 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         calls += 1
         secs, reasons = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
         total = sum(len(x["text"]) for x in secs)
-        thin = len(src) >= RICH_SOURCE_CHARS and (len(secs) < 2 or total < THIN_OUTPUT_CHARS)
+        rich = len(src) >= RICH_SOURCE_CHARS or info["episode_total"] >= 20
+        want = 4 if rich and info["episode_total"] >= 20 else 2
+        thin = rich and (len(secs) < want or total < want * 450)
         if secs and not (thin and not last):
             sections, resp, used_model = secs, got, m or ""
             break
@@ -546,12 +608,17 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
 def run(args, generate=None, get_feed=None, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     get_feed = get_feed or fetch_feed
-    key = os.getenv("GEMINI_API_KEY", "")
+    keys = {"gemini": os.getenv("GEMINI_API_KEY", ""), "deepseek": os.getenv("DEEPSEEK_API_KEY", "")}
+    models, dead = list(MODELS), set()
     if generate is None:
-        if not key:
-            print("GEMINI_API_KEY تنظیم نشده است.", file=sys.stderr)
+        for m in models:                      # مدلِ بدون کلید کنار می‌رود، نه کل اجرا
+            if not keys[split_spec(m)[0]]:
+                dead.add(m)
+                print(f"کلید API برای «{m}» تنظیم نشده؛ این مدل کنار گذاشته شد.", file=sys.stderr)
+        if len(dead) == len(models):
+            print("هیچ کلید API‌ای تنظیم نشده است.", file=sys.stderr)
             return 2
-        generate = lambda p, m=None: gemini_call(p, key, m or MODEL)
+        generate = lambda p, m=None: dispatch(p, m, keys)
 
     pages = {}
     for p in sorted(PODS.glob("*.md")):
@@ -564,7 +631,6 @@ def run(args, generate=None, get_feed=None, now=None):
     if not only:
         plan(st, pages, now, args.interval_days, args.new_cycle)
 
-    models, dead = list(MODELS), set()
     todo = only or list(st["queue"])
     started, gem, done, results, details = time.time(), 0, 0, {}, []
     stop = ""
