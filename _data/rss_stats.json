@@ -92241,21 +92241,26 @@
     "status": "active"
   },
   "saate-sefr": {
-    "avg_gap_days": 11.5,
-    "avg_length": 38,
-    "episodes": 95,
-    "eps_365": 3,
-    "eps_90": 2,
+    "avg_gap_days": 30.0,
+    "avg_length": 37,
+    "episodes": 96,
+    "eps_365": 4,
+    "eps_90": 3,
     "first_at": "2019-09-29",
     "first_year": 1398,
-    "last": "1405/07/04",
-    "last_at": "2026-09-26T12:00:00Z",
-    "last_link": "https://shows.acast.com/saatesefr/episodes/s4e14",
-    "last_title": "بازگشت به جهنم - قسمت14 فصل4 ساعت صفر",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T11:04:44Z",
+    "last_link": "https://shows.acast.com/saatesefr/episodes/tizriranname",
+    "last_title": "ساعت صفر، وب سایت، ایران نامه و باقی قضایا...",
     "max_length": 81,
     "median_length": 34,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6b0ffb4a054da091908cfcee/media.mp3",
+        "at": "2026-12-02T11:04:44Z",
+        "t": "ساعت صفر، وب سایت، ایران نامه و باقی قضایا..."
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6ab7b0d9432e34fa4552eee2/media.mp3",
         "at": "2026-09-26T12:00:00Z",
@@ -92296,15 +92301,14 @@
         "at": "2025-07-25T18:58:51Z",
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1753469875304-3c3e0a48-07e8-4684-a85a-b2cb2460877b.jpeg",
         "t": "دیداردرآینه - قسمت9 فصل4 ساعت صفر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/68740a30610560d3efe7d6df/media.mp3",
-        "at": "2025-07-13T19:35:00Z",
-        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1752434934691-e472a8b3-eb5c-462e-8530-c35def9c0218.jpeg",
-        "t": "مینیاتور - قسمت8  فصل4 ساعت صفر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T11:04:44Z",
+        "link": "https://shows.acast.com/saatesefr/episodes/tizriranname",
+        "title": "ساعت صفر، وب سایت، ایران نامه و باقی قضایا..."
+      },
       {
         "at": "2026-09-26T12:00:00Z",
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1790422994085-784d9d6c-3b74-48b5-b659-0d3448198e14.jpeg",
@@ -92316,11 +92320,6 @@
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1788469122751-df04e82c-289d-4e45-b991-9133dd53a081.jpeg",
         "link": "https://shows.acast.com/saatesefr/episodes/s4e13",
         "title": "دربست - قسمت13 فصل4 ساعت صفر"
-      },
-      {
-        "at": "2026-09-03T01:30:00Z",
-        "link": "https://www.instagram.com/_aminmatin_/?hl=fa",
-        "title": "خلاصه فصل4 ساعت صفر"
       }
     ],
     "recent_30d": [
@@ -92335,7 +92334,7 @@
       1,
       2,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -93562,9 +93561,9 @@
       }
     ],
     "recent_30d": [
-      12,
+      13,
       6,
-      17,
+      16,
       0,
       0,
       0,
