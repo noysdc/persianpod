@@ -35324,8 +35324,8 @@
       0,
       0,
       0,
-      2,
-      2,
+      3,
+      1,
       16
     ],
     "status": "active"
@@ -79687,19 +79687,25 @@
   "projectone-global-voicebook": {
     "avg_gap_days": 0.2,
     "avg_length": 5,
-    "episodes": 10,
-    "eps_365": 10,
-    "eps_90": 10,
+    "episodes": 11,
+    "eps_365": 11,
+    "eps_90": 11,
     "first_at": "2026-11-29",
     "first_year": 1405,
     "last": "1405/09/11",
-    "last_at": "2026-12-02T04:40:36Z",
-    "last_link": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/6365bcd2-96ae-47d1-948a-e2052ba927a9/play.mp3?v=1",
-    "last_title": "تائو ت چینگ | قسمت نهم: اعتدال و هنر رها کردن",
+    "last_at": "2026-12-02T13:10:44Z",
+    "last_link": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/f2d55166-27df-4c86-a678-3341a93f05e9/play.mp3?v=1",
+    "last_title": "ت چینگ | قسمت دهم: هماهنگی درون و بیرون",
     "max_length": 8,
     "median_length": 5,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/f2d55166-27df-4c86-a678-3341a93f05e9/play.mp3?v=1",
+        "at": "2026-12-02T13:10:44Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/f2d55166-27df-4c86-a678-3341a93f05e9/artwork.jpg?v=1",
+        "t": "ت چینگ | قسمت دهم: هماهنگی درون و بیرون"
+      },
       {
         "a": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/6365bcd2-96ae-47d1-948a-e2052ba927a9/play.mp3?v=1",
         "at": "2026-12-02T04:40:36Z",
@@ -79741,15 +79747,15 @@
         "at": "2026-12-01T14:38:38Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/45238964-852b-4f6f-8f46-8363d7ffa511/artwork.jpg?v=1",
         "t": "تائو ته چینگ | قسمت سوم: قدرت سکوت و هماهنگی با هستی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/7bf3d619-340d-480b-912d-4bb7af1d8182/play.mp3?v=1",
-        "at": "2026-12-01T13:54:14Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/7bf3d619-340d-480b-912d-4bb7af1d8182/artwork.jpg?v=1",
-        "t": "تائو ت  چینگ | قسمت دوم: هنر رها کردن و تعادل در زندگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T13:10:44Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/f2d55166-27df-4c86-a678-3341a93f05e9/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/f2d55166-27df-4c86-a678-3341a93f05e9/play.mp3?v=1",
+        "title": "ت چینگ | قسمت دهم: هماهنگی درون و بیرون"
+      },
       {
         "at": "2026-12-02T04:40:36Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/6365bcd2-96ae-47d1-948a-e2052ba927a9/artwork.jpg?v=1",
@@ -79761,12 +79767,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/a6f54edc-a4f5-4518-899b-acb21df82a7b/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/a6f54edc-a4f5-4518-899b-acb21df82a7b/play.mp3?v=1",
         "title": "تائو ت چینگ | قسمت هشتم: حکمت آب و قدرت انعطاف‌پذیری"
-      },
-      {
-        "at": "2026-12-02T04:37:11Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/228d01cb-ff50-42f3-accf-b555109d8bc1/episodes/4a6e85de-7b64-477d-934a-8042f177c736/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/228d01cb-ff50-42f3-accf-b555109d8bc1/episode/4a6e85de-7b64-477d-934a-8042f177c736/play.mp3?v=1",
-        "title": "تائو ت چینگ | قسمت هفتم: هنر فروتنی و رهبری آگاهانه"
       }
     ],
     "recent_30d": [
@@ -79781,7 +79781,7 @@
       0,
       0,
       0,
-      10
+      11
     ],
     "status": "active"
   },
@@ -94267,7 +94267,7 @@
       }
     ],
     "recent_30d": [
-      6,
+      5,
       0,
       0,
       0,
