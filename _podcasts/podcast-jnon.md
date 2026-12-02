@@ -26,9 +26,9 @@ published: true
 روایتگر جنایتهای واقعی
 
 ## تازه‌ترین قسمت‌ها
+- [۹۶- خون تلخ (پایان؛ جان و جیم لینچ)](https://junoonpodcast.com/episode96/){:target="_blank" rel="noopener"}
 - [۹۵- خون تلخ (چهارم؛ یان پرکینز)](https://junoonpodcast.com/episode95/){:target="_blank" rel="noopener"}
 - [۹۴- خون تلخ (سوم؛ فریتز کِلنر)](https://junoonpodcast.com/episode94/){:target="_blank" rel="noopener"}
-- [۹۳- خون تلخ (دوم؛ سوزی شارپ نیوسام)](https://junoonpodcast.com/episode93/){:target="_blank" rel="noopener"}
 
 ---
 
