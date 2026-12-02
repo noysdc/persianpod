@@ -3862,21 +3862,27 @@
     "status": "active"
   },
   "afsanh-hai-khn-parsi": {
-    "avg_gap_days": 2.7,
+    "avg_gap_days": 2.8,
     "avg_length": 6,
-    "episodes": 37,
-    "eps_365": 37,
-    "eps_90": 24,
+    "episodes": 38,
+    "eps_365": 38,
+    "eps_90": 25,
     "first_at": "2026-08-21",
     "first_year": 1405,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T14:47:12Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3t5tf6",
-    "last_title": "شاهنامه کودکانه | قسمت چهاردهم | رستم، پیل سپید و رخش",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T15:07:56Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3tdpdt",
+    "last_title": "کلیله‌ودمنه کودکانه | قسمت شانزدهم | پایان داستان بوم و زاغ",
     "max_length": 11,
     "median_length": 6,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/1165b1438/podcast/play/130524029/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F92df6be3-453f-43bd-ea3d-7de018caf6f3.mp3",
+        "at": "2026-12-02T15:07:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1796224088922-53d0123bfd03c8.jpg",
+        "t": "کلیله‌ودمنه کودکانه | قسمت شانزدهم | پایان داستان بوم و زاغ"
+      },
       {
         "a": "https://anchor.fm/s/1165b1438/podcast/play/130266022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Ffe239383-f650-8a9a-275d-c8e47ebf36b2.mp3",
         "at": "2026-11-28T14:47:12Z",
@@ -3918,15 +3924,15 @@
         "at": "2026-11-08T19:19:10Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1794165564454-33fb9aba08035.jpg",
         "t": "شاهنامه کودکانه | قسمت يازدهم | زالِ سپیدمو و سیمرغ"
-      },
-      {
-        "a": "https://anchor.fm/s/1165b1438/podcast/play/128781996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fd0d322a2-b448-a8f5-1487-d65fbe8525cb.mp3",
-        "at": "2026-11-04T17:22:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1793812998529-dd23624b1e7a1.jpg",
-        "t": "کلیله و دمنه کودکانه | قسمت دوازدهم | نجات آهوی ترسیده(۴)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T15:07:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1796224088922-53d0123bfd03c8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3tdpdt",
+        "title": "کلیله‌ودمنه کودکانه | قسمت شانزدهم | پایان داستان بوم و زاغ"
+      },
       {
         "at": "2026-11-28T14:47:12Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1795877244633-074fe2f94bb1e8.jpg",
@@ -3938,12 +3944,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1795619674988-1d255c68811c6.jpg",
         "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3t0rk1",
         "title": "کلیله‌ودمنه کودکانه | قسمت پانزدهم | بوم و زاغ (۳)"
-      },
-      {
-        "at": "2026-11-21T16:20:25Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1795278033095-9398b599715b8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3spj2l",
-        "title": "شاهنامه کودکانه | قسمت سیزدهم | تولد رستم"
       }
     ],
     "recent_30d": [
@@ -3958,7 +3958,7 @@
       13,
       9,
       7,
-      8
+      9
     ],
     "status": "active"
   },
