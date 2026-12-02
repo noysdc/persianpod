@@ -4,7 +4,7 @@ title_en: "Porteghal"
 slug: "podcast-prtghal"
 description: "ساده بگم به جای تو مطالعه میکنیم و برات روایت میکنیم کانال تلگرام https://t.me/porteghal_cast پادکست پرتقال 🍊 هومن اسماعیلی Hooman Esmaeili #خودشناسی #توسعه فردی #پادکست فارسی"
 category: "روانشناسی"
-subcategories: ["خودشناسی و رشد"]
+subcategories: ["توسعه فردی"]
 tags: ["روانشناسی","خودشناسی و رشد"]
 status: "فعال"
 language: "فارسی"
