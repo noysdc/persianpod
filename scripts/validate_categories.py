@@ -29,14 +29,15 @@ def main():
 
     errors, cc, sc, total, drafts = [], Counter(), Counter(), 0, 0
     for path in podcast_files(a.folder):
-        total += 1
         name = os.path.relpath(path, ROOT)
         _, m, fm = read_front(path)
         if fm is None:
+            total += 1
             errors.append(f"{name}: فرانت‌متر ندارد"); continue
         # صفحه‌های مستقل داخل _podcasts (مثل /compass/) پادکست نیستند.
         if fm.get("permalink") and not fm.get("slug"):
             continue
+        total += 1
         if fm.get("published") is False:      # پیش‌نویس‌های خودکار (pi-build-pages) هنوز بررسی نمی‌شوند
             drafts += 1
             continue
