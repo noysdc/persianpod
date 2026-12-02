@@ -256,6 +256,8 @@ async function classify(data) {
       if (!catName) return undefined;
       const isNew = o.is_new_category === true || !CAT_NAMES.includes(catName);
       const subs = (Array.isArray(o.subcategories) ? o.subcategories : []).map((x) => String(x).trim()).filter(Boolean).slice(0, 2);
+      const allowed = CATS.find((c) => c.name === catName);
+      if (!isNew && (!allowed || subs.some((s) => !allowed.subs.includes(s)))) return undefined;
       return { category: catName, isNewCategory: isNew, subcategories: subs, isPodcast: o.is_podcast !== false, confidence: String(o.confidence).toLowerCase() === "high" ? "high" : "low" };
     } catch { return undefined; }
   }
@@ -339,6 +341,11 @@ for (const F of cand) {
     const data = { title_fa: T.fa, title_en: T.en, author: full.author || "", description: desc, episode_titles: eps.map((e) => e.title), episode_count: full.episodeCount || F.episodeCount,
       index_categories: Object.values(full.categories || F.categories || {}) };
     const ai = basic(desc, data.index_categories);
+    if (!CLASSIFY && !CAT_NAMES.includes(ai.category)) {
+      STATE.review[F.id] = { title: T.fa, reason: "دسته‌بندی منبع در دسته‌های رسمی قابل نگاشت نبود", cat: ai.category };
+      skipped.push(`${F.id} «${T.fa}» — دسته‌ی معتبر پیدا نشد؛ برای بررسی دستی نگه داشته شد`);
+      await sleep(GAP); continue;
+    }
     if (CLASSIFY) {
       const c = await classify(data);
       if (aiStop) break;
@@ -354,13 +361,18 @@ for (const F of cand) {
         skipped.push(`${F.id} «${T.fa}» — پادکست نیست`);
         await sleep(GAP); continue;
       }
-      if (c.isNewCategory) newCats.push({ id: F.id, title: T.fa, suggested: c.category, subs: c.subcategories });
+      if (c.isNewCategory) {
+        newCats.push({ id: F.id, title: T.fa, suggested: c.category, subs: c.subcategories });
+        STATE.review[F.id] = { title: T.fa, reason: "دسته‌ی جدید پیشنهادی نیازمند تأیید دستی است", cat: c.category, subs: c.subcategories };
+        skipped.push(`${F.id} «${T.fa}» — پیشنهاد دسته‌ی جدید «${c.category}»؛ برای بررسی دستی نگه داشته شد`);
+        await sleep(GAP); continue;
+      }
       ai.category = c.category;
       ai.subcategories = c.subcategories;
       ai.tags = [c.category, ...c.subcategories].filter(Boolean);
       ai.weak = !c.isNewCategory && c.confidence !== "high";
       ai.aiCat = true;
-      ai.isNewCategory = c.isNewCategory;
+      ai.isNewCategory = false;
       aiOk++;
     }
     failsInRow = 0;
