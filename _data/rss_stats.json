@@ -6663,19 +6663,25 @@
   "ali-sdart": {
     "avg_gap_days": 4.9,
     "avg_length": 32,
-    "episodes": 453,
-    "eps_365": 74,
-    "eps_90": 15,
+    "episodes": 454,
+    "eps_365": 75,
+    "eps_90": 16,
     "first_at": "2020-06-15",
     "first_year": 1399,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T22:37:21Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3t6eab",
-    "last_title": "صدارت⁠- افزایش تجاوزهای قدرت‌ها به حقوق، و پاندمی انقلاب",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T22:35:25Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3teku5",
+    "last_title": "⁠ ⁠صدارت⁠- ابهام‌زدایی از اصول بنیادین لائیسیته",
     "max_length": 146,
     "median_length": 38,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/2f313e0c/podcast/play/130552197/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F604ea944-7dc2-63e6-b7fd-74ae8af3e4a7.mp3",
+        "at": "2026-12-02T22:35:25Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1796250908055-9b3c5007b4b6b.jpg",
+        "t": "⁠ ⁠صدارت⁠- ابهام‌زدایی از اصول بنیادین لائیسیته"
+      },
       {
         "a": "https://anchor.fm/s/2f313e0c/podcast/play/130283275/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fd3b3b1a2-98e8-d682-ef0d-007c4d3fdc1d.mp3",
         "at": "2026-11-28T22:37:21Z",
@@ -6716,15 +6722,15 @@
         "at": "2026-10-27T01:32:08Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1793064697238-da02b26520a9.jpg",
         "t": "صدارت⁠- سرنوشت نامشخص ما، با نقش‌آفرینی توسط ما مردم مشخص می‌شود، نه با دخالت قدرت‌ها و احزاب"
-      },
-      {
-        "a": "https://anchor.fm/s/2f313e0c/podcast/play/127907750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F9d161e04-f7b2-ef1e-1e1a-fcd5ecfd329a.mp3",
-        "at": "2026-10-22T18:33:17Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1792693972854-f2ac2f5a09b13.jpg",
-        "t": "صدارت-نیاز قدرت‌ها برای جابجایی جایگاه خادمان و خائنان، در جنگ روانی آن‌ها علیه ملت‌ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T22:35:25Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1796250908055-9b3c5007b4b6b.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3teku5",
+        "title": "⁠ ⁠صدارت⁠- ابهام‌زدایی از اصول بنیادین لائیسیته"
+      },
       {
         "at": "2026-11-28T22:37:21Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1795905420847-9682481c22db6.jpg",
@@ -6736,12 +6742,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1795532383965-6641dd4b322ff.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3sujko",
         "title": "⁠ ⁠صدارت⁠- سلطه‌سالاری و تبعیض، ریشهٌ بحران‌ها"
-      },
-      {
-        "at": "2026-11-18T03:54:38Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7817563/7817563-1794974037249-61dba64438018.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sedarat/episodes/--e3sjepb",
-        "title": "⁠ ⁠صدارت⁠- نقش‌آفرینی عقاید «دینی» در رژیم اسرائیل و ایران و امریکا، نفی لائیسیته"
       }
     ],
     "recent_30d": [
@@ -6756,7 +6756,7 @@
       5,
       4,
       5,
-      6
+      7
     ],
     "status": "active"
   },
@@ -41312,16 +41312,21 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 198,
-    "eps_365": 198,
-    "eps_90": 198,
+    "episodes": 199,
+    "eps_365": 199,
+    "eps_90": 199,
     "first_at": "2026-10-23",
     "first_year": 1405,
     "last": "1405/09/11",
-    "last_at": "2026-12-02T22:44:55Z",
-    "last_link": "http://ava.ganjoor.net/#/37826",
-    "last_title": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۳۰ با خوانش سهیل قاسمی",
+    "last_at": "2026-12-02T22:51:54Z",
+    "last_link": "http://ava.ganjoor.net/#/37827",
+    "last_title": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۳۱ با خوانش سهیل قاسمی",
     "play": [
+      {
+        "a": "https://i.ganjoor.net/ap/9953-sg-856.mp3",
+        "at": "2026-12-02T22:51:54Z",
+        "t": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۳۱ با خوانش سهیل قاسمی"
+      },
       {
         "a": "https://i.ganjoor.net/ap/9952-sg-258.mp3",
         "at": "2026-12-02T22:44:55Z",
@@ -41356,14 +41361,14 @@
         "a": "https://i.ganjoor.net/ap/11647-fz-993.mp3",
         "at": "2026-11-30T21:13:31Z",
         "t": "عطار » دیوان اشعار » غزلیات » غزل شمارهٔ ۶۹۱ با خوانش فاطمه زندی"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/2275-mz-123.mp3",
-        "at": "2026-11-30T12:22:01Z",
-        "t": "حافظ » غزلیات » غزل شمارهٔ ۱۴۶ با خوانش محمدرضا ضیاء"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T22:51:54Z",
+        "link": "http://ava.ganjoor.net/#/37827",
+        "title": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۳۱ با خوانش سهیل قاسمی"
+      },
       {
         "at": "2026-12-02T22:44:55Z",
         "link": "http://ava.ganjoor.net/#/37826",
@@ -41373,11 +41378,6 @@
         "at": "2026-12-02T22:21:34Z",
         "link": "http://ava.ganjoor.net/#/37825",
         "title": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۲۹ با خوانش سهیل قاسمی"
-      },
-      {
-        "at": "2026-12-02T21:48:52Z",
-        "link": "http://ava.ganjoor.net/#/37823",
-        "title": "سعدی » دیوان اشعار » غزلیات » غزل شمارهٔ  ۶۲۸ با خوانش سهیل قاسمی"
       }
     ],
     "recent_30d": [
@@ -41392,7 +41392,7 @@
       0,
       0,
       58,
-      140
+      141
     ],
     "status": "active"
   },
