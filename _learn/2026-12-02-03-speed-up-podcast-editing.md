@@ -6,7 +6,7 @@ date: 2026-12-02 00:00:00 +0330
 permalink: /learn/speed-up-podcast-editing/
 tags: ["آموزش", "پادکست", "ادیت صدا", "Adobe Audition", "تدوین صدا", "نویزگیری", "میانبر کیبورد"]
 image_alt: "محیط تدوین چندترکی پادکست در Adobe Audition با موج‌های صوتی و نشانگرهای تدوین"
-image: /assets/img/learn/speed-up-podcast-editing.webp
+image: /assets/img/learn/adobe-audition-podcast-editing.webp
 ---
 
 # آموزش حرفه‌ای ادیت پادکست با Adobe Audition
