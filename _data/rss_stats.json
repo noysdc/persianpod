@@ -34384,21 +34384,27 @@
     "status": "active"
   },
   "hsht-tak": {
-    "avg_gap_days": 5.8,
+    "avg_gap_days": 5.6,
     "avg_length": 58,
-    "episodes": 16,
-    "eps_365": 16,
-    "eps_90": 7,
+    "episodes": 17,
+    "eps_365": 17,
+    "eps_90": 8,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T08:47:49Z",
-    "last_link": "https://www.spreaker.com/episode/tsmym-skht-bray-sg-w-grbh-ha-bh-smt-hnd-ya-alman-hshtak-ba-dktr-pyam-mhby--76681647",
-    "last_title": "تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T15:55:09Z",
+    "last_link": "https://www.spreaker.com/episode/shm-m-lwlan-az-dnyay-dyjytal-hsht-tak-bh-mnasbt-rwz-jhany-m-lwlan--76778223",
+    "last_title": "سهم معلولان از دنیای دیجیتال | هشت‌تاک به مناسبت روز جهانی معلولان",
     "max_length": 104,
-    "median_length": 57,
+    "median_length": 56,
     "min_length": 26,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76778223/episode.mp3",
+        "at": "2026-12-02T15:55:09Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d01f3d93a4e6d3b0cfc510257d324289.jpg",
+        "t": "سهم معلولان از دنیای دیجیتال | هشت‌تاک به مناسبت روز جهانی معلولان"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76681647/episode.mp3",
         "at": "2026-11-29T08:47:49Z",
@@ -34440,15 +34446,15 @@
         "at": "2026-09-10T21:05:52Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1b7585d4c131389ecb3a90f88c6261ab.jpg",
         "t": "پای چه کسی روی سیم اینترنت است؟ | هشتاک با محمد رهبری، مشاور وزیر ارتباطات"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74815386/episode.mp3",
-        "at": "2026-09-02T16:01:32Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b58bb9c0722fc0ac5289fc4747a0a7d6.jpg",
-        "t": "از ریسک بزرگ استقلال تا فاجعه نشت نفت در قشم | داستان‌های خبری ۲۸ مرداد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T15:55:09Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/d01f3d93a4e6d3b0cfc510257d324289.jpg",
+        "link": "https://www.spreaker.com/episode/shm-m-lwlan-az-dnyay-dyjytal-hsht-tak-bh-mnasbt-rwz-jhany-m-lwlan--76778223",
+        "title": "سهم معلولان از دنیای دیجیتال | هشت‌تاک به مناسبت روز جهانی معلولان"
+      },
       {
         "at": "2026-11-29T08:47:49Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ffd94894a3c1323d44d08d7588977b2a.jpg",
@@ -34460,12 +34466,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fa40249a0104ca3fe4b90fbc03cb967a.jpg",
         "link": "https://www.spreaker.com/episode/chra-bayd-msrf-tryak-dr-ayran-azad-shwd-hsht-tak-ba-bas-dylmy-zadh-mdyr-aml-jm-yt-khyryh-twld-dwbarh--76400916",
         "title": "چرا باید مصرف تریاک در ایران آزاد شود؟| هشت‌تاک باعباس دیلمی‌زاده، مدیرعامل جمعیت خیریه تولد دوباره"
-      },
-      {
-        "at": "2026-11-02T09:48:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a6835b63eaf4af36f67c59f08f086395.jpg",
-        "link": "https://www.spreaker.com/episode/balakhrh-prwaz-krdm-hshtak-ba-fatmh-twsly-zhymnastyk-kar-trampwlyn-bazy-hay-asyayy-nagwya--76133766",
-        "title": "بالاخره پرواز کردم | هشتاک با فاطمه توسلی؛ ژیمناستیک‌کار ترامپولین بازی‌های آسیایی ناگویا"
       }
     ],
     "recent_30d": [
@@ -34480,7 +34480,7 @@
       9,
       2,
       3,
-      2
+      3
     ],
     "status": "active"
   },
