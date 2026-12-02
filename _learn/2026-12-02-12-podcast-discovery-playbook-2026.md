@@ -7,6 +7,7 @@ permalink: /learn/podcast-discovery-playbook-2026/
 source: "Sounds Profitable؛ The Podcast Discovery Playbook 2026"
 source_url: "https://soundsprofitable.com/research/the-podcast-discovery-playbook-2026/"
 tags: ["پژوهش پادکست", "کشف پادکست", "بازاریابی پادکست", "رشد مخاطب", "YouTube", "شبکه‌های اجتماعی"]
+image: "/assets/img/learn/l-f0f1994c0d.webp"
 ---
 
 # مخاطب پادکست از کجا برنامه تازه پیدا می‌کند؟ راهنمای کشف پادکست در سال ۲۰۲۶
