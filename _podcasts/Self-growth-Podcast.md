@@ -5,7 +5,7 @@ title_en: "self-growth-podcast"
 description: "پادکست توسعه فردی پوریا احمدی؛ نکته‌ها و تمرین‌های کاربردی روانشناسی، برگرفته از منابع علمی معتبر و به‌صورت کپسولی."
 slug: self-growth-podcast
 category: روانشناسی
-subcategories: ["روانشناسی اجتماعی","روانشناسی شناختی","خودشناسی و رشد"]
+subcategories: ["توسعه فردی"]
 host: پوریا احمدی
 creator: پوریا احمدی
 city: رشت
