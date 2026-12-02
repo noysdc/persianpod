@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
-"""اعتبارسنجی دسته و زیردسته‌ی همه‌ی پادکست‌ها با _data/categories.yml
+"""اعتبارسنجی دسته و زیردسته‌ی پادکست‌ها با _data/categories.yml
 
-  python3 scripts/validate_categories.py              # فقط خطاها؛ اگر خطا بود با کد 1 خارج می‌شود
-  python3 scripts/validate_categories.py --stats      # شمارش هر دسته/زیردسته + هشدار زیردسته‌های کم‌جمعیت
-  python3 scripts/validate_categories.py --folder _podcasts
+  python3 scripts/validate_categories.py
+  python3 scripts/validate_categories.py --stats
+  python3 scripts/validate_categories.py --folder _drafts --include-unpublished
 """
 import argparse, os, sys
-from collections import Counter
+from collections import Counter, defaultdict
 from catlib import *
 
 MAX_SUBS = 3
-MIN_SUB_VISIBLE = 3   # فقط برای گزارش --stats
+MIN_SUB_VISIBLE = 3
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--folder", default="_podcasts")
     ap.add_argument("--stats", action="store_true")
+    ap.add_argument("--include-unpublished", action="store_true",
+                    help="اعتبارسنجی پیش‌نویس‌های published:false هم انجام شود")
     a = ap.parse_args()
 
     cats = load_categories()
@@ -28,33 +30,42 @@ def main():
     fmt_set = set(formats)
 
     errors, cc, sc, total, drafts = [], Counter(), Counter(), 0, 0
+    category_files = defaultdict(list)
     for path in podcast_files(a.folder):
         total += 1
         name = os.path.relpath(path, ROOT)
         _, m, fm = read_front(path)
         if fm is None:
-            errors.append(f"{name}: فرانت‌متر ندارد"); continue
+            errors.append(f"{name}: فرانت‌متر ندارد")
+            continue
         # صفحه‌های مستقل داخل _podcasts (مثل /compass/) پادکست نیستند.
         if fm.get("permalink") and not fm.get("slug"):
             continue
-        if fm.get("published") is False:      # پیش‌نویس‌های خودکار (pi-build-pages) هنوز بررسی نمی‌شوند
+        if fm.get("published") is False:
             drafts += 1
-            continue
+            if not a.include_unpublished:
+                continue
+
         cat = fm.get("category")
         subs = fm.get("subcategories") or []
         if isinstance(subs, str):
             subs = [subs]
+        elif not isinstance(subs, list):
+            errors.append(f"{name}: subcategories باید فهرست باشد")
+            subs = []
 
-        if cat not in cats:
+        if not cat or cat not in cats:
             hint = f" (منظورت «{cat_norm[norm(cat)]}» بود؟ فرق فقط در نگارش/نیم‌فاصله است)" if norm(cat) in cat_norm else ""
-            errors.append(f"{name}: دسته‌ی «{cat}» در categories.yml نیست{hint}")
+            errors.append(f"{name}: دسته‌ی «{cat or 'خالی'}» در categories.yml نیست{hint}")
             continue
         cc[cat] += 1
+        category_files[cat].append((name, fm.get("title") or os.path.basename(path)))
         if len(subs) > MAX_SUBS:
             errors.append(f"{name}: بیش از {MAX_SUBS} زیردسته ({len(subs)})")
         if len(set(subs)) != len(subs):
             errors.append(f"{name}: زیردسته‌ی تکراری")
-        allowed = cats[cat]; allowed_norm = {norm(s): s for s in allowed}
+        allowed = cats[cat]
+        allowed_norm = {norm(s): s for s in allowed}
         for s in subs:
             if s in allowed:
                 sc[(cat, s)] += 1
@@ -70,12 +81,16 @@ def main():
 
     for e in errors:
         print("خطا:", e)
-    print(f"\n{total} پادکست بررسی شد ({drafts} پیش‌نویس رد شد)، {len(errors)} خطا.")
+    print(f"\n{total} فایل بررسی شد ({drafts} پیش‌نویس شناسایی شد)، {len(errors)} خطا.")
 
     if a.stats:
         print("\n— شمارش دسته‌ها —")
         for c in cats:
-            print(f"{cc[c]:4d}  {c}")
+            ncat = cc[c]
+            print(f"{ncat:4d}  {c}")
+            if ncat == 1:
+                name, title = category_files[c][0]
+                print(f"        تک‌عضوی: {title} — {name}")
             for s in cats[c]:
                 n = sc[(c, s)]
                 flag = "  ← خالی" if n == 0 else ("  ← کم‌جمعیت" if n < MIN_SUB_VISIBLE else "")
