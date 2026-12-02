@@ -18,8 +18,8 @@ FEED = """<?xml version="1.0"?><rss xmlns:itunes="http://www.itunes.com/dtds/pod
 <item><title>قسمت ۱: آغاز</title><pubDate>Tue, 03 Jan 2026 10:00:00 GMT</pubDate><description>معرفی برنامه و مهمان اول.</description></item>
 </channel></rss>"""
 
-GOOD = {"sections": [{
-    "heading": f"درباره{ZW}ی این پادکست",
+GOOD = {"hashtags": ["پادکست_فارسی", "تاریخ_ایران", "شیراز"], "sections": [{
+    "heading": "تاریخ شهرها از زبان مردمانش",
     "text": "این برنامه روایتی هفتگی از تاریخ شهرهای قدیمی ایران است و بیشتر به زندگی مردمی می‌پردازد که در این شهرها روزگار گذرانده‌اند. گفت‌وگو با مورخان و باستان‌شناسان ستون اصلی هر قسمت است.",
     "quotes": ["هر هفته درباره‌ی تاریخ شهرهای قدیمی ایران", "با مورخان و باستان‌شناسان مصاحبه دارد"],
 }]}
@@ -64,14 +64,19 @@ class Base(unittest.TestCase):
         self.args = Namespace(limit=5, max_feeds=10, interval_days=90, minutes=5, pause=0,
                               only="", dry_run=False, new_cycle=False)
         self.calls = 0
+        self.models_seen = []
+        self.old_models = R.MODELS
+        R.MODELS = ["lite"]
 
     def tearDown(self):
         R.PODS, R.STATE, R.REPORT = self.old
+        R.MODELS = self.old_models
         self.tmp.cleanup()
 
     def gen(self, resp=GOOD):
-        def f(prompt):
+        def f(prompt, model=None):
             self.calls += 1
+            self.models_seen.append(model)
             if isinstance(resp, Exception):
                 raise resp
             return resp
@@ -108,13 +113,95 @@ class Validation(Base):
 
     def test_rejects_url_heading_and_markdown(self):
         s = GOOD["sections"][0]
-        for bad in ({**s, "text": s["text"] + " https://x.com"}, {**s, "heading": "تبلیغات"},
-                    {**s, "text": "- " + s["text"]}, {**s, "text": s["text"] + "\n\n## عنوان دیگر"}):
+        for bad in ({**s, "text": s["text"] + " https://x.com"}, {**s, "heading": f"لینک{ZW}های مرتبط"},
+                    {**s, "text": "> " + s["text"]}, {**s, "text": s["text"] + "\n\n## عنوان دیگر"}):
             self.assertEqual(R.validate([bad], self.src, "")[0], [])
 
     def test_rejects_copy_of_existing_body(self):
         body = R.norm(GOOD["sections"][0]["text"])
         self.assertEqual(R.validate(GOOD["sections"], self.src, body)[0], [])
+
+
+class RichOutput(Base):
+    src = R.norm(FEED)
+
+    def test_bold_bullets_and_two_paragraphs_are_allowed(self):
+        s = GOOD["sections"][0]
+        rich = {**s, "text": s["text"] + "\n\nاز کجا شروع کنیم؟\n\n- **قسمت 3: بازار کهن شیراز** — درباره‌ی بازار وکیل و تاجران قدیمی."}
+        ok, why = R.validate([rich], self.src, "", 3)
+        self.assertEqual(len(ok), 1, why)
+
+    def test_invented_number_and_hype_are_rejected(self):
+        s = GOOD["sections"][0]
+        for bad in (s["text"] + " این برنامه از سال 1350 ساخته شده است.", s["text"] + " این بهترین پادکست تاریخی است."):
+            self.assertEqual(R.validate([{**s, "text": bad}], self.src, "", 3)[0], [])
+
+    def test_number_present_in_feed_is_fine(self):
+        s = GOOD["sections"][0]
+        ok, why = R.validate([{**s, "text": s["text"] + " تا این‌جا 3 قسمت منتشر شده است."}], self.src, "", 3)
+        self.assertEqual(len(ok), 1, why)
+
+    def test_hashtags_cleaned_and_skipped_when_page_has_them(self):
+        self.assertEqual(R.clean_hashtags(["#پادکست فارسی", "تاریخ_ایران", "x y!", "شیراز"], ""),
+                         ["پادکست_فارسی", "تاریخ_ایران", "شیراز"])
+        self.assertEqual(R.clean_hashtags(["الف‌ب", "ج‌د", "هـو"], "#الف #ب"), [])
+        self.assertEqual(R.clean_hashtags(["فقط_یکی"], ""), [])
+
+    def test_block_contains_hashtag_line_and_system_prompt_has_reference(self):
+        self.assertEqual(self.go(), 0)
+        new = self.page.read_text(encoding="utf-8")
+        self.assertIn("#پادکست_فارسی #تاریخ_ایران #شیراز", new)
+        sp = R.system_prompt()
+        self.assertIn("صفحه‌ی مرجع", sp)
+        self.assertIn("refresh-body-1", sp)
+
+
+class Cascade(Base):
+    def seq(self, *outs):
+        """به هر مدل به‌ترتیب یک خروجی (یا خطا) می‌دهد."""
+        table = dict(zip(["lite", "mid", "pro"], outs))
+        def f(prompt, model=None):
+            self.models_seen.append(model)
+            r = table[model]
+            if isinstance(r, Exception):
+                raise r
+            return r
+        return f
+
+    def test_lite_accepted_stronger_never_called(self):
+        R.MODELS = ["lite", "mid", "pro"]
+        self.go(gen=self.seq(GOOD, GOOD, GOOD))
+        self.assertEqual(self.models_seen, ["lite"])
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_rejected_by_lite_escalates_to_next(self):
+        R.MODELS = ["lite", "mid", "pro"]
+        bad = {"sections": [{**GOOD["sections"][0], "quotes": ["ساختگی و بدون شاهد در فید اصلی هیچ‌جا"]}]}
+        self.go(gen=self.seq(bad, GOOD, GOOD))
+        self.assertEqual(self.models_seen, ["lite", "mid"])
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_quota_of_one_model_moves_on_and_is_remembered(self):
+        R.MODELS = ["lite", "mid"]
+        self.go(gen=self.seq(R.QuotaExceeded("429"), GOOD))
+        self.assertEqual(self.models_seen, ["lite", "mid"])
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_all_models_exhausted_stops_without_writing(self):
+        R.MODELS = ["lite", "mid"]
+        self.go(gen=self.seq(R.QuotaExceeded("429"), R.QuotaExceeded("429")))
+        self.assertNotIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_wrong_model_name_404_is_skipped(self):
+        R.MODELS = ["lite", "mid"]
+        self.go(gen=self.seq(R.GeminiFatal("HTTP 404"), GOOD))
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_thin_output_on_rich_source_escalates_but_thin_source_does_not(self):
+        R.MODELS = ["lite", "mid"]
+        self.assertTrue(len(R.source_text(R.extract(feed_root()))) < R.RICH_SOURCE_CHARS)
+        self.go(gen=self.seq(GOOD, GOOD))
+        self.assertEqual(self.models_seen, ["lite"])          # منبع کم‌حجم: خروجی کوتاه عادی است
 
 
 class Writing(Base):
@@ -180,7 +267,7 @@ class QueueAndQuota(Base):
         self.add(3)
         n = {"i": 0}
 
-        def gen(prompt):
+        def gen(prompt, model=None):
             n["i"] += 1
             if n["i"] == 2:
                 raise R.QuotaExceeded("429")

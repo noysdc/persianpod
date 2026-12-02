@@ -1,7 +1,7 @@
 name: 21 Podcast refresh [auto, daily slice of a 90-day cycle]
 # هر ~۹۰ روز همه‌ی پادکست‌ها یک‌بار صف می‌شوند؛ هر روز فقط چند تا از سر صف پردازش می‌شود.
 # تغییرات روی شاخه‌ی bot/podcast-refresh جمع می‌شود و یک PR باز همیشه آن را نشان می‌دهد؛ روی master چیزی مستقیم نوشته نمی‌شود.
-# Secret لازم: GEMINI_API_KEY  (اختیاری: متغیر GEMINI_MODEL)
+# Secret لازم: GEMINI_API_KEY  (اختیاری: متغیر GEMINI_MODEL یا زنجیره‌ی GEMINI_MODELS)
 on:
 #  schedule:
 #   - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
@@ -40,6 +40,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+      GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}   # اختیاری: زنجیره‌ی مدل‌ها با ویرگول، از سبک به قوی
       DRY: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.only != '') && 'true' || 'false' }}   # با only همیشه Dry Run
     steps:
       - uses: actions/checkout@v4

@@ -50,12 +50,24 @@ LINKS_HEADING = re.compile(r"^## لینک.{0,2}های مرتبط", re.M)
 CREDIT_LINE = re.compile(r"^> این صفحه بر اساس", re.M)
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
+# زنجیره‌ی مدل‌ها: اول سبک‌ترین، بعد قوی‌تر. مثلاً GEMINI_MODELS="مدل-سبک,مدل-میانی,مدل-قوی"
+MODELS = [m.strip() for m in (os.getenv("GEMINI_MODELS") or MODEL).split(",") if m.strip()]
+RICH_SOURCE_CHARS = 1500    # منبع این‌قدر غنی است ولی خروجی مدل ارزان کم‌جان بود → مدل بعدی
+THIN_OUTPUT_CHARS = 700
+
+PROMPTS = ROOT / "prompts"
+PROMPT_FILE = Path(os.getenv("REFRESH_PROMPT_FILE") or PROMPTS / "refresh-body-prompt.md")
+REFERENCE_FILE = Path(os.getenv("REFRESH_REFERENCE_FILE") or PROMPTS / "style-reference-noys.md")
+PROMPT_VERSION = "body-1"   # با عوض شدنِ پرامپت، صفحه‌ها در چرخه‌ی بعد دوباره نوشته می‌شوند
 
 MIN_SOURCE_CHARS = 200      # کمتر از این، متن کافی برای نوشتن چیزی نیست
-MAX_EPISODES = 10
-EP_DESC_CHARS = 500
-CHANNEL_DESC_CHARS = 2500
+MAX_EPISODES = 15
+EP_DESC_CHARS = 700
+CHANNEL_DESC_CHARS = 4000
 BODY_CONTEXT_CHARS = 1500
+MAX_SECTIONS = 6
+MIN_TEXT, MAX_TEXT = 120, 1600
+HYPE = re.compile("بهترین|برترین|محبوب‌ ?ترین|پربازدیدترین|پرمخاطب|پرشنونده|جایزه|برنده|رتبه‌ی اول|شماره‌ی? ?یک|معتبرترین|شناخته‌شده‌ترین")
 MAX_ATTEMPTS = 2            # فید خراب در همین چرخه حداکثر دو بار امتحان می‌شود
 
 
@@ -141,10 +153,12 @@ def current_block(body):
     return body[span[0]:span[1]] if span else None
 
 
-def build_block(sections):
+def build_block(sections, hashtags=None):
     lines = [BEGIN]
     for s in sections:
         lines += [f"## {s['heading']}", "", s["text"].strip(), ""]
+    if hashtags:
+        lines += [" ".join("#" + h for h in hashtags), ""]
     lines.append(END)
     return "\n".join(lines)
 
@@ -233,10 +247,31 @@ def fingerprint(info):
     return sha(json.dumps({
         "t": info["title"], "d": info["description"], "s": info["summary"],
         "n": info["episode_total"], "r": [e["title"] for e in info["recent"]],
+        "v": PROMPT_VERSION,
     }, ensure_ascii=False, sort_keys=True))
 
 
 # ----------------------------------------------------------------------------- Gemini
+
+def _read(path):
+    try:
+        return Path(path).read_text(encoding="utf-8")
+    except OSError:
+        return ""
+
+
+def system_prompt():
+    """پرامپت اصلی + صفحه‌ی مرجع سبک؛ هر دو از پوشه‌ی prompts/ خوانده می‌شوند."""
+    base = _read(PROMPT_FILE)
+    if not base:
+        raise GeminiFatal(f"فایل پرامپت پیدا نشد: {PROMPT_FILE}")
+    ref = _read(REFERENCE_FILE)
+    if ref:
+        base += ("\n\n================================================================\n"
+                 "صفحه‌ی مرجع (فقط برای لحن و ساختار؛ هیچ واقعیتی از آن برنداری)\n"
+                 "================================================================\n" + ref)
+    return base
+
 
 def build_prompt(info, meta, body):
     recent = "\n".join(
@@ -245,30 +280,11 @@ def build_prompt(info, meta, body):
     status = str(meta.get("status") or "")
     last = str(meta.get("last_episode_date") or "")
     existing = strip_html(without_block(body), BODY_CONTEXT_CHARS)
-    return f"""تو ویراستار فهرست پادکست‌های فارسی «پرشین‌پاد» هستی. فقط از «داده‌های RSS» زیر استفاده کن؛ هیچ چیزی از خودت یا از دانسته‌های قبلی‌ات اضافه نکن.
-
-وظیفه: برای صفحه‌ی این پادکست حداکثر ۳ بخش متنی کوتاه، روایی و روان بنویس.
-عنوان هر بخش باید دقیقاً یکی از این‌ها باشد:
-1. {HEADINGS[0]} — معرفی کلی برنامه و رویکرد آن
-2. {HEADINGS[1]} — موضوعات تکرارشونده و حال‌وهوای برنامه (فقط اگر از چند قسمت یا توضیح کانال معلوم است)
-3. {HEADINGS[2]} — جمع‌بندی موضوع قسمت‌های اخیر (فقط اگر دست‌کم ۳ قسمت با عنوان داریم)
-
-قواعد سخت:
-- لحن سوم‌شخص، نثر روایی؛ بدون فهرست، بدون عنوان داخل متن، بدون مارک‌داون.
-- هر بخش ۲ تا ۴ جمله (حدود ۲۰۰ تا ۷۰۰ نویسه). اعداد با رقم انگلیسی.
-- هیچ آدرس اینترنتی، ایمیل، شماره‌ی تماس، کد تخفیف یا تبلیغ ننویس.
-- ادعای کیفیت، محبوبیت، رتبه یا جایزه نکن مگر عیناً در داده باشد.
-- متن فعلی صفحه را تکرار یا کپی نکن؛ فقط اطلاعات تازه و مفید اضافه کن.
-- برای هر بخش، «quotes» را بساز: ۱ تا ۳ عبارت کوتاه (۴ تا ۲۵ کلمه) که عیناً و بدون تغییر از داده‌های RSS کپی شده و ادعای همان بخش را پشتیبانی می‌کند.
-- اگر داده برای یک بخش کافی نیست، آن بخش را ننویس. اگر برای هیچ بخشی کافی نیست: {{"sections": []}}
+    return f"""بدنه‌ی صفحه‌ی این پادکست را بنویس. قواعد در دستورالعمل سیستم آمده است.
 
 وضعیت پادکست در سایت: {status or 'نامشخص'}؛ تاریخ آخرین قسمت: {last or 'نامشخص'}؛ تعداد قسمت‌ها در فید: {info['episode_total']}.
-اگر پادکست متوقف است، درباره‌ی برنامه به زمان گذشته بنویس.
 
-خروجی فقط JSON معتبر با این شکل:
-{{"sections": [{{"heading": "...", "text": "...", "quotes": ["...", "..."]}}]}}
-
-=== متن فعلی صفحه (برای تکرار نکردن) ===
+=== متن فعلی صفحه (تکرار نشود) ===
 {existing or '(خالی)'}
 
 === داده‌های RSS: کانال ===
@@ -284,11 +300,13 @@ def build_prompt(info, meta, body):
 """
 
 
-def gemini_call(prompt, key, model=MODEL, timeout=90):
+def gemini_call(prompt, key, model=MODEL, timeout=120):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = json.dumps({
+        "system_instruction": {"parts": [{"text": system_prompt()}]},
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+        "generationConfig": {"temperature": 0.6, "maxOutputTokens": 8192,
+                             "responseMimeType": "application/json"},
     }).encode("utf-8")
     last = None
     for attempt in range(3):
@@ -322,28 +340,42 @@ def _shingles(text, n=4):
     return {" ".join(w[i:i + n]) for i in range(max(0, len(w) - n + 1))}
 
 
-def validate(sections, src_norm, body_norm):
+BAD_HEADINGS = re.compile(r"^(تازه‌ترین قسمت|لینک|درباره‌ی این پادکست$|معرفی$|درباره$)")
+_NUM = re.compile(r"\d{2,}")
+
+
+def validate(sections, src_norm, body_norm, episode_total=None):
     ok, reasons, seen = [], [], set()
     if not isinstance(sections, list):
         return [], ["ساختار خروجی نامعتبر"]
-    for s in sections[:3]:
+    src_nums = set(_NUM.findall(src_norm)) | ({str(episode_total)} if episode_total else set())
+    for s in sections[:MAX_SECTIONS]:
         if not isinstance(s, dict):
             reasons.append("بخش نامعتبر")
             continue
-        h = s.get("heading")
+        h = re.sub(r"\s+", " ", (s.get("heading") or "").strip())
         t = re.sub(r"[ \t]+", " ", (s.get("text") or "").strip())
+        t = re.sub(r"\n{3,}", "\n\n", t)
         q = s.get("quotes") if isinstance(s.get("quotes"), list) else []
-        if h not in HEADINGS or h in seen:
-            reasons.append(f"عنوان غیرمجاز: {h}")
+        if not 3 <= len(h) <= 90 or re.search(r"[#<>|`\[\]]|https?:|\d{4,}", h) or BAD_HEADINGS.search(h) or h in seen:
+            reasons.append(f"عنوان نامناسب: {h[:40]}")
             continue
-        if not 80 <= len(t) <= 900:
+        if not MIN_TEXT <= len(t) <= MAX_TEXT:
             reasons.append(f"طول نامناسب ({len(t)}) در «{h}»")
             continue
-        if re.search(r"https?://|www\.|\S+@\S+|\d{9,}", t):
-            reasons.append(f"آدرس/ایمیل/شماره در «{h}»")
+        if re.search(r"https?://|www\.|\S+@\S+|\d{9,}|\]\(", t):
+            reasons.append(f"آدرس/ایمیل/شماره/لینک در «{h}»")
             continue
-        if re.search(r"(^|\n)\s*(#|[-*>•]|\d+[.)])\s|[<>|`]", t) or "\n" in t.strip():
-            reasons.append(f"ساختار مارک‌داون در «{h}»")
+        if re.search(r"(^|\n)\s*(#+|>|\d+[.)])\s|[<>|`]", t):
+            reasons.append(f"ساختار غیرمجاز در «{h}»")
+            continue
+        loose = [n for n in _NUM.findall(norm(t)) if n not in src_nums]
+        if loose:
+            reasons.append(f"عدد بدون پشتوانه ({loose[0]}) در «{h}»")
+            continue
+        hype = [m.group(0) for m in HYPE.finditer(t) if norm(m.group(0)) not in src_norm]
+        if hype:
+            reasons.append(f"ادعای کیفیت/رتبه ({hype[0]}) در «{h}»")
             continue
         good = [x for x in q if isinstance(x, str) and len(norm(x)) >= 15 and norm(x) in src_norm]
         if not good:
@@ -356,6 +388,20 @@ def validate(sections, src_norm, body_norm):
         seen.add(h)
         ok.append({"heading": h, "text": t, "quotes": good[:3]})
     return ok, reasons
+
+
+def clean_hashtags(tags, body):
+    """هشتگ‌ها را یکدست می‌کند؛ اگر صفحه از قبل خط هشتگ دارد، چیزی اضافه نمی‌شود."""
+    if re.search(r"(^|\n)\s*#\S+\s+#\S+", body) or not isinstance(tags, list):
+        return []
+    out = []
+    for x in tags:
+        if not isinstance(x, str):
+            continue
+        x = re.sub(r"\s+", "_", x.strip().lstrip("#")).strip("_")
+        if 2 <= len(x) <= 30 and re.fullmatch(r"[\w\u200c]+", x) and x not in out:
+            out.append(x)
+    return out[:10] if len(out) >= 3 else []
 
 
 # ----------------------------------------------------------------------------- صف و وضعیت
@@ -394,48 +440,84 @@ def plan(st, pages, now, interval_days, force_new=False):
 
 # ----------------------------------------------------------------------------- پردازش یک پادکست
 
-def process(slug, st, generate, get_feed, now, write):
-    """برمی‌گرداند (نتیجه، توضیح، بلوک‌یا‌None، آیا_Gemini_صدا_زده_شد)."""
+def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
+    """برمی‌گرداند (نتیجه، توضیح، بلوک‌یا‌None، تعداد تماس Gemini).
+    مدل‌ها به‌ترتیب امتحان می‌شوند؛ اگر خروجی رد شد، کم‌جان بود یا سقف مدل پر شد، نوبت مدل بعدی است."""
+    models = models or [None]
+    dead = dead if dead is not None else set()
     path = PODS / f"{slug}.md"
     page = parse_page(path)
     ps = st["podcasts"].setdefault(slug, {})
     if page is None:
-        return "skipped", "Front Matter نامعتبر", None, False
+        return "skipped", "Front Matter نامعتبر", None, 0
     raw, meta, body, fm_end = page
     if meta.get("auto_refresh") is False or meta.get("published") is False:
-        return "skipped", "auto_refresh: false یا published: false", None, False
+        return "skipped", "auto_refresh: false یا published: false", None, 0
     url = str(meta.get("rss") or "").strip()
     if not url.startswith(("http://", "https://")):
-        return "skipped", "RSS ندارد", None, False
+        return "skipped", "RSS ندارد", None, 0
 
     cur = current_block(body)
     if cur is not None and ps.get("block_hash") and sha(cur.replace("\r\n", "\n")) != ps["block_hash"]:
-        return "manual_edit", "بلوک خودکار دستی ویرایش شده؛ دست نمی‌زنیم", None, False
+        return "manual_edit", "بلوک خودکار دستی ویرایش شده؛ دست نمی‌زنیم", None, 0
 
     try:
         info = extract(get_feed(url))
     except Exception as e:  # فید خراب، HTML به‌جای RSS، دامنه‌ی ناموجود…
         ps["attempts"] = ps.get("attempts", 0) + 1
-        return "fetch_error", str(e)[:200], None, False
+        return "fetch_error", str(e)[:200], None, 0
 
     fp = fingerprint(info)
     if cur is not None and ps.get("fp") == fp:
-        return "unchanged", "RSS از دفعه‌ی قبل تغییر نکرده", None, False
+        return "unchanged", "RSS از دفعه‌ی قبل تغییر نکرده", None, 0
     src = source_text(info)
     if len(src) < MIN_SOURCE_CHARS:
         ps["fp"] = fp
-        return "insufficient", "داده‌ی RSS کم است", None, False
+        return "insufficient", "داده‌ی RSS کم است", None, 0
 
-    resp = generate(build_prompt(info, meta, body))     # QuotaExceeded بالا می‌رود
-    sections, reasons = validate((resp or {}).get("sections"), norm(src), norm(body))
+    prompt = build_prompt(info, meta, body)
+    live = [m for m in models if m not in dead]
+    if not live:
+        raise QuotaExceeded("همه‌ی مدل‌ها پر شدند")
+    sections, resp, reasons, calls, used_model, notes = [], None, [], 0, "", []
+    fallback = None                          # (sections, resp, model) قابل‌قبول ولی کم‌جان
+    for i, m in enumerate(live):
+        last = i == len(live) - 1
+        try:
+            got = generate(prompt, m)
+        except QuotaExceeded:
+            dead.add(m)                      # سقف همین مدل پر شد؛ مدل بعدی ادامه می‌دهد
+            notes.append(f"{m}: سقف پر شد")
+            continue
+        except GeminiFatal as e:
+            if "404" in str(e) and m:        # نام مدل اشتباه است؛ فقط همین مدل کنار می‌رود
+                dead.add(m)
+                notes.append(f"{m}: پیدا نشد")
+                continue
+            raise
+        calls += 1
+        secs, reasons = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
+        total = sum(len(x["text"]) for x in secs)
+        thin = len(src) >= RICH_SOURCE_CHARS and (len(secs) < 2 or total < THIN_OUTPUT_CHARS)
+        if secs and not (thin and not last):
+            sections, resp, used_model = secs, got, m or ""
+            break
+        if secs:
+            fallback = (secs, got, m or "")
+            notes.append(f"{m}: خروجی کم‌جان")
+        else:
+            notes.append(f"{m}: " + ("؛ ".join(reasons) or "بخشی پیشنهاد نشد"))
+    if not sections and fallback:
+        sections, resp, used_model = fallback
+    if not sections and calls == 0:
+        raise QuotaExceeded("همه‌ی مدل‌ها پر شدند")   # هیچ مدلی جواب نداد
     if not sections:
         ps["fp"] = fp
-        return "rejected", "؛ ".join(reasons) or "مدل بخشی پیشنهاد نکرد", None, True
-
-    block = build_block(sections)
+        return "rejected", "؛ ".join(notes) or "مدل بخشی پیشنهاد نکرد", None, calls
+    block = build_block(sections, clean_hashtags((resp or {}).get("hashtags"), without_block(body)))
     if cur is not None and cur.replace("\r\n", "\n") == block:
         ps["fp"] = fp
-        return "unchanged", "خروجی جدید با بلوک فعلی یکسان است", None, True
+        return "unchanged", "خروجی جدید با بلوک فعلی یکسان است", None, calls
 
     new_body = apply_block(body, block)
     # دو نگهبان: Front Matter و هرچه بیرون از بلوک است باید دست‌نخورده بماند
@@ -446,13 +528,17 @@ def process(slug, st, generate, get_feed, now, write):
         same = re.sub(r"\s+", "", without_block(new_body)) == re.sub(r"\s+", "", body)
     if new_raw[:fm_end] != raw[:fm_end] or not same:
         ps["fp"] = fp
-        return "rejected", "نگهبان ایمنی: تغییر بیرون از بلوک شناسایی شد؛ ننوشتیم", None, True
+        return "rejected", "نگهبان ایمنی: تغییر بیرون از بلوک شناسایی شد؛ ننوشتیم", None, calls
     if write:
         with open(path, "w", encoding="utf-8", newline="") as f:
             f.write(new_raw)
         ps["block_hash"] = sha(block)
         ps["fp"] = fp
-    return "updated", f"{len(sections)} بخش", block, True
+        ps["model"] = used_model
+    extra = f" | مدل: {used_model}" if used_model else ""
+    if notes:
+        extra += " | تلاش‌های قبلی: " + "؛ ".join(notes)
+    return "updated", f"{len(sections)} بخش{extra}", block, calls
 
 
 # ----------------------------------------------------------------------------- اجرا
@@ -465,7 +551,7 @@ def run(args, generate=None, get_feed=None, now=None):
         if not key:
             print("GEMINI_API_KEY تنظیم نشده است.", file=sys.stderr)
             return 2
-        generate = lambda p: gemini_call(p, key)
+        generate = lambda p, m=None: gemini_call(p, key, m or MODEL)
 
     pages = {}
     for p in sorted(PODS.glob("*.md")):
@@ -478,6 +564,7 @@ def run(args, generate=None, get_feed=None, now=None):
     if not only:
         plan(st, pages, now, args.interval_days, args.new_cycle)
 
+    models, dead = list(MODELS), set()
     todo = only or list(st["queue"])
     started, gem, done, results, details = time.time(), 0, 0, {}, []
     stop = ""
@@ -495,14 +582,14 @@ def run(args, generate=None, get_feed=None, now=None):
             stop = f"سقف زمان {args.minutes} دقیقه"
             break
         try:
-            res, why, block, used = process(slug, st, generate, get_feed, now, write)
+            res, why, block, used = process(slug, st, generate, get_feed, now, write, models, dead)
         except QuotaExceeded:
             stop = "سقف Gemini تمام شد (429)؛ فردا از همین‌جا ادامه می‌دهد"
             break
         except GeminiFatal as e:
             stop = f"خطای دائمی Gemini ({e}); کلید/مدل را بررسی کن"
             break
-        gem += 1 if used else 0
+        gem += used
         done += 1
         results[res] = results.get(res, 0) + 1
         details.append((slug, res, why, block))
