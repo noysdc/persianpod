@@ -29,10 +29,10 @@ permalink: /learn/
   <ul class="pl-grid" id="a-list">
     {%- comment -%} ۱) مطلب‌های خودمان (پوشه‌ی _learn) {%- endcomment -%}
     {% for it in posts %}
-    {% assign cover = it.image %}{% if cover %}{% unless cover contains '://' %}{% assign cover = cover | relative_url %}{% endunless %}{% endif %}
+    {% assign cover = it.image | default: '/assets/img/learn/learn-default-cover.svg' %}{% if cover %}{% unless cover contains '://' %}{% assign cover = cover | relative_url %}{% endunless %}{% endif %}
     <li class="pl-card" data-tags="{{ it.tags | join: ',' }}" data-text="{{ it.title }} {{ it.description }} {{ it.source }}">
       <a class="pl-link" href="{{ it.url | relative_url }}">
-        <span class="pl-cover{% unless cover %} pl-cover--empty{% endunless %}">
+        <span class="pl-cover">
           {% if cover %}<img src="{{ cover }}" alt="" loading="lazy" decoding="async" width="640" height="360" onerror="this.parentNode.classList.add('pl-cover--empty');this.remove()">{% endif %}<i aria-hidden="true">{{ it.title | slice: 0 }}</i>
         </span>
         <span class="pl-body">
@@ -49,10 +49,10 @@ permalink: /learn/
 
     {%- comment -%} ۲) لینک به آموزش‌های بیرونی (فایل _data/learn_links.yml) {%- endcomment -%}
     {% for it in links %}
-    {% assign cover = it.image %}{% if cover %}{% unless cover contains '://' %}{% assign cover = cover | relative_url %}{% endunless %}{% endif %}
+    {% assign cover = it.image | default: '/assets/img/learn/learn-default-cover.svg' %}{% if cover %}{% unless cover contains '://' %}{% assign cover = cover | relative_url %}{% endunless %}{% endif %}
     <li class="pl-card" data-tags="{{ it.tags | join: ',' }}" data-text="{{ it.title }} {{ it.description }} {{ it.source }}">
       <a class="pl-link" href="{{ it.url }}" target="_blank" rel="noopener noreferrer">
-        <span class="pl-cover{% unless cover %} pl-cover--empty{% endunless %}">
+        <span class="pl-cover">
           {% if cover %}<img src="{{ cover }}" alt="" loading="lazy" decoding="async" width="640" height="360" onerror="this.parentNode.classList.add('pl-cover--empty');this.remove()">{% endif %}<i aria-hidden="true">{{ it.source | default: it.title | slice: 0 }}</i>
         </span>
         <span class="pl-body">
