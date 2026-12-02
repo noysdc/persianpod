@@ -34,11 +34,12 @@ image: "/assets/img/learn/podcast-industry-research-2026-cover.webp"
 - [The Podcast Consumer 2026](https://www.edisonresearch.com/the-podcast-consumer-2026/)
 
 ### ۲. مخاطب جدید پادکست از کجا می‌آید؟
-<badge color="info">در صف نگارش</badge>
+<badge color="success">منتشرشده در مخزن</badge>
 
-گزارش The Podcast Discovery Playbook 2026 درباره نقش YouTube، شبکه‌های اجتماعی، تبلیغات، معرفی دهان‌به‌دهان و طراحی مسیر کشف مخاطب. مقاله باید تفاوت کانال جذب مخاطب برای برنامه‌های مختلف را توضیح دهد.
+بررسی کامل مسیرهای کشف برنامه محبوب و جست‌وجوی برنامه بعدی؛ از نقش YouTube و شبکه‌های اجتماعی تا تفاوت نسل‌ها، معرفی دهان‌به‌دهان و بخش‌بندی مخاطبان.
 
 - منبع: Sounds Profitable، Tom Webster، ۱۸ ژوئن ۲۰۲۶
+- [مطالعه مقاله پرشین پاد](/learn/podcast-discovery-playbook-2026/)
 - [گزارش اصلی](https://soundsprofitable.com/research/the-podcast-discovery-playbook-2026/)
 
 ### ۳. پادکست دیگر یک فایل صوتی نیست؛ نقشه اکوسیستم یک سازنده محتوا
