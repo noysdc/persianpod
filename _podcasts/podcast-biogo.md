@@ -25,10 +25,7 @@ published: true
 بیوگو (پادکست تخصصی زندگی‌نامه) راوی زندگی‌هایی است که روزی دور یا نزدیک ما جاری بودند. در هر اپیزود این پادکست بیوگرافی شخصی را خواهید شنید که توسط «گروه نویسندگان در سایه» تولید یا بازنویسی شده استبیوگو تلاشی است برای ثبت و قدردانی از زندگی
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود ۰٩ - ماهیگیری مرا می‌کشد](https://anchor.fm/biogoo/episodes/--e1gj179){:target="_blank" rel="noopener"}
-- [!اپیزود ۰٨ – من دینامیتم](https://anchor.fm/biogoo/episodes/ep-evg1v2){:target="_blank" rel="noopener"}
-- [اپیزود ۰٧ - کیمیاگران خاطره](https://anchor.fm/biogoo/episodes/--essv2u){:target="_blank" rel="noopener"}
+- [اپیزود ۰۴ - سیاح مشرق زمین](https://podcasters.spotify.com/pod/show/biogoo/episodes/--enicm8){:target="_blank" rel="noopener"}
 
 ---
 

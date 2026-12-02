@@ -25,10 +25,9 @@ published: true
 علی ناییج دانشجوی روانشناسی بالینی دانشگاه فردوسی مشهددر این برنامه آموزش های برای بهبود سلامت روان و افزایش اطلاعات درباره مسایل روانشناختی با استفاده از روش های ذهن آگاهی، طرحواره درمانی و سایر روش های دیگر نوین علم روانشناسی ارایه خواهد شد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اسکن بدن](https://anchor.fm/ali-naeaj/episodes/ep-e16pmf4){:target="_blank" rel="noopener"}
-- [تمرین پیاده روی 1](https://anchor.fm/ali-naeaj/episodes/1-e16nuhv){:target="_blank" rel="noopener"}
-- [توضیحات تمرین مراقبه پیاده روی](https://anchor.fm/ali-naeaj/episodes/ep-e16pm5h){:target="_blank" rel="noopener"}
+- [اسکن بدن](https://podcasters.spotify.com/pod/show/ali-naeaj/episodes/ep-e16pmf4){:target="_blank" rel="noopener"}
+- [تمرین پیاده روی 1](https://podcasters.spotify.com/pod/show/ali-naeaj/episodes/1-e16nuhv){:target="_blank" rel="noopener"}
+- [توضیحات تمرین مراقبه پیاده روی](https://podcasters.spotify.com/pod/show/ali-naeaj/episodes/ep-e16pm5h){:target="_blank" rel="noopener"}
 
 ---
 

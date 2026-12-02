@@ -27,10 +27,9 @@ published: true
 در هر برنامه یکی از فیلم های مطرح سینمای جهان معرفی می شود.
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی فیلم - بانی و کلاید](https://radioiranshahr.org/item/movie-introduction-bonnie-clyde/){:target="_blank" rel="noopener"}
-- [معرفی فیلم - بانی و کلاید](https://radioiranshahr.org/item/movie-introduction-bonnie-clyde/){:target="_blank" rel="noopener"}
-- [معرفی فیلم - شکارچی گوزن](https://radioiranshahr.org/item/movie-introduction-the-deer-hunter/){:target="_blank" rel="noopener"}
+- [معرفی فیلم - بانی و کلاید](https://radioiranshahr.org/item/movie-introduction-bonnie-clyde/?la=fa){:target="_blank" rel="noopener"}
+- [معرفی فیلم - شکارچی گوزن](https://radioiranshahr.org/item/movie-introduction-the-deer-hunter/?la=fa){:target="_blank" rel="noopener"}
+- [معرفی فیلم - دوازده مرد خشمگین](https://radioiranshahr.org/item/movie-introduction-12-angry-men/?la=fa){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکست مجله‌ی فرهنگی هنری طبل
 
 ## تازه‌ترین قسمت‌ها
-
-- [سینما در دوران جنگ سرد:بخش دوم](https://anchor.fm/tabl-magazine/episodes/ep-euo026){:target="_blank" rel="noopener"}
-- [سینما در دوران جنگ سرد:بخش اول](https://anchor.fm/tabl-magazine/episodes/ep-et170s){:target="_blank" rel="noopener"}
-- [تیاتر در دوران جنگ سرد:بخش دوم](https://anchor.fm/tabl-magazine/episodes/ep-eq14c1){:target="_blank" rel="noopener"}
+- [سینما در دوران جنگ سرد:بخش دوم](https://podcasters.spotify.com/pod/show/tabl-magazine/episodes/ep-euo026){:target="_blank" rel="noopener"}
+- [سینما در دوران جنگ سرد:بخش اول](https://podcasters.spotify.com/pod/show/tabl-magazine/episodes/ep-et170s){:target="_blank" rel="noopener"}
+- [هنرهای تجسمی در دوران جنگ سرد:بخش دوم](https://podcasters.spotify.com/pod/show/tabl-magazine/episodes/ep-eofv12){:target="_blank" rel="noopener"}
 
 ---
 

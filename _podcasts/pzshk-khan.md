@@ -27,7 +27,6 @@ published: true
 خلاصه درسامون از صدای سخن عشق ندیدم خوشتر یادگاری که در این گنبد دوار بماند
 
 ## تازه‌ترین قسمت‌ها
-
 - [Thyrotoxicosis and Graves](https://podcasters.spotify.com/pod/show/imortezak/episodes/Thyrotoxicosis-and-Graves-e16jbpi){:target="_blank" rel="noopener"}
 - [Mitral Valve Stenosis](https://podcasters.spotify.com/pod/show/imortezak/episodes/Mitral-Valve-Stenosis-e16jblb){:target="_blank" rel="noopener"}
 - [Mitral Regurgitation](https://podcasters.spotify.com/pod/show/imortezak/episodes/Mitral-Regurgitation-e16jbiq){:target="_blank" rel="noopener"}
