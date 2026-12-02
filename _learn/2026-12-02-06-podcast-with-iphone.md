@@ -4,6 +4,7 @@ title: "چطور با آیفون پادکست بسازیم؟ راهنمای کا
 description: "راهنمای جامع تولید پادکست با آیفون؛ تفاوت Lightning و USB-C، انتخاب و اتصال میکروفن، مانیتورینگ با هدفون، ضبط با Voice Memos و GarageBand، تدوین با Ferrite و BandLab و آماده‌سازی خروجی."
 date: 2026-12-02 00:00:00 +0330
 permalink: /learn/podcast-with-iphone/
+image: /assets/img/learn/podcast-with-iphone.svg
 tags: ["آموزش", "پادکست", "آیفون", "iOS", "ضبط صدا", "میکروفن", "ادیت صدا"]
 ---
 
