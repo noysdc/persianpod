@@ -1,12 +1,23 @@
-name: 13 Validate categories [on push]
+name: 13 Validate categories [push + PR]
 
-# دسته و زیردسته‌ی هر پادکست باید دقیقاً در _data/categories.yml باشد؛ وگرنه در سایدبار دیده نمی‌شود.
-# پیش‌نویس‌های خودکار (published: false) بررسی نمی‌شوند.
+# دسته و زیردسته‌ی هر پادکست باید دقیقاً در _data/categories.yml باشد.
+# گزارش آماری، دسته‌های تک‌عضوی را هم همراه نام پادکست نشان می‌دهد.
 on:
   push:
     paths:
       - "_podcasts/**"
       - "_data/categories.yml"
+      - "_data/category_migrations.yml"
+      - "scripts/validate_categories.py"
+      - "scripts/catlib.py"
+  pull_request:
+    paths:
+      - "_podcasts/**"
+      - "_data/categories.yml"
+      - "_data/category_migrations.yml"
+      - "scripts/validate_categories.py"
+      - "scripts/catlib.py"
+      - ".github/workflows/validate-categories.yml"
   workflow_dispatch:
 
 permissions:
@@ -22,4 +33,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python scripts/validate_categories.py
+      - name: اعتبارسنجی و گزارش آماری
+        run: |
+          set -o pipefail
+          python scripts/validate_categories.py --stats | tee -a "$GITHUB_STEP_SUMMARY"
