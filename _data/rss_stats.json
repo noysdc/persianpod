@@ -3262,8 +3262,8 @@
       0,
       1,
       4,
-      4,
-      3,
+      5,
+      2,
       0
     ],
     "status": "active"
@@ -75011,7 +75011,7 @@
     "avg_length": 38,
     "episodes": 23,
     "eps_365": 7,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2025-03-05",
     "first_year": 1403,
     "last": "1405/06/27",
@@ -75100,8 +75100,8 @@
       0,
       0,
       2,
-      2,
-      2,
+      3,
+      1,
       0,
       0
     ],
@@ -78571,19 +78571,25 @@
   "podcast-tarikh-bh-roait-morkh": {
     "avg_gap_days": 7.0,
     "avg_length": 20,
-    "episodes": 117,
-    "eps_365": 25,
-    "eps_90": 12,
+    "episodes": 118,
+    "eps_365": 26,
+    "eps_90": 13,
     "first_at": "2017-01-09",
     "first_year": 1395,
-    "last": "1405/09/04",
-    "last_at": "2026-11-25T07:30:00Z",
-    "last_link": "https://share.transistor.fm/s/426eecc2",
-    "last_title": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۴)",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T13:30:00Z",
+    "last_link": "https://share.transistor.fm/s/5eeabcde",
+    "last_title": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۵)",
     "max_length": 24,
     "median_length": 18,
     "min_length": 14,
     "play": [
+      {
+        "a": "https://media.transistor.fm/5eeabcde/8da304ca.mp3",
+        "at": "2026-12-02T13:30:00Z",
+        "i": "https://img.transistorcdn.com/B5SdHJytZ7bBuyx1lxGIJNpmLBndfNjmvUaa2VJPQUU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lZjJl/N2I3ZjdkMWFmNTQ1/N2E1NjlmYTBjNDhl/ZDE0MS5qcGc.jpg",
+        "t": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۵)"
+      },
       {
         "a": "https://media.transistor.fm/426eecc2/df0254bb.mp3",
         "at": "2026-11-25T07:30:00Z",
@@ -78625,15 +78631,15 @@
         "at": "2026-10-14T07:30:00Z",
         "i": "https://img.transistorcdn.com/au6MNZm5tvQhwqfjF8W9XU_janw9xubroB0HGTIfEws/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80Zjk4/NGZiNWU0MTNlOWJk/MGRjMTY1YTM2YzNk/NjhjZi5qcGc.jpg",
         "t": "رادمردان جاوید: ابوالفضائل گلپایگانی (بخش ۴)"
-      },
-      {
-        "a": "https://media.transistor.fm/580a8e56/d47ec3c9.mp3",
-        "at": "2026-10-07T06:30:00Z",
-        "i": "https://img.transistorcdn.com/wsvoOh_7FqJK8t7_JQxpGStkr6ZlGCKavOFAypGB4Nc/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yNmJm/YzhlMDI2M2FiMGZj/YzBlZGFiZThjOGU4/ZjczYS5qcGc.jpg",
-        "t": "رادمردان جاوید: ابوالفضائل گلپایگانی (بخش ۳)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T13:30:00Z",
+        "i": "https://img.transistorcdn.com/B5SdHJytZ7bBuyx1lxGIJNpmLBndfNjmvUaa2VJPQUU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lZjJl/N2I3ZjdkMWFmNTQ1/N2E1NjlmYTBjNDhl/ZDE0MS5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/5eeabcde",
+        "title": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۵)"
+      },
       {
         "at": "2026-11-25T07:30:00Z",
         "i": "https://img.transistorcdn.com/PCFwaPVaOR3FTrKq21_Yq4cEwM92SPMQnPClhnpStD8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zOWYx/YzQyODU0ZTQyNDkw/YWFjMDMyN2MzZjM3/NDZhMC5qcGc.jpg",
@@ -78645,12 +78651,6 @@
         "i": "https://img.transistorcdn.com/N6xI4qAEg4nFHipSq1Cybz_yLxN3X1Wvd4ZREGd9BM0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83Mjkx/ZmUwNjM0ODRhNjA5/YzZkOWY2MWY3YTJj/OTc3ZC5qcGc.jpg",
         "link": "https://share.transistor.fm/s/6e9066b9",
         "title": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۳)"
-      },
-      {
-        "at": "2026-11-11T07:30:00Z",
-        "i": "https://img.transistorcdn.com/enWCWFanw2Pwthn-CaFGEcKjI44v8uqCWXZ_j89o6GM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83MDFl/YjUxZmZkZTkzNjhj/OTcwYWFlZTdhMjFl/NWZkNy5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/48131e4b",
-        "title": "رادمردان جاوید: عبدالحمید اشراق خاوری (بخش ۲)"
       }
     ],
     "recent_30d": [
@@ -78665,7 +78665,7 @@
       5,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -97169,8 +97169,8 @@
       1,
       2,
       0,
-      20,
-      21
+      21,
+      20
     ],
     "status": "active"
   },
