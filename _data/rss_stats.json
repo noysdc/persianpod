@@ -26925,21 +26925,27 @@
     "status": "stopped"
   },
   "gah-kst": {
-    "avg_gap_days": 13.8,
-    "avg_length": 29,
-    "episodes": 34,
-    "eps_365": 6,
-    "eps_90": 6,
+    "avg_gap_days": 14.2,
+    "avg_length": 30,
+    "episodes": 35,
+    "eps_365": 7,
+    "eps_90": 7,
     "first_at": "2024-11-04",
     "first_year": 1403,
-    "last": "1405/08/25",
-    "last_at": "2026-11-16T04:04:20Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3sf36e",
-    "last_title": "در",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T03:25:28Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3tcrqf",
+    "last_title": "میدونی چیه؟ مهم نیست",
     "max_length": 57,
-    "median_length": 24,
+    "median_length": 25,
     "min_length": 14,
     "play": [
+      {
+        "a": "https://anchor.fm/s/fd24950c/podcast/play/130493711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F2d7cc83a-952c-c1f6-18c0-334e09c2abcb.mp3",
+        "at": "2026-12-02T03:25:28Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1796181062140-a79aa8ca5d6f98.jpg",
+        "t": "میدونی چیه؟ مهم نیست"
+      },
       {
         "a": "https://anchor.fm/s/fd24950c/podcast/play/129518222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F32faeec3-e58a-79f1-2f6c-84dc8b532c2a.mp3",
         "at": "2026-11-16T04:04:20Z",
@@ -26981,15 +26987,15 @@
         "at": "2025-11-03T01:02:15Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1762131717881-838ef7e3403f8.jpg",
         "t": "اختلال شخصیت نمایشی"
-      },
-      {
-        "a": "https://anchor.fm/s/fd24950c/podcast/play/109908107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-20%2F7de33c34-ae03-0a8c-dd1f-b51ae5bff13e.mp3",
-        "at": "2025-10-20T02:11:01Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1760925674738-2d576f37bd45b.jpg",
-        "t": "نامجو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T03:25:28Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1796181062140-a79aa8ca5d6f98.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3tcrqf",
+        "title": "میدونی چیه؟ مهم نیست"
+      },
       {
         "at": "2026-11-16T04:04:20Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1794801845489-7906d9a09d494.jpg",
@@ -27001,12 +27007,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1793572585076-d838177b45fa9.jpg",
         "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3riheq",
         "title": "تخصص"
-      },
-      {
-        "at": "2026-10-12T20:04:44Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1791834678850-21f6d2ae5a454.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3qd6l5",
-        "title": "بمب ساعتی"
       }
     ],
     "recent_30d": [
@@ -27021,7 +27021,7 @@
       0,
       3,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -102883,7 +102883,7 @@
     "avg_length": 21,
     "episodes": 444,
     "eps_365": 259,
-    "eps_90": 104,
+    "eps_90": 103,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/09/11",
@@ -102972,8 +102972,8 @@
       16,
       7,
       14,
-      39,
-      44,
+      40,
+      43,
       31,
       29
     ],

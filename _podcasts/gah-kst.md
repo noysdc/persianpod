@@ -26,9 +26,9 @@ published: true
 روزمرگی‌های بردیا دوستی
 
 ## تازه‌ترین قسمت‌ها
+- [میدونی چیه؟ مهم نیست](https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3tcrqf){:target="_blank" rel="noopener"}
 - [در](https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3sf36e){:target="_blank" rel="noopener"}
 - [تخصص](https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3riheq){:target="_blank" rel="noopener"}
-- [بمب ساعتی](https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3qd6l5){:target="_blank" rel="noopener"}
 
 ---
 
