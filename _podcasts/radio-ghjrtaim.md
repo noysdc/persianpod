@@ -27,7 +27,6 @@ published: true
 هدف از تاسیس این پادکست؛ بالا بردن سطح اطلاعات تاریخی جوانان میهن میباشد. به وبسایت و اینستاگرام قجرتایم بپیوندید. Website : www.Qajartime.com instagram : @QajarTime Support Email : info@Qajartime.com .
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود هفدهم؛ انقلاب دود (۳)؛ فاصله‌ی خشم تا اشک‌](https://qajartime.com/podcast/%d9%85%db%8c%d8%b1%d8%b2%d8%a7%db%8c-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2%db%8c-%d9%be%d8%a7%d8%af%da%a9%d8%b3%d8%aa-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%82%d8%ac%d8%b1%d8%aa%d8%a7%db%8c%d9%85/){:target="_blank" rel="noopener"}
 - [اپیزود شانزدهم؛ انقلاب دود (۲)؛ کشف راز موفقیت فرنگی‌ها](https://qajartime.com/podcast/%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%d8%b1%da%98%db%8c-%d9%be%d8%a7%d8%af%da%a9%d8%b3%d8%aa-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%82%d8%ac%d8%b1%d8%aa%d8%a7%db%8c%d9%85/){:target="_blank" rel="noopener"}
 - [اپیزود پانزدهم؛ انقلاب دود (۱)؛ از سان‌سالوادور تا دارالخلافه](https://qajartime.com/podcast/%da%a9%d8%b1%db%8c%d8%b3%d8%aa%d9%81-%da%a9%d9%84%d9%85%d8%a8-%d9%be%d8%a7%d8%af%da%a9%d8%b3%d8%aa-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%82%d8%ac%d8%b1%d8%aa%d8%a7%db%8c%d9%85/){:target="_blank" rel="noopener"}
