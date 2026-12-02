@@ -25,9 +25,9 @@ published: true
 لست سکند از سال 1390 و برای اولین در شبکه جهانی اینترنت فارسی زبانها بستر سفرنامه نویسی را برای کاربران فراهم کرد. از آن سال تاکنون بیش از 1300 سفرنامه در سایت منتشر شده و لست کسند به عنوان مهمترین و قدیمی ترین مرجع و بستر سفرنامه نویسی برای کاربران مبدل شده است. در این صفحه قصد داریم که سفرنامه هایی که توسط خود کاربر به صورت صوتی برای ما ارسال بشوند را در این صفحه منشتر نماییم
 
 ## تازه‌ترین قسمت‌ها
+- [Ferovaal - 1 Hour Autumn Remix](https://bavexa.com/e/58931-ferovaal-1-hour-autumn-remix){:target="_blank" rel="noopener"}
 - [DJ WERSY - Agen EP.02](https://bavexa.com/e/58910-dj-wersy-agen-02){:target="_blank" rel="noopener"}
 - [DJ Dynatonic - Dynashow Ep.02](https://bavexa.com/e/58846-dj-dynatonic-dynashow-02){:target="_blank" rel="noopener"}
-- [Seyyed - Autobahn Ep.10](https://bavexa.com/e/58811-seyyed-autobahn-10){:target="_blank" rel="noopener"}
 
 ---
 

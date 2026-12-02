@@ -27769,8 +27769,8 @@
     ],
     "recent_30d": [
       0,
-      0,
       4,
+      0,
       0,
       0,
       0,
@@ -67322,8 +67322,8 @@
       }
     ],
     "recent_30d": [
-      1,
-      1,
+      2,
+      0,
       1,
       0,
       1,
@@ -79125,8 +79125,8 @@
     ],
     "recent_30d": [
       4,
-      5,
-      5,
+      6,
+      4,
       4,
       1,
       0,
@@ -94624,20 +94624,26 @@
   },
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
-    "avg_length": 20,
-    "episodes": 127,
-    "eps_365": 127,
-    "eps_90": 69,
+    "avg_length": 21,
+    "episodes": 128,
+    "eps_365": 128,
+    "eps_90": 70,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T13:50:00Z",
-    "last_link": "https://bavexa.com/e/58910-dj-wersy-agen-02",
-    "last_title": "DJ WERSY - Agen EP.02",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T05:53:00Z",
+    "last_link": "https://bavexa.com/e/58931-ferovaal-1-hour-autumn-remix",
+    "last_title": "Ferovaal - 1 Hour Autumn Remix",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/58931/source.mp3",
+        "at": "2026-12-02T05:53:00Z",
+        "i": "https://cdn.bavexa.com/episodes/lZYWfjuAM4r8MXk2qLiC1HKYC2ZgkY74HbAsE8kw.jpg",
+        "t": "Ferovaal - 1 Hour Autumn Remix"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/58910/source.mp3",
         "at": "2026-12-01T13:50:00Z",
@@ -94679,15 +94685,15 @@
         "at": "2026-11-24T07:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/z1zW39PzNNhJGCjmi9qbrLIXyTUtwUaBlTUNGbEx.jpg",
         "t": "Deejay Al - Dor Dor Ep.19"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/58482/source.mp3",
-        "at": "2026-11-23T09:05:00Z",
-        "i": "https://cdn.bavexa.com/episodes/wSjXlaatvNTxbsoHfk2ItBgvt3637P3zMsVcpdv5.jpg",
-        "t": "Dj Pasha - PashaMix Ep.23"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T05:53:00Z",
+        "i": "https://cdn.bavexa.com/episodes/lZYWfjuAM4r8MXk2qLiC1HKYC2ZgkY74HbAsE8kw.jpg",
+        "link": "https://bavexa.com/e/58931-ferovaal-1-hour-autumn-remix",
+        "title": "Ferovaal - 1 Hour Autumn Remix"
+      },
       {
         "at": "2026-12-01T13:50:00Z",
         "i": "https://cdn.bavexa.com/episodes/oLl3RUWycomIJpwLn4SDQ3McT4V7wmNxddrNFY0T.jpg",
@@ -94699,12 +94705,6 @@
         "i": "https://cdn.bavexa.com/episodes/9NdoUDdfqYJrCstnbEEEnjYg4BqGo9DOUBzFxXWZ.jpg",
         "link": "https://bavexa.com/e/58846-dj-dynatonic-dynashow-02",
         "title": "DJ Dynatonic - Dynashow Ep.02"
-      },
-      {
-        "at": "2026-11-29T08:49:00Z",
-        "i": "https://cdn.bavexa.com/episodes/sAWd9yJULi8entlixVCbmRm1xhYsfKTsjK5r5fP9.jpg",
-        "link": "https://bavexa.com/e/58811-seyyed-autobahn-10",
-        "title": "Seyyed - Autobahn Ep.10"
       }
     ],
     "recent_30d": [
@@ -94719,7 +94719,7 @@
       18,
       19,
       26,
-      24
+      25
     ],
     "status": "active"
   },
