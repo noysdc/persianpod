@@ -6,7 +6,7 @@
   python3 scripts/validate_categories.py --folder _podcasts
 """
 import argparse, os, sys
-from collections import Counter
+from collections import Counter, defaultdict
 from catlib import *
 
 MAX_SUBS = 3
@@ -27,7 +27,7 @@ def main():
         pass
     fmt_set = set(formats)
 
-    errors, cc, sc, total, drafts = [], Counter(), Counter(), 0, 0
+    errors, cc, sc, sc_items, total, drafts = [], Counter(), Counter(), defaultdict(list), 0, 0
     for path in podcast_files(a.folder):
         name = os.path.relpath(path, ROOT)
         _, m, fm = read_front(path)
@@ -59,6 +59,7 @@ def main():
         for s in subs:
             if s in allowed:
                 sc[(cat, s)] += 1
+                sc_items[(cat, s)].append(f"{fm.get('title', path.stem)} [{path.name}]")
             else:
                 hint = f" (منظورت «{allowed_norm[norm(s)]}» بود؟)" if norm(s) in allowed_norm else ""
                 other = [c for c, l in cats.items() if s in l]
@@ -81,6 +82,8 @@ def main():
                 n = sc[(c, s)]
                 flag = "  ← خالی" if n == 0 else ("  ← کم‌جمعیت" if n < MIN_SUB_VISIBLE else "")
                 print(f"        {n:3d}  {s}{flag}")
+                if n == 1:
+                    print(f"              فقط: {sc_items[(c, s)][0]}")
     sys.exit(1 if errors else 0)
 
 if __name__ == "__main__":
