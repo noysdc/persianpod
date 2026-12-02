@@ -6,6 +6,7 @@ date: 2026-12-02 00:00:00 +0330
 permalink: /learn/speed-up-podcast-editing/
 tags: ["آموزش", "پادکست", "افزایش سرعت تدوین", "ادیت صدا", "Adobe Audition", "ترفند تدوین", "میانبر کیبورد"]
 image_alt: "محیط تدوین چندترکی پادکست با موج‌های صوتی رنگ‌بندی‌شده و نشانگرهای تدوین"
+image: /assets/img/learn/speed-up-podcast-editing.webp
 ---
 
 # چطور سرعت تدوین پادکست را دو برابر کنیم؟
