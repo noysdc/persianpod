@@ -40,8 +40,8 @@
     var raw = p && p.status != null ? String(p.status) : "";
     if (!raw.trim() && p && p._status != null) raw = String(p._status);
     var status = raw.trim().toLowerCase()
-      .replace(/[\\u064B-\\u065F\\u0670]/g, "")
-      .replace(/[\\u200c\\u200f\\u200e\\s_-]+/g, "");
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[\u200c\u200f\u200e\\s_-]+/g, "");
 
     if (status === "active" || status === "فعال") return "active";
     if (status === "inactive" || status === "paused" || status === "غیرفعال") return "inactive";
