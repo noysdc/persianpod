@@ -5,7 +5,8 @@ description: خانه‌ی پادکست‌های فارسی
 styles: [/assets/css/pp-dir.css, /assets/css/pp-map.css]
 scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-directory.js, /assets/js/pp-map.js, /assets/js/pp-home-category-order.js]
 ---
-{% assign total = site.podcasts | size %}
+{% assign podcast_entries = site.podcasts | where_exp: 'p', 'p.permalink == nil or p.slug' %}
+{% assign total = podcast_entries | size %}
 <section class="pd" aria-label="فهرست پادکست‌ها">
   <div class="pd-head">
     <h1>پادکست فارسی را کشف کن</h1>
@@ -15,7 +16,7 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
   <hr class="pp-divider pp-divider-tight" aria-hidden="true">
   <div id="pd-chips" class="pd-chips" aria-label="انتخاب‌های فعال"></div>
   <div id="pd-results">
-    {% assign podcast_groups = site.podcasts | group_by: 'category' | sort: 'name' %}
+    {% assign podcast_groups = podcast_entries | group_by: 'category' | sort: 'name' %}
     {% for group in podcast_groups %}
     {% assign group_podcasts = group.items | sort: 'title' %}
     <section class="pd-group" data-cat="{{ group.name | escape }}" aria-label="{{ group.name | escape }}">
