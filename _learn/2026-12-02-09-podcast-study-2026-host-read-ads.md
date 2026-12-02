@@ -57,7 +57,7 @@ image: "/assets/img/learn/l-19f5096306.webp"
 
 در بخش دیگری از پژوهش، از شرکت‌کنندگان پرسیده شده از چه راه‌هایی پادکست‌های تازه را پیدا می‌کنند. آن‌ها می‌توانستند حداکثر سه گزینه انتخاب کنند.
 
-![نمودار راه‌های کشف پادکست‌های جدید در پژوهش The Podcast Study 2026؛ شبکه‌های اجتماعی با ۵۳ درصد پس از معرفی دوستان و خانواده با ۵۵ درصد قرار دارند.](https://barrettmedia.com/wp-content/uploads/2026/10/image-8-1024x567.png)
+![نمودار بازطراحی‌شده راه‌های کشف پادکست جدید بر اساس داده‌های The Podcast Study 2026.](/assets/img/learn/podcast-discovery-channels-study-2026.svg)
 
 <small>تصویر: نمودار منتشرشده در گزارش The Podcast Study 2026؛ منبع تصویر: Barrett Media / Strategic Solutions Research. <a href="https://barrettmedia.com/wp-content/uploads/2026/10/image-8-1024x567.png" target="_blank" rel="noopener noreferrer">مشاهده تصویر اصلی</a>.</small>
 
