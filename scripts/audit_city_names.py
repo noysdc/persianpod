@@ -130,7 +130,7 @@ def main():
         print(f"{item['kind']} | {item['path']} | {item['field']} | {item['value']} -> {suggestion}")
     for item in parse_errors:
         print(f"PARSE ERROR | {item['path']} | {item['error']}")
-    return 0
+    return 1 if issues or parse_errors else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
