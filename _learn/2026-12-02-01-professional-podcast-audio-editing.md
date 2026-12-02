@@ -20,51 +20,65 @@ image: /assets/images/learn/professional-podcast-audio-editing.webp
 
 ## آموزش ویدیویی؛ هفت ویدیوی مهدی آقایی
 
-مهدی آقایی، پادکستر و سازنده‌ی پادکست «آهنگساز»، این مجموعه ویدیویی را درباره‌ی ادیت صدا منتشر کرده است. در این بخش، هفت ویدیویی را که لینک مستقیم آن‌ها در اختیارمان قرار گرفته، به‌ترتیب قرار داده‌ایم. هر قسمت پخش‌کننده‌ی جداگانه دارد و می‌توانید همان‌جا تماشایش کنید.
+در این مجموعه، آموزش‌ها فقط به بریدن و چسباندن فایل صوتی محدود نمی‌شوند؛ از پاک‌سازی و پردازش صدای گوینده شروع می‌کنند، بعد به افکت‌گذاری و تدوین موسیقی می‌رسند و در پایان، طراحی صدا و خروجی نهایی پادکست را پوشش می‌دهند. ویدیوهای اول تا چهارم با نرم‌افزار **Studio One** ضبط شده‌اند. دو ویدیوی بعدی روی طراحی صدا و فضاسازی تمرکز دارند.
 
-### ویدیوی اول
+[مشاهده‌ی پلی‌لیست کامل آموزش‌ها در یوتیوب](https://youtube.com/playlist?list=PLFYpB3udeWn8iCZRxaLshhjAX8NZUD3Fy)
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/9p5lzJtfuZs" title="ویدیوی اول آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+### ۱. اکولایزر، نویزگیری و کمپرس صدا
 
-### ویدیوی دوم
+این قسمت برای زمانی مناسب است که فایل ضبط‌شده آماده‌ی تدوین است اما صدای گوینده هنوز به تمیزکاری و تنظیم نیاز دارد. مهدی آقایی در این آموزش سراغ کاهش نویز، استفاده از اکولایزر برای کنترل فرکانس‌های اضافی و کمپرسور برای مدیریت اختلاف بلندی صدا می‌رود.
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/OYtzjSrphnI" title="ویدیوی دوم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+**با دیدن این ویدیو یاد می‌گیرید:** چطور نویز پس‌زمینه را کاهش دهید، با EQ رنگ و وضوح صدا را اصلاح کنید و با کمپرسور اختلاف سطح جمله‌های آرام و بلند را کنترل کنید. این آموزش پایه‌ی خوبی برای ورود به مرحله‌ی میکس گفتار است.
 
-### ویدیوی سوم
+<iframe src="https://www.youtube-nocookie.com/embed/9p5lzJtfuZs" title="آموزش اکولایزر، نویزگیری و کمپرس صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/OsjBukasaqY" title="ویدیوی سوم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+### ۲. افکت‌های Reverb و Delay؛ چطور به صدا فضا بدهیم؟
 
-### ویدیوی چهارم
+بعد از تمیزکردن صدای گوینده، گاهی لازم است به آن عمق یا حس فضایی مشخصی بدهید. این ویدیو تفاوت Reverb و Delay را توضیح می‌دهد و کاربرد روش‌های Insert و Send و نمونه‌هایی مانند Room Reverb و Plate Reverb را نشان می‌دهد.
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/x-i42ZZ50Ms" title="ویدیوی چهارم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+**با دیدن این ویدیو یاد می‌گیرید:** چه زمانی از طنین یا Reverb استفاده کنید، Delay چه تفاوتی با آن دارد و چطور افکت را به شکل کنترل‌شده به صدا اضافه کنید. این تکنیک‌ها برای نریشن‌های نمایشی و بخش‌هایی که به فضاسازی نیاز دارند مفیدند؛ اما برای گفتار معمولی باید با احتیاط استفاده شوند تا وضوح کلمات از بین نرود.
 
-### ویدیوی پنجم
+<iframe src="https://www.youtube-nocookie.com/embed/OYtzjSrphnI" title="آموزش Reverb و Delay برای پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/85iNXChs37I" title="ویدیوی پنجم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+### ۳. تدوین موسیقی در پادکست و کار با Automation
 
-### ویدیوی ششم
+موسیقی در پادکست نباید صرفاً از ابتدا تا انتهای اپیزود پخش شود؛ باید با روایت هماهنگ باشد. در این قسمت، انتخاب موسیقی، واردکردن آن به پروژه، تنظیم بلندی و استفاده از Automation برای تغییر تدریجی سطح موسیقی و افکت آموزش داده می‌شود. بخش‌هایی مثل کوتاه‌کردن موسیقی، اتصال قطعات و جلوگیری از پایان ناگهانی آن هم در توضیحات ویدیو آمده‌اند.
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/xtoG4pewKUQ" title="ویدیوی ششم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+**با دیدن این ویدیو یاد می‌گیرید:** موسیقی را چطور زیر صدای راوی قرار دهید، در زمان صحبت آن را پایین بیاورید، در فاصله‌های مناسب بالا ببرید و با Automation تغییرات نرم و دقیق بسازید. برای پادکست‌های روایی و مستند که موسیقی نقش مهمی در انتقال حس دارد، این قسمت کاربرد زیادی دارد.
 
-### ویدیوی هفتم
+<iframe src="https://www.youtube-nocookie.com/embed/OsjBukasaqY" title="آموزش تدوین موسیقی و Automation در پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/ksSzc8Ya3co" title="ویدیوی هفتم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+### ۴. نهایی‌سازی، مسترینگ و خروجی گرفتن از پادکست
 
-[مشاهده‌ی پلی‌لیست کامل در یوتیوب](https://youtube.com/playlist?list=PLFYpB3udeWn8iCZRxaLshhjAX8NZUD3Fy)
+وقتی تدوین و میکس تمام شد، هنوز باید خروجی نهایی را کنترل و آماده‌ی انتشار کنید. این ویدیو سراغ نهایی‌سازی پروژه، مفهوم اعوجاج یا Distortion، استفاده از Limiter و Export می‌رود.
+
+**با دیدن این ویدیو یاد می‌گیرید:** چطور از بالا رفتن بیش از حد سطح صدا و ایجاد اعوجاج جلوگیری کنید، Limiter را در مرحله‌ی نهایی به کار ببرید و خروجی صوتی بگیرید. اگر معمولاً در مرحله‌ی خروجی گرفتن درباره‌ی تنظیمات یا بلندی نهایی فایل مطمئن نیستید، این آموزش برایتان مفید است.
+
+<iframe src="https://www.youtube-nocookie.com/embed/x-i42ZZ50Ms" title="آموزش مسترینگ و خروجی گرفتن پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### ۵. طراحی و ترکیب صدا؛ فضاسازی برای پادکست‌های نمایشی
+
+در این آموزش موضوع از پردازش صدای گوینده فراتر می‌رود و به ساختن فضای شنیداری می‌رسد. استفاده از افکت‌های صوتی و ترکیب آن‌ها می‌تواند به شنونده کمک کند محیط، موقعیت یا اتفاقی را که در روایت توصیف می‌شود بهتر تصور کند.
+
+**با دیدن این ویدیو یاد می‌گیرید:** چطور از افکت‌های صوتی برای ساختن فضای صحنه استفاده کنید و صداها را طوری کنار هم قرار دهید که به روایت کمک کنند. این روش برای پادکست‌های داستانی، مستندهای روایی و اپیزودهایی که بازسازی یک موقعیت یا محیط در آن‌ها اهمیت دارد، بسیار کاربردی است.
+
+<iframe src="https://www.youtube-nocookie.com/embed/85iNXChs37I" title="آموزش طراحی و ترکیب صدا برای پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### ۶. طراحی و ترکیب صدا برای پادکست؛ قسمت دوم
+
+این ویدیو ادامه‌ی موضوع فضاسازی و طراحی صداست. اگر قسمت قبل با مفهوم استفاده از افکت‌ها و ساخت فضای شنیداری آشنایتان کرده، این قسمت فرصت دیگری برای دنبال‌کردن این رویکرد و دیدن نمونه‌های بیشتر فراهم می‌کند.
+
+**با دیدن این ویدیو دنبال چه چیزی باشید؟** به انتخاب افکت متناسب با موقعیت، لایه‌بندی صداها و رابطه‌ی میان افکت و روایت توجه کنید. نکته‌ی مهم این است که افکت‌ها نباید صرفاً برای شلوغ‌کردن صدا اضافه شوند؛ هر صدا باید اطلاعاتی به شنونده بدهد یا حس و فضای روایت را تقویت کند.
+
+<iframe src="https://www.youtube-nocookie.com/embed/xtoG4pewKUQ" title="قسمت دوم آموزش طراحی و ترکیب صدا برای پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### ۷. نمونه‌ی کوتاه طراحی و ترکیب صدا
+
+این لینک، یک ویدیوی کوتاه ۴۵ ثانیه‌ای با عنوانی مشابه آموزش طراحی و ترکیب صداست. بنابراین بهتر است آن را به‌عنوان نمونه‌ی کوتاه یا مرور سریع این موضوع ببینید، نه یک جلسه‌ی آموزشی مفصل و مستقل.
+
+**برای چه نکته‌ای مفید است؟** می‌تواند یادآور این باشد که طراحی صدا فقط مخصوص پادکست نمایشی نیست؛ حتی در روایت‌های مستند هم انتخاب و ترکیب درست صداهای محیطی و افکت‌ها می‌تواند تجربه‌ی شنیدن را غنی‌تر کند.
+
+<iframe src="https://www.youtube-nocookie.com/embed/ksSzc8Ya3co" title="نمونه کوتاه طراحی و ترکیب صدا برای پادکست از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 این ویدیوها را در کنار راهنمای متنی ببینید؛ چون تماشای اجرای یک ابزار به‌تنهایی کافی نیست. باید بدانید آن ابزار چه مشکلی را حل می‌کند، چه زمانی نباید از آن استفاده کرد و از کجا بفهمید نتیجه بهتر شده است.
 
