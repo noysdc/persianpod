@@ -59,7 +59,7 @@ def main():
         for s in subs:
             if s in allowed:
                 sc[(cat, s)] += 1
-                sc_items[(cat, s)].append(f"{fm.get('title', path.stem)} [{path.name}]")
+                sc_items[(cat, s)].append(f"{fm.get('title', os.path.splitext(os.path.basename(path))[0])} [{os.path.basename(path)}]")
             else:
                 hint = f" (منظورت «{allowed_norm[norm(s)]}» بود؟)" if norm(s) in allowed_norm else ""
                 other = [c for c, l in cats.items() if s in l]
