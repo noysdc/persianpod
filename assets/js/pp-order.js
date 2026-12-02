@@ -2,7 +2,8 @@
    - هر روز به وقت تهران، برای هر scope یک ترتیب شبه‌تصادفی تازه ساخته می‌شود.
    - ترتیب در تمام طول روز و برای همه‌ی بازدیدکنندگان یکسان می‌ماند.
    - هر دسته و هر صفحه چرخه‌ی مستقل خودش را دارد.
-   - پادکست‌های فعال همیشه پیش از پادکست‌های غیرفعال می‌آیند.
+   - اولویت وضعیت ثابت است: فعال، غیرفعال، متوقف‌شده، نامشخص.
+   - چرخش روزانه فقط درون هر گروه وضعیت انجام می‌شود.
    - پادکست تازه هیچ برچسب، اولویت یا جایگاه ویژه‌ای ندارد. */
 (function () {
   "use strict";
@@ -35,17 +36,27 @@
     return String(p.slug || p.id || p._id || p.url || p.title || "");
   }
 
-  function isActive(p) {
-    if (p && p.status != null && String(p.status).trim() !== "") {
-      var status = String(p.status).trim().toLowerCase();
-      return status === "active" || status === "فعال";
-    }
-    if (p && typeof p._active === "boolean") return p._active;
-    if (p && typeof p._active === "string") {
+  function statusGroup(p) {
+    var raw = p && p.status != null ? String(p.status) : "";
+    if (!raw.trim() && p && p._status != null) raw = String(p._status);
+    var status = raw.trim().toLowerCase()
+      .replace(/[\\u064B-\\u065F\\u0670]/g, "")
+      .replace(/[\\u200c\\u200f\\u200e\\s_-]+/g, "");
+
+    if (status === "active" || status === "فعال") return "active";
+    if (status === "inactive" || status === "paused" || status === "غیرفعال") return "inactive";
+    if (status === "stopped" || status === "ended" || status === "متوقف" ||
+        status === "متوقفشده" || status === "تمامشده" || status === "پایانیافته") return "stopped";
+
+    /* سازگاری با داده‌های قدیمی که فقط پرچم فعال بودن را دارند. */
+    if (!status && p && p._active === true) return "active";
+    if (!status && p && p._active === false) return "inactive";
+    if (!status && p && typeof p._active === "string") {
       var flag = p._active.trim().toLowerCase();
-      return flag === "true" || flag === "active" || flag === "فعال";
+      if (flag === "true" || flag === "active" || flag === "فعال") return "active";
+      if (flag === "false" || flag === "inactive" || flag === "غیرفعال") return "inactive";
     }
-    return true;
+    return "unknown";
   }
 
   function isNew() { return false; }
@@ -62,13 +73,15 @@
 
   function order(list, scope) {
     scope = scope || "all";
-    var active = [], inactive = [];
+    var groups = { active: [], inactive: [], stopped: [], unknown: [] };
     list.forEach(function (p) {
-      if (isActive(p)) active.push(p);
-      else inactive.push(p);
+      groups[statusGroup(p)].push(p);
     });
-    return dailySort(active, scope + "|active", keyOf)
-      .concat(dailySort(inactive, scope + "|inactive", keyOf));
+    /* اولویت وضعیت ثابت است؛ چرخش روزانه فقط درون هر وضعیت انجام می‌شود. */
+    return dailySort(groups.active, scope + "|active", keyOf)
+      .concat(dailySort(groups.inactive, scope + "|inactive", keyOf))
+      .concat(dailySort(groups.stopped, scope + "|stopped", keyOf))
+      .concat(dailySort(groups.unknown, scope + "|unknown", keyOf));
   }
 
   function orderKeys(keys, scope) {
