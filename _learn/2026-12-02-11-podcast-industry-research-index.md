@@ -23,7 +23,7 @@ image: "/assets/img/learn/podcast-industry-research-2026.svg"
 ترتیب زیر از شناخت بازار و مخاطب شروع می‌شود، سپس به رشد و توزیع محتوا می‌رسد و در پایان سراغ تبلیغات و درآمدزایی می‌رود.
 
 ### ۱. تبلیغات با صدای میزبان چقدر بر تصمیم خرید اثر دارد؟
-<badge color="success">مقاله منتشرشده</badge>
+<badge color="success">ثبت‌شده در مخزن</badge>
 
 مرور The Podcast Study 2026 درباره خستگی مخاطبان از تعداد آگهی‌ها، تفاوت تبلیغ میزبان‌خوان با تبلیغ از پیش ضبط‌شده، علاقه به ارتباط مستقیم و راه‌های کشف پادکست.
 
@@ -94,7 +94,7 @@ The Podcast Atlas پنج قلمرو به‌هم‌پیوسته را بررسی �
 - نمونه بریتانیا: ۵٬۰۳۳ بزرگسال با نمونه وزن‌دهی‌شده
 - منبع مکمل: IAB / PwC Internet Advertising Revenue Report
 - [گزارش تبلیغات بریتانیا](https://soundsprofitable.com/research/uk-advertising-landscape-2026/)
-- [گزارش درآمد تبلیغات اینترنتی IAB / PwC](https://www.iab.com/)
+- [گزارش درآمد تبلیغات اینترنتی IAB / PwC](https://www.iab.com/wp-content/uploads/2026/04/IAB_PwC_Internet_Ad_Revenue_Report_Full_Year_2025_April_2026.pdf#page=24)
 
 ### ۹. چه کسانی بیشترین خرید را پس از شنیدن تبلیغات پادکست انجام می‌دهند؟
 <badge color="info">در صف نگارش</badge>
