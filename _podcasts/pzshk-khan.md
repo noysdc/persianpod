@@ -18,8 +18,8 @@ pi_id: 4354377
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: false
-published: false
+reviewed: true
+published: true
 ---
 
 # پزشک خان

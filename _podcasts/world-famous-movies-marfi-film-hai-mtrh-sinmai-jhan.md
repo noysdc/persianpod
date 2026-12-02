@@ -18,8 +18,8 @@ pi_id: 3567163
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: false
-published: false
+reviewed: true
+published: true
 ---
 
 # World Famous Movies معرفی فیلم های مطرح سینمای جهان
