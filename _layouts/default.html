@@ -23,8 +23,8 @@
 <meta property="og:description" content="{{ pp_desc | escape }}">
 <meta property="og:locale" content="fa_IR">
 {%- comment -%} تصویر پیش‌نمایش (تلگرام، واتساپ، توییتر...): صفحه‌ی هر پادکست عکس خودش را می‌گیرد (از seo-head)، همه‌ی صفحه‌های دیگر عکس خود پرشین‌پاد. بدون این تگ‌ها، تلگرام یکی از عکس‌های داخل صفحه را حدس می‌زند. {%- endcomment -%}
-{%- if page.collection == "learn" and page.image %}
-{%- assign pp_img = page.image -%}{%- unless pp_img contains "://" -%}{%- assign pp_img = pp_img | absolute_url -%}{%- endunless %}
+{%- if page.collection == "learn" %}
+{%- assign pp_img = page.image | default: '/assets/img/learn/learn-default-cover.svg' -%}{%- unless pp_img contains "://" -%}{%- assign pp_img = pp_img | absolute_url -%}{%- endunless %}
 <meta property="og:image" content="{{ pp_img }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ pp_img }}">
