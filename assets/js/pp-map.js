@@ -119,7 +119,7 @@
           return;
         }
         if (typeof value !== "string") return;
-        value.split(/\\s*(?:\\|\\||[,،])\\s*/).forEach(function (name) {
+        value.split(/\s*(?:\|\||[,،])\s*/).forEach(function (name) {
           name = name.trim();
           if (name && !rawCities.some(function (oldName) { return norm(oldName) === norm(name); })) rawCities.push(name);
         });
