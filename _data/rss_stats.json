@@ -16430,21 +16430,27 @@
     "status": "active"
   },
   "cool-talk-padkst-aamozsh-zban-kol-tak": {
-    "avg_gap_days": 32.0,
+    "avg_gap_days": 76.5,
     "avg_length": 23,
-    "episodes": 61,
-    "eps_365": 2,
-    "eps_90": 0,
+    "episodes": 62,
+    "eps_365": 3,
+    "eps_90": 1,
     "first_at": "2021-05-06",
     "first_year": 1400,
-    "last": "1405/05/11",
-    "last_at": "2026-08-02T18:35:53Z",
-    "last_link": "https://s3.castbox.fm/dc/29/4f/38893d45d8aae7b33eb3412937.mp3",
-    "last_title": "Cool Talk - Episode 72 (Sony Kills Physical Discs with Parmida Sabagh)",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T10:16:26Z",
+    "last_link": "https://s3.castbox.fm/ff/65/d0/9c157f49b493cf902a461c2906.mp3",
+    "last_title": "Cool Talk - Episode 73 (Heart of the Beast)",
     "max_length": 36,
     "median_length": 22,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/ff/65/d0/9c157f49b493cf902a461c2906.mp3",
+        "at": "2026-12-02T10:16:26Z",
+        "i": "https://s3.castbox.fm/86/6c/e9/78c6a0435fb80e23138bb34cab.jpg",
+        "t": "Cool Talk - Episode 73 (Heart of the Beast)"
+      },
       {
         "a": "https://s3.castbox.fm/dc/29/4f/38893d45d8aae7b33eb3412937.mp3",
         "at": "2026-08-02T18:35:53Z",
@@ -16486,15 +16492,15 @@
         "at": "2025-04-02T16:50:56Z",
         "i": "https://s3.castbox.fm/79/1b/85/59ea0442f8a67b1e0e2e88b8ac.jpg",
         "t": "Cool Talk - Episode 66 (Your Questions Part 2)"
-      },
-      {
-        "a": "https://s3.castbox.fm/ec/88/fa/9c9f0443d383d68ae1aaae38fa.mp3",
-        "at": "2025-02-18T09:41:19Z",
-        "i": "https://s3.castbox.fm/5c/6a/5c/d96ea14755a26738f0b9f7b865.jpg",
-        "t": "Cool Talk - Episode 65 (Your Questions)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T10:16:26Z",
+        "i": "https://s3.castbox.fm/86/6c/e9/78c6a0435fb80e23138bb34cab.jpg",
+        "link": "https://s3.castbox.fm/ff/65/d0/9c157f49b493cf902a461c2906.mp3",
+        "title": "Cool Talk - Episode 73 (Heart of the Beast)"
+      },
       {
         "at": "2026-08-02T18:35:53Z",
         "i": "https://s3.castbox.fm/61/f3/91/648b5941bfa11878b16ff1927e.jpg",
@@ -16506,12 +16512,6 @@
         "i": "https://s3.castbox.fm/fe/91/ac/f51a294f06b32bf8ee095f5705.jpg",
         "link": "https://s3.castbox.fm/a1/d2/2e/981f014708b3ebcb39ebf0ef25.mp3",
         "title": "Cool Talk - Episode 71 (How to Speak Better English)"
-      },
-      {
-        "at": "2025-11-12T17:50:55Z",
-        "i": "https://s3.castbox.fm/d8/7e/f0/0f32f74baab8e92ddec02fd971.jpg",
-        "link": "https://s3.castbox.fm/47/68/fb/7f730945668c7e121f534e5d64.mp3",
-        "title": "Cool Talk - Episode 70 (Voice Acting in English)"
       }
     ],
     "recent_30d": [
@@ -16526,7 +16526,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -73733,8 +73733,8 @@
     ],
     "recent_30d": [
       1,
-      2,
-      2,
+      3,
+      1,
       0,
       0,
       0,
