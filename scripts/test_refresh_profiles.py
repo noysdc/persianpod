@@ -153,7 +153,7 @@ class RichOutput(Base):
         self.assertIn("#پادکست_فارسی #تاریخ_ایران #شیراز", new)
         sp = R.system_prompt()
         self.assertIn("صفحه‌ی مرجع", sp)
-        self.assertIn("refresh-body-2", sp)
+        self.assertIn("refresh-body-3", sp)
 
 
 class Cascade(Base):
@@ -239,6 +239,42 @@ class OlderTitles(Base):
         self.assertTrue(info["older_titles"])
         self.assertIn(info["older_titles"][0], R.build_prompt(info, {}, ""))
         self.assertIn(R.norm(info["older_titles"][0]), R.norm(R.source_text(info)))
+
+
+class Polish(Base):
+    def setUp(self):
+        super().setUp()
+        self.old_polish = R.POLISH
+        R.POLISH = True
+
+    def tearDown(self):
+        R.POLISH = self.old_polish
+        super().tearDown()
+
+    def test_better_polish_replaces_draft(self):
+        s = GOOD["sections"][0]
+        better = {"hashtags": GOOD["hashtags"], "sections": [{**s, "text": s["text"] + " گفت‌وگو با مورخان و باستان‌شناسان در هر قسمت ادامه دارد و بازار وکیل نیز مرور می‌شود."}]}
+        outs = iter([GOOD, better])
+        self.go(gen=lambda p, m=None: next(outs))
+        self.assertIn("بازار وکیل نیز مرور", self.page.read_text(encoding="utf-8"))
+
+    def test_invalid_or_shorter_polish_keeps_draft(self):
+        short = {"hashtags": [], "sections": [{**GOOD["sections"][0], "text": "کوتاه " * 21}]}
+        outs = iter([GOOD, short])
+        self.go(gen=lambda p, m=None: next(outs))
+        new = self.page.read_text(encoding="utf-8")
+        self.assertIn("روایتی هفتگی از تاریخ", new)
+        self.assertNotIn("کوتاه کوتاه", new)
+
+    def test_polish_failure_keeps_draft(self):
+        calls = []
+        def f(p, m=None):
+            calls.append(1)
+            if len(calls) == 2:
+                raise R.QuotaExceeded("429")
+            return GOOD
+        self.go(gen=f)
+        self.assertIn("روایتی هفتگی از تاریخ", self.page.read_text(encoding="utf-8"))
 
 
 class Writing(Base):

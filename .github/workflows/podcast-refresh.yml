@@ -41,6 +41,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
       DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}   # اختیاری؛ برای مدل‌های «deepseek:نام-مدل»
+      REFRESH_POLISH: ${{ vars.REFRESH_POLISH }}   # اختیاری: 1 = دور دوم ویراستاری با قوی‌ترین مدل
       GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}   # اختیاری: زنجیره‌ی مدل‌ها با ویرگول، از سبک به قوی
       DRY: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.only != '') && 'true' || 'false' }}   # با only همیشه Dry Run
     steps:

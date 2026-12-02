@@ -58,7 +58,7 @@ THIN_OUTPUT_CHARS = 700
 PROMPTS = ROOT / "prompts"
 PROMPT_FILE = Path(os.getenv("REFRESH_PROMPT_FILE") or PROMPTS / "refresh-body-prompt.md")
 REFERENCE_FILE = Path(os.getenv("REFRESH_REFERENCE_FILE") or PROMPTS / "style-reference-noys.md")
-PROMPT_VERSION = "body-2"   # با عوض شدنِ پرامپت، صفحه‌ها در چرخه‌ی بعد دوباره نوشته می‌شوند
+PROMPT_VERSION = "body-3"   # با عوض شدنِ پرامپت، صفحه‌ها در چرخه‌ی بعد دوباره نوشته می‌شوند
 
 MIN_SOURCE_CHARS = 200      # کمتر از این، متن کافی برای نوشتن چیزی نیست
 MAX_EPISODES = 30
@@ -66,8 +66,9 @@ MAX_TITLES = 200          # عنوان همه‌ی قسمت‌ها برای «ن
 EP_DESC_CHARS = 700
 CHANNEL_DESC_CHARS = 4000
 BODY_CONTEXT_CHARS = 1500
-MAX_SECTIONS = 6
-MIN_TEXT, MAX_TEXT = 120, 1900
+MAX_SECTIONS = 7
+POLISH = os.getenv("REFRESH_POLISH", "").lower() in ("1", "true", "yes")   # دور دومِ ویراستاری با قوی‌ترین مدل زنجیره
+MIN_TEXT, MAX_TEXT = 120, 2000
 HYPE = re.compile("بهترین|برترین|محبوب‌ ?ترین|پربازدیدترین|پرمخاطب|پرشنونده|جایزه|برنده|رتبه‌ی اول|شماره‌ی? ?یک|معتبرترین|شناخته‌شده‌ترین|مشهورترین|معروف‌ترین|برجسته‌ترین")
 MAX_ATTEMPTS = 2            # فید خراب در همین چرخه حداکثر دو بار امتحان می‌شود
 
@@ -360,6 +361,19 @@ def dispatch(prompt, spec, keys):
     return gemini_call(prompt, keys["gemini"], name)
 
 
+def polish_prompt(prompt, draft):
+    return (prompt + "\n\n=== پیش‌نویس فعلی (خروجی دور اول) ===\n"
+            + json.dumps(draft, ensure_ascii=False, indent=1)
+            + """
+
+وظیفه‌ی این دور: ویراستار ارشد باش و همین پیش‌نویس را غنی‌تر و دقیق‌تر کن.
+- جمله‌های کلی و بی‌جزئیات را حذف یا با جزئیات مشخص از داده‌ی RSS جایگزین کن.
+- هر ادعایی که در داده‌ی RSS پشتوانه ندارد (نتیجه، سازوکار، صفت برای افراد، سال‌ها تجربه…) حذف شود.
+- اگر موضوع یا قسمتی در عنوان‌ها هست که در پیش‌نویس نیامده و به نقشه‌ی موضوعی می‌خورد، اضافه کن.
+- بخش‌های خوب را کوتاه نکن؛ ساختار، سرتیترهای مناسب و رعایت همه‌ی قواعد سخت حفظ شود.
+- خروجی همان شکل JSON باشد، با quotes عیناً از RSS برای هر بخش.""")
+
+
 def gemini_call(prompt, key, model=MODEL, timeout=120):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = json.dumps({
@@ -559,7 +573,7 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         secs, reasons = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
         total = sum(len(x["text"]) for x in secs)
         rich = len(src) >= RICH_SOURCE_CHARS or info["episode_total"] >= 20
-        want = 4 if rich and info["episode_total"] >= 20 else 2
+        want = 5 if info["episode_total"] >= 50 else 4 if rich and info["episode_total"] >= 20 else 2
         thin = rich and (len(secs) < want or total < want * 450)
         if secs and not (thin and not last):
             sections, resp, used_model = secs, got, m or ""
@@ -573,6 +587,21 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         sections, resp, used_model = fallback
     if not sections and calls == 0:
         raise QuotaExceeded("همه‌ی مدل‌ها پر شدند")   # هیچ مدلی جواب نداد
+    if sections and POLISH:
+        pm = next((m for m in reversed(live) if m not in dead), used_model)
+        try:
+            draft = {"sections": sections, "hashtags": (resp or {}).get("hashtags") or []}
+            got = generate(polish_prompt(prompt, draft), pm)
+            calls += 1
+            secs2, why2 = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
+            old_len = sum(len(x["text"]) for x in sections)
+            if secs2 and sum(len(x["text"]) for x in secs2) >= 0.8 * old_len:
+                sections, resp = secs2, got
+                notes.append(f"ویراستاری با {pm}: اعمال شد")
+            else:
+                notes.append(f"ویراستاری با {pm}: رد شد ({'؛ '.join(why2) or 'کوتاه‌تر از پیش‌نویس'})؛ پیش‌نویس ماند")
+        except (QuotaExceeded, GeminiFatal, RuntimeError):
+            notes.append(f"ویراستاری با {pm}: ناموفق؛ پیش‌نویس ماند")
     if not sections:
         ps["fp"] = fp
         return "rejected", "؛ ".join(notes) or "مدل بخشی پیشنهاد نکرد", None, calls
