@@ -74799,21 +74799,27 @@
     "status": "stopped"
   },
   "podcast-prchm-sfid": {
-    "avg_gap_days": 5.5,
-    "avg_length": 49,
-    "episodes": 185,
-    "eps_365": 67,
-    "eps_90": 25,
+    "avg_gap_days": 5.4,
+    "avg_length": 50,
+    "episodes": 186,
+    "eps_365": 68,
+    "eps_90": 26,
     "first_at": "2018-11-17",
     "first_year": 1397,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T04:00:00Z",
-    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0982e1becb6df492dee613",
-    "last_title": "طلاق از واشنگتن - پرونده انقلاب کوبا - قسمت ۹",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T03:56:56Z",
+    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0f97081e442140420b5e62",
+    "last_title": "خلیج خوک‌ها - پرونده انقلاب کوبا - قسمت ۱۰",
     "max_length": 102,
     "median_length": 42,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b0f97081e442140420b5e62/media.mp3",
+        "at": "2026-12-02T03:56:56Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796183790970-2a30a5b3-4237-4715-9e07-5dc0327e80fd.jpeg",
+        "t": "خلیج خوک‌ها - پرونده انقلاب کوبا - قسمت ۱۰"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b0982e1becb6df492dee613/media.mp3",
         "at": "2026-11-29T04:00:00Z",
@@ -74855,15 +74861,15 @@
         "at": "2026-11-08T04:00:00Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1793779200607-d64221be-902f-4a49-b8fe-b5d1f41eacf9.jpeg",
         "t": "تاریخ مرا تبرئه خواهد کرد - پرونده انقلاب کوبا - قسمت ۳"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6ae9f7c0b1966848f39455b1/media.mp3",
-        "at": "2026-11-04T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1793721921385-fbab0c65-5f2d-4762-9995-89bfd81b8d6c.jpeg",
-        "t": "مردم کوبا، بیدار شوید! - پرونده انقلاب کوبا - قسمت ۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T03:56:56Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796183790970-2a30a5b3-4237-4715-9e07-5dc0327e80fd.jpeg",
+        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0f97081e442140420b5e62",
+        "title": "خلیج خوک‌ها - پرونده انقلاب کوبا - قسمت ۱۰"
+      },
       {
         "at": "2026-11-29T04:00:00Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1795785409892-d2530183-43f8-4815-adc0-6180da39799a.jpeg",
@@ -74875,12 +74881,6 @@
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1795577507322-813966f0-2b6d-4bd1-b13a-8ed3c7065541.jpeg",
         "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b065743c2b756c55735da86",
         "title": "سال اول انقلاب - پرونده انقلاب کوبا - قسمت ۸"
-      },
-      {
-        "at": "2026-11-22T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1795073601046-e666b60d-bb65-48c4-a189-69b600566ea2.jpeg",
-        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6afea76b4312344565106935",
-        "title": "قطار زرهی- پرونده انقلاب کوبا - قسمت ۷"
       }
     ],
     "recent_30d": [
@@ -74890,12 +74890,12 @@
       7,
       7,
       2,
-      5,
-      8,
+      6,
+      7,
       7,
       8,
       9,
-      8
+      9
     ],
     "status": "active"
   },
@@ -74992,10 +74992,10 @@
       0,
       0,
       2,
-      4,
       5,
-      7,
-      9,
+      4,
+      8,
+      8,
       5
     ],
     "status": "active"
