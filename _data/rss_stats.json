@@ -21675,21 +21675,27 @@
     "status": "stopped"
   },
   "dktr-ali-saghbi": {
-    "avg_gap_days": 13.9,
+    "avg_gap_days": 13.4,
     "avg_length": 35,
-    "episodes": 161,
-    "eps_365": 26,
-    "eps_90": 8,
+    "episodes": 162,
+    "eps_365": 27,
+    "eps_90": 9,
     "first_at": "2020-06-13",
     "first_year": 1399,
     "last": "1405/09/11",
-    "last_at": "2026-12-02T10:06:55Z",
-    "last_link": "https://s3.castbox.fm/38/df/a7/c531b9433eaa734c3383e2d0cc.mp3",
-    "last_title": "پناهی برای اندیشیدن",
+    "last_at": "2026-12-02T10:14:54Z",
+    "last_link": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
+    "last_title": "ازدواج چیست؟",
     "max_length": 121,
-    "median_length": 54,
+    "median_length": 55,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
+        "at": "2026-12-02T10:14:54Z",
+        "i": "https://s3.castbox.fm/08/24/d4/0bca8a4872991d84c334e12f9b.jpg",
+        "t": "ازدواج چیست؟"
+      },
       {
         "a": "https://s3.castbox.fm/38/df/a7/c531b9433eaa734c3383e2d0cc.mp3",
         "at": "2026-12-02T10:06:55Z",
@@ -21731,15 +21737,15 @@
         "at": "2026-09-15T19:09:15Z",
         "i": "https://s3.castbox.fm/61/d8/90/6a524f4253b9349701a8a8cca8.jpg",
         "t": "رنگِ انتقام"
-      },
-      {
-        "a": "https://s3.castbox.fm/84/b5/1a/3c9d804a3c8e0817e6cc348f8a.mp3",
-        "at": "2026-09-10T10:09:41Z",
-        "i": "https://s3.castbox.fm/d0/97/a6/cd0f36490986169d9b6cac7f15.jpg",
-        "t": "...که راه، بسته می‌نمایدت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T10:14:54Z",
+        "i": "https://s3.castbox.fm/08/24/d4/0bca8a4872991d84c334e12f9b.jpg",
+        "link": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
+        "title": "ازدواج چیست؟"
+      },
       {
         "at": "2026-12-02T10:06:55Z",
         "i": "https://s3.castbox.fm/ab/1e/75/9383eb479890eb88dada54c64b.jpg",
@@ -21751,12 +21757,6 @@
         "i": "https://s3.castbox.fm/fc/58/1f/75a4014800a820319dce725527.jpg",
         "link": "https://s3.castbox.fm/73/2b/4d/7f7d13459092d4f99d1ee60623.mp3",
         "title": "خیانت یا رابطه خارج‌ ازدواج؟"
-      },
-      {
-        "at": "2026-11-06T19:48:22Z",
-        "i": "https://s3.castbox.fm/23/62/52/34a6f249dda6e140f26b5e1b0a.jpg",
-        "link": "https://s3.castbox.fm/10/e6/45/9e120d41aab8120d4c2ccfc3b2.mp3",
-        "title": "رنگِ رهایی"
       }
     ],
     "recent_30d": [
@@ -21771,7 +21771,7 @@
       2,
       3,
       2,
-      3
+      4
     ],
     "status": "active"
   },
@@ -102367,8 +102367,8 @@
     ],
     "recent_30d": [
       0,
-      1,
-      16,
+      2,
+      15,
       0,
       0,
       3,
