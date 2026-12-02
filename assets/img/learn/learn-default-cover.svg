@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">آموزش پادکست‌سازی پرشین‌پاد</title>
+<desc id="desc">کاور پیش‌فرض مطالب آموزشی پرشین‌پاد با تصویر انتزاعی میکروفون و موج صدا</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a18"/><stop offset=".55" stop-color="#1d302b"/><stop offset="1" stop-color="#0d1110"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff19a"/><stop offset="1" stop-color="#d9b94c"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#d8bd63" stop-opacity=".24"/><stop offset="1" stop-color="#d8bd63" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="865" cy="330" r="390" fill="url(#glow)"/>
+<g fill="none" stroke="#d8bd63" stroke-opacity=".14">
+  <circle cx="865" cy="330" r="245" stroke-width="2"/><circle cx="865" cy="330" r="205" stroke-width="1.5"/><circle cx="865" cy="330" r="165" stroke-width="1"/>
+</g>
+<g transform="translate(865 310)" fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-58" y="-150" width="116" height="220" rx="58" stroke-width="13"/>
+  <path d="M-105 8v22a105 105 0 0 0 210 0V8" stroke-width="13"/>
+  <path d="M0 135v58M-65 193h130" stroke-width="13"/>
+  <path d="M-27 -103v68M0 -125v112M27 -83v48" stroke-width="7" opacity=".75"/>
+</g>
+<g fill="none" stroke="#f0d879" stroke-linecap="round" opacity=".72">
+  <path d="M95 490h30l12-28 17 55 19-82 18 112 19-78 15 21h34" stroke-width="4"/>
+  <path d="M95 548h45m18 0h24m20 0h52" stroke-width="2" opacity=".35"/>
+</g>
+<g fill="#f6f3e8" font-family="Vazirmatn, Tahoma, sans-serif" text-anchor="end">
+  <text x="1090" y="92" font-size="25" fill="#d8bd63" letter-spacing="1">PERSIANPOD • LEARN</text>
+  <text x="1090" y="520" font-size="54" font-weight="700">آموزش پادکست‌سازی</text>
+  <text x="1090" y="570" font-size="25" fill="#c4cec7">دانش، ابزار و تجربه برای ساخت پادکست بهتر</text>
+</g>
+<path d="M95 610H1105" stroke="#d8bd63" stroke-opacity=".25" stroke-width="2"/>
+<circle cx="95" cy="610" r="5" fill="#d8bd63"/>
+</svg>
