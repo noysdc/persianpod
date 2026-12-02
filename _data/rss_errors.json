@@ -175,10 +175,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://bonyantakvin.ir/feed/podcast/sazandegi/"
   },
-  "laghri": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://aliazad.ir/feed/"
-  },
   "malino": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.malino.co/feed/podcast/malinopodcast/"
@@ -190,6 +186,10 @@
   "marktplatz-zban-aalmani-dr-aghtsad": {
     "error": "ParseError: syntax error: line 1, column 0",
     "rss": "https://rss.dw.com/xml/DKpodcast_marktplatz_per"
+  },
+  "mhsolat-danlodi": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
+    "rss": "https://sinasharifzadeh.com/category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%DB%8C/feed/"
   },
   "mjmoah-ha": {
     "error": "ValueError: no items in feed",
