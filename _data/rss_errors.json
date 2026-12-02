@@ -291,6 +291,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://ajalallah.com/category/sokhanraniha/akharinsokhanrani/revayat-ahd/feed/"
   },
+  "roan-diar": {
+    "error": "ValueError: no items in feed",
+    "rss": "https://feeds.acast.com/public/shows/683578a6998551779f1c96b1"
+  },
   "roanshnasi-aaramsh-lzt-o-aazadi-shkhsi-mhmd-amin-tajor": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
