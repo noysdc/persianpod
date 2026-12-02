@@ -65488,20 +65488,26 @@
   },
   "podcast-dndanpzshki-bistori": {
     "avg_gap_days": 11.6,
-    "avg_length": 80,
-    "episodes": 140,
-    "eps_365": 31,
-    "eps_90": 13,
+    "avg_length": 79,
+    "episodes": 141,
+    "eps_365": 32,
+    "eps_90": 14,
     "first_at": "2022-08-24",
     "first_year": 1401,
-    "last": "1405/08/30",
-    "last_at": "2026-11-21T09:55:19Z",
-    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori134",
-    "last_title": "بیستوری ۱۳۴| سپنج ۳| با حضور فیروزه گلسرخی و افشین قناد",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T10:54:57Z",
+    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori135",
+    "last_title": "بیستوری ۱۳۵| دکتر احمد حائریان؛ بنیانگذار دانشکده دندانپزشکی یزد",
     "max_length": 141,
     "median_length": 72,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b0ff904e95eb6702240ede8/media.mp3",
+        "at": "2026-12-02T10:54:57Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796208848363-957caf73-ae07-44e0-ab91-43873b29e41d.jpeg",
+        "t": "بیستوری ۱۳۵| دکتر احمد حائریان؛ بنیانگذار دانشکده دندانپزشکی یزد"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b016a874f7f96174deffd5b/media.mp3",
         "at": "2026-11-21T09:55:19Z",
@@ -65543,15 +65549,15 @@
         "at": "2026-10-24T16:08:49Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1792857111236-b6ae50ef-dbd6-4578-ad96-09844a4801c8.jpeg",
         "t": "بیستوری ۱۳۰| یادنامه شادروان جعفر دادمنش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6ad7c307cc6f9ca49a6e247d/media.mp3",
-        "at": "2026-10-20T19:37:43Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1792525003865-93e8d1cb-46b0-421a-8baa-bef28adc0099.jpeg",
-        "t": "بیستوری ۱۲۸| سپنج ۱| بسته پیشنهادی فرهنگ و هنر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T10:54:57Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796208848363-957caf73-ae07-44e0-ab91-43873b29e41d.jpeg",
+        "link": "https://shows.acast.com/bistoori/episodes/bistoori135",
+        "title": "بیستوری ۱۳۵| دکتر احمد حائریان؛ بنیانگذار دانشکده دندانپزشکی یزد"
+      },
       {
         "at": "2026-11-21T09:55:19Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1795254869482-2e0f4113-0178-403b-9838-543e002d6ea7.jpeg",
@@ -65563,12 +65569,6 @@
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1795187533912-bb90e67d-b8c0-40b2-9062-6b815ff0d80f.jpeg",
         "link": "https://shows.acast.com/bistoori/episodes/bistoori133",
         "title": "بیستوری ۱۳۳| دکتر ساندرا خدابنده لو| از دندانپزشکی عمومی تا امضای شخصی در دندانپزشکی زیبایی"
-      },
-      {
-        "at": "2026-11-12T17:20:45Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1794503850902-6c7822fe-2ec8-4d6b-a8dd-315197c3719f.jpeg",
-        "link": "https://shows.acast.com/bistoori/episodes/bistoori132",
-        "title": "بیستوری ۱۳۲| فرید هاشم نژاد: دندانسازی؛ چالشهای امروز و چشم انداز فردا"
       }
     ],
     "recent_30d": [
@@ -65583,7 +65583,7 @@
       2,
       2,
       8,
-      3
+      4
     ],
     "status": "active"
   },
@@ -94767,8 +94767,8 @@
       12,
       28,
       19,
-      18,
-      26,
+      19,
+      25,
       25
     ],
     "status": "active"

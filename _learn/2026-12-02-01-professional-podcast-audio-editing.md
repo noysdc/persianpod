@@ -1,7 +1,7 @@
 ---
 layout: learn-post
 title: "ادیت حرفه‌ای صدا برای پادکست؛ راهنمای عملی از فایل خام تا انتشار"
-description: "راهنمای کاربردی تدوین صدای پادکست؛ از مدیریت فایل و پاک‌سازی صدا تا برش، اکولایزر، کمپرسور، موسیقی، میکس، بلندی نهایی و کنترل کیفیت. همراه با پلی‌لیست آموزشی ۸ قسمتی مهدی آقایی."
+description: "راهنمای کاربردی تدوین صدای پادکست؛ از مدیریت فایل و پاک‌سازی صدا تا برش، اکولایزر، کمپرسور، موسیقی، میکس، بلندی نهایی و کنترل کیفیت. همراه با هفت ویدیوی آموزشی مهدی آقایی و لینک پلی‌لیست کامل."
 date: 2026-12-02 00:00:00 +0330
 permalink: /learn/professional-podcast-audio-editing/
 tags: ["آموزش", "پادکست", "ادیت صدا", "تدوین صدا", "میکس", "مسترینگ", "مهدی آقایی"]
@@ -16,17 +16,55 @@ image: /assets/images/learn/professional-podcast-audio-editing.webp
 
 اما حرفه‌ای‌بودن در ادیت به معنی استفاده از تعداد زیادی افکت نیست. اتفاقاً تدوین خوب معمولاً زمانی خودش را نشان می‌دهد که شنونده متوجه ابزارها نشود و فقط روایت را واضح، راحت و بدون خستگی دنبال کند.
 
-در این آموزش، مسیر تدوین یک اپیزود گفتاری را از ابتدا تا انتها مرور می‌کنیم. در کنار توضیحات، یک مجموعه ویدیویی هشت‌قسمتی از **مهدی آقایی** را هم قرار داده‌ایم تا بتوانید مفاهیم را به‌صورت تصویری دنبال کنید.
+در این آموزش، مسیر تدوین یک اپیزود گفتاری را از ابتدا تا انتها مرور می‌کنیم. در کنار توضیحات، هفت ویدیوی آموزشی از **مهدی آقایی** را هم قرار داده‌ایم تا بتوانید مفاهیم را به‌صورت تصویری دنبال کنید.
 
-## آموزش ویدیویی؛ مجموعه‌ی هشت‌قسمتی مهدی آقایی
+## آموزش ویدیویی؛ هفت ویدیوی مهدی آقایی
 
-مهدی آقایی، پادکستر و سازنده‌ی پادکست «آهنگساز»، این مجموعه ویدیویی را درباره‌ی ادیت صدا منتشر کرده است. پیشنهاد می‌کنیم ویدیوها را به‌ترتیب ببینید و هم‌زمان روی یک فایل صوتی واقعی تمرین کنید. پخش‌کننده‌ی زیر، پلی‌لیست را در خود صفحه نمایش می‌دهد؛ با انتخاب هر قسمت می‌توانید بین هر هشت ویدیو جابه‌جا شوید.
+مهدی آقایی، پادکستر و سازنده‌ی پادکست «آهنگساز»، این مجموعه ویدیویی را درباره‌ی ادیت صدا منتشر کرده است. در این بخش، هفت ویدیویی را که لینک مستقیم آن‌ها در اختیارمان قرار گرفته، به‌ترتیب قرار داده‌ایم. هر قسمت پخش‌کننده‌ی جداگانه دارد و می‌توانید همان‌جا تماشایش کنید.
+
+### ویدیوی اول
 
 <div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLFYpB3udeWn8iCZRxaLshhjAX8NZUD3Fy" title="آموزش ادیت صدا؛ پلی‌لیست هشت قسمتی مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/9p5lzJtfuZs" title="ویدیوی اول آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
 </div>
 
-[مشاهده‌ی مستقیم پلی‌لیست در یوتیوب](https://youtube.com/playlist?list=PLFYpB3udeWn8iCZRxaLshhjAX8NZUD3Fy)
+### ویدیوی دوم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/OYtzjSrphnI" title="ویدیوی دوم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+### ویدیوی سوم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/OsjBukasaqY" title="ویدیوی سوم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+### ویدیوی چهارم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/x-i42ZZ50Ms" title="ویدیوی چهارم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+### ویدیوی پنجم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/85iNXChs37I" title="ویدیوی پنجم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+### ویدیوی ششم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/xtoG4pewKUQ" title="ویدیوی ششم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+### ویدیوی هفتم
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin:1.2rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ksSzc8Ya3co" title="ویدیوی هفتم آموزش ادیت صدا از مهدی آقایی" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+</div>
+
+[مشاهده‌ی پلی‌لیست کامل در یوتیوب](https://youtube.com/playlist?list=PLFYpB3udeWn8iCZRxaLshhjAX8NZUD3Fy)
 
 این ویدیوها را در کنار راهنمای متنی ببینید؛ چون تماشای اجرای یک ابزار به‌تنهایی کافی نیست. باید بدانید آن ابزار چه مشکلی را حل می‌کند، چه زمانی نباید از آن استفاده کرد و از کجا بفهمید نتیجه بهتر شده است.
 
@@ -197,7 +235,7 @@ image: /assets/images/learn/professional-podcast-audio-editing.webp
 
 ## ۱۳. چطور با این آموزش‌ها واقعاً پیشرفت کنیم؟
 
-تماشای هشت ویدیو می‌تواند نقطه‌ی شروع خوبی باشد؛ اما مهارت ادیت با دیدن ویدیو به‌تنهایی شکل نمی‌گیرد. پیشنهاد می‌کنیم یک فایل خام پنج تا ده دقیقه‌ای انتخاب کنید و تمام مراحل را روی همان فایل انجام دهید.
+تماشای این هفت ویدیو می‌تواند نقطه‌ی شروع خوبی باشد؛ اما مهارت ادیت با دیدن ویدیو به‌تنهایی شکل نمی‌گیرد. پیشنهاد می‌کنیم یک فایل خام پنج تا ده دقیقه‌ای انتخاب کنید و تمام مراحل را روی همان فایل انجام دهید.
 
 برای تمرین، سه نسخه نگه دارید:
 
@@ -215,7 +253,7 @@ image: /assets/images/learn/professional-podcast-audio-editing.webp
 
 از ضبط و تدوین تمیز شروع کنید، پردازش را با احتیاط انجام دهید، موسیقی را در خدمت روایت نگه دارید و هیچ‌وقت کنترل کیفیت فایل خروجی را فراموش نکنید.
 
-از مهدی آقایی بابت تهیه و به‌اشتراک‌گذاری مجموعه‌ی آموزشی هشت‌قسمتی ادیت صدا سپاسگزاریم. امیدواریم این مجموعه و راهنمای همراه آن برای پادکسترهایی که می‌خواهند کیفیت تولیدشان را ارتقا دهند، مفید باشد.
+از مهدی آقایی بابت تهیه و به‌اشتراک‌گذاری مجموعه‌ی آموزشی ادیت صدا سپاسگزاریم. امیدواریم این مجموعه و راهنمای همراه آن برای پادکسترهایی که می‌خواهند کیفیت تولیدشان را ارتقا دهند، مفید باشد.
 
 ---
 
