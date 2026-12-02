@@ -111,15 +111,21 @@
     var countryCount = {}, provCount = {}, provCities = {}, countryCities = {};
     podcasts.forEach(function (p) {
       var iso = p.country ? nameToIso[norm(p.country)] : "";
-      var city = p.city ? cityMap[norm(p.city)] : null;
-      if (city) {
+      var rawCities = Array.isArray(p.cities) ? p.cities : (p.city ? [p.city] : []);
+      var provinceSeen = {};
+      rawCities.forEach(function (cityName) {
+        var cityKey = norm(cityName), city = cityMap[cityKey];
+        if (!city) return;
         city.count++;
         if (!iso) iso = city.iso || "";
         if (city.prov >= 0 && (iso === "IR" || city.iso === "IR")) {
-          provCount[city.prov] = (provCount[city.prov] || 0) + 1;
-          (provCities[city.prov] = provCities[city.prov] || {})[norm(p.city)] = 1;
+          if (!provinceSeen[city.prov]) {
+            provCount[city.prov] = (provCount[city.prov] || 0) + 1;
+            provinceSeen[city.prov] = true;
+          }
+          (provCities[city.prov] = provCities[city.prov] || {})[cityKey] = 1;
         }
-      }
+      });
       if (iso) { countryCount[iso] = (countryCount[iso] || 0) + 1; (countryCities[iso] = countryCities[iso] || {})[norm(p.country || "")] = 1; }
     });
 

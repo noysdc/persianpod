@@ -1,0 +1,35 @@
+name: Audit podcast city names
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "scripts/audit_city_names.py"
+      - "_podcasts/**"
+      - "_data/cities.yml"
+  pull_request:
+    paths:
+      - "scripts/audit_city_names.py"
+      - "_podcasts/**"
+      - "_data/cities.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Audit every podcast location
+        run: python scripts/audit_city_names.py --report city-audit-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: city-audit-report
+          path: city-audit-report.json
+          if-no-files-found: ignore

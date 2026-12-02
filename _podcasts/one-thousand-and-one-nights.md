@@ -11,7 +11,7 @@ status: "فعال"
 language: "فارسی"
 creator: "سعید حسین نژاد"
 country: "ایران"
-city: "قائمشهر"
+city: "قائم‌شهر"
 start_year: 1405
 episode_count: "100"
 frequency: "روزانه"

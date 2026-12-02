@@ -12,7 +12,7 @@
     </div>
   </div>
   <p class="pp-map-hint" id="pp-map-hint" aria-live="polite">کشورهای سبز پادکستر دارند. با کلیک روی هر کشور، فهرست همان کشور باز می‌شود.</p>
-  <div id="pp-map" class="pp-map" data-map="{{ '/assets/data/pp-map-data.json' | relative_url }}" data-podcasts="{{ '/podcasts.json' | relative_url }}"></div>
+  <div id="pp-map" class="pp-map" data-map="{{ '/assets/data/pp-map-data.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-podcasts="{{ '/podcasts.json' | relative_url }}?v={{ site.time | date: '%s' }}"></div>
   <div id="pp-map-tip" class="pp-map-tip" role="status" hidden></div>
   <script id="pp-cities" type="application/json">{{ site.data.cities | jsonify }}</script>
 </section>

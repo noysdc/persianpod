@@ -91,7 +91,14 @@
     p._subs = subs.map(norm);
     p._tags = tags.map(norm);
     p._creator = norm(p.creator);
-    p._hay = norm([p.title, p.description, p.category, subs.join(" "), p.city, p.country, p.creator, p.language, tags.join(" ")].join(" "));
+    var rawCities = Array.isArray(p.cities) ? p.cities : (p.cities ? [p.cities] : (p.city ? [p.city] : []));
+    var citySeen = {};
+    p._cities = rawCities.map(function (v) { return String(v == null ? "" : v).trim(); }).filter(function (v) {
+      var k = norm(v); if (!k || citySeen[k]) return false; citySeen[k] = true; return true;
+    });
+    p._cityKeys = p._cities.map(norm);
+    p.city = p.city || p._cities[0] || "";
+    p._hay = norm([p.title, p.description, p.category, subs.join(" "), p._cities.join(" "), p.city, p.country, p.creator, p.language, tags.join(" ")].join(" "));
     p._lastAt = p.last_at ? Date.parse(p.last_at) || null : null;
     p._rnd = Math.random();
     p._new = window.PPOrder ? window.PPOrder.isNew(p) : false;     // اولین قسمت کمتر از ۳ ماه پیش
@@ -105,7 +112,11 @@
   /* شهرها وابسته به کشور: با انتخاب کشور فقط شهرهای همان کشور نمایش داده می‌شوند */
   function fillCities() {
     var c = els.country ? els.country.value : "", keep = els.city.value, seen = {};
-    data.forEach(function (p) { if (p.city && (!c || p.country === c)) seen[p.city] = 1; });
+    data.forEach(function (p) {
+      (p._cities || (p.city ? [p.city] : [])).forEach(function (name) {
+        if (name && (!c || p.country === c)) seen[name] = 1;
+      });
+    });
     var names = Object.keys(seen).sort(collator.compare);
     els.city.innerHTML = '<option value="">همه</option>';
     fill(els.city, names);
@@ -151,10 +162,11 @@
     if (f.recent) {                                        // قسمت جدید در N روز اخیر
       if (!p._lastAt || Date.now() - p._lastAt > f.recent * 864e5) return false;
     }
-    if (f.city && p.city !== f.city) return false;
+    if (f.city && (p._cityKeys || (p.city ? [norm(p.city)] : [])).indexOf(norm(f.city)) === -1) return false;
     if (f.country && p.country !== f.country) return false;
     if (f.geo) {                                           // کلیک روی نقشه
-      var okGeo = (f.geo.cities && f.geo.cities.indexOf(norm(p.city)) !== -1) ||
+      var podcastCities = p._cityKeys || (p.city ? [norm(p.city)] : []);
+      var okGeo = (f.geo.cities && f.geo.cities.some(function (name) { return podcastCities.indexOf(norm(name)) !== -1; })) ||
                   (f.geo.countries && f.geo.countries.indexOf(norm(p.country)) !== -1);
       if (!okGeo) return false;
     }
