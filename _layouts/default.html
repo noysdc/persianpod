@@ -113,7 +113,7 @@
  </div>
 </div>
 
-{% assign podcast_entries = site.podcasts | where_exp: 'p', 'p.permalink == nil or p.slug' %}
+{% assign podcast_entries = site.podcasts | where_exp: 'p', 'p.slug != nil' %}
 {% assign cat_names = podcast_entries | map: 'category' | compact | uniq | sort %}
 <div class="pp-shell{% if page.filters %} has-filters{% endif %}">
   <aside class="pp-side" aria-label="کنار صفحه">
