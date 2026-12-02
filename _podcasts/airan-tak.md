@@ -30,7 +30,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [مصطفی مهرآیین | جامعه-حکومت ناخوش (بخش اول)](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/7d7b12b5-1d1a-4870-b6cf-5c169d67de9e/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [مصطفی مهرآیین | جامعه-حکومت ناخوش (بخش دوم)](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/4e3542cc-eb61-41d4-bfa0-01320938c323/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [قسمت ۵۵ | نظریه شکست  در جنگ با آمریکا | دیاکو حسینی](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/35bde3f3-6942-4b10-b1be-9172aec0da19/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [دیاکو حسینی | نظریه شکست  در جنگ با آمریکا](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/35bde3f3-6942-4b10-b1be-9172aec0da19/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
