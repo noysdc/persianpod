@@ -41076,8 +41076,8 @@
       0,
       0,
       0,
-      59,
-      141
+      60,
+      140
     ],
     "status": "active"
   },
@@ -63215,21 +63215,27 @@
     "status": "active"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.4,
-    "avg_length": 46,
-    "episodes": 184,
-    "eps_365": 44,
-    "eps_90": 15,
+    "avg_gap_days": 8.3,
+    "avg_length": 47,
+    "episodes": 185,
+    "eps_365": 45,
+    "eps_90": 16,
     "first_at": "2024-04-12",
     "first_year": 1403,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T09:00:00Z",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T10:00:00Z",
     "last_link": "https://thothpodcast.com/",
-    "last_title": "فصل پنجم - اساطیر هند - رامایانا : پایان",
+    "last_title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026",
     "max_length": 90,
     "median_length": 39,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b0f3be71e44214042eebb9b/media.mp3",
+        "at": "2026-12-02T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
+        "t": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b06f3cd13595908a811ae59/media.mp3",
         "at": "2026-11-29T09:00:00Z",
@@ -63271,15 +63277,15 @@
         "at": "2026-11-04T17:18:52Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1793812516639-57684bd1-e5d9-49d1-ab66-e2d69cca4958.jpeg",
         "t": "گیلگمش - مقدمه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6ae5dc4f497ef148b854d5c1/media.mp3",
-        "at": "2026-10-31T12:17:19Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1793448846908-bd94dc85-83af-45b2-b8ed-d02820ca2f80.jpeg",
-        "t": "خانه ای تازه برای تحوت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
+      },
       {
         "at": "2026-11-29T09:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795617602487-0f921b54-daad-4996-bc8a-fe6fccc78e66.jpeg",
@@ -63291,12 +63297,6 @@
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795507093805-24336767-b96f-4155-ad1b-71f2d8e30d30.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "فصل پنجم - اساطیر هند - رامایانا : آزادی 2"
-      },
-      {
-        "at": "2026-11-19T14:36:04Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795098430516-e3af3902-8857-4632-9fb6-b4eaaf988348.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "فصل پنجم - اساطیر هند - رامایانا : آزادی 1"
       }
     ],
     "recent_30d": [
@@ -63311,7 +63311,7 @@
       5,
       4,
       4,
-      7
+      8
     ],
     "status": "active"
   },
@@ -83279,20 +83279,25 @@
   },
   "radio-hosh": {
     "avg_gap_days": 0.8,
-    "avg_length": 14,
-    "episodes": 48,
-    "eps_365": 48,
-    "eps_90": 48,
+    "avg_length": 15,
+    "episodes": 49,
+    "eps_365": 49,
+    "eps_90": 49,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T10:53:04Z",
-    "last_link": "https://share.transistor.fm/s/70212a1f",
-    "last_title": "‏‫TrojanMaxxing: کاشت در پشتی پنهان در مدل هوش مصنوعی با ویرایش وزن‌ها‬",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T10:05:06Z",
+    "last_link": "https://share.transistor.fm/s/816c229e",
+    "last_title": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/816c229e/e3a74c8c.mp3",
+        "at": "2026-12-02T10:05:06Z",
+        "t": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬"
+      },
       {
         "a": "https://media.transistor.fm/70212a1f/4f2c863f.mp3",
         "at": "2026-11-30T10:53:04Z",
@@ -83327,14 +83332,14 @@
         "a": "https://media.transistor.fm/474b57dc/5516d9c1.mp3",
         "at": "2026-11-20T10:43:16Z",
         "t": "‏‫Microsoft Copilot در Ignite 2026: هوش مصنوعی ساخته‌شده برای کار‬"
-      },
-      {
-        "a": "https://media.transistor.fm/b3968057/5678bef1.mp3",
-        "at": "2026-11-19T11:09:01Z",
-        "t": "‏‫KPMG: عامل‌های هوش مصنوعی در حسابرسی بهتر از حسابداران سؤال پرسیدند‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T10:05:06Z",
+        "link": "https://share.transistor.fm/s/816c229e",
+        "title": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬"
+      },
       {
         "at": "2026-11-30T10:53:04Z",
         "link": "https://share.transistor.fm/s/70212a1f",
@@ -83344,11 +83349,6 @@
         "at": "2026-11-27T12:30:02Z",
         "link": "https://share.transistor.fm/s/02d9c352",
         "title": "‏‫هوش مصنوعی و درمان بیماری‌ها: سایت Diseases Cured by AI زیر ذره‌بین‬"
-      },
-      {
-        "at": "2026-11-25T22:26:37Z",
-        "link": "https://share.transistor.fm/s/f99a3da1",
-        "title": "‏‫فرضیه ریمان و هوش مصنوعی: ماجرای اثبات و سهم واقعی AI‬"
       }
     ],
     "recent_30d": [
@@ -83363,7 +83363,7 @@
       0,
       0,
       24,
-      24
+      25
     ],
     "status": "active"
   },

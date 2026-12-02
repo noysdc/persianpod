@@ -26,9 +26,9 @@ published: true
 رادیو هوش هر روز داغ‌ترین خبر دنیای هوش مصنوعی را، از مدل‌های تازه و مقاله‌های پژوهشی تا ابزارهای برنامه‌نویسی و تحولات شرکت‌های بزرگ، در یک گفت‌وگوی 20 تا 45 دقیقه‌ای به زبان فارسی بررسی می‌کند. گویندگان این برنامه انسان نیستند؛ صداها با هوش مصنوعی (Google NotebookLM) ساخته شده‌اند و اپیزودها به‌صورت خودکار از منابع عمومی تهیه می‌شوند. نسخهٔ انگلیسی این برنامه با نام Radio Hoosh منتشر می‌شود.
 
 ## تازه‌ترین قسمت‌ها
+- [‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬](https://share.transistor.fm/s/816c229e){:target="_blank" rel="noopener"}
 - [‏‫TrojanMaxxing: کاشت در پشتی پنهان در مدل هوش مصنوعی با ویرایش وزن‌ها‬](https://share.transistor.fm/s/70212a1f){:target="_blank" rel="noopener"}
 - [‏‫هوش مصنوعی و درمان بیماری‌ها: سایت Diseases Cured by AI زیر ذره‌بین‬](https://share.transistor.fm/s/02d9c352){:target="_blank" rel="noopener"}
-- [‏‫فرضیه ریمان و هوش مصنوعی: ماجرای اثبات و سهم واقعی AI‬](https://share.transistor.fm/s/f99a3da1){:target="_blank" rel="noopener"}
 
 ---
 
