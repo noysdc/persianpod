@@ -3,13 +3,13 @@
    قاعده‌ها
    1) چرخش دایره‌ای روزانه (به وقت تهران): ترتیب پایه‌ی هر گروه ثابت است (بر اساس هش شناسه) و
       نقطه‌ی شروع هر روز یک گام جلو می‌رود. برای همه‌ی بازدیدکننده‌های یک روز ترتیب یکسان است.
-   2) فقط پادکست‌هایی که وضعیت صریحاً active دارند در چرخه‌ی فعال‌ها هستند.
-      تمام وضعیت‌های دیگر (از جمله inactive، paused و stopped) در چرخه‌ی جداگانه‌ی انتهایی می‌مانند.
-   3) مرز دو گروه هرگز جابه‌جا نمی‌شود؛ چرخش یک گروه روی گروه دیگر اثر ندارد.
+   2) چهار وضعیت در چهار چرخه‌ی مستقل قرار می‌گیرند: active، inactive، stopped و unknown.
+   3) ترتیب گروه‌ها ثابت است: فعال، غیرفعال، متوقف، نامشخص؛ هیچ چرخه‌ای از مرز گروه خود عبور نمی‌کند.
    scope: نام صفحه/دسته؛ برای اینکه ترتیب هر دسته مستقل باشد. */
 (function () {
   "use strict";
   var STEP = 6, KEY_STEP = 3;
+  var STATUS_ORDER = ["active", "inactive", "stopped", "unknown"];
 
   function hash(s) {                                   // FNV-1a ۳۲ بیتی
     s = String(s);
@@ -27,20 +27,26 @@
   }
   function keyOf(p) { return String(p.slug || p.id || p._id || p.url || p.title || ""); }
 
-  function isActive(p) {
-    // اگر status موجود باشد، فقط active (یا معادل فارسی آن) فعال محسوب می‌شود.
-    // عمداً از Boolean(value) استفاده نمی‌کنیم؛ چون رشته‌ی "false" و "inactive" هم truthy هستند.
-    if (p && p.status != null && String(p.status).trim() !== "") {
-      var status = String(p.status).trim().toLowerCase();
-      return status === "active" || status === "فعال";
-    }
-    // سازگاری با داده‌های آماده‌شده‌ی صفحه‌ی فهرست
-    if (p && typeof p._active === "boolean") return p._active;
+  function normalizeStatus(value) {
+    var s = String(value == null ? "" : value).trim().toLowerCase()
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[\u200c\u200f\u200e\s_-]+/g, "");
+    if (s === "active" || s === "فعال") return "active";
+    if (s === "inactive" || s === "paused" || s === "غیرفعال") return "inactive";
+    if (s === "stopped" || s === "ended" || s === "متوقف" || s === "متوقفشده" || s === "تمامشده" || s === "پایانیافته") return "stopped";
+    return "unknown";
+  }
+
+  function statusOf(p) {
+    if (p && p.status != null && String(p.status).trim() !== "") return normalizeStatus(p.status);
+    if (p && p._status != null && String(p._status).trim() !== "") return normalizeStatus(p._status);
+    if (p && typeof p._active === "boolean") return p._active ? "active" : "inactive";
     if (p && typeof p._active === "string") {
       var flag = p._active.trim().toLowerCase();
-      return flag === "true" || flag === "active" || flag === "فعال";
+      if (flag === "true" || flag === "active" || flag === "فعال") return "active";
+      if (flag === "false" || flag === "inactive" || flag === "غیرفعال") return "inactive";
     }
-    return true; // نبودن وضعیت، مانند قبل، فعال در نظر گرفته می‌شود.
+    return "unknown";
   }
 
   function isNew() { return false; }
@@ -63,16 +69,13 @@
 
   function order(list, scope) {
     scope = scope || "all";
-    var active = [], inactive = [];
-    list.forEach(function (p) {
-      if (isActive(p)) active.push(p);
-      else inactive.push(p);
-    });
+    var groups = { active: [], inactive: [], stopped: [], unknown: [] };
+    list.forEach(function (p) { groups[statusOf(p)].push(p); });
 
-    // دو چرخش کاملاً مستقل: هیچ عضو گروه غیرفعال وارد چرخه‌ی فعال‌ها نمی‌شود.
-    var activeOrder = rotate(base(active), scope + "|active", STEP);
-    var inactiveOrder = rotate(base(inactive), scope + "|inactive", STEP);
-    return activeOrder.concat(inactiveOrder);
+    // هر وضعیت چرخه‌ی روزانه‌ی مستقل دارد؛ ترتیب چهار گروه همیشه ثابت می‌ماند.
+    return STATUS_ORDER.reduce(function (result, status) {
+      return result.concat(rotate(base(groups[status]), scope + "|" + status, STEP));
+    }, []);
   }
 
   function orderKeys(keys, scope) {
