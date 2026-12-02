@@ -1,7 +1,7 @@
 name: 04 Build draft pages [auto, daily]
 on:
   schedule:
-    - cron: "17 2 * * *"      # هر روز ۰۲:۱۷ UTC = ۰۵:۴۷ تهران (دقیقه‌ی غیرشلوغ؛ ساعت‌های رند گاهی اجرا نمی‌شوند)
+    - cron: "17 2 * * *"      # هر روز ۰۲:۱۷ UTC = ۰۵:۴۷ تهران
   workflow_dispatch:
     inputs:
       mode:
@@ -33,7 +33,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      # اختیاری: اگر این سه secret را بسازی، اعلان مستقیم از ایمیل خودت فرستاده می‌شود (وگرنه از Issue)
       SMTP_USER: ${{ secrets.SMTP_USER }}
       SMTP_PASS: ${{ secrets.SMTP_PASS }}
       MAIL_TO: ${{ secrets.MAIL_TO }}
@@ -43,7 +42,18 @@ jobs:
         with:
           node-version: 22
       - name: نصب sharp
+        if: ${{ inputs.mode != 'approve' }}
         run: npm install sharp --no-save --no-package-lock
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.mode == 'approve' }}
+        with:
+          python-version: "3.12"
+      - name: نصب PyYAML برای اعتبارسنجی
+        if: ${{ inputs.mode == 'approve' }}
+        run: pip install pyyaml
+      - name: اعتبارسنجی دسته و زیردسته‌ی پیش‌نویس‌ها
+        if: ${{ inputs.mode == 'approve' }}
+        run: python scripts/validate_categories.py --folder _drafts --include-unpublished
       - name: ساخت پادکست‌های جدید
         if: ${{ inputs.mode != 'approve' }}
         run: node scripts/pi-build-pages.mjs
@@ -71,7 +81,6 @@ jobs:
           fi
           git config user.name "persianpod-bot"
           git config user.email "persianpod-bot@users.noreply.github.com"
-          # فایل‌های تازه‌ی drafts را برای اعلان ایمیلی ثبت کن (قبل از git add)
           git ls-files --others --exclude-standard -- _drafts > "$RUNNER_TEMP/new-drafts.txt" || true
           git add -A _podcasts _drafts _blocked assets/img/podcasts _data/pi
           if git diff --cached --quiet; then
@@ -80,7 +89,6 @@ jobs:
             exit 0
           fi
           git commit -m "data: به‌روزرسانی پادکست‌ها"
-          # ربات RSS هر ۱۰ دقیقه کامیت می‌کند؛ بدون rebase این push در اجراهای طولانی رد می‌شد و drafts گم می‌شدند
           for i in 1 2 3 4 5; do
             git pull --rebase && git push && exit 0
             echo "تلاش $i برای push ناموفق بود؛ دوباره..."
