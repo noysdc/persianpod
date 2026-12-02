@@ -79826,20 +79826,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 211,
-    "episodes": 160,
-    "eps_365": 160,
-    "eps_90": 160,
+    "avg_length": 213,
+    "episodes": 161,
+    "eps_365": 161,
+    "eps_90": 161,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T03:43:11Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-4-e3t8c3s",
-    "last_title": "Rambod, Holakou Part 4",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T01:16:51Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Pichdad--Amir-Part-1-e3tcn9e",
+    "last_title": "Pichdad, Amir Part 1",
     "max_length": 251,
-    "median_length": 119,
+    "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130489070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2Fd0dab760-eb9f-0df4-8e32-d400d7d3e404.mp3",
+        "at": "2026-12-02T01:16:51Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174059470-a1d9bdab8d9a58.jpg",
+        "t": "Pichdad, Amir Part 1"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/130346556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Ff6ddac1d-5863-d766-720f-5c93bfb85366.mp3",
         "at": "2026-11-30T03:43:11Z",
@@ -79881,15 +79887,15 @@
         "at": "2026-11-27T19:26:51Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795807517922-af3a915f4c76f.jpg",
         "t": "Ladjevardi, Ghassem"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130224490/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2Fd2be21c0-e2be-003d-5b36-cec4463c42cf.mp3",
-        "at": "2026-11-27T17:23:52Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1795800216651-d3e661f5d02e3.jpg",
-        "t": "Ladjevardi, Mahmoud"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T01:16:51Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174059470-a1d9bdab8d9a58.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Pichdad--Amir-Part-1-e3tcn9e",
+        "title": "Pichdad, Amir Part 1"
+      },
       {
         "at": "2026-11-30T03:43:11Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796010059498-999a4d61794ec8.jpg",
@@ -79901,12 +79907,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009930915-aac3658888fdd.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-3-e3t8c11",
         "title": "Rambod, Holakou Part 3"
-      },
-      {
-        "at": "2026-11-30T03:38:35Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009783855-8508b5829797b.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rambod--Holakou-Part-2-e3t8btg",
-        "title": "Rambod, Holakou Part 2"
       }
     ],
     "recent_30d": [
@@ -79921,7 +79921,7 @@
       0,
       0,
       10,
-      150
+      151
     ],
     "status": "active"
   },
