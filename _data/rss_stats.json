@@ -35640,8 +35640,8 @@
       0,
       0,
       3,
-      11,
-      6
+      12,
+      5
     ],
     "status": "active"
   },
@@ -36208,7 +36208,7 @@
       }
     ],
     "recent_30d": [
-      31,
+      30,
       16,
       0,
       0,
@@ -43787,8 +43787,8 @@
       }
     ],
     "recent_30d": [
-      167,
-      35,
+      168,
+      34,
       46,
       0,
       0,
@@ -47577,7 +47577,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 37,
+    "eps_90": 36,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -47666,8 +47666,8 @@
       0,
       0,
       0,
-      18,
-      23,
+      19,
+      22,
       10,
       4
     ],
@@ -50515,21 +50515,27 @@
     "status": "stopped"
   },
   "majnoone-modern-padkst-mjnon-mdrn": {
-    "avg_gap_days": 7.0,
+    "avg_gap_days": 5.8,
     "avg_length": 40,
-    "episodes": 33,
-    "eps_365": 4,
-    "eps_90": 4,
+    "episodes": 34,
+    "eps_365": 5,
+    "eps_90": 5,
     "first_at": "2021-05-21",
     "first_year": 1400,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T00:10:08Z",
-    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34",
-    "last_title": "Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک",
+    "last": "1405/09/11",
+    "last_at": "2026-12-02T19:34:46Z",
+    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e35",
+    "last_title": "Majnoone Modern - E35 - زندگی شخصی مایکل کین",
     "max_length": 87,
-    "median_length": 32,
+    "median_length": 31,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6b1072d6ea5951cae9cc1d16/media.mp3",
+        "at": "2026-12-02T19:34:46Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796239824877-8612612e-51d1-42a9-90e2-1a0370b7496b.jpeg",
+        "t": "Majnoone Modern - E35 - زندگی شخصی مایکل کین"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6b0e106040016c65377682ff/media.mp3",
         "at": "2026-12-01T00:10:08Z",
@@ -50571,15 +50577,15 @@
         "at": "2023-02-10T02:36:26Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467440054-1ad2e506-2740-472e-8d6a-947bc1888ac7.jpeg",
         "t": "Majnoone Modern - E28 - نمایش جلاپاد قسمت پنجم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/63c7a014be165a0011f15aca/media.mp3",
-        "at": "2023-01-18T07:30:28Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467494236-669e2dd6-da3c-4ae2-a90d-7763f82af542.jpeg",
-        "t": "Majnoone Modern - E27 - نمایش جلاپاد قسمت چهارم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-02T19:34:46Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796239824877-8612612e-51d1-42a9-90e2-1a0370b7496b.jpeg",
+        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e35",
+        "title": "Majnoone Modern - E35 - زندگی شخصی مایکل کین"
+      },
       {
         "at": "2026-12-01T00:10:08Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796083687909-cf9af9ee-cb70-407c-b345-aed819dbd9af.jpeg",
@@ -50591,12 +50597,6 @@
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794873220666-6c9a8cd0-f722-4ca1-a773-5c1cdb99b99e.jpeg",
         "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e33",
         "title": "Majnoone Modern - E33 - زندگی‌ و آثار استیون اسپیلبرگ"
-      },
-      {
-        "at": "2026-11-12T06:40:57Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794465601250-582641b9-ff79-4819-b680-9f7985a979e4.jpeg",
-        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e32",
-        "title": "Majnoone Modern - E32 - شیوه های هنری عباس کیارستمی"
       }
     ],
     "recent_30d": [
@@ -50611,7 +50611,7 @@
       0,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
@@ -71020,7 +71020,7 @@
     "avg_length": 44,
     "episodes": 68,
     "eps_365": 28,
-    "eps_90": 15,
+    "eps_90": 14,
     "first_at": "2025-01-19",
     "first_year": 1403,
     "last": "1405/09/07",
@@ -71109,8 +71109,8 @@
       0,
       0,
       2,
-      6,
-      5,
+      7,
+      4,
       6,
       4
     ],
