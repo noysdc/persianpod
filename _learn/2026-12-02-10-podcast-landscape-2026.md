@@ -7,7 +7,7 @@ permalink: /learn/podcast-landscape-2026/
 source: "Sounds Profitable؛ The Podcast Landscape 2026 / Edison Research at SSRS؛ The Podcast Consumer 2026"
 source_url: "https://soundsprofitable.com/research/the-podcast-landscape-2026-part-one-core-podcast-metrics/"
 tags: ["پژوهش پادکست", "مخاطب پادکست", "پادکست ویدئویی", "آمار پادکست", "بازاریابی پادکست"]
-image: "/assets/img/learn/podcast-landscape-2026-cover.svg"
+image: "/assets/img/learn/podcast-landscape-2026-cover.webp"
 ---
 
 # پادکست در سال ۲۰۲۶؛ مخاطبان هنوز گوش می‌دهند یا حالا تماشا می‌کنند؟
@@ -28,7 +28,7 @@ image: "/assets/img/learn/podcast-landscape-2026-cover.svg"
 
 این اعداد نشان می‌دهند پادکست در آمریکا دیگر رسانه‌ای محدود به گروه کوچکی از علاقه‌مندان نیست. با این حال، رسیدن به ۷۴ درصد به معنی آن نیست که سه‌چهارم مردم شنونده دائمی‌اند؛ عدد ۳۹ درصد برای مصرف هفتگی، تصویر دقیق‌تری از مخاطب فعال‌تر می‌دهد.
 
-![نمودار شاخص‌های اصلی مصرف پادکست در آمریکا در سال ۲۰۲۶؛ ۷۴ درصد تجربه مصرف، ۵۵ درصد مصرف در ماه گذشته و ۳۹ درصد مصرف هفتگی.](/assets/img/learn/podcast-landscape-2026-chart.svg)
+![نمودار شاخص‌های اصلی مصرف پادکست در آمریکا در سال ۲۰۲۶؛ ۷۴ درصد تجربه مصرف، ۵۵ درصد مصرف در ماه گذشته و ۳۹ درصد مصرف هفتگی.](/assets/img/learn/podcast-landscape-2026-chart.webp)
 
 <small>منبع داده: Sounds Profitable، گزارش The Podcast Landscape 2026، منتشرشده در ۱ اکتبر ۲۰۲۶. نمودار برای این مقاله بر اساس داده‌های گزارش بازطراحی شده است.</small>
 
