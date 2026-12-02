@@ -101,7 +101,7 @@
     p._hay = norm([p.title, p.description, p.category, subs.join(" "), p._cities.join(" "), p.city, p.country, p.creator, p.language, tags.join(" ")].join(" "));
     p._lastAt = p.last_at ? Date.parse(p.last_at) || null : null;
     p._rnd = Math.random();
-    p._new = window.PPOrder ? window.PPOrder.isNew(p) : false;     // اولین قسمت کمتر از ۳ ماه پیش
+    p._new = window.PPOrder ? window.PPOrder.isNew(p) : false;     // اولویت ویژه‌ی پادکست تازه غیرفعال است
     return p;
   }
   function unique(key) {
@@ -235,7 +235,7 @@
     if (mode === "alpha") l.sort(function (a, b) { return collator.compare(a.title, b.title); });
     else if (mode === "eps") l.sort(function (a, b) { return (b._ep || 0) - (a._ep || 0); });
     else if (mode === "new") l.sort(function (a, b) { return (b._yr || 0) - (a._yr || 0); });
-    else if (window.PPOrder) l = window.PPOrder.order(l, "home:" + (cat || "all") + (sub ? "/" + sub : ""));   // چرخش روزانه، فعال‌ها اول، جدیدها جلو
+    else if (window.PPOrder) l = window.PPOrder.order(l, "home:" + (cat || "all") + (sub ? "/" + sub : ""));   // ترتیب تصادفی روزانه، فعال‌ها اول؛ بدون اولویت برای پادکست‌های تازه
     else l.sort(function (a, b) { return a._rnd - b._rnd; });
     return l;
   }
@@ -486,8 +486,7 @@
         initialGroups[p._cat].push(p);
       });
       if (f.sort === "random" && window.PPOrder) {
-        initialOrder.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
-        initialOrder.sort(function (a, b) { return catRank[a] - catRank[b]; });
+        initialOrder = window.PPOrder.orderKeys(initialOrder, "home:categories");
         initialOrder.forEach(function (c) { initialGroups[c] = window.PPOrder.order(initialGroups[c], "home:" + c); });
       } else initialOrder.sort(collator.compare);
       $(".pd-group[data-cat]", out).forEach(function (section) {
@@ -517,8 +516,7 @@
         groups[p._cat].push(p);
       });
       if (f.sort === "random" && window.PPOrder) {
-        order.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
-        order.sort(function (a, b) { return catRank[a] - catRank[b]; });
+        order = window.PPOrder.orderKeys(order, "home:categories");
         order.forEach(function (c) { groups[c] = window.PPOrder.order(groups[c], "home:" + c); });
       } else order.sort(function (a, b) { return f.sort === "random" ? catRank[a] - catRank[b] : collator.compare(a, b); });
       out.innerHTML = order.map(function (c, idx) {

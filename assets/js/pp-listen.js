@@ -1,7 +1,7 @@
 /* PersianPod: صفحه‌ی «گوش بده»
    - پلیر اصلی: پخش مستقیم قسمت‌های اخیر (فیلد eps در podcasts.json)؛ اگر نبود، به embed قدیمی برمی‌گردد.
    - پلیرها مثل پادکست‌ها دسته‌بندی دارند: ردیف افقی برای هر دسته، با نام کلیک‌پذیر.
-   - ترتیب دسته‌ها و پلیرها در هر بار باز شدن صفحه عوض می‌شود. */
+   - ترتیب دسته‌ها و پلیرها هر روز به‌صورت تصادفی تغییر می‌کند و در طول همان روز ثابت می‌ماند. */
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -187,8 +187,7 @@
       var groups = {}, order = [];
       list.forEach(function (p) { if (!groups[p._cat]) { groups[p._cat] = []; order.push(p._cat); } groups[p._cat].push(p); });
       if (window.PPOrder) {
-        order.forEach(function (c) { if (catRank[c] == null) catRank[c] = rnd(); });
-        order.sort(function (a, b) { return catRank[a] - catRank[b]; });   // ترتیب دسته‌ها: تصادفی با هر لود صفحه
+        order = window.PPOrder.orderKeys(order, "listen:categories");
         order.forEach(function (c) { groups[c] = window.PPOrder.order(groups[c], "listen:" + c); });
       } else order.sort(function (a, b) { return catRank[a] - catRank[b]; });
       out.innerHTML = order.map(function (c, idx) {
@@ -371,7 +370,8 @@
         if (nav && nav.type === "reload" && want) { want = ""; history.replaceState(null, "", location.pathname + (qs0(u))); }
       } catch (e) {}
       var qs = u.get("category"); if (qs) { var n = norm(qs); data.some(function (p) { if (norm(p._cat) === n) { cat = p._cat; return true; } }); }
-      var first = data.filter(function (p) { return p.id === want; })[0] || data[Math.floor(rnd() * data.length)];
+      var first = data.filter(function (p) { return p.id === want; })[0] ||
+        (window.PPOrder ? window.PPOrder.order(data, "listen:featured")[0] : data[Math.floor(rnd() * data.length)]);
       render(); select(first, false);
     })
     .catch(function () { stage.innerHTML = '<p class="pd-empty">بارگذاری فهرست انجام نشد. صفحه را دوباره باز کنید.</p>'; });
