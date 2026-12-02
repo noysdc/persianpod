@@ -4,6 +4,7 @@ title: "آنتناپاد چیست؟ راهنمای استفاده از یک پا
 description: "با AntennaPod آشنا شوید؛ پادکست‌پلیر رایگان و متن‌باز اندروید برای جست‌وجو و دنبال‌کردن پادکست‌ها، افزودن فید RSS، دانلود خودکار و مدیریت قسمت‌ها."
 date: 2026-12-02 00:00:00 +0330
 permalink: /learn/antennapod-podcast-player/
+image: /assets/img/learn/antennapod-podcast-player.webp
 tags: ["آموزش", "پادکست", "پادکست پلیر", "AntennaPod", "اندروید", "RSS", "نرم‌افزار آزاد"]
 ---
 
