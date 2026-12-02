@@ -6,6 +6,7 @@ date: 2026-12-02 00:00:00 +0330
 permalink: /learn/professional-podcast-audio-editing/
 tags: ["آموزش", "پادکست", "ادیت صدا", "تدوین صدا", "میکس", "مسترینگ", "مهدی آقایی"]
 image_alt: "میز کار تدوین صدا با هدفون استودیویی، میکسر و موج صوتی"
+image: /assets/images/learn/professional-podcast-audio-editing.webp
 ---
 
 # ادیت حرفه‌ای صدا برای پادکست
