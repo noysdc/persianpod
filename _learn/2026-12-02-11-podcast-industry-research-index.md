@@ -7,7 +7,7 @@ permalink: /learn/podcast-industry-research/
 source: "مجموعه منابع پژوهشی: Sounds Profitable، Edison Research at SSRS، RSS.com، IAB و Barrett Media"
 source_url: "https://soundsprofitable.com/research/"
 tags: ["پژوهش پادکست", "صنعت پادکست", "آمار پادکست", "بازاریابی پادکست", "درآمدزایی"]
-image: "/assets/img/learn/podcast-industry-research-2026.svg"
+image: "/assets/img/learn/podcast-industry-research-2026-cover.webp"
 ---
 
 # پژوهش‌های صنعت پادکست؛ گزارش‌های جهانی و تحلیل برای پادکسترهای فارسی
