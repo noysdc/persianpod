@@ -7,6 +7,7 @@ permalink: /learn/podcast-study-2026-host-read-ads/
 source: "Barrett Media؛ Garrett Searight، The Podcast Study 2026"
 source_url: "https://barrettmedia.com/2026/10/13/the-podcast-study-host-read-ads/"
 tags: ["پژوهش پادکست", "تبلیغات", "اسپانسر", "درآمدزایی", "بازاریابی پادکست", "مخاطب"]
+image: "/assets/img/learn/l-19f5096306.webp"
 ---
 
 # پژوهش ۲۰۲۶ درباره پادکست؛ تبلیغ با صدای میزبان چقدر اثرگذار است؟
