@@ -18021,21 +18021,27 @@
     "status": "stopped"
   },
   "darvag": {
-    "avg_gap_days": 11.2,
-    "avg_length": 37,
-    "episodes": 40,
-    "eps_365": 31,
-    "eps_90": 3,
+    "avg_gap_days": 11.7,
+    "avg_length": 38,
+    "episodes": 41,
+    "eps_365": 32,
+    "eps_90": 4,
     "first_at": "2025-05-16",
     "first_year": 1404,
-    "last": "1405/08/15",
-    "last_at": "2026-11-06T12:31:59Z",
-    "last_link": "https://rss.com/podcasts/darvagpodcast/3298962",
-    "last_title": "داستان کوتاه نامیرا، اثر بورخس",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T11:02:52Z",
+    "last_link": "https://rss.com/podcasts/darvagpodcast/3378424",
+    "last_title": "اودیسئوس، نینگیو، آرگوس و دیگران",
     "max_length": 113,
-    "median_length": 33,
+    "median_length": 35,
     "min_length": 17,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/361953/3378424/darvagpodcast/2026_12_03_11_00_18_27bff2f9-f7a1-48e9-a739-449fedc05852.mp3",
+        "at": "2026-12-03T11:02:52Z",
+        "i": "https://media.rss.com/darvagpodcast/ep_cover_20261203_105921_a15d0fdcea6f6eb5897c26aa194edb54.jpg",
+        "t": "اودیسئوس، نینگیو، آرگوس و دیگران"
+      },
       {
         "a": "https://content.rss.com/episodes/361953/3298962/darvagpodcast/2026_11_06_10_46_42_ebbbc1d3-eb55-4881-bd3e-09358bf4774c.mp3",
         "at": "2026-11-06T12:31:59Z",
@@ -18077,15 +18083,15 @@
         "at": "2026-06-18T07:34:02Z",
         "i": "https://media.rss.com/darvagpodcast/ep_cover_20260618_070610_4040aac511e2f9031c629340f3b771b5.jpg",
         "t": "بریل‌های ناگزیر"
-      },
-      {
-        "a": "https://content.rss.com/episodes/361953/2898572/darvagpodcast/2026_06_08_19_23_40_1d748e40-d98c-45a8-a784-3564ad592e3f.mp3",
-        "at": "2026-06-08T19:26:21Z",
-        "i": "https://media.rss.com/darvagpodcast/ep_cover_20260608_070602_ffdddbd30bfdfb38df333b93db87fc35.jpg",
-        "t": "روایت حافظه‌ای برای فراموشی قسمت بیستم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T11:02:52Z",
+        "i": "https://media.rss.com/darvagpodcast/ep_cover_20261203_105921_a15d0fdcea6f6eb5897c26aa194edb54.jpg",
+        "link": "https://rss.com/podcasts/darvagpodcast/3378424",
+        "title": "اودیسئوس، نینگیو، آرگوس و دیگران"
+      },
       {
         "at": "2026-11-06T12:31:59Z",
         "i": "https://media.rss.com/darvagpodcast/ep_cover_20261106_123139_6979ed77164be2950c9f51d3421385f2.jpg",
@@ -18097,12 +18103,6 @@
         "i": "https://media.rss.com/darvagpodcast/ep_cover_20261015_113829_5c520c4fcb28e9dc8334e3266362c1b5.jpg",
         "link": "https://rss.com/podcasts/darvagpodcast/3236992",
         "title": "گناهکاران (Sinners)؛ خون، بلوز و سایه‌های تاریخ"
-      },
-      {
-        "at": "2026-09-17T19:07:34Z",
-        "i": "https://media.rss.com/darvagpodcast/ep_cover_20260917_190715_233b4b3ad0320c782a2e657eef6c65bf.jpg",
-        "link": "https://rss.com/podcasts/darvagpodcast/3160278",
-        "title": "نقد و بررسی داستان دژاوو"
       }
     ],
     "recent_30d": [
@@ -18117,7 +18117,7 @@
       2,
       1,
       1,
-      1
+      2
     ],
     "status": "active"
   },
