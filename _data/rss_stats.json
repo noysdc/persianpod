@@ -3565,7 +3565,7 @@
     "avg_length": 3,
     "episodes": 54,
     "eps_365": 31,
-    "eps_90": 13,
+    "eps_90": 12,
     "first_at": "2025-06-27",
     "first_year": 1404,
     "last": "1405/09/06",
@@ -3654,8 +3654,8 @@
       1,
       4,
       4,
-      4,
       5,
+      4,
       4,
       4
     ],
@@ -43793,8 +43793,8 @@
       0,
       0,
       9,
-      65,
-      58,
+      66,
+      57,
       53,
       63,
       50,
@@ -93860,19 +93860,25 @@
   "sayeroshan": {
     "avg_gap_days": 7.3,
     "avg_length": 4,
-    "episodes": 19,
-    "eps_365": 19,
-    "eps_90": 10,
+    "episodes": 20,
+    "eps_365": 20,
+    "eps_90": 11,
     "first_at": "2026-07-17",
     "first_year": 1405,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T17:27:08Z",
-    "last_link": "https://rss.com/podcasts/sayehroshan/3359382",
-    "last_title": "(پل عابر پیاده (ایستادن بالای جریان زندگی",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T17:30:00Z",
+    "last_link": "https://rss.com/podcasts/sayehroshan/3379855",
+    "last_title": "پشت‌بام (نزدیک‌ترین نقطه به آسمان)",
     "max_length": 8,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/394852/3379855/sayehroshan/2026_12_03_08_02_48_5cf950ad-d65c-4c35-bde4-4d6ae4711d22.mp3",
+        "at": "2026-12-03T17:30:00Z",
+        "i": "https://media.rss.com/sayehroshan/ep_cover_20261203_080244_53738020f0154761588350689a1206ef.jpg",
+        "t": "پشت‌بام (نزدیک‌ترین نقطه به آسمان)"
+      },
       {
         "a": "https://content.rss.com/episodes/394852/3359382/sayehroshan/2026_11_26_17_26_33_f92a043b-41d6-4fbf-8763-dc6110a26d2a.mp3",
         "at": "2026-11-26T17:27:08Z",
@@ -93914,15 +93920,15 @@
         "at": "2026-10-15T17:30:00Z",
         "i": "https://media.rss.com/sayehroshan/ep_cover_20261015_070639_8be35ccf7237141d51977c7ecb5288ff.jpg",
         "t": "نیمکت پارک (شاهد صبور عبور)"
-      },
-      {
-        "a": "https://content.rss.com/episodes/394852/3208653/sayehroshan/2026_10_05_15_06_54_34d520fd-7bed-4244-8500-7af576c4e1ec.mp3",
-        "at": "2026-10-08T17:30:00Z",
-        "i": "https://media.rss.com/sayehroshan/ep_cover_20261005_150647_f0362fab8f50bcdbb044fd66792439ff.jpg",
-        "t": "بالکن (مرز میان خانه و شهر)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T17:30:00Z",
+        "i": "https://media.rss.com/sayehroshan/ep_cover_20261203_080244_53738020f0154761588350689a1206ef.jpg",
+        "link": "https://rss.com/podcasts/sayehroshan/3379855",
+        "title": "پشت‌بام (نزدیک‌ترین نقطه به آسمان)"
+      },
       {
         "at": "2026-11-26T17:27:08Z",
         "i": "https://media.rss.com/sayehroshan/ep_cover_20261126_172627_a3028d16431782edd6294bcd782397b4.jpg",
@@ -93934,12 +93940,6 @@
         "i": "https://media.rss.com/sayehroshan/ep_cover_20261119_090702_7d2c9ef7a5c52d0868d337c2c94e3922.jpg",
         "link": "https://rss.com/podcasts/sayehroshan/3335598",
         "title": "زیرزمین (بایگانی فراموش شده ها)"
-      },
-      {
-        "at": "2026-11-12T17:30:00Z",
-        "i": "https://media.rss.com/sayehroshan/ep_cover_20261112_132135_f8d91d886f46e91ee7c7010f09eba87e.jpg",
-        "link": "https://rss.com/podcasts/sayehroshan/3314531",
-        "title": "آسانسور (جعبه‌ی معلق سکوت های اجباری)"
       }
     ],
     "recent_30d": [
@@ -93954,7 +93954,7 @@
       5,
       2,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -102073,18 +102073,18 @@
       }
     ],
     "recent_30d": [
-      118,
+      117,
       28,
       84,
       0,
       0,
       8,
-      92,
-      79,
+      93,
+      78,
       109,
       80,
-      80,
-      70
+      81,
+      69
     ],
     "status": "active"
   },
@@ -104159,8 +104159,8 @@
     ],
     "recent_30d": [
       23,
-      20,
-      25,
+      21,
+      24,
       0,
       5,
       16,
