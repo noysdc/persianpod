@@ -64771,19 +64771,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.8,
     "avg_length": 13,
-    "episodes": 64,
-    "eps_365": 64,
-    "eps_90": 64,
+    "episodes": 65,
+    "eps_365": 65,
+    "eps_90": 65,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T12:21:51Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b100d5f887354fcc35260f4",
-    "last_title": "از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ پرسونا و مخاطب محتوا",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T09:31:54Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b11370b84e4ae079414aca4",
+    "last_title": "از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم چهارم؛ نیاز مخاطب؛ بازاریابی و محتوا",
     "max_length": 115,
-    "median_length": 12,
+    "median_length": 13,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b11370b84e4ae079414aca4/media.mp3",
+        "at": "2026-12-03T09:31:54Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796290259850-0be68aa8-6df4-4481-84cf-8037608436f4.jpeg",
+        "t": "از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم چهارم؛ نیاز مخاطب؛ بازاریابی و محتوا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b100d5f887354fcc35260f4/media.mp3",
         "at": "2026-12-02T12:21:51Z",
@@ -64825,15 +64831,15 @@
         "at": "2026-11-28T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494963388-4fb8e230-689e-4781-9980-5ff599b4e3e5.jpeg",
         "t": "Toyota #5 | (1952 - 1957) داستان تویوتا؛ از فرهنگ کایزن تا خارج شدن از ژاپن"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b0511c0ced26bb723b3a972/media.mp3",
-        "at": "2026-11-27T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494200889-ecc61c4e-3719-48d1-9ef2-8a5562f42124.jpeg",
-        "t": "Toyota #4 | (1941 - 1952) داستان تویوتا؛ نبرد برای بقا در جنگ و خداحافظی با بنیان‌گذار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T09:31:54Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796290259850-0be68aa8-6df4-4481-84cf-8037608436f4.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b11370b84e4ae079414aca4",
+        "title": "از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم چهارم؛ نیاز مخاطب؛ بازاریابی و محتوا"
+      },
       {
         "at": "2026-12-02T12:21:51Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796214067723-d4632c6c-8f39-41a3-8e23-bf6bed8193ef.jpeg",
@@ -64845,12 +64851,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796213905044-62d2b401-c5f4-4512-9a2d-da5d568a9507.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b100cb685a2d798d731d02e",
         "title": "از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم اول؛ چرایی تولید محتوا"
-      },
-      {
-        "at": "2026-12-01T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795499144413-47017836-128b-4e58-806c-709dff8aaf54.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b05255d062dc4efc000971b",
-        "title": "Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری"
       }
     ],
     "recent_30d": [
@@ -64865,7 +64865,7 @@
       0,
       0,
       34,
-      30
+      31
     ],
     "status": "active"
   },
