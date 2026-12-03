@@ -27,20 +27,25 @@
   }
   function keyOf(p) { return String(p.slug || p.id || p._id || p.url || p.title || ""); }
 
-  function isActive(p) {
-    // اگر status موجود باشد، فقط active (یا معادل فارسی آن) فعال محسوب می‌شود.
-    // عمداً از Boolean(value) استفاده نمی‌کنیم؛ چون رشته‌ی "false" و "inactive" هم truthy هستند.
-    if (p && p.status != null && String(p.status).trim() !== "") {
-      var status = String(p.status).trim().toLowerCase();
-      return status === "active" || status === "فعال";
+  function statusOf(p) {
+    var raw = p && (p._status || p.status);
+    if (raw == null || String(raw).trim() === "") {
+      if (p && typeof p._active === "boolean") return p._active ? "active" : "unknown";
+      if (p && typeof p._active === "string") {
+        var flag = p._active.trim().toLowerCase();
+        if (flag === "true" || flag === "active" || flag === "فعال") return "active";
+        if (flag === "false") return "unknown";
+      }
+      return "unknown";
     }
-    // سازگاری با داده‌های آماده‌شده‌ی صفحه‌ی فهرست
-    if (p && typeof p._active === "boolean") return p._active;
-    if (p && typeof p._active === "string") {
-      var flag = p._active.trim().toLowerCase();
-      return flag === "true" || flag === "active" || flag === "فعال";
-    }
-    return true; // نبودن وضعیت، مانند قبل، فعال در نظر گرفته می‌شود.
+    var s = String(raw).trim().toLowerCase()
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[\u200c\u200f\u200e\s_-]+/g, "");
+    if (s === "active" || s === "فعال") return "active";
+    if (s === "inactive" || s === "paused" || s === "غیرفعال") return "inactive";
+    if (s === "stopped" || s === "ended" || s === "متوقف" || s === "متوقفشده" ||
+        s === "تمامشده" || s === "پایانیافته") return "stopped";
+    return "unknown";
   }
 
   function isNew() { return false; }
@@ -63,16 +68,18 @@
 
   function order(list, scope) {
     scope = scope || "all";
-    var active = [], inactive = [];
+    var active = [], inactive = [], stopped = [];
     list.forEach(function (p) {
-      if (isActive(p)) active.push(p);
-      else inactive.push(p);
+      var status = statusOf(p);
+      if (status === "active") active.push(p);
+      else if (status === "inactive") inactive.push(p);
+      else stopped.push(p); // stopped و unknown همیشه بعد از غیرفعال‌ها
     });
 
-    // دو چرخش کاملاً مستقل: هیچ عضو گروه غیرفعال وارد چرخه‌ی فعال‌ها نمی‌شود.
-    var activeOrder = rotate(base(active), scope + "|active", STEP);
-    var inactiveOrder = rotate(base(inactive), scope + "|inactive", STEP);
-    return activeOrder.concat(inactiveOrder);
+    // سه چرخه‌ی مستقل؛ مرز وضعیت‌ها در هیچ روزی جابه‌جا نمی‌شود.
+    return rotate(base(active), scope + "|active", STEP)
+      .concat(rotate(base(inactive), scope + "|inactive", STEP))
+      .concat(rotate(base(stopped), scope + "|stopped", STEP));
   }
 
   function orderKeys(keys, scope) {
