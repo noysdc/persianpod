@@ -20,13 +20,13 @@
       if (u.protocol !== "http:" && u.protocol !== "https:") return "";
       u.hash = "";
       if (!keepQuery) u.search = "";
-      u.pathname = u.pathname.replace(/\\/+$/, "") || "/";
+      u.pathname = u.pathname.replace(/\/+$/, "") || "/";
       return (u.origin + u.pathname + (keepQuery ? u.search : "")).toLowerCase();
     } catch (_) { return ""; }
   }
   function isWebAddress(value) {
     var s = String(value || "").trim();
-    return /^(https?:\\/\\/|www\\.)/i.test(s) || /^[\\w.-]+\\.[a-z]{2,}(?:[/:?#]|$)/i.test(s);
+    return /^(https?:\/\/|www\.)/i.test(s) || /^[\w.-]+\.[a-z]{2,}(?:[/:?#]|$)/i.test(s);
   }
   function show(message) {
     status.textContent = message;
@@ -39,7 +39,7 @@
     if (!isWebAddress(raw)) return;
     event.preventDefault();
     event.stopImmediatePropagation();
-    var entered = canonical(/^www\\./i.test(raw) ? "https://" + raw : raw, true);
+    var entered = canonical(/^www\./i.test(raw) ? "https://" + raw : raw, true);
     if (!entered) { show("آدرس واردشده معتبر نیست."); return; }
     show("در حال شناسایی پادکست…");
 
@@ -54,11 +54,12 @@
       .then(function (items) {
         if (!Array.isArray(items)) throw new Error("format");
         var found = null;
+        var pageInput = canonical(raw, false);
         for (var i = 0; i < items.length; i++) {
           var item = items[i] || {};
           var feed = canonical(item.rss, true);
           var page = canonical(item.url, false);
-          if ((feed && feed === entered) || (page && page === canonical(raw, false))) {
+          if ((feed && feed === entered) || (page && page === pageInput)) {
             found = item;
             break;
           }
