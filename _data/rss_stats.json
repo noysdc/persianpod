@@ -32169,8 +32169,8 @@
       0,
       0,
       0,
-      1,
-      22,
+      3,
+      20,
       0,
       0,
       0,
@@ -34770,8 +34770,8 @@
       }
     ],
     "recent_30d": [
-      8,
-      3,
+      9,
+      2,
       8,
       0,
       0,
@@ -81534,7 +81534,7 @@
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/129423912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436712616-44100-2-fd74d9dfbc2c8.m4a",
         "at": "2026-11-14T11:18:49Z",
-        "t": "گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه"
+        "t": "تا گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه"
       },
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/129229530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436449973-44100-2-f517fa828c896.m4a",
@@ -88410,21 +88410,27 @@
     "status": "stopped"
   },
   "radiocrime-padkst-jnaii-radio-kraim": {
-    "avg_gap_days": 11.9,
-    "avg_length": 43,
-    "episodes": 91,
-    "eps_365": 30,
-    "eps_90": 21,
+    "avg_gap_days": 11.6,
+    "avg_length": 44,
+    "episodes": 92,
+    "eps_365": 31,
+    "eps_90": 22,
     "first_at": "2024-07-04",
     "first_year": 1403,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T15:43:43Z",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T15:39:46Z",
     "last_link": "https://linktr.ee/RadioCrimepodcast",
-    "last_title": "قتل، DNA و اعترافات مشکوک؛ آیا پلیس قاتل واقعی رو پیدا کرده بود؟",
+    "last_title": "۱۶ سال فاصله بین دو جنایت؛ آیا ارنست پاین راز یک قتل قدیمی را پنهان می‌کرد؟",
     "max_length": 82,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b118d42b86ddb184e0cc7fb/media.mp3",
+        "at": "2026-12-03T15:39:46Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796312128074-b5080d2a-a048-4d4c-92d5-013a0d00bedc.jpeg",
+        "t": "۱۶ سال فاصله بین دو جنایت؛ آیا ارنست پاین راز یک قتل قدیمی را پنهان می‌کرد؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b0d99aeac85fa8cb3be2d70/media.mp3",
         "at": "2026-11-30T15:43:43Z",
@@ -88466,15 +88472,15 @@
         "at": "2026-11-09T15:30:07Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1793891234592-a13fb613-3891-4512-b494-7084c04ee18c.jpeg",
         "t": "قتل کالین اسلمر | قاتلش خیال مردن نداره!"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6aec9eb63be80be7f3a4ac4c/media.mp3",
-        "at": "2026-11-05T15:20:21Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1793891711122-7af11282-3cc5-48bb-bf1d-a2e4940c9dcf.jpeg",
-        "t": "پرونده حل‌نشده گرگوری کیث؛ مردی که بدون هیچ ردی ناپدید شد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T15:39:46Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796312128074-b5080d2a-a048-4d4c-92d5-013a0d00bedc.jpeg",
+        "link": "https://linktr.ee/RadioCrimepodcast",
+        "title": "۱۶ سال فاصله بین دو جنایت؛ آیا ارنست پاین راز یک قتل قدیمی را پنهان می‌کرد؟"
+      },
       {
         "at": "2026-11-30T15:43:43Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796053058807-6201b1f2-31cb-4305-8b79-da0b5617c516.jpeg",
@@ -88486,12 +88492,6 @@
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795713598330-00f7110b-e59e-4b37-a58a-30cf04e85564.jpeg",
         "link": "https://shows.acast.com/radiocrime-podcast/episodes/6b086a7cf37086a127117295",
         "title": "پرونده قتل آنی لی | دانشجوی گمشده دانشگاه ییل و راز قاتل"
-      },
-      {
-        "at": "2026-11-26T17:18:57Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795713409826-117622b4-53ef-4256-982a-9b491441b37f.jpeg",
-        "link": "https://shows.acast.com/radiocrime-podcast/episodes/6b086a00c356f28bdbd9533a",
-        "title": "تونی کروترز | اعدامی که متوقف شد"
       }
     ],
     "recent_30d": [
@@ -88506,7 +88506,7 @@
       3,
       3,
       9,
-      9
+      10
     ],
     "status": "active"
   },
