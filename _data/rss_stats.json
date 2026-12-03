@@ -84612,21 +84612,36 @@
     "status": "active"
   },
   "radio-karizma": {
-    "avg_gap_days": 1.2,
-    "avg_length": 13,
-    "episodes": 12,
-    "eps_365": 12,
-    "eps_90": 12,
+    "avg_gap_days": 1.1,
+    "avg_length": 11,
+    "episodes": 15,
+    "eps_365": 15,
+    "eps_90": 15,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T21:03:51Z",
-    "last_link": "https://shows.acast.com/karizma/episodes/6b0f3637a251010def6027f5",
-    "last_title": "قسمت ۱۲: نشونه‌های دروغ",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T21:16:42Z",
+    "last_link": "https://shows.acast.com/karizma/episodes/6b11dc3a3cd1cb09e136178e",
+    "last_title": "قسمت ۱۵: همین الان چی شد؟",
     "max_length": 27,
-    "median_length": 11,
-    "min_length": 6,
+    "median_length": 8,
+    "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b11dc3a3cd1cb09e136178e/media.mp3",
+        "at": "2026-12-03T21:16:42Z",
+        "t": "قسمت ۱۵: همین الان چی شد؟"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b11dc268a789222c7cdb0af/media.mp3",
+        "at": "2026-12-03T21:16:22Z",
+        "t": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b11dc133cd1cb09e135a4b3/media.mp3",
+        "at": "2026-12-03T21:16:03Z",
+        "t": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0f3637a251010def6027f5/media.mp3",
         "at": "2026-12-01T21:03:51Z",
@@ -84651,38 +84666,23 @@
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b04aaf4794e824f6232b47e/media.mp3",
         "at": "2026-11-23T21:07:00Z",
         "t": "قسمت ۸: بی‌اختیار یا انتخابی؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b04a8b51543e103601aeea4/media.mp3",
-        "at": "2026-11-23T20:57:25Z",
-        "t": "قسمت ۷: معنی حرکات"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b020564a94212ad7cc81b1b/media.mp3",
-        "at": "2026-11-21T20:56:04Z",
-        "t": "قسمت ۶: رفتارهای آروم‌کننده"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b017350c2063ef63081315c/media.mp3",
-        "at": "2026-11-21T10:32:48Z",
-        "t": "قسمت ۵: نه دماغ لو می‌ده، نه چشم"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-01T21:03:51Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b0f3637a251010def6027f5",
-        "title": "قسمت ۱۲: نشونه‌های دروغ"
+        "at": "2026-12-03T21:16:42Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b11dc3a3cd1cb09e136178e",
+        "title": "قسمت ۱۵: همین الان چی شد؟"
       },
       {
-        "at": "2026-11-28T20:55:04Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b0b3fa8adf59e39f7014455",
-        "title": "قسمت ۱۱: اول ببین همیشه چطوره؟"
+        "at": "2026-12-03T21:16:22Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b11dc268a789222c7cdb0af",
+        "title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
       },
       {
-        "at": "2026-11-26T21:07:42Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b089f9e184190a81825a5bf",
-        "title": "قسمت ۱۰: راز قدرتمندی"
+        "at": "2026-12-03T21:16:03Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b11dc133cd1cb09e135a4b3",
+        "title": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
       }
     ],
     "recent_30d": [
@@ -84697,7 +84697,7 @@
       0,
       0,
       0,
-      12
+      15
     ],
     "status": "active"
   },
