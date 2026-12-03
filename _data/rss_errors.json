@@ -88,7 +88,7 @@
     "rss": "http://cpsmbroker.com/feed/podcast/bookbourseava"
   },
   "danlod-oi-as-ti-vst-smpl-sample-lop-rp-trp-rap-trap-ba-link": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.tsvst.ir/category/music-style/rap-trap/feed/"
   },
   "dastan-hai-hzar-o-ik-shb": {
