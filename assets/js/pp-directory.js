@@ -803,6 +803,24 @@
   loadWithRetry(0)
     .then(function (d) { data = d.map(prep); init(); })
     .catch(function (error) {
+      /* حتی اگر ایندکس جست‌وجو در دسترس نبود، ترتیب وضعیت کارت‌های HTML اولیه حفظ شود. */
+      if (window.PPOrder) {
+        $(".pd-group", out).forEach(function (section) {
+          var row = $(".pd-row", section);
+          if (!row) return;
+          var nodes = $(".pd-card[data-podcast-slug]", row), bySlug = {}, items = [];
+          nodes.forEach(function (node) {
+            var slug = node.getAttribute("data-podcast-slug");
+            var status = node.classList.contains("pd-card--active") ? "active" :
+              node.classList.contains("pd-card--inactive") ? "inactive" :
+              node.classList.contains("pd-card--stopped") ? "stopped" : "unknown";
+            bySlug[slug] = node;
+            items.push({ slug: slug, status: status });
+          });
+          window.PPOrder.order(items, "home:" + (section.getAttribute("data-cat") || "all"))
+            .forEach(function (item) { if (bySlug[item.slug]) row.appendChild(bySlug[item.slug]); });
+        });
+      }
       /* علت دقیق در ابزار توسعه‌ی مرورگر ثبت می‌شود تا خطای بعدی قابل تشخیص باشد. */
       if (window.console && console.error) console.error("[PersianPod] Advanced search index failed:", error);
       var note = document.createElement("p");
