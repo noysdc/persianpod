@@ -29,9 +29,9 @@ published: true
 در این پادکست، هر قسمت یک داستان واقعی و نفس‌گیر روایت می‌کنیم؛ ماجراهایی از شجاعت، بقا، تصمیم‌های سرنوشت‌ساز و اتفاقات کم‌نظیر که زندگی انسان‌ها را تغییر داده‌اند. اگر به روایت‌هایی شنیدنی، مستند و پرکشش علاقه‌مندید، اینجا همراه ما باشید و هر اپیزود را مانند ورق زدن یک داستان واقعی و هیجان‌انگیز بشنوید. Revayatline.ir وب سایت روایت لاین https://www.instagram.com/revayatline/ اینستاگرام https://youtube.com/@revayatline-c2v?si=uAiHAkpK5bVZeIt3 یوتوب روایت لاین https://x.com/revayatline/ ایکس (توییتر) روایت لاین https://hamibash.com/revayatline حمایت مالی revayatline@gmail.com جهت همکاری
 
 ## تازه‌ترین قسمت‌ها
+- [آندری چیکاتیلو | قصاب روستوف](https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/28236624-e892-4ce0-a765-c3ac1bd1ecea/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [پسران قذافی قسمت دوم میراث یک سقوط](https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/9651497f-722a-4afd-8b14-54b2466275e8/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [پسران قذافی قسمت اول وارثان دیکتاتوری](https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/977fda83-cab0-422e-ad8c-9f64bfeebbd1/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [هیولای ۲۱ چهره](https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/ce180b95-363c-413a-97a6-eb8665e3e1bd/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

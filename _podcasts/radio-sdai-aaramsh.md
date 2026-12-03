@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
-- [‎⁨مدیتیشن دکتر جو دیسپنزا برای رهایی از چرخه های تکراری زندگی ⁩](https://www.spreaker.com/episode/mdytyshn-dktr-jw-dyspnza-bray-rhayy-az-chrkhh-hay-tkrary-zndgy--76683108){:target="_blank" rel="noopener"}
-- [مدیتیشن هوپونوپونو (Ho’oponopono)](https://www.spreaker.com/episode/mdytyshn-hwpwnwpwnw-ho-oponopono--76666821){:target="_blank" rel="noopener"}
-- [قصه زندگی من / نازی انتظاری](https://www.spreaker.com/episode/qsh-zndgy-mn-nazy-antzary--76652101){:target="_blank" rel="noopener"}
+- [‎⁨تذکره الاولیا فضیل عیاض⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-fdyl-yad--76797754){:target="_blank" rel="noopener"}
+- [‎⁨تذکره الاولیا مالک دینار⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-malk-dynar--76797714){:target="_blank" rel="noopener"}
+- [‎⁨تذکره الاولیا رابعه عدویه⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-rab-h-dwyh--76797559){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 نمایش و دیگر هیچ
 
 ## تازه‌ترین قسمت‌ها
+- [Majnoone Modern - E35 - زندگی شخصی مایکل کین](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e35){:target="_blank" rel="noopener"}
 - [Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34){:target="_blank" rel="noopener"}
 - [Majnoone Modern - E33 - زندگی‌ و آثار استیون اسپیلبرگ](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e33){:target="_blank" rel="noopener"}
-- [Majnoone Modern - E32 - شیوه های هنری عباس کیارستمی](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e32){:target="_blank" rel="noopener"}
 
 ---
 
