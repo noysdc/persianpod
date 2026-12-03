@@ -85193,19 +85193,25 @@
   "radio-mnahj": {
     "avg_gap_days": 5.3,
     "avg_length": 47,
-    "episodes": 257,
-    "eps_365": 68,
-    "eps_90": 17,
+    "episodes": 258,
+    "eps_365": 69,
+    "eps_90": 18,
     "first_at": "2023-08-10",
     "first_year": 1402,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T04:00:00Z",
-    "last_link": "https://s3.castbox.fm/37/18/5a/bb812c4210ae86291746026c1d.mp3",
-    "last_title": "جنگ نامه: قسمت 3 | جنگ ایران و روسیه 1 - دوره اول جنگ های ایران و روسیه",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T09:43:04Z",
+    "last_link": "https://s3.castbox.fm/5a/8d/68/b50e854cd98e55ef985f7dd8b9.mp3",
+    "last_title": "موزیک انیمه‌ نگهبانان پارس؛ روایتی متفاوت از پادکست جنگ‌نامه",
     "max_length": 109,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/5a/8d/68/b50e854cd98e55ef985f7dd8b9.mp3",
+        "at": "2026-12-03T09:43:04Z",
+        "i": "https://s3.castbox.fm/f3/fa/ce/4674a04368a3ad6304385bac56.jpg",
+        "t": "موزیک انیمه‌ نگهبانان پارس؛ روایتی متفاوت از پادکست جنگ‌نامه"
+      },
       {
         "a": "https://s3.castbox.fm/37/18/5a/bb812c4210ae86291746026c1d.mp3",
         "at": "2026-11-29T04:00:00Z",
@@ -85247,15 +85253,15 @@
         "at": "2026-10-31T06:30:00Z",
         "i": "https://s3.castbox.fm/ac/04/6d/e95d4a455393811009fa97987d.jpg",
         "t": "دختر پیامبر:  قسمت دوم | ماجرای ازدواج حضرت زهرا سلام‌الله‌علیها"
-      },
-      {
-        "a": "https://s3.castbox.fm/82/cb/8e/0999494313b4f7b8652d096127.mp3",
-        "at": "2026-10-29T07:46:52Z",
-        "i": "https://s3.castbox.fm/16/5d/19/b405de440bb90c70e5f05cbb12.jpg",
-        "t": "سرگذشت آلبوکرک | فرمانده پرتغالی‌ها در جنگ ایران و پرتغال"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T09:43:04Z",
+        "i": "https://s3.castbox.fm/f3/fa/ce/4674a04368a3ad6304385bac56.jpg",
+        "link": "https://s3.castbox.fm/5a/8d/68/b50e854cd98e55ef985f7dd8b9.mp3",
+        "title": "موزیک انیمه‌ نگهبانان پارس؛ روایتی متفاوت از پادکست جنگ‌نامه"
+      },
       {
         "at": "2026-11-29T04:00:00Z",
         "i": "https://s3.castbox.fm/93/9b/71/5bd38b43aba9329723c54d82bb.jpg",
@@ -85267,12 +85273,6 @@
         "i": "https://s3.castbox.fm/50/7d/3a/362ffc406c9538f3a53cfaa468.jpg",
         "link": "https://s3.castbox.fm/2c/62/27/1767464eb7954d485288a8bf87.mp3",
         "title": "سرگذشت امام‌قلی‌خان | سردار فاتح هرمز"
-      },
-      {
-        "at": "2026-11-15T05:45:36Z",
-        "i": "https://s3.castbox.fm/e1/ab/ff/8dcfee46ab9674687d2265723e.jpg",
-        "link": "https://s3.castbox.fm/c3/e3/61/03d97e4e0990b7f61e7e1d6768.mp3",
-        "title": "جنگ‌نامه: قسمت ۲ | جنگ ایران و پرتغال ـ اخراج پرتغالی‌ها"
       }
     ],
     "recent_30d": [
@@ -85287,7 +85287,7 @@
       3,
       2,
       10,
-      5
+      6
     ],
     "status": "active"
   },
