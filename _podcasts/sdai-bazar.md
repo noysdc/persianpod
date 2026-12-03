@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [ریزش بیت‌کوین و آزمون دلار پیش از گزارش اشتغال](https://dotcast.org/p/bozvcayr/lln313jobe/){:target="_blank" rel="noopener"}
 - [چرا سهام و دلار هم‌زمان صعود کردند؟](https://dotcast.org/p/bozvcayr/fq7h2g0tds/){:target="_blank" rel="noopener"}
 - [آیا انتظارات انقباضی فدرال رزرو به اوج رسیده است؟](https://dotcast.org/p/bozvcayr/mb4lz84swz/){:target="_blank" rel="noopener"}
-- [وال‌استریت در انتظار هوانگ و گزارش اشتغال آمریکا](https://dotcast.org/p/bozvcayr/3fbs7hn6pp/){:target="_blank" rel="noopener"}
 
 ---
 
