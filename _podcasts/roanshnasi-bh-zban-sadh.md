@@ -27,9 +27,9 @@ published: true
 صد سلام و صد درود چنل روانشناسی به زبان ساده در حقیقت قصد داره اتفاقاتی که هر روز کنارمون درحال انجامه و شاید خیلی از اوقات بی تفاوت از کنارش رد بشیم رو بیاد و برسی کنه و خیلی بیماری ها و اصطلاحاتی که مخصوص روانشناسان هستش رو درموردشون صحبت کنه. لازمه بدونید این چنل برای همست و برای تایپ خاصی از افراد نیست و در خیلی از موردا ما نظرمونو میگیم. امیدوارم که در این راه بلند و طولانی که ما در پیش داریم همراهیمون کنین.❤️ https://www.youtube.com/channel/UCch87xGWJ3T1Dctu7qsxWvg
 
 ## تازه‌ترین قسمت‌ها
+- [تمرکز با موسیقی منتخب فیلم  اوپنهایمر  Oppenheimer](https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/79515834-3352-425b-8fbd-db2552da8ab2/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [تمرکز با موسیقی منتخب فیلم گلادیاتور Gladiator](https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/06c160b0-0241-47bc-93c1-e924c014288f/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [بهترین آثار| مکس ریشتر Max Richter](https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/89a3de67-cb26-4d3d-bccb-8452611cb2dd/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [اپیزود صفر: معرفی پلی لیست آرامش](https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/206d1561-01ae-429d-9ee7-05bcfb7ea01b/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

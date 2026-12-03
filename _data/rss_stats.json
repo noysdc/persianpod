@@ -74303,7 +74303,7 @@
     "avg_length": 26,
     "episodes": 76,
     "eps_365": 12,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2021-03-16",
     "first_year": 1399,
     "last": "1405/07/10",
@@ -74392,8 +74392,8 @@
       0,
       0,
       3,
-      3,
       4,
+      3,
       0,
       0
     ],
@@ -91141,21 +91141,27 @@
     "status": "active"
   },
   "roanshnasi-bh-zban-sadh": {
-    "avg_gap_days": 0.0,
-    "avg_length": 45,
-    "episodes": 3,
-    "eps_365": 3,
-    "eps_90": 3,
+    "avg_gap_days": 0.7,
+    "avg_length": 49,
+    "episodes": 4,
+    "eps_365": 4,
+    "eps_90": 4,
     "first_at": "2026-12-01",
     "first_year": 1405,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T12:49:17Z",
-    "last_link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/06c160b0-0241-47bc-93c1-e924c014288f/play.mp3?v=1",
-    "last_title": "تمرکز با موسیقی منتخب فیلم گلادیاتور Gladiator",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T14:22:18Z",
+    "last_link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/79515834-3352-425b-8fbd-db2552da8ab2/play.mp3?v=1",
+    "last_title": "تمرکز با موسیقی منتخب فیلم  اوپنهایمر  Oppenheimer",
     "max_length": 72,
     "median_length": 60,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/79515834-3352-425b-8fbd-db2552da8ab2/play.mp3?v=1",
+        "at": "2026-12-03T14:22:18Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/07f45f67-ce05-443a-a9c3-420595e02327/episodes/79515834-3352-425b-8fbd-db2552da8ab2/artwork.jpg?v=1",
+        "t": "تمرکز با موسیقی منتخب فیلم  اوپنهایمر  Oppenheimer"
+      },
       {
         "a": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/06c160b0-0241-47bc-93c1-e924c014288f/play.mp3?v=1",
         "at": "2026-12-02T12:49:17Z",
@@ -91177,6 +91183,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-03T14:22:18Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/07f45f67-ce05-443a-a9c3-420595e02327/episodes/79515834-3352-425b-8fbd-db2552da8ab2/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/79515834-3352-425b-8fbd-db2552da8ab2/play.mp3?v=1",
+        "title": "تمرکز با موسیقی منتخب فیلم  اوپنهایمر  Oppenheimer"
+      },
+      {
         "at": "2026-12-02T12:49:17Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/07f45f67-ce05-443a-a9c3-420595e02327/episodes/06c160b0-0241-47bc-93c1-e924c014288f/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/06c160b0-0241-47bc-93c1-e924c014288f/play.mp3?v=1",
@@ -91187,12 +91199,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/07f45f67-ce05-443a-a9c3-420595e02327/episodes/89a3de67-cb26-4d3d-bccb-8452611cb2dd/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/89a3de67-cb26-4d3d-bccb-8452611cb2dd/play.mp3?v=1",
         "title": "بهترین آثار| مکس ریشتر Max Richter"
-      },
-      {
-        "at": "2026-12-01T14:22:06Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/07f45f67-ce05-443a-a9c3-420595e02327/episodes/206d1561-01ae-429d-9ee7-05bcfb7ea01b/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/07f45f67-ce05-443a-a9c3-420595e02327/episode/206d1561-01ae-429d-9ee7-05bcfb7ea01b/play.mp3?v=1",
-        "title": "اپیزود صفر: معرفی پلی لیست آرامش"
       }
     ],
     "recent_30d": [
@@ -91207,7 +91213,7 @@
       0,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
