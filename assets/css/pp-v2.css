@@ -1,3 +1,14 @@
+/* PersianPod search hint: subtle on desktop, fully readable on mobile. */
+.pp-search input::placeholder{color:var(--mut);opacity:.68}
+.pp-search input::-webkit-input-placeholder{color:var(--mut);opacity:.68}
+@media(max-width:799px){
+  .pp-glass .pp-search{order:1;flex:1 1 100%;min-width:0;width:100%}
+  .pp-glass .pp-search input{min-width:0;width:100%;font-size:.88rem}
+  .pp-glass .pp-tools{order:2}
+  .pp-glass .pp-nav{order:3}
+  .pp-search input::placeholder{opacity:.72}
+  .pp-search input::-webkit-input-placeholder{opacity:.72}
+}
 /* PersianPod v2: هدر وسط‌چین، لوگو، کارت‌ها (بعد از همه‌ی استایل‌ها بارگذاری می‌شود) */
 .pp-banner{display:none}
 .pp-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:26px 16px 8px;width:100%}
