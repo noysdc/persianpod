@@ -27,9 +27,9 @@ published: true
 در پرسه، من از کنجکاوی‌هام، گشت‌وگذارهام و پرسه‌هام لابلای کتاب‌ها میگم
 
 ## تازه‌ترین قسمت‌ها
+- [پلی‌لیست پرسه ۲ (زنجیره‌ی انسانی)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/6b0c02565f6c1ebda28765b3){:target="_blank" rel="noopener"}
 - [پلی‌لیست پرسه ۱ (حدود عدالت)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/6b0831f2ae6c02a8688d71e2){:target="_blank" rel="noopener"}
 - [68- The Human Chain III (زنجیره‌ی انسانی ۳)](https://shows.acast.com/parseh-podcast-padkst-prsh/episodes/68-the-human-chain-iii){:target="_blank" rel="noopener"}
-- [67- The Human Chain II (زنجیره انسانی ۲)](https://youtu.be/E1M9O9l8xAs){:target="_blank" rel="noopener"}
 
 ---
 
