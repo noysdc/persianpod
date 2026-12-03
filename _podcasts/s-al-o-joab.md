@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [تغییرناپذیری خداوند چیست؟](https://swl-w-jwb.simplecast.com/episodes/gq-0071-PUryIuhv){:target="_blank" rel="noopener"}
 - [چرا خداوند در کتاب مقدس چنین آشکار و پیداست اما امروزه پنهان به نظر می‌رسد؟](https://swl-w-jwb.simplecast.com/episodes/gq-0070-EvPyY90q){:target="_blank" rel="noopener"}
 - [چرا خدا می‌خواهد او را پرستش کنیم؟](https://swl-w-jwb.simplecast.com/episodes/gq-0069-sh1vyoRN){:target="_blank" rel="noopener"}
-- [چرا خداوند دستور کشتار و نابودی کنعانی‌ها که شامل زنها و بچه‌ها نیز می‌شدند را صادر کرد؟ آیا خداوند نسل‌کش است؟](https://swl-w-jwb.simplecast.com/episodes/gq-0068-3dMzdCkG){:target="_blank" rel="noopener"}
 
 ---
 
