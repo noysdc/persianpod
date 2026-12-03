@@ -67,10 +67,13 @@ class Base(unittest.TestCase):
         self.models_seen = []
         self.old_models = R.MODELS
         R.MODELS = ["lite"]
+        self.old_regen = R.REGENERATE
+        R.REGENERATE = True
 
     def tearDown(self):
         R.PODS, R.STATE, R.REPORT = self.old
         R.MODELS = self.old_models
+        R.REGENERATE = self.old_regen
         self.tmp.cleanup()
 
     def gen(self, resp=GOOD):
@@ -305,6 +308,52 @@ class QueueOrder(Base):
         self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))
         self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
         self.assertEqual(R.load_state()["queue"], [])
+
+
+class NoRewrite(Base):
+    def test_existing_block_is_never_regenerated_by_default(self):
+        self.go()
+        first = self.page.read_text(encoding="utf-8")
+        R.REGENERATE = False
+        calls_before = self.calls
+        self.go(now=dt.datetime(2027, 6, 1, tzinfo=dt.timezone.utc), args=Namespace(**{**vars(self.args), "new_cycle": True}))
+        self.assertEqual(self.calls, calls_before)
+        self.assertEqual(self.page.read_text(encoding="utf-8"), first)
+
+    def test_only_forces_regeneration_even_when_off(self):
+        self.go()
+        R.REGENERATE = False
+        n = self.calls
+        self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))
+        self.assertEqual(self.calls, n + 1)
+
+
+class ExportImport(Base):
+    def test_export_builds_inputs_without_calling_a_model_or_writing_pages(self):
+        out = Path(self.tmp.name) / "inputs.json"
+        before = self.page.read_text(encoding="utf-8")
+        R.run(Namespace(**{**vars(self.args), "export_inputs": str(out), "only": "demo"}),
+              get_feed=lambda u: feed_root(), now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        data = json.loads(out.read_text(encoding="utf-8"))
+        self.assertIn("demo", data["items"])
+        self.assertIn("بازار کهن شیراز", data["items"]["demo"]["prompt"])
+        self.assertIn("refresh-body-3", data["system"])
+        self.assertEqual(self.page.read_text(encoding="utf-8"), before)
+
+    def test_from_file_applies_valid_answer_and_rejects_invalid(self):
+        good = Path(self.tmp.name) / "a.json"
+        good.write_text(json.dumps({"answers": {"demo": GOOD}}, ensure_ascii=False), encoding="utf-8")
+        R.run(Namespace(**{**vars(self.args), "from_file": str(good)}),
+              get_feed=lambda u: feed_root(), now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+
+    def test_from_file_with_fabricated_quote_is_rejected(self):
+        s = {**GOOD["sections"][0], "quotes": ["این جمله هیچ‌جا در فید وجود ندارد و ساختگی است"]}
+        bad = Path(self.tmp.name) / "b.json"
+        bad.write_text(json.dumps({"demo": {"sections": [s], "hashtags": []}}, ensure_ascii=False), encoding="utf-8")
+        R.run(Namespace(**{**vars(self.args), "from_file": str(bad)}),
+              get_feed=lambda u: feed_root(), now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        self.assertNotIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
 
 
 class Writing(Base):

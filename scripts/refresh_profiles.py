@@ -70,6 +70,8 @@ MANUAL_RICH_CHARS = 2500      # صفحه‌ای که بیرون از بلوک ا
 MANUAL_RICH_HEADINGS = 4
 KEEP_OLD_RATIO = 0.8        # بلوک جدید کوتاه‌تر از ۸۰٪ بلوک قبلی، جایگزین نمی‌شود
 STOPPED_STATUSES = ("متوقف شده", "متوقف", "غیرفعال")   # در چرخه عقب‌تر می‌روند
+# پیش‌فرض: صفحه‌ای که یک‌بار بلوک گرفته دیگر خودکار بازنویسی نمی‌شود (فقط با only دستی).
+REGENERATE = os.getenv("REFRESH_REGENERATE", "").lower() in ("1", "true", "yes")
 MAX_SECTIONS = 7
 POLISH = os.getenv("REFRESH_POLISH", "").lower() in ("1", "true", "yes")   # دور دومِ ویراستاری با قوی‌ترین مدل زنجیره
 MIN_TEXT, MAX_TEXT = 120, 2000
@@ -520,7 +522,7 @@ def plan(st, pages, now, interval_days, force_new=False):
         # اول پادکست‌های فعال، بعد متوقف‌شده‌ها؛ در هر گروه: بدون بلوک اول، صفحه‌ی لاغرتر اول
         def stopped(s):
             return pages[s][2] if len(pages[s]) > 2 else 0
-        order = sorted(pages, key=lambda s: (stopped(s), pages[s][0], pages[s][1] if not pages[s][0] else 0,
+        order = sorted((s for s in pages if REGENERATE or not pages[s][0]), key=lambda s: (stopped(s), pages[s][0], pages[s][1] if not pages[s][0] else 0,
                                              known.get(s, {}).get("last_run", ""), s))
         q.extend(order)
         st["cycle"] = {"started": stamp(now), "id": now.date().isoformat(), "total": len(order)}
@@ -531,7 +533,7 @@ def plan(st, pages, now, interval_days, force_new=False):
 
 # ----------------------------------------------------------------------------- پردازش یک پادکست
 
-def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
+def process(slug, st, generate, get_feed, now, write, models=None, dead=None, force=False):
     """برمی‌گرداند (نتیجه، توضیح، بلوک‌یا‌None، تعداد تماس Gemini).
     مدل‌ها به‌ترتیب امتحان می‌شوند؛ اگر خروجی رد شد، کم‌جان بود یا سقف مدل پر شد، نوبت مدل بعدی است."""
     models = models or [None]
@@ -549,6 +551,8 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         return "skipped", "RSS ندارد", None, 0
 
     cur = current_block(body)
+    if cur is not None and not (force or REGENERATE):
+        return "skipped", "قبلاً نوشته شده؛ بازنویسی خودکار خاموش است", None, 0
     if cur is None:
         chars, heads = manual_stats(body)
         if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
@@ -563,7 +567,7 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
         return "fetch_error", str(e)[:200], None, 0
 
     fp = fingerprint(info)
-    if cur is not None and ps.get("fp") == fp:
+    if cur is not None and ps.get("fp") == fp and not force:
         return "unchanged", "RSS از دفعه‌ی قبل تغییر نکرده", None, 0
     src = source_text(info)
     if len(src) < MIN_SOURCE_CHARS:
@@ -661,11 +665,78 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None):
 
 # ----------------------------------------------------------------------------- اجرا
 
+def export_inputs(args, get_feed, now):
+    """بسته‌ی ورودی برای نوشتنِ دستی/با Claude: پرامپت + داده‌ی RSS هر پادکست؛ هیچ مدلی صدا زده نمی‌شود."""
+    pages = {}
+    for p in sorted(PODS.glob("*.md")):
+        page = parse_page(p)
+        if page:
+            stopped = 1 if str(page[1].get("status") or "").strip() in STOPPED_STATUSES else 0
+            pages[p.stem] = (1 if current_block(page[2]) else 0, len(page[2]), stopped)
+    only = [x.strip() for x in args.only.split(",") if x.strip()] if args.only else []
+    if only:
+        todo = only
+    else:
+        st = {"cycle": {}, "queue": [], "podcasts": {}}
+        plan(st, pages, now, args.interval_days, True)
+        todo = [x for x in st["queue"] if not pages[x][0]]     # فقط صفحه‌های بدون بلوک
+    items, skipped = {}, {}
+    for slug in todo:
+        if len(items) >= args.limit:
+            break
+        page = parse_page(PODS / f"{slug}.md")
+        if page is None:
+            skipped[slug] = "فایل/Front Matter نامعتبر"
+            continue
+        raw, meta, body, _ = page
+        if meta.get("auto_refresh") is False or meta.get("published") is False:
+            skipped[slug] = "auto_refresh: false یا published: false"
+            continue
+        url = str(meta.get("rss") or "").strip()
+        if not url.startswith(("http://", "https://")):
+            skipped[slug] = "RSS ندارد"
+            continue
+        if not only and current_block(body) is None:
+            chars, heads = manual_stats(body)
+            if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
+                skipped[slug] = "صفحه‌ی دستیِ غنی"
+                continue
+        try:
+            info = extract(get_feed(url))
+        except Exception as e:
+            skipped[slug] = f"خطای RSS: {str(e)[:120]}"
+            continue
+        src = source_text(info)
+        if len(src) < MIN_SOURCE_CHARS:
+            skipped[slug] = "داده‌ی RSS کم است"
+            continue
+        items[slug] = {"prompt": build_prompt(info, meta, body), "episodes": info["episode_total"], "rss_chars": len(src)}
+    out = {
+        "system": system_prompt(),
+        "answer_format": '{"slug": {"sections": [{"heading": "...", "text": "...", "quotes": ["..."]}], "hashtags": ["..."]}, ...}',
+        "items": items, "skipped": skipped,
+    }
+    Path(args.export_inputs).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"بسته‌ی ورودی: {len(items)} پادکست، {len(skipped)} ردشده → {args.export_inputs}")
+    return 0
+
+
 def run(args, generate=None, get_feed=None, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     get_feed = get_feed or fetch_feed
+    if getattr(args, "export_inputs", ""):
+        return export_inputs(args, get_feed, now)
     keys = {"gemini": os.getenv("GEMINI_API_KEY", ""), "deepseek": os.getenv("DEEPSEEK_API_KEY", "")}
     models, dead = list(MODELS), set()
+    holder, answers = {"slug": None}, None
+    if getattr(args, "from_file", ""):
+        # پاسخ‌های آماده (نوشته‌شده با Claude/ChatGPT/…) همان گیت‌های ایمنی را رد می‌کنند و فقط بین نشانگرها می‌نشینند
+        answers = json.loads(Path(args.from_file).read_text(encoding="utf-8"))
+        answers = answers.get("answers", answers)
+        generate = lambda p, m=None: answers.get(holder["slug"]) or {"sections": []}
+        models, dead = [None], set()
+        args.only = args.only or ",".join(answers)
+        args.limit = args.max_feeds = 10 ** 6
     if generate is None:
         for m in models:                      # مدلِ بدون کلید کنار می‌رود، نه کل اجرا
             if not keys[split_spec(m)[0]]:
@@ -704,8 +775,9 @@ def run(args, generate=None, get_feed=None, now=None):
         if (time.time() - started) / 60 > args.minutes:
             stop = f"سقف زمان {args.minutes} دقیقه"
             break
+        holder["slug"] = slug
         try:
-            res, why, block, used = process(slug, st, generate, get_feed, now, write, models, dead)
+            res, why, block, used = process(slug, st, generate, get_feed, now, write, models, dead, force=bool(only))
         except QuotaExceeded:
             stop = "سقف Gemini تمام شد (429)؛ فردا از همین‌جا ادامه می‌دهد"
             break
@@ -766,6 +838,10 @@ def main():
     ap.add_argument("--minutes", type=float, default=25, help="سقف زمان اجرا")
     ap.add_argument("--pause", type=float, default=4, help="مکث بین تماس‌های Gemini (ثانیه)")
     ap.add_argument("--only", default="", help="فقط این slugها (با ویرگول)؛ صف و وضعیت را تغییر نمی‌دهد")
+    ap.add_argument("--export-inputs", default="", metavar="FILE",
+                    help="به‌جای تماس با مدل، بسته‌ی ورودی (پرامپت + داده‌ی RSS) را در این فایل JSON بنویس")
+    ap.add_argument("--from-file", default="", metavar="FILE",
+                    help="پاسخ‌های آماده (JSON) را به‌جای تماس با مدل بپذیر و با همان گیت‌ها بنویس")
     ap.add_argument("--dry-run", action="store_true", help="هیچ فایل یا وضعیتی نوشته نشود؛ فقط گزارش")
     ap.add_argument("--new-cycle", action="store_true", help="اگر صف خالی است، چرخه‌ی تازه را همین حالا شروع کن")
     sys.exit(run(ap.parse_args()))

@@ -17,6 +17,13 @@ on:
       only:
         description: "اختیاری: فقط این slugها (با ویرگول). با dry_run=false همین‌ها وارد PR می‌شوند و صف دست نمی‌خورد"
         default: ""
+      export_inputs:
+        description: "بسته‌ی ورودی: به‌جای تماس با مدل، پرامپت + داده‌ی RSS را در یک فایل (Artifact) بده تا با Claude/ChatGPT بنویسی. با limit تعداد را تعیین کن"
+        type: boolean
+        default: false
+      answers_file:
+        description: "اختیاری: مسیر فایل JSON پاسخ‌های آماده در ریپو (مثلاً inbox/answers-1.json)؛ با همان گیت‌ها بررسی و (اگر dry_run خاموش باشد) وارد PR می‌شود"
+        default: ""
       new_cycle:
         description: "اگر صف خالی است، چرخه‌ی تازه همین حالا شروع شود"
         type: boolean
@@ -41,6 +48,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
       DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}   # اختیاری؛ برای مدل‌های «deepseek:نام-مدل»
+      REFRESH_REGENERATE: ${{ vars.REFRESH_REGENERATE }}   # اختیاری: 1 = صفحه‌های دارای بلوک هم هر چرخه بازنویسی شوند (پیش‌فرض: خاموش)
       REFRESH_POLISH: ${{ vars.REFRESH_POLISH }}   # اختیاری: 1 = دور دوم ویراستاری با قوی‌ترین مدل
       GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}   # اختیاری: زنجیره‌ی مدل‌ها با ویرگول، از سبک به قوی
       DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}   # Dry Run پیش‌فرض است؛ با only و dry_run=false فقط همان پادکست‌ها مستقیم وارد PR می‌شوند
@@ -80,14 +88,21 @@ jobs:
           [ "$DRY" = "true" ] && ARGS="$ARGS --dry-run"
           [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
           [ "${{ inputs.new_cycle }}" = "true" ] && ARGS="$ARGS --new-cycle"
+          [ "$EXPORT" = "true" ] && ARGS="$ARGS --export-inputs refresh-inputs.json"
+          [ -n "$ANSWERS" ] && ARGS="$ARGS --from-file $ANSWERS"
           python scripts/refresh_profiles.py $ARGS
+        env:
+          EXPORT: ${{ inputs.export_inputs }}
+          ANSWERS: ${{ inputs.answers_file }}
 
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: podcast-refresh-report-${{ github.run_number }}
-          path: refresh-report.md
+          path: |
+            refresh-report.md
+            refresh-inputs.json
           if-no-files-found: warn
           retention-days: 30
 
