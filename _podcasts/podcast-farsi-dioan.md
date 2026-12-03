@@ -27,9 +27,9 @@ published: true
 سلام! اینجا دیوان است. در دیوان، داستان‌های شاهنامه را به شکلی متفاوت می‌شنوید. یک هفته در میان، پنج شنبه ها، یک قسمت جدید!
 
 ## تازه‌ترین قسمت‌ها
+- [S6E4: هرکول پوارو](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E4-e3qf1es){:target="_blank" rel="noopener"}
 - [S6E3: بدهاماورانی](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E3-e3qf0ks){:target="_blank" rel="noopener"}
 - [S6E2: یوسف و زلیخا](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E2-e3qevvb){:target="_blank" rel="noopener"}
-- [S6E1 : آن سه هٓوٓل](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E1-e3qesst){:target="_blank" rel="noopener"}
 
 ---
 
