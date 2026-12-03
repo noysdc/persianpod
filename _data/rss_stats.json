@@ -32169,8 +32169,8 @@
       0,
       0,
       0,
-      7,
-      16,
+      10,
+      13,
       0,
       0,
       0,
@@ -83740,19 +83740,25 @@
   "radio-ghsh": {
     "avg_gap_days": 2.7,
     "avg_length": 16,
-    "episodes": 44,
-    "eps_365": 44,
-    "eps_90": 36,
+    "episodes": 45,
+    "eps_365": 45,
+    "eps_90": 37,
     "first_at": "2026-08-07",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T15:30:00Z",
-    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-auz-qsmt-syzdhm-njat--76730528",
-    "last_title": "جادوگر شهر اُز | قسمت سیزدهم | نجات",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T15:22:15Z",
+    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-chhardhm-mymwn-hay-baldar--76820064",
+    "last_title": "جادوگر شهر اوز | قسمت چهاردهم | میمون های بالدار",
     "max_length": 44,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76820064/media.mp3",
+        "at": "2026-12-03T15:22:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/57bf300eff43f020854b7317abeab5d3.jpg",
+        "t": "جادوگر شهر اوز | قسمت چهاردهم | میمون های بالدار"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76730528/media.mp3",
         "at": "2026-12-01T15:30:00Z",
@@ -83794,15 +83800,15 @@
         "at": "2026-11-17T16:28:22Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
         "t": "جادوگر شهر اوز، قسمت هفتم، سفر به سوی اوز بزرگ"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76388397/media.mp3",
-        "at": "2026-11-15T16:11:29Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
-        "t": "« جادوگر شهر اوز، قسمت ششم، «شیر ترسو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T15:22:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/57bf300eff43f020854b7317abeab5d3.jpg",
+        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-chhardhm-mymwn-hay-baldar--76820064",
+        "title": "جادوگر شهر اوز | قسمت چهاردهم | میمون های بالدار"
+      },
       {
         "at": "2026-12-01T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
@@ -83814,12 +83820,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "link": "https://www.spreaker.com/episode/jadwgr-shhr-auz-qsmt-dwazdhm-dr-jstjwy-sahrh-bdjns--76683390",
         "title": "جادوگر شهر اُز | قسمت دوازدهم | در جستجوی ساحرهٔ بدجنس"
-      },
-      {
-        "at": "2026-11-26T15:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
-        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-yazdhm-shhr-shgft-angyz-zmrd--76625775",
-        "title": "جادوگر شهر اوز | قسمت یازدهم | شهر شگفت انگیز زمرد"
       }
     ],
     "recent_30d": [
@@ -83834,7 +83834,7 @@
       8,
       12,
       13,
-      11
+      12
     ],
     "status": "active"
   },
