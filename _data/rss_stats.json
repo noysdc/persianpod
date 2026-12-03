@@ -106077,21 +106077,26 @@
     "status": "active"
   },
   "zban-bdn": {
-    "avg_gap_days": 1.2,
-    "avg_length": 12,
-    "episodes": 14,
-    "eps_365": 14,
-    "eps_90": 14,
+    "avg_gap_days": 1.1,
+    "avg_length": 11,
+    "episodes": 15,
+    "eps_365": 15,
+    "eps_90": 15,
     "first_at": "2026-11-17",
     "first_year": 1405,
     "last": "1405/09/12",
-    "last_at": "2026-12-03T21:16:12Z",
-    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b11dc1c8a789222c7cda6d6",
-    "last_title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه",
+    "last_at": "2026-12-03T21:16:31Z",
+    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b11dc2f943b3cc612715558",
+    "last_title": "قسمت ۱۵: همین الان چی شد؟",
     "max_length": 27,
-    "median_length": 9,
+    "median_length": 8,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b11dc2f943b3cc612715558/media.mp3",
+        "at": "2026-12-03T21:16:31Z",
+        "t": "قسمت ۱۵: همین الان چی شد؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b11dc1c8a789222c7cda6d6/media.mp3",
         "at": "2026-12-03T21:16:12Z",
@@ -106126,14 +106131,14 @@
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b04aaee2cbb064312c00ab4/media.mp3",
         "at": "2026-11-23T21:06:54Z",
         "t": "قسمت ۸: بی‌اختیار یا انتخابی؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b04a8ada8857c7f802cd365/media.mp3",
-        "at": "2026-11-23T20:57:17Z",
-        "t": "قسمت ۷: معنی حرکات"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T21:16:31Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc2f943b3cc612715558",
+        "title": "قسمت ۱۵: همین الان چی شد؟"
+      },
       {
         "at": "2026-12-03T21:16:12Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc1c8a789222c7cda6d6",
@@ -106143,11 +106148,6 @@
         "at": "2026-12-03T21:15:54Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc0a8a789222c7cda347",
         "title": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
-      },
-      {
-        "at": "2026-12-01T21:03:41Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b0f362d1e44214042eca81c",
-        "title": "قسمت ۱۲: نشونه‌های دروغ"
       }
     ],
     "recent_30d": [
@@ -106162,7 +106162,7 @@
       0,
       0,
       0,
-      14
+      15
     ],
     "status": "active"
   },
