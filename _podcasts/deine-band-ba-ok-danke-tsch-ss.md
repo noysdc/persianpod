@@ -26,9 +26,9 @@ published: true
 دوره A2 | آلمانی برای نوآموزان: ok.danke.tschüss و DEINE BAND برای یادگیری آلمانی در نظر گرفته شده‌اند. در این دوره که سطح آن از A2 به بالا است، می‌توانی از طریق 10 ترانه ابعادی تازه در باره موضوعاتی چون عشق، زندگی دیجیتال، محیط زیست و بوروکراسی کشف و در مورد آنها تأمل کنی. ویویوکلیپ‌های خلاقانه با زیرنویس، تمرین‌های اینتراکتیو و همچنین متن مضمون ترانه‌ها به تو در فهم بهتر آن‌ها کمک می‌کنند.
 
 ## تازه‌ترین قسمت‌ها
-- [5 Mietverzug](https://learngerman.dw.com/fa-ir/5-mietverzug/l-68024887?maca=per-DKpodcast_deineband_audio_per-35895-xml-mrss){:target="_blank" rel="noopener"}
-- [6 Ich post, also bin ich](https://learngerman.dw.com/fa-ir/6-ich-post-also-bin-ich/l-68030018?maca=per-DKpodcast_deineband_audio_per-35895-xml-mrss){:target="_blank" rel="noopener"}
-- [10 ?Könnt ihr mich hören](https://learngerman.dw.com/fa-ir/10-k%C3%B6nnt-ihr-mich-h%C3%B6ren/l-68037021?maca=per-DKpodcast_deineband_audio_per-35895-xml-mrss){:target="_blank" rel="noopener"}
+- [5 Mietverzug](https://learngerman.dw.com/fa-ir/5-mietverzug/l-68024887?maca=per-DKpodcast_deineband_video_per-35897-xml-mrss){:target="_blank" rel="noopener"}
+- [6 Ich post, also bin ich](https://learngerman.dw.com/fa-ir/6-ich-post-also-bin-ich/l-68030018?maca=per-DKpodcast_deineband_video_per-35897-xml-mrss){:target="_blank" rel="noopener"}
+- [10 ?Könnt ihr mich hören](https://learngerman.dw.com/fa-ir/10-k%C3%B6nnt-ihr-mich-h%C3%B6ren/l-68037021?maca=per-DKpodcast_deineband_video_per-35897-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 
