@@ -84020,19 +84020,24 @@
   "radio-hosh": {
     "avg_gap_days": 0.8,
     "avg_length": 15,
-    "episodes": 49,
-    "eps_365": 49,
-    "eps_90": 49,
+    "episodes": 50,
+    "eps_365": 50,
+    "eps_90": 50,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T10:05:06Z",
-    "last_link": "https://share.transistor.fm/s/816c229e",
-    "last_title": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T10:07:33Z",
+    "last_link": "https://share.transistor.fm/s/f123c9d1",
+    "last_title": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/f123c9d1/83a3b93a.mp3",
+        "at": "2026-12-03T10:07:33Z",
+        "t": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
+      },
       {
         "a": "https://media.transistor.fm/816c229e/e3a74c8c.mp3",
         "at": "2026-12-02T10:05:06Z",
@@ -84067,14 +84072,14 @@
         "a": "https://media.transistor.fm/913445b5/30a6f324.mp3",
         "at": "2026-11-22T12:51:44Z",
         "t": "‏‫OpenAI و Distillation: مقابله با کپی‌برداری رقبا از مدل‌های هوش مصنوعی‬"
-      },
-      {
-        "a": "https://media.transistor.fm/474b57dc/5516d9c1.mp3",
-        "at": "2026-11-20T10:43:16Z",
-        "t": "‏‫Microsoft Copilot در Ignite 2026: هوش مصنوعی ساخته‌شده برای کار‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T10:07:33Z",
+        "link": "https://share.transistor.fm/s/f123c9d1",
+        "title": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
+      },
       {
         "at": "2026-12-02T10:05:06Z",
         "link": "https://share.transistor.fm/s/816c229e",
@@ -84084,11 +84089,6 @@
         "at": "2026-11-30T10:53:04Z",
         "link": "https://share.transistor.fm/s/70212a1f",
         "title": "‏‫TrojanMaxxing: کاشت در پشتی پنهان در مدل هوش مصنوعی با ویرایش وزن‌ها‬"
-      },
-      {
-        "at": "2026-11-27T12:30:02Z",
-        "link": "https://share.transistor.fm/s/02d9c352",
-        "title": "‏‫هوش مصنوعی و درمان بیماری‌ها: سایت Diseases Cured by AI زیر ذره‌بین‬"
       }
     ],
     "recent_30d": [
@@ -84103,7 +84103,7 @@
       0,
       0,
       25,
-      24
+      25
     ],
     "status": "active"
   },
