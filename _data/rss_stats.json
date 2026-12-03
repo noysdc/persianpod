@@ -39992,21 +39992,27 @@
     "status": "active"
   },
   "ketabak": {
-    "avg_gap_days": 8.5,
-    "avg_length": 28,
-    "episodes": 18,
-    "eps_365": 18,
-    "eps_90": 6,
+    "avg_gap_days": 8.7,
+    "avg_length": 29,
+    "episodes": 19,
+    "eps_365": 19,
+    "eps_90": 7,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/08/30",
-    "last_at": "2026-11-21T14:40:00Z",
-    "last_link": "https://dotcast.org/p/wqlungdt/pzn4d1usyn/",
-    "last_title": "کتاب پیگیر اخبار نباشید اثر رولف دوبلی ( قسمت یک )",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T08:08:00Z",
+    "last_link": "https://dotcast.org/p/wqlungdt/ehi7ar7czc/",
+    "last_title": "کتاب پیگیر اخبار نباشید از رولف دوبلی ( پایانی )",
     "max_length": 63,
-    "median_length": 29,
+    "median_length": 31,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/wqlungdt/ehi7ar7czc/2026-12-03-08-06-14.mp3",
+        "at": "2026-12-03T08:08:00Z",
+        "i": "https://feed.dotcast.org/e/wqlungdt/ehi7ar7czc/2026-12-03-07-19-18.jpg",
+        "t": "کتاب پیگیر اخبار نباشید از رولف دوبلی ( پایانی )"
+      },
       {
         "a": "https://feed.dotcast.org/e/wqlungdt/pzn4d1usyn/2026-11-21-14-24-16.mp3",
         "at": "2026-11-21T14:40:00Z",
@@ -40048,15 +40054,15 @@
         "at": "2026-09-02T23:39:35Z",
         "i": "https://feed.dotcast.org/e/wqlungdt/12/2026-09-21-09-21-47.jpg",
         "t": "کتاب در قلمرو پادشاهان نوشته کارمن بن لادل"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/wqlungdt/11/2026-09-03-14-17-05.mp3",
-        "at": "2026-08-25T08:38:48Z",
-        "i": "https://feed.dotcast.org/e/wqlungdt/11/2026-09-21-09-22-21.jpg",
-        "t": "کتاب کودتا نوشته یرواند آبراهامیان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T08:08:00Z",
+        "i": "https://feed.dotcast.org/e/wqlungdt/ehi7ar7czc/2026-12-03-07-19-18.jpg",
+        "link": "https://dotcast.org/p/wqlungdt/ehi7ar7czc/",
+        "title": "کتاب پیگیر اخبار نباشید از رولف دوبلی ( پایانی )"
+      },
       {
         "at": "2026-11-21T14:40:00Z",
         "i": "https://feed.dotcast.org/e/wqlungdt/pzn4d1usyn/2026-11-21-14-40-43.jpg",
@@ -40068,12 +40074,6 @@
         "i": "https://feed.dotcast.org/e/wqlungdt/bvi9on3yv1/2026-11-03-20-22-25.jpg",
         "link": "https://dotcast.org/p/wqlungdt/bvi9on3yv1/",
         "title": "کتاب دوباره فکر کن اثر آدام گرانت"
-      },
-      {
-        "at": "2026-10-18T14:58:00Z",
-        "i": "https://feed.dotcast.org/e/wqlungdt/0zj0d5r0iw/2026-10-18-14-57-43.jpg",
-        "link": "https://dotcast.org/p/wqlungdt/0zj0d5r0iw/",
-        "title": "کتاب درمان شوپنهاور نوشته اروین د یالوم"
       }
     ],
     "recent_30d": [
@@ -40088,7 +40088,7 @@
       3,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
