@@ -27,9 +27,9 @@ published: true
 پادکست فارسی فوتبال فانتزی کاپیتان:با سپهر مرادی محمدعلی جندقی فرید موسوی محمدرضا امینیمحمدحسین معالینوید فقیهطراح لوگو و کاور: نیلوفر ناظمی:کانال تلگرام پادکستt.me/CaptainPodcast:لیگ کلاسیکamdsxe:لیگ چالشbdxbf9
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود چهاردهم | گلچین | فری‌هیت 14](https://t.me/CaptainFPLPodcast){:target="_blank" rel="noopener"}
 - [اپیزود سیزدهم | شب‌نشینی](https://t.me/CaptainFPLPodcast){:target="_blank" rel="noopener"}
 - [هفته دوازدهم | نبرد بندر](https://t.me/CaptainFPLPodcast){:target="_blank" rel="noopener"}
-- [اپیزود یازدهم کاپیتان | هرج و مرج در فانتزی | 10 گیم‌ویک در 45 روز](https://t.me/CaptainFPLPodcast){:target="_blank" rel="noopener"}
 
 ---
 
