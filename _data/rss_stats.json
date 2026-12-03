@@ -14349,7 +14349,7 @@
     "avg_length": 31,
     "episodes": 14,
     "eps_365": 14,
-    "eps_90": 5,
+    "eps_90": 4,
     "first_at": "2026-08-21",
     "first_year": 1405,
     "last": "1405/07/14",
@@ -14438,8 +14438,8 @@
       0,
       0,
       0,
-      9,
-      3,
+      10,
+      2,
       2,
       0
     ],
@@ -43704,19 +43704,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 20,
-    "episodes": 700,
-    "eps_365": 636,
-    "eps_90": 190,
+    "episodes": 701,
+    "eps_365": 637,
+    "eps_90": 191,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/12",
-    "last_at": "2026-12-03T18:40:26Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b11b6e42c9744878968bb03",
-    "last_title": "معرفی پادکست جاسوسی -اولگ پنکوفسکی -جاسوسی که دست شوروی را رو کرد. - بخش اول",
+    "last_at": "2026-12-03T18:58:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b11b741943b3cc6125e77fd",
+    "last_title": "معرفی پادکست جاسوسی اولگ پنکوفسکی - جاسوسی که دست شوروی را رو کرد - بخش پایانی",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b11b741943b3cc6125e77fd/media.mp3",
+        "at": "2026-12-03T18:58:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796323096071-8ace47ce-b5e1-48c7-a09a-cd7ea4703243.jpeg",
+        "t": "معرفی پادکست جاسوسی اولگ پنکوفسکی - جاسوسی که دست شوروی را رو کرد - بخش پایانی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b11b6e42c9744878968bb03/media.mp3",
         "at": "2026-12-03T18:40:26Z",
@@ -43758,15 +43764,15 @@
         "at": "2026-12-01T17:14:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796141641960-a8f3d56e-4b9d-4c6f-b05e-a095bed570a9.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش پانزدهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b0ef21ba251010def43caad/media.mp3",
-        "at": "2026-12-01T16:35:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796141468283-590d1d67-959c-4686-827e-3750a5a72e79.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش چهاردهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T18:58:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796323096071-8ace47ce-b5e1-48c7-a09a-cd7ea4703243.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b11b741943b3cc6125e77fd",
+        "title": "معرفی پادکست جاسوسی اولگ پنکوفسکی - جاسوسی که دست شوروی را رو کرد - بخش پایانی"
+      },
       {
         "at": "2026-12-03T18:40:26Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796323214309-73e3cf72-1f33-4d4a-b3be-4c96e5f6f89a.jpeg",
@@ -43778,17 +43784,11 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796228662279-a1f2e8aa-cce1-4d71-88cc-ccd3a138168c.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b1049c9b9e0d8fc7ddb5bbe",
         "title": "من و تو، دوباره و دوباره - بخش هجدهم"
-      },
-      {
-        "at": "2026-12-02T16:45:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796228628147-06db6485-457f-4ddf-b808-b00dec566391.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b104627b9e0d8fc7dd99409",
-        "title": "من و تو، دوباره و دوباره - بخش هفدهم"
       }
     ],
     "recent_30d": [
-      168,
-      24,
+      169,
+      23,
       46,
       0,
       0,
@@ -43798,7 +43798,7 @@
       53,
       62,
       50,
-      78
+      79
     ],
     "status": "active"
   },
@@ -81534,7 +81534,7 @@
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/129423912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436712616-44100-2-fd74d9dfbc2c8.m4a",
         "at": "2026-11-14T11:18:49Z",
-        "t": "گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه"
+        "t": "تا گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه"
       },
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/129229530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436449973-44100-2-f517fa828c896.m4a",
