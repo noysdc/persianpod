@@ -83144,21 +83144,27 @@
     "status": "stopped"
   },
   "radio-fikshn-dastan": {
-    "avg_gap_days": 28.6,
-    "avg_length": 35,
-    "episodes": 84,
-    "eps_365": 13,
-    "eps_90": 8,
+    "avg_gap_days": 27.0,
+    "avg_length": 36,
+    "episodes": 85,
+    "eps_365": 14,
+    "eps_90": 9,
     "first_at": "2024-09-30",
     "first_year": 1403,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T00:31:50Z",
-    "last_link": "https://www.spreaker.com/episode/dastan-zndgy-mn-mhndsy-mba-w-bymh-mr--76607732",
-    "last_title": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  -",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T22:51:38Z",
+    "last_link": "https://www.spreaker.com/episode/dastan-zndgy-mn-mhndsy-mba-w-bymh-mr-qsmt-dwm--76835769",
+    "last_title": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  - قسمت  دوم",
     "max_length": 133,
     "median_length": 27,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://api.spreaker.com/download/episode/76835769/media.mp3",
+        "at": "2026-12-03T22:51:38Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a9c58cdf5fdda9cf632fdb19f969184c.jpg",
+        "t": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  - قسمت  دوم"
+      },
       {
         "a": "https://api.spreaker.com/download/episode/76607732/media.mp3",
         "at": "2026-11-26T00:31:50Z",
@@ -83200,15 +83206,15 @@
         "at": "2026-10-14T16:24:17Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e854c90d9a39317ec19ca8ad4376a174.jpg",
         "t": "شاهزاده ی خانه نشین - اپیزود طنز"
-      },
-      {
-        "a": "https://api.spreaker.com/download/episode/75121729/media.mp3",
-        "at": "2026-09-14T18:10:17Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6942ead2c1e2db8bc31537781590498e.jpg",
-        "t": "نسل زد در آمریکا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T22:51:38Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a9c58cdf5fdda9cf632fdb19f969184c.jpg",
+        "link": "https://www.spreaker.com/episode/dastan-zndgy-mn-mhndsy-mba-w-bymh-mr-qsmt-dwm--76835769",
+        "title": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  - قسمت  دوم"
+      },
       {
         "at": "2026-11-26T00:31:50Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/64e9f59d537e56c8d0297fe9ca4eee58.jpg",
@@ -83220,12 +83226,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b52ecf5d2e9cc9f4ed81497e12085e3b.jpg",
         "link": "https://www.spreaker.com/episode/waldyn-nsl-sandwychy--76404181",
         "title": "والدین نسل ساندویچی"
-      },
-      {
-        "at": "2026-10-29T15:57:41Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b5caeb3d000f732377ceae1980b02ed3.jpg",
-        "link": "https://www.spreaker.com/episode/chra-az-brd-dygran-mybazym--76073380",
-        "title": "چرا از برد دیگران میبازیم؟"
       }
     ],
     "recent_30d": [
@@ -83240,7 +83240,7 @@
       2,
       1,
       5,
-      2
+      3
     ],
     "status": "active"
   },
