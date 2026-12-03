@@ -34080,8 +34080,8 @@
       0,
       0,
       0,
-      0,
-      5,
+      1,
+      4,
       1,
       0,
       0,
@@ -39591,21 +39591,27 @@
     "status": "active"
   },
   "kart-sda": {
-    "avg_gap_days": 37.1,
-    "avg_length": 88,
-    "episodes": 20,
-    "eps_365": 10,
-    "eps_90": 3,
+    "avg_gap_days": 36.1,
+    "avg_length": 89,
+    "episodes": 21,
+    "eps_365": 11,
+    "eps_90": 4,
     "first_at": "2025-03-21",
     "first_year": 1404,
-    "last": "1405/08/15",
-    "last_at": "2026-11-06T05:30:00Z",
-    "last_link": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/4ffdae6e-eb8b-47e8-a39c-2f2bd2c9b4d9/play.mp3?v=1",
-    "last_title": "دیدن یا شنیدن؟ مسیله این است",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T13:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/ae81ab64-9edd-4044-8101-f65671cd72bf/play.mp3?v=1",
+    "last_title": "کارت چهارم، فصل دوم",
     "max_length": 150,
-    "median_length": 81,
+    "median_length": 82,
     "min_length": 31,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/ae81ab64-9edd-4044-8101-f65671cd72bf/play.mp3?v=1",
+        "at": "2026-12-03T13:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/ae81ab64-9edd-4044-8101-f65671cd72bf/artwork.jpg?v=1",
+        "t": "کارت چهارم، فصل دوم"
+      },
       {
         "a": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/4ffdae6e-eb8b-47e8-a39c-2f2bd2c9b4d9/play.mp3?v=1",
         "at": "2026-11-06T05:30:00Z",
@@ -39647,15 +39653,15 @@
         "at": "2026-02-19T09:30:42Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/ecbd63bb-7011-4422-894a-813f549e13d9/cover.webp?v=1",
         "t": "اپیزود ویژه بهمن ۱۴۰۴"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/ff6bd32f-108f-4e48-9c90-a9cd0eab7ebb/play.mp3?v=1",
-        "at": "2026-01-27T16:30:02Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/ff6bd32f-108f-4e48-9c90-a9cd0eab7ebb/cover.webp?v=1",
-        "t": "کارت بی‌صدا - اپیزود ویژه‌ی دی ماه ۱۴۰۴(روزهای نخست قطعی اینترنت)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T13:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/ae81ab64-9edd-4044-8101-f65671cd72bf/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/ae81ab64-9edd-4044-8101-f65671cd72bf/play.mp3?v=1",
+        "title": "کارت چهارم، فصل دوم"
+      },
       {
         "at": "2026-11-06T05:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/4ffdae6e-eb8b-47e8-a39c-2f2bd2c9b4d9/artwork.jpg?v=1",
@@ -39667,12 +39673,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/2be7fdf1-839c-4bb2-9465-7cfc065895d6/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/2be7fdf1-839c-4bb2-9465-7cfc065895d6/play.mp3?v=1",
         "title": "کارت دوم، فصل دوم"
-      },
-      {
-        "at": "2026-09-10T16:22:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f103036f-f999-40a9-a2b4-df2de3b45537/episodes/1d05c9fa-530b-43d1-899f-85f5aa82d66b/cover.webp?v=1",
-        "link": "https://player.rabt.space/podcast/f103036f-f999-40a9-a2b4-df2de3b45537/episode/1d05c9fa-530b-43d1-899f-85f5aa82d66b/play.mp3?v=1",
-        "title": "کارت اول فصل دوم"
       }
     ],
     "recent_30d": [
@@ -39687,7 +39687,7 @@
       0,
       1,
       1,
-      1
+      2
     ],
     "status": "active"
   },
@@ -67737,10 +67737,10 @@
     "status": "active"
   },
   "podcast-farsi-ksho": {
-    "avg_gap_days": 32.7,
+    "avg_gap_days": 35.0,
     "avg_length": 92,
     "episodes": 43,
-    "eps_365": 10,
+    "eps_365": 9,
     "eps_90": 2,
     "first_at": "2023-10-21",
     "first_year": 1402,
@@ -76605,10 +76605,10 @@
     "status": "active"
   },
   "podcast-roanshnasi": {
-    "avg_gap_days": 6.6,
+    "avg_gap_days": 6.7,
     "avg_length": 19,
     "episodes": 90,
-    "eps_365": 51,
+    "eps_365": 50,
     "eps_90": 15,
     "first_at": "2025-02-10",
     "first_year": 1403,
@@ -95611,19 +95611,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 21,
-    "episodes": 128,
-    "eps_365": 128,
-    "eps_90": 68,
+    "episodes": 129,
+    "eps_365": 129,
+    "eps_90": 69,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T05:53:00Z",
-    "last_link": "https://bavexa.com/e/58931-ferovaal-1-hour-autumn-remix",
-    "last_title": "Ferovaal - 1 Hour Autumn Remix",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T13:30:00Z",
+    "last_link": "https://bavexa.com/e/58981-ferovaal-tavalod-mashup",
+    "last_title": "Ferovaal - Tavalod Mashup",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/58981/source.mp3",
+        "at": "2026-12-03T13:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/fVetGfh4ootsSJXxNPtBJRIxgZqExtwZaenC8zAi.jpg",
+        "t": "Ferovaal - Tavalod Mashup"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/58931/source.mp3",
         "at": "2026-12-02T05:53:00Z",
@@ -95665,15 +95671,15 @@
         "at": "2026-11-25T09:48:00Z",
         "i": "https://cdn.bavexa.com/episodes/gbomwYdepgMSfr9x8yRChVAkk8uY7J8gW6piX40S.jpg",
         "t": "Dj-Sool & Nima Ghoreishi -  Generation Ep.01"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/58592/source.mp3",
-        "at": "2026-11-24T07:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/z1zW39PzNNhJGCjmi9qbrLIXyTUtwUaBlTUNGbEx.jpg",
-        "t": "Deejay Al - Dor Dor Ep.19"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T13:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/fVetGfh4ootsSJXxNPtBJRIxgZqExtwZaenC8zAi.jpg",
+        "link": "https://bavexa.com/e/58981-ferovaal-tavalod-mashup",
+        "title": "Ferovaal - Tavalod Mashup"
+      },
       {
         "at": "2026-12-02T05:53:00Z",
         "i": "https://cdn.bavexa.com/episodes/lZYWfjuAM4r8MXk2qLiC1HKYC2ZgkY74HbAsE8kw.jpg",
@@ -95685,12 +95691,6 @@
         "i": "https://cdn.bavexa.com/episodes/oLl3RUWycomIJpwLn4SDQ3McT4V7wmNxddrNFY0T.jpg",
         "link": "https://bavexa.com/e/58910-dj-wersy-agen-02",
         "title": "DJ WERSY - Agen EP.02"
-      },
-      {
-        "at": "2026-11-30T08:29:00Z",
-        "i": "https://cdn.bavexa.com/episodes/9NdoUDdfqYJrCstnbEEEnjYg4BqGo9DOUBzFxXWZ.jpg",
-        "link": "https://bavexa.com/e/58846-dj-dynatonic-dynashow-02",
-        "title": "DJ Dynatonic - Dynashow Ep.02"
       }
     ],
     "recent_30d": [
@@ -95705,7 +95705,7 @@
       19,
       19,
       25,
-      24
+      25
     ],
     "status": "active"
   },
@@ -101976,8 +101976,8 @@
       83,
       107,
       82,
-      78,
-      72
+      79,
+      71
     ],
     "status": "active"
   },
