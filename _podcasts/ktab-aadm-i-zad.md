@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
+- [معرفی پادکست جاسوسی -اولگ پنکوفسکی -جاسوسی که دست شوروی را رو کرد. - بخش اول](https://shows.acast.com/statusmarried/episodes/6b11b6e42c9744878968bb03){:target="_blank" rel="noopener"}
 - [من و تو، دوباره و دوباره - بخش هجدهم](https://shows.acast.com/statusmarried/episodes/6b1049c9b9e0d8fc7ddb5bbe){:target="_blank" rel="noopener"}
 - [من و تو، دوباره و دوباره - بخش هفدهم](https://shows.acast.com/statusmarried/episodes/6b104627b9e0d8fc7dd99409){:target="_blank" rel="noopener"}
-- [معرفی پادکست جاسوسی - رابرت هانسن- خائن بزرگ به آمریکا - بخش دوم](https://shows.acast.com/statusmarried/episodes/6b0f05c4054da09190383a99){:target="_blank" rel="noopener"}
 
 ---
 
