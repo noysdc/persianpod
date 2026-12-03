@@ -26,9 +26,9 @@ published: true
 در هر قسمت، سینا قنبرپور یک پرونده جنایی واقعی از ایران را با جزئیات روایت می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [از کشف قطعه‌های بدن دو انسان تا یک جنایت خانوادگی](https://shows.acast.com/truecrimebysina/episodes/6b11643e887354fcc3f8fda2){:target="_blank" rel="noopener"}
 - [پرونده کرکس‌های تهران: قصاص و پرسش‌های بی‌پاسخ](https://shows.acast.com/truecrimebysina/episodes/6ad0ef3ceea51f2aa3e1dcf5){:target="_blank" rel="noopener"}
 - [محمدعلی فیروزی؛ پرونده «کیسه‌به‌دوش» مرودشت و قربانیان کودک](https://shows.acast.com/truecrimebysina/episodes/6ab4e66762a47b6becaf9ed3){:target="_blank" rel="noopener"}
-- [پرونده جنایی حبیب رمال](https://shows.acast.com/truecrimebysina/episodes/6aa3f93bc939da2795aec49e){:target="_blank" rel="noopener"}
 
 ---
 
