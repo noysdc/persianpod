@@ -56,7 +56,7 @@
     "rss": "https://podcasters.spotify.com/pod/show/qtg5chpytuny2rcvgz13tq1xy"
   },
   "baigani-ha-bit-rp": {
-    "error": "RuntimeError: HTTP 301 (Moved Permanently - Redirection to url 'm.https://occupationaltherapygo.com/' is not allowed) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
