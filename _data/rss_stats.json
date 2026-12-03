@@ -43787,7 +43787,7 @@
       }
     ],
     "recent_30d": [
-      168,
+      167,
       22,
       46,
       0,
@@ -106078,20 +106078,30 @@
   },
   "zban-bdn": {
     "avg_gap_days": 1.2,
-    "avg_length": 13,
-    "episodes": 12,
-    "eps_365": 12,
-    "eps_90": 12,
+    "avg_length": 12,
+    "episodes": 14,
+    "eps_365": 14,
+    "eps_90": 14,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T21:03:41Z",
-    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b0f362d1e44214042eca81c",
-    "last_title": "قسمت ۱۲: نشونه‌های دروغ",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T21:16:12Z",
+    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b11dc1c8a789222c7cda6d6",
+    "last_title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه",
     "max_length": 27,
-    "median_length": 11,
-    "min_length": 6,
+    "median_length": 9,
+    "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b11dc1c8a789222c7cda6d6/media.mp3",
+        "at": "2026-12-03T21:16:12Z",
+        "t": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b11dc0a8a789222c7cda347/media.mp3",
+        "at": "2026-12-03T21:15:54Z",
+        "t": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b0f362d1e44214042eca81c/media.mp3",
         "at": "2026-12-01T21:03:41Z",
@@ -106121,33 +106131,23 @@
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b04a8ada8857c7f802cd365/media.mp3",
         "at": "2026-11-23T20:57:17Z",
         "t": "قسمت ۷: معنی حرکات"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b02055e9870152240c3b14d/media.mp3",
-        "at": "2026-11-21T20:55:58Z",
-        "t": "قسمت ۶: رفتارهای آروم‌کننده"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b01735398701522408c03e4/media.mp3",
-        "at": "2026-11-21T10:32:51Z",
-        "t": "قسمت ۵: نه دماغ لو می‌ده، نه چشم"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-03T21:16:12Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc1c8a789222c7cda6d6",
+        "title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
+      },
+      {
+        "at": "2026-12-03T21:15:54Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc0a8a789222c7cda347",
+        "title": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
+      },
+      {
         "at": "2026-12-01T21:03:41Z",
         "link": "https://shows.acast.com/zabanebadan/episodes/6b0f362d1e44214042eca81c",
         "title": "قسمت ۱۲: نشونه‌های دروغ"
-      },
-      {
-        "at": "2026-11-28T20:54:58Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b0b3fa227c247dbfd121661",
-        "title": "قسمت ۱۱: اول ببین همیشه چطوره؟"
-      },
-      {
-        "at": "2026-11-26T21:07:35Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b089f976f4fe95e2d1f2a01",
-        "title": "قسمت ۱۰: راز قدرتمندی"
       }
     ],
     "recent_30d": [
@@ -106162,7 +106162,7 @@
       0,
       0,
       0,
-      12
+      14
     ],
     "status": "active"
   },
