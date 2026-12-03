@@ -425,8 +425,7 @@
       s.setAttribute("role", "status"); s.setAttribute("aria-live", "polite");
       var c = $("#pd-chips"); c.parentNode.insertBefore(s, c);
       s.addEventListener("click", function (e) {
-        if (e.target.closest(".pd-clear")) resetAll();
-        else if (e.target.closest(".pd-noint")) { noIntent = true; render(); }
+        if (e.target.closest(".pd-noint")) { noIntent = true; render(); }
         else if (e.target.closest(".pd-useint")) { noIntent = false; render(); }
       });
     }
