@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨تذکره الاولیا فضیل عیاض⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-fdyl-yad--76797754){:target="_blank" rel="noopener"}
 - [‎⁨تذکره الاولیا مالک دینار⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-malk-dynar--76797714){:target="_blank" rel="noopener"}
 - [‎⁨تذکره الاولیا رابعه عدویه⁩](https://www.spreaker.com/episode/tdhkrh-alawlya-rab-h-dwyh--76797559){:target="_blank" rel="noopener"}
-- [تذکره الاولیا: حسن بصری](https://www.spreaker.com/episode/tdhkrh-alawlya-hsn-bsry--76797467){:target="_blank" rel="noopener"}
 
 ---
 
