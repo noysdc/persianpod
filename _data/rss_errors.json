@@ -179,12 +179,8 @@
     "error": "ParseError: syntax error: line 1, column 0",
     "rss": "https://rss.dw.com/xml/DKpodcast_marktplatz_per"
   },
-  "mghz-rp": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://www.maqzrap.com/feed/"
-  },
   "mjmoah-ha": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "ValueError: no items in feed",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mosighi-film": {
@@ -310,6 +306,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shar-o-ghsh-khoani": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
