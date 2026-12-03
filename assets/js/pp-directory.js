@@ -425,8 +425,7 @@
       s.setAttribute("role", "status"); s.setAttribute("aria-live", "polite");
       var c = $("#pd-chips"); c.parentNode.insertBefore(s, c);
       s.addEventListener("click", function (e) {
-        if (e.target.closest(".pd-clear")) resetAll();
-        else if (e.target.closest(".pd-noint")) { noIntent = true; render(); }
+        if (e.target.closest(".pd-noint")) { noIntent = true; render(); }
         else if (e.target.closest(".pd-useint")) { noIntent = false; render(); }
       });
     }
@@ -643,14 +642,20 @@
   }
 
   /* پاک‌کردن همه: جست‌وجوی معمولی + فیلترهای پیشرفته */
+  function clearMainQuery() {
+    if (!els.q) return;
+    els.q.value = "";
+    /* همگام‌سازی با پیشنهادهای خودکار و رویدادهای جست‌وجوی اصلی */
+    els.q.dispatchEvent(new Event("input", { bubbles: true }));
+  }
   function resetAll() {
     resetAdvanced(false);
-    if (els.q) els.q.value = "";
+    clearMainQuery();
     noIntent = false;
     render();
   }
   function clearChip(k) {
-    if (k === "q" && els.q) els.q.value = "";
+    if (k === "q" && els.q) clearMainQuery();
     else if (k === "cat") { cat = ""; sub = ""; if (els.category) els.category.value = ""; }
     else if (k === "sub") sub = "";
     else if (k === "geo") geo = null;
@@ -721,7 +726,14 @@
     out.addEventListener("click", tagClick);
     var simBox = $("#pd-similar"); if (simBox) simBox.addEventListener("click", tagClick);
     $("#pd-chips").addEventListener("click", function (e) {
-      var b = e.target.closest(".pd-chip"); if (b) clearChip(b.getAttribute("data-k"));
+      var b = e.target.closest(".pd-chip"); if (b) { e.preventDefault(); clearChip(b.getAttribute("data-k")); }
+    });
+    /* دکمه‌ی «پاک‌کردن همه» در خلاصه‌ی نتایج داخل summary بازسازی می‌شود؛
+       بنابراین رویداد را روی والد ثابت ثبت می‌کنیم، نه روی خود دکمه. */
+    var summaryBox = $("#pd-summary");
+    if (summaryBox) summaryBox.addEventListener("click", function (e) {
+      var b = e.target.closest(".pd-clear");
+      if (b) { e.preventDefault(); resetAll(); }
     });
     // کنترل باز و بسته شدن پنل در خود pp-filters.html ثبت می‌شود تا منتظر بارگذاری داده نماند.
     var initial = read();
