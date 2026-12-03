@@ -36111,8 +36111,8 @@
       0,
       0,
       0,
-      1,
-      4,
+      2,
+      3,
       2,
       2,
       2,
@@ -95600,8 +95600,8 @@
       0,
       0,
       3,
-      2,
       3,
+      2,
       3,
       2,
       4
@@ -105771,21 +105771,27 @@
     "status": "inactive"
   },
   "zangetarikh": {
-    "avg_gap_days": 48.4,
+    "avg_gap_days": 43.2,
     "avg_length": 45,
-    "episodes": 93,
-    "eps_365": 8,
-    "eps_90": 4,
+    "episodes": 94,
+    "eps_365": 9,
+    "eps_90": 5,
     "first_at": "2021-01-08",
     "first_year": 1399,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T07:47:51Z",
-    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/51",
-    "last_title": "اپیزود 51 تاریخ اساطیری ایران (رویارویی دو برادر)",
+    "last": "1405/09/12",
+    "last_at": "2026-12-03T04:30:00Z",
+    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/52",
+    "last_title": "اپیزود 52 تاریخ اساطیری ایران (حکومت اسکندر)",
     "max_length": 95,
     "median_length": 40,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b102ddf84e4ae0794990e0c/media.mp3",
+        "at": "2026-12-03T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796221954161-75e34431-6eab-47d4-92c0-0a5c643badd7.jpeg",
+        "t": "اپیزود 52 تاریخ اساطیری ایران (حکومت اسکندر)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b07e3ecf82f6a279c6370e0/media.mp3",
         "at": "2026-11-26T07:47:51Z",
@@ -105825,15 +105831,15 @@
         "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6a4617c43dd2dcc100d1f71a/media.mp3",
         "at": "2026-07-02T07:48:27Z",
         "t": "برگشتیم که مجددا شروع کنیم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/69480fe1184761c021850bbd/media.mp3",
-        "at": "2025-12-21T15:18:58Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1766330320014-f4602dc5-ee45-4669-be56-bae1143af96f.jpeg",
-        "t": "اپیزود ویژه. فلسفه پیدایش شب یلدا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796221954161-75e34431-6eab-47d4-92c0-0a5c643badd7.jpeg",
+        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/52",
+        "title": "اپیزود 52 تاریخ اساطیری ایران (حکومت اسکندر)"
+      },
       {
         "at": "2026-11-26T07:47:51Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1795679174967-39712cb5-9e0c-4375-8312-52b9c2aecbc1.jpeg",
@@ -105844,12 +105850,6 @@
         "at": "2026-11-23T12:37:47Z",
         "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/ein",
         "title": "از این به بعد زنگ تاریخ هر هفته اپیزود جدید داره. منتها به شرطی که در این فایل میشنوید"
-      },
-      {
-        "at": "2026-11-19T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1795005573143-24f5ee94-03fc-42fd-b5d3-e08f748fb84a.jpeg",
-        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/50",
-        "title": "اپیزود 50 تاریخ اساطیری ایران (ااز گشتاسب تا اسکندر)"
       }
     ],
     "recent_30d": [
@@ -105864,7 +105864,7 @@
       1,
       0,
       1,
-      3
+      4
     ],
     "status": "active"
   },
