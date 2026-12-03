@@ -69,6 +69,7 @@ BODY_CONTEXT_CHARS = 1500
 MANUAL_RICH_CHARS = 2500      # صفحه‌ای که بیرون از بلوک این‌قدر متن دستی دارد، دست‌نخورده می‌ماند
 MANUAL_RICH_HEADINGS = 4
 KEEP_OLD_RATIO = 0.8        # بلوک جدید کوتاه‌تر از ۸۰٪ بلوک قبلی، جایگزین نمی‌شود
+STOPPED_STATUSES = ("متوقف شده", "متوقف", "غیرفعال")   # در چرخه عقب‌تر می‌روند
 MAX_SECTIONS = 7
 POLISH = os.getenv("REFRESH_POLISH", "").lower() in ("1", "true", "yes")   # دور دومِ ویراستاری با قوی‌ترین مدل زنجیره
 MIN_TEXT, MAX_TEXT = 120, 2000
@@ -516,7 +517,10 @@ def plan(st, pages, now, interval_days, force_new=False):
     started = parse_iso(st["cycle"].get("started", ""))
     due = started is None or (now - started).days >= interval_days
     if not q and (force_new or due):
-        order = sorted(pages, key=lambda s: (pages[s][0], pages[s][1] if not pages[s][0] else 0,
+        # اول پادکست‌های فعال، بعد متوقف‌شده‌ها؛ در هر گروه: بدون بلوک اول، صفحه‌ی لاغرتر اول
+        def stopped(s):
+            return pages[s][2] if len(pages[s]) > 2 else 0
+        order = sorted(pages, key=lambda s: (stopped(s), pages[s][0], pages[s][1] if not pages[s][0] else 0,
                                              known.get(s, {}).get("last_run", ""), s))
         q.extend(order)
         st["cycle"] = {"started": stamp(now), "id": now.date().isoformat(), "total": len(order)}
@@ -676,7 +680,8 @@ def run(args, generate=None, get_feed=None, now=None):
     for p in sorted(PODS.glob("*.md")):
         page = parse_page(p)
         if page:
-            pages[p.stem] = (1 if current_block(page[2]) else 0, len(page[2]))
+            stopped = 1 if str(page[1].get("status") or "").strip() in STOPPED_STATUSES else 0
+            pages[p.stem] = (1 if current_block(page[2]) else 0, len(page[2]), stopped)
     st = load_state()
     only = [s.strip() for s in args.only.split(",") if s.strip()] if args.only else []
     write = not args.dry_run

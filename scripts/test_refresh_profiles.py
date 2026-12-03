@@ -294,6 +294,19 @@ class Protection(Base):
         self.assertEqual(self.page.read_text(encoding="utf-8"), first)
 
 
+class QueueOrder(Base):
+    def test_active_before_stopped_and_only_with_write_enters_pr(self):
+        st = {"cycle": {}, "queue": [], "podcasts": {}}
+        pages = {"a-stopped": (0, 100, 1), "b-active": (0, 900, 0), "c-active": (0, 200, 0), "d-stopped": (0, 50, 1)}
+        R.plan(st, pages, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
+        self.assertEqual(st["queue"], ["c-active", "b-active", "d-stopped", "a-stopped"])
+
+    def test_only_without_dry_run_writes_page_but_not_queue(self):
+        self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+        self.assertEqual(R.load_state()["queue"], [])
+
+
 class Writing(Base):
     def test_only_the_block_changes_and_it_lands_before_links(self):
         self.assertEqual(self.go(), 0)

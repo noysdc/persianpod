@@ -15,7 +15,7 @@ on:
         description: "حداکثر تماس Gemini در این اجرا"
         default: "25"
       only:
-        description: "اختیاری: فقط این slugها (با ویرگول)، مثلاً noys,naaji"
+        description: "اختیاری: فقط این slugها (با ویرگول). با dry_run=false همین‌ها وارد PR می‌شوند و صف دست نمی‌خورد"
         default: ""
       new_cycle:
         description: "اگر صف خالی است، چرخه‌ی تازه همین حالا شروع شود"
@@ -43,7 +43,7 @@ jobs:
       DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}   # اختیاری؛ برای مدل‌های «deepseek:نام-مدل»
       REFRESH_POLISH: ${{ vars.REFRESH_POLISH }}   # اختیاری: 1 = دور دوم ویراستاری با قوی‌ترین مدل
       GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}   # اختیاری: زنجیره‌ی مدل‌ها با ویرگول، از سبک به قوی
-      DRY: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run || inputs.only != '') && 'true' || 'false' }}   # با only همیشه Dry Run
+      DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}   # Dry Run پیش‌فرض است؛ با only و dry_run=false فقط همان پادکست‌ها مستقیم وارد PR می‌شوند
     steps:
       - uses: actions/checkout@v4
         with:
@@ -58,7 +58,7 @@ jobs:
         working-directory: scripts
 
       - name: Prepare rolling branch
-        if: env.DRY != 'true' && inputs.only == ''
+        if: env.DRY != 'true'
         run: |
           git config user.name  "persianpod-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -92,7 +92,7 @@ jobs:
           retention-days: 30
 
       - name: Commit to rolling branch and keep one PR open
-        if: env.DRY != 'true' && inputs.only == ''
+        if: env.DRY != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
