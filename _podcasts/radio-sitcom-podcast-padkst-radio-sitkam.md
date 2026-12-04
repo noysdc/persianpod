@@ -29,7 +29,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [فصل دوم، قسمت دهم: زندگی در نقطه ثابت بروئر](https://www.spreaker.com/episode/fsl-dwm-qsmt-dhm-zndgy-dr-nqth-thabt-brwyr--74684061){:target="_blank" rel="noopener"}
 - [فصل دوم، قسمت نهم: پیانو روی کامیونِ آرتور شوپنهاور](https://www.spreaker.com/episode/fsl-dwm-qsmt-nhm-pyanw-rwy-kamywni-artwr-shwpnhawr--72892807){:target="_blank" rel="noopener"}
-- [تیزر اپیزود نهم از فصل دوم رادیو سیتکام](https://www.spreaker.com/episode/tyzr-apyzwd-nhm-az-fsl-dwm-radyw-sytkam--76272932){:target="_blank" rel="noopener"}
+- [فصل دوم، قسمت هشتم: سلین و دسته گینیول‌ها](https://www.spreaker.com/episode/fsl-dwm-qsmt-hshtm-slyn-w-dsth-gynywl-ha--72892822){:target="_blank" rel="noopener"}
 
 ---
 
