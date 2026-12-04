@@ -12128,8 +12128,8 @@
     ],
     "recent_30d": [
       0,
-      1,
-      15,
+      3,
+      13,
       0,
       0,
       0,
@@ -13096,8 +13096,8 @@
       0,
       0,
       0,
-      3,
-      9
+      5,
+      7
     ],
     "status": "active"
   },
@@ -66313,19 +66313,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 62,
-    "eps_365": 62,
-    "eps_90": 62,
+    "episodes": 63,
+    "eps_365": 63,
+    "eps_90": 63,
     "first_at": "2026-10-10",
     "first_year": 1405,
     "last": "1405/09/13",
-    "last_at": "2026-12-04T17:26:59Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b12f7e474e9ebcc86958cca",
-    "last_title": "Toyota | داستان کامل تویوتا؛ بزرگ‌ترین خودروساز دنیا؛ میراث تویوتا",
+    "last_at": "2026-12-04T18:59:11Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b130d7f74e9ebcc86a01a25",
+    "last_title": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی",
     "max_length": 115,
-    "median_length": 14,
+    "median_length": 13,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b130d7f74e9ebcc86a01a25/media.mp3",
+        "at": "2026-12-04T18:59:11Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796410743146-ef30c923-3afc-4487-a087-acbe97c69f74.jpeg",
+        "t": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b12f7e474e9ebcc86958cca/media.mp3",
         "at": "2026-12-04T17:26:59Z",
@@ -66367,15 +66373,15 @@
         "at": "2026-11-26T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795493528678-2978d22d-fbd2-4a11-bd0a-61428d3f466f.jpeg",
         "t": "Toyota #3 | (1930 - 1937) داستان تویوتا؛ شرکت تویودا چطوری تبدیل به تویوتا شد؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b050d88a1933fc906a12b9c/media.mp3",
-        "at": "2026-11-25T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795493066248-e2854cf0-1f16-4e98-848c-ed69fcef716c.jpeg",
-        "t": "Toyota #2 | (1890 - 1930) داستان تویوتا؛ از کارگاه بافندگی تا رویای ساخت خودرو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T18:59:11Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796410743146-ef30c923-3afc-4487-a087-acbe97c69f74.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b130d7f74e9ebcc86a01a25",
+        "title": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی"
+      },
       {
         "at": "2026-12-04T17:26:59Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796405027392-9e723fd8-10e8-4ad7-9d89-91917018293d.jpeg",
@@ -66387,12 +66393,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795499144413-47017836-128b-4e58-806c-709dff8aaf54.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b05255d062dc4efc000971b",
         "title": "Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری"
-      },
-      {
-        "at": "2026-11-30T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795498811951-8688b49c-9b6c-41bc-8fcb-16c5141a3d4d.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b0523df458948a54c40eef2",
-        "title": "Toyota #7 | (1973 - 1989) داستان تویوتا؛ از کرولا تا لکسوس؛ رقابت با بزرگان صنعت خودرو"
       }
     ],
     "recent_30d": [
@@ -66407,7 +66407,7 @@
       0,
       0,
       36,
-      26
+      27
     ],
     "status": "active"
   },
