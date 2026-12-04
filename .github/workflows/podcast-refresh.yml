@@ -24,6 +24,10 @@ on:
       batch_size:
         description: "فقط برای batches: اندازه‌ی هر دسته (۱۰ یا ۱۵)"
         default: "15"
+      merge_now:
+        description: "برای approve و revert: بعد از ساخت PR خودکار Merge شود (پیش‌فرض بله). برای apply هیچ‌وقت خودکار Merge نمی‌شود"
+        type: boolean
+        default: true
       limit:
         description: "حداکثر تماس Gemini در این اجرا (هر پادکست حدود ۲ تا ۳ تماس؛ برای ۱۵ پادکست ۶۰ کافی است)"
         default: "60"
@@ -175,11 +179,13 @@ jobs:
         if: env.DRY != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MERGE_NOW: ${{ inputs.merge_now }}
         run: |
           git add _podcasts _data/refresh_state.json
           [ -d _data/refresh_history ] && git add _data/refresh_history || true
           git add -u _data/refresh_history 2>/dev/null || true   # حذف فایل تاریخچه پس از revert
-          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          if git diff --cached --quiet; then echo "nothing to commit"; echo "ℹ️ تغییری برای ثبت نبود." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git diff --cached --name-only | sort > /tmp/this_run.txt
           git commit -m "content: ${MODE} podcast profiles ($(date -u +%F))"
           git push --force-with-lease origin "HEAD:$BRANCH"
           if [ "$(gh pr list --head "$BRANCH" --state open --json number --jq length)" = "0" ]; then
@@ -189,4 +195,24 @@ jobs:
           Front Matter و متن دستی هیچ صفحه‌ای تغییر نمی‌کند. نسخه‌ی قبل هر صفحه در `_data/refresh_history/` است؛ برای برگرداندنِ یک صفحه workflow را با mode=revert و slug همان صفحه اجرا کن. هر زمان خواستی چند نمونه را بخوان و Merge کن؛ بعد از Merge، PR بعدی خودکار ساخته می‌شود.
           BODY
             gh pr create --base master --head "$BRANCH" --title "Review: rolling podcast profile refresh" --body-file /tmp/body.md
+          fi
+
+          # Merge خودکار فقط برای approve/revert (متن قبلاً دیده شده) و فقط اگر PR چیز دیگری جز همین اجرا ندارد
+          if { [ "$MODE" = "approve" ] || [ "$MODE" = "revert" ]; } && [ "$MERGE_NOW" = "true" ]; then
+            git fetch origin master
+            git diff --name-only origin/master HEAD | sort > /tmp/all_changes.txt
+            EXTRA=$(comm -13 /tmp/this_run.txt /tmp/all_changes.txt | grep -v '^_data/' || true)
+            PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+            if [ -n "$EXTRA" ]; then
+              echo "::warning::PR تغییرهای دیگری هم دارد (از اجراهای قبلی)؛ Merge خودکار انجام نشد"
+              { echo ""; echo "### ⚠️ Merge خودکار انجام نشد"; echo "در PR تغییرهایی از اجراهای قبلی هم هست:"; echo '```'; echo "$EXTRA"; echo '```'; echo "PR #$PR را باز کن، بخوان و دستی Merge کن."; } >> "$GITHUB_STEP_SUMMARY"
+            elif gh pr merge "$PR" --merge; then
+              { echo ""; echo "### ✅ Merge شد"; echo "تغییرها روی master رفت و سایت تا چند دقیقه‌ی دیگر به‌روز می‌شود."; } >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::Merge خودکار ممکن نشد (احتمالاً قانون محافظت از master)"
+              { echo ""; echo "### ⚠️ Merge خودکار ممکن نشد"; echo "PR #$PR ساخته شده؛ دستی Merge کن."; } >> "$GITHUB_STEP_SUMMARY"
+            fi
+          else
+            PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+            { echo ""; echo "### 📬 PR #$PR آماده‌ی بازبینی است"; echo "تا Merge نکنی روی سایت نمی‌رود."; } >> "$GITHUB_STEP_SUMMARY"
           fi
