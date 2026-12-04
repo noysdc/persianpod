@@ -4068,7 +4068,7 @@
     "avg_length": 6,
     "episodes": 38,
     "eps_365": 38,
-    "eps_90": 25,
+    "eps_90": 24,
     "first_at": "2026-08-21",
     "first_year": 1405,
     "last": "1405/09/11",
@@ -4157,8 +4157,8 @@
       0,
       0,
       0,
-      13,
-      9,
+      14,
+      8,
       7,
       9
     ],
@@ -5758,8 +5758,8 @@
       2,
       5,
       3,
-      2,
-      4,
+      3,
+      3,
       3,
       3,
       3,
@@ -42450,8 +42450,8 @@
       0,
       0,
       0,
-      53,
-      146
+      54,
+      145
     ],
     "status": "active"
   },
@@ -71144,8 +71144,8 @@
       0,
       0,
       0,
-      6,
-      5,
+      7,
+      4,
       3,
       3,
       4,
@@ -85781,14 +85781,14 @@
     "first_year": 1403,
     "last": "1405/09/13",
     "last_at": "2026-12-04T01:30:00Z",
-    "last_link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+    "last_link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=2",
     "last_title": "آغاز - سلوا بکر",
     "max_length": 104,
     "median_length": 31,
     "min_length": 7,
     "play": [
       {
-        "a": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+        "a": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=2",
         "at": "2026-12-04T01:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/artwork.jpg?v=1",
         "t": "آغاز - سلوا بکر"
@@ -85840,7 +85840,7 @@
       {
         "at": "2026-12-04T01:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+        "link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=2",
         "title": "آغاز - سلوا بکر"
       },
       {
@@ -96475,21 +96475,26 @@
     "status": "stopped"
   },
   "sdai-bazar": {
-    "avg_gap_days": 4.3,
-    "avg_length": 20,
-    "episodes": 510,
-    "eps_365": 86,
-    "eps_90": 50,
+    "avg_gap_days": 4.2,
+    "avg_length": 19,
+    "episodes": 511,
+    "eps_365": 87,
+    "eps_90": 51,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T11:20:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/lln313jobe/",
-    "last_title": "ریزش بیت‌کوین و آزمون دلار پیش از گزارش اشتغال",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T11:50:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/vh282y755p/",
+    "last_title": "دلار و طلا در انتظار آمار دستمزدهای آمریکا",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/vh282y755p/2026-12-04-12-00-23.mp3",
+        "at": "2026-12-04T11:50:00Z",
+        "t": "دلار و طلا در انتظار آمار دستمزدهای آمریکا"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/lln313jobe/2026-12-03-11-38-24.mp3",
         "at": "2026-12-03T11:20:00Z",
@@ -96524,14 +96529,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/2ufmpjxqbo/2026-11-25-12-13-48.mp3",
         "at": "2026-11-25T12:00:00Z",
         "t": "از بازگشت نگرانی تعرفه‌ای تا آزمون تورم آمریکا"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/2d6dprnwtf/2026-11-24-12-03-59.mp3",
-        "at": "2026-11-24T11:40:00Z",
-        "t": "چرا دلار هم‌زمان با جهش سهام تقویت شد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T11:50:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/vh282y755p/",
+        "title": "دلار و طلا در انتظار آمار دستمزدهای آمریکا"
+      },
       {
         "at": "2026-12-03T11:20:00Z",
         "link": "https://dotcast.org/p/bozvcayr/lln313jobe/",
@@ -96541,11 +96546,6 @@
         "at": "2026-12-02T11:00:00Z",
         "link": "https://dotcast.org/p/bozvcayr/fq7h2g0tds/",
         "title": "چرا سهام و دلار هم‌زمان صعود کردند؟"
-      },
-      {
-        "at": "2026-12-01T10:20:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/mb4lz84swz/",
-        "title": "آیا انتظارات انقباضی فدرال رزرو به اوج رسیده است؟"
       }
     ],
     "recent_30d": [
@@ -96560,7 +96560,7 @@
       0,
       7,
       22,
-      21
+      22
     ],
     "status": "active"
   },
@@ -104525,7 +104525,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4314,
-    "eps_365": 767,
+    "eps_365": 766,
     "eps_90": 229,
     "first_at": "2023-09-13",
     "first_year": 1402,
