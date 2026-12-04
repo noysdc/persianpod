@@ -6447,7 +6447,7 @@
       }
     ],
     "recent_30d": [
-      9,
+      8,
       0,
       0,
       0,
@@ -10863,21 +10863,27 @@
     "status": "stopped"
   },
   "bandar-e-tehran": {
-    "avg_gap_days": 23.3,
-    "avg_length": 92,
-    "episodes": 186,
-    "eps_365": 16,
-    "eps_90": 6,
+    "avg_gap_days": 22.3,
+    "avg_length": 93,
+    "episodes": 187,
+    "eps_365": 17,
+    "eps_90": 7,
     "first_at": "2018-08-17",
     "first_year": 1397,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T15:30:00Z",
-    "last_link": "https://shows.acast.com/bandaretehran/episodes/186b",
-    "last_title": "صد و هشتاد و ششم | در ستایش دیوار",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T15:30:00Z",
+    "last_link": "https://shows.acast.com/bandaretehran/episodes/187b",
+    "last_title": "صد و هشتاد و هفتم | زندگی را بازی کن",
     "max_length": 190,
     "median_length": 82,
     "min_length": 32,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6b10799c4d353a17b6d966d5/media.mp3",
+        "at": "2026-12-04T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1796241280975-dc0991e1-b35a-40da-ae5d-56a6c757db56.jpeg",
+        "t": "صد و هشتاد و هفتم | زندگی را بازی کن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6b0741d4ae6c02a86815b9a4/media.mp3",
         "at": "2026-11-27T15:30:00Z",
@@ -10919,15 +10925,15 @@
         "at": "2026-09-04T15:30:00Z",
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1788528390313-22a42b87-d41a-451f-ab64-0510e032369e.jpeg",
         "t": "صد و هشتادم | جشنی برای یک خداحافظی باشکوه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6a87172bc71d02aaba4e0db6/media.mp3",
-        "at": "2026-08-21T15:30:00Z",
-        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1787237833638-f06fceb3-532d-4a81-8571-f991c195a0a1.jpeg",
-        "t": "صد و هفتاد و نهم | در ستایش شما"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1796241280975-dc0991e1-b35a-40da-ae5d-56a6c757db56.jpeg",
+        "link": "https://shows.acast.com/bandaretehran/episodes/187b",
+        "title": "صد و هشتاد و هفتم | زندگی را بازی کن"
+      },
       {
         "at": "2026-11-27T15:30:00Z",
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1795637091775-eed2afdf-8647-4a4d-85c3-3f24d0186faf.jpeg",
@@ -10939,12 +10945,6 @@
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1795020207571-66b1daad-10e9-4d6f-8403-6e36ff6281be.jpeg",
         "link": "https://shows.acast.com/bandaretehran/episodes/185b",
         "title": "صد و هشتاد و پنجم | از خانه فراری، در خیابان آواره"
-      },
-      {
-        "at": "2026-10-30T15:30:00Z",
-        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1793357374391-8f846326-8b3e-43a2-b46b-7e9261350d87.jpeg",
-        "link": "https://shows.acast.com/bandaretehran/episodes/184b",
-        "title": "صد و هشتاد و چهارم | ناگهان نوبت تو نمی‌شود"
       }
     ],
     "recent_30d": [
@@ -10959,7 +10959,7 @@
       3,
       1,
       3,
-      2
+      3
     ],
     "status": "active"
   },
@@ -35736,8 +35736,8 @@
       0,
       0,
       4,
-      4,
-      8,
+      5,
+      7,
       8,
       8,
       7,
@@ -37172,8 +37172,8 @@
       0,
       0,
       2,
-      3,
-      3,
+      4,
+      2,
       1,
       2,
       1,
@@ -42451,8 +42451,8 @@
       0,
       0,
       0,
-      54,
-      146
+      55,
+      145
     ],
     "status": "active"
   },
@@ -44161,8 +44161,8 @@
       0,
       0,
       1,
-      0,
       1,
+      0,
       0,
       1,
       0
@@ -44946,8 +44946,8 @@
       67,
       57,
       53,
-      62,
-      50,
+      63,
+      49,
       79
     ],
     "status": "active"
@@ -48828,7 +48828,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 35,
+    "eps_90": 34,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -48917,8 +48917,8 @@
       0,
       0,
       0,
-      20,
-      22,
+      21,
+      21,
       9,
       4
     ],
@@ -49491,8 +49491,8 @@
       }
     ],
     "recent_30d": [
-      6,
-      8,
+      7,
+      7,
       0,
       0,
       0,
@@ -50550,8 +50550,8 @@
       11,
       6,
       1,
-      3,
       4,
+      3,
       8
     ],
     "status": "active"
@@ -52355,7 +52355,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       1,
       1,
       0,
@@ -57816,8 +57816,8 @@
       2,
       5,
       4,
-      3,
-      6
+      4,
+      5
     ],
     "status": "active"
   },
@@ -62114,8 +62114,8 @@
       0,
       1,
       0,
-      0,
-      10,
+      2,
+      8,
       3,
       1,
       3,
@@ -64375,10 +64375,10 @@
     "status": "active"
   },
   "podcast-af-si-360": {
-    "avg_gap_days": 2.5,
+    "avg_gap_days": 2.7,
     "avg_length": 105,
     "episodes": 493,
-    "eps_365": 9,
+    "eps_365": 8,
     "eps_90": 0,
     "first_at": "2020-06-02",
     "first_year": 1399,
@@ -65351,8 +65351,8 @@
       0,
       0,
       1,
-      0,
-      4,
+      1,
+      3,
       5,
       6,
       4,
@@ -67857,13 +67857,13 @@
       }
     ],
     "recent_30d": [
-      2,
-      0,
       1,
       0,
       1,
       0,
-      2,
+      1,
+      1,
+      1,
       0,
       0,
       0,
@@ -69664,8 +69664,8 @@
       3,
       3,
       1,
-      2,
-      1,
+      3,
+      0,
       2
     ],
     "status": "active"
@@ -71054,10 +71054,10 @@
     "status": "stopped"
   },
   "podcast-fotbal-lb": {
-    "avg_gap_days": 7.7,
+    "avg_gap_days": 7.8,
     "avg_length": 155,
     "episodes": 649,
-    "eps_365": 48,
+    "eps_365": 47,
     "eps_90": 12,
     "first_at": "2019-06-20",
     "first_year": 1398,
@@ -71155,21 +71155,27 @@
     "status": "active"
   },
   "podcast-fotbali-fotbal-trapi": {
-    "avg_gap_days": 25.2,
+    "avg_gap_days": 24.1,
     "avg_length": 71,
-    "episodes": 115,
-    "eps_365": 15,
-    "eps_90": 9,
+    "episodes": 116,
+    "eps_365": 16,
+    "eps_90": 10,
     "first_at": "2024-04-05",
     "first_year": 1403,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T16:28:40Z",
-    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/play.mp3?v=1",
-    "last_title": "فصل7| قسمت7:فرگوسن هم در ایجاد  این وضع مقصر است؟",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T14:58:49Z",
+    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
+    "last_title": "فصل7| قسمت8-1| مالکان ۴۸ میلیارد دلاری کومو!",
     "max_length": 136,
-    "median_length": 86,
+    "median_length": 85,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
+        "at": "2026-12-04T14:58:49Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/27417c73-079f-407b-9c28-3cb226dcd948/artwork.jpg?v=1",
+        "t": "فصل7| قسمت8-1| مالکان ۴۸ میلیارد دلاری کومو!"
+      },
       {
         "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/play.mp3?v=1",
         "at": "2026-11-26T16:28:40Z",
@@ -71211,15 +71217,15 @@
         "at": "2026-10-29T07:26:23Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/f5d2c751-ed6b-44e6-8dbc-e31496da4ccc/artwork.jpg?v=1",
         "t": "فصل7| قسمت3: جنگ داخلی در یونایتد"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9ba40b2a-c650-4a0d-b008-c449224ca32e/play.mp3?v=1",
-        "at": "2026-10-22T08:50:34Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9ba40b2a-c650-4a0d-b008-c449224ca32e/artwork.jpg?v=1",
-        "t": "فصل 7|قسمت2:آمار ماورایی یامال در برابر جادوی مورینیو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T14:58:49Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/27417c73-079f-407b-9c28-3cb226dcd948/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
+        "title": "فصل7| قسمت8-1| مالکان ۴۸ میلیارد دلاری کومو!"
+      },
       {
         "at": "2026-11-26T16:28:40Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/artwork.jpg?v=1",
@@ -71231,12 +71237,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/a5adfb40-d5d4-42c1-a390-652e55bbed53/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/a5adfb40-d5d4-42c1-a390-652e55bbed53/play.mp3?v=1",
         "title": "فصل7| قسمت6|  از جت گربه رونالدو و بمب ساعتی یونایتد تا راز ۳۰۰ میلیونی مسی!"
-      },
-      {
-        "at": "2026-11-14T05:30:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/ba0c97ae-1932-4593-9d12-926fe95cbb26/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/ba0c97ae-1932-4593-9d12-926fe95cbb26/play.mp3?v=1",
-        "title": "فصل7| قسمت5| بخش آخر: شخم زدن منچستر توسط مدیرورزشی ۸ ساله!"
       }
     ],
     "recent_30d": [
@@ -71251,7 +71251,7 @@
       0,
       0,
       3,
-      6
+      7
     ],
     "status": "active"
   },
@@ -85758,8 +85758,8 @@
     ],
     "recent_30d": [
       1,
-      0,
-      8,
+      1,
+      7,
       1,
       0,
       0,
@@ -97855,8 +97855,8 @@
       16,
       25,
       20,
-      18,
-      27,
+      19,
+      26,
       23
     ],
     "status": "active"
@@ -104604,8 +104604,8 @@
       0,
       8,
       93,
-      83,
-      107,
+      84,
+      106,
       77,
       81,
       71
