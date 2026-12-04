@@ -80729,20 +80729,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 208,
-    "episodes": 164,
-    "eps_365": 164,
-    "eps_90": 164,
+    "avg_length": 206,
+    "episodes": 165,
+    "eps_365": 165,
+    "eps_90": 165,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T19:28:24Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Behnia--Abolhassan-e3tgo6g",
-    "last_title": "Behnia, Abolhassan",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T04:23:56Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Afshar-Ghassemlou--Amir-Khosrow-Part-1-e3thhmv",
+    "last_title": "Afshar-Ghassemlou, Amir-Khosrow Part 1",
     "max_length": 251,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130647199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2bbf53f0-19c7-dc02-0315-580934906aa0.mp3",
+        "at": "2026-12-04T04:23:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796358145353-cd20d34ab18258.jpg",
+        "t": "Afshar-Ghassemlou, Amir-Khosrow Part 1"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/130621072/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F29ecb17e-ef2b-c5e0-7e2e-7af9a914d7a7.mp3",
         "at": "2026-12-03T19:28:24Z",
@@ -80784,15 +80790,15 @@
         "at": "2026-11-30T03:38:35Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009783855-8508b5829797b.jpg",
         "t": "Rambod, Holakou Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130346271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb91f9ebf-6b49-2182-e8a5-2654adf3a1c0.mp3",
-        "at": "2026-11-30T03:36:07Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796009645245-d666e69e610708.jpg",
-        "t": "Rambod, Holakou Part 1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T04:23:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796358145353-cd20d34ab18258.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Afshar-Ghassemlou--Amir-Khosrow-Part-1-e3thhmv",
+        "title": "Afshar-Ghassemlou, Amir-Khosrow Part 1"
+      },
       {
         "at": "2026-12-03T19:28:24Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796325959365-74f39ec56268b8.jpg",
@@ -80804,12 +80810,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174367145-2a1cae80f3ccd8.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Pichdad--Amir-Part-3-e3tcnff",
         "title": "Pichdad, Amir Part 3"
-      },
-      {
-        "at": "2026-12-02T01:19:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174228452-a0e64ce34d674.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Pichdad--Amir-Part-2-e3tcncp",
-        "title": "Pichdad, Amir Part 2"
       }
     ],
     "recent_30d": [
@@ -80824,7 +80824,7 @@
       0,
       0,
       11,
-      153
+      154
     ],
     "status": "active"
   },
