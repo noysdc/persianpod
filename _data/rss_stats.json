@@ -23953,8 +23953,8 @@
       0,
       0,
       9,
-      4,
       5,
+      4,
       1,
       1,
       1
@@ -76971,8 +76971,8 @@
     "recent_30d": [
       7,
       3,
-      10,
-      9,
+      11,
+      8,
       10,
       5,
       1,
@@ -84121,19 +84121,24 @@
   "radio-hosh": {
     "avg_gap_days": 0.8,
     "avg_length": 15,
-    "episodes": 51,
-    "eps_365": 51,
-    "eps_90": 51,
+    "episodes": 52,
+    "eps_365": 52,
+    "eps_90": 52,
     "first_at": "2026-10-25",
     "first_year": 1405,
     "last": "1405/09/13",
-    "last_at": "2026-12-04T09:23:09Z",
-    "last_link": "https://share.transistor.fm/s/ec4b3acc",
-    "last_title": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬",
+    "last_at": "2026-12-04T10:26:09Z",
+    "last_link": "https://share.transistor.fm/s/e2c0d61b",
+    "last_title": "‏‫Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/e2c0d61b/4b024c3e.mp3",
+        "at": "2026-12-04T10:26:09Z",
+        "t": "‏‫Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude‬"
+      },
       {
         "a": "https://media.transistor.fm/ec4b3acc/2f2824d4.mp3",
         "at": "2026-12-04T09:23:09Z",
@@ -84168,14 +84173,14 @@
         "a": "https://media.transistor.fm/e6f72815/6ea94e26.mp3",
         "at": "2026-11-24T11:42:02Z",
         "t": "‏‫Claude Ship؛ هوش مصنوعی Anthropic کد را بررسی، اصلاح و تأیید می‌کند‬"
-      },
-      {
-        "a": "https://media.transistor.fm/4b065bcd/423b4f0a.mp3",
-        "at": "2026-11-23T10:20:12Z",
-        "t": "‏‫هوش مصنوعی در فروشگاه اینترنتی: تغییر خرید و فروش آنلاین در B2B و B2C‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T10:26:09Z",
+        "link": "https://share.transistor.fm/s/e2c0d61b",
+        "title": "‏‫Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude‬"
+      },
       {
         "at": "2026-12-04T09:23:09Z",
         "link": "https://share.transistor.fm/s/ec4b3acc",
@@ -84185,11 +84190,6 @@
         "at": "2026-12-03T10:07:33Z",
         "link": "https://share.transistor.fm/s/f123c9d1",
         "title": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
-      },
-      {
-        "at": "2026-12-02T10:05:06Z",
-        "link": "https://share.transistor.fm/s/816c229e",
-        "title": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬"
       }
     ],
     "recent_30d": [
@@ -84204,7 +84204,7 @@
       0,
       0,
       26,
-      25
+      26
     ],
     "status": "active"
   },
@@ -97365,8 +97365,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       0,
       22,
       19
@@ -102073,8 +102073,8 @@
     ],
     "recent_30d": [
       115,
-      30,
-      82,
+      31,
+      81,
       0,
       0,
       8,
