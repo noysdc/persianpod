@@ -25,9 +25,9 @@ published: true
 سایت کودکان و مادران
 
 ## تازه‌ترین قسمت‌ها
+- [خرس کوچولو و سایه‌های شب – داستانی درباره ترس از تاریکی](https://www.istgahekoodak.ir/child-afraid-of-darkness/){:target="_blank" rel="noopener"}
 - [بازی املای حروف هم‌صدا؛ تمرین آنلاین برای کودکان دبستانی](https://www.istgahekoodak.ir/homophone-letters-spelling-game/){:target="_blank" rel="noopener"}
 - [چگونه مسئولیت‌پذیری را به کودکان آموزش دهیم؟ ۱۰ راهکار کاربردی برای والدین](https://www.istgahekoodak.ir/teaching-responsibility-to-children/){:target="_blank" rel="noopener"}
-- [بازی آشنائی با غذای حیوانات 🐰 | بازی آموزشی و سرگرم‌کننده کودکان](https://www.istgahekoodak.ir/feed-the-animals-game/){:target="_blank" rel="noopener"}
 
 ---
 
