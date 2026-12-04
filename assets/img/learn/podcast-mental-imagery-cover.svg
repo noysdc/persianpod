@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">پادکست؛ رسانه‌ای که در ذهن شما تصویر می‌سازد</title>
+<desc id="desc">کاور آموزشی با نمای نیم‌رخ شنونده، هدفون و موج‌های صوتی که به منظره‌ای خیالی از شهر شبانه تبدیل می‌شوند.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#172b3b"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#facc15"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#38bdf8" stop-opacity=".38"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="850" cy="320" r="290" fill="url(#glow)"/>
+<circle cx="850" cy="320" r="200" fill="#38bdf8" opacity=".045"/>
+<path d="M520 510 C620 430 660 250 800 220 S1010 250 1160 110" fill="none" stroke="url(#wave)" stroke-width="4" opacity=".28"/>
+<path d="M510 535 C650 470 685 320 820 290 S1030 320 1170 190" fill="none" stroke="url(#wave)" stroke-width="2" opacity=".22"/>
+<g fill="url(#wave)" opacity=".9">
+ <rect x="520" y="316" width="8" height="44" rx="4"/><rect x="540" y="292" width="8" height="92" rx="4"/><rect x="560" y="270" width="8" height="136" rx="4"/><rect x="580" y="300" width="8" height="78" rx="4"/><rect x="600" y="248" width="8" height="176" rx="4"/><rect x="620" y="284" width="8" height="104" rx="4"/><rect x="640" y="309" width="8" height="54" rx="4"/>
+</g>
+<g opacity=".8" fill="#c4b5fd">
+ <path d="M740 475h18v-75h-18zM772 475h14v-115h-14zM802 475h20v-145h-20zM840 475h13v-95h-13zM870 475h18v-130h-18zM906 475h12v-70h-12z"/>
+ <path d="M730 475h270v8H730z" opacity=".4"/>
+ <path d="M770 400l12-24 12 24M802 330l10-25 10 25M870 345l9-21 9 21" fill="none" stroke="#c4b5fd" stroke-width="3"/>
+</g>
+<g transform="translate(330 355)">
+ <path d="M-120 190c10-88 38-132 92-150 27-9 46-28 48-58 3-44-19-78-7-119 9-31 34-51 69-54 44-4 82 22 91 62 6 27-2 49-13 68-7 12-6 28 7 39 15 13 22 31 16 48-5 14-17 23-33 25 15 10 21 24 16 39-5 17-22 26-44 27l-5 73z" fill="#d9e7ec" opacity=".96"/>
+ <path d="M-95 190c12-72 34-111 82-128 24-9 44-27 48-55 5-33-10-67-4-95 8-38 36-63 76-64" fill="none" stroke="#7dd3fc" stroke-width="5" opacity=".75"/>
+ <path d="M-8-92c30-48 103-45 133-2 18 26 18 61 2 89" fill="none" stroke="#facc15" stroke-width="13" stroke-linecap="round"/>
+ <path d="M110-6c19 25 21 57 4 82" fill="none" stroke="#facc15" stroke-width="13" stroke-linecap="round"/>
+ <path d="M-7-80c-12 30-10 56 7 79" fill="none" stroke="#0f2433" stroke-width="5" opacity=".35"/>
+</g>
+<g fill="#facc15" opacity=".8"><circle cx="720" cy="180" r="3"/><circle cx="1050" cy="160" r="4"/><circle cx="980" cy="520" r="3"/><circle cx="680" cy="540" r="2"/></g>
+<g font-family="Vazirmatn, IRANSans, Tahoma, sans-serif" text-anchor="end">
+ <text x="1090" y="105" fill="#facc15" font-size="24" font-weight="700">PERSIANPOD · LEARN</text>
+ <text x="1090" y="185" fill="#ffffff" font-size="49" font-weight="800">پادکست؛ رسانه‌ای که</text>
+ <text x="1090" y="250" fill="#ffffff" font-size="49" font-weight="800">در ذهن شما تصویر می‌سازد</text>
+ <text x="1090" y="305" fill="#cbd5e1" font-size="23">قدرت تصویرسازی در روایت صوتی</text>
+</g>
+<path d="M90 590H1110" stroke="#94a3b8" stroke-width="1" opacity=".25"/>
+<text x="90" y="625" fill="#94a3b8" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">AUDIO STORYTELLING · MENTAL IMAGERY</text>
+</svg>
