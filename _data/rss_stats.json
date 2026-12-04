@@ -59699,7 +59699,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -84121,19 +84121,24 @@
   "radio-hosh": {
     "avg_gap_days": 0.8,
     "avg_length": 15,
-    "episodes": 50,
-    "eps_365": 50,
-    "eps_90": 50,
+    "episodes": 51,
+    "eps_365": 51,
+    "eps_90": 51,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T10:07:33Z",
-    "last_link": "https://share.transistor.fm/s/f123c9d1",
-    "last_title": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T09:23:09Z",
+    "last_link": "https://share.transistor.fm/s/ec4b3acc",
+    "last_title": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/ec4b3acc/2f2824d4.mp3",
+        "at": "2026-12-04T09:23:09Z",
+        "t": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬"
+      },
       {
         "a": "https://media.transistor.fm/f123c9d1/83a3b93a.mp3",
         "at": "2026-12-03T10:07:33Z",
@@ -84168,14 +84173,14 @@
         "a": "https://media.transistor.fm/4b065bcd/423b4f0a.mp3",
         "at": "2026-11-23T10:20:12Z",
         "t": "‏‫هوش مصنوعی در فروشگاه اینترنتی: تغییر خرید و فروش آنلاین در B2B و B2C‬"
-      },
-      {
-        "a": "https://media.transistor.fm/913445b5/30a6f324.mp3",
-        "at": "2026-11-22T12:51:44Z",
-        "t": "‏‫OpenAI و Distillation: مقابله با کپی‌برداری رقبا از مدل‌های هوش مصنوعی‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T09:23:09Z",
+        "link": "https://share.transistor.fm/s/ec4b3acc",
+        "title": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬"
+      },
       {
         "at": "2026-12-03T10:07:33Z",
         "link": "https://share.transistor.fm/s/f123c9d1",
@@ -84185,11 +84190,6 @@
         "at": "2026-12-02T10:05:06Z",
         "link": "https://share.transistor.fm/s/816c229e",
         "title": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬"
-      },
-      {
-        "at": "2026-11-30T10:53:04Z",
-        "link": "https://share.transistor.fm/s/70212a1f",
-        "title": "‏‫TrojanMaxxing: کاشت در پشتی پنهان در مدل هوش مصنوعی با ویرایش وزن‌ها‬"
       }
     ],
     "recent_30d": [
@@ -84204,7 +84204,7 @@
       0,
       0,
       26,
-      24
+      25
     ],
     "status": "active"
   },
@@ -85378,8 +85378,8 @@
     ],
     "recent_30d": [
       7,
-      7,
-      9,
+      8,
+      8,
       0,
       0,
       1,
@@ -105182,8 +105182,8 @@
       0,
       0,
       0,
-      0,
-      29,
+      1,
+      28,
       14,
       1,
       0
