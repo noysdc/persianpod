@@ -57,8 +57,12 @@ class Base(unittest.TestCase):
         root = Path(self.tmp.name)
         (root / "_podcasts").mkdir()
         (root / "_data").mkdir()
-        self.old = (R.PODS, R.STATE, R.REPORT)
+        self.old = (R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES)
         R.PODS, R.STATE, R.REPORT = root / "_podcasts", root / "_data" / "s.json", root / "r.md"
+        R.HIST = root / "_data" / "hist"
+        R.BATCHES = root / "b.md"
+        R.REVIEW = False                 # بازبینی فقط در کلاس‌های مخصوص خودش روشن می‌شود
+        R._corpus_cache = None
         self.page = R.PODS / "demo.md"
         self.page.write_text(PAGE, encoding="utf-8")
         self.args = Namespace(limit=5, max_feeds=10, interval_days=90, minutes=5, pause=0,
@@ -71,7 +75,8 @@ class Base(unittest.TestCase):
         R.REGENERATE = True
 
     def tearDown(self):
-        R.PODS, R.STATE, R.REPORT = self.old
+        R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES = self.old
+        R._corpus_cache = None
         R.MODELS = self.old_models
         R.REGENERATE = self.old_regen
         self.tmp.cleanup()
@@ -465,3 +470,218 @@ class QueueAndQuota(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+BAD_SENT = " با مدیریت و اجرای هدی میر درباره‌ی تاریخ شهرهای قدیمی ایران گفت‌وگو می‌کند."
+CLEAN_TEXT = ("این برنامه هر هفته درباره‌ی تاریخ شهرهای قدیمی ایران و داستان آدم‌هایی که در آن‌ها زندگی کرده‌اند گفت‌وگو می‌کند "
+              "و با مورخان و باستان‌شناسان مصاحبه دارد.")
+
+
+def draft(text, tags=None):
+    return {"hashtags": tags if tags is not None else GOOD["hashtags"],
+            "sections": [{"heading": "تاریخ شهرها از زبان مردمانش", "text": text, "quotes": GOOD["sections"][0]["quotes"]}]}
+
+
+class SelfReview(Base):
+    def setUp(self):
+        super().setUp()
+        R.REVIEW = True
+        R._corpus_cache = {"مدیریت", "اجرای"}      # واژه‌های رایجِ «کل ریپو»؛ فقط اسم/غلط باید مشکوک بماند
+
+    def test_review_round_removes_invented_name(self):
+        outs = iter([draft(CLEAN_TEXT + BAD_SENT), draft(CLEAN_TEXT)])
+        self.go(gen=lambda p, m=None: next(outs))
+        new = self.page.read_text(encoding="utf-8")
+        self.assertIn(R.BEGIN, new)
+        self.assertNotIn("هدی میر", new)
+
+    def test_review_fixes_typo(self):
+        typo = CLEAN_TEXT + " با نگاهی ژورژالیستی و تحلیلی پیش می‌رود."
+        outs = iter([draft(typo), draft(CLEAN_TEXT)])
+        self.go(gen=lambda p, m=None: next(outs))
+        self.assertNotIn("ژورژالیستی", self.page.read_text(encoding="utf-8"))
+
+    def test_unfixable_name_is_cut_deterministically(self):
+        self.go(gen=self.gen(draft(CLEAN_TEXT + BAD_SENT)))          # مدل هرچه بگوییم همان را برمی‌گرداند
+        new = self.page.read_text(encoding="utf-8")
+        self.assertIn(R.BEGIN, new)
+        self.assertNotIn("هدی میر", new)
+        self.assertIn("مورخان و باستان‌شناسان", new)
+        self.assertIn("fixed", R.REPORT.read_text(encoding="utf-8"))
+
+    def test_review_failure_still_cuts_flagged_sentence(self):
+        n = {"i": 0}
+
+        def f(p, m=None):
+            n["i"] += 1
+            if n["i"] > 1:
+                raise R.QuotaExceeded("429")
+            return draft(CLEAN_TEXT + BAD_SENT)
+        self.go(gen=f)
+        self.assertNotIn("هدی میر", self.page.read_text(encoding="utf-8"))
+
+    def test_nothing_left_after_cut_is_held_not_written(self):
+        only_bad = "با مدیریت و اجرای هدی میر درباره‌ی تاریخ شهرهای قدیمی ایران و داستان آدم‌هایی که در آن‌ها زندگی کرده‌اند گفت‌وگو می‌کند."
+        self.go(gen=self.gen(draft(only_bad)))
+        self.assertEqual(self.page.read_text(encoding="utf-8"), PAGE)
+        self.assertIn("held", R.REPORT.read_text(encoding="utf-8"))
+
+    def test_unsupported_hashtag_is_dropped(self):
+        src = R.norm(R.source_text(R.extract(feed_root())))
+        self.assertEqual(R.supported_hashtags(["پادکست_فارسی", "جامعه‌شناسی", "شیراز"], src), ["پادکست_فارسی", "شیراز"])
+
+    def test_clean_draft_costs_one_review_call(self):
+        self.go(gen=self.gen(draft(CLEAN_TEXT)))
+        self.assertEqual(self.calls, 2)                  # پیش‌نویس + یک بازبینی
+
+
+class HistoryAndRevert(Base):
+    def rev(self, **kw):
+        return Namespace(**{**vars(self.args), "only": "demo", "revert": True, **kw})
+
+    def test_revert_restores_exact_original(self):
+        self.go()
+        self.assertIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+        self.go(args=self.rev())
+        self.assertEqual(self.page.read_text(encoding="utf-8"), PAGE)
+
+    def test_revert_keeps_manual_edit_made_after_update(self):
+        self.go()
+        self.page.write_text(self.page.read_text(encoding="utf-8").replace("متن دستی من", "متن دستیِ ویرایش‌شده"), encoding="utf-8")
+        self.go(args=self.rev())
+        new = self.page.read_text(encoding="utf-8")
+        self.assertNotIn(R.BEGIN, new)
+        self.assertIn("متن دستیِ ویرایش‌شده", new)
+
+    def test_revert_dry_run_writes_nothing(self):
+        self.go()
+        after = self.page.read_text(encoding="utf-8")
+        self.go(args=self.rev(dry_run=True))
+        self.assertEqual(self.page.read_text(encoding="utf-8"), after)
+        self.assertIn("↩️", R.REPORT.read_text(encoding="utf-8"))
+
+    def test_revert_without_history_is_skipped(self):
+        self.go(args=self.rev())
+        self.assertEqual(self.page.read_text(encoding="utf-8"), PAGE)
+        self.assertIn("تاریخچه", R.REPORT.read_text(encoding="utf-8"))
+
+    def test_reverted_page_is_not_regenerated_by_queue_but_only_can(self):
+        self.go()
+        self.go(args=self.rev())
+        n = self.calls
+        self.go(now=dt.datetime(2027, 6, 1, tzinfo=dt.timezone.utc), args=Namespace(**{**vars(self.args), "new_cycle": True}))
+        self.assertEqual(self.calls, n)
+        self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))
+        self.assertEqual(self.calls, n + 1)
+
+    def test_history_keeps_last_versions_only(self):
+        for i in range(R.HIST_KEEP + 2):
+            self.go(args=Namespace(**{**vars(self.args), "only": "demo"}),
+                    gen=self.gen(draft(CLEAN_TEXT + f" قسمت {i}.")))
+        self.assertLessEqual(len(R.load_hist("demo")), R.HIST_KEEP)
+
+
+class SlugInput(Base):
+    def test_split_slugs_accepts_commas_spaces_newlines_and_md(self):
+        self.assertEqual(R.split_slugs("a, b\nc.md  a;d"), ["a", "b", "c", "d"])
+
+    def test_unknown_slug_gets_a_suggestion(self):
+        self.go(args=Namespace(**{**vars(self.args), "only": "dmo", "dry_run": True}))
+        self.assertIn("demo", R.REPORT.read_text(encoding="utf-8"))
+
+
+class ReportBanner(Base):
+    def test_banner_tells_test_from_apply(self):
+        self.go(args=Namespace(**{**vars(self.args), "dry_run": True}))
+        self.assertIn("حالت تست", R.REPORT.read_text(encoding="utf-8"))
+        self.go()
+        self.assertIn("حالت اعمال", R.REPORT.read_text(encoding="utf-8"))
+
+
+class ApproveTestedResult(Base):
+    def test_approve_applies_exactly_the_tested_text_without_calling_the_model(self):
+        out = Path(self.tmp.name) / "prop.json"
+        self.go(args=Namespace(**{**vars(self.args), "dry_run": True, "only": "demo", "proposals_out": str(out)}))
+        self.assertEqual(self.page.read_text(encoding="utf-8"), PAGE)          # تست چیزی ننوشت
+        prop = json.loads(out.read_text(encoding="utf-8"))["answers"]
+        self.assertIn("demo", prop)
+        n = self.calls
+        self.go(args=Namespace(**{**vars(self.args), "from_file": str(out), "only": ""}))
+        new = self.page.read_text(encoding="utf-8")
+        self.assertIn(prop["demo"]["sections"][0]["heading"], new)
+        self.assertIn(prop["demo"]["sections"][0]["text"], new)
+        self.assertEqual(self.calls, n)                                        # هیچ تماس مدلی
+        self.assertIn("تأیید نتیجه", R.REPORT.read_text(encoding="utf-8"))
+
+    def test_only_successful_results_enter_proposals(self):
+        out = Path(self.tmp.name) / "prop.json"
+        bad = {"sections": [{"heading": "x" * 10, "text": GOOD["sections"][0]["text"], "quotes": ["ساختگی ساختگی ساختگی ساختگی"]}]}
+        self.go(gen=self.gen(bad), args=Namespace(**{**vars(self.args), "dry_run": True, "only": "demo", "proposals_out": str(out)}))
+        self.assertEqual(json.loads(out.read_text(encoding="utf-8"))["answers"], {})
+
+    def test_approve_can_pick_a_subset(self):
+        (R.PODS / "p1.md").write_text(PAGE.replace('slug: "demo"', 'slug: "p1"'), encoding="utf-8")
+        out = Path(self.tmp.name) / "prop.json"
+        self.go(args=Namespace(**{**vars(self.args), "dry_run": True, "only": "demo,p1", "proposals_out": str(out)}))
+        self.go(args=Namespace(**{**vars(self.args), "from_file": str(out), "only": "p1"}))
+        self.assertIn(R.BEGIN, (R.PODS / "p1.md").read_text(encoding="utf-8"))
+        self.assertEqual(self.page.read_text(encoding="utf-8"), PAGE)
+
+
+class StatusAndBatches(Base):
+    def add(self, n):
+        for i in range(n):
+            (R.PODS / f"p{i}.md").write_text(PAGE.replace('slug: "demo"', f'slug: "p{i}"'), encoding="utf-8")
+
+    def only(self, slugs, **kw):
+        return Namespace(**{**vars(self.args), "only": slugs, **kw})
+
+    def test_summary_lists_done_error_and_not_reached(self):
+        self.add(3)
+        def feed(u):
+            if self.calls_feed == 1:
+                raise RuntimeError("boom")
+            return feed_root()
+        self.calls_feed = 0
+        def get_feed(u):
+            self.calls_feed += 1
+            return feed(u)
+        R.run(self.only("demo,p0,p1,p2", limit=2), generate=self.gen(), get_feed=get_feed,
+              now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        rep = R.REPORT.read_text(encoding="utf-8")
+        self.assertIn("جمع‌بندی", rep)
+        self.assertIn("❌ خطا (1)", rep)
+        self.assertIn("✅ موفق (2)", rep)
+        self.assertIn("نرسید", rep)
+
+    def test_only_mode_records_last_result_for_batch_map(self):
+        self.go(args=self.only("demo"))
+        self.assertEqual(R.load_state()["podcasts"]["demo"]["last_result"], "updated")
+
+    def test_batches_split_by_size_and_track_progress(self):
+        self.add(6)                                              # demo + p0..p5 = 7 صفحه
+        R.run(Namespace(**{**vars(self.args), "batches": 3}))
+        md = R.BATCHES.read_text(encoding="utf-8")
+        self.assertIn("مانده: **7**", md)
+        blocks = [b for b in md.split("```") if "," in b or b.strip().startswith(("p", "demo"))]
+        self.assertTrue(all(len([x for x in b.split(",") if x.strip()]) <= 3 for b in blocks))
+        self.go(args=self.only("demo,p0,p1"))
+        R.run(Namespace(**{**vars(self.args), "batches": 3}))
+        md2 = R.BATCHES.read_text(encoding="utf-8")
+        self.assertIn("انجام‌شده: **3**", md2)
+        self.assertIn("مانده: **4**", md2)
+
+    def test_errors_are_listed_separately_and_protected_pages_are_left_out(self):
+        self.add(2)
+        (R.PODS / "p1.md").write_text(PAGE.replace('slug: "demo"', 'slug: "p1"\nauto_refresh: false'), encoding="utf-8")
+        def broken(u):
+            raise RuntimeError("SSL expired")
+        R.run(self.only("p0"), generate=self.gen(), get_feed=broken, now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        R.run(Namespace(**{**vars(self.args), "batches": 10}))
+        md = R.BATCHES.read_text(encoding="utf-8")
+        self.assertIn("خطادارها (1)", md)
+        self.assertIn("SSL expired", md)
+        self.assertIn("محافظت‌شده: **1**", md)
+        nxt = md.split("```")[1]
+        self.assertNotIn("p1", nxt)                              # محافظت‌شده در دسته نیست
+        self.assertNotIn("p0", nxt)                              # خطادار هم در دسته‌ی عادی نیست

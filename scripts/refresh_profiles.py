@@ -19,7 +19,10 @@ import html
 import json
 import os
 import re
+import ssl
 import sys
+import difflib
+import gzip
 import time
 import unicodedata
 import urllib.error
@@ -36,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PODS = ROOT / "_podcasts"
 STATE = ROOT / "_data" / "refresh_state.json"
 REPORT = ROOT / "refresh-report.md"
+BATCHES = ROOT / "refresh-batches.md"
 
 BEGIN = "<!-- auto-profile:start -->"
 END = "<!-- auto-profile:end -->"
@@ -76,6 +80,11 @@ MAX_SECTIONS = 7
 POLISH = os.getenv("REFRESH_POLISH", "").lower() in ("1", "true", "yes")   # دور دومِ ویراستاری با قوی‌ترین مدل زنجیره
 MIN_TEXT, MAX_TEXT = 120, 2000
 HYPE = re.compile("بهترین|برترین|محبوب‌ ?ترین|پربازدیدترین|پرمخاطب|پرشنونده|جایزه|برنده|رتبه‌ی اول|شماره‌ی? ?یک|معتبرترین|شناخته‌شده‌ترین|مشهورترین|معروف‌ترین|برجسته‌ترین")
+REVIEW = os.getenv("REFRESH_REVIEW", "1").lower() not in ("0", "false", "no")   # بازبینی/خودترمیمی پس از پیش‌نویس (پیش‌فرض: روشن)
+REVIEW_ROUNDS = int(os.getenv("REFRESH_REVIEW_ROUNDS", "2"))
+HIST = ROOT / "_data" / "refresh_history"      # نسخه‌ی قبل از هر به‌روزرسانی؛ برای «برگرداندن»
+HIST_KEEP = 5
+ERROR_RESULTS = ("fetch_error", "held", "rejected", "insufficient")
 MAX_ATTEMPTS = 2            # فید خراب در همین چرخه حداکثر دو بار امتحان می‌شود
 
 
@@ -205,8 +214,35 @@ def without_block(body):
 
 # ----------------------------------------------------------------------------- خواندن RSS
 
+ALLOW_INSECURE_SSL = os.environ.get("REFRESH_INSECURE_SSL", "1") != "0"   # 0 = هیچ‌وقت گواهی منقضی را نادیده نگیر
+
+
+def _fetch_unverified(url):
+    """فقط‌خواندنیِ متنِ عمومی RSS وقتی گواهی SSL سایتِ پادکست منقضی/خراب است.
+    هیچ کلید یا کوکی‌ای فرستاده نمی‌شود؛ خروجی هم همچنان از گیت‌های بررسی و Gemini رد می‌شود."""
+    ctx = ssl._create_unverified_context()
+    last = None
+    for ua in rss.UAS:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": ua, "Accept": rss.ACCEPT, "Accept-Encoding": "gzip"})
+        try:
+            with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
+                data = r.read(20_000_000)
+                if data[:2] == b"\x1f\x8b":
+                    data = gzip.decompress(data)
+                return data
+        except Exception as e:
+            last = e
+    raise RuntimeError(f"{type(last).__name__}: {last}")
+
+
 def fetch_feed(url):
-    return rss.parse_xml(rss.fetch(url))
+    try:
+        return rss.parse_xml(rss.fetch(url))
+    except Exception as e:
+        if ALLOW_INSECURE_SSL and "CERTIFICATE_VERIFY_FAILED" in str(e):
+            return rss.parse_xml(_fetch_unverified(url))   # گواهی منقضیِ سایتِ خودِ پادکست
+        raise
 
 
 def _date(text):
@@ -434,6 +470,142 @@ BAD_HEADINGS = re.compile(r"^(تازه‌ترین قسمت|لینک|درباره
 _NUM = re.compile(r"\d{2,}")
 
 
+# ----------------------------------------------------------------------------- هشدارهای نرم (املا و نام‌ها)
+
+_WORD = re.compile(r"[\u0621-\u063a\u0641-\u064a\u067e\u0686\u0698\u06a9\u06af\u06cc\u200c]{4,}")
+_ROLE_NAME = re.compile(r"(?:مدیریت و اجرای|مدیریت|اجرای|میزبانی|گویندگی|تهیه‌کنندگی)\s+([^\s.،؛:!؟]+\s+[^\s.،؛:!؟]+)")
+_corpus_cache = None
+
+
+def _corpus_words():
+    """واژه‌های همه‌ی صفحه‌های ریپو؛ برای تشخیص واژه‌ای که هیچ‌جا دیده نشده (احتمال غلط املایی)."""
+    global _corpus_cache
+    if _corpus_cache is None:
+        words = set()
+        for f in PODS.glob("*.md"):
+            try:
+                words.update(_WORD.findall(norm(f.read_text(encoding="utf-8"))))
+            except Exception:
+                pass
+        _corpus_cache = words
+    return _corpus_cache
+
+
+def find_issues(sections, src_norm):
+    """(واژه‌های مشکوکِ املایی، نام‌های بدون پشتوانه در RSS)
+    ۱) واژه‌ای که نه در RSS هست نه در هیچ صفحه‌ی ریپو (مثل «ژورژالیستی»)
+    ۲) نامی بعد از «مدیریت/اجرا/میزبانی…» که در RSS نیست"""
+    corpus = _corpus_words()
+    odd, names = [], []
+    for sec in sections:
+        t = norm(sec["text"])
+        for w in _WORD.findall(t):
+            w = w.strip()
+            if w not in src_norm and w not in corpus and w not in odd:
+                odd.append(w)
+        for m in _ROLE_NAME.finditer(t):
+            nm = m.group(1).strip()
+            if nm not in src_norm and nm not in names:
+                names.append(nm)
+    return odd, names
+
+
+def soft_warnings(sections, src_norm):
+    odd, names = find_issues(sections, src_norm)
+    out = []
+    if odd:
+        out.append("واژه‌های مشکوک (املا؟): " + "، ".join(odd[:12]))
+    if names:
+        out.append("نام بدون پشتوانه در RSS: " + "، ".join(names[:6]))
+    return out
+
+
+def strip_flagged(sections, terms):
+    """آخرین راهِ مطمئن: جمله‌ای که واژه/نامِ مشکوک دارد حذف می‌شود (بدون ساختن چیز تازه)."""
+    out = []
+    for s in sections:
+        paras = []
+        for para in s["text"].split("\n\n"):
+            lines = []
+            for line in para.split("\n"):
+                sents = re.split(r"(?<=[.!؟])\s+", line.strip())
+                keep = [x for x in sents if x and not any(t in norm(x) for t in terms)]
+                if keep:
+                    lines.append(" ".join(keep))
+            if lines:
+                paras.append("\n".join(lines))
+        out.append(dict(s, text="\n\n".join(paras)))
+    return out
+
+
+def supported_hashtags(tags, src_norm):
+    """هشتگی که هیچ واژه‌اش در RSS نیست (مثل #جامعه‌شناسی برای پادکستِ بی‌ربط) حذف می‌شود."""
+    out = []
+    for t in tags if isinstance(tags, list) else []:
+        if not isinstance(t, str):
+            continue
+        words = [w for w in norm(t.replace("_", " ")).split() if len(w) >= 3]
+        if any(w in src_norm for w in words):
+            out.append(t)
+    return out
+
+
+def review_prompt(prompt, draft, odd, names):
+    found = []
+    if odd:
+        found.append("- واژه‌های مشکوک به غلط املایی (درست کن؛ اگر نامِ خاصِ موجود در RSS نیستند حذف کن): " + "، ".join(odd[:15]))
+    if names:
+        found.append("- نام‌هایی که در RSS نیستند و باید حذف شوند: " + "، ".join(names[:8]))
+    return (prompt + "\n\n=== پیش‌نویس فعلی ===\n"
+            + json.dumps(draft, ensure_ascii=False, indent=1)
+            + "\n\nمشکلاتی که ماشین پیدا کرده:\n" + ("\n".join(found) or "- (موردی پیدا نشد؛ ولی راستی‌آزمایی را کامل انجام بده)")
+            + """
+
+وظیفه‌ی این دور: ویراستار و راستی‌آزما باش، نه نویسنده‌ی تازه.
+1. هر غلط املایی و نگارشی را درست کن؛ واژه‌ی ناموجود یا ناخوانا نساز.
+2. هر نام، سمت، عدد یا ادعا که عیناً در داده‌ی RSS نیست حذف شود؛ اسم میزبان فقط اگر در RSS آمده بماند.
+3. توصیف‌ها را با RSS تطبیق بده: چند قسمتِ یک سریال/کتاب را «چند کتاب/چند برنامه» ننویس؛ نام کتاب و نویسنده را اگر در RSS هست دقیق بیاور.
+4. جمله‌ی کلی و بی‌جزئیات را با نمونه‌ی مشخص از RSS جایگزین کن یا حذف کن.
+5. اگر سریال چندقسمتی یا موضوع تکرارشونده‌ی مهمی در عنوان‌ها هست و در پیش‌نویس نیامده، یک بخش یا جمله‌ی مشخص برایش اضافه کن.
+6. ساختار، سرتیترها و همه‌ی قواعد سخت پرامپت بالا حفظ شود؛ quotes عیناً از RSS.
+خروجی همان شکل JSON باشد.""")
+
+
+def self_review(prompt, sections, resp, info, src, body, generate, pm, notes):
+    """چرخه‌ی خودترمیمی: بازبینی با مدل (حداکثر REVIEW_ROUNDS بار) و در پایان حذفِ قطعیِ موارد مشکوک.
+    برمی‌گرداند (sections, resp, calls, auto_fixed)"""
+    calls, fixed = 0, False
+    src_n, body_n = norm(src), norm(body)
+    for r in range(REVIEW_ROUNDS):
+        odd, names = find_issues(sections, src_n)
+        if r > 0 and not (odd or names):
+            break
+        draft = {"sections": sections, "hashtags": (resp or {}).get("hashtags") or []}
+        try:
+            got = generate(review_prompt(prompt, draft, odd, names), pm)
+        except (QuotaExceeded, GeminiFatal, RuntimeError):
+            notes.append(f"بازبینی {r + 1} با {pm}: ناموفق")
+            break
+        calls += 1
+        secs2, why2 = validate((got or {}).get("sections"), src_n, body_n, info["episode_total"])
+        before = len(odd) + len(names)
+        after = sum(len(x) for x in find_issues(secs2, src_n)) if secs2 else before
+        old_len = sum(len(x["text"]) for x in sections)
+        if secs2 and sum(len(x["text"]) for x in secs2) >= 0.8 * old_len and after <= before:
+            sections, resp = secs2, got
+            notes.append(f"بازبینی {r + 1}: اعمال شد (موارد مشکوک {before} ← {after})")
+        else:
+            notes.append(f"بازبینی {r + 1}: رد شد ({'؛ '.join(why2) or 'کوتاه‌تر یا بدتر از پیش‌نویس'})؛ پیش‌نویس ماند")
+            break
+    odd, names = find_issues(sections, src_n)
+    if odd or names:
+        terms = odd + names
+        cleaned, _ = validate(strip_flagged(sections, terms), src_n, body_n, info["episode_total"])
+        notes.append("🧹 حذف خودکار جمله‌های دارای: " + "، ".join(terms[:8]))
+        sections, fixed = cleaned, True
+    return sections, resp, calls, fixed
+
+
 def validate(sections, src_norm, body_norm, episode_total=None):
     ok, reasons, seen = [], [], set()
     if not isinstance(sections, list):
@@ -533,11 +705,12 @@ def plan(st, pages, now, interval_days, force_new=False):
 
 # ----------------------------------------------------------------------------- پردازش یک پادکست
 
-def process(slug, st, generate, get_feed, now, write, models=None, dead=None, force=False):
+def process(slug, st, generate, get_feed, now, write, models=None, dead=None, force=False, review=None, proposals=None, offline=False):
     """برمی‌گرداند (نتیجه، توضیح، بلوک‌یا‌None، تعداد تماس Gemini).
     مدل‌ها به‌ترتیب امتحان می‌شوند؛ اگر خروجی رد شد، کم‌جان بود یا سقف مدل پر شد، نوبت مدل بعدی است."""
     models = models or [None]
     dead = dead if dead is not None else set()
+    review = False if offline else (REVIEW if review is None else review)
     path = PODS / f"{slug}.md"
     page = parse_page(path)
     ps = st["podcasts"].setdefault(slug, {})
@@ -549,6 +722,9 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     url = str(meta.get("rss") or "").strip()
     if not url.startswith(("http://", "https://")):
         return "skipped", "RSS ندارد", None, 0
+
+    if ps.get("reverted_at") and not force:
+        return "skipped", "قبلاً دستی «برگردانده شده»؛ خودکار دوباره ساخته نمی‌شود (فقط با only)", None, 0
 
     cur = current_block(body)
     if cur is not None and not (force or REGENERATE):
@@ -612,7 +788,7 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
         sections, resp, used_model = fallback
     if not sections and calls == 0:
         raise QuotaExceeded("همه‌ی مدل‌ها پر شدند")   # هیچ مدلی جواب نداد
-    if sections and POLISH:
+    if sections and POLISH and not offline:
         pm = next((m for m in reversed(live) if m not in dead), used_model)
         try:
             draft = {"sections": sections, "hashtags": (resp or {}).get("hashtags") or []}
@@ -630,7 +806,19 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     if not sections:
         ps["fp"] = fp
         return "rejected", "؛ ".join(notes) or "مدل بخشی پیشنهاد نکرد", None, calls
-    block = build_block(sections, clean_hashtags((resp or {}).get("hashtags"), without_block(body)))
+    fixed = False
+    if review:
+        rm = next((m for m in reversed(live) if m not in dead), used_model)
+        sections, resp, c2, fixed = self_review(prompt, sections, resp, info, src, body, generate, rm, notes)
+        calls += c2
+        if len(sections) < 2 and (len(src) >= RICH_SOURCE_CHARS or info["episode_total"] >= 20):
+            ps["fp"] = fp
+            return "held", "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. " + "؛ ".join(notes), None, calls
+        if not sections:
+            ps["fp"] = fp
+            return "held", "پس از بازبینی چیزی نماند؛ ننوشتیم. " + "؛ ".join(notes), None, calls
+    tags = clean_hashtags(supported_hashtags((resp or {}).get("hashtags"), norm(src)), without_block(body))
+    block = build_block(sections, tags)
     if cur is not None:
         old_total = sum(len(x) for x in re.findall(r"(?ms)^## .*?\n\n(.*?)(?=^## |<!-- auto-profile:end -->)", cur))
         new_total = sum(len(x["text"]) for x in sections)
@@ -652,15 +840,174 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
         ps["fp"] = fp
         return "rejected", "نگهبان ایمنی: تغییر بیرون از بلوک شناسایی شد؛ ننوشتیم", None, calls
     if write:
+        push_hist(slug, raw, new_raw, now, used_model)
         with open(path, "w", encoding="utf-8", newline="") as f:
             f.write(new_raw)
         ps["block_hash"] = sha(block)
         ps["fp"] = fp
         ps["model"] = used_model
+        ps.pop("reverted_at", None)
     extra = f" | مدل: {used_model}" if used_model else ""
     if notes:
-        extra += " | تلاش‌های قبلی: " + "؛ ".join(notes)
-    return "updated", f"{len(sections)} بخش{extra}", block, calls
+        extra += " | مراحل: " + "؛ ".join(notes)
+    if proposals is not None:                      # متنِ نهایی‌شده؛ برای «تأیید دقیقِ نتیجه‌ی تست»
+        proposals[slug] = {"sections": sections, "hashtags": tags}
+    return ("fixed" if fixed else "updated"), f"{len(sections)} بخش{extra}", block, calls
+
+
+# ----------------------------------------------------------------------------- تاریخچه و برگرداندن
+
+def load_hist(slug):
+    try:
+        h = json.loads((HIST / f"{slug}.json").read_text(encoding="utf-8"))
+        return h if isinstance(h, list) else []
+    except Exception:
+        return []
+
+
+def save_hist(slug, h):
+    f = HIST / f"{slug}.json"
+    if not h:
+        f.unlink(missing_ok=True)
+        return
+    HIST.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(h[-HIST_KEEP:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def push_hist(slug, prev_raw, new_raw, now, model):
+    h = load_hist(slug)
+    h.append({"at": stamp(now), "model": model or "", "prev_raw": prev_raw, "after_sha": sha(new_raw)})
+    save_hist(slug, h)
+
+
+def revert_page(slug, st, write):
+    """صفحه را به نسخه‌ی قبل از آخرین به‌روزرسانیِ خودکار برمی‌گرداند. برمی‌گرداند (نتیجه، توضیح)."""
+    h = load_hist(slug)
+    path = PODS / f"{slug}.md"
+    if not h:
+        return "skipped", "تاریخچه‌ای برای برگرداندن نیست (این صفحه با این سیستم به‌روز نشده)"
+    if not path.exists():
+        return "skipped", "فایل صفحه پیدا نشد"
+    e = h[-1]
+    with open(path, encoding="utf-8", newline="") as f:
+        cur = f.read()
+    m_prev = FM.match(e["prev_raw"])
+    prev_block = current_block(e["prev_raw"][m_prev.end():]) if m_prev else None
+    if sha(cur) == e["after_sha"]:
+        new_raw, how = e["prev_raw"], "دقیقاً به نسخه‌ی قبل از به‌روزرسانی"
+    else:
+        page = parse_page(path)
+        if page is None:
+            return "skipped", "Front Matter نامعتبر"
+        raw, meta, body, fm_end = page
+        new_body = apply_block(body, prev_block) if prev_block else without_block(body).rstrip() + ("\r\n" if "\r\n" in body else "\n")
+        new_raw, how = raw[:fm_end] + new_body, "فقط بلوک خودکار (صفحه پس از به‌روزرسانی ویرایش شده بود؛ بقیه حفظ شد)"
+    if write:
+        with open(path, "w", encoding="utf-8", newline="") as f:
+            f.write(new_raw)
+        save_hist(slug, h[:-1])
+        ps = st["podcasts"].setdefault(slug, {})
+        ps.update(reverted_at=stamp(), fp="")
+        if prev_block:
+            ps["block_hash"] = sha(prev_block.replace("\r\n", "\n"))
+        else:
+            ps.pop("block_hash", None)
+    return "reverted", how
+
+
+def split_slugs(text):
+    """slugها را با ویرگول/فاصله/خط‌جدید جدا می‌کند؛ «.md» و تکراری‌ها حذف می‌شوند."""
+    out = []
+    for x in re.split(r"[,\s;،]+", text or ""):
+        x = re.sub(r"\.md$", "", x.strip())
+        if x and x not in out:
+            out.append(x)
+    return out
+
+
+# ----------------------------------------------------------------------------- نقشه‌ی دسته‌ها
+
+def classify(slug, st):
+    """(دسته، توضیح): done | pending | error | protected | manual | reverted"""
+    path = PODS / f"{slug}.md"
+    page = parse_page(path)
+    if page is None:
+        return "protected", "Front Matter نامعتبر"
+    raw, meta, body, _ = page
+    ps = st["podcasts"].get(slug, {})
+    if meta.get("published") is False:
+        return "protected", "پیش‌نویس (published: false)"
+    if meta.get("auto_refresh") is False:
+        return "protected", "auto_refresh: false"
+    if not str(meta.get("rss") or "").strip().startswith(("http://", "https://")):
+        return "protected", "RSS ندارد"
+    cur = current_block(body)
+    if cur is not None:
+        if ps.get("block_hash") and sha(cur.replace("\r\n", "\n")) != ps["block_hash"]:
+            return "manual", "بلوک را دستی ویرایش کرده‌ای؛ دست نمی‌زنیم"
+        return "done", ps.get("model", "")
+    chars, heads = manual_stats(body)
+    if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
+        return "protected", f"صفحه‌ی دستیِ غنی ({chars} نویسه)"
+    if ps.get("reverted_at"):
+        return "reverted", "برگردانده‌شده؛ فقط با only دوباره ساخته می‌شود"
+    if ps.get("last_result") in ERROR_RESULTS:
+        return "error", f"{ps['last_result']}: {ps.get('last_why', '')}"[:160]
+    return "pending", ""
+
+
+def make_batches(size, now=None):
+    """فایل refresh-batches.md: دسته‌های آماده‌ی کپی (۱۰ یا ۱۵ تایی) + شمارش انجام‌شده/مانده/خطا."""
+    st = load_state()
+    groups = {k: [] for k in ("done", "pending", "error", "protected", "manual", "reverted")}
+    info = {}
+    for p in sorted(PODS.glob("*.md")):
+        page = parse_page(p)
+        if not page:
+            continue
+        slug = p.stem
+        cat, why = classify(slug, st)
+        meta = page[1]
+        stopped = 1 if str(meta.get("status") or "").strip() in STOPPED_STATUSES else 0
+        info[slug] = {"title": str(meta.get("title") or slug), "eps": meta.get("episode_count") or "", "why": why,
+                      "stopped": stopped, "len": len(page[2])}
+        groups[cat].append(slug)
+    pend = sorted(groups["pending"], key=lambda x: (info[x]["stopped"], info[x]["len"], x))   # فعال‌ها و صفحه‌ی لاغرتر اول
+    chunks = [pend[i:i + size] for i in range(0, len(pend), size)]
+    err = sorted(groups["error"])
+    L = ["# نقشه‌ی دسته‌ها", "",
+         f"- ✅ انجام‌شده: **{len(groups['done'])}** | ⏳ مانده: **{len(pend)}** | ❌ خطا: **{len(err)}** | "
+         f"🛡️ محافظت‌شده: **{len(groups['protected'])}** | ✋ دستی‌ویرایش: **{len(groups['manual'])}** | ↩️ برگردانده‌شده: **{len(groups['reverted'])}**",
+         f"- اندازه‌ی دسته: {size} | تعداد دسته‌ی مانده: {len(chunks)}", ""]
+    if chunks:
+        L += [f"## 📋 دسته‌ی بعدی ({len(chunks[0])} تایی) — کپی کن و در فیلد only بگذار", "", "```", ", ".join(chunks[0]), "```", "",
+              "| slug | نام | قسمت | وضعیت برنامه |", "|---|---|---|---|"]
+        for x in chunks[0]:
+            L.append(f"| {x} | {info[x]['title']} | {info[x]['eps']} | {'متوقف' if info[x]['stopped'] else 'فعال'} |")
+        L.append("")
+    if err:
+        L += [f"## ❌ خطادارها ({len(err)}) — بعد از رفع علت، دوباره بده", "", "```", ", ".join(err), "```", "",
+              "| slug | علت |", "|---|---|"]
+        for x in err:
+            L.append(f"| {x} | {info[x]['why'].replace('|', '/')} |")
+        L += ["", "> اگر فید واقعاً مرده است، در Front Matter همان صفحه `auto_refresh: false` بگذار تا از فهرست کنار برود.", ""]
+    if len(chunks) > 1:
+        L += ["## 📚 دسته‌های بعدی", ""]
+        for i, ch in enumerate(chunks[1:], 2):
+            L += [f"### دسته‌ی {i} ({len(ch)} تایی)", "", "```", ", ".join(ch), "```", "",
+                  "<details><summary>نام‌ها</summary>", ""] + [f"- {x} — {info[x]['title']}" for x in ch] + ["", "</details>", ""]
+    if groups["done"]:
+        L += ["## ✅ انجام‌شده‌ها", "", "<details><summary>فهرست</summary>", ""]
+        L += [f"- {x} — {info[x]['title']}" + (f" ({info[x]['why']})" if info[x]["why"] else "") for x in sorted(groups["done"])]
+        L += ["", "</details>", ""]
+    for key, title in (("protected", "🛡️ محافظت‌شده (دست نمی‌زنیم)"), ("manual", "✋ بلوک دستی‌ویرایش‌شده"), ("reverted", "↩️ برگردانده‌شده")):
+        if groups[key]:
+            L += [f"## {title}", "", "<details><summary>فهرست</summary>", ""]
+            L += [f"- {x} — {info[x]['why']}" for x in sorted(groups[key])]
+            L += ["", "</details>", ""]
+    BATCHES.write_text("\n".join(L), encoding="utf-8")
+    print(f"انجام‌شده {len(groups['done'])} | مانده {len(pend)} | خطا {len(err)} | دسته‌ها {len(chunks)}")
+    return 0
 
 
 # ----------------------------------------------------------------------------- اجرا
@@ -726,6 +1073,8 @@ def run(args, generate=None, get_feed=None, now=None):
     get_feed = get_feed or fetch_feed
     if getattr(args, "export_inputs", ""):
         return export_inputs(args, get_feed, now)
+    if getattr(args, "batches", 0):
+        return make_batches(args.batches, now)
     keys = {"gemini": os.getenv("GEMINI_API_KEY", ""), "deepseek": os.getenv("DEEPSEEK_API_KEY", "")}
     models, dead = list(MODELS), set()
     holder, answers = {"slug": None}, None
@@ -754,17 +1103,32 @@ def run(args, generate=None, get_feed=None, now=None):
             stopped = 1 if str(page[1].get("status") or "").strip() in STOPPED_STATUSES else 0
             pages[p.stem] = (1 if current_block(page[2]) else 0, len(page[2]), stopped)
     st = load_state()
-    only = [s.strip() for s in args.only.split(",") if s.strip()] if args.only else []
+    only = split_slugs(args.only)
     write = not args.dry_run
+    if getattr(args, "revert", False):
+        details, results = [], {}
+        for slug in only:
+            if slug not in pages:
+                res, why = "skipped", "فایل پیدا نشد"
+            else:
+                res, why = revert_page(slug, st, write)
+            results[res] = results.get(res, 0) + 1
+            details.append((slug, res, why, None))
+        if write:
+            save_state(st)
+        write_report(details, results, 0, "", st, args, len(only))
+        print(f"برگرداندن: {results}")
+        return 0
     if not only:
         plan(st, pages, now, args.interval_days, args.new_cycle)
 
     todo = only or list(st["queue"])
     started, gem, done, results, details = time.time(), 0, 0, {}, []
-    stop = ""
+    stop, proposals, processed = "", {}, []
     for slug in todo:
         if slug not in pages:
-            details.append((slug, "skipped", "فایل پیدا نشد", None))
+            near = difflib.get_close_matches(slug, list(pages), n=3, cutoff=0.6)
+            details.append((slug, "skipped", "فایل پیدا نشد" + (f" — شاید منظورت: {'، '.join(near)}" if near else ""), None))
             continue
         if gem >= args.limit:
             stop = f"سقف روزانه‌ی Gemini ({args.limit}) پر شد"
@@ -777,7 +1141,7 @@ def run(args, generate=None, get_feed=None, now=None):
             break
         holder["slug"] = slug
         try:
-            res, why, block, used = process(slug, st, generate, get_feed, now, write, models, dead, force=bool(only))
+            res, why, block, used = process(slug, st, generate, get_feed, now, write, models, dead, force=bool(only), proposals=proposals, offline=bool(getattr(args, 'from_file', '')))
         except QuotaExceeded:
             stop = "سقف Gemini تمام شد (429)؛ فردا از همین‌جا ادامه می‌دهد"
             break
@@ -786,8 +1150,11 @@ def run(args, generate=None, get_feed=None, now=None):
             break
         gem += used
         done += 1
+        processed.append(slug)
         results[res] = results.get(res, 0) + 1
         details.append((slug, res, why, block))
+        if write and res != "skipped":                # وضعیتِ آخرین تلاش؛ نقشه‌ی دسته‌ها از همین می‌خواند
+            st["podcasts"].setdefault(slug, {}).update(last_run=stamp(now), last_result=res, last_why=(why or "")[:200])
         if not only and write:
             ps = st["podcasts"][slug]
             ps.update(last_run=stamp(now), result=res, error=why if res == "fetch_error" else "")
@@ -804,23 +1171,57 @@ def run(args, generate=None, get_feed=None, now=None):
         if not only and not st["queue"] and st["cycle"].get("started") and not st["cycle"].get("completed"):
             st["cycle"]["completed"] = stamp(now)
         save_state(st)
-    write_report(details, results, gem, stop, st, args, len(todo))
+    if getattr(args, "proposals_out", ""):
+        Path(args.proposals_out).write_text(json.dumps({"answers": proposals}, ensure_ascii=False, indent=1), encoding="utf-8")
+    seen = {d[0] for d in details}
+    remaining = [x for x in todo if x not in seen] if only else []
+    write_report(details, results, 0 if getattr(args, "from_file", "") else gem, stop, st, args, len(todo), remaining)
     print(f"پردازش‌شده: {done} | Gemini: {gem} | نتیجه‌ها: {results} | مانده در صف: {len(st['queue'])}"
           + (f" | توقف: {stop}" if stop else ""))
     return 0
 
 
-def write_report(details, results, gem, stop, st, args, total):
-    L = ["# گزارش به‌روزرسانی پروفایل پادکست‌ها", "",
-         f"- حالت: {'Dry Run (چیزی نوشته نشد)' if args.dry_run else 'اعمال'}",
-         f"- تماس Gemini: {gem} از سقف {args.limit}",
+ICONS = {"updated": "✅", "fixed": "🛠️", "held": "⛔", "fetch_error": "🌐", "skipped": "⏭️", "manual_edit": "✋",
+         "unchanged": "➖", "rejected": "❌", "insufficient": "📉", "reverted": "↩️"}
+MEANING = {"updated": "آماده‌ی بازبینی", "fixed": "اصلاح خودکار شد؛ سریع بخوان", "held": "نوشته نشد؛ نیاز به دست", "fetch_error": "فید خوانده نشد",
+           "skipped": "ردشده", "manual_edit": "ویرایش دستی؛ دست نزدیم", "unchanged": "بدون تغییر", "rejected": "رد شد", "insufficient": "داده‌ی RSS کم",
+           "reverted": "برگردانده شد"}
+
+
+def write_report(details, results, gem, stop, st, args, total, remaining=None):
+    if getattr(args, "revert", False):
+        banner = ("> ↩️ **حالت تست برگرداندن** — فقط نشان داده شد چه چیزی برمی‌گردد؛ چیزی نوشته نشد" if args.dry_run
+                  else "> ↩️ **برگرداندن** — صفحه‌ها به نسخه‌ی قبل برگشتند (وارد PR می‌شود؛ روی سایت فقط بعد از Merge)")
+    elif args.dry_run:
+        banner = "> 🧪 **حالت تست** — هیچ فایلی روی ریپو یا سایت نوشته نشد"
+    elif getattr(args, "from_file", ""):
+        banner = "> ✅ **تأیید نتیجه‌ی تست** — دقیقاً همان متنِ آزمایشی (بدون تولید دوباره) وارد PR می‌شود؛ روی سایت فقط بعد از Merge"
+    else:
+        banner = "> 🚀 **حالت اعمال** — تغییرها وارد PR می‌شوند؛ روی سایت فقط بعد از Merge"
+    cap = "—" if args.limit >= 10 ** 6 else args.limit
+    L = ["# گزارش به‌روزرسانی پروفایل پادکست‌ها", "", banner, "",
+         f"- تماس Gemini: {gem} از سقف {cap}",
          f"- نتیجه‌ها: {json.dumps(results, ensure_ascii=False)}",
          f"- مانده در صف چرخه: {len(st['queue'])} (چرخه از {st['cycle'].get('started', '-')})"]
     if stop:
         L.append(f"- علت توقف: {stop}")
+    ok = [d[0] for d in details if d[1] in ("updated", "fixed", "reverted")]
+    bad = [d for d in details if d[1] in ERROR_RESULTS]
+    other = [d[0] for d in details if d[1] in ("skipped", "manual_edit", "unchanged")]
+    L += ["", "## 📋 جمع‌بندی این دسته", ""]
+    L.append(f"- ✅ موفق ({len(ok)}): " + (f"`{', '.join(ok)}`" if ok else "—"))
+    L.append(f"- ❌ خطا ({len(bad)}): " + (f"`{', '.join(d[0] for d in bad)}`" if bad else "—"))
+    for slug, res, why, _ in bad:
+        L.append(f"  - {slug}: {res} — {(why or '')[:140]}")
+    L.append(f"- ⏭️ ردشده/بدون تغییر ({len(other)}): " + (f"`{', '.join(other)}`" if other else "—"))
+    if remaining:
+        L.append(f"- ⏳ نرسید ({len(remaining)}) — دوباره بده: `{', '.join(remaining)}`")
+    L += ["", "| slug | نتیجه | معنی |", "|---|---|---|"]
+    for slug, res, why, block in details:
+        L.append(f"| {slug} | {ICONS.get(res, '•')} {res} | {MEANING.get(res, '')} |")
     L.append("")
     for slug, res, why, block in details:
-        L.append(f"## {slug} — {res}")
+        L.append(f"## {slug} — {ICONS.get(res, '')} {res}")
         L.append(f"{why}")
         if block:
             L += ["", "```markdown", block, "```"]
@@ -842,6 +1243,11 @@ def main():
                     help="به‌جای تماس با مدل، بسته‌ی ورودی (پرامپت + داده‌ی RSS) را در این فایل JSON بنویس")
     ap.add_argument("--from-file", default="", metavar="FILE",
                     help="پاسخ‌های آماده (JSON) را به‌جای تماس با مدل بپذیر و با همان گیت‌ها بنویس")
+    ap.add_argument("--batches", type=int, default=0, metavar="N",
+                    help="به‌جای پردازش، فایل refresh-batches.md را بساز: دسته‌های N‌تایی (۱۰ یا ۱۵) + شمارش انجام‌شده/مانده/خطا")
+    ap.add_argument("--proposals-out", default="", metavar="FILE",
+                    help="متنِ نهاییِ پادکست‌های موفق را در این فایل بنویس تا بعداً با --from-file دقیقاً همان تأیید شود")
+    ap.add_argument("--revert", action="store_true", help="با --only: صفحه‌ها را به نسخه‌ی قبل از آخرین به‌روزرسانیِ خودکار برگردان")
     ap.add_argument("--dry-run", action="store_true", help="هیچ فایل یا وضعیتی نوشته نشود؛ فقط گزارش")
     ap.add_argument("--new-cycle", action="store_true", help="اگر صف خالی است، چرخه‌ی تازه را همین حالا شروع کن")
     sys.exit(run(ap.parse_args()))
