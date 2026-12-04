@@ -27,10 +27,9 @@ published: true
 شبکه ای برای شنیدن موضوعات مرتبط باعلم و تکنولوژی. اگر زندگی صنعتی فرصت مطالعه را ازتون گرفته ، کاوشگر میتواند تا حدی خلا کمبود مطالعه را پر کند
 
 ## تازه‌ترین قسمت‌ها
-
-- kavoshgar-corona
-- kavoshgar-ghahvekhaane
-- kavoshgar-saravan
+- [ویروس کرونا](https://shenoto.com/album/podcast/33150/%D9%88%DB%8C%D8%B1%D9%88%D8%B3%20%DA%A9%D8%B1%D9%88%D9%86%D8%A7){:target="_blank" rel="noopener"}
+- [تاریخچه قهوه خانه](https://shenoto.com/album/podcast/32390/%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DA%86%D9%87%20%D9%82%D9%87%D9%88%D9%87%20%D8%AE%D8%A7%D9%86%D9%87){:target="_blank" rel="noopener"}
+- [کوه زباله ی سراوان](https://shenoto.com/album/podcast/29941/%DA%A9%D9%88%D9%87%20%D8%B2%D8%A8%D8%A7%D9%84%D9%87%20%DB%8C%20%D8%B3%D8%B1%D8%A7%D9%88%D8%A7%D9%86){:target="_blank" rel="noopener"}
 
 ---
 

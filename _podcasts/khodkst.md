@@ -27,7 +27,6 @@ published: true
 خودکست یه پادکست خیلی‌ خودمونی هستش که توش هر هفته در مورد موضوعات مختلف بحث می‌کنیم، شاید به نتیجه هم نرسیم، اما بحث می‌کنیم. دوست داریم خودکست رو با هم بسازیم، پس فراموش نکنید که نظرتون رو به ما هم بگید ارادت
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP410 - پوسیدگی مغز (۲)](https://podcasters.spotify.com/pod/show/khodcast00/episodes/EP410---e3ch3a8){:target="_blank" rel="noopener"}
 - [EP409 - پولیبروس](https://podcasters.spotify.com/pod/show/khodcast00/episodes/EP409---e3c6rua){:target="_blank" rel="noopener"}
 - [EP408 - ‎کارهای نیمه تمام](https://podcasters.spotify.com/pod/show/khodcast00/episodes/EP408---e3bsrr1){:target="_blank" rel="noopener"}

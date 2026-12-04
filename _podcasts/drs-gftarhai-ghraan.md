@@ -27,10 +27,9 @@ published: true
 این جلسات با مباحثی پیرامون مفاهیمی کلی در قرآن آغاز شد و یک دوره جنبه‌های روایی داستان سوره یوسف بررسی شد و در مورد داستان آدم در قرآن و سپس یک دوره حول مفاهیم سوره نور صحبت شد و با جلساتی پیرامون سوره مریم و مسیحیت ادامه پیدا کرده است
 
 ## تازه‌ترین قسمت‌ها
-
-- سوره نحل - جلسه ۱۱
-- سوره نحل - جلسه ۱۰
-- سوره نحل - جلسه ۹
+- [سوره حدید - جلسه ۲](https://s3.ir-thr-at1.arvanstorage.ir/podcasts-quran/Surahs/Hadeed/Hadeed-2.mp3){:target="_blank" rel="noopener"}
+- [سوره حدید - جلسه ۱](https://s3.ir-thr-at1.arvanstorage.ir/podcasts-quran/Surahs/Hadeed/Hadeed-1.mp3){:target="_blank" rel="noopener"}
+- [فلسفه مطالعات قرآنی - جلسه ۵](https://s3.ir-thr-at1.arvanstorage.ir/podcasts-quran/Philosophy_of_Quranic_Studies/Philosophy_of_Quranic_Studies_05.mp3){:target="_blank" rel="noopener"}
 
 ---
 

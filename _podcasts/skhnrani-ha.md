@@ -26,7 +26,6 @@ published: true
 سخنرانی‌های مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
 - [مجتهدی تهرانی - انواع گناه](https://rss.com/podcasts/sokhanraniha/2969570){:target="_blank" rel="noopener"}
 - [مجتهدی تهرانی - انواع مستی ۲](https://rss.com/podcasts/sokhanraniha/2969567){:target="_blank" rel="noopener"}
 - [مجتهدی تهرانی - انواع مستی](https://rss.com/podcasts/sokhanraniha/2969566){:target="_blank" rel="noopener"}

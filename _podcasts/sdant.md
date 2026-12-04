@@ -27,7 +27,6 @@ published: true
 صدای اندیشه
 
 ## تازه‌ترین قسمت‌ها
-
 - [نشست فلسفه اخلاق فمنیستی با حضور حسین بیات و امید کشمیری](https://podcasters.spotify.com/pod/show/3danet/episodes/ep-e2qjbti){:target="_blank" rel="noopener"}
 - [رونمایی از کتاب چهار خوانش از طباطبایی](https://podcasters.spotify.com/pod/show/3danet/episodes/ep-e2p1r01){:target="_blank" rel="noopener"}
 - [حسین بیات: نقد و بررسی برنامه زندگی پس از زندگی](https://podcasters.spotify.com/pod/show/3danet/episodes/ep-e2i2v5m){:target="_blank" rel="noopener"}

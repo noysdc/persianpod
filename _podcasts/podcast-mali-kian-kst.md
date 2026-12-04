@@ -26,7 +26,6 @@ published: true
 کیان‌کست به دنبال افزایش قدرت تصمیم گیری سرمایه گذاران، کمک به گردش اطلاعات در بازار سرمایه، معرفی ابزارها و نهادهای مالی ذینفعان بازار سرمایه، کمک به تهیه بیانیه سیاستگذاری اقتصادی مرتبط با بازار سرمایه و همچنین آگاه نمودن سیاستگذاران از نتایج تصمیمات شان بر بازار سرمایه میباشد.با ما در این مسیر همراه باشید—ما را در فضای مجازی دنبال کنید :گروه گفت‌وگو | اینستاگرام | یوتیوب | توییتر (x.com) | فیسبوک | لینکدین 📻 اپ های پادگیر :Castbox | Apple Podcasts | Yotube Music | iHerat Radio | Spotify | AmazonMusic | Overcast | Pocket Casts | Deezer | Jilosavan | Samsung Podcasts | Podcast Index | TuneIn | Audible | Listen Notes | شنوتو |🎙پادکست کیان‌کست، مکثی برای سود / تهیه شده در گروه مالی کیانبا اجرای مهدی طحانی و علی تسنیمی مجری طرح و کارگردان؛ نیکان خبازی مسئول هماهنگی؛ الهه محبی📌هرروز ساعت 13:00 بصورت زنده در کانال تلگرام @kiancasts و پس از آن در تمامی پلتفرم های پادگیر #kiancast
 
 ## تازه‌ترین قسمت‌ها
-
 - [آیا بورس واقعاً ارزنده‌ است؟](https://shows.acast.com/kiancast/episodes/699ea008e84fcb90f20c2661){:target="_blank" rel="noopener"}
 - [بی‌نقشه در بحران؛ چرا ترس در بورس عمیق‌تر شد؟](https://shows.acast.com/kiancast/episodes/699d55a3483a121592ed33b2){:target="_blank" rel="noopener"}
 - [بورس زیر فشار ریسک‌ها؛ ریزش قیمت‌ها فرصت خرید است یا تله خوش‌بینی؟](https://shows.acast.com/kiancast/episodes/699c055d166f176858cb3070){:target="_blank" rel="noopener"}

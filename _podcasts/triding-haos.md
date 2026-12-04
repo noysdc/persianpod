@@ -27,7 +27,6 @@ published: true
 تریدینگ هاوس اولین سوشال تریدینگ ایرانی با قابلیت شبکه اجتماعی و کپی ترید بلوترید
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست هفتگی گلسنود _ هفته ۷ سال ۲۰۲۴](https://podcasters.spotify.com/pod/show/tradinghouse/episodes/_-e2fvni0){:target="_blank" rel="noopener"}
 - [آشنایی با اصطلاحات (NGMI و WAGMI)](https://podcasters.spotify.com/pod/show/tradinghouse/episodes/NGMI--WAGMI-e2fu6md){:target="_blank" rel="noopener"}
 - [پادکست هفتگی گلسنود _ هفته ۶ سال ۲۰۲۴](https://podcasters.spotify.com/pod/show/tradinghouse/episodes/_-e2fkvih){:target="_blank" rel="noopener"}

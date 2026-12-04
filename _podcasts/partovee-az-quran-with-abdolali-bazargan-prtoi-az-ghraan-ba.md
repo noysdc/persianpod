@@ -27,10 +27,9 @@ published: true
 Audio Translation and Interpretation of all 114 chapters of Quran in Farsi (Persian) by Abdolali Bazargan شرح و تفسير 114 سوره قرآن به فارسي توسط عبدالعلي بازرگان
 
 ## تازه‌ترین قسمت‌ها
-
-- Hamd (001)
-- Baqareh (002) Part 1
-- Baqareh (002) Part 2
+- [Hamd (001)](http://www.bazargan.com/abdolali/MP3/001-001-007.mp3){:target="_blank" rel="noopener"}
+- [Baqareh (002) Part 1](http://www.bazargan.com/abdolali/MP3/002-001-024.mp3){:target="_blank" rel="noopener"}
+- [Baqareh (002) Part 2](http://www.bazargan.com/abdolali/MP3/002-025-039.mp3){:target="_blank" rel="noopener"}
 
 ---
 

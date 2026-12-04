@@ -25,10 +25,9 @@ published: true
 دژکست - دژ دانستنیهای نظامی سلام به پادکست دژ ( دژکست ) خوش آمدید مجموعه دژ با هدف دانش افزایی و انتقال تجریبات دنیای نظامی ( میلیتاری ) به ساده ترین زبان ممکن ایجاد گردیده ، پس با ما همراه باشید با تجربه ای جدید از دنیای دانستنیهای نظامی
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 0319 |📻مصاحبه سپهبد محسن هاشمی نژاد قسمت دوازدهم
-- Episode 0318 |📻Veterans' Stories - روایت کهنه سربازان - 89
-- Episode 0317 |📻Untold stories - 4 - پادکست داستانهای ناگفته قسمت
+- [Episode 0319 |📻مصاحبه سپهبد محسن هاشمی نژاد قسمت دوازدهم](https://s3.castbox.fm/6f/99/74/53c0b948109ecec9be877a1a98.mp3){:target="_blank" rel="noopener"}
+- [Episode 0318 |📻Veterans' Stories - روایت کهنه سربازان - 89](https://s3.castbox.fm/2e/2c/4a/6e59ab4931aeb3bb8114181516.mp3){:target="_blank" rel="noopener"}
+- [Episode 0317 |📻Untold stories - 4 - پادکست داستانهای ناگفته قسمت](https://s3.castbox.fm/04/6f/9e/3ec4724e6c8fdc9b3c1473a447.mp3){:target="_blank" rel="noopener"}
 
 ---
 

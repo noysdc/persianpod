@@ -26,7 +26,6 @@ published: true
 در اپیزودهای جدید، من برداشت خودم را از داستانک هایی که در همین پادکست منتشر کرده ام، می گویم. شما هم اگر دوست داشتید برداشت هایتان را کامنت کنید راوی: سعید امینیان
 
 ## تازه‌ترین قسمت‌ها
-
 - [برداشتی از داستانک پیراهن زرد](https://podcasters.spotify.com/pod/show/gpcv7mc3f28/episodes/ep-e1c29d8){:target="_blank" rel="noopener"}
 - [برداشتی از داستانک جوان جذاب](https://podcasters.spotify.com/pod/show/gpcv7mc3f28/episodes/ep-e1c1j3k){:target="_blank" rel="noopener"}
 - [برداشتی از داستانک سرمایه و سود](https://podcasters.spotify.com/pod/show/gpcv7mc3f28/episodes/ep-e1bvhg5){:target="_blank" rel="noopener"}

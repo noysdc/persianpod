@@ -27,10 +27,9 @@ published: true
 https://castbox.fm/va/6282778https://shenoto.com/channel/podcast/hazardastanhttps://feeds.acast.com/public/shows/665175a7493aef0012321fb6معرفی پادکست #هزارداستان این پادکست حاوی کتابهای صوتی،نمایشنامه های رادیویی،نمایش تک نفره،تله تاتر،داستان های کوتاه وبلند در ژانرهای متفاوت از بزرگان عرصه نویسندگی می باشد .محتوای موجود در این پادکست، صرفنظر از مواضع سیاسی و ایدئولوژیک آنها جمع‌آوری وانتشار داده میشود.این پادکست صرفا جهت دسترسی رایگان فارسی زبانان به منابع مطالعاتی در سرار دنیا شکل گرفته است .اگر مورد علاقتان بود لطفاً به دیگران هم معرفی کنید با تشکر فراوان مهران منتشی پادکست شما، پادکست #هزارداستان « تبلیغات پذیرفته نمیشود»
 
 ## تازه‌ترین قسمت‌ها
-
-- [1945 نمونه های نخستین انسان و...3/4✍️آرتور امانوئل کریستنسن](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1945--------34-e2jhmvk){:target="_blank" rel="noopener"}
-- [1944 نمونه های نخستین انسان و...2/4✍️آرتور امانوئل کریستنسن](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1944--------24-e2jhmrv){:target="_blank" rel="noopener"}
-- [1943 نمونه های نخستین انسان و...1/4✍️آرتور امانوئل کریستنسن](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1943--------14-e2jgb8a){:target="_blank" rel="noopener"}
+- [1937 بر بال باد نشستن10/10✍️شهرنوش پارسی پور](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1937----1010-e2jdvio){:target="_blank" rel="noopener"}
+- [1936 بر بال باد نشستن9/10✍️شهرنوش پارسی پور](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1936----910-e2jdsha){:target="_blank" rel="noopener"}
+- [1935 بر بال باد نشستن8/10✍️شهرنوش پارسی پور](https://podcasters.spotify.com/pod/show/hazardastan/episodes/1935----810-e2jdsel){:target="_blank" rel="noopener"}
 
 ---
 

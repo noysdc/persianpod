@@ -24,7 +24,6 @@ published: true
 در این کانال میتوانید فایلهای صوتی دکتر شروین وکیلی را بشنوید
 
 ## تازه‌ترین قسمت‌ها
-
 - [نسخه‌ی شنیداری کتاب «جامعه شناسی تاریخی مکان ایرانی»، شروین وکیلی بخش 022](https://shows.acast.com/soshians/episodes/jm022){:target="_blank" rel="noopener"}
 - [نسخه‌ی شنیداری کتاب «جامعه شناسی تاریخی مکان ایرانی»، شروین وکیلی بخش 021](https://shows.acast.com/soshians/episodes/jm021){:target="_blank" rel="noopener"}
 - [نسخه‌ی شنیداری کتاب «جامعه شناسی تاریخی مکان ایرانی»، شروین وکیلی بخش 020](https://shows.acast.com/soshians/episodes/jm020){:target="_blank" rel="noopener"}
