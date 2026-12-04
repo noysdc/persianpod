@@ -51866,19 +51866,25 @@
   "mhm-trin-akhbar-amroz-astralia": {
     "avg_gap_days": 1.1,
     "avg_length": 7,
-    "episodes": 1015,
-    "eps_365": 326,
-    "eps_90": 80,
+    "episodes": 1016,
+    "eps_365": 327,
+    "eps_90": 81,
     "first_at": "2023-11-21",
     "first_year": 1402,
     "last": "1405/09/12",
-    "last_at": "2026-12-03T03:20:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-highest-military-decoration-awarded-to-afghan-war-hero/6sign9pew",
-    "last_title": "اعطای بالاترین نشان نظامی استرالیا به قهرمان جنگ افغانستان",
+    "last_at": "2026-12-03T23:55:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/from-early-heatwaves-to-armed-hanukkah-security/k8iv429yq",
+    "last_title": "از موج گرمای زودرس در استرالیا تا امنیت مسلحانه حانوکا در سیدنی",
     "max_length": 16,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261204105531_269497-persian-e007e092-8dfd-4c17-9124-41d925c83200.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-3e4a-d76c-abe2-7f7b91350000&dur_cat=3",
+        "at": "2026-12-03T23:55:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261204105608_298802-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "t": "از موج گرمای زودرس در استرالیا تا امنیت مسلحانه حانوکا در سیدنی"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261203142044_753069-persian-743025c8-c719-48f8-b1d9-9ee6523d09c6.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-39e5-d4d6-a5bb-fbf797750000&dur_cat=2",
         "at": "2026-12-03T03:20:00Z",
@@ -51920,15 +51926,15 @@
         "at": "2026-11-26T04:05:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261126150708_352251-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "t": "سناتور لیبرال به حزب وان نیشن پیوست"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261125150635_882436-persian-251126-fn.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-10ce-d47b-a5e7-7dfee3850000&dur_cat=2",
-        "at": "2026-11-25T04:06:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261125150953_306763-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "t": "افزایش دوباره نرخ تورم در آستانه تصمیم بعدی بانک مرکزی استرالیا درباره نرخ بهره"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-03T23:55:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261204105608_298802-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/from-early-heatwaves-to-armed-hanukkah-security/k8iv429yq",
+        "title": "از موج گرمای زودرس در استرالیا تا امنیت مسلحانه حانوکا در سیدنی"
+      },
       {
         "at": "2026-12-03T03:20:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261203142113_904080-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
@@ -51940,12 +51946,6 @@
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261202131844_149662-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/victorias-newly-elected-premier-removes-indigenous-flags-from-briefing-room/v6hnd7lst",
         "title": "حذف پرچم‌های بومیان استرالیا از سالن نشست‌های خبری به دستور نخست‌وزیر جدید ویکتوریا"
-      },
-      {
-        "at": "2026-12-01T04:46:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261201154732_449313-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/the-largest-or-fastest-decline-in-australian-house-prices-in-the-past-40-years/57pbo37ge",
-        "title": "ثبت یا سریع‌ترین روند کاهش قیمت مسکن در ۴۰ سال گذشته در استرالیا"
       }
     ],
     "recent_30d": [
@@ -51960,7 +51960,7 @@
       27,
       24,
       30,
-      26
+      27
     ],
     "status": "active"
   },

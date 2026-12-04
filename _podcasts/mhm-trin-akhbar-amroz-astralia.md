@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [از موج گرمای زودرس در استرالیا تا امنیت مسلحانه حانوکا در سیدنی](https://www.sbs.com.au/language/persian/fa/podcast-episode/from-early-heatwaves-to-armed-hanukkah-security/k8iv429yq){:target="_blank" rel="noopener"}
 - [اعطای بالاترین نشان نظامی استرالیا به قهرمان جنگ افغانستان](https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-highest-military-decoration-awarded-to-afghan-war-hero/6sign9pew){:target="_blank" rel="noopener"}
 - [حذف پرچم‌های بومیان استرالیا از سالن نشست‌های خبری به دستور نخست‌وزیر جدید ویکتوریا](https://www.sbs.com.au/language/persian/fa/podcast-episode/victorias-newly-elected-premier-removes-indigenous-flags-from-briefing-room/v6hnd7lst){:target="_blank" rel="noopener"}
-- [ثبت یا سریع‌ترین روند کاهش قیمت مسکن در ۴۰ سال گذشته در استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-largest-or-fastest-decline-in-australian-house-prices-in-the-past-40-years/57pbo37ge){:target="_blank" rel="noopener"}
 
 ---
 
