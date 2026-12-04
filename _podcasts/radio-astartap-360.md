@@ -25,9 +25,9 @@ published: true
 پادکست استارتاپ 360 با اجرای رامین فتوت هر هفته جمعه‌ها منتشر می‌شود. این پادکست تازه‌ترین تحولات استارتاپی و تکنولوژی هفته در ایران را دنبال می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [05-09-13 خلاصه اخبار هفته](https://s3.castbox.fm/ac/cc/f0/3fec004f6f949004377b5421af.mp3){:target="_blank" rel="noopener"}
 - [05-09-06 خلاصه اخبار هفته](https://s3.castbox.fm/70/48/57/e354014d1398df348342c924c7.mp3){:target="_blank" rel="noopener"}
 - [05-08-29 خلاصه اخبار هفته](https://s3.castbox.fm/21/b9/92/f16e724987b5028a2f5ce41c17.mp3){:target="_blank" rel="noopener"}
-- [05-08-22 خلاصه اخبار هفته](https://s3.castbox.fm/34/d1/07/cd82ea4011b9d899717ad2e3b3.mp3){:target="_blank" rel="noopener"}
 
 ---
 
