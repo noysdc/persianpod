@@ -18,8 +18,8 @@ pi_id: 942984
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: false
-published: false
+reviewed: true
+published: true
 ---
 
 # Partovee az Quran with Abdolali Bazargan پرتوي از قرآن با عبدالعلي بازرگان
