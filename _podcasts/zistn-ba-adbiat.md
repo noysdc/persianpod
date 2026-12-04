@@ -28,9 +28,9 @@ published: true
 در این خانه واژه‌ها را نفس می‌کشیم، زیر باران شعر خیس می‌شویم. اینجا سرزمین ترانه و شعر است، همراه ما شوید تا در هوای ادبیات فارسی نفسی تازه کنیم. پادکست عبدالجبار کاکایی و زیستن با شعر و ادبیات.حتما با فیلترشکن بشنوید..صفحه ما در یوتیوب:https://www.youtube.com/@ajkakaei .حمایت مالی و تبلیغات:kakaei.contact@gmail.comBecome a supporter of this podcast: https://www.spreaker.com/podcast/zystn-ba-adbyat-bdaljbar-kakayy--7232940/support.
 
 ## تازه‌ترین قسمت‌ها
-- [قسمت ۴۶ | کشتن مور | کتاب احمد | عبدالرحیم طالبوف](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/83c4208f-b5b7-49c0-915e-d172b8bb116b/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [قسمت ۴۵ | شاهزاده و گدا | حکایتی از بوستان سعدی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/074f5bb5-c8ee-4c72-b9e6-cc1d83f26d30/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [قسمت ۴۴ |  حکایتی از مثنوی معنوی | رنجانیدن امیری خفته‌ای را کی مار در دهانش رفته بود](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/ad15431a-adee-4244-9c3a-60628c92645f/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [کشتن مور | کتاب احمد | عبدالرحیم طالبوف](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/83c4208f-b5b7-49c0-915e-d172b8bb116b/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [شاهزاده و گدا | حکایتی از بوستان سعدی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/074f5bb5-c8ee-4c72-b9e6-cc1d83f26d30/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [حکایتی از مثنوی معنوی | رنجانیدن امیری خفته‌ای را کی مار در دهانش رفته بود](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/ad15431a-adee-4244-9c3a-60628c92645f/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
