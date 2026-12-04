@@ -24415,7 +24415,7 @@
       }
     ],
     "recent_30d": [
-      5,
+      4,
       0,
       2,
       0,
@@ -51949,12 +51949,12 @@
       }
     ],
     "recent_30d": [
-      23,
+      22,
       29,
       27,
       30,
-      24,
-      29,
+      25,
+      28,
       24,
       29,
       27,
@@ -57052,7 +57052,7 @@
     "avg_gap_days": 1.8,
     "avg_length": 34,
     "episodes": 386,
-    "eps_365": 205,
+    "eps_365": 204,
     "eps_90": 92,
     "first_at": "2025-04-16",
     "first_year": 1404,
@@ -57136,16 +57136,16 @@
     "recent_30d": [
       26,
       1,
-      15,
+      14,
       0,
       0,
-      0,
-      21,
+      1,
+      20,
       24,
       22,
-      31,
+      32,
       30,
-      31
+      30
     ],
     "status": "active"
   },
@@ -76508,7 +76508,7 @@
     "avg_length": 71,
     "episodes": 150,
     "eps_365": 23,
-    "eps_90": 6,
+    "eps_90": 5,
     "first_at": "2020-04-06",
     "first_year": 1399,
     "last": "1405/08/26",
@@ -76597,8 +76597,8 @@
       4,
       3,
       3,
-      2,
-      2,
+      3,
+      1,
       3,
       1
     ],
@@ -83931,19 +83931,25 @@
   "radio-hkait": {
     "avg_gap_days": 3.5,
     "avg_length": 36,
-    "episodes": 228,
-    "eps_365": 104,
-    "eps_90": 53,
+    "episodes": 229,
+    "eps_365": 105,
+    "eps_90": 54,
     "first_at": "2024-05-01",
     "first_year": 1403,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T01:30:00Z",
-    "last_link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/dda9306d-5eee-49c2-b1c5-741cd7098eb9/play.mp3?v=1",
-    "last_title": "ساحران - پریمو لوی",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T01:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+    "last_title": "آغاز - سلوا بکر",
     "max_length": 104,
     "median_length": 31,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+        "at": "2026-12-04T01:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/artwork.jpg?v=1",
+        "t": "آغاز - سلوا بکر"
+      },
       {
         "a": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/dda9306d-5eee-49c2-b1c5-741cd7098eb9/play.mp3?v=1",
         "at": "2026-12-03T01:30:00Z",
@@ -83985,15 +83991,15 @@
         "at": "2026-11-27T01:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/ed7fd7df-fd6b-49b4-b0c3-626d89e1a36f/artwork.jpg?v=1",
         "t": "مهمان شهرت‌طلب – بخش اول (روایت داستان) – ناتانیل هاثورن"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/e27ef222-46dd-4086-8507-a0e15cb26c03/play.mp3?v=1",
-        "at": "2026-11-26T01:30:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/e27ef222-46dd-4086-8507-a0e15cb26c03/artwork.jpg?v=1",
-        "t": "عکاسی - محمد محمد علی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T01:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/6d991222-5eb3-4d8a-89e7-afd18ed5aff5/play.mp3?v=1",
+        "title": "آغاز - سلوا بکر"
+      },
       {
         "at": "2026-12-03T01:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/dda9306d-5eee-49c2-b1c5-741cd7098eb9/artwork.jpg?v=1",
@@ -84005,26 +84011,20 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/cdab2878-4a33-4856-beda-0a029a7f6e11/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/cdab2878-4a33-4856-beda-0a029a7f6e11/play.mp3?v=1",
         "title": "چائولا ماه را کشف می‌کند – لوئیجی پیراندلو"
-      },
-      {
-        "at": "2026-12-01T01:30:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/1ab426af-633f-48cd-998d-95d500a9c74b/episodes/3c988b31-3eff-41e4-bc61-99e37ecfcfda/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/1ab426af-633f-48cd-998d-95d500a9c74b/episode/3c988b31-3eff-41e4-bc61-99e37ecfcfda/play.mp3?v=1",
-        "title": "سرگذشت یک مادر - هانس کریستین اندرسن"
       }
     ],
     "recent_30d": [
-      9,
+      8,
       3,
       8,
       0,
       0,
       4,
-      8,
-      9,
       9,
       8,
-      15,
+      9,
+      8,
+      16,
       30
     ],
     "status": "active"
@@ -102003,7 +102003,7 @@
     "avg_length": 10,
     "episodes": 4314,
     "eps_365": 767,
-    "eps_90": 232,
+    "eps_90": 231,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/12",
@@ -102081,8 +102081,8 @@
       8,
       93,
       80,
-      107,
-      80,
+      108,
+      79,
       81,
       71
     ],
