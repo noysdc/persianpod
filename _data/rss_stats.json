@@ -21237,19 +21237,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 19,
-    "episodes": 63,
-    "eps_365": 63,
-    "eps_90": 63,
+    "episodes": 64,
+    "eps_365": 64,
+    "eps_90": 64,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep60",
-    "last_title": "اپیزود ۶۰: رابطه را کامل قطع کنم یا نه؟",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep61",
+    "last_title": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488464e77490687d2b957/media.mp3",
+        "at": "2026-12-04T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
+        "t": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af4882db34b266fc969c1c7/media.mp3",
         "at": "2026-12-03T02:30:00Z",
@@ -21291,15 +21297,15 @@
         "at": "2026-11-27T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795776291985-971247fb-1f50-4e89-9571-4420d3071294.jpeg",
         "t": "اپیزود ۵۴: علی از خیانت کردنش می‌گوید"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af487547dbc322c0abf6c4c/media.mp3",
-        "at": "2026-11-26T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795305738823-f73ca91a-f368-4553-8d4c-3c4d151ea880.jpeg",
-        "t": "اپیزود ۵۳: امیرحسام از خیانت دیدنش می‌گوید"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep61",
+        "title": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟"
+      },
       {
         "at": "2026-12-03T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903172817-aca4b1ff-1de4-4e16-aa0d-6100564bc300.jpeg",
@@ -21311,12 +21317,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903155674-70535520-3697-4ca2-a9fc-045b7b8ef247.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep59",
         "title": "اپیزود ۵۹: چرا دلم برای آدم اشتباه تنگ می‌شود؟"
-      },
-      {
-        "at": "2026-12-01T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903134881-0bbcb07e-895b-404e-9fe2-4547e66fc018.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep58",
-        "title": "اپیزود ۵۸: این درد کی تمام می‌شود؟"
       }
     ],
     "recent_30d": [
@@ -21331,7 +21331,7 @@
       0,
       4,
       30,
-      29
+      30
     ],
     "status": "active"
   },
