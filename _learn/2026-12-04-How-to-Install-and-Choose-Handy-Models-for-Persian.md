@@ -5,7 +5,7 @@ description: "راهنمای نصب Handy در ویندوز، مک و لینوک
 date: 2026-12-04 00:00:00 +0330
 permalink: /learn/handy-speech-to-text-persian/
 tags: ["آموزش", "تبدیل گفتار به متن", "Handy", "رونویسی فارسی", "Whisper", "ابزارهای رایگان"]
-image: /assets/img/learn/handy-speech-to-text-persian.svg
+image: /assets/img/learn/handy-speech-to-text-persian.webp
 image_alt: "تصویر مفهومی نرم‌افزار Handy برای تبدیل گفتار فارسی به متن، با میکروفون و موج صوتی"
 ---
 
