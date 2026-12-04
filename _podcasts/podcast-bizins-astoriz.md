@@ -28,8 +28,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم چهارم؛ نیاز مخاطب؛ بازاریابی و محتوا](https://shows.acast.com/business-stories-podcast/episodes/6b11370b84e4ae079414aca4){:target="_blank" rel="noopener"}
-- [از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ پرسونا و مخاطب محتوا](https://shows.acast.com/business-stories-podcast/episodes/6b100d5f887354fcc35260f4){:target="_blank" rel="noopener"}
-- [از «استودیو»؛ راهنمای تولید محتوا بشنوید؛ قدم اول؛ چرایی تولید محتوا](https://shows.acast.com/business-stories-podcast/episodes/6b100cb685a2d798d731d02e){:target="_blank" rel="noopener"}
+- [Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری](https://shows.acast.com/business-stories-podcast/episodes/6b05255d062dc4efc000971b){:target="_blank" rel="noopener"}
+- [Toyota #7 | (1973 - 1989) داستان تویوتا؛ از کرولا تا لکسوس؛ رقابت با بزرگان صنعت خودرو](https://shows.acast.com/business-stories-podcast/episodes/6b0523df458948a54c40eef2){:target="_blank" rel="noopener"}
 
 ---
 
