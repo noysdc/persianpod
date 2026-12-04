@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Handy؛ تبدیل گفتار به متن فارسی</title>
+  <desc id="desc">کاور آموزشی با میکروفون، موج صوتی و عبارت تبدیل گفتار به متن فارسی</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#202b46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a3e635"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="920" cy="315" r="205" fill="#22d3ee" opacity=".08"/>
+  <circle cx="920" cy="315" r="150" fill="#a3e635" opacity=".08"/>
+  <circle cx="920" cy="315" r="112" fill="#22d3ee" opacity=".15" filter="url(#glow)"/>
+  <g transform="translate(920 270)" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-45" y="-112" width="90" height="190" rx="45" stroke-width="12"/>
+    <path d="M-83 20c0 47 36 84 83 84s83-37 83-84" stroke-width="12"/>
+    <path d="M0 104v48M-42 152h84" stroke-width="12"/>
+    <path d="M-23-65v70M0-83v105M23-45v52" stroke-width="8" opacity=".65"/>
+  </g>
+  <g fill="url(#accent)" opacity=".9">
+    <rect x="675" y="286" width="9" height="58" rx="4"/>
+    <rect x="696" y="265" width="9" height="100" rx="4"/>
+    <rect x="717" y="244" width="9" height="142" rx="4"/>
+    <rect x="738" y="277" width="9" height="76" rx="4"/>
+    <rect x="759" y="230" width="9" height="170" rx="4"/>
+    <rect x="780" y="259" width="9" height="112" rx="4"/>
+    <rect x="801" y="283" width="9" height="64" rx="4"/>
+    <rect x="1029" y="278" width="9" height="74" rx="4"/>
+    <rect x="1050" y="249" width="9" height="132" rx="4"/>
+    <rect x="1071" y="270" width="9" height="90" rx="4"/>
+    <rect x="1092" y="292" width="9" height="46" rx="4"/>
+  </g>
+  <g font-family="Vazirmatn, IRANSans, Tahoma, sans-serif" text-anchor="end">
+    <text x="590" y="190" fill="#a3e635" font-size="27" font-weight="700" letter-spacing="3">PERSIANPOD · LEARN</text>
+    <text x="590" y="292" fill="#ffffff" font-size="68" font-weight="800">تبدیل گفتار به متن</text>
+    <text x="590" y="380" fill="#ffffff" font-size="60" font-weight="800">با Handy</text>
+    <text x="590" y="445" fill="#cbd5e1" font-size="27" font-weight="400">نصب، انتخاب مدل و تنظیم برای زبان فارسی</text>
+  </g>
+  <path d="M90 530H1110" stroke="#64748b" stroke-width="1" opacity=".35"/>
+  <text x="90" y="570" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">HANDY · OFFLINE SPEECH TO TEXT</text>
+</svg>
