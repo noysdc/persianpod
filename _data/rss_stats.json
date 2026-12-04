@@ -23092,21 +23092,27 @@
     "status": "stopped"
   },
   "dniai-slamt": {
-    "avg_gap_days": 0.5,
+    "avg_gap_days": 1.5,
     "avg_length": 52,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 11,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 12,
     "first_at": "2026-11-16",
     "first_year": 1405,
-    "last": "1405/09/01",
-    "last_at": "2026-11-22T10:19:38Z",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T13:44:33Z",
     "last_link": "https://persianmixradio.com",
-    "last_title": "سلامت دهان و دندان کودکان",
+    "last_title": "بیماری‌ها و عفونت‌های مقاربتی",
     "max_length": 58,
-    "median_length": 52,
+    "median_length": 53,
     "min_length": 46,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6b12c3c2c67dfb8380847ea8/media.mp3",
+        "at": "2026-12-04T13:44:33Z",
+        "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1796391706953-2cafb895-b774-4265-b8aa-2bc447c60459.jpeg",
+        "t": "بیماری‌ها و عفونت‌های مقاربتی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6b02c1bac2063ef630f74fe8/media.mp3",
         "at": "2026-11-22T10:19:38Z",
@@ -23146,14 +23152,15 @@
         "at": "2026-11-19T13:36:37Z",
         "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1795095391908-f5c64b16-3a9f-4ecb-adea-0721989cf206.jpeg",
         "t": "سپسیس و انتخاب خمیر دندان مناسب"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6afb2d0b1633e7cafb305274/media.mp3",
-        "at": "2026-11-16T16:19:23Z",
-        "t": "دیابت، بیماری خاموش"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T13:44:33Z",
+        "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1796391706953-2cafb895-b774-4265-b8aa-2bc447c60459.jpeg",
+        "link": "https://persianmixradio.com",
+        "title": "بیماری‌ها و عفونت‌های مقاربتی"
+      },
       {
         "at": "2026-11-22T10:19:38Z",
         "link": "https://persianmixradio.com",
@@ -23163,12 +23170,6 @@
         "at": "2026-11-20T12:41:46Z",
         "link": "https://persianmixradio.com",
         "title": "اختلال استرس پس از سانحه"
-      },
-      {
-        "at": "2026-11-20T12:32:09Z",
-        "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1795177909515-0deb7275-d4df-4e4a-87de-0479b102945c.jpeg",
-        "link": "https://persianmixradio.com",
-        "title": "حفاظت از کودکان و افراد آسیب‌پذیر"
       }
     ],
     "recent_30d": [
@@ -23183,7 +23184,7 @@
       0,
       0,
       0,
-      11
+      12
     ],
     "status": "active"
   },
@@ -34469,8 +34470,8 @@
       6,
       3,
       10,
-      9,
-      9,
+      10,
+      8,
       7,
       3,
       3,
@@ -44936,7 +44937,7 @@
       }
     ],
     "recent_30d": [
-      167,
+      166,
       22,
       46,
       0,
@@ -67673,8 +67674,8 @@
       6,
       3,
       2,
-      2,
-      8,
+      3,
+      7,
       4
     ],
     "status": "active"
@@ -78714,8 +78715,8 @@
       7,
       3,
       11,
-      8,
-      10,
+      9,
+      9,
       5,
       1,
       0,
@@ -78804,8 +78805,8 @@
       9,
       3,
       10,
-      9,
-      9,
+      10,
+      8,
       5,
       4,
       2,
@@ -90347,8 +90348,8 @@
       2,
       1,
       4,
-      2,
-      9,
+      3,
+      8,
       10
     ],
     "status": "active"
