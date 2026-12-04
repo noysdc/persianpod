@@ -24350,7 +24350,7 @@
     "avg_length": 48,
     "episodes": 56,
     "eps_365": 22,
-    "eps_90": 8,
+    "eps_90": 7,
     "first_at": "2025-02-04",
     "first_year": 1403,
     "last": "1405/08/28",
@@ -24439,8 +24439,8 @@
       2,
       4,
       5,
-      3,
-      3,
+      4,
+      2,
       3,
       2
     ],
@@ -41608,8 +41608,8 @@
       4,
       4,
       4,
-      4,
-      7
+      5,
+      6
     ],
     "status": "active"
   },
@@ -78917,21 +78917,27 @@
     "status": "active"
   },
   "podcast-roanshnasi-saikopad": {
-    "avg_gap_days": 10.6,
+    "avg_gap_days": 10.7,
     "avg_length": 66,
-    "episodes": 202,
-    "eps_365": 34,
-    "eps_90": 9,
+    "episodes": 203,
+    "eps_365": 35,
+    "eps_90": 10,
     "first_at": "2021-06-18",
     "first_year": 1400,
-    "last": "1405/08/29",
-    "last_at": "2026-11-20T09:40:00Z",
-    "last_link": "https://dotcast.org/p/lu8pm6lt/i58tw45m4n/",
-    "last_title": "بازی های روانی | ناجی، زجردهنده، قربانی",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T13:10:00Z",
+    "last_link": "https://dotcast.org/p/lu8pm6lt/sdqmmytqmm/",
+    "last_title": "زندان ابهام و نگرانی | درمان نشخوار فکری",
     "max_length": 132,
     "median_length": 53,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/lu8pm6lt/sdqmmytqmm/2026-12-04-13-22-49.mp3",
+        "at": "2026-12-04T13:10:00Z",
+        "i": "https://feed.dotcast.org/e/lu8pm6lt/sdqmmytqmm/2026-12-04-13-18-43.jpg",
+        "t": "زندان ابهام و نگرانی | درمان نشخوار فکری"
+      },
       {
         "a": "https://feed.dotcast.org/e/lu8pm6lt/i58tw45m4n/2026-11-20-09-54-32.mp3",
         "at": "2026-11-20T09:40:00Z",
@@ -78972,15 +78978,15 @@
         "at": "2026-10-12T15:30:00Z",
         "i": "https://feed.dotcast.org/e/lu8pm6lt/855m26hg3m/2026-10-12-15-07-08.jpg",
         "t": "کالبدشکافی مهرطلبی | پارادوکس بی رحمانه مهربان بودن"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/lu8pm6lt/6z92gziugc/2026-09-18-09-28-00.mp3",
-        "at": "2026-09-18T09:20:00Z",
-        "i": "https://feed.dotcast.org/e/lu8pm6lt/6z92gziugc/2026-09-18-09-26-41.jpg",
-        "t": "روانشناسی خصومت | چگونه خصومت پنهان را تشخیص بدهیم؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T13:10:00Z",
+        "i": "https://feed.dotcast.org/e/lu8pm6lt/sdqmmytqmm/2026-12-04-13-18-43.jpg",
+        "link": "https://dotcast.org/p/lu8pm6lt/sdqmmytqmm/",
+        "title": "زندان ابهام و نگرانی | درمان نشخوار فکری"
+      },
       {
         "at": "2026-11-20T09:40:00Z",
         "i": "https://feed.dotcast.org/e/lu8pm6lt/i58tw45m4n/2026-11-20-09-35-19.jpg",
@@ -78992,12 +78998,6 @@
         "i": "https://feed.dotcast.org/e/lu8pm6lt/2r4nr2mc2i/2026-11-13-17-19-49.jpg",
         "link": "https://dotcast.org/p/lu8pm6lt/2r4nr2mc2i/",
         "title": "در سوگ مارشا لینهان"
-      },
-      {
-        "at": "2026-11-06T10:50:00Z",
-        "i": "https://feed.dotcast.org/e/lu8pm6lt/l08t3tj3s7/2026-11-06-10-50-56.jpg",
-        "link": "https://dotcast.org/p/lu8pm6lt/l08t3tj3s7/",
-        "title": "اضطراب | رنج مقدس یا درد مخرب!؟"
       }
     ],
     "recent_30d": [
@@ -79012,7 +79012,7 @@
       6,
       2,
       4,
-      3
+      4
     ],
     "status": "active"
   },

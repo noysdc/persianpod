@@ -27,9 +27,9 @@ published: true
 در سایکوپاد به تحلیل روزمرگی ها و بدیهیات زندگی از دیدگاه روانشناسی تحلیلی و شناختی به زبان خودمانی می پردازم، محمد مهرگان هستم.تماس: 09022005021
 
 ## تازه‌ترین قسمت‌ها
+- [زندان ابهام و نگرانی | درمان نشخوار فکری](https://dotcast.org/p/lu8pm6lt/sdqmmytqmm/){:target="_blank" rel="noopener"}
 - [بازی های روانی | ناجی، زجردهنده، قربانی](https://dotcast.org/p/lu8pm6lt/i58tw45m4n/){:target="_blank" rel="noopener"}
 - [در سوگ مارشا لینهان](https://dotcast.org/p/lu8pm6lt/2r4nr2mc2i/){:target="_blank" rel="noopener"}
-- [اضطراب | رنج مقدس یا درد مخرب!؟](https://dotcast.org/p/lu8pm6lt/l08t3tj3s7/){:target="_blank" rel="noopener"}
 
 ---
 
