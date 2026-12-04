@@ -10863,21 +10863,27 @@
     "status": "stopped"
   },
   "bandar-e-tehran": {
-    "avg_gap_days": 23.3,
-    "avg_length": 92,
-    "episodes": 186,
-    "eps_365": 16,
-    "eps_90": 6,
+    "avg_gap_days": 22.3,
+    "avg_length": 93,
+    "episodes": 187,
+    "eps_365": 17,
+    "eps_90": 7,
     "first_at": "2018-08-17",
     "first_year": 1397,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T15:30:00Z",
-    "last_link": "https://shows.acast.com/bandaretehran/episodes/186b",
-    "last_title": "صد و هشتاد و ششم | در ستایش دیوار",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T15:30:00Z",
+    "last_link": "https://shows.acast.com/bandaretehran/episodes/187b",
+    "last_title": "صد و هشتاد و هفتم | زندگی را بازی کن",
     "max_length": 190,
     "median_length": 82,
     "min_length": 32,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6b10799c4d353a17b6d966d5/media.mp3",
+        "at": "2026-12-04T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1796241280975-dc0991e1-b35a-40da-ae5d-56a6c757db56.jpeg",
+        "t": "صد و هشتاد و هفتم | زندگی را بازی کن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6b0741d4ae6c02a86815b9a4/media.mp3",
         "at": "2026-11-27T15:30:00Z",
@@ -10919,15 +10925,15 @@
         "at": "2026-09-04T15:30:00Z",
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1788528390313-22a42b87-d41a-451f-ab64-0510e032369e.jpeg",
         "t": "صد و هشتادم | جشنی برای یک خداحافظی باشکوه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65e9c8c0fe108d0016af50de/e/6a87172bc71d02aaba4e0db6/media.mp3",
-        "at": "2026-08-21T15:30:00Z",
-        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1787237833638-f06fceb3-532d-4a81-8571-f991c195a0a1.jpeg",
-        "t": "صد و هفتاد و نهم | در ستایش شما"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1796241280975-dc0991e1-b35a-40da-ae5d-56a6c757db56.jpeg",
+        "link": "https://shows.acast.com/bandaretehran/episodes/187b",
+        "title": "صد و هشتاد و هفتم | زندگی را بازی کن"
+      },
       {
         "at": "2026-11-27T15:30:00Z",
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1795637091775-eed2afdf-8647-4a4d-85c3-3f24d0186faf.jpeg",
@@ -10939,12 +10945,6 @@
         "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1795020207571-66b1daad-10e9-4d6f-8403-6e36ff6281be.jpeg",
         "link": "https://shows.acast.com/bandaretehran/episodes/185b",
         "title": "صد و هشتاد و پنجم | از خانه فراری، در خیابان آواره"
-      },
-      {
-        "at": "2026-10-30T15:30:00Z",
-        "i": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/1793357374391-8f846326-8b3e-43a2-b46b-7e9261350d87.jpeg",
-        "link": "https://shows.acast.com/bandaretehran/episodes/184b",
-        "title": "صد و هشتاد و چهارم | ناگهان نوبت تو نمی‌شود"
       }
     ],
     "recent_30d": [
@@ -10959,7 +10959,7 @@
       3,
       1,
       3,
-      2
+      3
     ],
     "status": "active"
   },
@@ -50550,8 +50550,8 @@
       11,
       6,
       1,
-      3,
       4,
+      3,
       8
     ],
     "status": "active"
@@ -65351,8 +65351,8 @@
       0,
       0,
       1,
-      0,
-      4,
+      1,
+      3,
       5,
       6,
       4,
