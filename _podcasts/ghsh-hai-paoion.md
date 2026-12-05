@@ -27,9 +27,9 @@ published: true
 *جایی برای شنیدن روایت‌های مرزی پزشکان و کادر درمان در گفت و گوهایی صمیمانه*
 
 ## تازه‌ترین قسمت‌ها
+- [وفاداری به خود و پایبندی به ارزش‌ها؛در گفت‌و‌گو با دکتر مسعود کاظمی متخصص بیهوشی و مراقبت‌های ویژه](https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/82239e98-0ab7-4c2d-a661-0a51316dfb94){:target="_blank" rel="noopener"}
 - [عدالت؛ گمشده‌ی حوزه‌ی سلامت در گفت‌و‌گو با دکتر محمد بینازاده](https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/abe24213-0177-4b48-b358-eaa91d29636a){:target="_blank" rel="noopener"}
 - [اپیزود ویژه | قصه‌های پاویون چه می‌خواهد بکند؟ با دکتر آرش میرزایی و دکتر ابوالفضل وطن پرست](https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/4d20a93a-ec80-4e9e-bfc7-b97cb50c8767){:target="_blank" rel="noopener"}
-- [هفتم | پرسش از زیبایی و زشتی - با دکتر واله بهروزی متخصص پوست و مو](https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/134c0b09-3689-432c-91d7-c1f683e4edae){:target="_blank" rel="noopener"}
 
 ---
 
