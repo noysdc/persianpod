@@ -5,7 +5,7 @@ description: "چطور روایت صوتی با کلمات، صدا، سکوت �
 date: 2026-12-04 00:00:00 +0330
 permalink: /learn/podcast-mental-imagery/
 tags: ["پادکست", "روایت صوتی", "داستان‌گویی", "نویسندگی", "تصویرسازی ذهنی", "آموزش"]
-image: /assets/img/learn/podcast-mental-imagery-cover.webp
+image: /assets/img/learn/podcast-hosting-github-cloudflare.webp
 image_alt: "کاور مقاله پادکست؛ رسانه‌ای که در ذهن شما تصویر می‌سازد"
 ---
 
