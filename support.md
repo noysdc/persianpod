@@ -5,7 +5,7 @@ permalink: /support/
 description: حمایت از ادامه و توسعه‌ی مرجع رایگان پادکست‌های فارسی
 ---
 
-<section class="support-page" dir="rtl" aria-labelledby="support-title">
+<section class="support-page" dir="rtl" aria-labelledby="support-title" data-keep-digits>
   <div class="support-orb support-orb-one" aria-hidden="true"></div>
   <div class="support-orb support-orb-two" aria-hidden="true"></div>
   <div class="support-content">
