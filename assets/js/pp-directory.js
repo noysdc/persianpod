@@ -427,6 +427,7 @@
       s.addEventListener("click", function (e) {
         if (e.target.closest(".pd-noint")) { noIntent = true; render(); }
         else if (e.target.closest(".pd-useint")) { noIntent = false; render(); }
+        else if (e.target.closest(".pd-clear")) { e.preventDefault(); resetAll(); }
       });
     }
     return s;
@@ -728,13 +729,7 @@
     $("#pd-chips").addEventListener("click", function (e) {
       var b = e.target.closest(".pd-chip"); if (b) { e.preventDefault(); clearChip(b.getAttribute("data-k")); }
     });
-    /* دکمه‌ی «پاک‌کردن همه» در خلاصه‌ی نتایج داخل summary بازسازی می‌شود؛
-       بنابراین رویداد را روی والد ثابت ثبت می‌کنیم، نه روی خود دکمه. */
-    var summaryBox = $("#pd-summary");
-    if (summaryBox) summaryBox.addEventListener("click", function (e) {
-      var b = e.target.closest(".pd-clear");
-      if (b) { e.preventDefault(); resetAll(); }
-    });
+    /* کلیک «پاک‌کردن همه» داخل ensureSummary ثبت می‌شود؛ #pd-summary تا اولین render وجود ندارد. */
     // کنترل باز و بسته شدن پنل در خود pp-filters.html ثبت می‌شود تا منتظر بارگذاری داده نماند.
     var initial = read();
     render(!isFiltered(initial) && initial.group);
@@ -800,8 +795,12 @@
         .then(function () { return loadWithRetry(attempt + 1); });
     });
   }
-  loadWithRetry(0)
-    .then(function (d) { data = d.map(prep); init(); })
+  /* دو شکست کاملاً متفاوت قبلاً یک پیام داشتند: ۱) دانلود ایندکس ناموفق بود (شبکه/CDN)؛ ۲) ایندکس آمد ولی خطای جاوااسکریپت در init/prep رخ داد.
+     حالا هر کدام جداگانه در کنسول ثبت می‌شود تا علت واقعی مشخص باشد. */
+  loadWithRetry(0).then(function (d) {
+    try { data = d.map(prep); init(); }
+    catch (initError) { initError.pdKind = "init"; throw initError; }
+  })
     .catch(function (error) {
       /* حتی اگر ایندکس جست‌وجو در دسترس نبود، ترتیب وضعیت کارت‌های HTML اولیه حفظ شود. */
       if (window.PPOrder) {
@@ -822,11 +821,17 @@
         });
       }
       /* علت دقیق در ابزار توسعه‌ی مرورگر ثبت می‌شود تا خطای بعدی قابل تشخیص باشد. */
-      if (window.console && console.error) console.error("[PersianPod] Advanced search index failed:", error);
+      var kind = error && error.pdKind === "init" ? "خطای اجرای برنامه (init)" : "دانلود ایندکس search.json";
+      if (window.console && console.error) console.error("[PersianPod] Advanced search failed — " + kind + ":", error);
       var note = document.createElement("p");
       note.className = "pd-empty";
       note.setAttribute("role", "status");
-      note.textContent = "جست‌وجوی پیشرفته موقتاً در دسترس نیست؛ فهرست پادکست‌ها همچنان قابل مشاهده است.";
+      note.textContent = "جست‌وجوی پیشرفته موقتاً در دسترس نیست؛ فهرست پادکست‌ها همچنان قابل مشاهده است. ";
+      var retry = document.createElement("button");
+      retry.type = "button"; retry.className = "pd-retry"; retry.textContent = "تلاش دوباره";
+      retry.style.cssText = "border:0;background:transparent;color:var(--acc);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline";
+      retry.addEventListener("click", function () { window.location.reload(); });
+      note.appendChild(retry);
       out.parentNode.insertBefore(note, out);
     });
 })();

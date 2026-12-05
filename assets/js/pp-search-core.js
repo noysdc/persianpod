@@ -159,13 +159,16 @@
     return prev[lb] <= max;
   }
   /* کیفیت تطابق یک کلمه با فهرست کلمه‌های یک فیلد: ۱ دقیق، ۰٫۷۵ پیشوند، ۰٫۵ غلط‌یابی، ۰٫۴۵ زیررشته */
-  function quality(t, words, fuzz) {
+  /* mode: "body" فقط کلمه‌ی دقیق (متن صفحه پر از کلمه‌های عمومی است)؛ "desc" دقیق و پیشوند، بدون زیررشته
+     (وگرنه «اکنون» داخل «تاکنون» و «هم‌اکنون» جور می‌شود) */
+  function quality(t, words, fuzz, mode) {
     var best = 0;
     for (var i = 0; i < words.length; i++) {
       var w = words[i];
       if (w === t) return 1;
+      if (mode === "body") continue;
       if (t.length >= 2 && w.indexOf(t) === 0) best = Math.max(best, 0.75);
-      else if (t.length >= 3 && w.indexOf(t) !== -1) best = Math.max(best, 0.45);
+      else if (mode !== "desc" && t.length >= 3 && w.indexOf(t) !== -1) best = Math.max(best, 0.45);
       else if (fuzz && best < 0.5) {
         var d = t.length >= 7 ? 2 : (t.length >= 4 ? 1 : 0);
         if (d && within(t, w, d)) best = Math.max(best, 0.5);
@@ -177,7 +180,7 @@
     var syn = synonyms(t), best = 0, extra = 0;
     FIELDS.forEach(function (f) {
       var words = p._sx.ix[f[0]].list;
-      var q = quality(t, words, fuzz && f[0] !== "body"), sq = 0;
+      var q = quality(t, words, fuzz && f[0] !== "body", f[0] === "body" ? "body" : (f[0] === "desc" ? "desc" : "")), sq = 0;
       syn.forEach(function (s) { var x = quality(s, words, false); if (x === 1) sq = Math.max(sq, 0.6); });
       var v = Math.max(q, sq) * f[1];
       if (v > best) { extra += best * 0.2; best = v; } else extra += v * 0.2;
@@ -200,12 +203,13 @@
     res.terms = terms;
     var phrase = terms.join(" ");
 
+    var fuzzy = false;                                   // غلط‌یابی فقط به‌عنوان راه‌ی اضطراری
     function run(useIntents, minCover) {
       var out = [];
       LIST.forEach(function (p) {
         if (useIntents && intents.length && !passIntents(p, intents)) return;
         var sum = 0, hit = 0;
-        terms.forEach(function (t) { var s = termScore(p, t, true); if (s > 0) { hit++; sum += s; } });
+        terms.forEach(function (t) { var s = termScore(p, t, fuzzy); if (s > 0) { hit++; sum += s; } });
         if (terms.length) {
           if (!hit || hit < Math.ceil(terms.length * minCover)) return;
           var s2 = sum * (0.5 + 0.5 * hit / terms.length);
@@ -220,6 +224,7 @@
     var out = run(true, 0.6);
     if (!out.length && terms.length > 1) { out = run(true, 0); res.relaxed = out.length > 0; }
     if (!out.length && intents.length && terms.length) { out = run(false, 0.6); if (out.length) { res.relaxed = true; res.dropped = true; } }
+    if (!out.length && terms.length) { fuzzy = true; out = run(true, 0.6); res.relaxed = false; }   // املای نادرست: «پادکس» ← «پادکست»
     if (!out.length && terms.length) {                       // شبکه‌ی اطمینان: هر کلمه‌ای که عیناً در متن ذخیره‌شده هست پیدا شود
       var lit = parsed.rest.split(" ").filter(function (w) { return w && !STOP[w]; });
       if (lit.length) LIST.forEach(function (p) {
