@@ -13765,21 +13765,27 @@
     "status": "active"
   },
   "bk-grand": {
-    "avg_gap_days": 4.1,
-    "avg_length": 43,
-    "episodes": 14,
-    "eps_365": 14,
-    "eps_90": 7,
+    "avg_gap_days": 6.6,
+    "avg_length": 45,
+    "episodes": 15,
+    "eps_365": 15,
+    "eps_90": 8,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/08/04",
-    "last_at": "2026-10-26T16:54:27Z",
-    "last_link": "https://www.spreaker.com/episode/bkgrand-antkhabat-asrayyl--76037410",
-    "last_title": "بکگراند انتخابات اسرائیل",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T16:10:58Z",
+    "last_link": "https://www.spreaker.com/episode/rwsyh-mthd-astratzhyk-ya-khyantkar-tarykhy-afshagry-hshmt-allh-flaht-pyshh-dr-bk-grand-17--76871164",
+    "last_title": "روسیه؛ متحد استراتژیک یا خیانتکار تاریخی؟ | افشاگری حشمت‌الله فلاحت‌پیشه در بک‌گراند ۱۷",
     "max_length": 85,
     "median_length": 38,
     "min_length": 22,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76871164/episode.mp3",
+        "at": "2026-12-04T16:10:58Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e13b14bb0824c79e9b2196b0ffcc7492.jpg",
+        "t": "روسیه؛ متحد استراتژیک یا خیانتکار تاریخی؟ | افشاگری حشمت‌الله فلاحت‌پیشه در بک‌گراند ۱۷"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76037410/episode.mp3",
         "at": "2026-10-26T16:54:27Z",
@@ -13821,14 +13827,15 @@
         "at": "2026-09-06T19:12:22Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/787fd832324afc16164be0dfa00da7e0.jpg",
         "t": "از رسانه‌های اسرائیلی چه می‌دانیم؟ | بک‌گراند هشت‌شب ۰۸"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74855193/episode.mp3",
-        "at": "2026-09-03T06:57:29Z",
-        "t": "جبهه پایداری چیست؛ پایداری‌چی کیست؟ | بک‌گراند هشت شب ۱۱"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T16:10:58Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e13b14bb0824c79e9b2196b0ffcc7492.jpg",
+        "link": "https://www.spreaker.com/episode/rwsyh-mthd-astratzhyk-ya-khyantkar-tarykhy-afshagry-hshmt-allh-flaht-pyshh-dr-bk-grand-17--76871164",
+        "title": "روسیه؛ متحد استراتژیک یا خیانتکار تاریخی؟ | افشاگری حشمت‌الله فلاحت‌پیشه در بک‌گراند ۱۷"
+      },
       {
         "at": "2026-10-26T16:54:27Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8f36fcbbae64e522c82ba3b56583607f.jpg",
@@ -13840,12 +13847,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/17c728b53c47a20ff058bb91b1004711.jpg",
         "link": "https://www.spreaker.com/episode/chra-ntyjh-antkhabat-kngrh-msyr-jng-ba-ayran-ra-wd-nmy-knd-bk-grand-15-ba-amyr-ly-abwalfth--75917487",
         "title": "چرا نتیجه انتخابات کنگره مسیر جنگ با ایران را عوض نمی‌کند؟ | بک‌گراند ۱۵ با امیرعلی ابوالفتح"
-      },
-      {
-        "at": "2026-09-24T08:09:09Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/def5a036c06f63fb21f1ec0eb969c39f.jpg",
-        "link": "https://www.spreaker.com/episode/khl-slah-mqawmt-raq-w-tathyr-an-br-thwlat-mntqh-gftgw-ba-qys-qryshy--75363043",
-        "title": "خلع سلاح مقاومت عراق و تاثیر آن بر تحولات منطقه | گفتگو با قیس قریشی"
       }
     ],
     "recent_30d": [
@@ -13860,7 +13861,7 @@
       7,
       5,
       2,
-      0
+      1
     ],
     "status": "active"
   },
