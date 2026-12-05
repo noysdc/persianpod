@@ -30279,8 +30279,8 @@
       0,
       0,
       0,
-      0,
-      6,
+      1,
+      5,
       0,
       0,
       0,
@@ -82563,8 +82563,8 @@
       0,
       0,
       0,
-      3,
-      7,
+      4,
+      6,
       2,
       1,
       2,
@@ -88092,21 +88092,36 @@
     "status": "stopped"
   },
   "radio-pzshki-fankshnal": {
-    "avg_gap_days": 7.7,
-    "avg_length": 38,
+    "avg_gap_days": 7.4,
+    "avg_length": 45,
     "episodes": 10,
     "eps_365": 10,
     "eps_90": 10,
-    "first_at": "2026-09-07",
+    "first_at": "2026-09-29",
     "first_year": 1405,
-    "last": "1405/08/24",
-    "last_at": "2026-11-15T21:18:11Z",
-    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-81-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d9%81%d8%a7%d9%86%da%a9%d8%b4%d9%86%d8%a7%d9%84-%d8%a8%d9%87-%d9%85%d9%86%d8%a7%d8%b3%d8%a8%d8%aa-%d8%b1/",
-    "last_title": "قسمت 81 رادیو پزشکی فانکشنال به مناسبت روز جهانی دیابت",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T09:46:21Z",
+    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-84-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
+    "last_title": "قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه",
     "max_length": 83,
-    "median_length": 23,
+    "median_length": 25,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0084-Mahfel-Mr-Tghizadeh-16mehr.mp3",
+        "at": "2026-12-05T09:46:21Z",
+        "t": "قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه"
+      },
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0083-Mahfel-Dr-Niavarani-9mehr.mp3",
+        "at": "2026-12-05T09:45:39Z",
+        "t": "قسمت 83: جلسه مدیریت دیابت با دکتر هدا نیاورانی 9 مهرماه"
+      },
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0082-Misdiagnosis-of-diabetes.mp3",
+        "at": "2026-12-05T09:44:08Z",
+        "t": "قسمت 82: تشخیص اشتباه نوع دیابت"
+      },
       {
         "a": "https://ketonia.life/functional-medicine/EPISODE0081-early-action-on-diabetes.mp3",
         "at": "2026-11-15T21:18:11Z",
@@ -88131,38 +88146,23 @@
         "a": "https://ketonia.life/functional-medicine/EPISODE0077-Dr.pourmohammadian-Mahfel-26-06-1405.mp3",
         "at": "2026-10-01T07:39:07Z",
         "t": "گزارش جلسه مدیریت دیابت با ورزش- دکتر پورمحمدیان( 26 شهریور 1405)"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0076-Adiponectin-The-Key-to-Reversing-Diabetes.mp3",
-        "at": "2026-09-30T07:22:14Z",
-        "t": "آدیپونکتین: کلید پنهان معکوس‌سازی دیابت"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0075-Dr.Hashemi-Mahfel-19-06-1405.mp3",
-        "at": "2026-09-29T07:12:30Z",
-        "t": "جلسه مدیریت دیابت با دکتر هاشمی( 19 شهریور 1405)"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0074-Ferritin-and-Insulin-Resistance.mp3",
-        "at": "2026-09-28T07:11:35Z",
-        "t": "فریتین و مقاومت به انسولین"
       }
     ],
     "recent": [
       {
-        "at": "2026-11-15T21:18:11Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-81-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d9%81%d8%a7%d9%86%da%a9%d8%b4%d9%86%d8%a7%d9%84-%d8%a8%d9%87-%d9%85%d9%86%d8%a7%d8%b3%d8%a8%d8%aa-%d8%b1/",
-        "title": "قسمت 81 رادیو پزشکی فانکشنال به مناسبت روز جهانی دیابت"
+        "at": "2026-12-05T09:46:21Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-84-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
+        "title": "قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه"
       },
       {
-        "at": "2026-11-05T07:13:37Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-80-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d9%81%d8%a7%d9%86%da%a9%d8%b4%d9%86%d8%a7%d9%84-%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%b9%d9%84/",
-        "title": "قسمت 80 رادیو پزشکی فانکشنال: راهنمای علمی تشخیص  نوع دیابت"
+        "at": "2026-12-05T09:45:39Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-83-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%af%da%a9%d8%aa%d8%b1-%d9%87%d8%af%d8%a7-%d9%86%db%8c%d8%a7/",
+        "title": "قسمت 83: جلسه مدیریت دیابت با دکتر هدا نیاورانی 9 مهرماه"
       },
       {
-        "at": "2026-11-04T07:29:34Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-79-%d8%b1%d8%a7%d8%af%db%8c%d9%88%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d9%81%d8%a7%d9%86%da%a9%d8%b4%d9%86%d8%a7%d9%84-%d9%86%d9%82%d8%b4%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b9/",
-        "title": "قسمت 79 رادیوپزشکی فانکشنال: نقشه راه معکوس سازی دیابت"
+        "at": "2026-12-05T09:44:08Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-82-%d8%aa%d8%b4%d8%ae%db%8c%d8%b5-%d8%a7%d8%b4%d8%aa%d8%a8%d8%a7%d9%87-%d9%86%d9%88%d8%b9-%d8%af%db%8c%d8%a7%d8%a8%d8%aa/",
+        "title": "قسمت 82: تشخیص اشتباه نوع دیابت"
       }
     ],
     "recent_30d": [
@@ -88175,9 +88175,9 @@
       0,
       0,
       0,
-      7,
+      4,
       2,
-      1
+      4
     ],
     "status": "active"
   },
