@@ -66416,19 +66416,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 63,
-    "eps_365": 63,
-    "eps_90": 63,
+    "episodes": 64,
+    "eps_365": 64,
+    "eps_90": 64,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T18:59:11Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b130d7f74e9ebcc86a01a25",
-    "last_title": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T10:45:49Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b13eb5e1f77d4a31538790c",
+    "last_title": "Airbnb #2 (2007) | داستان ایربی‌ان‌بی؛ دو طراح، سه تشک، سه مهمان",
     "max_length": 115,
-    "median_length": 13,
+    "median_length": 14,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b13eb5e1f77d4a31538790c/media.mp3",
+        "at": "2026-12-05T10:45:49Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467397093-746da072-31c6-4a1c-a610-c7b9c4bb1d8e.jpeg",
+        "t": "Airbnb #2 (2007) | داستان ایربی‌ان‌بی؛ دو طراح، سه تشک، سه مهمان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b130d7f74e9ebcc86a01a25/media.mp3",
         "at": "2026-12-04T18:59:11Z",
@@ -66470,15 +66476,15 @@
         "at": "2026-11-27T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494200889-ecc61c4e-3719-48d1-9ef2-8a5562f42124.jpeg",
         "t": "Toyota #4 | (1941 - 1952) داستان تویوتا؛ نبرد برای بقا در جنگ و خداحافظی با بنیان‌گذار"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b050f3cced26bb723b268d6/media.mp3",
-        "at": "2026-11-26T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795493528678-2978d22d-fbd2-4a11-bd0a-61428d3f466f.jpeg",
-        "t": "Toyota #3 | (1930 - 1937) داستان تویوتا؛ شرکت تویودا چطوری تبدیل به تویوتا شد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T10:45:49Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467397093-746da072-31c6-4a1c-a610-c7b9c4bb1d8e.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13eb5e1f77d4a31538790c",
+        "title": "Airbnb #2 (2007) | داستان ایربی‌ان‌بی؛ دو طراح، سه تشک، سه مهمان"
+      },
       {
         "at": "2026-12-04T18:59:11Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796420256823-fb47965a-407a-41ab-971b-e30ddbd9026d.jpeg",
@@ -66490,12 +66496,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796405027392-9e723fd8-10e8-4ad7-9d89-91917018293d.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b12f7e474e9ebcc86958cca",
         "title": "Toyota | داستان کامل تویوتا؛ بزرگ‌ترین خودروساز دنیا؛ میراث تویوتا"
-      },
-      {
-        "at": "2026-12-01T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795499144413-47017836-128b-4e58-806c-709dff8aaf54.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b05255d062dc4efc000971b",
-        "title": "Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری"
       }
     ],
     "recent_30d": [
@@ -66510,7 +66510,7 @@
       0,
       0,
       36,
-      27
+      28
     ],
     "status": "active"
   },
@@ -105942,8 +105942,8 @@
     ],
     "recent_30d": [
       0,
-      3,
-      14,
+      4,
+      13,
       0,
       0,
       3,
