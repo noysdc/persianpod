@@ -14539,8 +14539,8 @@
       6,
       5,
       0,
-      1,
-      1
+      2,
+      0
     ],
     "status": "active"
   },
@@ -97661,21 +97661,27 @@
     "status": "active"
   },
   "sfri-dr-dl-tarikh": {
-    "avg_gap_days": 16.3,
+    "avg_gap_days": 15.8,
     "avg_length": 48,
-    "episodes": 72,
-    "eps_365": 23,
-    "eps_90": 8,
+    "episodes": 73,
+    "eps_365": 24,
+    "eps_90": 9,
     "first_at": "2018-11-05",
     "first_year": 1397,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T03:30:00Z",
-    "last_link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry-part-2",
-    "last_title": "سرگذشت بانوی برهنه انگلیسی (2)",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T03:30:00Z",
+    "last_link": "https://shows.acast.com/travelcast/episodes/prison-of-oblivion",
+    "last_title": "زندان فراموشی؛ دژ گمشدهٔ ساسانیان",
     "max_length": 76,
     "median_length": 39,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b118009b86ddb184e04e571/media.mp3",
+        "at": "2026-12-05T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1796309841041-4a9fd6a6-c81d-4415-bddc-b8d393d6c3cd.jpeg",
+        "t": "زندان فراموشی؛ دژ گمشدهٔ ساسانیان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b06ae94ea5e837f8fe6009b/media.mp3",
         "at": "2026-11-30T03:30:00Z",
@@ -97717,15 +97723,15 @@
         "at": "2026-09-30T04:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1790279005157-bb96f6d0-e7c4-4647-8cb1-8fd27b69895c.jpeg",
         "t": "اسب تروآ و سقوط شهر تروی (4)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6aa7d4c3ff74edfd00319746/media.mp3",
-        "at": "2026-09-15T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1789383757467-41c6b326-762e-41aa-b535-3fd1c686a21d.jpeg",
-        "t": "خشم آشیل؛ جنگ پشت دیوارهای تروی (3)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1796309841041-4a9fd6a6-c81d-4415-bddc-b8d393d6c3cd.jpeg",
+        "link": "https://shows.acast.com/travelcast/episodes/prison-of-oblivion",
+        "title": "زندان فراموشی؛ دژ گمشدهٔ ساسانیان"
+      },
       {
         "at": "2026-11-30T03:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795602940316-902436e3-ee2d-43d3-918b-b8c910e61d44.jpeg",
@@ -97737,12 +97743,6 @@
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795538694322-774bd759-ea45-4021-9810-e52a0572d5c9.jpeg",
         "link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry",
         "title": "سرگذشت بانوی برهنه انگلیسی (1)"
-      },
-      {
-        "at": "2026-11-15T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1794665018280-f6609c70-79c4-4f07-b1cc-6fbba230a478.jpeg",
-        "link": "https://shows.acast.com/travelcast/episodes/tower-of-london-part-2-guy-fawkes-gunpowder-plot",
-        "title": "(2) توطئه انفجار پارلمان در برج لندن"
       }
     ],
     "recent_30d": [
@@ -97756,7 +97756,7 @@
       3,
       3,
       2,
-      2,
+      3,
       4
     ],
     "status": "active"
