@@ -50264,8 +50264,8 @@
     ],
     "recent_30d": [
       3,
-      1,
-      4,
+      2,
+      3,
       0,
       0,
       3,
@@ -95251,19 +95251,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 72,
-    "eps_365": 72,
-    "eps_90": 72,
+    "episodes": 73,
+    "eps_365": 73,
+    "eps_90": 73,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0072-vqVPpMcz",
-    "last_title": "چگونه تصور خدایی تحمیل‌کننده و عصبانی را از ذهن خود بیرون کنم؟",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0073-WJs03Lps",
+    "last_title": "خدا نور است یعنی چه؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/3610d5d8-dda3-4a59-9a4c-07cc80579a6b/group-item/95d4b616-55da-4640-b575-e9a71bf763c7/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-05T20:30:00Z",
+        "t": "خدا نور است یعنی چه؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/0b296024-a53d-40b1-a839-fc3549ef1fee/group-item/604cdd0e-80e6-4cd0-811a-9d92dedd77b7/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-04T20:30:00Z",
@@ -95298,14 +95303,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/4b45f143-5c46-4c95-9ebd-a3346a607014/group-item/c5b5a79c-b329-4801-a618-659ef26119e7/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-11-28T20:30:00Z",
         "t": "آیا ناامید شدن از خدا کار اشتباهی است؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/c5cd6202-c80c-49f5-b01f-b62b4545c04d/group-item/7569c5a3-0e3e-4b42-9b5c-f8248618d99d/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-11-27T20:30:00Z",
-        "t": "آیا واقعیت دارد که خدا قدرت انجام هر کاری را دارد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0073-WJs03Lps",
+        "title": "خدا نور است یعنی چه؟"
+      },
       {
         "at": "2026-12-04T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0072-vqVPpMcz",
@@ -95315,11 +95320,6 @@
         "at": "2026-12-03T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0071-PUryIuhv",
         "title": "تغییرناپذیری خداوند چیست؟"
-      },
-      {
-        "at": "2026-12-02T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0070-EvPyY90q",
-        "title": "چرا خداوند در کتاب مقدس چنین آشکار و پیداست اما امروزه پنهان به نظر می‌رسد؟"
       }
     ],
     "recent_30d": [
@@ -95332,7 +95332,7 @@
       0,
       0,
       0,
-      12,
+      13,
       30,
       30
     ],
@@ -106519,7 +106519,7 @@
     "avg_length": 31,
     "episodes": 600,
     "eps_365": 260,
-    "eps_90": 65,
+    "eps_90": 64,
     "first_at": "2024-08-18",
     "first_year": 1403,
     "last": "1405/09/12",
@@ -106589,6 +106589,9 @@
       }
     ],
     "recent_30d": [
+      21,
+      21,
+      22,
       22,
       20,
       22,
@@ -106597,10 +106600,7 @@
       21,
       22,
       22,
-      20,
-      22,
-      22,
-      21
+      20
     ],
     "status": "active"
   },
