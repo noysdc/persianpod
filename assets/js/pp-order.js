@@ -3,9 +3,9 @@
    قاعده‌ها
    1) چرخش دایره‌ای روزانه (به وقت تهران): ترتیب پایه‌ی هر گروه ثابت است (بر اساس هش شناسه) و
       نقطه‌ی شروع هر روز یک گام جلو می‌رود. برای همه‌ی بازدیدکننده‌های یک روز ترتیب یکسان است.
-   2) فقط پادکست‌هایی که وضعیت صریحاً active دارند در چرخه‌ی فعال‌ها هستند.
-      تمام وضعیت‌های دیگر (از جمله inactive، paused و stopped) در چرخه‌ی جداگانه‌ی انتهایی می‌مانند.
-   3) مرز دو گروه هرگز جابه‌جا نمی‌شود؛ چرخش یک گروه روی گروه دیگر اثر ندارد.
+   2) چهار بخش با این ترتیب ثابت: فعال ← غیرفعال (inactive/paused) ← متوقف (stopped/ended) ← سایر (unknown).
+      فقط وضعیت صریحاً active در بخش فعال‌هاست.
+   3) مرز بخش‌ها هرگز جابه‌جا نمی‌شود؛ هر بخش چرخش روزانه‌ی مستقل خودش را دارد.
    scope: نام صفحه/دسته؛ برای اینکه ترتیب هر دسته مستقل باشد. */
 (function () {
   "use strict";
@@ -68,18 +68,20 @@
 
   function order(list, scope) {
     scope = scope || "all";
-    var active = [], inactive = [], stopped = [];
+    var active = [], inactive = [], stopped = [], other = [];
     list.forEach(function (p) {
       var status = statusOf(p);
       if (status === "active") active.push(p);
       else if (status === "inactive") inactive.push(p);
-      else stopped.push(p); // stopped و unknown همیشه بعد از غیرفعال‌ها
+      else if (status === "stopped") stopped.push(p);
+      else other.push(p);                              // unknown / سایر
     });
 
-    // سه چرخه‌ی مستقل؛ مرز وضعیت‌ها در هیچ روزی جابه‌جا نمی‌شود.
+    // چهار چرخه‌ی مستقل: فعال ← غیرفعال ← متوقف ← سایر؛ مرز بخش‌ها در هیچ روزی جابه‌جا نمی‌شود.
     return rotate(base(active), scope + "|active", STEP)
       .concat(rotate(base(inactive), scope + "|inactive", STEP))
-      .concat(rotate(base(stopped), scope + "|stopped", STEP));
+      .concat(rotate(base(stopped), scope + "|stopped", STEP))
+      .concat(rotate(base(other), scope + "|other", STEP));
   }
 
   function orderKeys(keys, scope) {

@@ -294,7 +294,7 @@
 
   /* ردیف‌های افقی: اندازه‌گیری پس از تثبیت layout تا فلش‌ها اشتباهاً مخفی نشوند */
   function markScrollable() {
-    $(".pd-row-wrap", out).forEach(function (w) {
+    $$(".pd-row-wrap", out).forEach(function (w) {
       var r = $(".pd-row", w);
       if (!r) return;
       w.classList.toggle("no-scroll", r.scrollWidth <= r.clientWidth + 4);
@@ -486,17 +486,22 @@
         initialGroups[p._cat].push(p);
       });
       if (f.sort === "random" && window.PPOrder) {
-        initialOrder.forEach(function (c) { if (catRank[c] == null) catRank[c] = Math.random(); });
-        initialOrder.sort(function (a, b) { return catRank[a] - catRank[b]; });
+        /* ترتیب دسته‌ها همان چیزی است که pp-home-category-order.js برای همین بار بارگذاری ساخته؛
+           اینجا دوباره بُر نمی‌خورد (وگرنه بعد از آمدن داده، دسته‌ها پرش می‌کردند)،
+           و برای رندرهای بعدی همین صفحه (مثلاً «پاک‌کردن همه») ثابت نگه داشته می‌شود. */
+        var domPos = {};
+        $$(".pd-group[data-cat]", out).forEach(function (sec, i) { domPos[sec.getAttribute("data-cat")] = i; });
+        initialOrder.sort(function (a, b) { return (domPos[a] == null ? 1e6 : domPos[a]) - (domPos[b] == null ? 1e6 : domPos[b]); });
+        initialOrder.forEach(function (c, i) { catRank[c] = i / 1000; });
         initialOrder.forEach(function (c) { initialGroups[c] = window.PPOrder.order(initialGroups[c], "home:" + c); });
       } else initialOrder.sort(collator.compare);
-      $(".pd-group[data-cat]", out).forEach(function (section) {
+      $$(".pd-group[data-cat]", out).forEach(function (section) {
         initialSections[section.getAttribute("data-cat")] = section;
       });
       initialOrder.forEach(function (c) {
         var section = initialSections[c], row = section && $(".pd-row", section), cards = {};
         if (!row) return;
-        $(".pd-card[data-podcast-slug]", row).forEach(function (node) {
+        $$(".pd-card[data-podcast-slug]", row).forEach(function (node) {
           cards[node.getAttribute("data-podcast-slug")] = node;
         });
         initialGroups[c].forEach(function (p) {
