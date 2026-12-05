@@ -13,7 +13,7 @@ layout: default
     {% for t in page.tags %}<span class="pl-tag">{{ t }}</span>{% endfor %}
   </p>
 
-  {% assign cover = page.image | default: '/assets/img/learn/persianpod-default-cover.webp' %}{% unless cover contains '://' %}{% assign cover = cover | relative_url %}{% endunless %}
+  {% assign cover = page.image | default: '/assets/img/learn/persianpod-default-cover.webp' %}{% unless cover contains '://' %}{% assign cover = cover | relative_url | append: '?v=' | append: site.asset_v %}{% endunless %}
   <figure class="pl-post-cover">
     <img src="{{ cover }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="675" decoding="async">
     {% if page.image_credit %}<figcaption>{{ page.image_credit }}</figcaption>{% endif %}
