@@ -7057,8 +7057,8 @@
       7,
       5,
       5,
-      4,
-      6,
+      5,
+      5,
       7
     ],
     "status": "active"
@@ -72659,21 +72659,27 @@
     "status": "stopped"
   },
   "podcast-hoadari-prspolis": {
-    "avg_gap_days": 13.2,
+    "avg_gap_days": 12.9,
     "avg_length": 44,
-    "episodes": 68,
-    "eps_365": 28,
-    "eps_90": 14,
+    "episodes": 69,
+    "eps_365": 29,
+    "eps_90": 15,
     "first_at": "2025-01-19",
     "first_year": 1403,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T07:09:13Z",
-    "last_link": "https://s3.castbox.fm/3f/9f/96/e95b704324a8c799a83f9ae50b.MP3",
-    "last_title": "بررسی تساوی ۱-۱ پرسپولیس مقابل آلومینیوم در اراک | پیش‌بازی سپاهان",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T01:11:57Z",
+    "last_link": "https://s3.castbox.fm/54/8c/de/81ba0548159dc73c0f1b5e902d.MP3",
+    "last_title": "پرسپولیس ۳-۱ سپاهان؛ تارتار بالاخره از آزمون بزرگ سربلند بیرون آمد!",
     "max_length": 69,
     "median_length": 44,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/54/8c/de/81ba0548159dc73c0f1b5e902d.MP3",
+        "at": "2026-12-05T01:11:57Z",
+        "i": "https://s3.castbox.fm/01/0d/8c/2ee5ec48cd862d418f551b6900.jpg",
+        "t": "پرسپولیس ۳-۱ سپاهان؛ تارتار بالاخره از آزمون بزرگ سربلند بیرون آمد!"
+      },
       {
         "a": "https://s3.castbox.fm/3f/9f/96/e95b704324a8c799a83f9ae50b.MP3",
         "at": "2026-11-28T07:09:13Z",
@@ -72715,15 +72721,15 @@
         "at": "2026-10-20T10:06:38Z",
         "i": "https://s3.castbox.fm/09/39/e1/b4fa254ab2983eeeff1ed80c23.jpg",
         "t": "بررسی و تحلیل برد پرسپولیس ۳-۰ مس شهر بابک | سوپرگل صادقی و حواشی عجیب فوتبال ایران"
-      },
-      {
-        "a": "https://s3.castbox.fm/ce/9d/0b/42748d469d83ea84eeba6572d5.MP3",
-        "at": "2026-10-15T08:11:40Z",
-        "i": "https://s3.castbox.fm/df/4b/50/a4d5b44320a0197a194969e5f4.jpg",
-        "t": "بررسی بازی پرسپولیس ۰-۰ خیبر | پرسپولیس متوقف شد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T01:11:57Z",
+        "i": "https://s3.castbox.fm/01/0d/8c/2ee5ec48cd862d418f551b6900.jpg",
+        "link": "https://s3.castbox.fm/54/8c/de/81ba0548159dc73c0f1b5e902d.MP3",
+        "title": "پرسپولیس ۳-۱ سپاهان؛ تارتار بالاخره از آزمون بزرگ سربلند بیرون آمد!"
+      },
       {
         "at": "2026-11-28T07:09:13Z",
         "i": "https://s3.castbox.fm/86/02/cd/af00d443bab0dd649aceae5395.jpg",
@@ -72735,12 +72741,6 @@
         "i": "https://s3.castbox.fm/7a/6b/df/96d95542a78c51739eae42d990.jpg",
         "link": "https://s3.castbox.fm/0e/9e/b8/df603241ea98b7a5480fec107f.MP3",
         "title": "بررسی برد ۳-۰ پرسپولیس مقابل پیکان؛ از «علیپور حیا کن» تا «علی آقای گل»!"
-      },
-      {
-        "at": "2026-11-15T03:33:56Z",
-        "i": "https://s3.castbox.fm/33/56/f7/3c52ac4ef498d253fb9216584b.jpg",
-        "link": "https://s3.castbox.fm/df/02/e3/409ff54685b06491229f6b0f82.MP3",
-        "title": "آگهی فروش امیرحسین محمودی | تارتار بماند یا برود؟"
       }
     ],
     "recent_30d": [
@@ -72755,7 +72755,7 @@
       6,
       4,
       6,
-      4
+      5
     ],
     "status": "active"
   },
