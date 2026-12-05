@@ -16,6 +16,7 @@ frequency: "نامنظم"
 logo: "/assets/img/podcasts/camper.webp"
 castbox_id: "6477056"
 castbox_channel: "https://castbox.fm/ch/6477056"
+rss: "https://feeds.acast.com/public/shows/67b3b19ebce64a0601b2a001"
 instagram: "https://instagram.com/camper_podcast"
 telegram: "https://t.me/camper_podcast"
 collab: false
