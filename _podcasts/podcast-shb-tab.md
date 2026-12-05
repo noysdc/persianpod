@@ -27,8 +27,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [شب تاب: لیسنکو در برابر واویلُف - شش: تعطیلی یک علم](https://play.rabt.host/podcast/c7cf7480-a914-4aad-aefb-d050e6d57b07/episode/855149c1-dee5-4092-b3f4-ddf4e4d343f7/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شب تاب: لیسنکو در برابر واویلُف - قسمت پنجم: دو گرسنگی](https://play.rabt.host/podcast/c7cf7480-a914-4aad-aefb-d050e6d57b07/episode/452190f8-e863-4003-a1cc-c3bf62feadb9/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شب تاب: لیسنکو در برابر واویلُف - قسمت چهارم: هزار و هفتصد ساعت](https://play.rabt.host/podcast/c7cf7480-a914-4aad-aefb-d050e6d57b07/episode/45daf3d3-25d1-4594-9d28-ef6f4339d8ca/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [شب تاب: لیسنکو در برابر واویلُف - پنج: دو گرسنگی](https://play.rabt.host/podcast/c7cf7480-a914-4aad-aefb-d050e6d57b07/episode/452190f8-e863-4003-a1cc-c3bf62feadb9/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [شب تاب: لیسنکو در برابر واویلُف - چهار: هزار و هفتصد ساعت](https://play.rabt.host/podcast/c7cf7480-a914-4aad-aefb-d050e6d57b07/episode/45daf3d3-25d1-4594-9d28-ef6f4339d8ca/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
