@@ -97267,21 +97267,27 @@
     "status": "active"
   },
   "sfir-sda": {
-    "avg_gap_days": 15.4,
+    "avg_gap_days": 15.1,
     "avg_length": 14,
-    "episodes": 64,
-    "eps_365": 24,
-    "eps_90": 11,
+    "episodes": 65,
+    "eps_365": 25,
+    "eps_90": 12,
     "first_at": "2025-03-02",
     "first_year": 1403,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T13:01:24Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3t5pcd",
-    "last_title": "افسانه : دختر نارنج و ترنج",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T13:01:30Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3tk66h",
+    "last_title": "قصه: آستر رویه رو نگه میداره، نه رویه آستر رو",
     "max_length": 33,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/101e050f4/podcast/play/130733713/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fb31baa3d-fdfb-dace-1b48-65fc42385fda.mp3",
+        "at": "2026-12-05T13:01:30Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1796475570371-5df4f8195fc9b.jpg",
+        "t": "قصه: آستر رویه رو نگه میداره، نه رویه آستر رو"
+      },
       {
         "a": "https://anchor.fm/s/101e050f4/podcast/play/130261837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fbcd7df2f-9a7a-28ea-2395-51caed6d526e.mp3",
         "at": "2026-11-28T13:01:24Z",
@@ -97323,15 +97329,15 @@
         "at": "2026-10-17T12:28:58Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1792240059751-c517618949412.jpg",
         "t": "افسانه اسب باوفا | قسمت اول"
-      },
-      {
-        "a": "https://anchor.fm/s/101e050f4/podcast/play/127251260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-10%2F6896b312-b2e8-4028-b201-2b88b00d5b0e.mp3",
-        "at": "2026-10-10T13:11:37Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1791637666051-5c4712321c496.jpg",
-        "t": "افسانه‌ی شیرزاد | قسمت دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T13:01:30Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1796475570371-5df4f8195fc9b.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3tk66h",
+        "title": "قصه: آستر رویه رو نگه میداره، نه رویه آستر رو"
+      },
       {
         "at": "2026-11-28T13:01:24Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1795870775676-f1189f4c776df8.jpg",
@@ -97343,12 +97349,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1795264685861-d8f099853a636.jpg",
         "link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3spci6",
         "title": "افسانه : هفت خواهر که بی تقصیر طلاقشان دادن و ساربان بی نوا"
-      },
-      {
-        "at": "2026-11-14T15:22:16Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1794669639637-fe4eadb670973.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3scf3s",
-        "title": "افسانه : یک کلاغ ، چهل کلاغ !"
       }
     ],
     "recent_30d": [
@@ -97363,7 +97363,7 @@
       5,
       3,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -97863,8 +97863,8 @@
       18,
       23,
       21,
-      18,
-      26,
+      19,
+      25,
       24
     ],
     "status": "active"
@@ -102992,8 +102992,8 @@
       0,
       0,
       0,
-      0,
-      8,
+      1,
+      7,
       5
     ],
     "status": "active"
