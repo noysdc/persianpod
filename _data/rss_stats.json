@@ -26774,7 +26774,7 @@
     "avg_length": 62,
     "episodes": 68,
     "eps_365": 4,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2020-01-01",
     "first_year": 1398,
     "last": "1405/06/15",
@@ -26863,8 +26863,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0
     ],
@@ -50189,21 +50189,26 @@
     "status": "stopped"
   },
   "ktab-soti-sh-tfngdar": {
-    "avg_gap_days": 10.6,
-    "avg_length": 28,
-    "episodes": 139,
-    "eps_365": 34,
-    "eps_90": 9,
+    "avg_gap_days": 10.5,
+    "avg_length": 29,
+    "episodes": 140,
+    "eps_365": 35,
+    "eps_90": 10,
     "first_at": "2024-05-18",
     "first_year": 1403,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T17:21:10Z",
-    "last_link": "https://shows.acast.com/threemusketeers/episodes/6b09bc077055afc83865cf06",
-    "last_title": "قسمت صد و بیست و سوم",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T20:35:02Z",
+    "last_link": "https://shows.acast.com/threemusketeers/episodes/6b1475778bb2c8f3b06de82f",
+    "last_title": "قسمت صد و بیست و چهار",
     "max_length": 42,
     "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6b1475778bb2c8f3b06de82f/media.mp3",
+        "at": "2026-12-05T20:35:02Z",
+        "t": "قسمت صد و بیست و چهار"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6b09bc077055afc83865cf06/media.mp3",
         "at": "2026-11-27T17:21:10Z",
@@ -50238,14 +50243,14 @@
         "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6ad3c76694a3daa98effffcd/media.mp3",
         "at": "2026-10-17T19:07:17Z",
         "t": "قسمت صد و هجدهم(قسمت اول سیزن پنجم)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6ac3fe947c84f5d4dd6b66a2/media.mp3",
-        "at": "2026-10-05T19:46:16Z",
-        "t": "تریلر سیزن پنجم پادکست سه تفنگدار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T20:35:02Z",
+        "link": "https://shows.acast.com/threemusketeers/episodes/6b1475778bb2c8f3b06de82f",
+        "title": "قسمت صد و بیست و چهار"
+      },
       {
         "at": "2026-11-27T17:21:10Z",
         "link": "https://shows.acast.com/threemusketeers/episodes/6b09bc077055afc83865cf06",
@@ -50255,11 +50260,6 @@
         "at": "2026-11-20T19:25:58Z",
         "link": "https://shows.acast.com/threemusketeers/episodes/6b009ec74f7f96174da24a68",
         "title": "قسمت صد و بیست و دوم"
-      },
-      {
-        "at": "2026-11-17T20:17:01Z",
-        "link": "https://shows.acast.com/threemusketeers/episodes/6afcb63fbc3a834741124a65",
-        "title": "قسمت صد و بیست و یکم"
       }
     ],
     "recent_30d": [
@@ -50274,7 +50274,7 @@
       5,
       2,
       4,
-      3
+      4
     ],
     "status": "active"
   },
