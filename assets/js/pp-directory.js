@@ -157,8 +157,7 @@
     if (!skipCat && f.cat && p._cat !== f.cat) return false;
     if (!skipCat && f.sub && p._subs.indexOf(norm(f.sub)) === -1) return false;
     if (f.saved && !(window.PPMem && window.PPMem.isSaved(p.url))) return false;     // فقط ذخیره‌شده‌ها
-    if (f.status === "active" && !p._active) return false;
-    if (f.status === "inactive" && p._active) return false;
+    if (f.status && p._status !== f.status) return false;
     if (f.recent) {                                        // قسمت جدید در N روز اخیر
       if (!p._lastAt || Date.now() - p._lastAt > f.recent * 864e5) return false;
     }
@@ -204,7 +203,7 @@
       .replace(/[\u064B-\u065F\u0670]/g, "")
       .replace(/[\u200c\u200f\u200e\s_-]+/g, "");
     if (s === "active" || s === "فعال") return "active";
-    if (s === "inactive" || s === "paused" || s === "غیرفعال") return "inactive";
+    if (s === "inactive" || s === "paused" || s === "غیرفعال" || s === "تعلیق" || s === "معلق") return "inactive";
     if (s === "stopped" || s === "ended" || s === "متوقف" || s === "متوقفشده" || s === "تمامشده" || s === "پایانیافته") return "stopped";
     return "unknown";
   }
@@ -262,7 +261,7 @@
     q: function (f) { return "جست‌وجو: " + els.q.value.trim(); },
     cat: function (f) { return "دسته: " + f.cat; },
     sub: function (f) { return "زیردسته: " + f.sub; },
-    status: function (f) { return f.status === "active" ? "فعال" : "غیرفعال"; },
+    status: function (f) { return ({ active: "فعال", inactive: "غیرفعال", stopped: "متوقف یا پایان‌یافته", unknown: "وضعیت نامشخص" })[f.status] || "وضعیت"; },
     city: function (f) { return "شهر: " + f.city; },
     lang: function (f) { return "زبان: " + f.lang; },
     country: function (f) { return "کشور: " + f.country; },

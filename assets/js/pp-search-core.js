@@ -12,8 +12,9 @@
     return String(s == null ? "" : s).replace(/[۰-۹]/g, function (d) { return FA.indexOf(d); }).replace(/[٠-٩]/g, function (d) { return AR.indexOf(d); });
   }
   function norm(s) {
-    return digits(s).replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ؤ/g, "و")
-      .replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/[\u200c\u200f\u200e]/g, " ")
+    return digits(s).replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[أإآ]/g, "ا").replace(/[ةۀ]/g, "ه").replace(/ؤ/g, "و").replace(/ئ/g, "ی")
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, "").replace(/\u200c/g, "").replace(/[\u200f\u200e]/g, "")
+      .replace(/(\S)\s+و\s+(\S)/g, "$1و$2")
       .replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").toLowerCase().trim();
   }
   function num(v) { var m = digits(v).match(/\d+/); return m ? parseInt(m[0], 10) : null; }
@@ -77,7 +78,9 @@
     { id: "short", dim: "len", label: "اپیزود کوتاه (تا " + toFa(SHORT_MAX) + " دقیقه)", re: /(?:^| )(?:کوتاه|مختصر|کپسولی|فشرده|سریع)(?= |$)/, test: function (p) { return p.len != null && p.len <= SHORT_MAX; } },
     { id: "long", dim: "len", label: "اپیزود بلند (از " + toFa(LONG_MIN) + " دقیقه)", re: /(?:^| )(?:بلند|طولانی|مفصل|مفصل|دراز)(?= |$)/, test: function (p) { return p.len != null && p.len >= LONG_MIN; } },
     { id: "active", dim: "status", label: "فعال", re: /(?:^| )(?:فعال|زنده|بروز|به روز)(?= |$)/, test: function (p) { return p.active; } },
-    { id: "inactive", dim: "status", label: "غیرفعال", re: /(?:^| )(?:غیرفعال|متوقف|تمام شده|پایان یافته|تعطیل)(?= |$)/, test: function (p) { return !p.active; } },
+    { id: "inactive", dim: "status", label: "غیرفعال", re: /(?:^| )(?:غیر ?فعال|تعطیل|معلق|تعلیق)(?= |$)/, test: function (p) { return p.status === "inactive"; } },
+    { id: "stopped", dim: "status", label: "متوقف یا پایان‌یافته", re: /(?:^| )(?:متوقف|تمام ?شده|پایان ?یافته|پایان ?گرفته)(?= |$)/, test: function (p) { return p.status === "stopped"; } },
+    { id: "unknown", dim: "status", label: "وضعیت نامشخص", re: /(?:^| )(?:نامشخص|بدون ?وضعیت|نیازمند ?بررسی)(?= |$)/, test: function (p) { return p.status === "unknown"; } },
     { id: "many", dim: "eps", label: "پرقسمت (بیش از ۱۰۰)", re: /(?:^| )(?:پر ?قسمت|پر ?اپیزود|زیاد ?قسمت)(?= |$)/, test: function (p) { return p.eps != null && p.eps >= 100; } },
     { id: "few", dim: "eps", label: "کم‌قسمت (تا ۲۰)", re: /(?:^| )(?:کم ?قسمت|کم ?اپیزود|مینی ?سریال)(?= |$)/, test: function (p) { return p.eps != null && p.eps <= 20; } },
     { id: "old", dim: "age", label: "قدیمی (شروع پیش از " + toFa(jy - 5) + ")", re: /(?:^| )(?:قدیمی|کهنه|پیشکسوت)(?= |$)/, test: function (p) { return p.yr != null && p.yr <= jy - 5; } },
@@ -122,7 +125,11 @@
       var tags = Array.isArray(p.tags) ? p.tags : (p.tags ? String(p.tags).split(/[,،]/) : []);
       var subs = Array.isArray(p.subcategories) ? p.subcategories : (p.subcategory ? [p.subcategory] : []);
       var y = num(p.start || p.year); if (y && y > 1700) y -= 621;
-      var st = (p.status || "active");
+      var st = String(p.status || "active").trim().toLowerCase().replace(/[\u200c\u200f\u200e\s_-]+/g, "");
+      if (st === "active" || st === "فعال") st = "active";
+      else if (st === "inactive" || st === "paused" || st === "غیرفعال" || st === "تعلیق" || st === "معلق") st = "inactive";
+      else if (st === "stopped" || st === "ended" || st === "متوقف" || st === "متوقفشده" || st === "تمامشده" || st === "پایانیافته") st = "stopped";
+      else st = "unknown";
       var texts = {
         title: p.title, title_en: p.title_en, creator: [p.creator, p.host].join(" "), tags: tags.join(" "), subs: subs.join(" "),
         cat: p.category, place: [p.city, p.country].join(" "), desc: p.description, lang: p.language, body: p.body
@@ -199,8 +206,13 @@
     if (opts.intents === false) { parsed = { intents: parsed.intents, rest: qn }; res.ignoredIntents = parsed.intents.length > 0; res.intents = parsed.intents; }
     else res.intents = intents;
     var terms = tokens(parsed.rest, false);
-    if (!terms.length && !intents.length && opts.intents === false && parsed.intents.length) terms = tokens(qn, false); // با خاموش‌کردن برداشت خودکار، واژه‌ی اصلی حفظ شود؛ کلمات عمومی همچنان نادیده بمانند
+    if (!terms.length && !intents.length && opts.intents === false && parsed.intents.length) terms = tokens(qn, false); // با خاموش‌کردن برداشت خودکار، واژه‌ی اصلی حفظ شود
     res.terms = terms;
+    /* عبارت‌هایی که فقط از واژه‌های عمومی ساخته شده‌اند نباید ناخواسته کل فهرست را برگردانند. */
+    if (!terms.length && !intents.length) {
+      SEARCH_CACHE = { key: cacheKey, result: res };
+      return res;
+    }
     var phrase = terms.join(" ");
 
     var fuzzy = false;                                   // غلط‌یابی فقط به‌عنوان راه‌ی اضطراری
@@ -225,13 +237,6 @@
     if (!out.length && terms.length > 1) { out = run(true, 0); res.relaxed = out.length > 0; }
     if (!out.length && intents.length && terms.length) { out = run(false, 0.6); if (out.length) { res.relaxed = true; res.dropped = true; } }
     if (!out.length && terms.length) { fuzzy = true; out = run(true, 0.6); res.relaxed = false; }   // املای نادرست: «پادکس» ← «پادکست»
-    if (!out.length && terms.length) {                       // شبکه‌ی اطمینان: هر کلمه‌ای که عیناً در متن ذخیره‌شده هست پیدا شود
-      var lit = parsed.rest.split(" ").filter(function (w) { return w && !STOP[w]; });
-      if (lit.length) LIST.forEach(function (p) {
-        if (lit.every(function (w) { return p._sx.all.indexOf(w) !== -1; })) out.push([p._sid, 1]);
-      });
-      if (out.length) res.relaxed = false;
-    }
     out.sort(function (a, b) { return b[1] - a[1]; });
     out.forEach(function (x) { res.score[x[0]] = x[1]; res.order.push(x[0]); });
     SEARCH_CACHE = { key: cacheKey, result: res };
