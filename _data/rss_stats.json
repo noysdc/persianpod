@@ -4811,19 +4811,25 @@
   "aghtsad-o-siast-jhani": {
     "avg_gap_days": 4.8,
     "avg_length": 18,
-    "episodes": 223,
-    "eps_365": 76,
-    "eps_90": 19,
+    "episodes": 224,
+    "eps_365": 77,
+    "eps_90": 20,
     "first_at": "2023-12-16",
     "first_year": 1402,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T16:30:00Z",
-    "last_link": "https://dotcast.org/p/ctka8bck/ft4k3uusp6/",
-    "last_title": "فرانسه بعد از مکرون؛ پایان یک رؤیای سیاسی یا آغاز عصر پوپولیسم؟",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T16:30:00Z",
+    "last_link": "https://dotcast.org/p/ctka8bck/0j2smth5w6/",
+    "last_title": "اقتصاددان در برابر هوش مصنوعی؛ آخرین سنگر انسان چیست؟",
     "max_length": 72,
     "median_length": 21,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/ctka8bck/0j2smth5w6/2026-12-01-08-43-39.mp3",
+        "at": "2026-12-05T16:30:00Z",
+        "i": "https://feed.dotcast.org/e/ctka8bck/0j2smth5w6/2026-12-05-14-07-19.jpg",
+        "t": "اقتصاددان در برابر هوش مصنوعی؛ آخرین سنگر انسان چیست؟"
+      },
       {
         "a": "https://feed.dotcast.org/e/ctka8bck/ft4k3uusp6/2026-12-01-08-37-54.mp3",
         "at": "2026-12-01T16:30:00Z",
@@ -4865,15 +4871,15 @@
         "at": "2026-11-11T16:30:00Z",
         "i": "https://feed.dotcast.org/e/ctka8bck/rcpxunx4ie/2026-11-11-13-25-50.jpg",
         "t": "فرصت طلایی پوتین؛ سرنوشت اوکراین در دستان ترامپ؟"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/ctka8bck/t106aa9r3x/2026-11-08-15-54-25.mp3",
-        "at": "2026-11-08T16:30:00Z",
-        "i": "https://feed.dotcast.org/e/ctka8bck/t106aa9r3x/2026-11-08-15-46-14.jpg",
-        "t": "هوش مصنوعی می‌ماند، سرمایه‌گذاران ورشکست می‌شوند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T16:30:00Z",
+        "i": "https://feed.dotcast.org/e/ctka8bck/0j2smth5w6/2026-12-05-14-07-19.jpg",
+        "link": "https://dotcast.org/p/ctka8bck/0j2smth5w6/",
+        "title": "اقتصاددان در برابر هوش مصنوعی؛ آخرین سنگر انسان چیست؟"
+      },
       {
         "at": "2026-12-01T16:30:00Z",
         "i": "https://feed.dotcast.org/e/ctka8bck/ft4k3uusp6/2026-12-01-08-38-00.jpg",
@@ -4885,12 +4891,6 @@
         "i": "https://feed.dotcast.org/e/ctka8bck/n2vpdrt5yo/2026-11-28-12-49-50.jpg",
         "link": "https://dotcast.org/p/ctka8bck/n2vpdrt5yo/",
         "title": "ترامپ، پوتین و شی؛ برنده واقعی بازی قدرت چه کسی بود؟"
-      },
-      {
-        "at": "2026-11-26T16:30:00Z",
-        "i": "https://feed.dotcast.org/e/ctka8bck/bvnnyhdbkq/2026-11-26-12-56-00.jpg",
-        "link": "https://dotcast.org/p/ctka8bck/bvnnyhdbkq/",
-        "title": "جنگ تراشه‌ها؛ آیا آمریکا با تحریم چین، رقیبش را قدرتمندتر می‌کند؟"
       }
     ],
     "recent_30d": [
@@ -4905,7 +4905,7 @@
       9,
       3,
       8,
-      8
+      9
     ],
     "status": "active"
   },
@@ -39033,8 +39033,8 @@
       0,
       0,
       0,
-      9,
-      3,
+      10,
+      2,
       4,
       0,
       5
@@ -54738,8 +54738,8 @@
       0,
       0,
       12,
-      11,
-      21,
+      12,
+      20,
       12,
       12,
       27,
@@ -69466,7 +69466,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      0,
       0,
       0,
       0,
@@ -73956,8 +73956,8 @@
       3,
       1,
       0,
-      2,
-      4,
+      3,
+      3,
       0,
       12,
       0,
@@ -104707,16 +104707,16 @@
     ],
     "recent_30d": [
       115,
-      31,
-      77,
+      32,
+      76,
       0,
       0,
       8,
       96,
       81,
       106,
-      84,
-      75,
+      85,
+      74,
       70
     ],
     "status": "active"
