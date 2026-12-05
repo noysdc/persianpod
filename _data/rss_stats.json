@@ -45140,7 +45140,7 @@
       }
     ],
     "recent_30d": [
-      159,
+      158,
       22,
       46,
       0,
@@ -71454,8 +71454,8 @@
       0,
       0,
       0,
-      3,
-      7
+      4,
+      6
     ],
     "status": "active"
   },
@@ -74645,21 +74645,27 @@
     "status": "active"
   },
   "podcast-khrghh": {
-    "avg_gap_days": 9.4,
+    "avg_gap_days": 10.0,
     "avg_length": 34,
-    "episodes": 134,
-    "eps_365": 36,
-    "eps_90": 12,
+    "episodes": 135,
+    "eps_365": 37,
+    "eps_90": 13,
     "first_at": "2019-12-09",
     "first_year": 1398,
-    "last": "1405/08/12",
-    "last_at": "2026-11-03T15:20:00Z",
-    "last_link": "https://dotcast.org/p/7nmh50se/blz7e7xt1e/",
-    "last_title": "کتاب صوتی «عارف جان‌سوخته»/ قسمت پایانی + موخره",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T13:30:00Z",
+    "last_link": "https://dotcast.org/p/7nmh50se/1pt3c3qhm6/",
+    "last_title": "حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول",
     "max_length": 110,
     "median_length": 33,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-05-13-34-49.mp3",
+        "at": "2026-12-05T13:30:00Z",
+        "i": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-05-13-31-33.jpg",
+        "t": "حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول"
+      },
       {
         "a": "https://feed.dotcast.org/e/7nmh50se/blz7e7xt1e/2026-11-03-15-23-13.mp3",
         "at": "2026-11-03T15:20:00Z",
@@ -74701,15 +74707,15 @@
         "at": "2026-09-29T16:40:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/1h6su6pzn1/2026-09-29-16-49-39.jpg",
         "t": "به‌بهانه‌ی بزرگداشت شمس‌ تبریزی و مولانا"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/7nmh50se/2n4fggjhhv/2026-09-27-15-51-45.mp3",
-        "at": "2026-09-27T15:40:00Z",
-        "i": "https://feed.dotcast.org/e/7nmh50se/2n4fggjhhv/2026-09-27-15-36-24.jpg",
-        "t": "کتاب صوتی «عارف جان‌سوخته»/ قسمت بیست‌وسوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T13:30:00Z",
+        "i": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-05-13-31-33.jpg",
+        "link": "https://dotcast.org/p/7nmh50se/1pt3c3qhm6/",
+        "title": "حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول"
+      },
       {
         "at": "2026-11-03T15:20:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/blz7e7xt1e/2026-11-03-15-16-15.jpg",
@@ -74721,12 +74727,6 @@
         "i": "https://feed.dotcast.org/e/7nmh50se/khgmrq7hha/2026-10-30-10-59-15.jpg",
         "link": "https://dotcast.org/p/7nmh50se/khgmrq7hha/",
         "title": "کتاب صوتی «عارف جان‌سوخته»/ قسمت بیست‌وهشتم"
-      },
-      {
-        "at": "2026-10-25T15:30:00Z",
-        "i": "https://feed.dotcast.org/e/7nmh50se/mxk5mgn2er/2026-10-25-13-09-12.jpg",
-        "link": "https://dotcast.org/p/7nmh50se/mxk5mgn2er/",
-        "title": "کتاب صوتی «عارف جان‌سوخته»/ قسمت بیست‌وهفتم"
       }
     ],
     "recent_30d": [
@@ -74741,7 +74741,7 @@
       6,
       7,
       5,
-      0
+      1
     ],
     "status": "active"
   },
