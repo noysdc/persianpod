@@ -29,8 +29,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [اپیزود 133 - هیولای بلنگلو (پنج از پنج)](https://s3.castbox.fm/69/0f/6c/69fb514c6bb5cda58bdc691775.mp3){:target="_blank" rel="noopener"}
-- [پرمیوم نهم "خ" (لینک در توضیحات)](https://s3.castbox.fm/3d/d2/f6/d520654e969f16c24ed1617ce3.mp3){:target="_blank" rel="noopener"}
 - [اپیزود 132 - هیولای بلنگلو (چهار از پنج)](https://s3.castbox.fm/e3/1a/5d/fa9f9c4d4aad5224ca2543a0e3.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 131 - هیولای بلنگلو (سه از پنج)](https://s3.castbox.fm/8f/9f/47/80a02946d8b6074a44c7c22a9b.mp3){:target="_blank" rel="noopener"}
 
 ---
 
