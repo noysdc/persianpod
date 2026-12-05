@@ -26,9 +26,9 @@ published: true
 داستان زندگی کسانی که قسمتی از تاریخ ایران و جهان را رقم زدند
 
 ## تازه‌ترین قسمت‌ها
+- [داستان زندگی مائو قسمت اول](https://shows.acast.com/padkst-rkh/episodes/6b102cdf4d353a17b6afb2d1){:target="_blank" rel="noopener"}
 - [خلاصه کتاب تاریخچه بلاهت](https://shows.acast.com/padkst-rkh/episodes/6afb063dabfa3ac1310a4ef4){:target="_blank" rel="noopener"}
 - [داستان زندگی راسپوتین قسمت سوم](https://shows.acast.com/padkst-rkh/episodes/6ad37cea3b4184313738f5de){:target="_blank" rel="noopener"}
-- [داستان زندگی راسپوتین قسمت دوم](https://shows.acast.com/padkst-rkh/episodes/6aca28da9fea6e0a64715454){:target="_blank" rel="noopener"}
 
 ---
 
