@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
+- [خارش ذهنی - حس می کنم ولی حسادت نمی کنم](https://shows.acast.com/statusmarried/episodes/6b1457d48bb2c8f3b063ba0b){:target="_blank" rel="noopener"}
 - [من و تو، دوباره و دوباره - بخش بیست و یکم](https://shows.acast.com/statusmarried/episodes/6b1301018bb2c8f3b0e0d27d){:target="_blank" rel="noopener"}
 - [من و تو، دوباره و دوباره - بخش بیستم](https://shows.acast.com/statusmarried/episodes/6b130065ff179819d7d67707){:target="_blank" rel="noopener"}
-- [من و تو، دوباره و دوباره - بخش نوزدهم](https://shows.acast.com/statusmarried/episodes/6b12fff51f77d4a315d77e3a){:target="_blank" rel="noopener"}
 
 ---
 
