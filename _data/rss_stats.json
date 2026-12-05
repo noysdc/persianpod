@@ -18165,8 +18165,8 @@
       0,
       0,
       1,
-      1,
       2,
+      1,
       1,
       0,
       1,
@@ -35842,8 +35842,8 @@
       7,
       8,
       8,
-      7,
-      5
+      8,
+      4
     ],
     "status": "active"
   },
@@ -39870,21 +39870,27 @@
     "status": "stopped"
   },
   "kanal-hmrah-madr-o-kodk": {
-    "avg_gap_days": 29.4,
-    "avg_length": 15,
-    "episodes": 174,
-    "eps_365": 11,
-    "eps_90": 4,
+    "avg_gap_days": 32.0,
+    "avg_length": 16,
+    "episodes": 175,
+    "eps_365": 12,
+    "eps_90": 5,
     "first_at": "2020-01-04",
     "first_year": 1398,
-    "last": "1405/07/16",
-    "last_at": "2026-10-08T20:09:31Z",
-    "last_link": "https://s3.castbox.fm/c3/d5/2e/13d3664f3d8b325c9bfe0e511a.mp3",
-    "last_title": "۷ میلیون",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T16:57:23Z",
+    "last_link": "https://s3.castbox.fm/8e/ed/d1/9dd8d3422b9a93299d0a148b31.mp3",
+    "last_title": "فلچر و برگ های پائیزی",
     "max_length": 32,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/8e/ed/d1/9dd8d3422b9a93299d0a148b31.mp3",
+        "at": "2026-12-05T16:57:23Z",
+        "i": "https://s3.castbox.fm/34/9c/2e/ae45b5495ab3c43b1c4c5e9c04.jpg",
+        "t": "فلچر و برگ های پائیزی"
+      },
       {
         "a": "https://s3.castbox.fm/c3/d5/2e/13d3664f3d8b325c9bfe0e511a.mp3",
         "at": "2026-10-08T20:09:31Z",
@@ -39926,15 +39932,15 @@
         "at": "2026-08-01T06:07:00Z",
         "i": "https://s3.castbox.fm/d4/4a/ff/ce2127464a9f3287f4d780b3a7.jpg",
         "t": "چطور ببر راه راه شد؟"
-      },
-      {
-        "a": "https://s3.castbox.fm/9e/95/af/8793f3447786ffd76a8440c44d.m4a",
-        "at": "2026-07-18T00:36:01Z",
-        "i": "https://s3.castbox.fm/0e/06/b4/b8c1b7463ab410ec0f983897c1.jpg",
-        "t": "مدیتیشن سفر به جنگل و شرکت در جشن"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T16:57:23Z",
+        "i": "https://s3.castbox.fm/34/9c/2e/ae45b5495ab3c43b1c4c5e9c04.jpg",
+        "link": "https://s3.castbox.fm/8e/ed/d1/9dd8d3422b9a93299d0a148b31.mp3",
+        "title": "فلچر و برگ های پائیزی"
+      },
       {
         "at": "2026-10-08T20:09:31Z",
         "i": "https://s3.castbox.fm/da/13/97/63d2b64531ac7175241e42a524.jpg",
@@ -39946,12 +39952,6 @@
         "i": "https://s3.castbox.fm/32/02/34/c2da7a483b90c059d88bfa3042.jpg",
         "link": "https://s3.castbox.fm/13/12/75/10df4a475096b6454ba222c6f4.mp3",
         "title": "بابا پنگوئن"
-      },
-      {
-        "at": "2026-10-05T17:30:00Z",
-        "i": "https://s3.castbox.fm/74/60/06/28ea034e8ba78a3e5bb89d3515.jpg",
-        "link": "https://s3.castbox.fm/a9/21/f0/395c0747bcb116207202ddd90e.mp3",
-        "title": "رادین و بعداً"
       }
     ],
     "recent_30d": [
@@ -39966,7 +39966,7 @@
       2,
       2,
       2,
-      0
+      1
     ],
     "status": "active"
   },
@@ -92110,8 +92110,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       1,
       1,
       0,
@@ -92802,8 +92802,8 @@
       5,
       7,
       6,
-      6,
-      4,
+      7,
+      3,
       5
     ],
     "status": "active"
