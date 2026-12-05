@@ -13,7 +13,7 @@ country: "ایران"
 start_year: 1403
 episode_count: 9
 frequency: "نامنظم"
-logo: "/assets/img/podcasts/camper.webp"
+logo: "/assets/img/podcasts/camper.jpeg"
 castbox_id: "6477056"
 castbox_channel: "https://castbox.fm/ch/6477056"
 instagram: "https://instagram.com/camper_podcast"
