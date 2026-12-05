@@ -7050,8 +7050,8 @@
     "recent_30d": [
       5,
       8,
-      10,
-      6,
+      11,
+      5,
       6,
       5,
       7,
@@ -7646,8 +7646,8 @@
       6,
       2,
       2,
-      2,
       3,
+      2,
       2
     ],
     "status": "active"
@@ -21423,8 +21423,8 @@
     ],
     "recent_30d": [
       0,
-      0,
-      3,
+      1,
+      2,
       0,
       1,
       4,
@@ -21737,20 +21737,26 @@
   },
   "dili-mod": {
     "avg_gap_days": 1.0,
-    "avg_length": 19,
-    "episodes": 64,
-    "eps_365": 64,
-    "eps_90": 64,
+    "avg_length": 18,
+    "episodes": 65,
+    "eps_365": 65,
+    "eps_90": 65,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep61",
-    "last_title": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟",
+    "last": "1405/09/14",
+    "last_at": "2026-12-05T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep62",
+    "last_title": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af4886b9ecc04d0a226e619/media.mp3",
+        "at": "2026-12-05T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903210528-decf57be-95dc-4995-ba53-bdd5de868f8d.jpeg",
+        "t": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488464e77490687d2b957/media.mp3",
         "at": "2026-12-04T02:30:00Z",
@@ -21792,15 +21798,15 @@
         "at": "2026-11-28T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795809945504-e65a3ddb-7d2d-4a1b-b238-86c811c0ac43.jpeg",
         "t": "اپیزود ۵۵: در مغز ما هنگام جدایی چه می‌گذرد؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af4876f9135e920dff38fec/media.mp3",
-        "at": "2026-11-27T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795776291985-971247fb-1f50-4e89-9571-4420d3071294.jpeg",
-        "t": "اپیزود ۵۴: علی از خیانت کردنش می‌گوید"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-05T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903210528-decf57be-95dc-4995-ba53-bdd5de868f8d.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep62",
+        "title": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟"
+      },
       {
         "at": "2026-12-04T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
@@ -21812,12 +21818,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903172817-aca4b1ff-1de4-4e16-aa0d-6100564bc300.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep60",
         "title": "اپیزود ۶۰: رابطه را کامل قطع کنم یا نه؟"
-      },
-      {
-        "at": "2026-12-02T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903155674-70535520-3697-4ca2-a9fc-045b7b8ef247.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep59",
-        "title": "اپیزود ۵۹: چرا دلم برای آدم اشتباه تنگ می‌شود؟"
       }
     ],
     "recent_30d": [
@@ -21830,7 +21830,7 @@
       0,
       0,
       0,
-      4,
+      5,
       30,
       30
     ],
@@ -64664,8 +64664,8 @@
       3,
       4,
       4,
-      4,
       5,
+      4,
       4,
       4,
       5,
@@ -69951,8 +69951,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       1,
       0,
@@ -79991,8 +79991,8 @@
       2,
       3,
       1,
-      3,
-      5,
+      4,
+      4,
       4,
       4,
       1,
@@ -81887,10 +81887,10 @@
     "status": "inactive"
   },
   "podgir": {
-    "avg_gap_days": 18.8,
+    "avg_gap_days": 19.5,
     "avg_length": 41,
     "episodes": 72,
-    "eps_365": 19,
+    "eps_365": 18,
     "eps_90": 3,
     "first_at": "2023-06-10",
     "first_year": 1402,
@@ -102280,8 +102280,8 @@
       0,
       0,
       0,
-      12,
-      10,
+      13,
+      9,
       11,
       5,
       2,
@@ -104607,8 +104607,8 @@
       96,
       81,
       106,
-      81,
-      77,
+      82,
+      76,
       71
     ],
     "status": "active"
