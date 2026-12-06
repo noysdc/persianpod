@@ -15919,7 +15919,7 @@
     "avg_length": 18,
     "episodes": 110,
     "eps_365": 110,
-    "eps_90": 63,
+    "eps_90": 62,
     "first_at": "2026-07-29",
     "first_year": 1405,
     "last": "1405/09/09",
@@ -16008,8 +16008,8 @@
       0,
       0,
       24,
-      23,
-      19,
+      24,
+      18,
       34,
       10
     ],
@@ -35746,10 +35746,10 @@
     "status": "inactive"
   },
   "hzar-o-ik-shb": {
-    "avg_gap_days": 5.6,
+    "avg_gap_days": 5.7,
     "avg_length": 32,
     "episodes": 283,
-    "eps_365": 65,
+    "eps_365": 64,
     "eps_90": 20,
     "first_at": "2020-04-27",
     "first_year": 1399,
@@ -86072,20 +86072,25 @@
   },
   "radio-hosh": {
     "avg_gap_days": 0.8,
-    "avg_length": 15,
-    "episodes": 52,
-    "eps_365": 52,
-    "eps_90": 52,
+    "avg_length": 14,
+    "episodes": 53,
+    "eps_365": 53,
+    "eps_90": 53,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T10:26:09Z",
-    "last_link": "https://share.transistor.fm/s/e2c0d61b",
-    "last_title": "‏‫Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude‬",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T13:45:49Z",
+    "last_link": "https://share.transistor.fm/s/c0f6c428",
+    "last_title": "‏‫Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/c0f6c428/d838c4d2.mp3",
+        "at": "2026-12-06T13:45:49Z",
+        "t": "‏‫Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟‬"
+      },
       {
         "a": "https://media.transistor.fm/e2c0d61b/4b024c3e.mp3",
         "at": "2026-12-04T10:26:09Z",
@@ -86120,14 +86125,14 @@
         "a": "https://media.transistor.fm/f99a3da1/566369da.mp3",
         "at": "2026-11-25T22:26:37Z",
         "t": "‏‫فرضیه ریمان و هوش مصنوعی: ماجرای اثبات و سهم واقعی AI‬"
-      },
-      {
-        "a": "https://media.transistor.fm/e6f72815/6ea94e26.mp3",
-        "at": "2026-11-24T11:42:02Z",
-        "t": "‏‫Claude Ship؛ هوش مصنوعی Anthropic کد را بررسی، اصلاح و تأیید می‌کند‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T13:45:49Z",
+        "link": "https://share.transistor.fm/s/c0f6c428",
+        "title": "‏‫Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟‬"
+      },
       {
         "at": "2026-12-04T10:26:09Z",
         "link": "https://share.transistor.fm/s/e2c0d61b",
@@ -86137,11 +86142,6 @@
         "at": "2026-12-04T09:23:09Z",
         "link": "https://share.transistor.fm/s/ec4b3acc",
         "title": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬"
-      },
-      {
-        "at": "2026-12-03T10:07:33Z",
-        "link": "https://share.transistor.fm/s/f123c9d1",
-        "title": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
       }
     ],
     "recent_30d": [
@@ -86156,7 +86156,7 @@
       0,
       0,
       31,
-      21
+      22
     ],
     "status": "active"
   },
@@ -109571,7 +109571,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
