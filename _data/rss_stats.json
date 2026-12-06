@@ -19315,7 +19315,7 @@
     "avg_length": 10,
     "episodes": 205,
     "eps_365": 7,
-    "eps_90": 3,
+    "eps_90": 2,
     "first_at": "2020-05-01",
     "first_year": 1399,
     "last": "1405/08/17",
@@ -19404,8 +19404,8 @@
       1,
       1,
       0,
-      1,
-      1,
+      2,
+      0,
       1,
       1
     ],
@@ -53955,8 +53955,8 @@
       2,
       1,
       1,
-      1,
-      2
+      2,
+      1
     ],
     "status": "active"
   },
@@ -71365,21 +71365,27 @@
     "status": "active"
   },
   "podcast-fotbali-fotbal-trapi": {
-    "avg_gap_days": 24.1,
-    "avg_length": 71,
-    "episodes": 116,
-    "eps_365": 16,
-    "eps_90": 10,
+    "avg_gap_days": 22.6,
+    "avg_length": 70,
+    "episodes": 117,
+    "eps_365": 17,
+    "eps_90": 11,
     "first_at": "2024-04-05",
     "first_year": 1403,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T14:58:49Z",
-    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
-    "last_title": "فصل7| قسمت8-1| مالکان ۴۸ میلیارد دلاری کومو!",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T08:45:45Z",
+    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
+    "last_title": "فصل7| قسمت8-2|رسوایی مانوئل نویر و خشم کور روی سکوها",
     "max_length": 136,
     "median_length": 85,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
+        "at": "2026-12-06T08:45:45Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/artwork.jpg?v=1",
+        "t": "فصل7| قسمت8-2|رسوایی مانوئل نویر و خشم کور روی سکوها"
+      },
       {
         "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
         "at": "2026-12-04T14:58:49Z",
@@ -71421,15 +71427,15 @@
         "at": "2026-11-05T13:36:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/58ac5c83-db2f-40f3-840c-11a65eb14c0f/artwork.jpg?v=1",
         "t": "فصل7| قسمت4: حمله اخراجی به رونالدو!"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/f5d2c751-ed6b-44e6-8dbc-e31496da4ccc/play.mp3?v=1",
-        "at": "2026-10-29T07:26:23Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/f5d2c751-ed6b-44e6-8dbc-e31496da4ccc/artwork.jpg?v=1",
-        "t": "فصل7| قسمت3: جنگ داخلی در یونایتد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T08:45:45Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
+        "title": "فصل7| قسمت8-2|رسوایی مانوئل نویر و خشم کور روی سکوها"
+      },
       {
         "at": "2026-12-04T14:58:49Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/27417c73-079f-407b-9c28-3cb226dcd948/artwork.jpg?v=1",
@@ -71441,12 +71447,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/play.mp3?v=1",
         "title": "فصل7| قسمت7:فرگوسن هم در ایجاد  این وضع مقصر است؟"
-      },
-      {
-        "at": "2026-11-19T11:22:01Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/a5adfb40-d5d4-42c1-a390-652e55bbed53/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/a5adfb40-d5d4-42c1-a390-652e55bbed53/play.mp3?v=1",
-        "title": "فصل7| قسمت6|  از جت گربه رونالدو و بمب ساعتی یونایتد تا راز ۳۰۰ میلیونی مسی!"
       }
     ],
     "recent_30d": [
@@ -71461,7 +71461,7 @@
       0,
       0,
       4,
-      6
+      7
     ],
     "status": "active"
   },
