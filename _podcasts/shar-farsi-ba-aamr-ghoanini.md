@@ -26,9 +26,9 @@ published: true
 این پادکست تلاش دارد تا شعر های فارسی را برای شنیدن در اختیار همگان بگذارد
 
 ## تازه‌ترین قسمت‌ها
+- [از کوتهی ماست که دیوار بلندست - صائب تبریزی](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3tmd6f){:target="_blank" rel="noopener"}
 - [رثای صبا - شهریار](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3t80bb){:target="_blank" rel="noopener"}
 - [یک روز به شیدایی در زلف تو آویزم - سعدی](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3t6g81){:target="_blank" rel="noopener"}
-- [ساقی نامه - حافظ](https://podcasters.spotify.com/pod/show/amer-ghavanini5/episodes/--e3sr155){:target="_blank" rel="noopener"}
 
 ---
 
