@@ -11,7 +11,7 @@ language: "فارسی"
 creator: "Hooman"
 episode_count: 65
 logo: "/assets/img/podcasts/roanshnasi-dktr-hlakoii.webp"
-rss: "https://anchor.fm/s/37c7e32c/podcast/rss"
+rss: "https://rss.pdrl.fm/c89b17/feeds.libsyn.com/579775/rss/?redirect=false"
 apple_podcasts: "https://podcasts.apple.com/podcast/id1602754428"
 pi_id: 4673488
 source: "podcastindex"
