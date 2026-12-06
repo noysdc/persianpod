@@ -439,6 +439,26 @@ class QueueAndQuota(Base):
         self.assertEqual(len(st["queue"]), 3)            # demo + p0..p2 = 4، یکی انجام شد
         self.assertEqual(sum(1 for v in st["podcasts"].values() if v.get("result") == "updated"), 1)
 
+    def test_transient_model_timeout_does_not_abort_the_batch(self):
+        self.add(1)
+        R.MODELS = ["lite", "strong"]
+        attempts = {"demo": 0, "p0": 0}
+
+        def gen(prompt, model=None):
+            slug = "demo" if "پادکست آزمایشی" in prompt else "p0"
+            attempts[slug] += 1
+            if slug == "demo":
+                raise RuntimeError("TimeoutError: read timed out")
+            return GOOD
+
+        R.run(self.only("demo,p0"), generate=gen, get_feed=lambda u: feed_root(),
+              now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
+        report = R.REPORT.read_text(encoding="utf-8")
+        self.assertIn("❌ خطا (1)", report)
+        self.assertIn("✅ موفق (1)", report)
+        self.assertEqual(attempts["demo"], 2)
+        self.assertEqual(attempts["p0"], 1)
+
     def test_daily_limit_spreads_work_over_days(self):
         self.add(4)                                       # 5 صفحه
         a = Namespace(**{**vars(self.args), "limit": 2})
