@@ -121,17 +121,19 @@ jobs:
             python scripts/refresh_profiles.py --batches "${BATCH_SIZE:-15}"
             exit 0
           fi
-          ARGS="--limit ${LIMIT:-60} --max-feeds 80"
-          [ "$DRY" = "true" ] && ARGS="$ARGS --dry-run"
-          [ "$MODE" = "test" ] && ARGS="$ARGS --proposals-out refresh-proposals.json"
-          [ "$MODE" = "revert" ] && ARGS="$ARGS --revert"
+          # آرایه‌ی Bash مانع شکستن فهرست slugها به آرگومان‌های جداگانه می‌شود.
+          # اسکریپت خودش ویرگول، فاصله و خط جدید را در --only تجزیه می‌کند.
+          ARGS=(--limit "${LIMIT:-60}" --max-feeds 80)
+          [ "$DRY" = "true" ] && ARGS+=(--dry-run)
+          [ "$MODE" = "test" ] && ARGS+=(--proposals-out refresh-proposals.json)
+          [ "$MODE" = "revert" ] && ARGS+=(--revert)
           [ "$MODE" = "revert" ] && [ -z "$ONLY" ] && { echo "::error::برای revert باید slug بدهی"; exit 1; }
           [ "$MODE" = "approve" ] && ANSWERS="proposals/refresh-proposals.json"
-          [ -n "$ONLY" ] && ARGS="$ARGS --only $ONLY"
-          [ "$NEW_CYCLE" = "true" ] && ARGS="$ARGS --new-cycle"
-          [ "$EXPORT" = "true" ] && ARGS="$ARGS --export-inputs refresh-inputs.json"
-          [ -n "$ANSWERS" ] && ARGS="$ARGS --from-file $ANSWERS"
-          python scripts/refresh_profiles.py $ARGS
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          [ "$NEW_CYCLE" = "true" ] && ARGS+=(--new-cycle)
+          [ "$EXPORT" = "true" ] && ARGS+=(--export-inputs refresh-inputs.json)
+          [ -n "$ANSWERS" ] && ARGS+=(--from-file "$ANSWERS")
+          python scripts/refresh_profiles.py "${ARGS[@]}"
         env:
           LIMIT: ${{ inputs.limit }}
           ONLY: ${{ inputs.only }}

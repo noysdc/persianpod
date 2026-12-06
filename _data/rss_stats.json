@@ -37091,21 +37091,27 @@
     "status": "stopped"
   },
   "iran-nameh": {
-    "avg_gap_days": 1.5,
-    "avg_length": 27,
-    "episodes": 7,
-    "eps_365": 7,
-    "eps_90": 7,
+    "avg_gap_days": 2.6,
+    "avg_length": 26,
+    "episodes": 8,
+    "eps_365": 8,
+    "eps_90": 8,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T04:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c23446e1-2664-404c-ac91-bcb7d73490d1/play.mp3?v=1",
-    "last_title": "برده ایتالیایی که ملکه اشکانی شد | قسمت هفتم ایران نامه",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T04:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/play.mp3?v=1",
+    "last_title": "مومیایی‌های ارگ بم | راز پنهان در دیوارهای خشتی",
     "max_length": 42,
-    "median_length": 26,
+    "median_length": 25,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/play.mp3?v=1",
+        "at": "2026-12-06T04:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/artwork.jpg?v=1",
+        "t": "مومیایی‌های ارگ بم | راز پنهان در دیوارهای خشتی"
+      },
       {
         "a": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c23446e1-2664-404c-ac91-bcb7d73490d1/play.mp3?v=1",
         "at": "2026-11-27T04:30:00Z",
@@ -37150,6 +37156,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-06T04:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/play.mp3?v=1",
+        "title": "مومیایی‌های ارگ بم | راز پنهان در دیوارهای خشتی"
+      },
+      {
         "at": "2026-11-27T04:30:00Z",
         "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c23446e1-2664-404c-ac91-bcb7d73490d1/play.mp3?v=1",
         "title": "برده ایتالیایی که ملکه اشکانی شد | قسمت هفتم ایران نامه"
@@ -37159,12 +37171,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/a7f44a89-3e17-4f88-ba46-49a01e8e8e18/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/a7f44a89-3e17-4f88-ba46-49a01e8e8e18/play.mp3?v=3",
         "title": "اسرار جشن آذرگان دروازه‌ای میان دو جهان | قسمت ششم ایران نامه"
-      },
-      {
-        "at": "2026-11-22T07:46:53Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/6c671879-cad7-49f1-b84c-c07c263d8e94/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/6c671879-cad7-49f1-b84c-c07c263d8e94/play.mp3?v=1",
-        "title": "تمدن گمشده ارته | قسمت پنجم ایران نامه"
       }
     ],
     "recent_30d": [
@@ -37179,7 +37185,7 @@
       0,
       0,
       0,
-      7
+      8
     ],
     "status": "active"
   },
@@ -53510,8 +53516,8 @@
       31,
       22,
       29,
-      25,
-      29,
+      26,
+      28,
       25,
       27,
       29,
@@ -66517,19 +66523,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 64,
-    "eps_365": 64,
-    "eps_90": 64,
+    "episodes": 65,
+    "eps_365": 65,
+    "eps_90": 65,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T10:45:49Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b13eb5e1f77d4a31538790c",
-    "last_title": "Airbnb #2 (2007) | داستان ایربی‌ان‌بی؛ دو طراح، سه تشک، سه مهمان",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b13ec704ffd8682d0ed17aa",
+    "last_title": "Airbnb #3 (2007 - 2008) | داستان ایربی‌ان‌بی؛ یک سال تلاش برای زنده ماندن",
     "max_length": 115,
-    "median_length": 14,
+    "median_length": 13,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b13ec704ffd8682d0ed17aa/media.mp3",
+        "at": "2026-12-06T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467691185-f47a545c-61de-4ead-a6cb-1bbf64b0608d.jpeg",
+        "t": "Airbnb #3 (2007 - 2008) | داستان ایربی‌ان‌بی؛ یک سال تلاش برای زنده ماندن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b13eb5e1f77d4a31538790c/media.mp3",
         "at": "2026-12-05T10:45:49Z",
@@ -66571,15 +66583,15 @@
         "at": "2026-11-28T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494963388-4fb8e230-689e-4781-9980-5ff599b4e3e5.jpeg",
         "t": "Toyota #5 | (1952 - 1957) داستان تویوتا؛ از فرهنگ کایزن تا خارج شدن از ژاپن"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b0511c0ced26bb723b3a972/media.mp3",
-        "at": "2026-11-27T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795494200889-ecc61c4e-3719-48d1-9ef2-8a5562f42124.jpeg",
-        "t": "Toyota #4 | (1941 - 1952) داستان تویوتا؛ نبرد برای بقا در جنگ و خداحافظی با بنیان‌گذار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467691185-f47a545c-61de-4ead-a6cb-1bbf64b0608d.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13ec704ffd8682d0ed17aa",
+        "title": "Airbnb #3 (2007 - 2008) | داستان ایربی‌ان‌بی؛ یک سال تلاش برای زنده ماندن"
+      },
       {
         "at": "2026-12-05T10:45:49Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467397093-746da072-31c6-4a1c-a610-c7b9c4bb1d8e.jpeg",
@@ -66591,12 +66603,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796420256823-fb47965a-407a-41ab-971b-e30ddbd9026d.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b130d7f74e9ebcc86a01a25",
         "title": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی"
-      },
-      {
-        "at": "2026-12-04T17:26:59Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796405027392-9e723fd8-10e8-4ad7-9d89-91917018293d.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b12f7e474e9ebcc86958cca",
-        "title": "Toyota | داستان کامل تویوتا؛ بزرگ‌ترین خودروساز دنیا؛ میراث تویوتا"
       }
     ],
     "recent_30d": [
@@ -66611,7 +66617,7 @@
       0,
       0,
       37,
-      27
+      28
     ],
     "status": "active"
   },
@@ -79405,8 +79411,8 @@
       13,
       6,
       6,
-      4,
-      4
+      5,
+      3
     ],
     "status": "active"
   },
@@ -88871,7 +88877,7 @@
     "avg_length": 49,
     "episodes": 9,
     "eps_365": 9,
-    "eps_90": 9,
+    "eps_90": 8,
     "first_at": "2026-09-07",
     "first_year": 1405,
     "last": "1405/09/03",
@@ -88955,10 +88961,10 @@
       0,
       0,
       0,
-      0,
-      5,
-      2,
-      2
+      1,
+      4,
+      3,
+      1
     ],
     "status": "active"
   },
@@ -104634,19 +104640,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4314,
-    "eps_365": 759,
-    "eps_90": 227,
+    "episodes": 4315,
+    "eps_365": 760,
+    "eps_90": 228,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T20:14:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b11c9e9943b3cc61267e205",
-    "last_title": "قسمت چهارهزار و دویست و نود و پنج",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T04:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b14766a74e9ebcc862c5bc0",
+    "last_title": "قسمت چهارهزار و دویست و نود و شش",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b14766a74e9ebcc862c5bc0/media.mp3",
+        "at": "2026-12-06T04:30:00Z",
+        "t": "قسمت چهارهزار و دویست و نود و شش"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b11c9e9943b3cc61267e205/media.mp3",
         "at": "2026-12-03T20:14:00Z",
@@ -104681,14 +104692,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b0f1a38e95eb67022f20024/media.mp3",
         "at": "2026-12-01T20:00:00Z",
         "t": "قسمت چهارهزار و دویست و هشتاد و نه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b0f1910e95eb67022f1a5cc/media.mp3",
-        "at": "2026-12-01T19:46:00Z",
-        "t": "قسمت چهارهزار و دویست و هشتاد و هشت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T04:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b14766a74e9ebcc862c5bc0",
+        "title": "قسمت چهارهزار و دویست و نود و شش"
+      },
       {
         "at": "2026-12-03T20:14:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b11c9e9943b3cc61267e205",
@@ -104698,11 +104709,6 @@
         "at": "2026-12-03T19:56:39Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b11c9773cd1cb09e12d8a8c",
         "title": "قسمت چهارهزار و دویست و نود و چهار"
-      },
-      {
-        "at": "2026-12-02T15:30:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b0f1d7f054da091903fff74",
-        "title": "قسمت چهارهزار و دویست و نود و سه"
       }
     ],
     "recent_30d": [
@@ -104717,7 +104723,7 @@
       104,
       83,
       77,
-      67
+      68
     ],
     "status": "active"
   },
