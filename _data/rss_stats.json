@@ -74566,21 +74566,26 @@
     "status": "active"
   },
   "podcast-khoab-kodkanh": {
-    "avg_gap_days": 9.7,
+    "avg_gap_days": 9.6,
     "avg_length": 9,
-    "episodes": 171,
-    "eps_365": 37,
-    "eps_90": 11,
+    "episodes": 172,
+    "eps_365": 38,
+    "eps_90": 12,
     "first_at": "2022-02-16",
     "first_year": 1400,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T21:55:14Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3t7tod",
-    "last_title": "دایناسور جدید جرج",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T22:14:15Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3tmk83",
+    "last_title": "فرانکلین به اردو می رود",
     "max_length": 34,
     "median_length": 10,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/51d21800/podcast/play/130813635/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438594703-44100-2-9bd6752e9f147.m4a",
+        "at": "2026-12-06T22:14:15Z",
+        "t": "فرانکلین به اردو می رود"
+      },
       {
         "a": "https://anchor.fm/s/51d21800/podcast/play/130331853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437932661-44100-2-33d95e6d5fd11.m4a",
         "at": "2026-11-29T21:55:14Z",
@@ -74615,14 +74620,14 @@
         "a": "https://anchor.fm/s/51d21800/podcast/play/126828834/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F433339301-44100-2-2ecc373da4373.m4a",
         "at": "2026-10-04T22:33:51Z",
         "t": "پپا با کامپیوتر بازی می کند"
-      },
-      {
-        "a": "https://anchor.fm/s/51d21800/podcast/play/126389040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-27%2F432775368-44100-2-342b78ab0914b.m4a",
-        "at": "2026-09-27T22:15:18Z",
-        "t": "خودنمایی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T22:14:15Z",
+        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3tmk83",
+        "title": "فرانکلین به اردو می رود"
+      },
       {
         "at": "2026-11-29T21:55:14Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3t7tod",
@@ -74632,11 +74637,6 @@
         "at": "2026-11-15T22:28:55Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3sem6o",
         "title": "پپا و ماجرا جویی در روز پاییزی"
-      },
-      {
-        "at": "2026-11-08T22:37:17Z",
-        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3s1e9c",
-        "title": "چه کسی برف ها رو دزدیده"
       }
     ],
     "recent_30d": [
@@ -74651,7 +74651,7 @@
       1,
       5,
       3,
-      3
+      4
     ],
     "status": "active"
   },
