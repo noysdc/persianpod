@@ -55031,8 +55031,8 @@
     ],
     "recent_30d": [
       10,
-      15,
-      7,
+      16,
+      6,
       0,
       0,
       17,
@@ -88200,20 +88200,25 @@
   },
   "radio-pzshki-fankshnal": {
     "avg_gap_days": 7.4,
-    "avg_length": 45,
+    "avg_length": 38,
     "episodes": 10,
     "eps_365": 10,
     "eps_90": 10,
-    "first_at": "2026-09-29",
+    "first_at": "2026-09-30",
     "first_year": 1405,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T09:46:21Z",
-    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-84-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
-    "last_title": "قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه",
-    "max_length": 83,
-    "median_length": 25,
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T09:32:22Z",
+    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-85-%da%86%d8%b1%d8%a8%db%8c-%d8%ae%d9%88%d9%86/",
+    "last_title": "قسمت 85: چربی خون",
+    "max_length": 82,
+    "median_length": 23,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0085-lipid-profile.mp3",
+        "at": "2026-12-06T09:32:22Z",
+        "t": "قسمت 85: چربی خون"
+      },
       {
         "a": "https://ketonia.life/functional-medicine/EPISODE0084-Mahfel-Mr-Tghizadeh-16mehr.mp3",
         "at": "2026-12-05T09:46:21Z",
@@ -88248,14 +88253,14 @@
         "a": "https://ketonia.life/functional-medicine/EPISODE0078-Kidney-Preservation-and-Diabetes.mp3",
         "at": "2026-10-03T07:50:57Z",
         "t": "محافظت از کلیه‌ها در برابر دیابت : هشدار خاموشی که نباید نادیده بگیرید"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0077-Dr.pourmohammadian-Mahfel-26-06-1405.mp3",
-        "at": "2026-10-01T07:39:07Z",
-        "t": "گزارش جلسه مدیریت دیابت با ورزش- دکتر پورمحمدیان( 26 شهریور 1405)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T09:32:22Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-85-%da%86%d8%b1%d8%a8%db%8c-%d8%ae%d9%88%d9%86/",
+        "title": "قسمت 85: چربی خون"
+      },
       {
         "at": "2026-12-05T09:46:21Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-84-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
@@ -88265,11 +88270,6 @@
         "at": "2026-12-05T09:45:39Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-83-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%af%da%a9%d8%aa%d8%b1-%d9%87%d8%af%d8%a7-%d9%86%db%8c%d8%a7/",
         "title": "قسمت 83: جلسه مدیریت دیابت با دکتر هدا نیاورانی 9 مهرماه"
-      },
-      {
-        "at": "2026-12-05T09:44:08Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-82-%d8%aa%d8%b4%d8%ae%db%8c%d8%b5-%d8%a7%d8%b4%d8%aa%d8%a8%d8%a7%d9%87-%d9%86%d9%88%d8%b9-%d8%af%db%8c%d8%a7%d8%a8%d8%aa/",
-        "title": "قسمت 82: تشخیص اشتباه نوع دیابت"
       }
     ],
     "recent_30d": [
@@ -88282,9 +88282,9 @@
       0,
       0,
       0,
-      4,
+      3,
       2,
-      4
+      5
     ],
     "status": "active"
   },
@@ -101756,8 +101756,8 @@
       0,
       0,
       0,
-      1,
-      2
+      2,
+      1
     ],
     "status": "active"
   },

@@ -27,9 +27,9 @@ published: true
 رویکردی علمی که به جای سرکوب علائم، به دنبال کشف و رفع عدم تعادل‌های اصلی در بدن است
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت 85: چربی خون](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-85-%da%86%d8%b1%d8%a8%db%8c-%d8%ae%d9%88%d9%86/){:target="_blank" rel="noopener"}
 - [قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-84-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/){:target="_blank" rel="noopener"}
 - [قسمت 83: جلسه مدیریت دیابت با دکتر هدا نیاورانی 9 مهرماه](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-83-%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%af%da%a9%d8%aa%d8%b1-%d9%87%d8%af%d8%a7-%d9%86%db%8c%d8%a7/){:target="_blank" rel="noopener"}
-- [قسمت 82: تشخیص اشتباه نوع دیابت](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-82-%d8%aa%d8%b4%d8%ae%db%8c%d8%b5-%d8%a7%d8%b4%d8%aa%d8%a8%d8%a7%d9%87-%d9%86%d9%88%d8%b9-%d8%af%db%8c%d8%a7%d8%a8%d8%aa/){:target="_blank" rel="noopener"}
 
 ---
 
