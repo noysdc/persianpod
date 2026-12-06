@@ -15,6 +15,7 @@ start_year: 1405
 episode_count: 2
 frequency: "دو هفته یک‌بار"
 logo: "/assets/img/podcasts/shenakht.webp"
+rss" "https://player.rabt.space/p/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa.xml"
 castbox_id: "7417154"
 castbox_channel: "https://castbox.fm/ch/7417154"
 instagram: "https://instagram.com/nima_a.g.h"
