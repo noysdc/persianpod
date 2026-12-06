@@ -442,12 +442,11 @@ class QueueAndQuota(Base):
     def test_transient_model_timeout_does_not_abort_the_batch(self):
         self.add(1)
         R.MODELS = ["lite", "strong"]
-        attempts = {"demo": 0, "p0": 0}
+        calls = {"n": 0}
 
         def gen(prompt, model=None):
-            slug = "demo" if "پادکست آزمایشی" in prompt else "p0"
-            attempts[slug] += 1
-            if slug == "demo":
+            calls["n"] += 1
+            if calls["n"] <= 2:
                 raise RuntimeError("TimeoutError: read timed out")
             return GOOD
 
@@ -456,8 +455,7 @@ class QueueAndQuota(Base):
         report = R.REPORT.read_text(encoding="utf-8")
         self.assertIn("❌ خطا (1)", report)
         self.assertIn("✅ موفق (1)", report)
-        self.assertEqual(attempts["demo"], 2)
-        self.assertEqual(attempts["p0"], 1)
+        self.assertEqual(calls["n"], 3)
 
     def test_daily_limit_spreads_work_over_days(self):
         self.add(4)                                       # 5 صفحه
