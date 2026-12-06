@@ -26,9 +26,9 @@ published: true
 نگار هستم و اینجا برای کودکان امروز، قصه‌های کهن پارسی رو به زبان حال و امروزی تعریف میکنم. تلاشم این هست که کودکان با قصه‌های کهن و اسطوره‌های ایران‌زمین از سنین کم آشنا و علاقه‌مند بشن. این کار هم به رشد فرهنگ غنی ایرانی درون بچه ها کمک میکنه هم باعث رشد زبانی و دایره لغات‌شون میشه. توی این کانال از قصه های شاهنامه تا بوستان و گلستان سعدی و کلیله و دمنه رو با زبان ساده و جذاب و تلطیف شده و اصولی برای کودکان قرار میدم. .روزهای شنبه، دوشنبه، چهارشنبه‌ هر هفته منتظرمون باشید اگر قصد حمایت دارید لینک حمایت : افسانه‌های کهن پارسی کودکانه Reymit.ir/afsanehaye-kohan-koodakan
 
 ## تازه‌ترین قسمت‌ها
+- [شاهنامه کودکانه | قسمت پانزدهم | رُستَم و کَی‌قُباد](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3tls74){:target="_blank" rel="noopener"}
 - [کلیله‌ودمنه کودکانه | قسمت شانزدهم | پایان داستان بوم و زاغ](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3tdpdt){:target="_blank" rel="noopener"}
 - [شاهنامه کودکانه | قسمت چهاردهم | رستم، پیل سپید و رخش](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3t5tf6){:target="_blank" rel="noopener"}
-- [کلیله‌ودمنه کودکانه | قسمت پانزدهم | بوم و زاغ (۳)](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3t0rk1){:target="_blank" rel="noopener"}
 
 ---
 
