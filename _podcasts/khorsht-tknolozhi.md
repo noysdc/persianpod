@@ -27,9 +27,9 @@ published: true
 Khoresht-e Tech is a podcast in Persian about the world of tech. We discuss recently introduced gadgets or devices, the latest technical innovations, even the top viral videos hitting social media. Presented by Peyman Jamali, Executive Producer of SBS Persian and longtime tech nerd. - "خورشت تکنولوژی" یک پادکست هفتگی به زبان فارسی است. پادکستی که در آن از گجت ها یا ابزار تکنولوژیکی جدید گرفته تا نوآوری های جدید در جهان فن آوری و یا حتی ویدئوها و اخبار داغ در شبکه های اجتماعی می پردازیم.
 
 ## تازه‌ترین قسمت‌ها
+- [نفوذ هکرها به اطلاعات ۱۴ میلیون مشتری وولورس، سرقت کارت های بانکی با هوش مصنوعی و کشف والابی های ۴۲ هزار ساله](https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-breach-ai-powered-card-theft-and-42-000-year-old-seafaring-wallabies-australias-top-tech-and-science-news/7wuvujxig){:target="_blank" rel="noopener"}
 - [اسپیس‌اکس استفاده نظامی ایران از استارلینک علیه آمریکا را تکذیب کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/spacex-denies-iran-used-starlink-for-military-operations-against-the-us/wgy7h62di){:target="_blank" rel="noopener"}
 - [بازگشت به روش‌های سنتی؛ یک تغییر اساسی در راه مدارس استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/back-to-basics-australian-schools-to-turn-away-from-screens/fdnbgvffr){:target="_blank" rel="noopener"}
-- [رکورد شکنی بازی جی‌تی‌ای شش در روز اول انتشار](https://www.sbs.com.au/language/persian/fa/podcast-episode/gta-6-breaks-records-with-4-billion-milestone/es4y8sg7p){:target="_blank" rel="noopener"}
 
 ---
 
