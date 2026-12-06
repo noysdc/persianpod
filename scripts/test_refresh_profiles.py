@@ -111,6 +111,11 @@ class Extraction(Base):
 class Validation(Base):
     src = R.norm(FEED)
 
+    def test_normalizes_array_shaped_model_response(self):
+        self.assertEqual(R.normalize_model_response(GOOD["sections"]), {"sections": GOOD["sections"]})
+        self.assertEqual(R.normalize_model_response(GOOD), GOOD)
+        self.assertEqual(R.normalize_model_response(None), {"sections": []})
+
     def test_accepts_supported_section(self):
         ok, why = R.validate(GOOD["sections"], self.src, "")
         self.assertEqual(len(ok), 1, why)
