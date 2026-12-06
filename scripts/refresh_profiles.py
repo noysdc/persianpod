@@ -413,6 +413,17 @@ def dispatch(prompt, spec, keys):
     return gemini_call(prompt, keys["gemini"], name)
 
 
+def normalize_model_response(value):
+    """خروجی مدل را به شکل قراردادی دیکشنری تبدیل می‌کند.
+    بعضی پاسخ‌ها آرایه‌ی مستقیمِ بخش‌ها هستند؛ آن‌ها را به sections می‌بریم.
+    """
+    if isinstance(value, dict):
+        return value
+    if isinstance(value, list):
+        return {"sections": value}
+    return {"sections": []}
+
+
 def polish_prompt(prompt, draft):
     return (prompt + "\n\n=== پیش‌نویس فعلی (خروجی دور اول) ===\n"
             + json.dumps(draft, ensure_ascii=False, indent=1)
@@ -759,7 +770,7 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     for i, m in enumerate(live):
         last = i == len(live) - 1
         try:
-            got = generate(prompt, m)
+            got = normalize_model_response(generate(prompt, m))
         except QuotaExceeded:
             dead.add(m)                      # سقف همین مدل پر شد؛ مدل بعدی ادامه می‌دهد
             notes.append(f"{m}: سقف پر شد")
@@ -792,7 +803,7 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
         pm = next((m for m in reversed(live) if m not in dead), used_model)
         try:
             draft = {"sections": sections, "hashtags": (resp or {}).get("hashtags") or []}
-            got = generate(polish_prompt(prompt, draft), pm)
+            got = normalize_model_response(generate(polish_prompt(prompt, draft), pm))
             calls += 1
             secs2, why2 = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
             old_len = sum(len(x["text"]) for x in sections)
