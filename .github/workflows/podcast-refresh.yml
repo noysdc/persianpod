@@ -4,8 +4,8 @@ name: 21 Podcast refresh [auto, daily slice of a 90-day cycle]
 # Secret لازم: GEMINI_API_KEY  (اختیاری: متغیر GEMINI_MODEL یا زنجیره‌ی GEMINI_MODELS)
 run-name: ${{ github.event_name != 'workflow_dispatch' && '🚀 AUTO' || (inputs.mode == 'apply' && '🚀 APPLY → PR' || inputs.mode == 'approve' && '✅ APPROVE tested text → PR' || inputs.mode == 'revert' && '↩️ REVERT → PR' || inputs.mode == 'batches' && '📋 BATCHES' || '🧪 TEST (nothing written)') }} | ${{ inputs.only || 'queue' }}
 on:
-#  schedule:
-#   - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
+  schedule:
+    - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
   workflow_dispatch:
     inputs:
       mode:
