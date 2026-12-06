@@ -26,9 +26,9 @@ published: true
 رادیو مناهج؛ راه نوین دانایی بهترین پادکست تاریخی با اسناد متقن درباره ایران وجهان. Www.radiomanahej.com
 
 ## تازه‌ترین قسمت‌ها
+- [پادپخش سرگذشت عباس میرزا: قسمت ۱ | فرمانده نظامی جنگ‌های ایران و روس](https://s3.castbox.fm/9c/4b/3a/d38f714f8db9b0114e14713af7.mp3){:target="_blank" rel="noopener"}
 - [موزیک انیمه‌ نگهبانان پارس؛ روایتی متفاوت از پادکست جنگ‌نامه](https://s3.castbox.fm/5a/8d/68/b50e854cd98e55ef985f7dd8b9.mp3){:target="_blank" rel="noopener"}
 - [جنگ نامه: قسمت 3 | جنگ ایران و روسیه 1 - دوره اول جنگ های ایران و روسیه](https://s3.castbox.fm/37/18/5a/bb812c4210ae86291746026c1d.mp3){:target="_blank" rel="noopener"}
-- [سرگذشت امام‌قلی‌خان | سردار فاتح هرمز](https://s3.castbox.fm/2c/62/27/1767464eb7954d485288a8bf87.mp3){:target="_blank" rel="noopener"}
 
 ---
 
