@@ -450,7 +450,8 @@ class QueueAndQuota(Base):
                 raise RuntimeError("TimeoutError: read timed out")
             return GOOD
 
-        R.run(self.only("demo,p0"), generate=gen, get_feed=lambda u: feed_root(),
+        args = Namespace(**{**vars(self.args), "only": "demo,p0"})
+        R.run(args, generate=gen, get_feed=lambda u: feed_root(),
               now=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc))
         report = R.REPORT.read_text(encoding="utf-8")
         self.assertIn("❌ خطا (1)", report)
