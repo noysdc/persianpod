@@ -3475,7 +3475,7 @@
     "avg_length": 10,
     "episodes": 86,
     "eps_365": 86,
-    "eps_90": 23,
+    "eps_90": 22,
     "first_at": "2026-07-06",
     "first_year": 1405,
     "last": "1405/09/11",
@@ -3564,8 +3564,8 @@
       0,
       4,
       35,
-      24,
-      14,
+      25,
+      13,
       6,
       3
     ],
@@ -26971,21 +26971,27 @@
     "status": "stopped"
   },
   "frdai-aghtsad": {
-    "avg_gap_days": 2.7,
-    "avg_length": 62,
-    "episodes": 34,
-    "eps_365": 34,
-    "eps_90": 23,
+    "avg_gap_days": 2.8,
+    "avg_length": 63,
+    "episodes": 35,
+    "eps_365": 35,
+    "eps_90": 24,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T07:51:53Z",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T07:51:33Z",
     "last_link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
-    "last_title": "شناسایی سود یا خرید از بیم تورم؛ کدام جریان در بورس دست بالا را دارد؟",
+    "last_title": "سهام ارزان؛ فرصت خرید یا بهای نااطمینانی؟",
     "max_length": 77,
-    "median_length": 63,
+    "median_length": 62,
     "min_length": 48,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/e565003c8ee8d94a/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-06T07:51:33Z",
+        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/e565003c8ee8d94a/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "سهام ارزان؛ فرصت خرید یا بهای نااطمینانی؟"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/389a6b4209be0545/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-01T07:51:53Z",
@@ -27027,15 +27033,15 @@
         "at": "2026-11-10T08:00:06Z",
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/f5a9d7371910f8c9/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "آدرس غلط درباره نرخ بهره؛ تهدید اصلی بورس کجاست؟"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/946dcd97c58fd01e/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-03T08:18:44Z",
-        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/946dcd97c58fd01e/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "از اصلاح سرخ بورس تا سناریوی شاخص ۱۱ میلیونی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T07:51:33Z",
+        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/e565003c8ee8d94a/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
+        "title": "سهام ارزان؛ فرصت خرید یا بهای نااطمینانی؟"
+      },
       {
         "at": "2026-12-01T07:51:53Z",
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/389a6b4209be0545/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -27047,12 +27053,6 @@
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/62775c2dd7be2d8c/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
         "title": "صنعت کارگزاری؛ از تاب‌آوری تا تحول دیجیتال"
-      },
-      {
-        "at": "2026-11-24T07:53:21Z",
-        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/afc855e45a3c3c79/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
-        "title": "بورس ارزنده و نیمه پنهان ریسک‌ها"
       }
     ],
     "recent_30d": [
@@ -27067,7 +27067,7 @@
       11,
       8,
       8,
-      7
+      8
     ],
     "status": "active"
   },
@@ -64587,7 +64587,7 @@
     "avg_gap_days": 2.7,
     "avg_length": 105,
     "episodes": 493,
-    "eps_365": 8,
+    "eps_365": 7,
     "eps_90": 0,
     "first_at": "2020-06-02",
     "first_year": 1399,
