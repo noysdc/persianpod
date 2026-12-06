@@ -216,5 +216,14 @@ jobs:
             fi
           else
             PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
-            { echo ""; echo "### 📬 PR #$PR آماده‌ی بازبینی است"; echo "تا Merge نکنی روی سایت نمی‌رود."; } >> "$GITHUB_STEP_SUMMARY"
+            if [ -n "$PR" ]; then
+              if gh pr merge "$PR" --auto --merge; then
+                { echo ""; echo "### ⏳ درخواست Merge خودکار ثبت شد"; echo "PR #$PR پس از موفقیت همه‌ی بررسی‌های اجباری GitHub به‌صورت خودکار Merge می‌شود."; } >> "$GITHUB_STEP_SUMMARY"
+              else
+                echo "::warning::درخواست Merge خودکار ثبت نشد؛ PR برای بررسی دستی باز می‌ماند."
+                { echo ""; echo "### ⚠️ Merge خودکار فعال نشد"; echo "PR #$PR باز مانده است؛ وضعیت بررسی‌ها و مجوزها را بررسی کن."; } >> "$GITHUB_STEP_SUMMARY"
+              fi
+            else
+              echo "PR بازی برای Merge پیدا نشد."
+            fi
           fi
