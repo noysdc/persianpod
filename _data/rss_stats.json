@@ -5858,8 +5858,8 @@
       0,
       0,
       0,
-      11,
-      14,
+      12,
+      13,
       18,
       11,
       2,
@@ -17884,8 +17884,8 @@
       9,
       5,
       3,
-      5,
-      4,
+      6,
+      3,
       3
     ],
     "status": "active"
@@ -39093,21 +39093,27 @@
     "status": "active"
   },
   "kadi": {
-    "avg_gap_days": 6.6,
-    "avg_length": 15,
-    "episodes": 6,
-    "eps_365": 6,
-    "eps_90": 6,
+    "avg_gap_days": 6.7,
+    "avg_length": 14,
+    "episodes": 7,
+    "eps_365": 7,
+    "eps_90": 7,
     "first_at": "2026-10-26",
     "first_year": 1405,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T14:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/8b238a01-eb0b-41d1-9a09-2d771012790a/play.mp3?v=1",
-    "last_title": "اپیزود ششم - دراز کشیدن بر تخت",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T14:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
+    "last_title": "اپیزود هفتم - بانو",
     "max_length": 22,
-    "median_length": 14,
+    "median_length": 13,
     "min_length": 10,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
+        "at": "2026-12-06T14:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/fe53bdbf-541b-4cf1-9d13-e438700d160d/artwork.jpg?v=1",
+        "t": "اپیزود هفتم - بانو"
+      },
       {
         "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/8b238a01-eb0b-41d1-9a09-2d771012790a/play.mp3?v=1",
         "at": "2026-11-29T14:30:00Z",
@@ -39147,6 +39153,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-06T14:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/fe53bdbf-541b-4cf1-9d13-e438700d160d/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
+        "title": "اپیزود هفتم - بانو"
+      },
+      {
         "at": "2026-11-29T14:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/8b238a01-eb0b-41d1-9a09-2d771012790a/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/8b238a01-eb0b-41d1-9a09-2d771012790a/play.mp3?v=1",
@@ -39157,12 +39169,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/59c7786e-4c7f-47ba-9ef0-0e9e643daff4/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/59c7786e-4c7f-47ba-9ef0-0e9e643daff4/play.mp3?v=1",
         "title": "اپیزود پنجم - آخرین برگ"
-      },
-      {
-        "at": "2026-11-15T07:13:49Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/5f3c42ca-de80-4770-8b70-9bf9f4b414a5/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/5f3c42ca-de80-4770-8b70-9bf9f4b414a5/play.mp3?v=1",
-        "title": "اپیزود چهارم - تهمت"
       }
     ],
     "recent_30d": [
@@ -39177,7 +39183,7 @@
       0,
       0,
       2,
-      4
+      5
     ],
     "status": "active"
   },
@@ -50939,7 +50945,7 @@
       }
     ],
     "recent_30d": [
-      36,
+      35,
       0,
       5,
       0,
@@ -77039,8 +77045,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       2,
       1,
       0,
@@ -99527,8 +99533,8 @@
       2,
       1,
       0,
-      24,
-      17
+      25,
+      16
     ],
     "status": "active"
   },
@@ -104712,8 +104718,8 @@
     ],
     "recent_30d": [
       111,
-      35,
-      73,
+      36,
+      72,
       0,
       0,
       8,
