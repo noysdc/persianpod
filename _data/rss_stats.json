@@ -4793,7 +4793,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -22619,10 +22619,9 @@
     "status": "active"
   },
   "dlzhin": {
-    "avg_gap_days": 359.0,
     "avg_length": 61,
     "episodes": 29,
-    "eps_365": 2,
+    "eps_365": 1,
     "eps_90": 1,
     "first_at": "2024-03-02",
     "first_year": 1402,
@@ -34963,10 +34962,10 @@
     "status": "stopped"
   },
   "hri-patr-ba-lomos": {
-    "avg_gap_days": 29.8,
+    "avg_gap_days": 31.8,
     "avg_length": 92,
     "episodes": 211,
-    "eps_365": 13,
+    "eps_365": 12,
     "eps_90": 2,
     "first_at": "2021-02-25",
     "first_year": 1399,
@@ -104719,10 +104718,10 @@
       0,
       8,
       99,
+      85,
+      102,
       84,
-      103,
-      83,
-      80,
+      79,
       67
     ],
     "status": "active"
