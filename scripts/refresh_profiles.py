@@ -437,7 +437,7 @@ def polish_prompt(prompt, draft):
 - خروجی همان شکل JSON باشد، با quotes عیناً از RSS برای هر بخش.""")
 
 
-def gemini_call(prompt, key, model=MODEL, timeout=120):
+def gemini_call(prompt, key, model=MODEL, timeout=180):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = json.dumps({
         "system_instruction": {"parts": [{"text": system_prompt()}]},
@@ -781,6 +781,10 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
                 notes.append(f"{m}: پیدا نشد")
                 continue
             raise
+        except RuntimeError as e:
+            # timeout / خطای موقت شبکه: مدل بعدی را امتحان کن؛ کل دسته متوقف نشود.
+            notes.append(f"{m}: خطای موقت ({str(e)[:120]})")
+            continue
         calls += 1
         secs, reasons = validate((got or {}).get("sections"), norm(src), norm(body), info["episode_total"])
         total = sum(len(x["text"]) for x in secs)
@@ -798,6 +802,8 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     if not sections and fallback:
         sections, resp, used_model = fallback
     if not sections and calls == 0:
+        if notes and any("خطای موقت" in note for note in notes):
+            return "fetch_error", "پاسخی از مدل دریافت نشد؛ " + "؛ ".join(notes), None, calls
         raise QuotaExceeded("همه‌ی مدل‌ها پر شدند")   # هیچ مدلی جواب نداد
     if sections and POLISH and not offline:
         pm = next((m for m in reversed(live) if m not in dead), used_model)
