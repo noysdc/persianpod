@@ -21840,19 +21840,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 65,
-    "eps_365": 65,
-    "eps_90": 65,
+    "episodes": 66,
+    "eps_365": 66,
+    "eps_90": 66,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep62",
-    "last_title": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟",
+    "last": "1405/09/15",
+    "last_at": "2026-12-06T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep63",
+    "last_title": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488949ecc04d0a226e61a/media.mp3",
+        "at": "2026-12-06T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903227129-5c6cdcd8-482a-4700-a017-3de8e3f36f1d.jpeg",
+        "t": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af4886b9ecc04d0a226e619/media.mp3",
         "at": "2026-12-05T02:30:00Z",
@@ -21894,15 +21900,15 @@
         "at": "2026-11-29T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903086403-319be5cc-6431-4484-9db2-5e62db5e12ca.jpeg",
         "t": "اپیزود ۵۶: چرا فراموش کردنش مثل ترک اعتیاد است؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af487934e77490687d2b954/media.mp3",
-        "at": "2026-11-28T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795809945504-e65a3ddb-7d2d-4a1b-b238-86c811c0ac43.jpeg",
-        "t": "اپیزود ۵۵: در مغز ما هنگام جدایی چه می‌گذرد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-06T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903227129-5c6cdcd8-482a-4700-a017-3de8e3f36f1d.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep63",
+        "title": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟"
+      },
       {
         "at": "2026-12-05T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903210528-decf57be-95dc-4995-ba53-bdd5de868f8d.jpeg",
@@ -21914,12 +21920,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep61",
         "title": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟"
-      },
-      {
-        "at": "2026-12-03T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903172817-aca4b1ff-1de4-4e16-aa0d-6100564bc300.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep60",
-        "title": "اپیزود ۶۰: رابطه را کامل قطع کنم یا نه؟"
       }
     ],
     "recent_30d": [
@@ -21932,7 +21932,7 @@
       0,
       0,
       0,
-      5,
+      6,
       30,
       30
     ],
@@ -64781,7 +64781,7 @@
     "avg_length": 8,
     "episodes": 209,
     "eps_365": 42,
-    "eps_90": 10,
+    "eps_90": 9,
     "first_at": "2019-02-11",
     "first_year": 1397,
     "last": "1405/09/09",
@@ -64870,8 +64870,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       1,
       4
     ],
