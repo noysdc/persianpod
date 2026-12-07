@@ -1,7 +1,9 @@
 name: 04 Build draft pages [auto, daily]
 on:
   schedule:
-    - cron: "17 2 * * *"      # هر روز ۰۲:۱۷ UTC = ۰۵:۴۷ تهران (دقیقه‌ی غیرشلوغ؛ ساعت‌های رند گاهی اجرا نمی‌شوند)
+    - cron: "17 2 * * *"      # اجرای اصلی: ۰۲:۱۷ UTC = ۰۵:۴۷ ایران
+    - cron: "47 2 * * *"      # نوبت پشتیبان: ۰۶:۱۷ ایران، اگر اجرای موفق امروز ثبت نشده باشد
+    - cron: "17 3 * * *"      # نوبت پشتیبان دوم: ۰۶:۴۷ ایران، اگر اجرای موفق امروز ثبت نشده باشد
   workflow_dispatch:
     inputs:
       mode:
@@ -29,7 +31,35 @@ concurrency:
   group: pi-build-pages
   cancel-in-progress: false
 jobs:
+  daily_guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - name: جلوگیری از اجرای تکراری ساخت صفحه‌ها
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TODAY=$(date -u +%F)
+          COUNT=$(gh run list --workflow pi-build-pages.yml --event schedule --status success --limit 30 --json createdAt | jq --arg today "$TODAY" '[.[] | select(.createdAt | startswith($today))] | length')
+          if [ "$COUNT" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "امروز یک اجرای موفق ساخت صفحه ثبت شده؛ نوبت پشتیبان رد می‌شود."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "اجرای موفقی برای امروز نیست؛ ساخت صفحه‌ها شروع می‌شود."
+          fi
+
   build:
+    needs: daily_guard
+    if: needs.daily_guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
