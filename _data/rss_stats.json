@@ -25018,21 +25018,27 @@
     "status": "stopped"
   },
   "farsi-okr": {
-    "avg_gap_days": 16.7,
+    "avg_gap_days": 16.5,
     "avg_length": 23,
-    "episodes": 71,
-    "eps_365": 22,
-    "eps_90": 5,
+    "episodes": 72,
+    "eps_365": 23,
+    "eps_90": 6,
     "first_at": "2024-12-30",
     "first_year": 1403,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T01:30:00Z",
-    "last_link": "https://shows.acast.com/okr/episodes/6b03c1c3987015224067ad5a",
-    "last_title": "دست نامرئی قویتر از دست پنهان",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T01:30:00Z",
+    "last_link": "https://shows.acast.com/okr/episodes/6b138a2a4ffd8682d0ce1cc8",
+    "last_title": "نسلی که نمیخواهد مدیر باشد",
     "max_length": 37,
     "median_length": 22,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/676edd4b2472a043c01b942a/e/6b138a2a4ffd8682d0ce1cc8/media.mp3",
+        "at": "2026-12-07T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1796441680205-449b652d-5844-44d8-af46-ddfde1461837.jpeg",
+        "t": "نسلی که نمیخواهد مدیر باشد"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/676edd4b2472a043c01b942a/e/6b03c1c3987015224067ad5a/media.mp3",
         "at": "2026-11-24T01:30:00Z",
@@ -25074,15 +25080,15 @@
         "at": "2026-08-24T01:30:00Z",
         "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1786686297232-8fe4d878-f7c3-485c-9169-c17e79ef0be3.jpeg",
         "t": "معمای مونتی هال | آیا حاضرید در را عوض کنید؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/676edd4b2472a043c01b942a/e/6a7ab8375a90490c342236bc/media.mp3",
-        "at": "2026-08-17T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1786425902758-b06d8f88-37b5-442c-bc0f-203d83c99dc2.jpeg",
-        "t": "چهار تیپ شخصیت در سازمان و نحوه تعامل با آنها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1796441680205-449b652d-5844-44d8-af46-ddfde1461837.jpeg",
+        "link": "https://shows.acast.com/okr/episodes/6b138a2a4ffd8682d0ce1cc8",
+        "title": "نسلی که نمیخواهد مدیر باشد"
+      },
       {
         "at": "2026-11-24T01:30:00Z",
         "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1795408194602-c03f0a08-f1c9-4f47-8683-e9aa95ff6fb5.jpeg",
@@ -25094,12 +25100,6 @@
         "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1793771498825-01b6bd50-81bd-4da9-842f-8534a7bcdb46.jpeg",
         "link": "https://shows.acast.com/okr/episodes/6aeac833f7e4924fb7ce9d14",
         "title": "تصمیم های دقیق اما اشتباه"
-      },
-      {
-        "at": "2026-10-19T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/676edd4b2472a043c01b942a/1792212335936-d10eacf7-3cf5-4cbb-ade2-ab204e329175.jpeg",
-        "link": "https://shows.acast.com/okr/episodes/6ad2fe477c5c47f85e2bf455",
-        "title": "پشت صحنه مدیریت گوگل (بخش آخر)"
       }
     ],
     "recent_30d": [
@@ -25114,7 +25114,7 @@
       4,
       1,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -43615,8 +43615,8 @@
       3,
       2,
       4,
-      4,
       5,
+      4,
       6,
       5,
       6,
@@ -53521,8 +53521,8 @@
       31,
       22,
       30,
-      25,
-      28,
+      26,
+      27,
       25,
       27,
       30,
@@ -58616,20 +58616,26 @@
   },
   "nashta": {
     "avg_gap_days": 1.8,
-    "avg_length": 33,
-    "episodes": 388,
-    "eps_365": 204,
-    "eps_90": 89,
+    "avg_length": 32,
+    "episodes": 389,
+    "eps_365": 205,
+    "eps_90": 90,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/15-1405az",
-    "last_title": "یکشنبه 15 آذر 1405",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T01:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/16091405",
+    "last_title": "دوشنبه 16 آبان 1405",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b15cb9f27e57e40695133c5/media.mp3",
+        "at": "2026-12-07T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796588872463-335e4db4-63b3-4a4a-bc3d-fecc5c4414c5.jpeg",
+        "t": "دوشنبه 16 آبان 1405"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b14949f4bdd874553586d15/media.mp3",
         "at": "2026-12-06T01:30:00Z",
@@ -58671,15 +58677,15 @@
         "at": "2026-11-30T03:29:10Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796009145943-b8b2f64c-d278-4cbf-a186-d977f55fc6f2.jpeg",
         "t": "دوشنبه 9 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b0b44f35f6c1ebda2449753/media.mp3",
-        "at": "2026-11-29T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1795900595483-7dd96ff2-6953-400a-9648-2bf471aa291b.jpeg",
-        "t": "یکشنبه 8 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796588872463-335e4db4-63b3-4a4a-bc3d-fecc5c4414c5.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/16091405",
+        "title": "دوشنبه 16 آبان 1405"
+      },
       {
         "at": "2026-12-06T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796510823233-46ae43b1-aa81-4939-a1c2-3686dca47b95.jpeg",
@@ -58691,12 +58697,6 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796420724154-94b3067d-680b-4ba6-97d0-a50d163115e5.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/a14-1405z",
         "title": "شنبه 14 آذر 1405- اپیزود ویژه: شینوبی"
-      },
-      {
-        "at": "2026-12-03T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796252552168-b1de5f2b-79ea-45fd-b4ea-82a2a690cea1.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/a12-1405z",
-        "title": "پنجشنبه 12 آذر 1405"
       }
     ],
     "recent_30d": [
