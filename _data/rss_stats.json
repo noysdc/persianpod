@@ -11164,21 +11164,27 @@
     "status": "active"
   },
   "baran": {
-    "avg_gap_days": 11.8,
+    "avg_gap_days": 12.0,
     "avg_length": 36,
-    "episodes": 74,
-    "eps_365": 7,
-    "eps_90": 7,
+    "episodes": 75,
+    "eps_365": 8,
+    "eps_90": 8,
     "first_at": "2022-05-21",
     "first_year": 1401,
-    "last": "1405/09/02",
-    "last_at": "2026-11-23T04:24:24Z",
-    "last_link": "https://shows.acast.com/baran-or-brn/episodes/6b01db394f7f96174d1e860c",
-    "last_title": "اپیزود هفتم: شیب لغزنده",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T02:30:00Z",
+    "last_link": "https://shows.acast.com/baran-or-brn/episodes/6b10f832887354fcc3c7c835",
+    "last_title": "اپیزود هشتم: ترس از لویاتان",
     "max_length": 62,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/6b10f832887354fcc3c7c835/media.mp3",
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1796273368185-c978a3dd-4100-4042-9547-3f54350a56a4.jpeg",
+        "t": "اپیزود هشتم: ترس از لویاتان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/6b01db394f7f96174d1e860c/media.mp3",
         "at": "2026-11-23T04:24:24Z",
@@ -11220,15 +11226,15 @@
         "at": "2026-09-13T03:30:00Z",
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1789178192599-f9c314e0-f91d-4af6-8438-8b53f943ff65.jpeg",
         "t": "اپیزود اول: معرفی فصل چهار"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/68c63d07ac97a487df96641f/media.mp3",
-        "at": "2025-09-15T03:00:00Z",
-        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1757822152420-b68dff72-f138-4309-8bc3-54ce49be2b33.jpeg",
-        "t": "اپیزود شانزدهم: اطلاعیه دوره جهش 4 و دوره جریان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1796273368185-c978a3dd-4100-4042-9547-3f54350a56a4.jpeg",
+        "link": "https://shows.acast.com/baran-or-brn/episodes/6b10f832887354fcc3c7c835",
+        "title": "اپیزود هشتم: ترس از لویاتان"
+      },
       {
         "at": "2026-11-23T04:24:24Z",
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1795228259111-2e277ec5-feee-44d8-9f41-882c9fd22f54.jpeg",
@@ -11240,12 +11246,6 @@
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1793943808697-ecc1f3d3-83e7-4672-8e19-9d45fdd3c118.jpeg",
         "link": "https://shows.acast.com/baran-or-brn/episodes/6aed6fa32cf7bf4244877827",
         "title": "اپیزود ششم: چطور لویاتان را مهار کنیم؟"
-      },
-      {
-        "at": "2026-10-26T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1790724643152-ab81a69c-fe77-401c-8be5-c4861ccd4b80.jpeg",
-        "link": "https://shows.acast.com/baran-or-brn/episodes/6abc4b33e1bd8d0f19b88dbe",
-        "title": "اپیزود پنجم: دولت قدرتمند یا هنجارها؟"
       }
     ],
     "recent_30d": [
@@ -11260,7 +11260,7 @@
       0,
       3,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -21840,19 +21840,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 66,
-    "eps_365": 66,
-    "eps_90": 66,
+    "episodes": 67,
+    "eps_365": 67,
+    "eps_90": 67,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep63",
-    "last_title": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep64",
+    "last_title": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488b9a488395af34a5bdf/media.mp3",
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903272931-57f0ec45-3323-49a9-ac8c-d021fa04e807.jpeg",
+        "t": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488949ecc04d0a226e61a/media.mp3",
         "at": "2026-12-06T02:30:00Z",
@@ -21894,15 +21900,15 @@
         "at": "2026-11-30T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903109961-5f69442a-c96a-48ac-bb72-4b595e095f2a.jpeg",
         "t": "اپیزود ۵۷: بعد از شکست عاطفی چه کنیم تا زودتر خوب شویم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af487bbb34b266fc969c1c5/media.mp3",
-        "at": "2026-11-29T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903086403-319be5cc-6431-4484-9db2-5e62db5e12ca.jpeg",
-        "t": "اپیزود ۵۶: چرا فراموش کردنش مثل ترک اعتیاد است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903272931-57f0ec45-3323-49a9-ac8c-d021fa04e807.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep64",
+        "title": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟"
+      },
       {
         "at": "2026-12-06T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903227129-5c6cdcd8-482a-4700-a017-3de8e3f36f1d.jpeg",
@@ -21914,12 +21920,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903210528-decf57be-95dc-4995-ba53-bdd5de868f8d.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep62",
         "title": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟"
-      },
-      {
-        "at": "2026-12-04T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep61",
-        "title": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟"
       }
     ],
     "recent_30d": [
@@ -64789,20 +64789,26 @@
   },
   "podcast-ain-rozha": {
     "avg_gap_days": 8.5,
-    "avg_length": 8,
-    "episodes": 209,
-    "eps_365": 42,
-    "eps_90": 9,
+    "avg_length": 9,
+    "episodes": 210,
+    "eps_365": 43,
+    "eps_90": 10,
     "first_at": "2019-02-11",
     "first_year": 1397,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T02:30:00Z",
-    "last_link": "https://share.transistor.fm/s/fd6f7445",
-    "last_title": "وب‌سایت نشریۀ «به سوی جهانی بهتر»",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T02:30:00Z",
+    "last_link": "https://share.transistor.fm/s/6c39e3b9",
+    "last_title": "در آستانه روز جهانی حقوق بشر",
     "max_length": 45,
     "median_length": 6,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://media.transistor.fm/6c39e3b9/d10b4087.mp3",
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://img.transistorcdn.com/6nC7nWD2gFwB0ApIjmr94VXHplm-yKm7xelSNEt7D4E/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wN2Nj/MWFlM2YyZGQxOGJi/Mjk1ZTYyMjQ0MjU2/MDQ1Zi5qcGc.jpg",
+        "t": "در آستانه روز جهانی حقوق بشر"
+      },
       {
         "a": "https://media.transistor.fm/fd6f7445/11e1aca6.mp3",
         "at": "2026-11-30T02:30:00Z",
@@ -64844,15 +64850,15 @@
         "at": "2026-09-28T02:30:00Z",
         "i": "https://img.transistorcdn.com/uCvb2REKba1wlCFJgZCZrcwmMGVE830l2FLyGxhkL58/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81ZDFl/NDQ1NWY1MzI3Y2Ez/ZjQxYjJjOGNmZDU3/NmZhYS5qcGc.jpg",
         "t": "روز جهانی دسترسی به اطلاعات"
-      },
-      {
-        "a": "https://media.transistor.fm/70c44659/948c72be.mp3",
-        "at": "2026-09-21T02:30:00Z",
-        "i": "https://img.transistorcdn.com/WuRoMX9rE4_QoqZL5u5JjlMvOYbRdzS_Z-GiLgqk4FQ/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNDI1/OTgxMGJjMWJhOTVl/M2M2NTcwMTNiZDQ0/NWQxYy5qcGc.jpg",
-        "t": "روز جهانی صلح"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://img.transistorcdn.com/6nC7nWD2gFwB0ApIjmr94VXHplm-yKm7xelSNEt7D4E/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wN2Nj/MWFlM2YyZGQxOGJi/Mjk1ZTYyMjQ0MjU2/MDQ1Zi5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/6c39e3b9",
+        "title": "در آستانه روز جهانی حقوق بشر"
+      },
       {
         "at": "2026-11-30T02:30:00Z",
         "i": "https://img.transistorcdn.com/WMfG740sqxYSwgxpAbAlCD6d_aMOmDU_sqnD72GB2Jk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS85NDM4/MWM0MWMyNTFlN2E4/YmJkMGZjMDhhOWQw/ZWQ4Mi5qcGc.jpg",
@@ -64864,12 +64870,6 @@
         "i": "https://img.transistorcdn.com/c7FBgu0eMGx51zq90N_-5hXs3ZkYNn5BdgstMdHIKRw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS84NDQ0/Yzg0ZDI3MjZjMDlj/OGM5OTMwNzhiZGI4/ZjJlYS5qcGc.jpg",
         "link": "https://share.transistor.fm/s/48fc1c0a",
         "title": "سازمان ملل بار دیگر نقض حقوق بشر در ایران و تشدید آزار و سرکوب جامعه بهایی را محکوم کرد."
-      },
-      {
-        "at": "2026-11-16T02:30:00Z",
-        "i": "https://img.transistorcdn.com/tnzH7LmqwqulIKjASsIIhpA4oif8kX4oIJhmlpwvTfc/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81MDNk/YTg2ODcxYWRjMWQ0/NTk4NTRkY2RjNTk4/ZTliNC5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/2d0a283d",
-        "title": "روز جهانی مدارا"
       }
     ],
     "recent_30d": [
@@ -64884,7 +64884,7 @@
       5,
       4,
       1,
-      4
+      5
     ],
     "status": "active"
   },
@@ -80014,21 +80014,27 @@
     "status": "active"
   },
   "podcast-skhnrani": {
-    "avg_gap_days": 10.2,
+    "avg_gap_days": 10.1,
     "avg_length": 12,
-    "episodes": 248,
-    "eps_365": 36,
-    "eps_90": 5,
+    "episodes": 249,
+    "eps_365": 37,
+    "eps_90": 6,
     "first_at": "2019-02-18",
     "first_year": 1397,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T02:30:00Z",
-    "last_link": "https://share.transistor.fm/s/642b6b72",
-    "last_title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران - (بخش۲)",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T02:30:00Z",
+    "last_link": "https://share.transistor.fm/s/729e0bb7",
+    "last_title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۳)",
     "max_length": 45,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://media.transistor.fm/729e0bb7/c5e1dc3d.mp3",
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://img.transistorcdn.com/J44tSo2_qBajBRvwgCIjsOIUODTlohTCEz58mHl61YE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yMWFj/MTAxNmM0NjdmOGNm/Y2IxMjczOTZhMTk2/ZjEyNy5qcGc.jpg",
+        "t": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۳)"
+      },
       {
         "a": "https://media.transistor.fm/642b6b72/bd0582cd.mp3",
         "at": "2026-11-30T02:30:00Z",
@@ -80070,15 +80076,15 @@
         "at": "2026-08-31T02:30:00Z",
         "i": "https://img.transistorcdn.com/gsIpzt8_CTaFY3yftVUpNwZaIT1F4mX9MqsZZUcikmo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kMDBh/NTUzMDRmNDdhMWEz/YmE1NDhiYmE1OTVi/NTFjOS5qcGc.jpg",
         "t": "مشارکت بهائیان در پیشبرد فرهنگ صلح (بخش ۱)"
-      },
-      {
-        "a": "https://media.transistor.fm/6062e5ed/9e4467fa.mp3",
-        "at": "2026-08-24T02:30:00Z",
-        "i": "https://img.transistorcdn.com/ZAGBYnwOYdLRAioAdoRMZjr6foiRYu_ov8-0-0Y_rEc/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82NTYx/Zjc2NDMwYWM5ZTZi/NTBjYTU4YWJmMGNi/Zjk5Ny5qcGc.jpg",
-        "t": "هویت روح؛ چگونه موسیقی خلاقیت را برمی‌انگیزد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T02:30:00Z",
+        "i": "https://img.transistorcdn.com/J44tSo2_qBajBRvwgCIjsOIUODTlohTCEz58mHl61YE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yMWFj/MTAxNmM0NjdmOGNm/Y2IxMjczOTZhMTk2/ZjEyNy5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/729e0bb7",
+        "title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۳)"
+      },
       {
         "at": "2026-11-30T02:30:00Z",
         "i": "https://img.transistorcdn.com/UGGZrbn_cSaQJbv2ahG_CxCw27UaZMz8_k4JuY3bReo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hZmNh/Y2VkNWY3ZGJjMmFl/ZjVjMDYwZGIzOWIz/ODRmZC5qcGc.jpg",
@@ -80090,12 +80096,6 @@
         "i": "https://img.transistorcdn.com/ziFw3Z-doFWq0ysq1bxFnUUtWuUA3VDkzlfH7LqS1Co/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wMWVk/ZDI4NDEwOWM4YTg3/N2M1MDBlNGYxMjcy/NTYzOC5qcGc.jpg",
         "link": "https://share.transistor.fm/s/d9a4171f",
         "title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۱)"
-      },
-      {
-        "at": "2026-11-16T02:30:00Z",
-        "i": "https://img.transistorcdn.com/hZD_CBhExDdizXa1MkBlovUfsV2HeBVnGErADIZZrWg/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNDMz/OGFlYmM1NGZmMjkz/MTVmNjY1OWRmZjgy/NjdmMy5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/f2d32878",
-        "title": "نقش فعال جامعه بهائی در روند تدوین «اعلامیه جهانی حقوق بشر» ۱۹۴۶ - ۱۹۴۸- ق۳"
       }
     ],
     "recent_30d": [
@@ -80110,7 +80110,7 @@
       5,
       0,
       1,
-      4
+      5
     ],
     "status": "active"
   },
