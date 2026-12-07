@@ -72873,10 +72873,10 @@
     "status": "stopped"
   },
   "podcast-hoadari-prspolis": {
-    "avg_gap_days": 12.9,
+    "avg_gap_days": 13.3,
     "avg_length": 44,
     "episodes": 69,
-    "eps_365": 29,
+    "eps_365": 28,
     "eps_90": 14,
     "first_at": "2025-01-19",
     "first_year": 1403,
@@ -106892,19 +106892,25 @@
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
     "avg_length": 20,
-    "episodes": 446,
-    "eps_365": 257,
-    "eps_90": 97,
+    "episodes": 447,
+    "eps_365": 258,
+    "eps_90": 98,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T12:30:00Z",
-    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b0fd3fdb0dda5c66c3a5476",
-    "last_title": "مدیتیشن| مدیتیشن رفع خستگی روز دریافت آرامش عمیق",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T03:30:00Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b0fc594fae4fdba03afb2e6",
+    "last_title": "مدیتیشن انتخاب فرکانس بقیه‌ی روز✨مدیتیشن آرامش و انرژی",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0fc594fae4fdba03afb2e6/media.mp3",
+        "at": "2026-12-07T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796195517224-f48b1d7d-f58a-4af7-937b-4371f38666d4.jpeg",
+        "t": "مدیتیشن انتخاب فرکانس بقیه‌ی روز✨مدیتیشن آرامش و انرژی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0fd3fdb0dda5c66c3a5476/media.mp3",
         "at": "2026-12-05T12:30:00Z",
@@ -106946,15 +106952,15 @@
         "at": "2026-11-29T17:32:36Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795971104498-8a850646-3c43-4d1c-b8df-54144741b00e.jpeg",
         "t": "یک شب دنج پاییزی تا رسیدن کریسمس 🍂 | موسیقی جَز، باران و صدای دلنشین شومینه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0aead31318d7444c0c238c/media.mp3",
-        "at": "2026-11-28T15:07:43Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1795877132151-b04bce04-c126-4ce0-9fed-4a88426b0589.jpeg",
-        "t": ": اگر آخرین بار بود... | مدیتیشن عمیق و حضور"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796195517224-f48b1d7d-f58a-4af7-937b-4371f38666d4.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b0fc594fae4fdba03afb2e6",
+        "title": "مدیتیشن انتخاب فرکانس بقیه‌ی روز✨مدیتیشن آرامش و انرژی"
+      },
       {
         "at": "2026-12-05T12:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796198874921-63e18248-193a-4f4a-a583-17656f83fd3c.jpeg",
@@ -106966,12 +106972,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1793687886715-f1ec662b-0ab7-48ff-bdc4-5bbb1355acc1.jpeg",
         "link": "https://shows.acast.com/tamrinemeditation/episodes/6ae97c2ca9e4dcb72542745b",
         "title": "جملات تاکیدی خواب عمیق آرامش قبل از خواب"
-      },
-      {
-        "at": "2026-12-03T08:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796117942168-eedf96c1-47de-4890-b35b-eee49c44a9a8.jpeg",
-        "link": "https://youtu.be/Jr1hKV2zTHk",
-        "title": "پاکسازی و سبکی ذهن مدیتیشن✨ | مدیتیشن آرامش درون"
       }
     ],
     "recent_30d": [
@@ -106986,7 +106986,7 @@
       44,
       41,
       25,
-      31
+      32
     ],
     "status": "active"
   },
