@@ -36,6 +36,13 @@
    "index_title": "60 ثانیه کتاب"
   },
   {
+   "file": "Junoonpodcast.md",
+   "dir": "_podcasts",
+   "pi_id": 1801153,
+   "how": "url",
+   "index_title": "پادکست جنون Junoonpodcast"
+  },
+  {
    "file": "Self-growth-Podcast.md",
    "dir": "_podcasts",
    "pi_id": 6863043,
@@ -1287,6 +1294,13 @@
    "pi_id": 2955607,
    "how": "url",
    "index_title": "Cafe Mim کافه میم"
+  },
+  {
+   "file": "camper.md",
+   "dir": "_podcasts",
+   "pi_id": 7218666,
+   "how": "url",
+   "index_title": "Camper | کمپر"
   },
   {
    "file": "channelb.md",
@@ -4544,6 +4558,13 @@
    "index_title": "مزامیر - mazamir"
   },
   {
+   "file": "naaji.md",
+   "dir": "_podcasts",
+   "pi_id": 891210,
+   "how": "title",
+   "index_title": "Naaji | ناجـی"
+  },
+  {
    "file": "nadr-nadrpor.md",
    "dir": "_podcasts",
    "pi_id": 7202647,
@@ -4784,9 +4805,9 @@
   {
    "file": "one-thousand-and-one-nights.md",
    "dir": "_podcasts",
-   "pi_id": 8102995,
-   "how": "title",
-   "index_title": "هزار و یک شب"
+   "pi_id": 8144810,
+   "how": "url",
+   "index_title": "افسانه هزار و یک شب"
   },
   {
    "file": "osl-nioz-soti.md",
@@ -5732,13 +5753,6 @@
    "pi_id": 7061516,
    "how": "url",
    "index_title": "Radepa|پادکست جنایی ردپا"
-  },
-  {
-   "file": "podcast-jnon.md",
-   "dir": "_podcasts",
-   "pi_id": 6330142,
-   "how": "url",
-   "index_title": "پادکست جنون"
   },
   {
    "file": "podcast-jor-digr.md",
@@ -7241,8 +7255,8 @@
   {
    "file": "roanshnasi-dktr-hlakoii.md",
    "dir": "_podcasts",
-   "pi_id": 4673488,
-   "how": "url",
+   "pi_id": 7122518,
+   "how": "title",
    "index_title": "روانشناسی دکتر هلاکویی"
   },
   {
@@ -7773,9 +7787,9 @@
   {
    "file": "shenakht.md",
    "dir": "_podcasts",
-   "pi_id": 2064482,
-   "how": "title",
-   "index_title": "شناخت – کلیسای ایرانیان شمال لندن"
+   "pi_id": 8107558,
+   "how": "url",
+   "index_title": "پادکست روانشناسی شناخت | Shenakht"
   },
   {
    "file": "shercast.md",
@@ -8560,6 +8574,251 @@
    "pi_id": 3433193,
    "how": "url",
    "index_title": "زندگی شاد روزانه با جویس مایر"
+  },
+  {
+   "file": "airan-dr-gzr-zman-nmaish-tarikh-airan.md",
+   "dir": "_drafts",
+   "pi_id": 6593226,
+   "how": "url",
+   "index_title": "ایران در گذر زمان (نمایشِ تاریخ ایران)"
+  },
+  {
+   "file": "alamh-mroji-sbzoari.md",
+   "dir": "_drafts",
+   "pi_id": 5317249,
+   "how": "url",
+   "index_title": "علامه مروجی سبزواری"
+  },
+  {
+   "file": "amroz-chh-rozih.md",
+   "dir": "_drafts",
+   "pi_id": 6623012,
+   "how": "url",
+   "index_title": "امروز چه روزیه؟"
+  },
+  {
+   "file": "arbab-hlghh-ha-habit.md",
+   "dir": "_drafts",
+   "pi_id": 1639373,
+   "how": "url",
+   "index_title": "silmarillion_podcast|ارباب حلقه ها + هابیت"
+  },
+  {
+   "file": "bookcast-ktab-soti.md",
+   "dir": "_drafts",
+   "pi_id": 1861760,
+   "how": "url",
+   "index_title": "BoOKCaST- کتاب صوتی"
+  },
+  {
+   "file": "dadar.md",
+   "dir": "_drafts",
+   "pi_id": 3304054,
+   "how": "url",
+   "index_title": "دادار"
+  },
+  {
+   "file": "danshkd-kochk-ktab-mghds-farsi.md",
+   "dir": "_drafts",
+   "pi_id": 3069380,
+   "how": "url",
+   "index_title": "دانشکدۀ کوچک کتاب مقدس (Farsi)"
+  },
+  {
+   "file": "excoino-akskoino.md",
+   "dir": "_drafts",
+   "pi_id": 4474178,
+   "how": "url",
+   "index_title": "excoino اکسکوینو"
+  },
+  {
+   "file": "frhng-asil-airan-the-original-culture-of-iran.md",
+   "dir": "_drafts",
+   "pi_id": 3527965,
+   "how": "url",
+   "index_title": "فرهنگ اصیل ایران / The original culture of Iran"
+  },
+  {
+   "file": "ghasedaksheno-podcastpadkst-ghasdk-shno.md",
+   "dir": "_drafts",
+   "pi_id": 2660096,
+   "how": "url",
+   "index_title": "Ghasedaksheno Podcastپادکست قاصدک‌شنو"
+  },
+  {
+   "file": "gosh-niosh-hai-dktr-shiri.md",
+   "dir": "_drafts",
+   "pi_id": 743831,
+   "how": "url",
+   "index_title": "گوش نیوش های دکتر شیری"
+  },
+  {
+   "file": "interpretation-of-quran-with-ali-behzadnia-tfsir-soti.md",
+   "dir": "_drafts",
+   "pi_id": 224379,
+   "how": "url",
+   "index_title": "Interpretation of Quran with Ali Behzadnia تفسير صوتي قرآن با علي بهزادنيا"
+  },
+  {
+   "file": "khanh-akhlagh-pzhohan-joan.md",
+   "dir": "_drafts",
+   "pi_id": 5848171,
+   "how": "url",
+   "index_title": "خانه اخلاق پژوهان جوان"
+  },
+  {
+   "file": "kimiai-aagahi-ghhrman-dron-padkst.md",
+   "dir": "_drafts",
+   "pi_id": 3405415,
+   "how": "url",
+   "index_title": "کیمیای آگاهی (قهرمان درون ) پادکست"
+  },
+  {
+   "file": "ktab-khoani-ba-ali-sfri.md",
+   "dir": "_drafts",
+   "pi_id": 6617759,
+   "how": "url",
+   "index_title": "کتاب خوانی با علی صفری"
+  },
+  {
+   "file": "ktab-khoani.md",
+   "dir": "_drafts",
+   "pi_id": 2485022,
+   "how": "url",
+   "index_title": "کتاب خوانی"
+  },
+  {
+   "file": "mstfi-nik-aghbal.md",
+   "dir": "_drafts",
+   "pi_id": 3506123,
+   "how": "url",
+   "index_title": "مصطفی نیک‌اقبال"
+  },
+  {
+   "file": "nan-rozanh.md",
+   "dir": "_drafts",
+   "pi_id": 4299145,
+   "how": "url",
+   "index_title": "نان روزانه"
+  },
+  {
+   "file": "piadh-ro.md",
+   "dir": "_drafts",
+   "pi_id": 4723390,
+   "how": "url",
+   "index_title": "پیاده رو"
+  },
+  {
+   "file": "podcast-fotbali-radio-aafsaid.md",
+   "dir": "_drafts",
+   "pi_id": 844565,
+   "how": "url",
+   "index_title": "Radio Offside | پادکست فوتبالی رادیو آفساید"
+  },
+  {
+   "file": "podcast-ghraani-mhfl.md",
+   "dir": "_drafts",
+   "pi_id": 6927778,
+   "how": "url",
+   "index_title": "پادکست قرآنی محفل"
+  },
+  {
+   "file": "podcast-khoansh-shorom.md",
+   "dir": "_drafts",
+   "pi_id": 6911305,
+   "how": "url",
+   "index_title": "پادکست خوانش شوروم"
+  },
+  {
+   "file": "popcorn-talk-papkorn-tak.md",
+   "dir": "_drafts",
+   "pi_id": 1887386,
+   "how": "url",
+   "index_title": "Popcorn Talk (پاپکورن تاک)"
+  },
+  {
+   "file": "radio-afgh-korosh.md",
+   "dir": "_drafts",
+   "pi_id": 1836715,
+   "how": "url",
+   "index_title": "okcsRadio | رادیو افق کوروش"
+  },
+  {
+   "file": "radio-nosan.md",
+   "dir": "_drafts",
+   "pi_id": 6016119,
+   "how": "url",
+   "index_title": "رادیو نوسان"
+  },
+  {
+   "file": "radio-plak-34.md",
+   "dir": "_drafts",
+   "pi_id": 1221309,
+   "how": "url",
+   "index_title": "رادیو پلاک ۳۴ | رادیو تصور"
+  },
+  {
+   "file": "radio-prspolis.md",
+   "dir": "_drafts",
+   "pi_id": 1800057,
+   "how": "url",
+   "index_title": "رادیو پرسپولیس"
+  },
+  {
+   "file": "radio-ri-ra.md",
+   "dir": "_drafts",
+   "pi_id": 3924428,
+   "how": "url",
+   "index_title": "رادیو ری‌را | RadioRira"
+  },
+  {
+   "file": "shahpod-shah-pad.md",
+   "dir": "_drafts",
+   "pi_id": 5848367,
+   "how": "url",
+   "index_title": "Shahpod.      شاه پاد"
+  },
+  {
+   "file": "shboks.md",
+   "dir": "_drafts",
+   "pi_id": 4798870,
+   "how": "url",
+   "index_title": "شَبوکس"
+  },
+  {
+   "file": "signal.md",
+   "dir": "_drafts",
+   "pi_id": 1192326,
+   "how": "url",
+   "index_title": "سیگنال | signal"
+  },
+  {
+   "file": "slamtip.md",
+   "dir": "_drafts",
+   "pi_id": 6947732,
+   "how": "url",
+   "index_title": "سلامتیپ | salamatip"
+  },
+  {
+   "file": "thran-askin.md",
+   "dir": "_drafts",
+   "pi_id": 1157509,
+   "how": "url",
+   "index_title": "تهران اسکین"
+  },
+  {
+   "file": "titr-aol-ba-frdad-frhzad.md",
+   "dir": "_drafts",
+   "pi_id": 3578485,
+   "how": "url",
+   "index_title": "The Lead with Fardad Farahzad | تیتر اول با فرداد فرحزاد"
+  },
+  {
+   "file": "toronto-book-club-kanon-ktab-tornto.md",
+   "dir": "_drafts",
+   "pi_id": 2936296,
+   "how": "url",
+   "index_title": "Toronto Book Club (‫کانون کتاب تورنتو‬‎)"
   },
   {
    "file": "24-with-fardad-farahzad-24-ba-frdad-frhzad.md",
@@ -10250,11 +10509,6 @@
    "file": "ismcast.md",
    "dir": "_podcasts",
    "title": "ایسم کست"
-  },
-  {
-   "file": "naaji.md",
-   "dir": "_podcasts",
-   "title": "ناجی"
   },
   {
    "file": "podcast-sndogh.md",
