@@ -58711,7 +58711,7 @@
       24,
       30,
       30,
-      29
+      30
     ],
     "status": "active"
   },
@@ -82688,19 +82688,25 @@
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
     "avg_length": 202,
-    "episodes": 168,
-    "eps_365": 168,
-    "eps_90": 168,
+    "episodes": 169,
+    "eps_365": 169,
+    "eps_90": 169,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T21:47:43Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Djafroudi--Kazem-e3tmibm",
-    "last_title": "Djafroudi, Kazem",
-    "max_length": 251,
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T01:25:50Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Djam--Fereydoun-e3tms69",
+    "last_title": "Djam, Fereydoun",
+    "max_length": 258,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/130821769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd9b74a9d-f877-016d-168c-225cc5033da2.mp3",
+        "at": "2026-12-07T01:25:50Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796606592976-e597236b0de668.jpg",
+        "t": "Djam, Fereydoun"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/130811702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F40a24fb1-fbe4-1a2c-6b30-ba0f291267ce.mp3",
         "at": "2026-12-06T21:47:43Z",
@@ -82742,15 +82748,15 @@
         "at": "2026-12-02T01:19:10Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174228452-a0e64ce34d674.jpg",
         "t": "Pichdad, Amir Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130489070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2Fd0dab760-eb9f-0df4-8e32-d400d7d3e404.mp3",
-        "at": "2026-12-02T01:16:51Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174059470-a1d9bdab8d9a58.jpg",
-        "t": "Pichdad, Amir Part 1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T01:25:50Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796606592976-e597236b0de668.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Djam--Fereydoun-e3tms69",
+        "title": "Djam, Fereydoun"
+      },
       {
         "at": "2026-12-06T21:47:43Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796593598169-41e45619ab31a8.jpg",
@@ -82762,12 +82768,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796593504111-8beb1632e90d58.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Amirazizi--Sadegh-e3tmi8k",
         "title": "Amirazizi, Sadegh"
-      },
-      {
-        "at": "2026-12-04T23:09:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796425700731-488590dd479c68.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Alavi-Kia--Hassan-e3tjcfd",
-        "title": "Alavi-Kia, Hassan"
       }
     ],
     "recent_30d": [
@@ -82782,7 +82782,7 @@
       0,
       0,
       73,
-      95
+      96
     ],
     "status": "active"
   },
