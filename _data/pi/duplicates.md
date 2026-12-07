@@ -1,12 +1,18 @@
 ## ممیزی تکراری‌ها
 
-- فایل‌های بررسی‌شده: **1411** (`_podcasts/`: 1147 · `_drafts/`: 44 · `_blocked/`: 220)
-- جفت‌های تکراریِ قطعی: **33**
-- جفت‌های هم‌نام با سازنده‌ی متفاوت (احتمالاً دو پادکستِ جدا؛ فقط برای اطلاع): **14**
+- فایل‌های بررسی‌شده: **1523** (`_podcasts/`: 1249 · `_drafts/`: 35 · `_blocked/`: 239)
+- جفت‌های تکراریِ قطعی: **36**
+- جفت‌های هم‌نام با سازنده‌ی متفاوت (احتمالاً دو پادکستِ جدا؛ فقط برای اطلاع): **18**
 
 ### تکراری (باید یکی‌شان حذف یا بلاک شود)
 - `_blocked/prshin-trnd.md` «پرشین ترند» ⟷ `_podcasts/persian-trend.md` «پرشین ترند» — pi_id یکسان، RSS یکسان، شناسه‌ی اپل یکسان، عنوان و سازنده یکسان
 - `_blocked/podcast-hosh-msnoai.md` «پادکست هوش مصنوعی» ⟷ `_podcasts/ai-natives.md` «پادکست هوش مصنوعی | AI Natives» — RSS یکسان، هم‌نام با سازنده‌ی متفاوت
+- `_podcasts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/azdoaj-radio-hamrah.md` «ازدواج RADIO HAMRAH» — عنوان و سازنده یکسان
+- `_podcasts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» — عنوان و سازنده یکسان
+- `_podcasts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
+- `_podcasts/azdoaj-radio-hamrah.md` «ازدواج RADIO HAMRAH» ⟷ `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» — عنوان و سازنده یکسان
+- `_podcasts/azdoaj-radio-hamrah.md` «ازدواج RADIO HAMRAH» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
+- `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
 - `_blocked/dghdghh-airan-8008842.md` «دغدغه ایران» ⟷ `_podcasts/dghdghh-airan.md` «دغدغه ایران» — عنوان و سازنده یکسان
 - `_blocked/frdai-aghtsad-8017031.md` «فردای اقتصاد» ⟷ `_podcasts/frdai-aghtsad.md` «فردای اقتصاد» — عنوان و سازنده یکسان
 - `_blocked/frdai-aghtsad-8017032.md` «فردای اقتصاد» ⟷ `_podcasts/frdai-aghtsad.md` «فردای اقتصاد» — عنوان و سازنده یکسان
@@ -18,18 +24,15 @@
 - `_blocked/frdai-aghtsad-8017032.md` «فردای اقتصاد» ⟷ `_blocked/frdai-aghtsad-8017038.md` «فردای اقتصاد» — عنوان و سازنده یکسان
 - `_blocked/frdai-aghtsad-8017032.md` «فردای اقتصاد» ⟷ `_blocked/frdai-aghtsad-8075873.md` «فردای اقتصاد» — عنوان و سازنده یکسان
 - `_blocked/frdai-aghtsad-8017038.md` «فردای اقتصاد» ⟷ `_blocked/frdai-aghtsad-8075873.md` «فردای اقتصاد» — عنوان و سازنده یکسان
-- `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
-- `_drafts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/gftgoi-alirza-mibdi-hmrah-ba-dktr-hlakoiiradio-hamrah.md` «گفتگوی علیرضا میبدی همراه با دکتر هلاکویی» — عنوان و سازنده یکسان
-- `_drafts/afsrdgi-radio-hamrah.md` «افسردگی RADIO HAMRAH» ⟷ `_podcasts/jamah-salm.md` «جامعه سالم» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-1268484.md` «قصه‌های ایرانی» ⟷ `_podcasts/ghsh-hai-airani.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-2451663.md` «قصه‌های ایرانی» ⟷ `_podcasts/ghsh-hai-airani.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
 - `_blocked/ghsh-hai-airani-1268484.md` «قصه‌های ایرانی» ⟷ `_blocked/ghsh-hai-airani-2451663.md` «قصه‌های ایرانی» — عنوان و سازنده یکسان
+- `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» ⟷ `_podcasts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» — عنوان و سازنده یکسان
 - `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
-- `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» — عنوان و سازنده یکسان
-- `_drafts/sot-archives.md` «صوت Archives» ⟷ `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» — عنوان و سازنده یکسان
-- `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
-- `_drafts/sot-archives.md` «صوت Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
-- `_drafts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_drafts/sot-archives.md` «صوت Archives» — عنوان و سازنده یکسان
+- `_blocked/sot-archives.md` «صوت Archives» ⟷ `_podcasts/ghsh-hai-fsghli-ha-archives.md` «قصه‌های فسقلی‌ها Archives» — عنوان و سازنده یکسان
+- `_podcasts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
+- `_blocked/sot-archives.md` «صوت Archives» ⟷ `_podcasts/ghsh-kodkanh-mtn-archives.md` «قصه‌ کودکانه (متن) Archives» — عنوان و سازنده یکسان
+- `_blocked/sot-archives.md` «صوت Archives» ⟷ `_podcasts/podcast-archives.md` «جادی - پادکست Archives» — عنوان و سازنده یکسان
 - `_podcasts/kadi-podcast.md` «پادکست کادی؛ پشتِ صدای کتاب‌ها» ⟷ `_podcasts/kadi.md` «کتاب‌های کادی» — عنوان و سازنده یکسان
 - `_podcasts/narvan.md` «نارون» ⟷ `_podcasts/noys.md` «نویز (NOYS)؛ پادکست مستند از داستان‌های واقعی» — عنوان و سازنده یکسان
 - `_podcasts/peaceful-presence-path-msir-hzor-aaramsh-padkst-mditishn.md` «Peaceful.Presence.Path- مسیر حضور آرامش ( پادکست مدیتیشن-مراقبه کوتاه فارسی با شبنم-)» ⟷ `_podcasts/peaceful-presence-path-podcast-msir-hzor-aaramsh-padkst.md` «Peaceful Presence path podcast- مسیر حضور آرامش پادکست» — عنوان و سازنده یکسان
@@ -47,8 +50,12 @@
 - `_podcasts/hzar-o-ik-shb.md` «هزار و یک شب» ⟷ `_podcasts/one-thousand-and-one-nights.md` «هزار و یک شب» — هم‌نام با سازنده‌ی متفاوت
 - `_blocked/jamah-1080211.md` «جامعه» ⟷ `_podcasts/jamah.md` «جامعه» — هم‌نام با سازنده‌ی متفاوت
 - `_podcasts/kodk-mn-4854622.md` «کودک من» ⟷ `_podcasts/kodk-mn.md` «کودک من» — هم‌نام با سازنده‌ی متفاوت
+- `_drafts/danshkd-kochk-ktab-mghds-farsi.md` «دانشکدۀ کوچک کتاب مقدس (Farsi)» ⟷ `_podcasts/ktab-mghds.md` «کتاب مقدس» — هم‌نام با سازنده‌ی متفاوت
+- `_blocked/ttb-farsi-mtalah-ktab-mghds-farsi.md` «TTB فارسی مطالعه کتاب مقدس (Farsi)» ⟷ `_podcasts/ktab-mghds.md` «کتاب مقدس» — هم‌نام با سازنده‌ی متفاوت
+- `_blocked/ttb-farsi-mtalah-ktab-mghds-farsi.md` «TTB فارسی مطالعه کتاب مقدس (Farsi)» ⟷ `_drafts/danshkd-kochk-ktab-mghds-farsi.md` «دانشکدۀ کوچک کتاب مقدس (Farsi)» — هم‌نام با سازنده‌ی متفاوت
 - `_podcasts/ktab-nfr-digri-kh-dr-bhsht-mlaghat-miknid-kaml-zhanr-flsfh.md` «کتاب \» ⟷ `_podcasts/rah-awin.md` «رهاوین | کتاب | عرفان و خودشناسی» — هم‌نام با سازنده‌ی متفاوت
 - `_podcasts/podcast-roanshnasi.md` «پادکست روانشناسی» ⟷ `_podcasts/psychology-roanshnasi.md` «Psychology / روانشناسی» — هم‌نام با سازنده‌ی متفاوت
+- `_podcasts/projectone-global-voicebook.md` «پروژکت وان | کتاب صوتی» ⟷ `_podcasts/projectone.md` «پروژکت وان | آموزشی» — هم‌نام با سازنده‌ی متفاوت
 - `_blocked/podcast-radio-karaafrini-ali-khadm-alrza.md` «پادکست رادیو کارآفرینی علی خادم الرضا» ⟷ `_podcasts/radio-karaafrini-ali-khadm-alrza.md` «رادیو کارآفرینی علی خادم الرضا» — هم‌نام با سازنده‌ی متفاوت
 - `_podcasts/sayeroshan-podcast.md` «سایه‌روشن؛ پادکست شبانه» ⟷ `_podcasts/shabaneh-padkst-shbanh.md` «shabaneh/پادکست شبانه» — هم‌نام با سازنده‌ی متفاوت
 - `_blocked/shar-kst.md` «شعر کست» ⟷ `_podcasts/shercast.md` «شعر کست» — هم‌نام با سازنده‌ی متفاوت
