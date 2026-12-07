@@ -7,7 +7,6 @@ permalink: /learn/everybody-has-a-podcast-except-you/
 source: "طاقچه؛ صفحه‌ی معرفی و تهیه‌ی کتاب"
 source_url: "https://taaghche.com/book/110628/%D9%87%D9%85%D9%87-%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%D8%8C-%D8%AC%D8%B2-%D8%B4%D9%85%D8%A7"
 tags: ["کتاب پادکست", "شروع پادکست", "تولید پادکست", "منابع آموزشی"]
-image: "https://img.taaghche.com/frontCover/110628.jpg?w=800"
 image_alt: "جلد کتاب همه پادکست دارند، جز شما!؛ نوشته‌ی جاستین، تراویس و گریفین مک‌الروی"
 image_credit: "تصویر جلد: طاقچه"
 ---
