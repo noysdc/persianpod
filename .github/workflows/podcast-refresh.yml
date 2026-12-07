@@ -78,7 +78,7 @@ jobs:
             exit 0
           fi
           TODAY=$(date -u +%F)
-          COUNT=$(gh run list --workflow podcast-refresh.yml --event schedule --status success --limit 30 --json createdAt --jq --arg today "$TODAY" '[.[] | select(.createdAt | startswith($today))] | length')
+          COUNT=$(gh run list --workflow podcast-refresh.yml --event schedule --status success --limit 30 --json createdAt | jq --arg today "$TODAY" '[.[] | select(.createdAt | startswith($today))] | length')
           if [ "$COUNT" -gt 0 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "امروز یک اجرای موفق ثبت شده؛ نوبت پشتیبان کاری انجام نمی‌دهد."
