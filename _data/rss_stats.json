@@ -36437,19 +36437,25 @@
   "hzar-o-ik-shb": {
     "avg_gap_days": 5.7,
     "avg_length": 32,
-    "episodes": 283,
-    "eps_365": 64,
-    "eps_90": 20,
+    "episodes": 284,
+    "eps_365": 65,
+    "eps_90": 21,
     "first_at": "2020-04-27",
     "first_year": 1399,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T20:56:45Z",
-    "last_link": "https://s3.castbox.fm/c9/23/58/d5472445c1aa116791a8229fdb.mp3",
-    "last_title": "سرزمین جاوید 2 - اولین جنگ ایرانیان با یونانیان - اپیزود 8 (بخش اول)",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T15:58:58Z",
+    "last_link": "https://s3.castbox.fm/48/b9/46/2395b64f8392fd738404202a8c.mp3",
+    "last_title": "سرزمین جاوید 2 - اولین جنگ ایرانیان با یونانیان - اپیزود 8 (بخش دوم)",
     "max_length": 48,
     "median_length": 32,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/48/b9/46/2395b64f8392fd738404202a8c.mp3",
+        "at": "2026-12-07T15:58:58Z",
+        "i": "https://s3.castbox.fm/40/15/d1/5b0040466e8492c95d1a742247.jpg",
+        "t": "سرزمین جاوید 2 - اولین جنگ ایرانیان با یونانیان - اپیزود 8 (بخش دوم)"
+      },
       {
         "a": "https://s3.castbox.fm/c9/23/58/d5472445c1aa116791a8229fdb.mp3",
         "at": "2026-12-01T20:56:45Z",
@@ -36491,15 +36497,15 @@
         "at": "2026-10-28T17:23:45Z",
         "i": "https://s3.castbox.fm/9b/91/38/f0a26e4fdc88863a49541f939b.jpg",
         "t": "سرزمین جاوید 2- حمله به سرزمین سیت ها در کنار رودخانه دانوب- اپیزود 5 (بخش دوم)"
-      },
-      {
-        "a": "https://s3.castbox.fm/3d/9c/22/670c8c47ebbf2098c4329aeb5f.mp3",
-        "at": "2026-10-24T07:29:22Z",
-        "i": "https://s3.castbox.fm/87/d0/ca/9794604323abb51184c94e818f.jpg",
-        "t": "سرزمین جاوید2 - حمله به سرزمین سیت ها در کنار رودخانه دانوب-اپیزود 5 (بخش اول)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T15:58:58Z",
+        "i": "https://s3.castbox.fm/40/15/d1/5b0040466e8492c95d1a742247.jpg",
+        "link": "https://s3.castbox.fm/48/b9/46/2395b64f8392fd738404202a8c.mp3",
+        "title": "سرزمین جاوید 2 - اولین جنگ ایرانیان با یونانیان - اپیزود 8 (بخش دوم)"
+      },
       {
         "at": "2026-12-01T20:56:45Z",
         "i": "https://s3.castbox.fm/5d/ec/15/00367b46d2800141f21dc7d4af.jpg",
@@ -36511,12 +36517,6 @@
         "i": "https://s3.castbox.fm/b8/4a/a3/cc657841f3991ae6f3f2fb64d8.jpg",
         "link": "https://s3.castbox.fm/fe/a3/d0/c4f5af4206a4d2cc5d00cfeb48.mp3",
         "title": "سرزمین جاوید 2 - محاصره بلخ - اپیزود 7 (بخش سوم)"
-      },
-      {
-        "at": "2026-11-18T17:22:19Z",
-        "i": "https://s3.castbox.fm/a6/d1/e9/16a84e4b90a60daa316a18a3a6.jpg",
-        "link": "https://s3.castbox.fm/46/5d/f9/cb16ca4ed1b3cc00cabd03948c.mp3",
-        "title": "سرزمین جاوید 2 - محاصره بلخ - اپیزود 7 (بخش دوم)"
       }
     ],
     "recent_30d": [
@@ -36531,7 +36531,7 @@
       7,
       9,
       7,
-      4
+      5
     ],
     "status": "active"
   },
@@ -45940,8 +45940,8 @@
       62,
       58,
       58,
-      59,
-      48,
+      60,
+      47,
       82
     ],
     "status": "active"
@@ -70952,8 +70952,8 @@
     ],
     "recent_30d": [
       2,
-      0,
       1,
+      0,
       0,
       1,
       1,
@@ -72444,7 +72444,7 @@
     "avg_length": 158,
     "episodes": 650,
     "eps_365": 45,
-    "eps_90": 13,
+    "eps_90": 12,
     "first_at": "2019-06-20",
     "first_year": 1398,
     "last": "1405/09/13",
@@ -72533,8 +72533,8 @@
       0,
       9,
       2,
-      3,
-      3,
+      4,
+      2,
       4,
       6
     ],
@@ -90838,7 +90838,7 @@
   "radio-shb-hai-kabl": {
     "avg_gap_days": 63.0,
     "avg_length": 25,
-    "episodes": 32,
+    "episodes": 29,
     "eps_365": 5,
     "eps_90": 1,
     "first_at": "2019-10-22",
@@ -90849,7 +90849,7 @@
     "last_title": "رود",
     "max_length": 47,
     "median_length": 27,
-    "min_length": 7,
+    "min_length": 9,
     "play": [
       {
         "a": "https://anchor.fm/s/fa8aa5c/podcast/play/126932337/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F563f6491-b762-1269-75c7-97fc9517841e.mp3",
