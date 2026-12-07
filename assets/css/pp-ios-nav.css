@@ -1,0 +1,97 @@
+/* PersianPod — اصلاح اختصاصی هدر موبایل در Safari آیفون
+   هدف: جست‌وجو و چهار ابزار در ردیف اول؛ منو در دو ردیف سه‌تایی.
+   این فایل پس از تمام استایل‌های دیگر بارگذاری می‌شود تا قواعد قبلی مزاحم نشوند. */
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 799px) {
+    .pp-glass {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 7px;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      padding: 7px;
+    }
+
+    .pp-glass .pp-search {
+      grid-column: 1;
+      grid-row: 1;
+      order: 0;
+      flex: none;
+      width: 100%;
+      min-width: 0;
+      height: 32px;
+      margin: 0;
+    }
+
+    .pp-glass .pp-search input {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      height: 100%;
+      padding-inline: 8px;
+      font-size: .78rem;
+    }
+
+    .pp-glass .pp-tools {
+      grid-column: 2;
+      grid-row: 1;
+      order: 0;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      min-width: 0;
+      margin: 0;
+    }
+
+    .pp-glass .pp-tools button {
+      flex: 0 0 30px;
+      width: 30px;
+      min-width: 30px;
+      height: 30px;
+      padding: 0;
+      display: grid;
+      place-items: center;
+    }
+
+    .pp-glass .pp-nav {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      order: 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+      min-width: 0;
+      margin: 0;
+      padding: 2px 0 0;
+    }
+
+    .pp-glass .pp-nav a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: 100%;
+      min-width: 0;
+      height: 34px;
+      padding: 0 4px;
+      font-size: .78rem;
+      white-space: nowrap;
+    }
+
+    .pp-glass .pp-nav a .i {
+      flex: 0 0 15px;
+      width: 15px;
+      height: 15px;
+    }
+
+    .pp-glass .pp-nav a span {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
