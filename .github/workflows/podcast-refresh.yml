@@ -5,7 +5,9 @@ name: 21 Podcast refresh [auto, daily slice of a 90-day cycle]
 run-name: ${{ github.event_name != 'workflow_dispatch' && '🚀 AUTO' || (inputs.mode == 'apply' && '🚀 APPLY → PR' || inputs.mode == 'approve' && '✅ APPROVE tested text → PR' || inputs.mode == 'revert' && '↩️ REVERT → PR' || inputs.mode == 'batches' && '📋 BATCHES' || '🧪 TEST (nothing written)') }} | ${{ inputs.only || 'queue' }}
 on:
   schedule:
-    - cron: "41 2 * * *"      # ۰۲:۴۱ UTC؛ دقیقه‌ی غیرشلوغ
+    - cron: "41 2 * * *"      # اجرای اصلی: ۰۲:۴۱ UTC = ۰۶:۱۱ ایران
+    - cron: "11 3 * * *"      # نوبت پشتیبان: ۰۶:۴۱ ایران، فقط اگر اجرای موفق امروز ثبت نشده باشد
+    - cron: "41 3 * * *"      # نوبت پشتیبان دوم: ۰۷:۱۱ ایران، فقط اگر اجرای موفق امروز ثبت نشده باشد
   workflow_dispatch:
     inputs:
       mode:
@@ -25,7 +27,7 @@ on:
         description: "فقط برای batches: اندازه‌ی هر دسته (۱۰ یا ۱۵)"
         default: "15"
       merge_now:
-        description: "برای approve و revert: بعد از ساخت PR خودکار Merge شود (پیش‌فرض بله). برای apply هیچ‌وقت خودکار Merge نمی‌شود"
+        description: "برای approve و revert: بعد از ساخت PR خودکار Merge شود. در apply نیز پس از موفقیت بررسی‌ها درخواست Merge خودکار ثبت می‌شود."
         type: boolean
         default: true
       limit:
@@ -59,7 +61,35 @@ env:
   BRANCH: bot/podcast-refresh
 
 jobs:
+  daily_guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - name: جلوگیری از اجرای تکراری در همان روز
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TODAY=$(date -u +%F)
+          COUNT=$(gh run list --workflow podcast-refresh.yml --event schedule --status success --limit 30 --json createdAt --jq --arg today "$TODAY" '[.[] | select(.createdAt | startswith($today))] | length')
+          if [ "$COUNT" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "امروز یک اجرای موفق ثبت شده؛ نوبت پشتیبان کاری انجام نمی‌دهد."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "هنوز اجرای موفقی برای امروز نیست؛ پردازش شروع می‌شود."
+          fi
+
   refresh:
+    needs: daily_guard
+    if: needs.daily_guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
