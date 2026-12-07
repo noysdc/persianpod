@@ -172,6 +172,9 @@ jobs:
           EXPORT: ${{ inputs.export_inputs }}
           ANSWERS: ${{ inputs.answers_file }}
 
+      - name: Validate podcast pages after refresh
+        run: python scripts/validate_categories.py --stats
+
       - name: Show report on the run page
         if: always()
         run: |
