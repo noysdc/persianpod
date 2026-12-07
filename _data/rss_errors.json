@@ -215,6 +215,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/rezaeirad-rg"
   },
+  "okaliom": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://tehranpodcast.ir/category/planetarium/feed/"
+  },
   "osl-nioz-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
@@ -270,6 +274,10 @@
   "radio-hzar-o-ik-shb": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://hezaryekshab.ir/Files/rss-feed.xml"
+  },
+  "radio-jadi": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://castopod.kompektiva.org/@radiojadi/feed.xml"
   },
   "radio-jhani-adontist": {
     "error": "ValueError: no items in feed",
@@ -327,10 +335,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
   },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
-  },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://mousanajafi.ir/category/%D8%B5%D9%88%D8%AA-%D9%88-%D9%81%DB%8C%D9%84%D9%85/feed/"
@@ -346,6 +350,10 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
+  },
+  "tranh-ofaii": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",

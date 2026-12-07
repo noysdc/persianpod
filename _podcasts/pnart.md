@@ -26,7 +26,6 @@ published: true
 پادکست پنارت - فوتبال فانتزی لیگ برتر انگلیس
 
 ## تازه‌ترین قسمت‌ها
-
 - [134| وودِ دو سر طلا](https://penartpodcast.podbean.com/e/134-%d9%88%d9%88%d8%af%d9%90-%d8%af%d9%88-%d8%b3%d8%b1-%d8%b7%d9%84%d8%a7/){:target="_blank" rel="noopener"}
 - [‎‏۱۳۳ | خانه‌تکانی](https://penartpodcast.podbean.com/e/133/){:target="_blank" rel="noopener"}
 - [‪‫۱۳۲ | دوستای صمیمی، کارای قدیمی](https://penartpodcast.podbean.com/e/132/){:target="_blank" rel="noopener"}

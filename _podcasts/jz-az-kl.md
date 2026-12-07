@@ -26,10 +26,9 @@ published: true
 اصلاح ترجمه کتاب جز از کل و افزودن قسمتهای سانسور شده از متن اصلی. کانال تلگرام https://t.me/a_fraction_of_the_whole0
 
 ## تازه‌ترین قسمت‌ها
-
 - [127 A FRACTION OF THE WHOLE 637-646 babak- Razieh - Bahar R-Saeed](https://podcasters.spotify.com/pod/show/afractionofthewhole/episodes/127-A-FRACTION-OF-THE-WHOLE-637-646-babak--Razieh---Bahar-R-Saeed-e12jmlh){:target="_blank" rel="noopener"}
-- [126 A FRACTION OF THE WHOLE 637-646 babak- Edris-Razieh](https://podcasters.spotify.com/pod/show/afractionofthewhole/episodes/126-A-FRACTION-OF-THE-WHOLE-637-646-babak--Edris-Razieh-e1277u2){:target="_blank" rel="noopener"}
-- [125 A FRACTION OF THE WHOLE 631-637 babak-Nooshin- ُSoroush- Yaser](https://podcasters.spotify.com/pod/show/afractionofthewhole/episodes/125-A-FRACTION-OF-THE-WHOLE-631-637-babak-Nooshin--Soroush--Yaser-e11oh2a){:target="_blank" rel="noopener"}
+- [124 A FRACTION OF THE WHOLE 623-631 babak- edris-Nooshin](https://podcasters.spotify.com/pod/show/afractionofthewhole/episodes/124-A-FRACTION-OF-THE-WHOLE-623-631-babak--edris-Nooshin-e10hm12){:target="_blank" rel="noopener"}
+- [123 A FRACTION OF THE WHOLE 616-623 babak- amirali- Mohsen](https://podcasters.spotify.com/pod/show/afractionofthewhole/episodes/123-A-FRACTION-OF-THE-WHOLE-616-623-babak--amirali--Mohsen-evjl0p){:target="_blank" rel="noopener"}
 
 ---
 

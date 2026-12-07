@@ -27,7 +27,6 @@ published: true
 این پادکست احتمالا تعداد محدودی خواهد داشت. ما سعی می‌کنیم چیزهایی که خیلی ما را اذیت می‌کند اینجا بیان کنیم. ما آقای خمینی را مسئول اذیت و آزار خودمان میدانیم و به ایشان می‌پردازیم. این پادکست به صورت غیرحرفه‌ای تولید میشود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اعدام](https://podcasters.spotify.com/pod/show/khomeini-and-us/episodes/ep-e287lkr){:target="_blank" rel="noopener"}
 - [جنگ](https://podcasters.spotify.com/pod/show/khomeini-and-us/episodes/ep-e2876k3){:target="_blank" rel="noopener"}
 - [شنونده نداریم و زبان انگلیسی](https://podcasters.spotify.com/pod/show/khomeini-and-us/episodes/ep-e27jb1r){:target="_blank" rel="noopener"}

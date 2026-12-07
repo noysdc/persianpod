@@ -27,10 +27,9 @@ published: true
 سفر و مهاجرت، مثل هر کاری آداب خاص خودش را دارد و مسافرین هم، همیشه با بار و توشه همراه هستند. حمل بار و توشه در سفر مقررات مخصوص به خود را دارد که هر مسافر باید با آن آشنا باشد. شاید درباره سفر زیاد شنیده اید، اما نه آن گونه که قرار است در پادکست ما بشنوید، ما در این مجال، از زاویه ای نو به سفر نگاه کرده‌ایم. سفیران، می کوشد تا خدمات شایسته ای را به مسافرین و مهاجرین ارائه دهد و همواره یار بار شما باشد. امیدواریم از شنیدن پادکست های ما لذت ببرید. اگر این طور بود، حتما ما را به دوستان‌تان معرفی کنید تا روز به روز بر جمع دوستان خوبمان افزوده شود. نشانی وب سایت ما: www.safirancargo.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [رواندا، راهنمای فریت بار و قوانین گمرکی](https://anchor.fm/safiranfreightandcargo/episodes/ep-e1fjq05){:target="_blank" rel="noopener"}
-- [سفر به اکوادور، راهنمای فریت بار و قوانین گمرکی](https://anchor.fm/safiranfreightandcargo/episodes/ep-e19cfpl){:target="_blank" rel="noopener"}
-- [سفر به اکوادور، راهنمای فریت بار و قوانین گمرکی](https://anchor.fm/safiranfreightandcargo/episodes/ep-e19cfpl){:target="_blank" rel="noopener"}
+- [سفر به اکوادور، راهنمای فریت بار و قوانین گمرکی](https://podcasters.spotify.com/pod/show/safiranfreightandcargo/episodes/ep-e19cfpl){:target="_blank" rel="noopener"}
+- [سفری به کشور گابن ، راهنمای فریت بار و بررسی قوانین گمرکی](https://podcasters.spotify.com/pod/show/safiranfreightandcargo/episodes/ep-e19cseh){:target="_blank" rel="noopener"}
+- [مهاجرت به اروگوئه، راهنمای فریت بار و قوانین گمرکی](https://podcasters.spotify.com/pod/show/safiranfreightandcargo/episodes/ep-e1c0eap){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 مروری بر آثار نظامی گنجوی، شاعر بزرگ قرن ششم.خوانش و شرح: محمدرضا طاهری
 
 ## تازه‌ترین قسمت‌ها
-
 - [مخزن‌الاسرار ۲۴ | مقالت شانزدهم](https://shows.acast.com/nthm-ngo/episodes/6aae4d007aa361c612e04533){:target="_blank" rel="noopener"}
 - [مخزن‌الاسرار ۲۳ | مقالت پانزدهم](https://shows.acast.com/nthm-ngo/episodes/6a1a5d56ad55909da6f635be){:target="_blank" rel="noopener"}
 - [مخزن‌الاسرار ۲۲ | مقالت چهاردهم](https://shows.acast.com/nthm-ngo/episodes/693d29709bb376c45d8ad872){:target="_blank" rel="noopener"}

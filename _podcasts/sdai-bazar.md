@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [بررسی فرصت‌های معاملاتی احتمالی در دلار استرالیا و نیوزیلند](https://dotcast.org/p/bozvcayr/kb8c1nhfz4/){:target="_blank" rel="noopener"}
 - [دلار و طلا در انتظار آمار دستمزدهای آمریکا](https://dotcast.org/p/bozvcayr/vh282y755p/){:target="_blank" rel="noopener"}
 - [ریزش بیت‌کوین و آزمون دلار پیش از گزارش اشتغال](https://dotcast.org/p/bozvcayr/lln313jobe/){:target="_blank" rel="noopener"}
-- [چرا سهام و دلار هم‌زمان صعود کردند؟](https://dotcast.org/p/bozvcayr/fq7h2g0tds/){:target="_blank" rel="noopener"}
 
 ---
 

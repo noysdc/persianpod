@@ -27,10 +27,9 @@ published: true
 آرشیو فایل‌های صوتی #تفسیر_تسنیم علامه #جوادی_آملیجامع تفسیر المیزان علامه طباطبایی، حکمت ابن سینا و اندیشه فقهی اسلامی
 
 ## تازه‌ترین قسمت‌ها
-
-- Javadi amoli-Tafsir-Bagharah-100
-- Javadi amoli-Tafsir-Bagharah-099
-- Javadi amoli-Tafsir-Bagharah-098
+- [تفسیر تسنیم-002-سوره بقره - Javadi amoli-Tafsir-Bagharah-100](https://shenoto.com/album/podcast/131035/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%AA%D8%B3%D9%86%DB%8C%D9%85-002-%D8%B3%D9%88%D8%B1%D9%87%20%D8%A8%D9%82%D8%B1%D9%87%20-%20Javadi%20amoli-Tafsir-Bagharah-100){:target="_blank" rel="noopener"}
+- [تفسیر تسنیم-002-سوره بقره - Javadi amoli-Tafsir-Bagharah-098](https://shenoto.com/album/podcast/131033/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%AA%D8%B3%D9%86%DB%8C%D9%85-002-%D8%B3%D9%88%D8%B1%D9%87%20%D8%A8%D9%82%D8%B1%D9%87%20-%20Javadi%20amoli-Tafsir-Bagharah-098){:target="_blank" rel="noopener"}
+- [تفسیر تسنیم-002-سوره بقره - Javadi amoli-Tafsir-Bagharah-099](https://shenoto.com/album/podcast/131034/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%AA%D8%B3%D9%86%DB%8C%D9%85-002-%D8%B3%D9%88%D8%B1%D9%87%20%D8%A8%D9%82%D8%B1%D9%87%20-%20Javadi%20amoli-Tafsir-Bagharah-099){:target="_blank" rel="noopener"}
 
 ---
 
