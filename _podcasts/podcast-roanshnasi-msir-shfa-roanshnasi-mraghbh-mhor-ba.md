@@ -26,9 +26,9 @@ published: true
 من آرین هستم، روان‌شناس و دانش اموخته دانشگاه میلانو بیکوکا. اینجا تا اخر مسیر باهاتم..............................................................................................................................................................................................
 
 ## تازه‌ترین قسمت‌ها
+- [بعداً](https://shows.acast.com/nooradeyafash/episodes/6b1658ef75ec06d43781ea35){:target="_blank" rel="noopener"}
 - [فنجون خالی](https://shows.acast.com/nooradeyafash/episodes/6af7926eda1c080cb943b98e){:target="_blank" rel="noopener"}
 - [من دیگری](https://shows.acast.com/nooradeyafash/episodes/6ad7ab1ccc6f9ca49a64ad17){:target="_blank" rel="noopener"}
-- [بیدارشدن در اتاق آشنا](https://shows.acast.com/nooradeyafash/episodes/6aae6bcf64d244acc6458f9a){:target="_blank" rel="noopener"}
 
 ---
 
