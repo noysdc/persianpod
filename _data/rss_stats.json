@@ -2147,8 +2147,8 @@
       1,
       0,
       2,
-      1,
-      2
+      2,
+      1
     ],
     "status": "active"
   },
@@ -43366,16 +43366,21 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 198,
+    "episodes": 199,
     "eps_365": 198,
     "eps_90": 198,
     "first_at": "2026-10-28",
     "first_year": 1405,
     "last": "1405/09/16",
-    "last_at": "2026-12-07T17:30:19Z",
-    "last_link": "http://ava.ganjoor.net/#/37858",
-    "last_title": "مولانا » مثنوی معنوی » دفتر سوم » بخش ۱۱۵ - قصاص فرمودن داود علیه السلام خونی را بعد از الزام حجت برو با خوانش فاطمه زندی",
+    "last_at": "2026-12-07T19:00:54Z",
+    "last_link": "http://ava.ganjoor.net/#/37859",
+    "last_title": "رهی معیری » غزلها - جلد سوم » پردهٔ نیلی با خوانش فاطمه زندی",
     "play": [
+      {
+        "a": "https://i.ganjoor.net/ap/39507-fz-124.mp3",
+        "at": "2026-12-07T19:00:54Z",
+        "t": "رهی معیری » غزلها - جلد سوم » پردهٔ نیلی با خوانش فاطمه زندی"
+      },
       {
         "a": "https://i.ganjoor.net/ap/8294-fz-204.mp3",
         "at": "2026-12-07T17:30:19Z",
@@ -43410,14 +43415,14 @@
         "a": "https://i.ganjoor.net/ap/1190-fz-421.mp3",
         "at": "2026-12-06T16:31:49Z",
         "t": "خیام » رباعیات » رباعی شمارهٔ ۷۲ با خوانش فاطمه زندی"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/1189-fz-103.mp3",
-        "at": "2026-12-06T16:15:31Z",
-        "t": "خیام » رباعیات » رباعی شمارهٔ ۷۱ با خوانش فاطمه زندی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T19:00:54Z",
+        "link": "http://ava.ganjoor.net/#/37859",
+        "title": "رهی معیری » غزلها - جلد سوم » پردهٔ نیلی با خوانش فاطمه زندی"
+      },
       {
         "at": "2026-12-07T17:30:19Z",
         "link": "http://ava.ganjoor.net/#/37858",
@@ -43427,11 +43432,6 @@
         "at": "2026-12-07T17:21:58Z",
         "link": "http://ava.ganjoor.net/#/37857",
         "title": "عطار » دیوان اشعار » غزلیات » غزل شمارهٔ ۴۴۹ با خوانش فاطمه زندی"
-      },
-      {
-        "at": "2026-12-07T16:39:36Z",
-        "link": "http://ava.ganjoor.net/#/37856",
-        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۲۸۰ با خوانش نازنین بازیان"
       }
     ],
     "recent_30d": [
@@ -45941,8 +45941,8 @@
       57,
       58,
       61,
-      48,
-      80
+      49,
+      79
     ],
     "status": "active"
   },
@@ -83568,19 +83568,25 @@
   "projectone": {
     "avg_gap_days": 0.7,
     "avg_length": 4,
-    "episodes": 10,
-    "eps_365": 10,
-    "eps_90": 10,
+    "episodes": 11,
+    "eps_365": 11,
+    "eps_90": 11,
     "first_at": "2026-11-30",
     "first_year": 1405,
     "last": "1405/09/16",
-    "last_at": "2026-12-07T09:24:01Z",
-    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/751e7935-59d3-4206-857a-cef079945726/play.mp3?v=1",
-    "last_title": "فقط آرزو میکنی یا واقعا میخوای",
+    "last_at": "2026-12-07T18:56:13Z",
+    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6858e5ec-0814-4f5f-aa2b-811d2cd14089/play.mp3?v=1",
+    "last_title": "امید همیشه یه نور نیست گاهی یه جرقه ست",
     "max_length": 9,
     "median_length": 3,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6858e5ec-0814-4f5f-aa2b-811d2cd14089/play.mp3?v=1",
+        "at": "2026-12-07T18:56:13Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6858e5ec-0814-4f5f-aa2b-811d2cd14089/artwork.jpg?v=1",
+        "t": "امید همیشه یه نور نیست گاهی یه جرقه ست"
+      },
       {
         "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/751e7935-59d3-4206-857a-cef079945726/play.mp3?v=1",
         "at": "2026-12-07T09:24:01Z",
@@ -83621,15 +83627,15 @@
         "at": "2026-12-02T21:05:27Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/c2456b25-07aa-4375-91f2-19e1ccb69400/artwork.jpg?v=1",
         "t": "انسان در جستجوی معنا"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/f443d44a-e70f-4d8b-a917-02ebda0c8602/play.mp3?v=1",
-        "at": "2026-12-02T19:36:44Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/f443d44a-e70f-4d8b-a917-02ebda0c8602/artwork.jpg?v=1",
-        "t": "چرا هر چی می دویم به جایی نمیرسیم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T18:56:13Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6858e5ec-0814-4f5f-aa2b-811d2cd14089/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6858e5ec-0814-4f5f-aa2b-811d2cd14089/play.mp3?v=1",
+        "title": "امید همیشه یه نور نیست گاهی یه جرقه ست"
+      },
       {
         "at": "2026-12-07T09:24:01Z",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/751e7935-59d3-4206-857a-cef079945726/play.mp3?v=1",
@@ -83640,12 +83646,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/ccc645ca-6502-4632-ae0c-b5fc85d5255d/artwork.jpg?v=4",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/ccc645ca-6502-4632-ae0c-b5fc85d5255d/play.mp3?v=1",
         "title": "How to Stop Overthinking and Start Living"
-      },
-      {
-        "at": "2026-12-03T09:22:01Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/25d01764-9227-4fb9-afd9-b12b2fa25edc/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/25d01764-9227-4fb9-afd9-b12b2fa25edc/play.mp3?v=1",
-        "title": "ترس سیگنالی برای رشد"
       }
     ],
     "recent_30d": [
@@ -83660,7 +83660,7 @@
       0,
       0,
       0,
-      10
+      11
     ],
     "status": "active"
   },
@@ -90838,7 +90838,7 @@
   "radio-shb-hai-kabl": {
     "avg_gap_days": 63.0,
     "avg_length": 25,
-    "episodes": 29,
+    "episodes": 32,
     "eps_365": 5,
     "eps_90": 1,
     "first_at": "2019-10-22",
@@ -90849,7 +90849,7 @@
     "last_title": "رود",
     "max_length": 47,
     "median_length": 27,
-    "min_length": 9,
+    "min_length": 7,
     "play": [
       {
         "a": "https://anchor.fm/s/fa8aa5c/podcast/play/126932337/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F563f6491-b762-1269-75c7-97fc9517841e.mp3",
@@ -106367,8 +106367,8 @@
       0,
       12,
       102,
-      80,
-      105,
+      81,
+      104,
       81,
       77,
       67
