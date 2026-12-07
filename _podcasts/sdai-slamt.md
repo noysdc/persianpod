@@ -27,9 +27,9 @@ published: true
 «صدای سلامت» سری پادکست های جدید اس بی اس فارسی است. در این مجموعه ما با پزشکان عمومی و متخصصان پزشکی در مورد موضوعات مختلف بهداشتی و سلامت گفتگو می کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [دستورالعمل‌های جدید رژیم غذایی برای کمک به استرالیایی‌ها برای زندگی بهتر و طولانی‌تر](https://www.sbs.com.au/language/persian/fa/podcast-episode/new-guidelines-to-help-australians-live-better-and-longer/pizq47se2){:target="_blank" rel="noopener"}
 - [بهروزآقاجانلو با نوآوری در فناوری شنوایی، جایزه فلوری را از آن خود کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/behrouz-aghajanloo-won-the-flory-award-for-her-innovation-in-hearing-technology/h1nwt38cp){:target="_blank" rel="noopener"}
 - [«سیستم ازکارافتاده»؛ هزینه ویزیت پزشکان متخصص در استرالیا گران‌تر می‌شود](https://www.sbs.com.au/language/persian/fa/podcast-episode/why-your-next-specialist-visit-could-cost-a-lot-more-than-expected/56ep5j1gi){:target="_blank" rel="noopener"}
-- [دکتر فریبا بهنیا ویلیسون نامزد جایزه چهره سال استرالیای جنوبی ۲۰۲۷ شد](https://www.sbs.com.au/language/persian/fa/podcast-episode/dr-fariba-behnia-willison-has-been-nominated-for-the-2027-south-australian-of-the-year-award/kks2tga9s){:target="_blank" rel="noopener"}
 
 ---
 
