@@ -64,7 +64,7 @@
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "rss": "https://ehsannasiri.com/category/podcast/feed/"
   },
   "baigani-ha-mdia": {
@@ -226,10 +226,6 @@
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
-  },
-  "podcast-dats": {
-    "error": "RuntimeError: HTTP 504 (Gateway Time-out) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://rss.audiyacreators.one/cmirr88fetztwmiq39efe"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
