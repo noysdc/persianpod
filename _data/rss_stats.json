@@ -43367,8 +43367,8 @@
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
     "episodes": 200,
-    "eps_365": 199,
-    "eps_90": 199,
+    "eps_365": 200,
+    "eps_90": 200,
     "first_at": "2026-10-28",
     "first_year": 1405,
     "last": "1405/09/16",
@@ -43446,7 +43446,7 @@
       0,
       0,
       61,
-      138
+      139
     ],
     "status": "active"
   },
@@ -96722,19 +96722,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 74,
-    "eps_365": 74,
-    "eps_90": 74,
+    "episodes": 75,
+    "eps_365": 75,
+    "eps_90": 75,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0074-dllqt5Ts",
-    "last_title": "خدا روح است یعنی چه؟",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0075-X0uCsnG_",
+    "last_title": "آیا خداوند با لذت و خوشی مخالف است؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/9e8535b1-bdcd-4c56-923b-4433a9ee573a/group-item/8e9ab5bf-3881-4249-9a10-b6dfc8ad8870/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-07T20:30:00Z",
+        "t": "آیا خداوند با لذت و خوشی مخالف است؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/f636b0a0-417b-4439-8929-114a99b96f59/group-item/fcdf0a68-a73d-4c52-a33f-de834bf0102d/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-06T20:30:00Z",
@@ -96769,14 +96774,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/1f42b9fe-4214-4f37-872a-b25ebfdf3bd3/group-item/bfb353ab-c6b5-4e7c-9eff-e87b48ac6c05/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-11-30T20:30:00Z",
         "t": "چرا خداوند دستور کشتار و نابودی کنعانی‌ها که شامل زنها و بچه‌ها نیز می‌شدند را صادر کرد؟ آیا خداوند نسل‌کش است؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/85122384-63ec-480e-a7f3-d7629e8739d9/group-item/fcb80861-8256-4163-9106-1919071ec7f5/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-11-29T20:30:00Z",
-        "t": "آیا خدا اشتباه می‌کند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0075-X0uCsnG_",
+        "title": "آیا خداوند با لذت و خوشی مخالف است؟"
+      },
       {
         "at": "2026-12-06T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0074-dllqt5Ts",
@@ -96786,11 +96791,6 @@
         "at": "2026-12-05T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0073-WJs03Lps",
         "title": "خدا نور است یعنی چه؟"
-      },
-      {
-        "at": "2026-12-04T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0072-vqVPpMcz",
-        "title": "چگونه تصور خدایی تحمیل‌کننده و عصبانی را از ذهن خود بیرون کنم؟"
       }
     ],
     "recent_30d": [
@@ -96803,7 +96803,7 @@
       0,
       0,
       0,
-      14,
+      15,
       30,
       30
     ],
@@ -108374,16 +108374,21 @@
     "episodes": 600,
     "eps_365": 261,
     "eps_90": 64,
-    "first_at": "2024-08-19",
+    "first_at": "2024-08-20",
     "first_year": 1403,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0021-kUiUXoYC",
-    "last_title": "پيدايش ۴: ۱۷ تا ۲۶",
+    "last": "1405/09/16",
+    "last_at": "2026-12-07T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0022-HN9oZF_l",
+    "last_title": "پيدايش ۵: ۱ تا ۳۲",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/c8eaac0d-f712-44ba-b1c8-15bf232c4d20/group-item/d3705a8c-b7c4-436d-b5f9-377208ce496d/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-07T20:30:00Z",
+        "t": "پيدايش ۵: ۱ تا ۳۲"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/9c6c2347-c070-40fb-9772-95eb0f22de51/group-item/f25030a8-8ee9-4f20-92d9-9c6bc2ac9593/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-06T20:30:00Z",
@@ -108418,14 +108423,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/80fed2a3-1f80-4cb5-86b9-2f670376c12a/group-item/db47a589-abb2-47f0-b835-4d7c57c260e0/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-11-26T20:30:00Z",
         "t": "پيدايش ۱: ۲ تا ۳۱ قسمت دوم"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/99866be1-e15b-43d2-91fa-bd85a2d8c6fd/group-item/56b6ff5c-ff5d-4d6f-a5bd-38737cc1cd4e/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-11-25T20:30:00Z",
-        "t": "پيدايش ۱: ۲ تا ۳۱ قسمت اول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-07T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0022-HN9oZF_l",
+        "title": "پيدايش ۵: ۱ تا ۳۲"
+      },
       {
         "at": "2026-12-06T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0021-kUiUXoYC",
@@ -108435,18 +108440,9 @@
         "at": "2026-12-03T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0020-lgRWJ42n",
         "title": "پيدايش ۴: ۱ تا ۱۶"
-      },
-      {
-        "at": "2026-12-02T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0019-gb2QWLYH",
-        "title": "پيدايش ۳: ۸ تا ۲۲"
       }
     ],
     "recent_30d": [
-      20,
-      22,
-      22,
-      21,
       21,
       22,
       22,
@@ -108454,7 +108450,11 @@
       22,
       22,
       21,
-      21
+      21,
+      22,
+      22,
+      20,
+      22
     ],
     "status": "active"
   },
