@@ -69,7 +69,7 @@ jobs:
           SLUGS=$(grep -E '^- `[^ `]+` —' _data/pi/build-report.md \
             | grep -v '⚠️ دسته‌ی ضعیف' \
             | sed -E 's/^- `([^ `]+)` —.*/\1/' \
-            | paste -sd, -)
+            | paste -sd, - || true)
           if [ -z "$SLUGS" ]; then
             echo "صفحه‌ی تازه‌ی واجد شرایطی برای تأیید خودکار وجود ندارد."
             exit 0
