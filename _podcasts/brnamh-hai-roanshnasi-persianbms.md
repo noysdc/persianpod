@@ -27,9 +27,9 @@ published: true
 این پادکست، مجموعه‌ای است از برنامه‌های روانشناسی رسانه PersianBMS.
 
 ## تازه‌ترین قسمت‌ها
+- [اتاق مشاوره: ۲. ویژگی‌‌ها و معیارهای شریک زندگی (بخش ۲)](https://share.transistor.fm/s/3b498d59){:target="_blank" rel="noopener"}
 - [اتاق مشاوره: ۱. ویژگی‌‌ها و معیارهای شریک زندگی (بخش ۱)](https://share.transistor.fm/s/26b2acd3){:target="_blank" rel="noopener"}
 - [راهی هست: ۸. نقش دین و معنویت در حمایت روانی و پیشگیری از خودکشی](https://share.transistor.fm/s/e2f69c5c){:target="_blank" rel="noopener"}
-- [راهی هست: ۷. چگونه سن، فرهنگ و رسانه خطر خودکشی را افزایش می‌دهند؟](https://share.transistor.fm/s/a3109267){:target="_blank" rel="noopener"}
 
 ---
 
