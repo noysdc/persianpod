@@ -58,9 +58,24 @@ jobs:
           LIMIT: ${{ inputs.limit || '30' }}
           SORT: ${{ inputs.sort || 'episodes' }}
           IDS: ${{ inputs.ids }}
-      - name: تأیید و انتقال drafts به podcasts
-        if: ${{ inputs.mode == 'approve' }}
-        run: node scripts/pi-approve.mjs
+      - name: تأیید خودکار صفحه‌های تازه و مطمئن
+        if: ${{ github.event_name == 'schedule' && success() }}
+        run: |
+          if [ ! -s _data/pi/build-report.md ]; then
+            echo "گزارش ساخت صفحه‌ها وجود ندارد؛ چیزی برای تأیید نیست."
+            exit 0
+          fi
+          # فقط صفحه‌های ساخته‌شده در همین اجرا؛ موارد با دسته‌بندی ضعیف برای بررسی دستی می‌مانند.
+          SLUGS=$(grep -E '^- `[^ `]+` —' _data/pi/build-report.md \
+            | grep -v '⚠️ دسته‌ی ضعیف' \
+            | sed -E 's/^- `([^ `]+)` —.*/\1/' \
+            | paste -sd, -)
+          if [ -z "$SLUGS" ]; then
+            echo "صفحه‌ی تازه‌ی واجد شرایطی برای تأیید خودکار وجود ندارد."
+            exit 0
+          fi
+          echo "صفحه‌های واجد شرایط برای تأیید: $SLUGS"
+          SLUGS="$SLUGS" node scripts/pi-approve.mjs
       - name: گزارش و ذخیره
         run: |
           if [ -f _data/pi/build-report.md ]; then
