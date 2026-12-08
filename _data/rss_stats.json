@@ -69961,21 +69961,27 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 12.0,
+    "avg_gap_days": 11.7,
     "avg_length": 45,
-    "episodes": 243,
-    "eps_365": 31,
-    "eps_90": 19,
+    "episodes": 244,
+    "eps_365": 32,
+    "eps_90": 20,
     "first_at": "2019-07-06",
     "first_year": 1398,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T02:30:00Z",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T02:30:00Z",
     "last_link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-    "last_title": "حمام خون",
+    "last_title": "آدمخوار آلمانی",
     "max_length": 75,
     "median_length": 34,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/026329b19e89f0a7/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-08T02:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/026329b19e89f0a7/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "آدمخوار آلمانی"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/445ab2c608c54e2e/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-05T02:30:00Z",
@@ -70017,15 +70023,15 @@
         "at": "2026-11-14T01:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/e5e7e76921d57a02/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "شش روز شکنجه"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/3bc25faf0be53d48/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-10T10:13:56Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/3bc25faf0be53d48/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "قاتل عاشق"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T02:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/026329b19e89f0a7/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
+        "title": "آدمخوار آلمانی"
+      },
       {
         "at": "2026-12-05T02:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/445ab2c608c54e2e/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -70037,12 +70043,6 @@
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/d986c4f25eee4778/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
         "title": "تخت‌خواب خونی"
-      },
-      {
-        "at": "2026-11-28T02:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/52b59876d4abe0b7/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-        "title": "قاتلی که نباید آزاد شود"
       }
     ],
     "recent_30d": [
@@ -70057,7 +70057,7 @@
       1,
       4,
       7,
-      8
+      9
     ],
     "status": "active"
   },
