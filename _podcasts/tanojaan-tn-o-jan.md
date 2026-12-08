@@ -27,9 +27,9 @@ published: true
 جان، مظهر نگرش‌ها، ارزش‌ها، احساسات و افکار ماست و تن، جایی‌است که جان در آن ماوا می‌گیرد و این تن و جان تنها دارایی‌های واقعی ما هستند که در این تجربه زیستی کوتاه بین تولد و مرگ می‌توانیم به آن‌ها روشنا ببخشیم و با مراقبت به بالندگی برسانیم. من، زهرا نوده کوچ خودمراقبتی و سبک زندگی، اینجا با تن و جان در کنار شما هستم تا از سفر زندگی‌مان با هم مراقبت کنیم
 
 ## تازه‌ترین قسمت‌ها
+- [23-بدن، راویِ ناگفته‌ها (درباره بیماریهای سایکوسوماتیک)](https://www.spreaker.com/episode/23-bdn-rawyi-nagfth-ha-drbarh-bymaryhay-saykwswmatyk--76932152){:target="_blank" rel="noopener"}
 - [22-چشم دل باز کن که جان بینی (چرایی رخ دادن بیماری های سایکو سوماتیک)](https://www.spreaker.com/episode/22-chshm-dl-baz-kn-kh-jan-byny-chrayy-rkh-dadn-bymary-hay-saykw-swmatyk--76267338){:target="_blank" rel="noopener"}
 - [21-ولی افتاد مشکلها ... (گفتگو با متخصص درباره تخمک اهدایی)](https://www.spreaker.com/episode/21-wly-aftad-mshklha-gftgw-ba-mtkhss-drbarh-tkhmk-ahdayy--75366980){:target="_blank" rel="noopener"}
-- [20-فحشی تا ابد (درباره ناباروری مردانه)](https://www.spreaker.com/episode/20-fhshy-ta-abd-drbarh-nabarwry-mrdanh--74531007){:target="_blank" rel="noopener"}
 
 ---
 
