@@ -72,7 +72,7 @@
     "rss": "https://www.bangeney.ir/category/%D9%85%D8%AF%DB%8C%D8%A7/feed/"
   },
   "baigani-ha-sda": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "rss": "https://musiceiranian.ir/type/audio/feed"
   },
   "bazariabi-ba-hmid-sbaghi": {
@@ -104,7 +104,7 @@
     "rss": "https://anchor.fm/s/5586a8d0/podcast/rss"
   },
   "dopamin": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 410 (Gone) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/dopaminecast/feed.xml"
   },
   "dorh-hai-aamozsh-zban-aalmani": {
@@ -210,10 +210,6 @@
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
-  },
-  "mhdi-akhoan-sals": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://shenoto.net/service/api/feed/Akhavan-Sales"
   },
   "mjmoah-ha": {
     "error": "ValueError: no items in feed",
