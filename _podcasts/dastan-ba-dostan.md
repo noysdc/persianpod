@@ -25,7 +25,6 @@ published: true
 آی قصه قصه قصه نون و پنیر و پسته .هدف از این پادکست بازنشر داستانهای شیرین و قدیمی به زبان فارسی است، باشد که مورد پسندتان قرار بگیرد
 
 ## تازه‌ترین قسمت‌ها
-
 - [ادبیات جهان - قسمت بیست و نهم](https://podcasters.spotify.com/pod/show/man-o-maman/episodes/--e1o4mmj){:target="_blank" rel="noopener"}
 - [ادبیات جهان - قسمت بیست و هشتم](https://podcasters.spotify.com/pod/show/man-o-maman/episodes/--e1o4mih){:target="_blank" rel="noopener"}
 - [ادبیات جهان - قسمت بیست و هفتم](https://podcasters.spotify.com/pod/show/man-o-maman/episodes/--e1o4mg3){:target="_blank" rel="noopener"}

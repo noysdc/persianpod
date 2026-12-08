@@ -25,7 +25,6 @@ published: true
 سخنرانی‌های دکتر اسدی گرمارودی
 
 ## تازه‌ترین قسمت‌ها
-
 - [شرح و تفسیر فرازهایی از دعای ابوحمزه ثمالی - 7](https://podcasters.spotify.com/pod/show/amirhossein-askari-farsangi/episodes/--7-e1g3ja2){:target="_blank" rel="noopener"}
 - [شرح و تفسیر فرازهایی از دعای ابوحمزه ثمالی - 6](https://podcasters.spotify.com/pod/show/amirhossein-askari-farsangi/episodes/--6-e1g3i6u){:target="_blank" rel="noopener"}
 - [شرح و تفسیر فرازهایی از دعای ابوحمزه ثمالی - 5](https://podcasters.spotify.com/pod/show/amirhossein-askari-farsangi/episodes/--5-e1g3h07){:target="_blank" rel="noopener"}

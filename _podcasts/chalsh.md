@@ -26,7 +26,6 @@ published: true
 چالش
 
 ## تازه‌ترین قسمت‌ها
-
 - [گفتگو با رضا کمانگر درباره مصافهای پیشروی جمهوری اسلامی](https://podcasters.spotify.com/pod/show/chalesh/episodes/ep-e15ho1d){:target="_blank" rel="noopener"}
 - [درباره احکام تروریستی در دادگاه اقلیم کردستان - گفتگو با عبه دارابی](https://podcasters.spotify.com/pod/show/chalesh/episodes/--e15hmcs){:target="_blank" rel="noopener"}
 - [دولت رئیسی و تسریع سرنگونی جمهوری اسلامی - گفتگو با رحمان حسین زاده](https://podcasters.spotify.com/pod/show/chalesh/episodes/--e15hm96){:target="_blank" rel="noopener"}

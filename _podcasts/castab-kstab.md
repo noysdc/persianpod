@@ -26,10 +26,9 @@ published: true
 سلاااام 👋 من مینا هستم و اینجا پادکست کستاب، خیلی خیلی خوش اومدین 😍 قراره با هم کلی کتاب بشنویم 📚 ممنونم از همراهیتون که یه دنیا برام ارزش داره 🙏 اگر نظری،پیشنهادی ، انتقادی داشتین یا دوست داشتین کتابی رو براتون بخونم حتما برام کامنت بزارید 🥰 دوستتون دارم ❤️ و.... از طریق لینک زیر کستاب تو اپلیکیشن های دیگه هم دنبال کنید ↙️ https://yek.link/Cas.tab
 
 ## تازه‌ترین قسمت‌ها
-
-- [بوف کور قسمت پایانی](https://anchor.fm/mina-abdinejad/episodes/ep-e1ehcsf){:target="_blank" rel="noopener"}
-- [بوف کور قسمت چهاردهم](https://anchor.fm/mina-abdinejad/episodes/ep-e1ehcnr){:target="_blank" rel="noopener"}
-- [بوف کور قسمت سیزدهم](https://anchor.fm/mina-abdinejad/episodes/ep-e1e75k8){:target="_blank" rel="noopener"}
+- [مغازه ی خودکشی قسمت پایانی](https://podcasters.spotify.com/pod/show/mina-abdinejad/episodes/ep-e26e4no){:target="_blank" rel="noopener"}
+- [مغازه‌ی خودکشی قسمت یازدهم](https://podcasters.spotify.com/pod/show/mina-abdinejad/episodes/ep-e25hjq6){:target="_blank" rel="noopener"}
+- [مغازه‌ی خودکشی قسمت دهم](https://podcasters.spotify.com/pod/show/mina-abdinejad/episodes/ep-e257b0l){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 رسانه گرم مترو و ارتباط نزديك با مسافر شهر زيرزميني
 
 ## تازه‌ترین قسمت‌ها
-
-- khodahafez refigh
-- karkhe ta rain
-- istade dar ghobar
+- [khodahafez refigh](https://s3.castbox.fm/8a/d1/5f/d434fc4038a4aef6737aaeb6af.mp3){:target="_blank" rel="noopener"}
+- [karkhe ta rain](https://s3.castbox.fm/51/ef/a3/80760742a4b793bc20853e3138.mp3){:target="_blank" rel="noopener"}
+- [istade dar ghobar](https://s3.castbox.fm/d6/57/c8/5af3ca427b86398c7102df4493.mp3){:target="_blank" rel="noopener"}
 
 ---
 

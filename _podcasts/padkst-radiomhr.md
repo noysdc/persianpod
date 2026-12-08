@@ -26,7 +26,6 @@ published: true
 مرکز جهانی مولانا در شهر آنجلس امریکا- سال تاسیس 2017- برگزاری دهها همایش و ساخت دهها فیلم و سی و دی از دستاوردهای این مرکز است همچنین نخستین رادیوی عرفانی با نام « رادیو مهر » بصورت هفتگانه راه اندازی گردیده که در همین کانال نیز قابل شنیدن است. خواهشمند است کانال را به دوستان علاقمند به مبانی عرفانی معرفی فرمایید. همچنین تولیدات این مرکز را می توانید علاوه بر این کانال در یوتیوب و اینستاگرام و سایت مرکز با نام مرکز جهانی مولانا مشاهده فرمایید
 
 ## تازه‌ترین قسمت‌ها
-
 - [صورتحساب خدا](https://podcasters.spotify.com/pod/show/babak-safvat/episodes/ep-e2ehges){:target="_blank" rel="noopener"}
 - [میهمانی برای خدا](https://podcasters.spotify.com/pod/show/babak-safvat/episodes/ep-e2c6tq3){:target="_blank" rel="noopener"}
 - [Rumi & Jesus](https://podcasters.spotify.com/pod/show/babak-safvat/episodes/Rumi--Jesus-e2bkt6b){:target="_blank" rel="noopener"}

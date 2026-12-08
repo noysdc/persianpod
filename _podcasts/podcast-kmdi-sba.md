@@ -26,10 +26,9 @@ published: true
 پادکست طنز صبا با نگاه طنز آلود به مباحث روز اجتماعی، فرهنگی می پردازد . این برنامه به صورت مجموعه پادکست منتشر خواهد شد. ایمیل برنامه : DrSaba@mail.de برنامه طنز صبا تقدیم به همه شنوندگان این پادکست. Saba comedy podcast deals with social and cultural issues with a humorous look.
 
 ## تازه‌ترین قسمت‌ها
-
 - [دکتر صبا : کتاب و کتاب خوانی](https://podcasters.spotify.com/pod/show/drsaba/episodes/ep-e1m8kth){:target="_blank" rel="noopener"}
 - [دکتر صبا : خوشبینی](https://podcasters.spotify.com/pod/show/drsaba/episodes/ep-e1ldrng){:target="_blank" rel="noopener"}
-- [دکتر صبا : تغییر](https://podcasters.spotify.com/pod/show/drsaba/episodes/ep-e1ku00q){:target="_blank" rel="noopener"}
+- [بیمارستان صبا : شایعه](https://podcasters.spotify.com/pod/show/drsaba/episodes/ep-e1kai5u){:target="_blank" rel="noopener"}
 
 ---
 

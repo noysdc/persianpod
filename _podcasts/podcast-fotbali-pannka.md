@@ -25,10 +25,9 @@ published: true
 تو پاننکا به فوتبال روز اروپا میپردازیم و هر هفته، لیگ‌های اروپایی و اتفاقات پیرامون فوتبال اروپا رو بررسی می کنیم. #پاننکا #فوتبال
 
 ## تازه‌ترین قسمت‌ها
-
-- Panenka Ep. 90 | تورنادو
-- Panenka Ep. 89 | ذهن زیبا
-- Panenka Ep. 88 | انتقام
+- [Panenka Ep. 90 | تورنادو](https://s3.castbox.fm/e5/be/62/24ea9840d0817f76c818af71ce.mp3){:target="_blank" rel="noopener"}
+- [Panenka Ep. 89 | ذهن زیبا](https://s3.castbox.fm/e1/ae/c4/79b6f24444a9448ee7a346e6b7.mp3){:target="_blank" rel="noopener"}
+- [Panenka Ep. 88 | انتقام](https://s3.castbox.fm/c9/08/d2/599aba47d18cea9a8637f6f0f4.mp3){:target="_blank" rel="noopener"}
 
 ---
 
