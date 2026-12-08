@@ -64480,21 +64480,27 @@
     "status": "stopped"
   },
   "pishkhoan-ktab": {
-    "avg_gap_days": 22.6,
-    "avg_length": 24,
-    "episodes": 168,
-    "eps_365": 16,
-    "eps_90": 6,
+    "avg_gap_days": 22.8,
+    "avg_length": 23,
+    "episodes": 169,
+    "eps_365": 17,
+    "eps_90": 7,
     "first_at": "2022-06-29",
     "first_year": 1401,
-    "last": "1405/08/23",
-    "last_at": "2026-11-14T07:35:52Z",
-    "last_link": "https://shows.acast.com/pishkhan/episodes/6af80efb34f69b9edd86a155",
-    "last_title": "به بهانه‌ی سریال «شرق بهشت»: آنچه دوربین نتوانست از شاهکار اشتاین‌بک نشان دهد",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T11:14:34Z",
+    "last_link": "https://shows.acast.com/pishkhan/episodes/adhd",
+    "last_title": "ذهن‌های پراکنده",
     "max_length": 328,
     "median_length": 24,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6b17e4a0d971414bd455ccd8/media.mp3",
+        "at": "2026-12-08T11:14:34Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1796726264811-ee5ef700-6a04-4acb-8d18-48c570429914.jpeg",
+        "t": "ذهن‌های پراکنده"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6af80efb34f69b9edd86a155/media.mp3",
         "at": "2026-11-14T07:35:52Z",
@@ -64536,15 +64542,15 @@
         "at": "2026-09-08T07:27:39Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1788852184073-b0a9b168-af42-4817-b441-01c705d994b7.jpeg",
         "t": "صدای قدغن: خاطرات گوگوش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6a8a9a752bfeb84d0096712e/media.mp3",
-        "at": "2026-08-23T07:00:05Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1787468299137-2841e435-e15a-48f5-b5a1-075c047ad4ee.jpeg",
-        "t": "شروع جدید سر و کله با معرفی کتاب  «رابطه جنسی بهتر از طریق ذهن‌آگاهی» نوشته لوری بروتو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T11:14:34Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1796726264811-ee5ef700-6a04-4acb-8d18-48c570429914.jpeg",
+        "link": "https://shows.acast.com/pishkhan/episodes/adhd",
+        "title": "ذهن‌های پراکنده"
+      },
       {
         "at": "2026-11-14T07:35:52Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1794641548188-8d711b91-6f62-4748-82d0-e25222d69d37.jpeg",
@@ -64556,12 +64562,6 @@
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1793723607870-b9331509-7f91-4dbe-a82f-564ab77566b6.jpeg",
         "link": "https://shows.acast.com/pishkhan/episodes/ifiamotsuffiient",
         "title": "اگه بعداً خودمو نبخشم چی؟"
-      },
-      {
-        "at": "2026-10-21T19:22:33Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1792610067377-f347ee2d-5767-4674-b021-24593c2112b8.jpeg",
-        "link": "https://shows.acast.com/pishkhan/episodes/6ad910fa4281670f076a63d5",
-        "title": "خاطرات گوگوش بخش سوم : نظم جدید"
       }
     ],
     "recent_30d": [
@@ -64576,7 +64576,7 @@
       2,
       3,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -94482,7 +94482,7 @@
     "avg_length": 77,
     "episodes": 18,
     "eps_365": 13,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2025-11-07",
     "first_year": 1404,
     "last": "1405/09/11",
@@ -94571,8 +94571,8 @@
       1,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       1,
       2
     ],
@@ -98229,8 +98229,8 @@
     ],
     "recent_30d": [
       11,
-      7,
-      13,
+      8,
+      12,
       0,
       0,
       0,
@@ -103961,21 +103961,26 @@
     "status": "stopped"
   },
   "slh-dron": {
-    "avg_gap_days": 7.0,
+    "avg_gap_days": 7.2,
     "avg_length": 29,
     "episodes": 200,
-    "eps_365": 50,
-    "eps_90": 7,
-    "first_at": "2020-03-19",
-    "first_year": 1398,
-    "last": "1405/08/29",
-    "last_at": "2026-11-20T10:52:34Z",
-    "last_link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b4%d9%88%d9%82%d8%aa%db%8c-%d8%ae%d9%88%d9%86%d9%87-%d8%ac%d8%a7%db%8c-%d8%a7%d9%85%d9%86/",
-    "last_title": "اپیزود ۲۲۴ - وقتی خونه جای امنی نیست",
+    "eps_365": 51,
+    "eps_90": 8,
+    "first_at": "2020-03-20",
+    "first_year": 1399,
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T11:16:23Z",
+    "last_link": "https://sepblog.podbean.com/e/%d8%b5%d9%84%d8%ad-%d8%af%d8%b1%d9%88%d9%86-%d8%af%d8%b1-%db%8c%d9%88%d8%aa%db%8c%d9%88%d8%a8%d8%a8%d8%a7-%d9%be%d8%a7%d8%aa%d9%86%d8%b1%d9%85/",
+    "last_title": "صلح درون در یوتیوب - با پاتنرمون چطور رفتار نکنیم؟",
     "max_length": 77,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://mcdn.podbean.com/mf/web/4b9xe6wparugz9xr/18raftar.mp3",
+        "at": "2026-12-08T11:16:23Z",
+        "t": "صلح درون در یوتیوب - با پاتنرمون چطور رفتار نکنیم؟"
+      },
       {
         "a": "https://mcdn.podbean.com/mf/web/qqs23eqdxy7tg9bi/224-solhedaroon.mp3",
         "at": "2026-11-20T10:52:34Z",
@@ -104010,14 +104015,14 @@
         "a": "https://mcdn.podbean.com/mf/web/2imj55ky3rxgq48x/Delbastegivsvabastegi.m4a",
         "at": "2026-09-23T05:47:51Z",
         "t": "صلح درون در یوتیوب - دوستم داره؟ یا فقط بهم نیاز داره؟"
-      },
-      {
-        "a": "https://mcdn.podbean.com/mf/web/kmzkgjzc9acqbvjw/220-solhedaroon.m4a",
-        "at": "2026-09-01T07:21:33Z",
-        "t": "اپیزود ۲۲۰ - شاید اون بلاتکلیف نیست و تصمیمش رو گرفته، اما تو چطور؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T11:16:23Z",
+        "link": "https://sepblog.podbean.com/e/%d8%b5%d9%84%d8%ad-%d8%af%d8%b1%d9%88%d9%86-%d8%af%d8%b1-%db%8c%d9%88%d8%aa%db%8c%d9%88%d8%a8%d8%a8%d8%a7-%d9%be%d8%a7%d8%aa%d9%86%d8%b1%d9%85/",
+        "title": "صلح درون در یوتیوب - با پاتنرمون چطور رفتار نکنیم؟"
+      },
       {
         "at": "2026-11-20T10:52:34Z",
         "link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b4%d9%88%d9%82%d8%aa%db%8c-%d8%ae%d9%88%d9%86%d9%87-%d8%ac%d8%a7%db%8c-%d8%a7%d9%85%d9%86/",
@@ -104027,11 +104032,6 @@
         "at": "2026-10-28T07:13:54Z",
         "link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b3%d8%a7%d8%b6%d8%b7%d8%b1%d8%a7%d8%a8%d8%a8%d9%84%d8%a7%d8%aa%da%a9/",
         "title": "اپیزود ۲۲۳ - اضطراب بلاتکلیفی؛ چطور وقتی نمی‌دونیم قراره چه اتفاقی بیفته، آروم بمونیم؟"
-      },
-      {
-        "at": "2026-10-18T15:25:53Z",
-        "link": "https://sepblog.podbean.com/e/%d8%b5%d9%84%d8%ad-%d8%af%d8%b1%d9%88%d9%86-%d8%af%d8%b1-%db%8c%d9%88%d8%aa%db%8c%d9%88%d8%a8%da%86%d8%b1%d8%a7%d9%88%d9%84%d8%b4-%d9%86/",
-        "title": "صلح درون در یوتیوب - چرا ولش نمیکنم؟"
       }
     ],
     "recent_30d": [
@@ -104046,7 +104046,7 @@
       4,
       3,
       3,
-      1
+      2
     ],
     "status": "active"
   },
