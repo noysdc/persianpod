@@ -102465,21 +102465,26 @@
     "status": "stopped"
   },
   "shokhi-ba-tarikh": {
-    "avg_gap_days": 8.7,
+    "avg_gap_days": 8.6,
     "avg_length": 30,
-    "episodes": 101,
-    "eps_365": 22,
-    "eps_90": 10,
+    "episodes": 102,
+    "eps_365": 23,
+    "eps_90": 11,
     "first_at": "2023-08-09",
     "first_year": 1402,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T06:30:00Z",
-    "last_link": "https://www.radiofarda.com/a/33908688.html",
-    "last_title": "صد قسمت و شِش ماجرای عجیب تاریخی",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T05:30:00Z",
+    "last_link": "https://www.radiofarda.com/a/33914948.html",
+    "last_title": "جنگ تریاک؛ وقتی «دود» از چین بلند می‌شود",
     "max_length": 43,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://rfe-audio-ns.akamaized.net/frd/2026/12/07/dcc834f5-8f56-4261-9c1b-08df3eea91fd_hq.mp3",
+        "at": "2026-12-08T05:30:00Z",
+        "t": "جنگ تریاک؛ وقتی «دود» از چین بلند می‌شود"
+      },
       {
         "a": "https://rfe-audio-ns.akamaized.net/frd/2026/11/30/5ca49a9f-6306-42e9-198a-08df407f9918_hq.mp3",
         "at": "2026-12-01T06:30:00Z",
@@ -102514,14 +102519,14 @@
         "a": "https://rfe-audio-ns.akamaized.net/frd/2026/10/05/bbb4223a-2246-4d04-434a-08df13a884cb_hq.mp3",
         "at": "2026-10-06T06:30:00Z",
         "t": "قتل در سفارت؛ الماس در دربار تزار"
-      },
-      {
-        "a": "https://rfe-audio-ns.akamaized.net/frd/2026/09/29/ca1c3a69-da0c-423f-71a5-08df13a869ed_hq.mp3",
-        "at": "2026-09-29T08:14:57Z",
-        "t": "تاریخ کلاهبرداری؛ مردانی که غیرممکن‌ها را فروختند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T05:30:00Z",
+        "link": "https://www.radiofarda.com/a/33914948.html",
+        "title": "جنگ تریاک؛ وقتی «دود» از چین بلند می‌شود"
+      },
       {
         "at": "2026-12-01T06:30:00Z",
         "link": "https://www.radiofarda.com/a/33908688.html",
@@ -102531,11 +102536,6 @@
         "at": "2026-11-24T06:30:00Z",
         "link": "https://www.radiofarda.com/a/33904307.html",
         "title": "ساسانیان؛ چهارصد سال قدرت، بیست سال سقوط"
-      },
-      {
-        "at": "2026-11-17T08:30:00Z",
-        "link": "https://www.radiofarda.com/a/33899745.html",
-        "title": "ساسانیان؛ قباد، مزدک و زن‌های اشتراکی"
       }
     ],
     "recent_30d": [
@@ -102550,7 +102550,7 @@
       5,
       4,
       2,
-      4
+      5
     ],
     "status": "active"
   },
