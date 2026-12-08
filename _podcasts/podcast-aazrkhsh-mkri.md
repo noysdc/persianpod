@@ -26,7 +26,6 @@ published: true
 معرفی کتاب‌های حوزه‌ی روان‌شناسی به روایت آذرخش مکری
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتابِ اثر انتظار (قسمت ۲) - آذرخش مکری](https://podcasters.spotify.com/pod/show/azarakhsh-mokri/episodes/--e293om3){:target="_blank" rel="noopener"}
 - [کتابِ اثر انتظار (قسمت ۱) - آذرخش مکری](https://podcasters.spotify.com/pod/show/azarakhsh-mokri/episodes/--e293ojr){:target="_blank" rel="noopener"}
 - [کتابِ درباره پسران و مردان (قسمت ۲) - آذرخش مکری](https://podcasters.spotify.com/pod/show/azarakhsh-mokri/episodes/--e292k76){:target="_blank" rel="noopener"}

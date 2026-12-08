@@ -26,10 +26,9 @@ published: true
 سلف پادکست پروفسور مجتبی صدریا در هر اپیزود به طرح یک موضوع در ارتباط با چالش‌های زندگی مدرن می‌پردازد. توانمند سازی فردی درباره مجتبی صدریا : ‌ https://www.pooyaee.com/دکتر-مجتبی-صدریا/
 
 ## تازه‌ترین قسمت‌ها
-
-- [فرمانده مردگان متحرک](https://podcasters.spotify.com/pod/show/sadria/episodes/ep-e1sdv77){:target="_blank" rel="noopener"}
 - [زمان؛ انقلابی‌ترین عامل هستی](https://podcasters.spotify.com/pod/show/sadria/episodes/ep-e1nufgp){:target="_blank" rel="noopener"}
 - [کیفیت‌هایمان زنده‌اند](https://podcasters.spotify.com/pod/show/sadria/episodes/ep-e1njis5){:target="_blank" rel="noopener"}
+- [رم یک شبه ساخته نشد](https://podcasters.spotify.com/pod/show/sadria/episodes/ep-e1na23e){:target="_blank" rel="noopener"}
 
 ---
 

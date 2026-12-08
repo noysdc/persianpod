@@ -27,7 +27,6 @@ published: true
 در هر قسمت از پادکست صد پرسش، صد پاسخ، یک پرسش درباره‌ دیانت بهائی پاسخ داده می‌شود؛ پرسش‌هایی که از گذشته تا حال از بهائیان پرسیده شده‌اند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پرسش ۱۰۰ - وطن‌دوستی مفید](https://share.transistor.fm/s/63ca865d){:target="_blank" rel="noopener"}
 - [پرسش ۹۹ - دیانت بهائی و جنگ](https://share.transistor.fm/s/1c15dcf5){:target="_blank" rel="noopener"}
 - [پرسش ۹۸ - دیانت بهائی و علوم انسانی](https://share.transistor.fm/s/113cbade){:target="_blank" rel="noopener"}

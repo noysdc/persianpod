@@ -27,7 +27,6 @@ published: true
 نشرة الأخبار
 
 ## تازه‌ترین قسمت‌ها
-
 - [نشرة الأخبار - 2026.12.08](https://world.kbs.co.kr/arabic){:target="_blank" rel="noopener"}
 - [نشرة الأخبار - 2026.12.07](https://world.kbs.co.kr/arabic){:target="_blank" rel="noopener"}
 - [نشرة الأخبار - 2026.12.04](https://world.kbs.co.kr/arabic){:target="_blank" rel="noopener"}

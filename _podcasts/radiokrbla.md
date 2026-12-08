@@ -27,10 +27,9 @@ published: true
 #نوحه و #سخنرانی_های ناب #مذهبی مداحی های زیبا و تلاوت های زیبای قرآن بدون ورود به دنیای سیاست و شعار و... رادیویی برای عاشقان کربلا
 
 ## تازه‌ترین قسمت‌ها
-
-- [سخنرانی دکان داران دین فروش](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e2eilhe){:target="_blank" rel="noopener"}
-- [مداحی نوستالژیک و خاطره انگیز جنوبی](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e2dn423){:target="_blank" rel="noopener"}
-- [نوحه مادر مظلوم ام کربلایی نریمان پناهی](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e2cirfb){:target="_blank" rel="noopener"}
+- [موهبت دعا و اجابت آن](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e303upj){:target="_blank" rel="noopener"}
+- [آینده دینداری و اسلام در ایران](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e2ugm6m){:target="_blank" rel="noopener"}
+- [جور و جفا در حجاب](https://podcasters.spotify.com/pod/show/mostafa-mansoury/episodes/ep-e2s1rng){:target="_blank" rel="noopener"}
 
 ---
 

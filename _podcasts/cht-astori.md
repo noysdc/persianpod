@@ -26,7 +26,6 @@ published: true
 چت استوری یکی از نوین‌ترین سبک‌های داستان‌نویسی است که روز‌به‌روز طرفداران آن بیشتر می‌شود. به عقیده‌ی برخی تحلیل‌گران بعید نیست این داستان‌های مبتنی بر چت و گفت‌وگو، روزی صنعت چاپ را تحت تاثیر قرار بدهند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [تماس‌گیرنده‌ی ناشناس](https://podcasters.spotify.com/pod/show/chat-story---/episodes/ep-egp93s){:target="_blank" rel="noopener"}
 - [سنجاب](https://podcasters.spotify.com/pod/show/chat-story---/episodes/ep-egp8r8){:target="_blank" rel="noopener"}
 - [بازی کمند (۱۳)](https://podcasters.spotify.com/pod/show/chat-story---/episodes/ep-egp8el){:target="_blank" rel="noopener"}

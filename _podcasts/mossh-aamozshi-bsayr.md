@@ -27,7 +27,6 @@ published: true
 ...برگزاری دوره‌های آموزشی: سواد رسانه‌ای، مرزبانی اعتقاد و ویژه متولیان تعلیم و تربیت دینی و فعالان فرهنگی محتوای متناسب با نیازهای دوران ما
 
 ## تازه‌ترین قسمت‌ها
-
 - [عملی منحصر به فرد در کارنامه اعمال](https://podcasters.spotify.com/pod/show/basaaerins/episodes/ep-e1t794j){:target="_blank" rel="noopener"}
 - [«معرفی دوره آموزشی «روش آموزش قرآن](https://podcasters.spotify.com/pod/show/basaaerins/episodes/ep-e1t6cql){:target="_blank" rel="noopener"}
 - [«معرفی دوره آموزشی «زلال چشمه‌های نور](https://podcasters.spotify.com/pod/show/basaaerins/episodes/ep-e1t6cpo){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 رادیو اسنپ
 
 ## تازه‌ترین قسمت‌ها
-
 - [رمضان 1401 با #مسافرمهربانی](https://shenoto.com/album/podcast/67933/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201401%20%D8%A8%D8%A7%20#%D9%85%D8%B3%D8%A7%D9%81%D8%B1%D9%85%D9%87%D8%B1%D8%A8%D8%A7%D9%86%DB%8C){:target="_blank" rel="noopener"}
 - [رادیو اسنپ| ماجرای آقای سفری و طرح تشویقی!](https://shenoto.com/album/podcast/64979/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D8%A7%D8%B3%D9%86%D9%BE%7C%20%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D9%81%D8%B1%DB%8C%20%D9%88%20%D8%B7%D8%B1%D8%AD%20%D8%AA%D8%B4%D9%88%DB%8C%D9%82%DB%8C!){:target="_blank" rel="noopener"}
 - [رادیو اسنپ| روز جهانی رادیو](https://shenoto.com/album/podcast/64788/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D8%A7%D8%B3%D9%86%D9%BE%7C%20%D8%B1%D9%88%D8%B2%20%D8%AC%D9%87%D8%A7%D9%86%DB%8C%20%D8%B1%D8%A7%D8%AF%DB%8C%D9%88){:target="_blank" rel="noopener"}

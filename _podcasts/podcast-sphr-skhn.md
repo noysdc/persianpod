@@ -27,7 +27,6 @@ published: true
 در هر قسمت از پادکست سپهر سخن ٬‌برخی از آثار و نوشته های دیانت بهائي مورد بررسی قرار می‌گیرد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل ۴ - قسمت ۲۵ و آخر](https://share.transistor.fm/s/3807317e){:target="_blank" rel="noopener"}
 - [فصل ۴ - قسمت ۲۴](https://share.transistor.fm/s/94d14cd2){:target="_blank" rel="noopener"}
 - [فصل ۴ - قسمت ۲۳](https://share.transistor.fm/s/4c1fbbb5){:target="_blank" rel="noopener"}

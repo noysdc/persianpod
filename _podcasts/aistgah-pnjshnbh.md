@@ -26,7 +26,6 @@ published: true
 https://7Radio.tk/ https://7Radio.tk/Live https://iRadio5.tk/
 
 ## تازه‌ترین قسمت‌ها
-
 - [F_2018_11_08-_-97_ايستگاه پنجشنبه_17_آبان](http://pod.iradio5.tk/~r/Radio_7/~3/6FubTF_fbUM/){:target="_blank" rel="noopener"}
 - [F_2018_11_07-_-97_ايستگاه چهارشنبه_16_ آبان](http://pod.iradio5.tk/~r/Radio_7/~3/dZz_Tu7UYoM/){:target="_blank" rel="noopener"}
 - [F_2018_10_30-_-97_ايستگاه پنجشنبه_10_آبان](http://pod.iradio5.tk/~r/Radio_7/~3/Tl7bHfzm0VY/){:target="_blank" rel="noopener"}
