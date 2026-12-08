@@ -26,7 +26,6 @@ published: true
 درود به خواهران و برادران عزیز، زندگی مسیحی اساسا زندگی ای پر از تحمل است،بنابراین ما باید با ایمان و امید زندگی کنیم👑✝️ هدف از ایجاد این پادکست ارتباط و دریافت برکت از کلام خداوند زنده میباشد. خداوند به همه شما برکت دهد. Zahra ghalamzanashraf,Farzad hedayadnejad
 
 ## تازه‌ترین قسمت‌ها
-
 - [دعا برای نجات ایران و محقق شدن وعده های خداوند✝️🌠🌅](https://podcasters.spotify.com/pod/show/farzad-zahra-hedayatnejad/episodes/ep-e1ua4v1){:target="_blank" rel="noopener"}
 - [پیغام تولد عیسی مسیح🌠👑✝️💟](https://podcasters.spotify.com/pod/show/farzad-zahra-hedayatnejad/episodes/ep-e1smfq6){:target="_blank" rel="noopener"}
 - [من با تو در ارتباط هستم ، پدر جان👑](https://podcasters.spotify.com/pod/show/farzad-zahra-hedayatnejad/episodes/ep-e1r83k2){:target="_blank" rel="noopener"}

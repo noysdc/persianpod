@@ -26,7 +26,6 @@ published: true
 با تهران اسکین ، هر روز جدیدترین اخبار پوست و زیبایی و لیزر گوش کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [پي آرپي چيست؟](https://podcasters.spotify.com/pod/show/tehranskin/episodes/ep-eb5bmv){:target="_blank" rel="noopener"}
 - [هايفو ابرو چگونه است؟](https://podcasters.spotify.com/pod/show/tehranskin/episodes/ep-eb5bcf){:target="_blank" rel="noopener"}
 - [هايفو صورت چيست؟](https://podcasters.spotify.com/pod/show/tehranskin/episodes/ep-eb5b8n){:target="_blank" rel="noopener"}

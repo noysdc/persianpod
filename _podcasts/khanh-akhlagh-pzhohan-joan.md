@@ -27,7 +27,6 @@ published: true
 اخلاق؛ دانایی، عمل اینجا چراغی روشن است کانال رسمی خانۀ اخلاق‌پژوهان جوان 🌐 نشانی تارنما: EthicsHouse.ir ◾️ اینستاگرام: instagram.com/ethicshouse
 
 ## تازه‌ترین قسمت‌ها
-
 - [سی و چهارمین جلسه درس‌گفتار دیباچه‌ای به فلسفه اخلاق](https://podcasters.spotify.com/pod/show/ethicshouse/episodes/ep-e1ng94b){:target="_blank" rel="noopener"}
 - [سی و سومین جلسه درس‌گفتار دیباچه‌ای به فلسفه اخلاق](https://podcasters.spotify.com/pod/show/ethicshouse/episodes/ep-e1ng930){:target="_blank" rel="noopener"}
 - [سی و دومین جلسه درس‌گفتار دیباچه‌ای به فلسفه اخلاق](https://podcasters.spotify.com/pod/show/ethicshouse/episodes/ep-e1ng91u){:target="_blank" rel="noopener"}

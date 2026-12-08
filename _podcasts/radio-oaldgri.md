@@ -27,9 +27,9 @@ published: true
 «رادیو والدگری – راهبری آگاهانه والد و کودک» پادکستی است از مدرسه والدگری، جایی برای مسیرِ امنِ رشد کودک بر پایه «راهبری آگاهانه والد و کودک».در هر اپیزود، با زبانی ساده و علمی درباره‌ی موضوعاتی مثل:💛 نیازهای بنیادین کودک💬 ارتباط مؤثر و همدلانه🔥 کنترل خشم و استرس والدین🌱 شکل‌گیری طرح‌واره‌ها در کودکی💪 پرورش اعتماد به نفس و احساس ارزشمندیحرف می زنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7){:target="_blank" rel="noopener"}
 - [نقشه راه والدگری برای خانواده‌های مقیم خارج از کشور](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b0dd73b40016c65375b7995){:target="_blank" rel="noopener"}
 - [آراد چطور وارد باشگاه شد و ماند؟ روایتی از راهبری آگاهانه کودک](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b013c384f7f96174de0652c){:target="_blank" rel="noopener"}
-- [چطور با کودک به زبانِ هماهنگ برسیم؟ ( گام های عملی برای همسویی والد و فرزند)](https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6ae9fb6b6bf03d95801f137c){:target="_blank" rel="noopener"}
 
 ---
 

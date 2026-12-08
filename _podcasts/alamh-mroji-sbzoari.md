@@ -26,10 +26,9 @@ published: true
 آموزه های علامه مروجی سبزواری
 
 ## تازه‌ترین قسمت‌ها
-
-- [تفسیر مثنوی قسمت دویست و ششم](https://anchor.fm/anghaemoghreb/episodes/ep-e1gen1a){:target="_blank" rel="noopener"}
-- [تفسیر مثنوی قسمت دویست و پنجم](https://anchor.fm/anghaemoghreb/episodes/ep-e1gemvb){:target="_blank" rel="noopener"}
-- [تفسیر مثنوی قسمت دویست و چهارم](https://anchor.fm/anghaemoghreb/episodes/ep-e1gemsv){:target="_blank" rel="noopener"}
+- [تفسیر مثنوی قسمت یکصد و هشتاد](https://podcasters.spotify.com/pod/show/anghaemoghreb/episodes/ep-e15g4s3){:target="_blank" rel="noopener"}
+- [تفسیر مثنوی قسمت یکصد و هفتاد و نهم](https://podcasters.spotify.com/pod/show/anghaemoghreb/episodes/ep-e15g4r2){:target="_blank" rel="noopener"}
+- [تفسیر مثنوی قسمت یکصد و هفتاد و هشتم](https://podcasters.spotify.com/pod/show/anghaemoghreb/episodes/ep-e15g4qh){:target="_blank" rel="noopener"}
 
 ---
 

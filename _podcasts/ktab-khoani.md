@@ -25,10 +25,9 @@ published: true
 جز از کل ریگ روان کنش های کوچک ایستادگی مبانی مبارزه خشونت پرهیز
 
 ## تازه‌ترین قسمت‌ها
-
-- (۲۴) قدرت بی قدرتان - بخش بیست و دوم - پایان
-- (۲۳) قدرت بی قدرتان - بخش بیست و یکم
-- (۲۲) قدرت بی قدرتان - بخش بیستم
+- [زندگی ناممکن قسمت 6](https://s3.castbox.fm/a9/56/bc/023ab04114ac1dac0daa418008.mp3){:target="_blank" rel="noopener"}
+- [زندگی ناممکن قسمت 5](https://s3.castbox.fm/b0/65/66/91502a47a1b99043d9f9ea51b8.mp3){:target="_blank" rel="noopener"}
+- [زندگی ناممکن قسمت 4](https://s3.castbox.fm/99/21/4b/3e9d45402eab6b1d6167de1f5e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

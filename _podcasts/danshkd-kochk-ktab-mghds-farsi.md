@@ -24,10 +24,9 @@ published: true
 # دانشکدۀ کوچک کتاب مقدس (Farsi)
 
 ## تازه‌ترین قسمت‌ها
-
-- [شیر می غره و عاموس اون رو می بینه](https://www.spreaker.com/episode/shyr-my-ghrh-w-amws-awn-rw-my-bynh--43161999){:target="_blank" rel="noopener"}
-- [تمرکز بر ایمان](https://www.spreaker.com/episode/tmrkz-br-ayman--43162004){:target="_blank" rel="noopener"}
-- [یک حکایت دردناک](https://www.spreaker.com/episode/yk-hkayt-drdnak--43162038){:target="_blank" rel="noopener"}
+- [خلاصۀ ازدواج هفت لایه](https://www.spreaker.com/episode/khlash-azdwaj-hft-layh--43162224){:target="_blank" rel="noopener"}
+- [روابط جنسی – قسمت دوم](https://www.spreaker.com/episode/rwabt-jnsy-qsmt-dwm--43162217){:target="_blank" rel="noopener"}
+- [درک متقابل - قسمت 3، روابط جنسی قسمت 1](https://www.spreaker.com/episode/drk-mtqabl-qsmt-3-rwabt-jnsy-qsmt-1--43162232){:target="_blank" rel="noopener"}
 
 ---
 

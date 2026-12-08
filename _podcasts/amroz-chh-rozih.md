@@ -27,10 +27,9 @@ published: true
 امروز چه روزیه میخواد بهت بگه: از جایی که هستی شروع کن ، از چیزی که داری استفاده کن ، کاری رو که میتونی رو انجام بده، چون خدا میگه: من همیشه با تو هستم #رادیومسیحی #رادیوجهانی #رادیوپارس #قصه #قصة #داستان #داستان_مسیحی #امروز #امروزچه_روزیه #رمان
 
 ## تازه‌ترین قسمت‌ها
-
-- [لایو پنطیکاست 2025](https://persianworldradio.com/){:target="_blank" rel="noopener"}
-- [صعود عیسی به آسمان - 2025](https://persianworldradio.com/){:target="_blank" rel="noopener"}
-- [روز مادر -2025](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [روز جهانی زن 2026](https://pod.co/emroz-che-rozieh/2026-7){:target="_blank" rel="noopener"}
+- [روز جهانی کودک - بخش دوم 2026](https://persianworldradio.com/){:target="_blank" rel="noopener"}
+- [روز جهانی کودک - بخش اول 2026](https://persianworldradio.com/){:target="_blank" rel="noopener"}
 
 ---
 

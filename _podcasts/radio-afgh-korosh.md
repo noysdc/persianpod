@@ -25,10 +25,9 @@ published: true
 آخرین پادکست های صوتی رادیو افق کوروش www.okcsRadio.com
 
 ## تازه‌ترین قسمت‌ها
-
-- گفتگوی رادیو افق کوروش با مدیرکل فروش شرکت فرآورده های پروتوینی کوروش
-- soltan mohamadi
-- گفتگوی رادیو افق کوروش با مهندس یگانه مدیرمنطقه دو کرمان
+- [گفتگوی رادیو افق کوروش با مدیرکل فروش شرکت فرآورده های پروتوینی کوروش](https://s3.castbox.fm/50/5f/7a/f71b8a4534a9b29af7513a07ca.mp3){:target="_blank" rel="noopener"}
+- [soltan mohamadi](https://s3.castbox.fm/c6/43/f8/41e9dc4b9ca901b8b723f00e32.mp3){:target="_blank" rel="noopener"}
+- [گفتگوی رادیو افق کوروش با مهندس یگانه مدیرمنطقه دو کرمان](https://s3.castbox.fm/5b/50/67/f3a4d64a7f958fbc5dd9ed216f.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 مولود
 
 ## تازه‌ترین قسمت‌ها
-
+- [خسته نباشید](https://podcasters.spotify.com/pod/show/adel-jafari/episodes/ep-e15k80p){:target="_blank" rel="noopener"}
+- [سال نو](https://podcasters.spotify.com/pod/show/adel-jafari/episodes/ep-e2trf8g){:target="_blank" rel="noopener"}
 - [رعد](https://podcasters.spotify.com/pod/show/adel-jafari/episodes/ep-e2e3v46){:target="_blank" rel="noopener"}
-- [نباشد](https://podcasters.spotify.com/pod/show/adel-jafari/episodes/ep-e2dqflo){:target="_blank" rel="noopener"}
-- [نرود](https://podcasters.spotify.com/pod/show/adel-jafari/episodes/ep-e2dqfig){:target="_blank" rel="noopener"}
 
 ---
 

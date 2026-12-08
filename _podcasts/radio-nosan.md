@@ -26,7 +26,6 @@ published: true
 هر روز صبح حوالی ساعت 11 مهمترین اخبار اقتصادی روز و هر بعدازظهر حوالی ساعت 14 اخبار بازرگانی رو از رادیو نوسان بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیو نوسان؛ اخبار بازرگانی 28 تیرماه](https://shenoto.com/album/podcast/55493/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%86%D9%88%D8%B3%D8%A7%D9%86%D8%9B%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%2028%20%D8%AA%DB%8C%D8%B1%D9%85%D8%A7%D9%87){:target="_blank" rel="noopener"}
 - [رادیو نوسان؛ اخبار بازرگانی 26 تیرماه](https://shenoto.com/album/podcast/55423/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%86%D9%88%D8%B3%D8%A7%D9%86%D8%9B%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%2026%20%D8%AA%DB%8C%D8%B1%D9%85%D8%A7%D9%87){:target="_blank" rel="noopener"}
 - [رادیو نوسان؛ اخبار بازرگانی 31 خردادماه](https://shenoto.com/album/podcast/54490/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%86%D9%88%D8%B3%D8%A7%D9%86%D8%9B%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%2031%20%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF%D9%85%D8%A7%D9%87){:target="_blank" rel="noopener"}

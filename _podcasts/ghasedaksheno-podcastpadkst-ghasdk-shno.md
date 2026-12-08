@@ -27,10 +27,9 @@ published: true
 "من در تمام زندگیم از کتاب‌ها برای آگاهی، برای کمک به رهایی از پریشانی و برای گریز به سوی زندگی استفاده کرده‌ام". در هرفصل قاصدک‌شنو، آثار داستانی و غیرداستانی به همراه معرفی نویسنده، توضیح و نقد اثر می‌شنوید. قاصدک‌شنو را می‌توانید از اپلیکیشن‌های پادکست خوان اندروید و آیفون با جستجوی Ghasedaksheno نیز بشنوید. اپیزودهای پادکست همراه با عکس و فیلم‌هایی از نویسندگان در کانال تلگرام https://t.me/Ghasedaksheno و اینستاگرام https://Instagram.com./ghasedaksheno هم در دسترس خواهند بود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل8 : غلامحسین ساعدی: کتاب دندیل-داستان اول دندیل](https://podcasters.spotify.com/pod/show/zohre-hashemi3/episodes/8-------e27jf1u){:target="_blank" rel="noopener"}
 - [فصل8 : غلامحسین ساعدی: چوب به دستهای ورزیل (قسمت آخر)](https://podcasters.spotify.com/pod/show/zohre-hashemi3/episodes/8-e24boju){:target="_blank" rel="noopener"}
-- [دکلمه قصیده موها سروده گروس عبدالملکیان](https://podcasters.spotify.com/pod/show/zohre-hashemi3/episodes/ep-e1t38mm){:target="_blank" rel="noopener"}
+- [فصل8 : غلامحسین ساعدی: چوب به دستهای ورزیل (قسمت اول)](https://podcasters.spotify.com/pod/show/zohre-hashemi3/episodes/8-e1nukel){:target="_blank" rel="noopener"}
 
 ---
 
