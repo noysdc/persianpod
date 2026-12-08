@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
-- [‎⁨شمارش معکوس تا ثروت قسمت ۵ ⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-qsmt-5--76914144){:target="_blank" rel="noopener"}
-- [‎⁨شمارش معکوس تا ثروت قسمت ۴⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-qsmt-4--76914137){:target="_blank" rel="noopener"}
-- [‎⁨شمارش معکوس تا ثروت قسمت ۳⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-qsmt-3--76914123){:target="_blank" rel="noopener"}
+- [شمارش معکوس تا ثروت تمرینهای ۱۲-۱۶](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-tmrynhay-12-16--76914186){:target="_blank" rel="noopener"}
+- [‎⁨شمارش معکوس تا ثروت تمرین ۷ تا ۱۱⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-tmryn-7-ta-11--76914165){:target="_blank" rel="noopener"}
+- [‎⁨شمارش معکوس تا ثروت قسمت ۶⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-qsmt-6--76914152){:target="_blank" rel="noopener"}
 
 ---
 
