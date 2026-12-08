@@ -1,23 +1,26 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **15**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **18**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **239**
 
 ### منتقل‌شده
-- `apofrkans.md`
-- `chnd-shnbh-ba-nima.md`
-- `cinemamovarekh-ahmdhashmi.md`
-- `ghraan-farsi-trjmh-soti-astad-ali-mlki.md`
-- `gnbd-kbod-gonbad-kabood.md`
-- `ktab-mghds-soti-mika.md`
-- `mhbobalishah.md`
-- `oinsh-aaoa.md`
-- `podcast-skh.md`
-- `radio-airan-20.md`
-- `radio-atls.md`
-- `radio-domas.md`
-- `radio-mzmon.md`
-- `sadgh-zibaklam.md`
-- `thlil-jama-aghlani-aashora.md`
+- `ali-akbr-rayfi-por.md`
+- `castab-kstab.md`
+- `chalsh.md`
+- `dastan-ba-dostan.md`
+- `hzar-o-sd-oazhh-ro-hzm-kn-ba-jimz-gobble-down-1100-with.md`
+- `iaddasht-hai-amir-asdallh-alm.md`
+- `mami-ban.md`
+- `mdiroz.md`
+- `padkst-radiomhr.md`
+- `pishrft-manoi.md`
+- `podcast-chapar.md`
+- `podcast-chhargah.md`
+- `podcast-fotbali-pannka.md`
+- `podcast-kmdi-sba.md`
+- `radio-pln-zi.md`
+- `radioplas.md`
+- `skhnrani-hai-dktr-asdi-grmarodi.md`
+- `tjrbh-bodn.md`
 

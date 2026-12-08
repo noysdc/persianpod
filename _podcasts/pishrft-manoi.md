@@ -1,0 +1,43 @@
+---
+title: "پیشرفت معنوی"
+title_en: ""
+slug: "pishrft-manoi"
+description: "حدودا دو ماه پیش، از یکی از اساتید ایران درخواست کردم پادکست هایی را در خصوص پیشرفت معنوی برای ما که از کشور فاصله دوری داریم ضبط کنند و بفرستند."
+category: "فلسفه و دین"
+subcategories: ["عرفان و معنویت"]
+tags: ["فلسفه و دین","عرفان و معنویت"]
+status: "متوقف شده"
+language: "فارسی"
+creator: "پیشرفت معنوی"
+episode_count: 108
+logo: ""
+rss: "https://shenoto.com/service/api/feed/Pishrafetmanavi"
+website: "https://shenoto.com/channel/Pishrafetmanavi"
+apple_podcasts: "https://podcasts.apple.com/podcast/id1530200269"
+pi_id: 3465429
+source: "podcastindex"
+ai_category: true
+auto_imported: true
+reviewed: true
+published: true
+---
+
+# پیشرفت معنوی
+
+حدودا دو ماه پیش، از یکی از اساتید ایران درخواست کردم پادکست هایی را در خصوص پیشرفت معنوی برای ما که از کشور فاصله دوری داریم ضبط کنند و بفرستند. به ذهنم رسید که این پادکست ها را با شما هم به اشتراک بگذارم تا شاید در این روزها که همه در خانه ها هستند و فرصت های بیشتری دارند کسی از آنها بهره ای ببرد. اگر برایتان قابل استفاده بود می توانید به دوستانتان هم پیشنهاد کنید.
+
+## تازه‌ترین قسمت‌ها
+
+- Pishraft.S9.E19
+- Pishraft.S9.E18
+- Pishraft.S9.E17
+
+---
+
+## لینک‌های مرتبط و ارتباطات
+
+- [وب‌سایت پیشرفت معنوی](https://shenoto.com/channel/Pishrafetmanavi){:target="_blank" rel="noopener"}
+- [شنیدن در اپل پادکست](https://podcasts.apple.com/podcast/id1530200269){:target="_blank" rel="noopener"}
+- [فید RSS](https://shenoto.com/service/api/feed/Pishrafetmanavi){:target="_blank" rel="noopener"}
+
+> این صفحه بر اساس اطلاعات عمومی منتشرشده‌ی پادکست شما (فید RSS) تهیه شده است. اگر صاحب یا نماینده‌ی این پادکست هستید، خوشحال می‌شویم با تکمیل [فرم معرفی پادکست](https://persianpod.ir/form/) به کامل‌تر و دقیق‌تر شدن این صفحه کمک کنید. برای هرگونه اصلاح، تکمیل یا حذف صفحه هم می‌توانید به contact@persianpod.ir پیام بدهید.
