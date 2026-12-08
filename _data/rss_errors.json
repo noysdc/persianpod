@@ -135,17 +135,9 @@
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
-  "ghsh-hai-fsghli-ha-archives": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://someina.com/category/serial5/feed/"
-  },
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "ghsh-kodkanh-mtn-archives": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://someina.com/category/%D9%82%D8%B5%D9%87-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87/feed/"
   },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
