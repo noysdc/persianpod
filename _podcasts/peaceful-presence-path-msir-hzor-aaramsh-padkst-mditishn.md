@@ -28,7 +28,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [When Your Heart Feels Heavy for No Clear Reason/وقتی دلت گرفته ولی دلیلش را نمی‌دانی](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-Your-Heart-Feels-Heavy-for-No-Clear-Reason-e3rgddc){:target="_blank" rel="noopener"}
 - [When You Don’t Have to Control Everything/وقتی لازم نیست همه‌چیز را کنترل کنی](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-You-Dont-Have-to-Control-Everything-e3q03qr){:target="_blank" rel="noopener"}
-- [‏/وقتی ذهنت نمی‌گذارد آرام باشی When Your Mind Won’t Let You Rest](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-Your-Mind-Wont-Let-You-Rest-e3q02dc){:target="_blank" rel="noopener"}
+- [When You Just Want Everything to Stop/وقتی فقط می‌خواهی همه چیز متوقف شود](https://podcasters.spotify.com/pod/show/peacefulpresencepath/episodes/When-You-Just-Want-Everything-to-Stop-e3p9b3i){:target="_blank" rel="noopener"}
 
 ---
 
