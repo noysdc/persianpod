@@ -64,7 +64,7 @@
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
     "rss": "https://ehsannasiri.com/category/podcast/feed/"
   },
   "baigani-ha-mdia": {
