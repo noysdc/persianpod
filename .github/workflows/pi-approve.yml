@@ -24,5 +24,12 @@ jobs:
           cat _data/pi/approve-report.md >> "$GITHUB_STEP_SUMMARY"
           git config user.name "persianpod-bot"
           git config user.email "persianpod-bot@users.noreply.github.com"
-          git add -A _podcasts _data/pi
-          git diff --cached --quiet || (git commit -m "data: تأیید صفحه‌های خودکار" && git pull --rebase && git push)
+          # ثبت هر دو سمت انتقال؛ هم فایل جدید در _podcasts و هم حذف از _drafts
+          git add -A _podcasts _drafts _data/pi
+          if git diff --cached --quiet; then
+            echo "چیزی برای کامیت نیست"
+            exit 0
+          fi
+          git commit -m "data: تأیید صفحه‌های خودکار"
+          git pull --rebase
+          git push
