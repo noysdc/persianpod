@@ -2977,21 +2977,27 @@
     "status": "stopped"
   },
   "aaoai-ktabk": {
-    "avg_gap_days": 7.4,
-    "avg_length": 8,
-    "episodes": 307,
-    "eps_365": 10,
-    "eps_90": 10,
+    "avg_gap_days": 6.8,
+    "avg_length": 9,
+    "episodes": 308,
+    "eps_365": 11,
+    "eps_90": 11,
     "first_at": "2020-01-21",
     "first_year": 1398,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T08:52:16Z",
-    "last_link": "https://s3.castbox.fm/bc/89/9f/debd844a498e35146743fe2598.mp3",
-    "last_title": "داستان «کلاغ» اثر برادران گریم",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T07:54:34Z",
+    "last_link": "https://s3.castbox.fm/66/9c/8d/fcda2741cca712c07a65f7c2fd.mp3",
+    "last_title": "هوگو و ژوزفین - بخش دهم، یک روز در شهر",
     "max_length": 23,
     "median_length": 6,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/66/9c/8d/fcda2741cca712c07a65f7c2fd.mp3",
+        "at": "2026-12-08T07:54:34Z",
+        "i": "https://s3.castbox.fm/3c/53/0a/29d4084fb2892d80f7304f4fd7.jpg",
+        "t": "هوگو و ژوزفین - بخش دهم، یک روز در شهر"
+      },
       {
         "a": "https://s3.castbox.fm/bc/89/9f/debd844a498e35146743fe2598.mp3",
         "at": "2026-12-06T08:52:16Z",
@@ -3033,15 +3039,15 @@
         "at": "2026-10-17T05:48:00Z",
         "i": "https://s3.castbox.fm/2c/43/8c/eb468b47a6b350d3032638a582.jpg",
         "t": "هوگو و ژوزفین - بخش چهارم، یک برخورد غیرمنتظره"
-      },
-      {
-        "a": "https://s3.castbox.fm/bf/7f/64/133e144f12bb84145e6f17c0e8.mp3",
-        "at": "2026-10-14T06:43:37Z",
-        "i": "https://s3.castbox.fm/ce/ee/92/687c4c436ebf6b34ae5d24f1a5.jpg",
-        "t": "هوگو و ژوزفین - بخش سوم، تجربیات دردناک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T07:54:34Z",
+        "i": "https://s3.castbox.fm/3c/53/0a/29d4084fb2892d80f7304f4fd7.jpg",
+        "link": "https://s3.castbox.fm/66/9c/8d/fcda2741cca712c07a65f7c2fd.mp3",
+        "title": "هوگو و ژوزفین - بخش دهم، یک روز در شهر"
+      },
       {
         "at": "2026-12-06T08:52:16Z",
         "i": "https://s3.castbox.fm/ff/de/80/7ce85749a58c2b6d2ee77d0868.jpg",
@@ -3053,12 +3059,6 @@
         "i": "https://s3.castbox.fm/9e/e9/b9/22b42142e190da610da2c8602c.jpg",
         "link": "https://s3.castbox.fm/53/3b/b7/d9f9474672a5671d3786205da3.mp3",
         "title": "هوگو و ژوزفین - بخش نهم، اوضاع بهتر نمی‌شود!"
-      },
-      {
-        "at": "2026-11-16T07:23:47Z",
-        "i": "https://s3.castbox.fm/e6/24/2b/c7a8d94be6bb4e9d5cff89288c.jpg",
-        "link": "https://s3.castbox.fm/a4/c7/68/7ef4c3409fa08db21fe4b8cc93.mp3",
-        "title": "هوگو و ژوزفین - بخش هشتم، دوباره هوگو"
       }
     ],
     "recent_30d": [
@@ -3073,7 +3073,7 @@
       0,
       2,
       5,
-      3
+      4
     ],
     "status": "active"
   },
@@ -90733,8 +90733,8 @@
       12,
       12,
       7,
-      11,
-      14,
+      12,
+      13,
       11,
       12,
       11,
@@ -108650,8 +108650,8 @@
       8,
       14,
       9,
-      16,
-      45,
+      17,
+      44,
       40,
       25,
       32
