@@ -86,6 +86,44 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "ali-hmdani": {
+   "attempts": 0,
+   "block_hash": "afc0c8e4237ef72f",
+   "error": "",
+   "fp": "47420e2c307731e4",
+   "last_result": "fixed",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: کارنامه، پرتره، مقطعی، یادبودهای، ادیبان، مغفول،",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
+  "az-shnbh": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error timed out>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "URLError: <urlopen error timed out>",
+   "result": "fetch_error"
+  },
+  "bibi-food-brai-zndgi-bhtr": {
+   "attempts": 0,
+   "block_hash": "ee8e718b365b320c",
+   "error": "",
+   "fp": "9948c8addc33f5b4",
+   "last_result": "fixed",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مزمن، ارگان، عباراتی، مستقیما، خوراک، غیردارویی،",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
+  "bid-arz": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error timed out>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "URLError: <urlopen error timed out>",
+   "result": "fetch_error"
+  },
   "dktr-ali-saghbi": {
    "block_hash": "a0b35b89ea78ff34",
    "fp": "86307468b41e2de8",
@@ -94,6 +132,14 @@
    "last_why": "6 بخش",
    "model": ""
   },
+  "dr-jstjoi-dltora-deltora-quest": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error timed out>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "URLError: <urlopen error timed out>",
+   "result": "fetch_error"
+  },
   "film-fjr-roi-moj-aana": {
    "block_hash": "05989a6c67d3a433",
    "fp": "dab7a95d4601b64c",
@@ -101,6 +147,26 @@
    "last_run": "2026-12-06T15:33:37Z",
    "last_why": "3 بخش",
    "model": ""
+  },
+  "frit-bar-o-kargo-sfiran": {
+   "attempts": 0,
+   "error": "",
+   "fp": "e6e4773ba4c09add",
+   "last_result": "held",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-f",
+   "result": "held"
+  },
+  "ghootiatari-ghoti-atari": {
+   "attempts": 0,
+   "block_hash": "6b3530269febb2ee",
+   "error": "",
+   "fp": "93fd631775e58eb0",
+   "last_result": "fixed",
+   "last_run": "2026-12-07T12:04:58Z",
+   "last_why": "2 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "ghsh-hai-mn-o-babam": {
    "block_hash": "b00c7ed06a792423",
@@ -192,6 +258,18 @@
   }
  },
  "queue": [
+  "jz-az-kl",
+  "ktabafon",
+  "ma-o-aaghai-khmini",
+  "nzami-gnjoi",
+  "okaliom",
+  "pnart",
+  "podcast-hai-ali-mirsadghi",
+  "radio-jadi",
+  "radio-mrbian-ksb-o-kar",
+  "sadianh",
+  "tarikh-shfahi-bniad-mtalaat-airan",
+  "tfsir-tsnim",
   "aahng-hai-zban-anglisi",
   "aahng-o-mosighi-hai-mhli",
   "aai-ghsh",
@@ -1399,6 +1477,9 @@
   "zndgi-shad-rozanh-ba-jois-mair",
   "film-o-srial-soti",
   "roanshnasi-dktr-hlakoii",
-  "10-ashaar-soti"
+  "10-ashaar-soti",
+  "az-shnbh",
+  "bid-arz",
+  "dr-jstjoi-dltora-deltora-quest"
  ]
 }
