@@ -27,7 +27,6 @@ published: true
 داغ ترین اخبار و مقالات بازار کریپتو و بلاکچین در رادیو اکسکوینو
 
 ## تازه‌ترین قسمت‌ها
-
 - [کوین کست | 28 آذر 1402 | توافقات بایننس و جابه‌جایی‌های بیت‌کوین](https://podcasters.spotify.com/pod/show/excoino/episodes/28--1402-e2dei0n){:target="_blank" rel="noopener"}
 - [کوین کست | 21 آذر 1402 | چارلز هاسکینسون: دیگر به بیت‌کوین نیاز نداریم](https://podcasters.spotify.com/pod/show/excoino/episodes/21--1402-e2d58a7){:target="_blank" rel="noopener"}
 - [کوین کست | 18 آذر 1402 | خون تازه در رگ‌های دیفای](https://podcasters.spotify.com/pod/show/excoino/episodes/18--1402-e2d1hjg){:target="_blank" rel="noopener"}

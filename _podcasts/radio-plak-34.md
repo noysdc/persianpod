@@ -26,7 +26,6 @@ published: true
 سرفصل گفتگوها پیرامون: ادبیات، عرفان، فلسفه اخلاق، روانشناسی و خودشناسی کارگردان، نویسنده و گوینده: علیرضا پوستین دوز ( پوتانژ )
 
 ## تازه‌ترین قسمت‌ها
-
 - [این نو شدن مبارک](https://podcasters.spotify.com/pod/show/radio34/episodes/ep-e2i0ig2){:target="_blank" rel="noopener"}
 - [شیرین‌ترین‌ آواز، آوازِ آزادیست…](https://podcasters.spotify.com/pod/show/radio34/episodes/ep-e1tt418){:target="_blank" rel="noopener"}
 - [روزگاری بود، قصه‌ای از عمو‌ نوروز](https://podcasters.spotify.com/pod/show/radio34/episodes/ep-e1fvqvq){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 شامل دوره کامل شاهنامه خوانی در کلاب هاوس . طرح مینیاتوراز هنرمند گرامی بانو فرحناز سلطانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [Shahnameh_s_Grand_Opening](https://podcasters.spotify.com/pod/show/parsiadab/episodes/Shahnameh_s_Grand_Opening-e37nrd5){:target="_blank" rel="noopener"}
-- [Unpacking_the_Dibacheh__Ferdowsi_s_Shahnameh_and_the_Genesis_of_Persian_Wisdom](https://podcasters.spotify.com/pod/show/parsiadab/episodes/Unpacking_the_Dibacheh__Ferdowsi_s_Shahnameh_and_the_Genesis_of_Persian_Wisdom-e37nr9p){:target="_blank" rel="noopener"}
-- [The_Explainer__تشریح_دیباچه_شاهنامه](https://podcasters.spotify.com/pod/show/parsiadab/episodes/The_Explainer____-e37nqrs){:target="_blank" rel="noopener"}
+- [نشست چهلم - شکست خاقان جین-](https://s3.castbox.fm/c1/10/42/c75fbe4ad4a4252b0c11db0ec1.mp3){:target="_blank" rel="noopener"}
+- [نشست۳۹_هنرنمایی رستم](https://s3.castbox.fm/df/d8/9a/d5629045f6a007962daa9a8799.mp3){:target="_blank" rel="noopener"}
+- [نشست ۳۸ انجمن شاهنامه خوانی ایرانشهر-داستان کاموس کشانی . پادشاهی کیخسرو_ رزم رستم و چنگش](https://s3.castbox.fm/7c/5b/08/0171d94df7820b1e56f50a4a51.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 بنیاد فلسفه‌ی نوین ایران، بر پایه‌ی جهان بینی گوهری و جهان آرایی نخستین ایران، به زبان یابنده‌ی فرهنگ سیمرغی/زنخدایی ایران، فیلسوف منوچهر جمالی
 
 ## تازه‌ترین قسمت‌ها
-
-- [مردم‌شاهی ۴۰ (جمهوری ایرانی)](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3fo4sn){:target="_blank" rel="noopener"}
-- [مردم‌شاهی ۳۹ (جمهوری ایرانی)](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3eenfe){:target="_blank" rel="noopener"}
-- [مردم‌شاهی ۳۸ (جمهوری ایرانی)](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3dfube){:target="_blank" rel="noopener"}
+- [هفت‌خان رستم ۴](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3t74ct){:target="_blank" rel="noopener"}
+- [هفت‌خان رستم ۳](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3spi39){:target="_blank" rel="noopener"}
+- [هفت‌خان رستم ۲](https://podcasters.spotify.com/pod/show/dadar/episodes/ep-e3sdvcm){:target="_blank" rel="noopener"}
 
 ---
 

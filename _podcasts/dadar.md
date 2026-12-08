@@ -26,10 +26,9 @@ published: true
 برای کشف مسیر تفکر بشر در حال خوانش متون مقدس هستیم؛ بعد از اتمام عهد عتیق در حال خواندن عهد جدید هستیم #dadarcast #persian #bible #book
 
 ## تازه‌ترین قسمت‌ها
-
-- آرزوی رهایی
-- انجیل متی- مصلوب شدن عیسی
-- انجیل متی-معجزات عیسی
+- [آرزوی رهایی](https://s3.castbox.fm/0e/6a/77/46a3a542df8812ef97cf185eee.mp3){:target="_blank" rel="noopener"}
+- [انجیل متی- مصلوب شدن عیسی](https://s3.castbox.fm/58/3d/c0/311a464d738fc32235dfb095d0.mp3){:target="_blank" rel="noopener"}
+- [انجیل متی-معجزات عیسی](https://s3.castbox.fm/92/cf/fd/7f6e4243efac2935f97a3bc25d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

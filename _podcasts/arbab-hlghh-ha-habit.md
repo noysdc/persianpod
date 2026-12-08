@@ -27,10 +27,9 @@ published: true
 https://t.me/silmarillion_farsi http://hamibash.com/silmarilionfarsi https://instagram.com/silmarillion_podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- [سیلماریلیون 46 پایان](https://anchor.fm/silmarillion/episodes/46-e1oneae){:target="_blank" rel="noopener"}
-- [سیلماریلیون 45](https://anchor.fm/silmarillion/episodes/45-e1one7s){:target="_blank" rel="noopener"}
-- [سیلماریلیون 44](https://anchor.fm/silmarillion/episodes/44-e1motdb){:target="_blank" rel="noopener"}
+- [سیلماریلیون 46 پایان](https://podcasters.spotify.com/pod/show/silmarillion/episodes/46-e1oneae){:target="_blank" rel="noopener"}
+- [سیلماریلیون 45](https://podcasters.spotify.com/pod/show/silmarillion/episodes/45-e1one7s){:target="_blank" rel="noopener"}
+- [سیلماریلیون 44](https://podcasters.spotify.com/pod/show/silmarillion/episodes/44-e1motdb){:target="_blank" rel="noopener"}
 
 ---
 

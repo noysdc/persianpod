@@ -25,10 +25,9 @@ published: true
 ShaBooks
 
 ## تازه‌ترین قسمت‌ها
-
-- اتاق شماره ۶ - آنتوان چخوف - بخش ۸ (پایانی)
-- اتاق شماره ۶ - آنتوان چخوف - بخش ۷
-- اتاق شماره ۶ - آنتوان چخوف - بخش ۶
+- [اتاق شماره ۶ - آنتوان چخوف - بخش ۸ (پایانی)](https://s3.castbox.fm/de/39/65/9c0e0c49b4b9cc7cf7417be46f.mp3){:target="_blank" rel="noopener"}
+- [اتاق شماره ۶ - آنتوان چخوف - بخش ۷](https://s3.castbox.fm/1a/b8/f8/b8fafd42ca9b21f2967017f34a.mp3){:target="_blank" rel="noopener"}
+- [اتاق شماره ۶ - آنتوان چخوف - بخش ۶](https://s3.castbox.fm/14/a7/ff/137b3a447b96db2bc941fdafc3.mp3){:target="_blank" rel="noopener"}
 
 ---
 

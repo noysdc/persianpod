@@ -27,7 +27,6 @@ published: true
 پادکست فارسی فوتبالی (و گاهی غیر فوتبالی) رادیو آفساید اینجا دور هم مهم‌ترین و کم‌اهمیت‌ترین خبرهای دنیای فوتبال رو موشکافی می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود صفر](https://shows.acast.com/radio-offside-or-dst-fotbl-rdo-fsd/episodes/s7e0){:target="_blank" rel="noopener"}
 - [این یک اپیزود نیست](https://shows.acast.com/radio-offside-or-dst-fotbl-rdo-fsd/episodes/641099ff868c2f0011d66b42){:target="_blank" rel="noopener"}
 - [برای الناز](https://shows.acast.com/radio-offside-or-dst-fotbl-rdo-fsd/episodes/634f43504faafe0012d54405){:target="_blank" rel="noopener"}
