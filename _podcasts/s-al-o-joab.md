@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [خداوند روزی‌رسان (فراهم‌کننده ) است یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0076-AvenGm0_){:target="_blank" rel="noopener"}
 - [آیا خداوند با لذت و خوشی مخالف است؟](https://swl-w-jwb.simplecast.com/episodes/gq-0075-X0uCsnG_){:target="_blank" rel="noopener"}
 - [خدا روح است یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0074-dllqt5Ts){:target="_blank" rel="noopener"}
-- [خدا نور است یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0073-WJs03Lps){:target="_blank" rel="noopener"}
 
 ---
 
