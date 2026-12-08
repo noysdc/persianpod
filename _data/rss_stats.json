@@ -24063,8 +24063,8 @@
     ],
     "recent_30d": [
       3,
-      0,
-      3,
+      1,
+      2,
       0,
       0,
       1,
@@ -78632,7 +78632,7 @@
     "avg_length": 50,
     "episodes": 187,
     "eps_365": 68,
-    "eps_90": 26,
+    "eps_90": 25,
     "first_at": "2018-11-17",
     "first_year": 1397,
     "last": "1405/09/15",
@@ -78721,29 +78721,35 @@
       3,
       5,
       8,
-      6,
-      9,
+      7,
       8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
   "podcast-prondh-baz": {
     "avg_gap_days": 5.4,
-    "avg_length": 46,
-    "episodes": 32,
-    "eps_365": 32,
-    "eps_90": 20,
+    "avg_length": 47,
+    "episodes": 33,
+    "eps_365": 33,
+    "eps_90": 21,
     "first_at": "2026-06-16",
     "first_year": 1405,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T04:00:00Z",
-    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b09869fc42112621521c081",
-    "last_title": "کلاه تازه پالی - جک ریپر - قسمت ۲",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T04:00:00Z",
+    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b115b7cb86ddb184ef3b23d",
+    "last_title": "پشت شماره ۲۹ - جک ریپر - قسمت ۳",
     "max_length": 66,
-    "median_length": 38,
+    "median_length": 39,
     "min_length": 29,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b115b7cb86ddb184ef3b23d/media.mp3",
+        "at": "2026-12-08T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796299361537-f9e6fdd0-a99c-4c2c-863e-67b52fc2ce23.jpeg",
+        "t": "پشت شماره ۲۹ - جک ریپر - قسمت ۳"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b09869fc42112621521c081/media.mp3",
         "at": "2026-12-01T04:00:00Z",
@@ -78785,15 +78791,15 @@
         "at": "2026-10-27T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1792824381286-8a6d03d2-039e-4512-8802-be7379505e58.jpeg",
         "t": "پرونده بیلی میلیگان - قسمت ۴: اتاق ۹‌بی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6ad9ee772ae01c30d91d1c0e/media.mp3",
-        "at": "2026-10-24T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1792667415404-7ee7a1a9-aa3c-4364-a1de-67f7f8113748.jpeg",
-        "t": "پرونده بیلی میلیگان - قسمت ۳: ده نفر در یک سلول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796299361537-f9e6fdd0-a99c-4c2c-863e-67b52fc2ce23.jpeg",
+        "link": "https://shows.acast.com/parvandebaz/episodes/6b115b7cb86ddb184ef3b23d",
+        "title": "پشت شماره ۲۹ - جک ریپر - قسمت ۳"
+      },
       {
         "at": "2026-12-01T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796296221456-f80e1f60-994d-4f50-afc1-2fb5cb3705d4.jpeg",
@@ -78805,12 +78811,6 @@
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796296204418-d31a76f5-0369-436a-8c3f-5c8cc23e0489.jpeg",
         "link": "https://shows.acast.com/parvandebaz/episodes/6afecef78f8ad2908f6f2122",
         "title": "چهار پنی برای یک شب - جک ریپر - قسمت ۱"
-      },
-      {
-        "at": "2026-11-17T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1794719433804-b47ab5d1-284e-43fe-aa64-fa4ac08ab99f.jpeg",
-        "link": "https://shows.acast.com/parvandebaz/episodes/6af93ed07d5cb93e7d695882",
-        "title": "پرونده نانسی گاتری: مرد ایوان - ۲"
       }
     ],
     "recent_30d": [
@@ -78825,7 +78825,7 @@
       5,
       8,
       8,
-      4
+      5
     ],
     "status": "active"
   },
@@ -106289,7 +106289,7 @@
     "avg_length": 11,
     "episodes": 4318,
     "eps_365": 755,
-    "eps_90": 224,
+    "eps_90": 223,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/15",
@@ -106367,8 +106367,8 @@
       12,
       102,
       86,
-      100,
-      83,
+      101,
+      82,
       74,
       67
     ],
