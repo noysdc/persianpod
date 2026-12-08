@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨شمارش معکوس قسمت ۱⁩](https://www.spreaker.com/episode/shmarsh-m-kws-qsmt-1--76914075){:target="_blank" rel="noopener"}
 - [مجموعه حکایتهای تذکره الاولیا/ عطار نیشابوری](https://www.spreaker.com/episode/mjmw-h-hkaythay-tdhkrh-alawlya-tar-nyshabwry--76905891){:target="_blank" rel="noopener"}
 - [کتاب ژرفای زن بودن از مورین مورداک/دردِ پنهانِ زن‌هایی که همیشه قوی بودند](https://www.spreaker.com/episode/ktab-zhrfay-zn-bwdn-az-mwryn-mwrdak-drdi-pnhani-zn-hayy-kh-hmyshh-qwy-bwdnd--76881618){:target="_blank" rel="noopener"}
-- [کتاب روح رها از مایکل سینگر، تحلیل عمیق این که تو صدای ذهنت نیستی](https://www.spreaker.com/episode/ktab-rwh-rha-az-maykl-syngr-thlyl-myq-ayn-kh-tw-sday-dhhnt-nysty--76881610){:target="_blank" rel="noopener"}
 
 ---
 
