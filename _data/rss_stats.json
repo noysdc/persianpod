@@ -17264,10 +17264,10 @@
     "status": "active"
   },
   "chekideh-plus": {
-    "avg_gap_days": 46.9,
+    "avg_gap_days": 54.5,
     "avg_length": 17,
     "episodes": 24,
-    "eps_365": 8,
+    "eps_365": 7,
     "eps_90": 1,
     "first_at": "2025-02-12",
     "first_year": 1403,
@@ -48647,18 +48647,18 @@
       }
     ],
     "recent_30d": [
-      136,
-      26,
-      42,
+      134,
+      27,
+      41,
       0,
       0,
-      18,
-      63,
+      19,
+      62,
       57,
       60,
-      60,
+      61,
       49,
-      81
+      80
     ],
     "status": "active"
   },
@@ -82413,8 +82413,8 @@
       0,
       0,
       3,
-      7,
-      8
+      8,
+      7
     ],
     "status": "active"
   },
@@ -95064,21 +95064,26 @@
     "status": "stopped"
   },
   "radio-oaldgri": {
-    "avg_gap_days": 47.9,
+    "avg_gap_days": 42.9,
     "avg_length": 21,
-    "episodes": 82,
-    "eps_365": 8,
-    "eps_90": 6,
+    "episodes": 83,
+    "eps_365": 9,
+    "eps_90": 7,
     "first_at": "2021-10-11",
     "first_year": 1400,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T20:06:17Z",
-    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b0dd73b40016c65375b7995",
-    "last_title": "نقشه راه والدگری برای خانواده‌های مقیم خارج از کشور",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T18:30:00Z",
+    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7",
+    "last_title": "یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری",
     "max_length": 62,
     "median_length": 26,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b18383aced573913bd1b2b7/media.mp3",
+        "at": "2026-12-08T18:30:00Z",
+        "t": "یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b0dd73b40016c65375b7995/media.mp3",
         "at": "2026-11-30T20:06:17Z",
@@ -95116,14 +95121,14 @@
         "at": "2026-01-07T05:52:14Z",
         "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1793521045093-2bac21fe-f964-47d1-99bc-cb418ab4669a.jpeg",
         "t": "اپیزود 74- ویژگی های والدین در دو سبک والدگری بی تفاوت  و قاطع"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6953788dd0c0aeaf12b2b675/media.mp3",
-        "at": "2025-12-30T07:02:07Z",
-        "t": "اپیزود 73- ویژگی های والدین در دو سبک والدگری مستبد و آسان گیر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T18:30:00Z",
+        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7",
+        "title": "یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری"
+      },
       {
         "at": "2026-11-30T20:06:17Z",
         "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b0dd73b40016c65375b7995",
@@ -95133,11 +95138,6 @@
         "at": "2026-11-21T06:37:43Z",
         "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b013c384f7f96174de0652c",
         "title": "آراد چطور وارد باشگاه شد و ماند؟ روایتی از راهبری آگاهانه کودک"
-      },
-      {
-        "at": "2026-11-04T02:30:00Z",
-        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6ae9fb6b6bf03d95801f137c",
-        "title": "چطور با کودک به زبانِ هماهنگ برسیم؟ ( گام های عملی برای همسویی والد و فرزند)"
       }
     ],
     "recent_30d": [
@@ -95152,7 +95152,7 @@
       0,
       1,
       3,
-      2
+      3
     ],
     "status": "active"
   },
@@ -113433,7 +113433,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4323,
-    "eps_365": 758,
+    "eps_365": 757,
     "eps_90": 226,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -113510,11 +113510,11 @@
       0,
       0,
       12,
-      104,
-      85,
+      105,
+      84,
       102,
-      82,
-      76,
+      83,
+      75,
       68
     ],
     "status": "active"
@@ -117305,7 +117305,7 @@
     "avg_length": 11,
     "episodes": 44,
     "eps_365": 44,
-    "eps_90": 12,
+    "eps_90": 11,
     "first_at": "2026-08-06",
     "first_year": 1405,
     "last": "1405/08/11",
@@ -117394,8 +117394,8 @@
       0,
       0,
       6,
-      26,
-      11,
+      27,
+      10,
       1,
       0
     ],
