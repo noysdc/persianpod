@@ -63,7 +63,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      # اختیاری: اگر این سه secret را بسازی، اعلان مستقیم از ایمیل خودت فرستاده می‌شود (وگرنه از Issue)
       SMTP_USER: ${{ secrets.SMTP_USER }}
       SMTP_PASS: ${{ secrets.SMTP_PASS }}
       MAIL_TO: ${{ secrets.MAIL_TO }}
@@ -88,6 +87,9 @@ jobs:
           LIMIT: ${{ inputs.limit || '30' }}
           SORT: ${{ inputs.sort || 'episodes' }}
           IDS: ${{ inputs.ids }}
+      - name: تأیید دستی صفحه‌های پیش‌نویس
+        if: ${{ inputs.mode == 'approve' }}
+        run: node scripts/pi-approve.mjs
       - name: تأیید خودکار صفحه‌های تازه و مطمئن
         if: ${{ github.event_name == 'schedule' && success() }}
         run: |
@@ -96,9 +98,9 @@ jobs:
             exit 0
           fi
           # فقط صفحه‌های ساخته‌شده در همین اجرا؛ موارد با دسته‌بندی ضعیف برای بررسی دستی می‌مانند.
-          SLUGS=$(grep -E '^- `[^ `]+` —' _data/pi/build-report.md \
+          SLUGS=$(grep -E '^- `[^` ]+` —' _data/pi/build-report.md \
             | grep -v '⚠️ دسته‌ی ضعیف' \
-            | sed -E 's/^- `([^ `]+)` —.*/\1/' \
+            | sed -E 's/^- `([^` ]+)` —.*/\1/' \
             | paste -sd, - || true)
           if [ -z "$SLUGS" ]; then
             echo "صفحه‌ی تازه‌ی واجد شرایطی برای تأیید خودکار وجود ندارد."
@@ -125,7 +127,7 @@ jobs:
             exit 0
           fi
           git commit -m "data: به‌روزرسانی پادکست‌ها"
-          # ربات RSS هر ۱۰ دقیقه کامیت می‌کند؛ بدون rebase این push در اجراهای طولانی رد می‌شد و drafts گم می‌شدند
+          # ربات RSS هر ۱۰ دقیقه کامیت می‌کند؛ در صورت تغییر remote، rebase و push دوباره تلاش می‌شود.
           for i in 1 2 3 4 5; do
             git pull --rebase && git push && exit 0
             echo "تلاش $i برای push ناموفق بود؛ دوباره..."
