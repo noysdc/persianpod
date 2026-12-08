@@ -22228,19 +22228,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 67,
-    "eps_365": 67,
-    "eps_90": 67,
+    "episodes": 68,
+    "eps_365": 68,
+    "eps_90": 68,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep64",
-    "last_title": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟",
+    "last": "1405/09/17",
+    "last_at": "2026-12-08T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep65",
+    "last_title": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488d19ecc04d0a226e61b/media.mp3",
+        "at": "2026-12-08T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
+        "t": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488b9a488395af34a5bdf/media.mp3",
         "at": "2026-12-07T02:30:00Z",
@@ -22282,15 +22288,15 @@
         "at": "2026-12-01T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903134881-0bbcb07e-895b-404e-9fe2-4547e66fc018.jpeg",
         "t": "اپیزود ۵۸: این درد کی تمام می‌شود؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af487da4e77490687d2b955/media.mp3",
-        "at": "2026-11-30T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903109961-5f69442a-c96a-48ac-bb72-4b595e095f2a.jpeg",
-        "t": "اپیزود ۵۷: بعد از شکست عاطفی چه کنیم تا زودتر خوب شویم؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-08T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep65",
+        "title": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟"
+      },
       {
         "at": "2026-12-07T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903272931-57f0ec45-3323-49a9-ac8c-d021fa04e807.jpeg",
@@ -22302,12 +22308,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903227129-5c6cdcd8-482a-4700-a017-3de8e3f36f1d.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep63",
         "title": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟"
-      },
-      {
-        "at": "2026-12-05T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903210528-decf57be-95dc-4995-ba53-bdd5de868f8d.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep62",
-        "title": "اپیزود ۶۲: با خاطرات مشترک چه کنم؟"
       }
     ],
     "recent_30d": [
@@ -54489,8 +54489,8 @@
       28,
       30,
       29,
-      23,
-      30,
+      24,
+      29,
       26,
       26,
       27,
