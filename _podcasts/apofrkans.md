@@ -26,10 +26,9 @@ published: true
 !به اپوفرکانس خوش آمدید 🎙️در اپوفرکانس، هرروز مهم ترین رویدادهای مالی فردا رو مورد بررسی قرار میدیم، تاثیرات احتمالی گزارش های اقتصادی بر بازارها رو رمزگشایی می کنیم. پس شما می تونید تنها با چند دقیقه در هر روز، آینده ی بازارهای مالی رو در دستانتون بگیرید! مهم‌ترین اخبارهای مالی جهان در اپوفرکانس
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپوفرکانس - ۶ ژوئن - نقش تعیین‌کننده بازار کار در تصمیم فدرال رزرو](https://shows.acast.com/opofrequence/episodes/6661c68d6a3b3e00121eedcb){:target="_blank" rel="noopener"}
-- [اپوفرکانس - ۵ ژوئن - آغاز عصر سیاست‌های پولی جدید در اروپا](https://shows.acast.com/opofrequence/episodes/66608b83aa134f00127db33b){:target="_blank" rel="noopener"}
-- [اپوفرکانس - ۴ ژوئن - اولین کاهش در نرخ بهره کانادا؟](https://shows.acast.com/opofrequence/episodes/665f1ec95259600012539353){:target="_blank" rel="noopener"}
+- [اپوفرکانس -  ۶  ژوئن - نقش تعیین‌کننده بازار کار در تصمیم فدرال رزرو](https://shows.acast.com/opofrequence/episodes/6661c68d6a3b3e00121eedcb){:target="_blank" rel="noopener"}
+- [اپوفرکانس -  ۵  ژوئن - آغاز عصر سیاست‌های پولی جدید در اروپا](https://shows.acast.com/opofrequence/episodes/66608b83aa134f00127db33b){:target="_blank" rel="noopener"}
+- [اپوفرکانس -  ۴  ژوئن - اولین کاهش در نرخ بهره کانادا؟](https://shows.acast.com/opofrequence/episodes/665f1ec95259600012539353){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 کانال رسمی پادکست صادق زیبا کلام
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتاب صوتی «شاه کشتار نکرد» - بخش سی و دوم و پایانی](https://shenoto.com/album/podcast/114797/%DA%A9%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%88%D8%AA%DB%8C%20%C2%AB%D8%B4%D8%A7%D9%87%20%DA%A9%D8%B4%D8%AA%D8%A7%D8%B1%20%D9%86%DA%A9%D8%B1%D8%AF%C2%BB%20-%20%D8%A8%D8%AE%D8%B4%20%D8%B3%DB%8C%20%D9%88%20%D8%AF%D9%88%D9%85%20%D9%88%20%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C){:target="_blank" rel="noopener"}
 - [کتاب صوتی «شاه کشتار نکرد» - بخش سی و یکم](https://shenoto.com/album/podcast/114612/%DA%A9%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%88%D8%AA%DB%8C%20%C2%AB%D8%B4%D8%A7%D9%87%20%DA%A9%D8%B4%D8%AA%D8%A7%D8%B1%20%D9%86%DA%A9%D8%B1%D8%AF%C2%BB%20-%20%D8%A8%D8%AE%D8%B4%20%D8%B3%DB%8C%20%D9%88%20%DB%8C%DA%A9%D9%85){:target="_blank" rel="noopener"}
 - [کتاب صوتی «شاه کشتار نکرد» - بخش سی ام](https://shenoto.com/album/podcast/114613/%DA%A9%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%88%D8%AA%DB%8C%20%C2%AB%D8%B4%D8%A7%D9%87%20%DA%A9%D8%B4%D8%AA%D8%A7%D8%B1%20%D9%86%DA%A9%D8%B1%D8%AF%C2%BB%20-%20%D8%A8%D8%AE%D8%B4%20%D8%B3%DB%8C%20%D8%A7%D9%85){:target="_blank" rel="noopener"}

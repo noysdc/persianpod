@@ -25,10 +25,9 @@ published: true
 پادکست اینترنتی رادیو ایران 20- روزنامه ایران تحلیل مطالب روزنامه و اخبار روز رادیو ایران 20 هر شب ساعت 20 پخش می شود
 
 ## تازه‌ترین قسمت‌ها
-
-- "مومو" در کمین است
-- غربت مهاجران پشت حصار کرونا
-- سفر ممنوع
+- ["مومو" در کمین است](https://s3.castbox.fm/07/f8/16/5c0487475e90d0bb0fb1f50881.mp3){:target="_blank" rel="noopener"}
+- [غربت مهاجران پشت حصار کرونا](https://s3.castbox.fm/84/1f/dc/3d5b984546955fce1d0a80e3f4.mp3){:target="_blank" rel="noopener"}
+- [سفر ممنوع](https://s3.castbox.fm/8d/57/e3/29c9ce4130ac9faccf8b78ca13.mp3){:target="_blank" rel="noopener"}
 
 ---
 

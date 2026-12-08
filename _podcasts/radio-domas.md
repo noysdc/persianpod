@@ -26,7 +26,6 @@ published: true
 " دوماس سلامتی با ماست " رادیو سلامتی، در پادکست های رادیو دوماس می توانید نکات جالب و مفید در خصوص تندرستی، سبک زندگی و.. بدست آورید با ما همراه باشید...
 
 ## تازه‌ترین قسمت‌ها
-
 - [جشن های باستانی](https://www.spreaker.com/episode/jshn-hay-bastany--60465348){:target="_blank" rel="noopener"}
 - [روش های کاربردی و آسان برای تشخیص شیر فساد از سالم](https://www.spreaker.com/episode/rwsh-hay-karbrdy-w-asan-bray-tshkhys-shyr-fsad-az-salm--60465347){:target="_blank" rel="noopener"}
 - [تفاوت پنیر لاکتیکی با معمولی](https://www.spreaker.com/episode/tfawt-pnyr-laktyky-ba-m-mwly--60465349){:target="_blank" rel="noopener"}

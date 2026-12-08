@@ -25,7 +25,6 @@ published: true
 کتاب مقدس را هر روز با صدای خواهر میکا براساس ترجمه هزاره نو گوش دهید و برکت بگیرید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [لاویان باب ۲۷](https://podcasters.spotify.com/pod/show/mika.sound.bible/episodes/ep-ehht81){:target="_blank" rel="noopener"}
 - [لاویان باب ۲۶](https://podcasters.spotify.com/pod/show/mika.sound.bible/episodes/ep-eharo9){:target="_blank" rel="noopener"}
 - [لاویان باب ۲۵](https://podcasters.spotify.com/pod/show/mika.sound.bible/episodes/ep-eharn4){:target="_blank" rel="noopener"}
