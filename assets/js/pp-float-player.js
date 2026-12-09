@@ -754,7 +754,28 @@
       var ul = box.querySelector(".pp-eplist"), first = box.querySelector("[data-pp-audio]");
       if (!ul) return;
       fetchEps(box.getAttribute("data-eps-url")).then(function (list) {
-        if (list.length > ul.children.length) fillList(ul, list, "", box.getAttribute("data-logo") || "");
+        if (!list.length) return;
+
+        // JSON منبع کاورها و ترتیب اصلی است؛ اما اپیزودهای موجود در HTML
+        // که هنوز وارد JSON نشده‌اند (از جمله آخرین قسمت) نباید حذف شوند.
+        var merged = [], seen = Object.create(null);
+        function addEpisode(ep) {
+          if (!ep || !ep.a || seen[ep.a]) return;
+          seen[ep.a] = true;
+          merged.push(ep);
+        }
+        list.forEach(addEpisode);
+        Array.prototype.forEach.call(ul.querySelectorAll("[data-pp-audio]"), function (button) {
+          addEpisode({
+            t: button.getAttribute("data-t") || button.textContent.trim(),
+            a: button.getAttribute("data-pp-audio"),
+            i: button.getAttribute("data-i") || ""
+          });
+        });
+
+        if (merged.length) {
+          fillList(ul, merged, "", box.getAttribute("data-logo") || "");
+        }
       }).catch(function () {});
     });
   }

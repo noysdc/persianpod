@@ -1,25 +1,23 @@
 ## گزارش تأیید و انتقال
 
 - منتقل‌شده از `_drafts/` به `_podcasts/`: **15**
-- ردشده (تکراری یا از قبل موجود): 1
+- ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **241**
 
 ### منتقل‌شده
-- `bridh-skhnan-dktr-alhi-ghmshh-ai.md`
-- `iong-khoani.md`
-- `kaarcasb-karksb.md`
-- `kimia-tjart-tat.md`
-- `ktabshno.md`
-- `mavara-podcast-maora.md`
-- `mnfi-bist.md`
-- `nghash-skot-bimar-khamosh-alks-maiklidis.md`
-- `padkst-bidarsho.md`
-- `podcast-mitoni.md`
-- `podcast-plak-doazdh.md`
-- `podcast-sr-aashkar.md`
-- `radio-grdsoz.md`
-- `sdai-aidh-ha.md`
-- `tdbr-dr-ghraan.md`
+- `aaoai-dla-avaye-dela.md`
+- `dayrh-almaarf-arfani-astad-ali-akbr-khanjani.md`
+- `ghdrt-namhdod.md`
+- `mjlh-plak-52.md`
+- `podcast-aamozh-hai-no.md`
+- `podcast-ali-oishki.md`
+- `radio-nhi-b.md`
+- `radio-trnm-radio-taranom.md`
+- `sdai-noandishi-dini.md`
+- `sdai-sfhat.md`
+- `shklat-tlkh.md`
+- `shrh-jnod-aghl-o-jhl.md`
+- `sir-nbo.md`
+- `sokht-jt.md`
+- `varesin-l-oarsin-mlkot.md`
 
-### ردشده
-- podcast-gp-daio-gapdive-podcast.md — تکراری (عنوان و سازنده یکسان) با `gapdive-padkst-mosighi-mtn-gp-daio.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1
