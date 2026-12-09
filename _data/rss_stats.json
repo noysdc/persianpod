@@ -1,20 +1,26 @@
 {
   "1000frames": {
-    "avg_gap_days": 42.0,
-    "avg_length": 30,
-    "episodes": 32,
-    "eps_365": 8,
-    "eps_90": 4,
+    "avg_gap_days": 37.8,
+    "avg_length": 31,
+    "episodes": 33,
+    "eps_365": 9,
+    "eps_90": 5,
     "first_at": "2024-04-27",
     "first_year": 1403,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T17:58:54Z",
-    "last_link": "https://shows.acast.com/1000-frames/episodes/episode30",
-    "last_title": "کوزه‌ای از خاک شما",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T18:23:44Z",
+    "last_link": "https://shows.acast.com/1000-frames/episodes/episode31",
+    "last_title": "کمال‌الملک",
     "max_length": 44,
     "median_length": 30,
     "min_length": 13,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/662a8e9ca1c8cf0012806879/e/6b199cb28758031192cf29cb/media.mp3",
+        "at": "2026-12-09T18:23:44Z",
+        "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1796839106281-aef3a047-6b07-4a7c-9d79-f5b327fab1e7.jpeg",
+        "t": "کمال‌الملک"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/662a8e9ca1c8cf0012806879/e/6b0f0aca85a2d798d7d08bbb/media.mp3",
         "at": "2026-12-01T17:58:54Z",
@@ -56,15 +62,15 @@
         "at": "2026-06-03T17:42:19Z",
         "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1780508435829-04017003-71de-4d96-bbd8-27ff3f6814ef.jpeg",
         "t": "هیولای نقاش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/662a8e9ca1c8cf0012806879/e/698b41e65fc77c93278343ba/media.mp3",
-        "at": "2026-02-10T14:34:14Z",
-        "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1770733976255-cd509e4c-ff6c-4c17-b2b5-a6cdfd0bca9a.jpeg",
-        "t": "مورد عجیب آقای گویا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T18:23:44Z",
+        "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1796839106281-aef3a047-6b07-4a7c-9d79-f5b327fab1e7.jpeg",
+        "link": "https://shows.acast.com/1000-frames/episodes/episode31",
+        "title": "کمال‌الملک"
+      },
       {
         "at": "2026-12-01T17:58:54Z",
         "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1796145773584-250c61ec-9ba6-449c-b647-e49befb66481.jpeg",
@@ -76,12 +82,6 @@
         "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1792589133948-e8f7801b-4454-4912-9ac0-a0c457048489.jpeg",
         "link": "https://shows.acast.com/1000-frames/episodes/episode29",
         "title": "بوسه بر جام"
-      },
-      {
-        "at": "2026-10-02T11:05:07Z",
-        "i": "https://assets.pippa.io/shows/662a8e9ca1c8cf0012806879/1790933830471-e3200235-e90c-45e2-a902-9b66365709bc.jpeg",
-        "link": "https://shows.acast.com/1000-frames/episodes/episode28",
-        "title": "عملیات نجات اروپا"
       }
     ],
     "recent_30d": [
@@ -96,7 +96,7 @@
       1,
       2,
       1,
-      1
+      2
     ],
     "status": "active"
   },
@@ -2544,7 +2544,7 @@
     "avg_gap_days": 3.3,
     "avg_length": 7,
     "episodes": 161,
-    "eps_365": 97,
+    "eps_365": 96,
     "eps_90": 26,
     "first_at": "2025-08-26",
     "first_year": 1404,
@@ -56969,8 +56969,8 @@
       0,
       0,
       0,
-      0,
-      5
+      1,
+      4
     ],
     "status": "active"
   },
@@ -73551,8 +73551,8 @@
       0,
       0,
       0,
-      0,
-      37,
+      1,
+      36,
       31
     ],
     "status": "active"
@@ -91385,8 +91385,8 @@
       0,
       0,
       0,
-      93,
-      78
+      95,
+      76
     ],
     "status": "active"
   },
@@ -102790,8 +102790,8 @@
     ],
     "recent_30d": [
       15,
-      1,
       2,
+      1,
       0,
       0,
       10,
@@ -116668,13 +116668,13 @@
       }
     ],
     "recent_30d": [
-      98,
+      97,
       48,
       60,
       0,
       0,
-      15,
-      105,
+      16,
+      104,
       85,
       102,
       82,
@@ -119351,19 +119351,25 @@
   "tmrino": {
     "avg_gap_days": 1.2,
     "avg_length": 21,
-    "episodes": 709,
-    "eps_365": 302,
-    "eps_90": 23,
+    "episodes": 710,
+    "eps_365": 303,
+    "eps_90": 24,
     "first_at": "2019-09-13",
     "first_year": 1398,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T12:04:22Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tqa6g",
-    "last_title": "همه چیز در مورد کندی سوخت و ساز (نسخه هوش مصنوعی)",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T18:23:39Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tt96q",
+    "last_title": "آیا رژیم کتوژنیک به درد بدنسازی می خورد؟ (نسخه هوش مصنوعی)",
     "max_length": 63,
     "median_length": 17,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/131031706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F1e266979-bd0e-18ed-1c75-43191eec17e9.mp3",
+        "at": "2026-12-09T18:23:39Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796840609434-d9c14cac58514.jpg",
+        "t": "آیا رژیم کتوژنیک به درد بدنسازی می خورد؟ (نسخه هوش مصنوعی)"
+      },
       {
         "a": "https://anchor.fm/s/e3e4eb0/podcast/play/130934416/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F99ef7126-5208-efce-ba9b-85461d35df00.mp3",
         "at": "2026-12-08T12:04:22Z",
@@ -119405,15 +119411,15 @@
         "at": "2026-11-16T19:29:02Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1794857303033-72ec8ca78b4e8.jpg",
         "t": "روش تمرینی تگزاس (نسخه هوش مصنوعی)"
-      },
-      {
-        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/129425792/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2Ffbeaf507-5903-53dc-3857-55edadf0af62.mp3",
-        "at": "2026-11-14T12:47:37Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1794659475597-bfd5dd1aeaae1.jpg",
-        "t": "تکرار منفی در بدنسازی یعنی چه؟ (نسخه هوش مصنوعی)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T18:23:39Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796840609434-d9c14cac58514.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tt96q",
+        "title": "آیا رژیم کتوژنیک به درد بدنسازی می خورد؟ (نسخه هوش مصنوعی)"
+      },
       {
         "at": "2026-12-08T12:04:22Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796731361816-90a056825296b.jpg",
@@ -119425,12 +119431,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796323359211-506ea260a5d398.jpg",
         "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tglp6",
         "title": "چگونه از بروز آکنه ناشی از مصرف پروتئین وی جلوگیری کنیم؟ (نسخه هوش مصنوعی)"
-      },
-      {
-        "at": "2026-12-03T13:41:17Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796305203325-f7c9e1d0d48f1.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/VO2-Max-e3tg0um",
-        "title": "نحوه بهبود ظرفیت اکسیژن مصرفی بیشینه (VO2 Max) (نسخه هوش مصنوعی)"
       }
     ],
     "recent_30d": [
@@ -119445,7 +119445,7 @@
       4,
       13,
       2,
-      8
+      9
     ],
     "status": "active"
   },
@@ -120569,7 +120569,7 @@
     "avg_length": 11,
     "episodes": 44,
     "eps_365": 44,
-    "eps_90": 11,
+    "eps_90": 10,
     "first_at": "2026-08-06",
     "first_year": 1405,
     "last": "1405/08/11",
@@ -120658,8 +120658,8 @@
       0,
       0,
       7,
-      26,
-      10,
+      27,
+      9,
       1,
       0
     ],
