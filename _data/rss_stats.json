@@ -83235,19 +83235,25 @@
   "podcast-prchm-sfid": {
     "avg_gap_days": 5.3,
     "avg_length": 50,
-    "episodes": 187,
-    "eps_365": 68,
-    "eps_90": 25,
+    "episodes": 188,
+    "eps_365": 69,
+    "eps_90": 26,
     "first_at": "2018-11-17",
     "first_year": 1397,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T04:00:00Z",
-    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0f979ffae4fdba03a13bb7",
-    "last_title": "دو عملیات پنهان - پرونده انقلاب کوبا - قسمت ۱۱",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T04:00:00Z",
+    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b114b7ec091e664ecc40907",
+    "last_title": "کشف سیزده روز - پرونده انقلاب کوبا - قسمت ۱۲",
     "max_length": 102,
     "median_length": 42,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b114b7ec091e664ecc40907/media.mp3",
+        "at": "2026-12-09T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295433756-4a5c770f-236d-4eb0-8f9e-efd35da47871.jpeg",
+        "t": "کشف سیزده روز - پرونده انقلاب کوبا - قسمت ۱۲"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b0f979ffae4fdba03a13bb7/media.mp3",
         "at": "2026-12-06T04:00:00Z",
@@ -83289,15 +83295,15 @@
         "at": "2026-11-15T04:00:00Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295184558-b9cf73ed-4979-416b-977f-d2de567d83bc.jpeg",
         "t": "هشتاد و دو نفر - پرونده انقلاب کوبا - قسمت ۵"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6af0642031e3e56d44f099bb/media.mp3",
-        "at": "2026-11-11T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295167706-82156884-e378-4b15-9b1f-0aa1be4a281c.jpeg",
-        "t": "درس گواتمالا - پرونده انقلاب کوبا - قسمت ۴"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295433756-4a5c770f-236d-4eb0-8f9e-efd35da47871.jpeg",
+        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b114b7ec091e664ecc40907",
+        "title": "کشف سیزده روز - پرونده انقلاب کوبا - قسمت ۱۲"
+      },
       {
         "at": "2026-12-06T04:00:00Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295336661-31ae5a73-9714-44fb-8b6e-a9e3720d9c67.jpeg",
@@ -83309,12 +83315,6 @@
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295311122-9a9df521-a0fe-414d-8248-07408010326a.jpeg",
         "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0f97081e442140420b5e62",
         "title": "خلیج خوک‌ها - پرونده انقلاب کوبا - قسمت ۱۰"
-      },
-      {
-        "at": "2026-11-29T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295281599-481e0519-c8f3-4f0a-b8c8-277b779aed6a.jpeg",
-        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b0982e1becb6df492dee613",
-        "title": "طلاق از واشنگتن - پرونده انقلاب کوبا - قسمت ۹"
       }
     ],
     "recent_30d": [
@@ -83329,7 +83329,7 @@
       7,
       8,
       9,
-      8
+      9
     ],
     "status": "active"
   },
@@ -103764,8 +103764,8 @@
       0,
       0,
       1,
-      0,
-      2,
+      1,
+      1,
       0
     ],
     "status": "active"
