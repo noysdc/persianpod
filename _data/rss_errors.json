@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mkalmh-anglisi": {
-    "error": "RuntimeError: HTTP 418 (reauthentication required) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -91,10 +87,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.tsvst.ir/category/music-style/rap-trap/feed/"
   },
-  "danlod-raigan-ktab-soti-panth-aa": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://panteashop.ir/feed/"
-  },
   "dastan-hai-hzar-o-ik-shb": {
     "error": "ValueError: no items in feed",
     "rss": "http://rss.castbox.fm/everest/6c3b465081de431da8d690db2ceebc7b.xml"
@@ -108,7 +100,7 @@
     "rss": "https://anchor.fm/s/5586a8d0/podcast/rss"
   },
   "dopamin": {
-    "error": "RuntimeError: HTTP 410 (Gone) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/dopaminecast/feed.xml"
   },
   "dorh-hai-aamozsh-zban-aalmani": {
@@ -223,6 +215,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
+  "moj-airan-bastan": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://accvs.com/category/%D9%85%D9%88%D8%AC-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%98%D8%A7%D9%84%D9%87-%D8%BA%D9%84%D8%A7%D9%85%D8%B9%D9%84%DB%8C/feed/"
+  },
   "mosighi-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://www.filmovies.ir/category/%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%81%DB%8C%D9%84%D9%85/feed/"
@@ -246,6 +242,10 @@
   "osl-nioz-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
+  },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
@@ -386,10 +386,6 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
-  },
-  "tranh-ofaii": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
