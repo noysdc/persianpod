@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [از احتمال افزایش دوباره نرخ بهره در استرالیا تا قدرت‌ گیری تاریخی راست افراطی در آلمان](https://www.sbs.com.au/language/persian/fa/podcast-episode/from-the-risk-of-further-interest-rate-hikes-in-australia-to-the-historic-rise-of-germanys-far-right/mmsah3pck){:target="_blank" rel="noopener"}
 - [شمار مرگ‌ومیر در بازداشتگاه‌های استرالیا به بالاترین میزان در ۴۷ سال گذشته رسید](https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-detention-deaths-hit-47-year-high/hqz84f01m){:target="_blank" rel="noopener"}
 - [از موج گرمای زودرس در استرالیا تا امنیت مسلحانه حانوکا در سیدنی](https://www.sbs.com.au/language/persian/fa/podcast-episode/from-early-heatwaves-to-armed-hanukkah-security/k8iv429yq){:target="_blank" rel="noopener"}
-- [اعطای بالاترین نشان نظامی استرالیا به قهرمان جنگ افغانستان](https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-highest-military-decoration-awarded-to-afghan-war-hero/6sign9pew){:target="_blank" rel="noopener"}
 
 ---
 
