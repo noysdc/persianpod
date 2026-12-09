@@ -45685,8 +45685,8 @@
       1,
       1,
       1,
-      0,
       1,
+      0,
       0,
       0,
       0
@@ -54760,8 +54760,8 @@
       0,
       5,
       0,
-      1,
-      24,
+      2,
+      23,
       6,
       21,
       19,
@@ -70451,21 +70451,33 @@
     "status": "active"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.4,
+    "avg_gap_days": 8.1,
     "avg_length": 47,
-    "episodes": 186,
-    "eps_365": 44,
-    "eps_90": 16,
+    "episodes": 188,
+    "eps_365": 46,
+    "eps_90": 18,
     "first_at": "2024-04-12",
     "first_year": 1403,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T09:00:00Z",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T10:00:00Z",
     "last_link": "https://thothpodcast.com/",
-    "last_title": "گیلگمش - لوح دوم",
+    "last_title": "اساطیر روم باستان - قسمت دوم و پایان",
     "max_length": 90,
     "median_length": 39,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576914ffd8682d0774b54/media.mp3",
+        "at": "2026-12-09T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
+        "t": "اساطیر روم باستان - قسمت دوم و پایان"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576934ffd8682d0774bb9/media.mp3",
+        "at": "2026-12-09T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
+        "t": "اساطیر روم باستان - قسمت دوم و پایان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b0ad7e6adf59e39f7dcd757/media.mp3",
         "at": "2026-12-06T09:00:00Z",
@@ -70501,38 +70513,26 @@
         "at": "2026-11-15T13:41:30Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794749955927-e31d159b-5fba-4d9e-9489-8f7d0a0e8654.jpeg",
         "t": "گیلگمش - لوح اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6af84ef328531eda45343a4d/media.mp3",
-        "at": "2026-11-14T12:07:14Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794660511125-8febe119-d36c-4b8a-8a15-6f79c8615375.jpeg",
-        "t": "به محفل تحوت بپیوندین"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6af16def90fa9555b368213a/media.mp3",
-        "at": "2026-11-09T06:53:35Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794204754414-4c0fcc1a-74f1-414d-82e4-7a16b696a14d.jpeg",
-        "t": "فصل پنجم - اساطیر هند - رامایانا : نجات 4"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "اساطیر روم باستان - قسمت دوم و پایان"
+      },
+      {
+        "at": "2026-12-09T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "اساطیر روم باستان - قسمت دوم و پایان"
+      },
       {
         "at": "2026-12-06T09:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795871337448-33a04fa8-a3a3-46e0-8cd7-8529aced4f12.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "گیلگمش - لوح دوم"
-      },
-      {
-        "at": "2026-12-02T10:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
-      },
-      {
-        "at": "2026-11-29T09:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795617602487-0f921b54-daad-4996-bc8a-fe6fccc78e66.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "فصل پنجم - اساطیر هند - رامایانا : پایان"
       }
     ],
     "recent_30d": [
@@ -70547,7 +70547,7 @@
       4,
       3,
       6,
-      7
+      9
     ],
     "status": "active"
   },
@@ -115256,8 +115256,8 @@
       0,
       0,
       14,
-      57,
-      303,
+      58,
+      302,
       13
     ],
     "status": "active"
