@@ -176,7 +176,7 @@
     "rss": "https://anchor.fm/s/55d07f28/podcast/rss"
   },
   "ksri-aatmadi": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
   "ktab-soti-7954218": {
