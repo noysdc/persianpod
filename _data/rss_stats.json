@@ -43281,21 +43281,36 @@
     "status": "stopped"
   },
   "kanal-roanshnas-zhra-rzaii-zoj-drmangr-o-drman-hai-frdi": {
-    "avg_gap_days": 10.8,
-    "avg_length": 13,
-    "episodes": 326,
-    "eps_365": 17,
-    "eps_90": 3,
+    "avg_gap_days": 9.3,
+    "avg_length": 14,
+    "episodes": 329,
+    "eps_365": 20,
+    "eps_90": 6,
     "first_at": "2021-08-29",
     "first_year": 1400,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T14:45:06Z",
-    "last_link": "https://s3.castbox.fm/3b/15/1a/b67fc64803842c399dbd1bc643.m4a",
-    "last_title": "میتونی قصد واقعی طرف مقابل رو از رابطه بفهمی؟؟",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T04:53:58Z",
+    "last_link": "https://s3.castbox.fm/ee/32/be/aa0198472992c27d6c057dcbfc.m4a",
+    "last_title": "زندگی شخصی، مسیر مشخص دو اصل موفقیت",
     "max_length": 28,
     "median_length": 6,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/ee/32/be/aa0198472992c27d6c057dcbfc.m4a",
+        "at": "2026-12-09T04:53:58Z",
+        "t": "زندگی شخصی، مسیر مشخص دو اصل موفقیت"
+      },
+      {
+        "a": "https://s3.castbox.fm/6d/c5/3e/88e65e4aa387d74ee49722f1f4.m4a",
+        "at": "2026-12-09T04:53:40Z",
+        "t": "به آزادی و استقلال زن اعتقاد داریم یا ازش میترسیم"
+      },
+      {
+        "a": "https://s3.castbox.fm/07/b7/b4/a54ac04f6d85957145716b374c.m4a",
+        "at": "2026-12-09T04:53:14Z",
+        "t": "پدر سرد مادر وابسته چه بلایی سر فرزندان میاره"
+      },
       {
         "a": "https://s3.castbox.fm/3b/15/1a/b67fc64803842c399dbd1bc643.m4a",
         "at": "2026-12-06T14:45:06Z",
@@ -43320,38 +43335,23 @@
         "a": "https://s3.castbox.fm/9c/66/11/ef0fe7479593280f5cb422da6a.m4a",
         "at": "2026-07-28T05:32:48Z",
         "t": "قدرت زن فرصت یا تهدید"
-      },
-      {
-        "a": "https://s3.castbox.fm/d1/48/e0/38eaa040b89a6619cfb68b97d1.m4a",
-        "at": "2026-07-28T05:32:29Z",
-        "t": "زن خوب 🧐 زن بد"
-      },
-      {
-        "a": "https://s3.castbox.fm/32/d7/20/87d10340a8b751e6d3e2653e05.m4a",
-        "at": "2026-07-28T05:32:01Z",
-        "t": "از فروپاشی روانی 😔تا موفقیت💪"
-      },
-      {
-        "a": "https://s3.castbox.fm/58/c1/81/1dc3dd4a379e87e44b27323566.m4a",
-        "at": "2026-07-28T05:28:14Z",
-        "t": "تولد آکادمی زنان موفق و شاد"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-06T14:45:06Z",
-        "link": "https://s3.castbox.fm/3b/15/1a/b67fc64803842c399dbd1bc643.m4a",
-        "title": "میتونی قصد واقعی طرف مقابل رو از رابطه بفهمی؟؟"
+        "at": "2026-12-09T04:53:58Z",
+        "link": "https://s3.castbox.fm/ee/32/be/aa0198472992c27d6c057dcbfc.m4a",
+        "title": "زندگی شخصی، مسیر مشخص دو اصل موفقیت"
       },
       {
-        "at": "2026-12-06T14:44:42Z",
-        "link": "https://s3.castbox.fm/74/f9/8a/50226e45fe9252410837a79894.m4a",
-        "title": "کنار آدم بی نقص خواه نابود میشی"
+        "at": "2026-12-09T04:53:40Z",
+        "link": "https://s3.castbox.fm/6d/c5/3e/88e65e4aa387d74ee49722f1f4.m4a",
+        "title": "به آزادی و استقلال زن اعتقاد داریم یا ازش میترسیم"
       },
       {
-        "at": "2026-12-06T14:44:11Z",
-        "link": "https://s3.castbox.fm/fc/66/6d/3b1d3e4d76a47d4f55dc4ab61d.m4a",
-        "title": "از آدمها بت نساز ،تو دردسر میوفتی"
+        "at": "2026-12-09T04:53:14Z",
+        "link": "https://s3.castbox.fm/07/b7/b4/a54ac04f6d85957145716b374c.m4a",
+        "title": "پدر سرد مادر وابسته چه بلایی سر فرزندان میاره"
       }
     ],
     "recent_30d": [
@@ -43366,7 +43366,7 @@
       0,
       0,
       0,
-      3
+      6
     ],
     "status": "active"
   },
@@ -105105,8 +105105,8 @@
       3,
       8,
       3,
-      5,
-      3
+      6,
+      2
     ],
     "status": "active"
   },
