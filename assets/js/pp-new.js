@@ -8,7 +8,7 @@
   var list = document.getElementById("nw-list"), status = document.getElementById("nw-status");
   if (!list) return;
 
-  var FA = "۰۱۲۳۴۵۶۷۸۹", FEED_MAX = 60;
+  var FA = "۰۱۲۳۴۵۶۷۸۹", FEED_MAX = 200;
   function toFa(n) { return String(n).replace(/\d/g, function (d) { return FA[d]; }); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safe(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
