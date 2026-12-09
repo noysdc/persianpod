@@ -271,10 +271,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.dotcast.org/p/1orxtms6/feed.xml"
   },
-  "podcast-kolh-grd-kooleh-gard": {
-    "error": "RuntimeError: HTTP 503 (Service Unavailable) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://blog.shab.ir/feed/podcast/"
-  },
   "podcast-mitoni": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/461e5b04/podcast/rss"
@@ -312,7 +308,7 @@
     "rss": "http://hezaryekshab.ir/Files/rss-feed.xml"
   },
   "radio-jadi": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@radiojadi/feed.xml"
   },
   "radio-jhani-adontist": {
