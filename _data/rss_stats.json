@@ -8307,8 +8307,8 @@
       10,
       2,
       0,
-      0,
-      8,
+      1,
+      7,
       8,
       0,
       0,
@@ -94110,7 +94110,7 @@
     "avg_gap_days": 5.2,
     "avg_length": 44,
     "episodes": 261,
-    "eps_365": 71,
+    "eps_365": 70,
     "eps_90": 21,
     "first_at": "2023-08-10",
     "first_year": 1402,
@@ -95548,21 +95548,26 @@
     "status": "active"
   },
   "radio-pzshki-fankshnal": {
-    "avg_gap_days": 7.3,
-    "avg_length": 43,
+    "avg_gap_days": 3.9,
+    "avg_length": 46,
     "episodes": 10,
     "eps_365": 10,
     "eps_90": 10,
-    "first_at": "2026-10-03",
+    "first_at": "2026-11-04",
     "first_year": 1405,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T09:32:36Z",
-    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-87%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
-    "last_title": "قسمت 87:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 9 ابان",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T09:32:42Z",
+    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-88%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
+    "last_title": "قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان",
     "max_length": 82,
-    "median_length": 23,
+    "median_length": 37,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0088-Mahfel-Mr-Tghizadeh-21Aban.mp3",
+        "at": "2026-12-09T09:32:42Z",
+        "t": "قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان"
+      },
       {
         "a": "https://ketonia.life/functional-medicine/EPISODE0087-Mahfel-Mr-Tghizadeh-7Aban.mp3",
         "at": "2026-12-08T09:32:36Z",
@@ -95597,14 +95602,14 @@
         "a": "https://ketonia.life/functional-medicine/EPISODE0081-early-action-on-diabetes.mp3",
         "at": "2026-11-15T21:18:11Z",
         "t": "قسمت 81 رادیو پزشکی فانکشنال به مناسبت روز جهانی دیابت"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0080.mp3",
-        "at": "2026-11-05T07:13:37Z",
-        "t": "قسمت 80 رادیو پزشکی فانکشنال: راهنمای علمی تشخیص  نوع دیابت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T09:32:42Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-88%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
+        "title": "قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان"
+      },
       {
         "at": "2026-12-08T09:32:36Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-87%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
@@ -95614,11 +95619,6 @@
         "at": "2026-12-07T09:32:29Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-86-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%ae/",
         "title": "قسمت 86: مدیریت دیابت با متخصصین کتونیا: خانم پورمومنی"
-      },
-      {
-        "at": "2026-12-06T09:32:22Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-85-%da%86%d8%b1%d8%a8%db%8c-%d8%ae%d9%88%d9%86/",
-        "title": "قسمت 85: چربی خون"
       }
     ],
     "recent_30d": [
@@ -95631,9 +95631,9 @@
       0,
       0,
       0,
-      1,
+      0,
       2,
-      7
+      8
     ],
     "status": "active"
   },
