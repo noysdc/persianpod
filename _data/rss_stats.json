@@ -89811,21 +89811,26 @@
     "status": "stopped"
   },
   "rabth-ma": {
-    "avg_gap_days": 3.8,
+    "avg_gap_days": 3.9,
     "avg_length": 9,
-    "episodes": 19,
-    "eps_365": 19,
-    "eps_90": 19,
+    "episodes": 20,
+    "eps_365": 20,
+    "eps_90": 20,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T08:34:06Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tffn4",
-    "last_title": "خیانت | فاجعه در رابطه",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T12:43:49Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tsjqf",
+    "last_title": "بمونم یا برم؟ | چرا در رابطمون به این نقطه می‌رسیم",
     "max_length": 21,
-    "median_length": 10,
+    "median_length": 9,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/117bc39b0/podcast/play/131009807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438869356-44100-2-eb743a5bcdec58.m4a",
+        "at": "2026-12-09T12:43:49Z",
+        "t": "بمونم یا برم؟ | چرا در رابطمون به این نقطه می‌رسیم"
+      },
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/130579620/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438271714-44100-2-9ca8b66a474c1.m4a",
         "at": "2026-12-03T08:34:06Z",
@@ -89860,15 +89865,14 @@
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/128812090/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F435918317-44100-2-84fa8a4f11f5b.m4a",
         "at": "2026-11-05T01:47:12Z",
         "t": "همیشه همشون یه جورن؟ | تکرار الگو در انتخاب پارتنر"
-      },
-      {
-        "a": "https://anchor.fm/s/117bc39b0/podcast/play/127571361/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2F434301281-44100-2-b21fd18cde681.m4a",
-        "at": "2026-10-27T15:07:04Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46831788/46831788-1793113631545-5d4d7b59872d2.jpg",
-        "t": "نشانه‌های علاقه | از کجا بفهمی دوستت داره؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T12:43:49Z",
+        "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tsjqf",
+        "title": "بمونم یا برم؟ | چرا در رابطمون به این نقطه می‌رسیم"
+      },
       {
         "at": "2026-12-03T08:34:06Z",
         "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tffn4",
@@ -89878,11 +89882,6 @@
         "at": "2026-12-03T08:30:40Z",
         "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tff5t",
         "title": "حتی کنارشم، تنهایی | حس تنهایی در رابطه عاطفی"
-      },
-      {
-        "at": "2026-11-27T22:24:02Z",
-        "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3t50bh",
-        "title": "سرد شدن رابطه؟ | اتفاقات قبل از جدایی"
       }
     ],
     "recent_30d": [
@@ -89897,7 +89896,7 @@
       0,
       11,
       2,
-      6
+      7
     ],
     "status": "active"
   },
