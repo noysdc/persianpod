@@ -88654,20 +88654,25 @@
   },
   "projectone": {
     "avg_gap_days": 0.7,
-    "avg_length": 4,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 11,
+    "avg_length": 5,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 12,
     "first_at": "2026-11-30",
     "first_year": 1405,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T18:56:13Z",
-    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6858e5ec-0814-4f5f-aa2b-811d2cd14089/play.mp3?v=1",
-    "last_title": "امید همیشه یه نور نیست گاهی یه جرقه ست",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T08:52:12Z",
+    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/d02de86b-9965-49a6-a8a9-30d6caa8e928/play.mp3?v=1",
+    "last_title": "مشکل پول نیست ذهن توست",
     "max_length": 9,
     "median_length": 3,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/d02de86b-9965-49a6-a8a9-30d6caa8e928/play.mp3?v=1",
+        "at": "2026-12-09T08:52:12Z",
+        "t": "مشکل پول نیست ذهن توست"
+      },
       {
         "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6858e5ec-0814-4f5f-aa2b-811d2cd14089/play.mp3?v=1",
         "at": "2026-12-07T18:56:13Z",
@@ -88708,15 +88713,14 @@
         "at": "2026-12-02T21:07:26Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/07d6b0a2-3f49-4661-bc76-e34b833714d4/artwork.jpg?v=1",
         "t": "چرا از بی پولیمون خجالت میکشیم"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/c2456b25-07aa-4375-91f2-19e1ccb69400/play.mp3?v=1",
-        "at": "2026-12-02T21:05:27Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/c2456b25-07aa-4375-91f2-19e1ccb69400/artwork.jpg?v=1",
-        "t": "انسان در جستجوی معنا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T08:52:12Z",
+        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/d02de86b-9965-49a6-a8a9-30d6caa8e928/play.mp3?v=1",
+        "title": "مشکل پول نیست ذهن توست"
+      },
       {
         "at": "2026-12-07T18:56:13Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6858e5ec-0814-4f5f-aa2b-811d2cd14089/artwork.jpg?v=1",
@@ -88727,12 +88731,6 @@
         "at": "2026-12-07T09:24:01Z",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/751e7935-59d3-4206-857a-cef079945726/play.mp3?v=1",
         "title": "فقط آرزو میکنی یا واقعا میخوای"
-      },
-      {
-        "at": "2026-12-05T12:02:01Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/ccc645ca-6502-4632-ae0c-b5fc85d5255d/artwork.jpg?v=4",
-        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/ccc645ca-6502-4632-ae0c-b5fc85d5255d/play.mp3?v=1",
-        "title": "How to Stop Overthinking and Start Living"
       }
     ],
     "recent_30d": [
@@ -88747,7 +88745,7 @@
       0,
       0,
       0,
-      11
+      12
     ],
     "status": "active"
   },
