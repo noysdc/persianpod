@@ -49270,19 +49270,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 20,
-    "episodes": 713,
-    "eps_365": 623,
-    "eps_90": 190,
+    "episodes": 714,
+    "eps_365": 624,
+    "eps_90": 191,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/18",
-    "last_at": "2026-12-09T16:33:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b190fa2cea96eaf36c8d8fa",
-    "last_title": "من و تو، دوباره و دوباره - بخش بیست و نهم",
+    "last_at": "2026-12-09T17:14:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b1910bd94cc81165f9a9d20",
+    "last_title": "من و تو، دوباره و دوباره - بخش سی ام",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b1910bd94cc81165f9a9d20/media.mp3",
+        "at": "2026-12-09T17:14:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796804565722-e4cb5518-ebdb-4d36-9edd-0211eb457927.jpeg",
+        "t": "من و تو، دوباره و دوباره - بخش سی ام"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b190fa2cea96eaf36c8d8fa/media.mp3",
         "at": "2026-12-09T16:33:00Z",
@@ -49324,15 +49330,15 @@
         "at": "2026-12-07T16:29:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796643553176-d25c76a2-72b0-4c44-b793-d3dabe0730ab.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش بیست و سوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b15b9544ffd8682d08f5480/media.mp3",
-        "at": "2026-12-06T19:36:50Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796585752362-9ed34b2a-3c1c-4319-b0da-b2eb8459edb6.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش بیست و دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T17:14:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796804565722-e4cb5518-ebdb-4d36-9edd-0211eb457927.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b1910bd94cc81165f9a9d20",
+        "title": "من و تو، دوباره و دوباره - بخش سی ام"
+      },
       {
         "at": "2026-12-09T16:33:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796802407339-2ac6d48c-1e60-4f74-9079-a81c70b94c02.jpeg",
@@ -49344,12 +49350,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796671757916-45f4292e-df2b-467e-88e0-ead48b5aa1f9.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b17123574e9ebcc8628c250",
         "title": "من و تو، دوباره و دوباره - بخش بیست و هشتم"
-      },
-      {
-        "at": "2026-12-08T16:28:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1796671517420-85c6f6cc-f2c5-4356-8098-e9e5309f2bc4.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b1708e95020aa40eaa31a70",
-        "title": "من و تو، دوباره و دوباره - بخش بیست و هفتم"
       }
     ],
     "recent_30d": [
@@ -49360,11 +49360,11 @@
       0,
       20,
       62,
-      56,
-      61,
+      57,
+      60,
       61,
       49,
-      80
+      81
     ],
     "status": "active"
   },
@@ -63416,21 +63416,26 @@
     "status": "active"
   },
   "naaji": {
-    "avg_gap_days": 6.6,
+    "avg_gap_days": 6.7,
     "avg_length": 38,
-    "episodes": 113,
-    "eps_365": 52,
-    "eps_90": 12,
+    "episodes": 114,
+    "eps_365": 53,
+    "eps_90": 13,
     "first_at": "2020-04-16",
     "first_year": 1399,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T17:53:29Z",
-    "last_link": "https://shows.acast.com/naaji/episodes/6b105b1bea5951cae9bf7202",
-    "last_title": "Ep 148 - کنترل اضطراب و نشخوار فکری - Anxiety and Overthinking",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T17:19:43Z",
+    "last_link": "https://shows.acast.com/naaji/episodes/6b198db00e679124700939d4",
+    "last_title": "Ep 149 -حس میکنم واقعا موفق نیستم ‌- Imposter Syndrome",
     "max_length": 71,
     "median_length": 32,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b198db00e679124700939d4/media.mp3",
+        "at": "2026-12-09T17:19:43Z",
+        "t": "Ep 149 -حس میکنم واقعا موفق نیستم ‌- Imposter Syndrome"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b105b1bea5951cae9bf7202/media.mp3",
         "at": "2026-12-02T17:53:29Z",
@@ -63466,14 +63471,14 @@
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6ae23d9d5a3cc3c4c459b8eb/media.mp3",
         "at": "2026-10-28T18:23:25Z",
         "t": "Ep 143 - چرا نمی‌تونی احساساتت رو بگی؟ - Expressing Feelings"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6ad8356b3ad7f68551d20895/media.mp3",
-        "at": "2026-10-21T10:30:00Z",
-        "t": "Ep 142 - تصمیم‌گیری در دوراهی‌های بزرگ زندگی - Decision Making"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T17:19:43Z",
+        "link": "https://shows.acast.com/naaji/episodes/6b198db00e679124700939d4",
+        "title": "Ep 149 -حس میکنم واقعا موفق نیستم ‌- Imposter Syndrome"
+      },
       {
         "at": "2026-12-02T17:53:29Z",
         "link": "https://shows.acast.com/naaji/episodes/6b105b1bea5951cae9bf7202",
@@ -63484,11 +63489,6 @@
         "i": "https://assets.pippa.io/shows/67ca6c9effae9c0f4e3e7637/1796018562120-d9cc8076-7656-4f72-b51d-e065aa8da4ed.jpeg",
         "link": "https://shows.acast.com/naaji/episodes/6b0d11e6b8b5c405f4d6c771",
         "title": "اطلاعیه (موقت) - یه خبر خوب"
-      },
-      {
-        "at": "2026-11-25T17:56:11Z",
-        "link": "https://shows.acast.com/naaji/episodes/6b07213c37fa8fa0c48c3a78",
-        "title": "Ep 147 - از بقیه عقب موندم - Social Comparison"
       }
     ],
     "recent_30d": [
@@ -63503,7 +63503,7 @@
       5,
       3,
       4,
-      5
+      6
     ],
     "status": "active"
   },
