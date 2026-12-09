@@ -26,7 +26,6 @@ published: true
 Relationship & life Coach | Co-founder | podcaster تیم مشاوره بیدارشو تیم بیدارشو با متخصصین و مشاوران خود در امر کوچینگ روابط فردی و زوجین، دارای مدرک بین المللی، تلاش میکند تا شما رابطه ای پایدار و سرشار از آرامش را داشته باشید. با موفقیت به کسی که دوستش دارید برگردید، عشق از دست رفته‌ خود را پس بگیرید یا به سادگی در زندگی عاشقانه‌تان خوشبختی را پیدا کنید. • مشاوره آنلاین و تلفنی • کوچینگ و آموزش • آموزش افراد برای داشتن رابطه ای پایدار • شناخت فردی • زوج درمانی • برگشت رابطه • مشاوره خیانت • مشاوره بعد از جدایی سایت ما https://bidarsho.me تلگرام https://telegram.dog/BidarshoTeam
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود شصت و نهم - اونی که عاشقته؟ یا اونی که عاشقشی؟ انتخابت کدومه؟](https://podcasters.spotify.com/pod/show/bidarshopodcast/episodes/--e2bee2h){:target="_blank" rel="noopener"}
 - [اپیزود شصت و هفتم - هیچکس اینارو در مورد رابطه بهت نمیگه!](https://podcasters.spotify.com/pod/show/bidarshopodcast/episodes/--e29rbrd){:target="_blank" rel="noopener"}
 - [اپیزود شصت و ششم - اگه میخوای خیلی سریع برگرده اینکارو بکن](https://podcasters.spotify.com/pod/show/bidarshopodcast/episodes/--e28rt2f){:target="_blank" rel="noopener"}

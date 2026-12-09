@@ -25,10 +25,9 @@ published: true
 مجموعه ای از ناب ترین بریده سخنان حسین الهی قمشه ای این بریده سخنان با دقت و حساسیت بالایی انتخاب و منتشر شده اند و هر کدام حاوی نکته ای ناب هستند.
 
 ## تازه‌ترین قسمت‌ها
-
-- بزن روشن شی
-- راز خلاقیت
-- راز پایان غم
+- [زیباترین شعر سعدی از نگاه جامی](https://s3.castbox.fm/7e/3d/6a/cf807e45d8a7ee0b0e58a6076a.mp3){:target="_blank" rel="noopener"}
+- [زیباترین شعر فردوسی از نگاه عطار](https://s3.castbox.fm/3e/ad/de/4e9dd24acdb111fb8070f605bb.mp3){:target="_blank" rel="noopener"}
+- [تا حالا فکر کردی که نفس یعنی چی؟](https://s3.castbox.fm/35/92/ff/fde0664d988faf2fd7da7ff45f.mp3){:target="_blank" rel="noopener"}
 
 ---
 

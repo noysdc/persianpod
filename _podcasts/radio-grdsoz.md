@@ -26,7 +26,6 @@ published: true
 هر چیز «نو» باید تا اندازه ای «قدیمی» باشد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [جرعه ای از هوای تو](https://podcasters.spotify.com/pod/show/gerdsoz-radio/episodes/ep-e369a7p){:target="_blank" rel="noopener"}
 - [یک گلوله و دو کشته](https://podcasters.spotify.com/pod/show/gerdsoz-radio/episodes/ep-e186ro8){:target="_blank" rel="noopener"}
 - [بالاتر از سیاهی](https://podcasters.spotify.com/pod/show/gerdsoz-radio/episodes/ep-e186rng){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 در هر قسمت از پادکست کتابشنو ، بخش هایی از یک کتاب را به صورت « کتاب صوتی » میشنوید و در موردش با هم صحبت می کنیم.کتابشنو ؛ رسانه ای برای شنیدن کتاب. https://yek.link/peyman_reshadi
 
 ## تازه‌ترین قسمت‌ها
-
-- [چیرگی ؛ معرفی کتاب](https://shenoto.com/album/podcast/781410/%DA%86%DB%8C%D8%B1%DA%AF%DB%8C%20%D8%9B%20%D9%85%D8%B9%D8%B1%D9%81%DB%8C%20%DA%A9%D8%AA%D8%A7%D8%A8){:target="_blank" rel="noopener"}
-- [کتابخانۀ نیمه شب](https://shenoto.com/album/podcast/414536/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%DB%80%20%D9%86%DB%8C%D9%85%D9%87%20%D8%B4%D8%A8){:target="_blank" rel="noopener"}
-- [داستان شیخ صنعان و دختر ترسا](https://shenoto.com/album/podcast/382487/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%20%D8%B4%DB%8C%D8%AE%20%D8%B5%D9%86%D8%B9%D8%A7%D9%86%20%D9%88%20%D8%AF%D8%AE%D8%AA%D8%B1%20%D8%AA%D8%B1%D8%B3%D8%A7){:target="_blank" rel="noopener"}
+- [داستان اولین وسوسه و فریب](https://shenoto.com/album/podcast/1873215/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A7%D9%88%D9%84%DB%8C%D9%86%20%D9%88%D8%B3%D9%88%D8%B3%D9%87%20%D9%88%20%D9%81%D8%B1%DB%8C%D8%A8){:target="_blank" rel="noopener"}
+- [شعری از رهبر شهید انقلاب](https://shenoto.com/album/podcast/1850394/%D8%B4%D8%B9%D8%B1%DB%8C%20%D8%A7%D8%B2%20%D8%B1%D9%87%D8%A8%D8%B1%20%D8%B4%D9%87%DB%8C%D8%AF%20%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8){:target="_blank" rel="noopener"}
+- [200 سال بعد](https://shenoto.com/album/podcast/1850388/200%20%D8%B3%D8%A7%D9%84%20%D8%A8%D8%B9%D8%AF){:target="_blank" rel="noopener"}
 
 ---
 

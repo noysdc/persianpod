@@ -26,7 +26,6 @@ published: true
 پادکست ماورا فضایی برای گفتگو درباره تحول توسعه گفتگویی که فضای امکان را برای همه ما بی انتها می‌سازد
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست شماره 88: در حاشیه‌ی هستی - بخش دوم](https://mavara.libsyn.com/episode--88){:target="_blank" rel="noopener"}
 - [پادکست شماره 87: در حاشیه‌ی هستی](https://mavara.libsyn.com/episode--87){:target="_blank" rel="noopener"}
 - [پادکست شماره 86- روایتی میان تجربه و حافظه](https://mavara.libsyn.com/episode--86){:target="_blank" rel="noopener"}

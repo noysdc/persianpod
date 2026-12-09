@@ -26,10 +26,9 @@ published: true
 !در هر قسمت یک موضوع مرتبط با کسب‌وکار را بررسی میکنیم ...........kaarcasb karkasb kaarkasb karcasb کسب و کار کار کسب
 
 ## تازه‌ترین قسمت‌ها
-
-- [پنجاه و چهار: کارآفرین رسانه‌ای - مانی قاسمی](https://shows.acast.com/kaarcasb-karksb/episodes/694ac17ac9578c8cda925af8){:target="_blank" rel="noopener"}
-- [پنجاه و سه: جلب اعتماد کاربر - سپیده میر‌کریمی](https://shows.acast.com/kaarcasb-karksb/episodes/6936cc6019da0d3059c82338){:target="_blank" rel="noopener"}
-- [پنجاه و دو: تاثیرگذاری اجتماعی - فاطمه اشرفی](https://shows.acast.com/kaarcasb-karksb/episodes/691d82fe295fc6e848fe5b8a){:target="_blank" rel="noopener"}
+- [پنجاه ‌و هشت: دگردیسی - فرشاد نگهدار](https://play.rabt.host/podcast/a88e7186-1e59-4436-9725-264e05bd0b7a/episode/122cbfcd-9532-453a-a0ef-e862f187a2a1/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [پنجاه و هفت: بازتعریف برند- فرزاد رحمانی](https://play.rabt.host/podcast/a88e7186-1e59-4436-9725-264e05bd0b7a/episode/3e250aeb-e78a-4fa0-b41f-5d4471cccc26/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [پنجاه و شش: شرکت‌های چند نسلی - محمدرضا انصاری](https://play.rabt.host/podcast/a88e7186-1e59-4436-9725-264e05bd0b7a/episode/d4d18765-b921-4cfe-9f27-9a67fc32836e/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
