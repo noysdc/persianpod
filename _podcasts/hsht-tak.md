@@ -26,9 +26,9 @@ published: true
 فرصت گفتگو
 
 ## تازه‌ترین قسمت‌ها
+- [تاثیر هنر بر روان انسان؛ مسکن موقت یا درمان واقعی؟ | هشت‌تاک با امیرحسین جلالی، روانپزشک](https://www.spreaker.com/episode/tathyr-hnr-br-rwan-ansan-mskn-mwqt-ya-drman-waq-y-hsht-tak-ba-amyrhsyn-jlaly-rwanpzshk--76949391){:target="_blank" rel="noopener"}
 - [سهم معلولان از دنیای دیجیتال | هشت‌تاک به مناسبت روز جهانی معلولان](https://www.spreaker.com/episode/shm-m-lwlan-az-dnyay-dyjytal-hsht-tak-bh-mnasbt-rwz-jhany-m-lwlan--76778223){:target="_blank" rel="noopener"}
 - [تصمیم سخت برای سگ و گربه‌ها: به سمت هند یا آلمان؟ | هشتاک با دکتر پیام محبی](https://www.spreaker.com/episode/tsmym-skht-bray-sg-w-grbh-ha-bh-smt-hnd-ya-alman-hshtak-ba-dktr-pyam-mhby--76681647){:target="_blank" rel="noopener"}
-- [چرا باید مصرف تریاک در ایران آزاد شود؟| هشت‌تاک باعباس دیلمی‌زاده، مدیرعامل جمعیت خیریه تولد دوباره](https://www.spreaker.com/episode/chra-bayd-msrf-tryak-dr-ayran-azad-shwd-hsht-tak-ba-bas-dylmy-zadh-mdyr-aml-jm-yt-khyryh-twld-dwbarh--76400916){:target="_blank" rel="noopener"}
 
 ---
 
