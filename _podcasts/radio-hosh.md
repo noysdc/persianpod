@@ -26,9 +26,9 @@ published: true
 رادیو هوش هر روز داغ‌ترین خبر دنیای هوش مصنوعی را، از مدل‌های تازه و مقاله‌های پژوهشی تا ابزارهای برنامه‌نویسی و تحولات شرکت‌های بزرگ، در یک گفت‌وگوی 20 تا 45 دقیقه‌ای به زبان فارسی بررسی می‌کند. گویندگان این برنامه انسان نیستند؛ صداها با هوش مصنوعی (Google NotebookLM) ساخته شده‌اند و اپیزودها به‌صورت خودکار از منابع عمومی تهیه می‌شوند. نسخهٔ انگلیسی این برنامه با نام Radio Hoosh منتشر می‌شود.
 
 ## تازه‌ترین قسمت‌ها
+- [‏‫Nano Banana 3؛ مدل تصویری جدید Google با لایه و پس‌زمینه شفاف‬](https://share.transistor.fm/s/3b4775c3){:target="_blank" rel="noopener"}
 - [‏‫Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟‬](https://share.transistor.fm/s/c0f6c428){:target="_blank" rel="noopener"}
 - [‏‫Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude‬](https://share.transistor.fm/s/e2c0d61b){:target="_blank" rel="noopener"}
-- [‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬](https://share.transistor.fm/s/ec4b3acc){:target="_blank" rel="noopener"}
 
 ---
 
