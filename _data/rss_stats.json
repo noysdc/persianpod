@@ -23974,19 +23974,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 68,
-    "eps_365": 68,
-    "eps_90": 68,
+    "episodes": 69,
+    "eps_365": 69,
+    "eps_90": 69,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep65",
-    "last_title": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep66",
+    "last_title": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca92925cd570fa877b0e9/media.mp3",
+        "at": "2026-12-09T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
+        "t": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488d19ecc04d0a226e61b/media.mp3",
         "at": "2026-12-08T02:30:00Z",
@@ -24028,15 +24034,15 @@
         "at": "2026-12-02T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903155674-70535520-3697-4ca2-a9fc-045b7b8ef247.jpeg",
         "t": "اپیزود ۵۹: چرا دلم برای آدم اشتباه تنگ می‌شود؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af487f7b34b266fc969c1c6/media.mp3",
-        "at": "2026-12-01T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903134881-0bbcb07e-895b-404e-9fe2-4547e66fc018.jpeg",
-        "t": "اپیزود ۵۸: این درد کی تمام می‌شود؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep66",
+        "title": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟"
+      },
       {
         "at": "2026-12-08T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
@@ -24048,12 +24054,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903272931-57f0ec45-3323-49a9-ac8c-d021fa04e807.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep64",
         "title": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟"
-      },
-      {
-        "at": "2026-12-06T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903227129-5c6cdcd8-482a-4700-a017-3de8e3f36f1d.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep63",
-        "title": "اپیزود ۶۳: بعد از سال‌ها بودن با او، «من» کیستم؟"
       }
     ],
     "recent_30d": [
@@ -79145,8 +79145,8 @@
       3,
       2,
       2,
-      4,
-      4,
+      5,
+      3,
       2
     ],
     "status": "active"
@@ -112287,8 +112287,8 @@
       0,
       0,
       0,
-      5,
-      1
+      6,
+      0
     ],
     "status": "active"
   },
