@@ -49363,8 +49363,8 @@
       56,
       61,
       60,
-      49,
-      81
+      50,
+      80
     ],
     "status": "active"
   },
@@ -91191,20 +91191,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 201,
-    "episodes": 170,
-    "eps_365": 170,
-    "eps_90": 170,
+    "avg_length": 194,
+    "episodes": 171,
+    "eps_365": 171,
+    "eps_90": 171,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/18",
-    "last_at": "2026-12-09T15:19:34Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Moghadam--Gholam-Reza-e3tstle",
-    "last_title": "Moghadam, Gholam-Reza",
+    "last_at": "2026-12-09T17:07:23Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Abadian--Bahman-e3tt4ki",
+    "last_title": "Abadian, Bahman",
     "max_length": 258,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131027026/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F6414cb28-999f-d78a-6d32-7aae91484047.mp3",
+        "at": "2026-12-09T17:07:23Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796836016938-a6f8e4f623088.jpg",
+        "t": "Abadian, Bahman"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131019886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fd457e2b3-3243-7557-59bd-d3d2302c3829.mp3",
         "at": "2026-12-09T15:19:34Z",
@@ -91246,15 +91252,15 @@
         "at": "2026-12-03T19:28:24Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796325959365-74f39ec56268b8.jpg",
         "t": "Behnia, Abolhassan"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130489263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F6ca51472-d426-3fa3-4d13-e7d5f688f4ff.mp3",
-        "at": "2026-12-02T01:21:09Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796174367145-2a1cae80f3ccd8.jpg",
-        "t": "Pichdad, Amir Part 3"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T17:07:23Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796836016938-a6f8e4f623088.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Abadian--Bahman-e3tt4ki",
+        "title": "Abadian, Bahman"
+      },
       {
         "at": "2026-12-09T15:19:34Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796829463989-7a5bec9428e76.jpg",
@@ -91266,12 +91272,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796606592976-e597236b0de668.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Djam--Fereydoun-e3tms69",
         "title": "Djam, Fereydoun"
-      },
-      {
-        "at": "2026-12-06T21:47:43Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796593598169-41e45619ab31a8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Djafroudi--Kazem-e3tmibm",
-        "title": "Djafroudi, Kazem"
       }
     ],
     "recent_30d": [
@@ -91286,7 +91286,7 @@
       0,
       0,
       87,
-      83
+      84
     ],
     "status": "active"
   },
