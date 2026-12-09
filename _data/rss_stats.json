@@ -117320,19 +117320,24 @@
   "vidathereader": {
     "avg_gap_days": 7.6,
     "avg_length": 32,
-    "episodes": 176,
-    "eps_365": 48,
-    "eps_90": 16,
+    "episodes": 177,
+    "eps_365": 49,
+    "eps_90": 17,
     "first_at": "2025-02-02",
     "first_year": 1403,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T02:30:00Z",
-    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
-    "last_title": "رودین _بخش هشتم",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T06:21:13Z",
+    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/play.mp3?v=1",
+    "last_title": "رودین _بخش نهم",
     "max_length": 78,
-    "median_length": 28,
+    "median_length": 27,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/play.mp3?v=1",
+        "at": "2026-12-09T06:21:13Z",
+        "t": "رودین _بخش نهم"
+      },
       {
         "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
         "at": "2026-12-02T02:30:00Z",
@@ -117374,15 +117379,14 @@
         "at": "2026-10-20T20:36:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/79c8e3f7-1cd9-46e8-9b06-0e9eb0a91a6c/artwork.jpg?v=120",
         "t": "رودین _بخش دوم"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/00be6fe3-94d9-4556-a9f2-115bd32bfbed/play.mp3?v=3",
-        "at": "2026-10-15T09:39:47Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/00be6fe3-94d9-4556-a9f2-115bd32bfbed/artwork.jpg?v=125",
-        "t": "رودین_بخش اول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T06:21:13Z",
+        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/play.mp3?v=1",
+        "title": "رودین _بخش نهم"
+      },
       {
         "at": "2026-12-02T02:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/be2eb333-b619-47ac-b330-5808a587d4a4/artwork.jpg?v=1",
@@ -117394,12 +117398,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/9ef5f53b-7aea-4889-a2bb-de5799414fd8/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/9ef5f53b-7aea-4889-a2bb-de5799414fd8/play.mp3?v=5",
         "title": "رودین _بخش هفتم"
-      },
-      {
-        "at": "2026-11-17T20:36:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/69a58ae0-c59b-41a7-bc20-9e6dd6f54f45/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/69a58ae0-c59b-41a7-bc20-9e6dd6f54f45/play.mp3?v=1",
-        "title": "رودین_بخش ششم"
       }
     ],
     "recent_30d": [
@@ -117414,7 +117412,7 @@
       3,
       8,
       4,
-      4
+      5
     ],
     "status": "active"
   },
