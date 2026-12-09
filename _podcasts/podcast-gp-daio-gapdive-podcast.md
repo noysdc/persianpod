@@ -26,7 +26,6 @@ published: true
 نقد و بررسی فیلم و سریال، با محوریت موسیقی متن آنها نسخه ویدئویی پادکست گپ دایو رو از وبسایت ملودایو دنبال کنید http://melodive.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [گپ دایو قسمت (63) | بررسی انیمیشن آمریکایی Blood of Zeus](https://podcasters.spotify.com/pod/show/gapdivepodcast/episodes/63-----Blood-of-Zeus-e19584u){:target="_blank" rel="noopener"}
 - [گپ دایو قسمت (62) | بررسی موسیقی انیمیشن Soul](https://podcasters.spotify.com/pod/show/gapdivepodcast/episodes/62-----Soul-e17qp7l){:target="_blank" rel="noopener"}
 - [پادکست گپ دایو (61) بررسی موسیقی فیلم Tenet](https://podcasters.spotify.com/pod/show/gapdivepodcast/episodes/61----Tenet-e175s4a){:target="_blank" rel="noopener"}
