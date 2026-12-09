@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [کتاب زن شفاگر/ قسمت اول / ورود به دنیای اسرار آمیز شمن ها](https://www.spreaker.com/episode/ktab-zn-shfagr-qsmt-awl-wrwd-bh-dnyay-asrar-amyz-shmn-ha--76935768){:target="_blank" rel="noopener"}
 - [‎⁨پادکست آخرقسمتهای ۱۷-۲۱⁩شمارش معکوس تا ثروت](https://www.spreaker.com/episode/padkst-akhrqsmthay-17-21-shmarsh-m-kws-ta-thrwt--76914210){:target="_blank" rel="noopener"}
 - [شمارش معکوس تا ثروت تمرینهای ۱۲-۱۶](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-tmrynhay-12-16--76914186){:target="_blank" rel="noopener"}
-- [‎⁨شمارش معکوس تا ثروت تمرین ۷ تا ۱۱⁩](https://www.spreaker.com/episode/shmarsh-m-kws-ta-thrwt-tmryn-7-ta-11--76914165){:target="_blank" rel="noopener"}
 
 ---
 
