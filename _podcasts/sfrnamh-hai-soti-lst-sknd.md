@@ -25,9 +25,9 @@ published: true
 لست سکند از سال 1390 و برای اولین در شبکه جهانی اینترنت فارسی زبانها بستر سفرنامه نویسی را برای کاربران فراهم کرد. از آن سال تاکنون بیش از 1300 سفرنامه در سایت منتشر شده و لست کسند به عنوان مهمترین و قدیمی ترین مرجع و بستر سفرنامه نویسی برای کاربران مبدل شده است. در این صفحه قصد داریم که سفرنامه هایی که توسط خود کاربر به صورت صوتی برای ما ارسال بشوند را در این صفحه منشتر نماییم
 
 ## تازه‌ترین قسمت‌ها
+- [DJ Momtaz - Rangarang Ep.04](https://bavexa.com/e/59314-dj-momtaz-rangarang04){:target="_blank" rel="noopener"}
 - [Dj Freak - Barcode Ep.02](https://bavexa.com/e/59305-djfreak-barcode02){:target="_blank" rel="noopener"}
 - [Ferovaal X Kaya - Baroon She](https://bavexa.com/e/59243-ferovaal-kaya-baroon-she){:target="_blank" rel="noopener"}
-- [Dj Novin - Melovibe Ep.06](https://bavexa.com/e/59205-dj-novin-melovibe-06){:target="_blank" rel="noopener"}
 
 ---
 
