@@ -86,6 +86,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "aaoai-dla-avaye-dela": {
+   "attempts": 0,
+   "block_hash": "1ade2665f67d1b91",
+   "error": "",
+   "fp": "a2dfb0fef3ed934c",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: ببخشند، بسترهایی، وگفت، گردید، ناامیدی، رفتند، و",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "airan-dr-gzr-zman-nmaish-tarikh-airan": {
    "attempts": 0,
    "block_hash": "1b240de5f1b16725",
@@ -167,6 +178,17 @@
    "last_why": "URLError: <urlopen error timed out>",
    "result": "fetch_error"
   },
+  "dayrh-almaarf-arfani-astad-ali-akbr-khanjani": {
+   "attempts": 0,
+   "block_hash": "b693379190584d14",
+   "error": "",
+   "fp": "68798eda6d216da2",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: کپی از متن فعلی صفحه: «بنیان‌های فکری و آثار استاد علی اکبر خانجانی»؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 50",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "dktr-ali-saghbi": {
    "block_hash": "a0b35b89ea78ff34",
    "fp": "86307468b41e2de8",
@@ -199,6 +221,17 @@
    "last_run": "2026-12-07T12:04:58Z",
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-f",
    "result": "held"
+  },
+  "ghdrt-namhdod": {
+   "attempts": 0,
+   "block_hash": "13f961d6d965066f",
+   "error": "",
+   "fp": "139d73d9958d5d3f",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: محورهای، بازدهی، گشتند، صریحا، اقدامی، انرژی های",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "ghootiatari-ghoti-atari": {
    "attempts": 0,
@@ -259,6 +292,39 @@
    "last_why": "6 بخش",
    "model": ""
   },
+  "mjlh-plak-52": {
+   "attempts": 0,
+   "block_hash": "75fc49b50722673f",
+   "error": "",
+   "fp": "dfc69287131fb7c8",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: چندرسانه، غیرانتفاعی، بگذرانند، مفرح، گوناگونی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-aamozh-hai-no": {
+   "attempts": 0,
+   "block_hash": "fe5388acc143f453",
+   "error": "",
+   "fp": "46157d704067addb",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: انزوای، پررکرود",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-ali-oishki": {
+   "attempts": 0,
+   "block_hash": "ce83f7b4d8b15b75",
+   "error": "",
+   "fp": "54df535f3f57dbf0",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: حائلی، خودند، بازدارنده، تمرینات، وجوهای، ساختاریافته، شعارزدگی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "radio-fndgh": {
    "block_hash": "5e4bc2a1a4c50359",
    "fp": "e06147ff41365be8",
@@ -266,6 +332,17 @@
    "last_run": "2026-12-06T15:33:37Z",
    "last_why": "3 بخش",
    "model": ""
+  },
+  "radio-nhi-b": {
+   "attempts": 0,
+   "block_hash": "dfce40eb5eb8465a",
+   "error": "",
+   "fp": "003707f38e37e336",
+   "last_result": "updated",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: اعمال شد (موارد مشکوک 2 ← 0)",
+   "model": "gemini-3.6-flash",
+   "result": "updated"
   },
   "radio-nojoan": {
    "block_hash": "e4dc63d6b87edd3f",
@@ -275,6 +352,17 @@
    "last_why": "2 بخش",
    "model": ""
   },
+  "radio-trnm-radio-taranom": {
+   "attempts": 0,
+   "block_hash": "f5a79fe915844f63",
+   "error": "",
+   "fp": "d447ef27061a6be4",
+   "last_result": "updated",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 5 ← 0)",
+   "model": "gemini-3.6-flash",
+   "result": "updated"
+  },
   "radioeshgh-radio-ashgh": {
    "block_hash": "9864910a13158c8e",
    "fp": "18ac85ccc81e9c6b",
@@ -282,6 +370,17 @@
    "last_run": "2026-12-06T15:33:37Z",
    "last_why": "3 بخش",
    "model": ""
+  },
+  "sdai-noandishi-dini": {
+   "attempts": 0,
+   "block_hash": "b27a8c214a268fd6",
+   "error": "",
+   "fp": "f8db1626b6763c55",
+   "last_result": "fixed",
+   "last_run": "2026-12-09T16:27:56Z",
+   "last_why": "6 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 6 ← 6)؛ بازبینی 2: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکا",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "siast-nma": {
    "block_hash": "1b3b44cbc7932ef7",
@@ -301,6 +400,12 @@
   }
  },
  "queue": [
+  "sdai-sfhat",
+  "shklat-tlkh",
+  "shrh-jnod-aghl-o-jhl",
+  "sir-nbo",
+  "sokht-jt",
+  "varesin-l-oarsin-mlkot",
   "apofrkans",
   "arbab-hlghh-ha-habit",
   "az-siri-bprs",
