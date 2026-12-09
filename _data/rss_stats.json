@@ -107951,21 +107951,27 @@
     "status": "active"
   },
   "sdai-slamt": {
-    "avg_gap_days": 12.3,
+    "avg_gap_days": 12.0,
     "avg_length": 15,
-    "episodes": 106,
-    "eps_365": 30,
-    "eps_90": 11,
+    "episodes": 107,
+    "eps_365": 31,
+    "eps_90": 12,
     "first_at": "2023-02-04",
     "first_year": 1401,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T00:02:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/new-guidelines-to-help-australians-live-better-and-longer/pizq47se2",
-    "last_title": "دستورالعمل‌های جدید رژیم غذایی برای کمک به استرالیایی‌ها برای زندگی بهتر و طولانی‌تر",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T23:15:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/a-test-that-could-save-your-life-why-cervical-cancer-screening-matters/uov30s01j",
+    "last_title": "آزمایشی که می‌تواند جان شما را نجات دهد؛ چرا غربالگری سرطان دهانه رحم اهمیت دارد؟",
     "max_length": 37,
     "median_length": 9,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261210101538_294572-persian-101226-drsiavashsaadatiancom.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a2-57df-dc1a-a9ba-d7df5f470000&dur_cat=2",
+        "at": "2026-12-09T23:15:00Z",
+        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261210101606_048058-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
+        "t": "آزمایشی که می‌تواند جان شما را نجات دهد؛ چرا غربالگری سرطان دهانه رحم اهمیت دارد؟"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261207110229_456054-persian-071226-diet.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a2-4dc6-d390-a9b7-7dcec4640000&dur_cat=2",
         "at": "2026-12-07T00:02:00Z",
@@ -108007,15 +108013,15 @@
         "at": "2026-10-14T04:29:00Z",
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261014153107_972113-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
         "t": "چرا برخی مهاجران پس از ورود به استرالیا دچار این مشکل سلامتی می‌شوند؟"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261012143647_956767-persian-74579126-93dd-40bf-b28b-140ddf23b62b.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a1-2df2-dfdc-a1e9-6df25a300000&dur_cat=2",
-        "at": "2026-10-12T03:36:00Z",
-        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261012143934_922090-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
-        "t": "ورزش در ساعت کاری؛ چرا پژوهشگران استرالیایی می‌گویند باید برای آن پول گرفت؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T23:15:00Z",
+        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261210101606_048058-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/a-test-that-could-save-your-life-why-cervical-cancer-screening-matters/uov30s01j",
+        "title": "آزمایشی که می‌تواند جان شما را نجات دهد؛ چرا غربالگری سرطان دهانه رحم اهمیت دارد؟"
+      },
       {
         "at": "2026-12-07T00:02:00Z",
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261207110326_306506-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
@@ -108027,12 +108033,6 @@
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261111104133_419833-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/behrouz-aghajanloo-won-the-flory-award-for-her-innovation-in-hearing-technology/h1nwt38cp",
         "title": "بهروزآقاجانلو با نوآوری در فناوری شنوایی، جایزه فلوری را از آن خود کرد"
-      },
-      {
-        "at": "2026-11-09T04:51:00Z",
-        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261109155234_821576-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/why-your-next-specialist-visit-could-cost-a-lot-more-than-expected/56ep5j1gi",
-        "title": "«سیستم ازکارافتاده»؛ هزینه ویزیت پزشکان متخصص در استرالیا گران‌تر می‌شود"
       }
     ],
     "recent_30d": [
@@ -108047,7 +108047,7 @@
       8,
       3,
       6,
-      2
+      3
     ],
     "status": "active"
   },
