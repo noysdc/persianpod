@@ -5,7 +5,7 @@ description: "اگر ایران در فهرست منطقه‌های Castbox نم
 date: 2026-12-09 00:00:00 +0330
 permalink: /learn/castbox-iran-region/
 tags: ["آموزش", "کست‌باکس", "Castbox", "پادکست فارسی", "اندروید", "آیفون"]
-image: /assets/img/learn/castbox-iran-region.webp
+image: /assets/img/learn/castbox-iran-region-cover.webp
 image_alt: "گوشی هوشمند و هدفون در کنار نقشه ایران؛ تصویری درباره تنظیم منطقه در اپلیکیشن کست‌باکس"
 ---
 
