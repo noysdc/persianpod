@@ -2633,8 +2633,8 @@
       0,
       5,
       20,
-      18,
-      21,
+      19,
+      20,
       16,
       10,
       0
@@ -77849,21 +77849,27 @@
     "status": "inactive"
   },
   "podcast-hai-ali-mirsadghi": {
-    "avg_gap_days": 71.0,
-    "avg_length": 37,
-    "episodes": 272,
-    "eps_365": 6,
-    "eps_90": 1,
+    "avg_gap_days": 59.8,
+    "avg_length": 36,
+    "episodes": 273,
+    "eps_365": 7,
+    "eps_90": 2,
     "first_at": "2020-05-27",
     "first_year": 1399,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T10:08:47Z",
-    "last_link": "https://s3.castbox.fm/df/8a/59/93cdfc4338b8faf8a1db6b12ea.mp3",
-    "last_title": "اکت کست : قسمت اول",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T06:30:00Z",
+    "last_link": "https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3",
+    "last_title": "اکت کست : قسمت دوم",
     "max_length": 132,
-    "median_length": 31,
+    "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3",
+        "at": "2026-12-09T06:30:00Z",
+        "i": "https://s3.castbox.fm/29/e1/20/d07b604db7bff4afe3f9808cc6.jpg",
+        "t": "اکت کست : قسمت دوم"
+      },
       {
         "a": "https://s3.castbox.fm/df/8a/59/93cdfc4338b8faf8a1db6b12ea.mp3",
         "at": "2026-12-05T10:08:47Z",
@@ -77905,15 +77911,15 @@
         "at": "2025-12-07T11:30:00Z",
         "i": "https://s3.castbox.fm/2f/dc/18/5ba9b74150a2a5f606a595583a.jpg",
         "t": "Ευδαιμονία|احساس رضایت از زندگی"
-      },
-      {
-        "a": "https://s3.castbox.fm/be/a8/8f/d29bca47b0b0875192a84f5af2.mp3",
-        "at": "2025-11-30T11:30:00Z",
-        "i": "https://s3.castbox.fm/85/25/a9/d460304adea925d9c7039c6e12.jpg",
-        "t": "پول و موفقیت|قسمت دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T06:30:00Z",
+        "i": "https://s3.castbox.fm/29/e1/20/d07b604db7bff4afe3f9808cc6.jpg",
+        "link": "https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3",
+        "title": "اکت کست : قسمت دوم"
+      },
       {
         "at": "2026-12-05T10:08:47Z",
         "i": "https://s3.castbox.fm/21/b1/12/3f76ce4458a14610956ac9ede9.jpg",
@@ -77925,12 +77931,6 @@
         "i": "https://s3.castbox.fm/b5/e6/35/aa70af4e478e21282857ef84d8.jpg",
         "link": "https://s3.castbox.fm/b1/c1/51/8c5e774a319f0e711bd786a5fb.mp3",
         "title": "زندگی در شرایط ابهام|قسمت نخست-مواجهه با هیجانات"
-      },
-      {
-        "at": "2026-01-04T11:30:00Z",
-        "i": "https://s3.castbox.fm/8d/85/2f/1ee9fb462ca23c91505ce4e355.jpg",
-        "link": "https://s3.castbox.fm/3a/39/6a/ff03194461b1b7e62e436f74c1.mp3",
-        "title": "ADHD|روان‌شناسی کسب و کار قسمت دهم"
       }
     ],
     "recent_30d": [
@@ -77945,7 +77945,7 @@
       0,
       0,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -96812,8 +96812,8 @@
       12,
       13,
       11,
-      12,
-      12,
+      13,
+      11,
       12,
       12,
       0
