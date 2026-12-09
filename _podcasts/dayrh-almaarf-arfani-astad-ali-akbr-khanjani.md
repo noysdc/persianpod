@@ -25,10 +25,9 @@ published: true
 مجموعه آثار استاد علی اکبر خانجانی شامل بیش از دویست جلد کتاب و دو هزار مقاله با موضوعات مختلف انسانی در زمینه های : رابطه آدم و حوا (زناشوئی)- تعلیم و تربیت- خداشناسی-امام شناسی-آخرالزمان شناسی-شیطانشناسی و ... هم اکنون در فضای مجازی بصورت رایگان در اختیار طالبان حقیقت و معرفت قرار دارد . آدرس سایت : www.khanjany.comکانال تلگرام : @khanjanyaliakbarدائره المعارف عرفانی نام مجموعه شش جلدی مقالات خودشناسی در زمینه های مختلف اجتماعی می باشد با نگاهی عرفانی در مکتب امامیه
 
 ## تازه‌ترین قسمت‌ها
-
-- [80- هویت زنانه](https://anchor.fm/7534/episodes/80--e16bidl){:target="_blank" rel="noopener"}
-- [79- فلسفه اشتغال زن در جامعه](https://anchor.fm/7534/episodes/79--e16bi9g){:target="_blank" rel="noopener"}
-- [78- زن و شیطان](https://anchor.fm/7534/episodes/78--e16bi2p){:target="_blank" rel="noopener"}
+- [86- راز فقدان ولایت زناشوئی](https://podcasters.spotify.com/pod/show/7534/episodes/86--e1htlvc){:target="_blank" rel="noopener"}
+- [85-راز دختران خشن و پسران ملوس](https://podcasters.spotify.com/pod/show/7534/episodes/85--e1h0j94){:target="_blank" rel="noopener"}
+- [84- زن بعنوان انسان کامل](https://podcasters.spotify.com/pod/show/7534/episodes/84--e1h0j3m){:target="_blank" rel="noopener"}
 
 ---
 

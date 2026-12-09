@@ -26,10 +26,9 @@ published: true
 پادکستی در مورد زندگی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بخش هشتاد(بوی پول)](https://anchor.fm/parhum-badereh/episodes/ep-e1ntbej){:target="_blank" rel="noopener"}
-- [بخش هفتاد و نهم (شم اقتصادی)](https://anchor.fm/parhum-badereh/episodes/ep-e1nh65b){:target="_blank" rel="noopener"}
-- [بخش هفتاد و هشتم(پول۱)](https://anchor.fm/parhum-badereh/episodes/ep-e1n83v7){:target="_blank" rel="noopener"}
+- [بخش هشتاد(بوی پول)](https://podcasters.spotify.com/pod/show/parhum-badereh/episodes/ep-e1ntbej){:target="_blank" rel="noopener"}
+- [بخش هفتاد و نهم (شم اقتصادی)](https://podcasters.spotify.com/pod/show/parhum-badereh/episodes/ep-e1nh65b){:target="_blank" rel="noopener"}
+- [بخش هفتاد و هشتم(پول۱)](https://podcasters.spotify.com/pod/show/parhum-badereh/episodes/ep-e1n83v7){:target="_blank" rel="noopener"}
 
 ---
 

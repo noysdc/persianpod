@@ -25,10 +25,9 @@ published: true
 درباره‌ی هنرهای تجسمی و اشتراکات بینارشته‌ای فایل‌های صوتی مرتبط با شماره‌های مختلف فصلنامه‌ی #نهیب از شماره‌ی صفر در این کانال قرارد دارند.
 
 ## تازه‌ترین قسمت‌ها
-
-- ذهن تاویلی 🔶 در ستایش دقت
-- Derang-04 🔶 پوریا جهانشاد
-- Derang-03 🔶 پوریا جهانشاد
+- [ذهن تاویلی 🔶 در ستایش دقت](https://s3.castbox.fm/fd/39/e7/abf9a647a1ac29aa522a39ee0d.mp3){:target="_blank" rel="noopener"}
+- [Derang-04 🔶 پوریا جهانشاد](https://s3.castbox.fm/0e/80/f8/8bc7bf483e9ce4ff5b4f3ed4bf.mp3){:target="_blank" rel="noopener"}
+- [Derang-03 🔶 پوریا جهانشاد](https://s3.castbox.fm/74/17/1e/32170c4a5eae48b3956eb32e7f.mp3){:target="_blank" rel="noopener"}
 
 ---
 

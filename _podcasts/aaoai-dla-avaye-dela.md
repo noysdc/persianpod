@@ -26,8 +26,7 @@ published: true
 برنامه زنده Iranian Live Talk Show برنامه آوای دلا برای آگاه سازی و ترویج عشقشادی و حال خوبههدف آوای دلا این هست که به افراد تریبونی بده که بتونن از این طریق تجربیات و پیامشونو با بقیه به اشتراک بزارن. به امید اینکه با شنیدن داستان زندگی همدیگه به هم امید بدیمنازنین لطفا این برنامه رو با بقیه به اشتراک بگذاربا سپاس و عشقدلارام-
 
 ## تازه‌ترین قسمت‌ها
-
-- [Episode 48: ما همه با هم هستیم! منفی گرایی در این انقلاب ممنوع](https://www.spreaker.com/episode/episode-48-ma-hmh-ba-hm-hstym-mnfy-grayy-dr-ayn-anqlab-mmnw--51748082){:target="_blank" rel="noopener"}
+- [Episode 48: ما همه با هم هستیم!  منفی گرایی در این انقلاب ممنوع](https://www.spreaker.com/episode/episode-48-ma-hmh-ba-hm-hstym-mnfy-grayy-dr-ayn-anqlab-mmnw--51748082){:target="_blank" rel="noopener"}
 - [Episode 47: ما همه با هم هستیم. نه به جمهوری اسلامی](https://www.spreaker.com/episode/episode-47-ma-hmh-ba-hm-hstym-nh-bh-jmhwry-aslamy--51711573){:target="_blank" rel="noopener"}
 - [Episode 46: در کوچه باغ عشق. فرازی در عشق از دیدگاه روانشناختی](https://www.spreaker.com/episode/episode-46-dr-kwchh-bagh-shq-frazy-dr-shq-az-dydgah-rwanshnakhty--51116738){:target="_blank" rel="noopener"}
 

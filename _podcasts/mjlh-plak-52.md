@@ -27,10 +27,9 @@ published: true
 پلاک52 ، یک مجله دیجیتالی چند رسانه ای(مالتی مدیا) فرهنگی، اجتماعی، هنری و طنز است که برای پارسی زبانان منتشر می شود. آرمان هیات تحریریه و هنرمندان پلاک 52 این است که محتوای اصیل و ناب مطابق با ارزش های فرهنگ ایرانی و اخلاق مدار تهیه و در اختیار هم وطنان خصوصا ایرانیانی که مهاجرت به کانادا و یا آمریکا در داستان زندگی آن ها شکل گرفته است، قرار گیرد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و سوم](https://anchor.fm/pelak52/episodes/ep-e1m76h0){:target="_blank" rel="noopener"}
-- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و دوم](https://anchor.fm/pelak52/episodes/ep-e1m76em){:target="_blank" rel="noopener"}
-- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و یکم](https://anchor.fm/pelak52/episodes/ep-e1m76ca){:target="_blank" rel="noopener"}
+- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و سوم](https://podcasters.spotify.com/pod/show/pelak52/episodes/ep-e1m76h0){:target="_blank" rel="noopener"}
+- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و دوم](https://podcasters.spotify.com/pod/show/pelak52/episodes/ep-e1m76em){:target="_blank" rel="noopener"}
+- [پادکست سریالی ماموریت در دبی؛ قسمت چهل و یکم](https://podcasters.spotify.com/pod/show/pelak52/episodes/ep-e1m76ca){:target="_blank" rel="noopener"}
 
 ---
 

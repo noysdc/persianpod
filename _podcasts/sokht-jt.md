@@ -27,7 +27,6 @@ published: true
 مجموعه پادکست های پروژه سوخت جت به صورت روزانه سوخت جت دریافت میکنید این پادکست به صورت غیررسمی جهت سهولت استفاده و حمایت از تیم پروژه سوخت جت، فعالیت میکند
 
 ## تازه‌ترین قسمت‌ها
-
 - [مصاحبه با یحیی علوی](https://podcasters.spotify.com/pod/show/sookhtejet/episodes/ep-e12l4se){:target="_blank" rel="noopener"}
 - [مصاحبه با امیرحسین فرزانه](https://podcasters.spotify.com/pod/show/sookhtejet/episodes/ep-e121fi5){:target="_blank" rel="noopener"}
 - [گفت و گو با ایمان سرورپور](https://podcasters.spotify.com/pod/show/sookhtejet/episodes/ep-e121fj5){:target="_blank" rel="noopener"}

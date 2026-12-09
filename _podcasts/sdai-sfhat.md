@@ -25,7 +25,6 @@ published: true
 در اینجا با هم کتاب میخونیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [ملت عشق: فصل پنجم : خلع - قسمت هجدهم -آخر - رومی: قونیه، 30 اکتبر 1260 میلادی](https://rss.com/podcasts/the-sound-of-pages/1656303){:target="_blank" rel="noopener"}
 - [ملت عشق: فصل پنجم : خلع - قسمت هفدهم - سلطان ولد: قونیه، فوریه 1247 میلادی](https://rss.com/podcasts/the-sound-of-pages/1656302){:target="_blank" rel="noopener"}
 - [ملت عشق: فصل پنجم : خلع - قسمت شانزدهم - علاءالدین: قونیه، دسامبر 1247 میلادی](https://rss.com/podcasts/the-sound-of-pages/1656301){:target="_blank" rel="noopener"}

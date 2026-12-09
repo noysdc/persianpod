@@ -27,7 +27,6 @@ published: true
 پادکست شعر و دکلمه های ادبی
 
 ## تازه‌ترین قسمت‌ها
-
 - [تنهایی / سهیلا جاوید](https://podcasters.spotify.com/pod/show/radio_taranom/episodes/ep-e2bualf){:target="_blank" rel="noopener"}
 - [شعر سعدی / صوفیا آهنکوب](https://podcasters.spotify.com/pod/show/radio_taranom/episodes/ep-e2amv1l){:target="_blank" rel="noopener"}
 - [شعر سعدی / صوفیا آهنکوب](https://podcasters.spotify.com/pod/show/radio_taranom/episodes/ep-e2amuet){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 در این سلسله جلسات، علی اکبر رائفی پور، به توضیح و تفسیرکتاب شرح حدیث جنود عقل و جهل از امام خمینی (ره) می پردازد که در واقع تفسیری است بر حديثی از امام صادق عليه السلام که در آن 75 مورد از یاران عقل در برابر 75 مورد از یاران جهل شمرده می شوند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Soldiers of wisdom and ignorance E82 | جنود عقل و جهل ۸۲](https://podcasters.spotify.com/pod/show/bmfarzad/episodes/Soldiers-of-wisdom-and-ignorance-E82-e35k7fj){:target="_blank" rel="noopener"}
 - [Soldiers of wisdom and ignorance E81 | جنود عقل و جهل ۸۱](https://podcasters.spotify.com/pod/show/bmfarzad/episodes/Soldiers-of-wisdom-and-ignorance-E81-e35k7e6){:target="_blank" rel="noopener"}
 - [Soldiers of wisdom and ignorance E80 | جنود عقل و جهل ۸۰](https://podcasters.spotify.com/pod/show/bmfarzad/episodes/Soldiers-of-wisdom-and-ignorance-E80-e35k7c4){:target="_blank" rel="noopener"}
