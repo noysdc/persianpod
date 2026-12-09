@@ -27,9 +27,9 @@ published: true
 زندگی هر آدمی مثل یک کتاب است که می‌شود خواند. در پادکست کتابگرد با آدم‌های مختلف از تجربهٔ زیسته و نوع نگاهشان به دنیا حرف می‌زنم. امیدوارم آشنایی با این زندگی‌ها و کتاب‌ها، بتواند به ما در شناخت بهترِ خودمان و جهان اطرافمان کمک کند. #کتاب #داستان #ادبیات ایمیل : ketabgardpodcast@gmail.com کانال تلگرام @ketabgardp اینستاگرام کتابگرد: ketabgardpodcast تهیهٔ آنلاین بازی گفت‌وشنود: https://bazeest.ir/
 
 ## تازه‌ترین قسمت‌ها
+- [از قهرمانی ژیمناستیک تا موسیقی و آواز زنان بعد از انقلاب با حوروش خلیلی |  قسمت ۱۲۱](https://shows.acast.com/ketabgard/episodes/6b1406194ffd8682d0f5b6df){:target="_blank" rel="noopener"}
 - [از افراط‌گرایی و تاثیر تکنولوژی بر جامعه تا فسلفه در زندگی روزمره با حسین شیخ‌رضایی |  قسمت ۱۲۰](https://shows.acast.com/ketabgard/episodes/6b04769afd8dab7e1584f173){:target="_blank" rel="noopener"}
 - [قسمت ۱۱۹ | از خودکشی و روانپزشکی اجتماعی تا رابطه، دوستی و گروه درمانی با امیر ندوشن](https://shows.acast.com/ketabgard/episodes/6ae5aac4c89efe58664c0ae4){:target="_blank" rel="noopener"}
-- [قسمت ۱۱۸ | از ایران بزرگ فرهنگی تا آداب سفر و گردشگری با امیر هاشمی‌مقدم](https://shows.acast.com/ketabgard/episodes/6ac3ec9222e4cb85bd48c75a){:target="_blank" rel="noopener"}
 
 ---
 

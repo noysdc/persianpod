@@ -24656,7 +24656,7 @@
     "avg_length": 35,
     "episodes": 162,
     "eps_365": 27,
-    "eps_90": 9,
+    "eps_90": 8,
     "first_at": "2020-06-13",
     "first_year": 1399,
     "last": "1405/09/11",
@@ -24745,8 +24745,8 @@
       0,
       0,
       1,
-      2,
       3,
+      2,
       3,
       3
     ],
@@ -74969,21 +74969,27 @@
     "status": "active"
   },
   "podcast-farsi-ktabgrd": {
-    "avg_gap_days": 31.1,
-    "avg_length": 81,
-    "episodes": 132,
-    "eps_365": 12,
-    "eps_90": 4,
+    "avg_gap_days": 29.8,
+    "avg_length": 80,
+    "episodes": 133,
+    "eps_365": 13,
+    "eps_90": 5,
     "first_at": "2020-11-12",
     "first_year": 1399,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T05:00:40Z",
-    "last_link": "https://shows.acast.com/ketabgard/episodes/6b04769afd8dab7e1584f173",
-    "last_title": "از افراط‌گرایی و تاثیر تکنولوژی بر جامعه تا فسلفه در زندگی روزمره با حسین شیخ‌رضایی |  قسمت ۱۲۰",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T10:06:39Z",
+    "last_link": "https://shows.acast.com/ketabgard/episodes/6b1406194ffd8682d0f5b6df",
+    "last_title": "از قهرمانی ژیمناستیک تا موسیقی و آواز زنان بعد از انقلاب با حوروش خلیلی |  قسمت ۱۲۱",
     "max_length": 107,
     "median_length": 70,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6b1406194ffd8682d0f5b6df/media.mp3",
+        "at": "2026-12-09T10:06:39Z",
+        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1796473986900-c535120c-c815-45ee-91d8-3a954bb2c43a.jpeg",
+        "t": "از قهرمانی ژیمناستیک تا موسیقی و آواز زنان بعد از انقلاب با حوروش خلیلی |  قسمت ۱۲۱"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6b04769afd8dab7e1584f173/media.mp3",
         "at": "2026-11-24T05:00:40Z",
@@ -75025,15 +75031,15 @@
         "at": "2026-06-30T04:49:03Z",
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1782216278441-acc703eb-3ee9-4f94-88e2-3e6053020398.jpeg",
         "t": "قسمت ۱۱۴ | از تئاتر کودک و نوجوان تا اجرای تئاتر در زندان با داوود کیانیان"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6a1faf60335cf85f9c1f42f3/media.mp3",
-        "at": "2026-06-09T04:07:53Z",
-        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1780461402131-e753b7e1-e556-4d94-8397-9ad2f550f629.jpeg",
-        "t": "قسمت ۱۱۳ | از ساخت برنامه‌های رادیویی تا نجات باغ سیب کرج با فرهنگ جولایی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T10:06:39Z",
+        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1796473986900-c535120c-c815-45ee-91d8-3a954bb2c43a.jpeg",
+        "link": "https://shows.acast.com/ketabgard/episodes/6b1406194ffd8682d0f5b6df",
+        "title": "از قهرمانی ژیمناستیک تا موسیقی و آواز زنان بعد از انقلاب با حوروش خلیلی |  قسمت ۱۲۱"
+      },
       {
         "at": "2026-11-24T05:00:40Z",
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1795457326356-33ee2621-0460-4e1a-9944-815f42dac509.jpeg",
@@ -75045,12 +75051,6 @@
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1793435706794-3c216b03-9c48-4c34-9372-d643a9011284.jpeg",
         "link": "https://shows.acast.com/ketabgard/episodes/6ae5aac4c89efe58664c0ae4",
         "title": "قسمت ۱۱۹ | از خودکشی و روانپزشکی اجتماعی تا رابطه، دوستی و گروه درمانی با امیر ندوشن"
-      },
-      {
-        "at": "2026-10-06T06:53:43Z",
-        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1791267705659-cbf3af36-db0f-41f9-95f5-6286f2c7eeb4.jpeg",
-        "link": "https://shows.acast.com/ketabgard/episodes/6ac3ec9222e4cb85bd48c75a",
-        "title": "قسمت ۱۱۸ | از ایران بزرگ فرهنگی تا آداب سفر و گردشگری با امیر هاشمی‌مقدم"
       }
     ],
     "recent_30d": [
@@ -75065,7 +75065,7 @@
       1,
       2,
       1,
-      1
+      2
     ],
     "status": "active"
   },
