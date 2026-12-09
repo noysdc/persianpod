@@ -57532,7 +57532,7 @@
     "avg_gap_days": 1.1,
     "avg_length": 8,
     "episodes": 1017,
-    "eps_365": 323,
+    "eps_365": 322,
     "eps_90": 77,
     "first_at": "2023-11-21",
     "first_year": 1402,
@@ -71601,20 +71601,26 @@
   },
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
-    "avg_length": 11,
-    "episodes": 67,
-    "eps_365": 67,
-    "eps_90": 67,
+    "avg_length": 13,
+    "episodes": 68,
+    "eps_365": 68,
+    "eps_90": 68,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T04:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b13edf88bb2c8f3b03d6533",
-    "last_title": "Airbnb #5 (2015 - 2026) | داستان ایربی‌ان‌بی؛ از اجاره خانه تا ساختن تجربه سفر",
+    "last": "1405/09/18",
+    "last_at": "2026-12-09T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b18943a399c9f4997d648bd",
+    "last_title": "Airbnb | داستان کامل ایر‌بی‌ان بی؛ فروشنده تجربه",
     "max_length": 115,
     "median_length": 13,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b18943a399c9f4997d648bd/media.mp3",
+        "at": "2026-12-09T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796772654958-dcbd0af6-d18f-42c2-b60a-a7661c9f8a17.jpeg",
+        "t": "Airbnb | داستان کامل ایر‌بی‌ان بی؛ فروشنده تجربه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b13edf88bb2c8f3b03d6533/media.mp3",
         "at": "2026-12-08T04:30:00Z",
@@ -71656,15 +71662,15 @@
         "at": "2026-12-01T11:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795499144413-47017836-128b-4e58-806c-709dff8aaf54.jpeg",
         "t": "Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b0523df458948a54c40eef2/media.mp3",
-        "at": "2026-11-30T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795498811951-8688b49c-9b6c-41bc-8fcb-16c5141a3d4d.jpeg",
-        "t": "Toyota #7 | (1973 - 1989) داستان تویوتا؛ از کرولا تا لکسوس؛ رقابت با بزرگان صنعت خودرو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-09T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796772654958-dcbd0af6-d18f-42c2-b60a-a7661c9f8a17.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b18943a399c9f4997d648bd",
+        "title": "Airbnb | داستان کامل ایر‌بی‌ان بی؛ فروشنده تجربه"
+      },
       {
         "at": "2026-12-08T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796468113826-a803235e-d809-4587-9632-648911eb0450.jpeg",
@@ -71676,12 +71682,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467858305-773e2c00-7d9b-4c62-8244-ad47e360deac.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13ed761f77d4a31539086f",
         "title": "Airbnb #4 (2010 - 2015) | داستان ایربی‌ان‌بی؛ ساختن یک برند جهانی از خانه به خانه"
-      },
-      {
-        "at": "2026-12-06T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467691185-f47a545c-61de-4ead-a6cb-1bbf64b0608d.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13ec704ffd8682d0ed17aa",
-        "title": "Airbnb #3 (2007 - 2008) | داستان ایربی‌ان‌بی؛ یک سال تلاش برای زنده ماندن"
       }
     ],
     "recent_30d": [
@@ -71696,7 +71696,7 @@
       0,
       0,
       37,
-      30
+      31
     ],
     "status": "active"
   },
@@ -88360,8 +88360,8 @@
       1,
       0,
       0,
-      0,
-      4,
+      1,
+      3,
       3,
       2,
       2,
