@@ -27,10 +27,9 @@ published: true
 ما این‌جا تو رادیو نبض براتون از خودمون می‌گیم، از دنیامون، از رویاهامون، از عاشقانه‌هامون، از خاطره‌هامون و … . ما این‌جا از نبض کتاب‌ها و فیلم‌ها میگیم. می‌ریم دنبال خاطره‌های مشترک قصه‌هایی که خوندیم و دیدیم. می‌ریم دنبال احساساتی که صدای تیک تاک نبض‌شون، بهمون می‌گن”سلام. ما اینجاییم”
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو نبض - اپیزود نهم](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d8%a8%d8%b6-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d9%86%d9%87%d9%85/){:target="_blank" rel="noopener"}
-- [رادیو نبض - اپیزود هشتم](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d8%a8%d8%b6-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d9%87%d8%b4%d8%aa%d9%85/){:target="_blank" rel="noopener"}
-- [رادیو نبض - رقص برگ‌ها](https://tehranpodcast.ir/%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d8%a8%d8%b6-%d8%b1%d9%82%d8%b5-%d8%a8%d8%b1%da%af%d9%87%d8%a7/){:target="_blank" rel="noopener"}
+- [فیلم طعم گیلاس | لایو نقد ۱۹ | رادیو نبض](https://tehranpodcast.ir/radio-nabz-taam-e-gilas-naghd-film/){:target="_blank" rel="noopener"}
+- [مادرانه | روزی روزگاری رادیو نبض](https://tehranpodcast.ir/%d9%85%d8%a7%d8%af%d8%b1%d8%a7%d9%86%d9%87-%d8%b1%d9%88%d8%b2%db%8c-%d8%b1%d9%88%d8%b2%da%af%d8%a7%d8%b1%db%8c-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d8%a8%d8%b6/){:target="_blank" rel="noopener"}
+- [آنونس فیلم The Odyssey | رادیو نبض](https://tehranpodcast.ir/%d8%a2%d9%86%d9%88%d9%86%d8%b3-%d9%81%db%8c%d9%84%d9%85-the-odyssey-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%86%d8%a8%d8%b6/){:target="_blank" rel="noopener"}
 
 ---
 

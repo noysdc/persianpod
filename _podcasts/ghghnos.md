@@ -27,10 +27,9 @@ published: true
 می‌نویسم‌ گاهی، تا بماند باقی
 
 ## تازه‌ترین قسمت‌ها
-
-- [عبور](https://podcasters.spotify.com/pod/show/vahid-ghazinour/episodes/ep-e21g5ro){:target="_blank" rel="noopener"}
 - [نقب](https://podcasters.spotify.com/pod/show/vahid-ghazinour/episodes/ep-e216unu){:target="_blank" rel="noopener"}
 - [مهبانگ](https://podcasters.spotify.com/pod/show/vahid-ghazinour/episodes/ep-e1opmpq){:target="_blank" rel="noopener"}
+- [مار و پله](https://podcasters.spotify.com/pod/show/vahid-ghazinour/episodes/ep-e1okaaa){:target="_blank" rel="noopener"}
 
 ---
 

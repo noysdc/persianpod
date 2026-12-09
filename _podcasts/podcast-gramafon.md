@@ -27,7 +27,6 @@ published: true
 پادکست گرامافون به بررسی آهنگ‌های تاثیرگذار در تاریخ موسیقی می‌پردازد که به صلح و مسائل اجتماعی پرداخته اند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Eddie Vedder Ben Harper - NO MORE](https://share.transistor.fm/s/55cf688f){:target="_blank" rel="noopener"}
 - [THE POLICE - INVISIBLE SUN](https://share.transistor.fm/s/b7673b23){:target="_blank" rel="noopener"}
 - [WAR BABY - میک جگر](https://share.transistor.fm/s/17686758){:target="_blank" rel="noopener"}

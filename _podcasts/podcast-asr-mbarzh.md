@@ -27,10 +27,9 @@ published: true
 پادکست عصر مبارزه - اخبار، تحلیل و پیش بینی دنیای UFC و MMA (هنرهای رزمی ترکیبی) اولین پادکست فارسی درباره دنیای UFC و MMA Telegram : http://t.me/FightEra Twitter : https://twitter.com/FightEraPodcast Instagram : http://instagram.com/FighteraPodcast
 
 ## تازه‌ترین قسمت‌ها
-
-- پادکست عصر مبارزه - قسمت 45 - ماسویدال و کاوینگتون
-- پادکست عصر مبارزه - قسمت 44 - عزراییل ادسانیا
-- پادکست عصر مبارزه - قسمت 43 - مشکل انگانو و یو اف سی
+- [پادکست عصر مبارزه - قسمت 45 - ماسویدال و کاوینگتون](https://s3.castbox.fm/10/18/00/a03f1e4a7d865e4dfcc86cb626.mp3){:target="_blank" rel="noopener"}
+- [پادکست عصر مبارزه - قسمت 44 - عزراییل ادسانیا](https://s3.castbox.fm/bc/6e/bb/9a2e5d44ccb0338b30b2287cea.mp3){:target="_blank" rel="noopener"}
+- [پادکست عصر مبارزه - قسمت 43 - مشکل انگانو و یو اف سی](https://s3.castbox.fm/59/45/6b/f01155442485c20a9218c22cf5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

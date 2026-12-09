@@ -26,7 +26,6 @@ published: true
 ایشان هر روز، یکدل در معبد گرد می‌آمدند و در خانه‌های خود نیز نان را پاره می‌کردند و با خوشی و صفای دل با هم خوراک می‌خوردند و خدا را حمد می‌گفتند. تمامی خلقْ ایشان را عزیز می‌داشتند؛ و خداوند هر روزه نجات‌یافتگان را به جمعشان می‌افزود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اولویت‌های زندگی](https://podcasters.spotify.com/pod/show/kelisa-khanegi/episodes/ep-e2547t3){:target="_blank" rel="noopener"}
 - [کشیش آلفانزو بلین از میان ما رفت](https://podcasters.spotify.com/pod/show/kelisa-khanegi/episodes/ep-e1ri7q2){:target="_blank" rel="noopener"}
 - [66- کشیش آلفانزو بلین حکمت و فهم روحانی](https://podcasters.spotify.com/pod/show/kelisa-khanegi/episodes/66--e1ri6jb){:target="_blank" rel="noopener"}

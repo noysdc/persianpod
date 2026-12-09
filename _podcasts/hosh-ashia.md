@@ -27,10 +27,9 @@ published: true
 من اروند طباطبایی هستم و در پادکست "هوش اشیا" به بررسی دنیای اینترنت اشیا (IoT) می‌پردازم. هدفم این است که به شما، دیدگاه جامع از این فناوری ارائه بدهم و در کنار آن، فرصت‌های شغلی و بازار کار این حوزه را نیز بررسی کنم. با من همراه شوید و ببینید چگونه اشیا در اطراف‌مان می‌توانند هوشمندتر شوند. هر اپیزود شامل بحث درباره چالش‌ها و موفقیت‌ها و گفت‌وگو با متخصصان این عرصه خواهد بود. اگر به این موضوعات علاقه دارید و می‌خواهید اطلاعات بیشتری کسب کنید، دنبال کردن من برگ برنده‌ی شما خواهد بود!
 
 ## تازه‌ترین قسمت‌ها
-
-- [EP76 - Mohammad Hassani CEO @ Vayo | از مهندسی باتری لیتیومی تا آینده دوچرخه برقی در ایران](https://podcasters.spotify.com/pod/show/arvand/episodes/EP76---Mohammad-Hassani-CEO--Vayo-e3fbjfg){:target="_blank" rel="noopener"}
-- [Ep75 - Reza Khosravi | IoT & IIoT Expert از رزبری پای تا تصمیم گیری در عصر Ai و Digital Twin](https://podcasters.spotify.com/pod/show/arvand/episodes/Ep75---Reza-Khosravi--IoT--IIoT-Expert---------Ai--Digital-Twin-e3cqpv0){:target="_blank" rel="noopener"}
-- [EP74 - Ayeh Ghofrani COO @ Carpo | کارپو از جایی ارزش می‌سازه که بقیه فقط GPS می‌بینن](https://podcasters.spotify.com/pod/show/arvand/episodes/EP74---Ayeh-Ghofrani-COO--Carpo----------GPS-e3bjaoq){:target="_blank" rel="noopener"}
+- [EP81 عرفان طاهرخانی CEO @ Linkap | روایت یک دهه اینترنت اشیا در ایران؛ از شعب بانک تا پتروشیمی](https://podcasters.spotify.com/pod/show/arvand/episodes/EP81---CEO--Linkap-e3rdc8n){:target="_blank" rel="noopener"}
+- [EP80 Ehsan Majidy CEO @ NiraSystem | آینده مهندسان در ایران؛ از بقا در بحران تا فرصت‌های هوش مصنوعی](https://podcasters.spotify.com/pod/show/arvand/episodes/EP80-Ehsan-Majidy-CEO--NiraSystem-e3qbed2){:target="_blank" rel="noopener"}
+- [EP79 پوریا افضلی CTO @ Mammut Connect | چطور یک محصول IoT را وسط قطعی اینترنت پایدار نگه می‌داریم؟](https://podcasters.spotify.com/pod/show/arvand/episodes/EP79---CTO--Mammut-Connect-----IoT-e3ppb2d){:target="_blank" rel="noopener"}
 
 ---
 

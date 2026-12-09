@@ -26,7 +26,6 @@ published: true
 زندگی یک سفر است و همه ی ما مسافر! از زمان تولد تا زمان مرگ زندگی را با مسیر پر پیچ و خم دنبال میکنیم. این جا در پیچ وخم درباره‌ی کتاب حرف میزنم: از پیچ و خم جغرافی سفر که درسفرنامه ها نوشته میشوند، ولی دیده نمیشوند تا سفرهای زمانی و زبانی. مسلما بیش‌ترین بخش کار به ایران ارتباط دارد، با این همه، گاهی هم ممکن است توکی به سرزمینهای دیگر بزنم! پس، یاحق!
 
 ## تازه‌ترین قسمت‌ها
-
 - [سفر به بلوچستان- قسمت سوم](https://podcasters.spotify.com/pod/show/nazila-khalkhali/episodes/--e3ghlel){:target="_blank" rel="noopener"}
 - [سفر به بلوچستان - قسمت دوم](https://podcasters.spotify.com/pod/show/nazila-khalkhali/episodes/--e3ghkuq){:target="_blank" rel="noopener"}
 - [سفر به بلوچستان - قسمت نخست](https://podcasters.spotify.com/pod/show/nazila-khalkhali/episodes/--e3gf3om){:target="_blank" rel="noopener"}
