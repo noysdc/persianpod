@@ -27,9 +27,9 @@ published: true
 پادکست با موضوعات قرآنی به بیان غلامرضا قاسمیان و تلاوت حامدشاکرنژاد تولید شده در استودیو محفل
 
 ## تازه‌ترین قسمت‌ها
+- [پادکست خانواده در قرآن | قسمت بیستم](https://www.buzzsprout.com/2371877/episodes/20246851-.mp3){:target="_blank" rel="noopener"}
 - [پادکست خانواده در قرآن | قسمت نوزدهم](https://www.buzzsprout.com/2371877/episodes/20235896-.mp3){:target="_blank" rel="noopener"}
 - [پادکست خانواده در قرآن | قسمت هجدهم](https://www.buzzsprout.com/2371877/episodes/20227314-.mp3){:target="_blank" rel="noopener"}
-- [پادکست خانواده در قرآن | قسمت هفدهم](https://www.buzzsprout.com/2371877/episodes/20212403-.mp3){:target="_blank" rel="noopener"}
 
 ---
 
