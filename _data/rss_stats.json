@@ -9346,8 +9346,8 @@
       1,
       0,
       0,
-      1,
-      5
+      2,
+      4
     ],
     "status": "active"
   },
@@ -32732,8 +32732,8 @@
     "recent_30d": [
       24,
       33,
-      31,
-      27,
+      32,
+      26,
       16,
       8,
       6,
@@ -91291,20 +91291,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 194,
-    "episodes": 173,
-    "eps_365": 173,
-    "eps_90": 173,
+    "avg_length": 192,
+    "episodes": 174,
+    "eps_365": 174,
+    "eps_90": 174,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/19",
-    "last_at": "2026-12-10T01:15:15Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Mirfendereski--Ahmad-e3tttum",
-    "last_title": "Mirfendereski, Ahmad",
+    "last_at": "2026-12-10T01:53:29Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Katouzian--Homayoun-e3ttvd2",
+    "last_title": "Katouzian, Homayoun",
     "max_length": 291,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131054434/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F3e3e99e7-ceda-4f54-8128-a4735747d7ca.mp3",
+        "at": "2026-12-10T01:53:29Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796867516295-0da3dff45456e.jpg",
+        "t": "Katouzian, Homayoun"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131052950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fae23d992-1698-88be-c162-aa1d1c7b5958.mp3",
         "at": "2026-12-10T01:15:15Z",
@@ -91346,15 +91352,15 @@
         "at": "2026-12-06T21:46:20Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796593504111-8beb1632e90d58.jpg",
         "t": "Amirazizi, Sadegh"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130707373/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F66986e06-bd7c-46c1-d69e-4167bfb1aa8e.mp3",
-        "at": "2026-12-04T23:09:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796425700731-488590dd479c68.jpg",
-        "t": "Alavi-Kia, Hassan"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T01:53:29Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796867516295-0da3dff45456e.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Katouzian--Homayoun-e3ttvd2",
+        "title": "Katouzian, Homayoun"
+      },
       {
         "at": "2026-12-10T01:15:15Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796865197263-af4b4ada19c208.jpg",
@@ -91366,12 +91372,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796858240888-3874457352a128.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Al-Musawi-Esfahani--Musa-e3ttpk8",
         "title": "Al-Musawi-Esfahani, Musa"
-      },
-      {
-        "at": "2026-12-09T17:07:23Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796836016938-a6f8e4f623088.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Abadian--Bahman-e3tt4ki",
-        "title": "Abadian, Bahman"
       }
     ],
     "recent_30d": [
@@ -91386,7 +91386,7 @@
       0,
       0,
       107,
-      66
+      67
     ],
     "status": "active"
   },
@@ -102190,8 +102190,8 @@
       5,
       2,
       3,
-      2,
       3,
+      2,
       2,
       2,
       2,
