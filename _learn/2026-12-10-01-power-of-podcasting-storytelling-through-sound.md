@@ -7,7 +7,7 @@ permalink: /learn/power-of-podcasting-storytelling-through-sound/
 source: "طاقچه؛ صفحه معرفی و تهیه کتاب قدرت پادکست"
 source_url: "https://taaghche.com/book/273440"
 tags: ["آموزش", "کتاب پادکست", "پادکست روایی", "داستان‌گویی صوتی", "مصاحبه", "صداپردازی"]
-image: "https://img.taaghche.com/frontCover/273440.jpg"
+image: "/assets/img/learn/2026-12-10-01-power-of-podcasting-storytelling-through-sound.webp"
 image_alt: "جلد کتاب قدرت پادکست؛ قصه‌گویی با صدا، نوشته سیوبان مک‌هو"
 image_credit: "تصویر جلد: طاقچه"
 ---
