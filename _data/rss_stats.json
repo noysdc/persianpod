@@ -8392,8 +8392,8 @@
     "recent_30d": [
       4,
       4,
-      5,
-      10,
+      6,
+      9,
       2,
       0,
       1,
@@ -82379,21 +82379,27 @@
     "status": "active"
   },
   "podcast-khoansh-shorom": {
-    "avg_gap_days": 10.2,
-    "avg_length": 30,
-    "episodes": 229,
-    "eps_365": 36,
-    "eps_90": 16,
+    "avg_gap_days": 10.1,
+    "avg_length": 31,
+    "episodes": 230,
+    "eps_365": 37,
+    "eps_90": 17,
     "first_at": "2024-05-08",
     "first_year": 1403,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T15:00:00Z",
-    "last_link": "https://www.buzzsprout.com/2362767/episodes/20227910-.mp3",
-    "last_title": "داستان | وقتی نامم را گرفت",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T14:00:00Z",
+    "last_link": "https://www.buzzsprout.com/2362767/episodes/20253697-.mp3",
+    "last_title": "مرتعی خالی در بعدازظهر",
     "max_length": 80,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://www.buzzsprout.com/2362767/episodes/20253697-.mp3",
+        "at": "2026-12-10T14:00:00Z",
+        "i": "https://storage.buzzsprout.com/ba5lbp7hfzhvg1slz95w3f40geq1?.jpg",
+        "t": "مرتعی خالی در بعدازظهر"
+      },
       {
         "a": "https://www.buzzsprout.com/2362767/episodes/20227910-.mp3",
         "at": "2026-12-05T15:00:00Z",
@@ -82435,15 +82441,15 @@
         "at": "2026-11-02T14:00:00Z",
         "i": "https://storage.buzzsprout.com/qggu9hkh3y7r5n38gw3ol4ni45ex?.jpg",
         "t": "صداها | عکس روی طاقچه‌ی اتاق کوچیکه"
-      },
-      {
-        "a": "https://www.buzzsprout.com/2362767/episodes/20020780-.mp3",
-        "at": "2026-10-26T14:00:00Z",
-        "i": "https://storage.buzzsprout.com/mxx0epgiu55mmptjmr1j6gnlgxht?.jpg",
-        "t": "صداها | دوباره"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T14:00:00Z",
+        "i": "https://storage.buzzsprout.com/ba5lbp7hfzhvg1slz95w3f40geq1?.jpg",
+        "link": "https://www.buzzsprout.com/2362767/episodes/20253697-.mp3",
+        "title": "مرتعی خالی در بعدازظهر"
+      },
       {
         "at": "2026-12-05T15:00:00Z",
         "i": "https://storage.buzzsprout.com/tlg4663420avo089ov28ht472ogh?.jpg",
@@ -82455,12 +82461,6 @@
         "i": "https://storage.buzzsprout.com/by6isbb0xaxehfw57xrezczehyg0?.jpg",
         "link": "https://www.buzzsprout.com/2362767/episodes/20213555-.mp3",
         "title": "داستان | مامان صدایم می‌کند"
-      },
-      {
-        "at": "2026-11-27T14:00:00Z",
-        "i": "https://storage.buzzsprout.com/n5xjvwrm9g9nt4at9flpvmnxdtf5?.jpg",
-        "link": "https://www.buzzsprout.com/2362767/episodes/20188378-.mp3",
-        "title": "داستان | سسلی سوزلوک"
       }
     ],
     "recent_30d": [
@@ -82475,7 +82475,7 @@
       6,
       6,
       5,
-      5
+      6
     ],
     "status": "active"
   },
@@ -116674,8 +116674,8 @@
       0,
       2,
       17,
-      102,
-      86,
+      103,
+      85,
       101,
       83,
       72,
