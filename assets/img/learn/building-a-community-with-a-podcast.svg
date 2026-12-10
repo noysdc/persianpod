@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset=".55" stop-color="#18242b"/><stop offset="1" stop-color="#35251b"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#f6b83f" stop-opacity=".34"/><stop offset="1" stop-color="#f6b83f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe08a"/><stop offset="1" stop-color="#d88a21"/></linearGradient>
+  <linearGradient id="mic" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#303b40"/><stop offset=".5" stop-color="#10171b"/><stop offset="1" stop-color="#4a5355"/></linearGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="1120" cy="390" r="510" fill="url(#glow)"/>
+<g opacity=".18" stroke="#d7a24a" fill="none" stroke-width="3">
+ <path d="M80 210h1440M80 280h1440M80 350h1440M80 420h1440M80 490h1440M80 560h1440"/>
+ <path d="M170 100v650M270 100v650M1370 100v650M1470 100v650"/>
+</g>
+<ellipse cx="820" cy="750" rx="520" ry="70" fill="#000" opacity=".42" filter="url(#shadow)"/>
+<path d="M0 700 Q400 650 800 710 T1600 690V900H0Z" fill="#171c1e"/>
+<path d="M170 720 Q800 650 1430 720 L1500 900H100Z" fill="#6b4325" opacity=".75"/>
+<path d="M190 735 Q800 682 1410 735" fill="none" stroke="#bd8440" stroke-width="8" opacity=".65"/>
+<!-- conversation nodes -->
+<g fill="none" stroke="url(#gold)" stroke-width="5" opacity=".85">
+ <path d="M250 290 C410 120 570 150 710 280 S1010 430 1190 250 S1390 150 1490 260"/>
+ <path d="M280 290 C420 430 560 440 710 280"/>
+</g>
+<g fill="#f3b84b">
+ <circle cx="250" cy="290" r="12"/><circle cx="710" cy="280" r="12"/><circle cx="1190" cy="250" r="12"/><circle cx="1490" cy="260" r="12"/>
+</g>
+<g fill="#1c2529" stroke="#f5bd55" stroke-width="5">
+ <rect x="150" y="185" width="180" height="100" rx="28"/>
+ <path d="M215 285l-20 35 58-35" fill="#1c2529" stroke="#f5bd55" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="580" y="155" width="210" height="112" rx="30"/>
+ <path d="M660 267l-20 35 62-35" fill="#1c2529" stroke="#f5bd55" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="1100" y="140" width="190" height="108" rx="30"/>
+ <path d="M1180 248l-18 34 58-34" fill="#1c2529" stroke="#f5bd55" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="1390" y="215" width="150" height="90" rx="26"/>
+</g>
+<g fill="#f5bd55"><circle cx="205" cy="235" r="8"/><circle cx="240" cy="235" r="8"/><circle cx="275" cy="235" r="8"/><circle cx="645" cy="210" r="8"/><circle cx="685" cy="210" r="8"/><circle cx="725" cy="210" r="8"/><circle cx="1155" cy="194" r="8"/><circle cx="1195" cy="194" r="8"/><circle cx="1235" cy="194" r="8"/><circle cx="1435" cy="260" r="7"/><circle cx="1465" cy="260" r="7"/><circle cx="1495" cy="260" r="7"/></g>
+<!-- chairs and listeners -->
+<g fill="#20282b" stroke="#3b4649" stroke-width="8">
+ <path d="M180 680v-90q0-80 80-80h140q80 0 80 80v90Z"/>
+ <path d="M1120 680v-90q0-80 80-80h140q80 0 80 80v90Z"/>
+</g>
+<g fill="#11191d">
+ <circle cx="355" cy="420" r="74"/><path d="M245 630q8-150 110-150t110 150Z"/>
+ <circle cx="1255" cy="420" r="74"/><path d="M1145 630q8-150 110-150t110 150Z"/>
+</g>
+<!-- microphone -->
+<ellipse cx="800" cy="765" rx="170" ry="24" fill="#0b1012" opacity=".65"/>
+<path d="M780 600h40v145h-40z" fill="#30383b"/>
+<path d="M690 740q110 42 220 0l-20 28q-90 30-180 0Z" fill="#41494a" stroke="#8c6b3b" stroke-width="4"/>
+<rect x="700" y="300" width="200" height="330" rx="96" fill="url(#mic)" stroke="url(#gold)" stroke-width="8"/>
+<path d="M720 350q80-38 160 0M715 390q85-36 170 0M710 430q90-35 180 0M710 470q90-35 180 0M720 510q80-32 160 0" fill="none" stroke="#697478" stroke-width="5" opacity=".8"/>
+<rect x="680" y="525" width="240" height="24" rx="12" fill="#b17b35"/>
+<path d="M670 535q-40 40-35 95M930 535q40 40 35 95" fill="none" stroke="#d9a64a" stroke-width="12" stroke-linecap="round"/>
+<path d="M800 630v80" stroke="#11181b" stroke-width="12"/>
+<!-- headphones and notebook -->
+<path d="M390 760q0-120 115-120t115 120" fill="none" stroke="#0c1215" stroke-width="30"/>
+<rect x="380" y="730" width="55" height="100" rx="20" fill="#252e32" stroke="#c28b3c" stroke-width="5"/>
+<rect x="575" y="730" width="55" height="100" rx="20" fill="#252e32" stroke="#c28b3c" stroke-width="5"/>
+<path d="M1010 790l280-25 45 90-285 25Z" fill="#20282c" stroke="#b37b38" stroke-width="5"/>
+<path d="M1040 805l240-20M1050 830l240-20" stroke="#7b8585" stroke-width="3" opacity=".55"/>
+<path d="M1140 770l140-14" stroke="#e1b45e" stroke-width="7" stroke-linecap="round"/>
+</svg>
