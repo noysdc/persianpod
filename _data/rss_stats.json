@@ -7918,8 +7918,8 @@
       6,
       4,
       4,
-      5,
-      8
+      6,
+      7
     ],
     "status": "active"
   },
@@ -113822,19 +113822,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 2.8,
     "avg_length": 5,
-    "episodes": 359,
-    "eps_365": 132,
-    "eps_90": 26,
+    "episodes": 360,
+    "eps_365": 133,
+    "eps_90": 27,
     "first_at": "2025-01-23",
     "first_year": 1403,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T19:30:00Z",
-    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/691c22b9589629f7d6b27901",
-    "last_title": "فخرالدین مزارعی | زمان‌لرزه",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T19:30:00Z",
+    "last_link": "https://shows.acast.com/sedaye-shaer/episodes/691458a17728b8766c383312",
+    "last_title": "احمد شاملو | چه بی‌تابانه می‌خواهمت",
     "max_length": 44,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691458a17728b8766c383312/media.mp3",
+        "at": "2026-12-10T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1762941056357-ff9c5ecb-5b95-419f-9595-3302a53b2b96.jpeg",
+        "t": "احمد شاملو | چه بی‌تابانه می‌خواهمت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c22b9589629f7d6b27901/media.mp3",
         "at": "2026-12-07T19:30:00Z",
@@ -113876,15 +113882,15 @@
         "at": "2026-11-22T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450765083-25cb8fd7-5468-4d27-bf26-ce59f5009692.jpeg",
         "t": "مهدی فرجی | حوت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67b236158fcb78617500b8a5/e/691c1f797b9e972a6bf44dcd/media.mp3",
-        "at": "2026-11-19T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763450681971-3ae7713e-42cc-49e3-a0b8-1f811e812ba7.jpeg",
-        "t": "نصرت رحمانی | زمزمه‌ای در محراب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T19:30:00Z",
+        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1762941056357-ff9c5ecb-5b95-419f-9595-3302a53b2b96.jpeg",
+        "link": "https://shows.acast.com/sedaye-shaer/episodes/691458a17728b8766c383312",
+        "title": "احمد شاملو | چه بی‌تابانه می‌خواهمت"
+      },
       {
         "at": "2026-12-07T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763451548396-fe607efc-f79c-466d-96b2-3c743996f06c.jpeg",
@@ -113896,26 +113902,20 @@
         "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763451336629-f266f123-f2bb-432d-8c87-01d55e5db246.jpeg",
         "link": "https://shows.acast.com/sedaye-shaer/episodes/691c224367ed28baec0eed9e",
         "title": "احمد شاملو | سرود آشنایی | با صدای آیدا"
-      },
-      {
-        "at": "2026-12-01T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/67b236158fcb78617500b8a5/1763451143754-047317a7-3b9d-4567-9cab-a89deb52ff2c.jpeg",
-        "link": "https://shows.acast.com/sedaye-shaer/episodes/691c2162589629f7d6b21f16",
-        "title": "شهریار | خان ننه | به زبان آذری"
       }
     ],
     "recent_30d": [
-      14,
-      16,
+      15,
+      15,
       12,
       3,
       0,
-      10,
-      17,
+      11,
+      16,
       17,
       14,
       9,
-      7,
+      8,
       10
     ],
     "status": "active"
@@ -120607,7 +120607,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4327,
-    "eps_365": 754,
+    "eps_365": 753,
     "eps_90": 222,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -120678,7 +120678,7 @@
       }
     ],
     "recent_30d": [
-      92,
+      91,
       52,
       56,
       0,
@@ -120687,8 +120687,8 @@
       104,
       85,
       102,
-      81,
-      73,
+      82,
+      72,
       68
     ],
     "status": "active"
@@ -122614,8 +122614,8 @@
       0,
       0,
       15,
-      77,
-      283,
+      78,
+      282,
       13
     ],
     "status": "active"
@@ -123540,8 +123540,8 @@
       12,
       10,
       10,
-      21,
-      43,
+      22,
+      42,
       38,
       25,
       32
