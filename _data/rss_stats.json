@@ -9341,8 +9341,8 @@
       2,
       0,
       2,
-      2,
-      13,
+      3,
+      12,
       1,
       0,
       0,
@@ -72308,11 +72308,11 @@
     "status": "stopped"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.1,
+    "avg_gap_days": 8.3,
     "avg_length": 47,
-    "episodes": 188,
-    "eps_365": 46,
-    "eps_90": 18,
+    "episodes": 187,
+    "eps_365": 45,
+    "eps_90": 17,
     "first_at": "2024-04-12",
     "first_year": 1403,
     "last": "1405/09/18",
@@ -72323,12 +72323,6 @@
     "median_length": 39,
     "min_length": 6,
     "play": [
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576914ffd8682d0774b54/media.mp3",
-        "at": "2026-12-09T10:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
-        "t": "اساطیر روم باستان - قسمت دوم و پایان"
-      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576934ffd8682d0774bb9/media.mp3",
         "at": "2026-12-09T10:00:00Z",
@@ -72370,15 +72364,15 @@
         "at": "2026-11-15T13:41:30Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794749955927-e31d159b-5fba-4d9e-9489-8f7d0a0e8654.jpeg",
         "t": "گیلگمش - لوح اول"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6af84ef328531eda45343a4d/media.mp3",
+        "at": "2026-11-14T12:07:14Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794660511125-8febe119-d36c-4b8a-8a15-6f79c8615375.jpeg",
+        "t": "به محفل تحوت بپیوندین"
       }
     ],
     "recent": [
-      {
-        "at": "2026-12-09T10:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "اساطیر روم باستان - قسمت دوم و پایان"
-      },
       {
         "at": "2026-12-09T10:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
@@ -72390,6 +72384,12 @@
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795871337448-33a04fa8-a3a3-46e0-8cd7-8529aced4f12.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "گیلگمش - لوح دوم"
+      },
+      {
+        "at": "2026-12-02T10:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
       }
     ],
     "recent_30d": [
@@ -72404,7 +72404,7 @@
       4,
       3,
       6,
-      9
+      8
     ],
     "status": "active"
   },
@@ -80680,7 +80680,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       0,
       0,
       0,
@@ -86487,19 +86487,25 @@
   "podcast-roanshnasi": {
     "avg_gap_days": 7.3,
     "avg_length": 19,
-    "episodes": 91,
-    "eps_365": 50,
-    "eps_90": 14,
+    "episodes": 92,
+    "eps_365": 51,
+    "eps_90": 15,
     "first_at": "2025-02-10",
     "first_year": 1403,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T08:23:48Z",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T05:02:58Z",
     "last_link": "https://bioe.ir/rang-ravan/",
-    "last_title": "پادکست روانشناسی رنگ روان : وقتی تراپی رفتن هم انگ میخوره",
+    "last_title": "پادکست روانشناسی رنگ روان : تيراندازى به مقدسات درذهن فانتزى هاى ممنوعه",
     "max_length": 34,
     "median_length": 18,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/7d2c86b5-10ab-4242-a230-4aa4fbb8a7a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=7d2c86b5-10ab-4242-a230-4aa4fbb8a7a9&feed=F_u2pLhu",
+        "at": "2026-12-10T05:02:58Z",
+        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/04651c77-33c1-4827-a393-83571b5e1950/3000x3000/cover_001.png?aid=rss_feed",
+        "t": "پادکست روانشناسی رنگ روان : تيراندازى به مقدسات درذهن فانتزى هاى ممنوعه"
+      },
       {
         "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/38ba8c96-b0c7-4f12-8f27-6f2c08e5a49c/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=38ba8c96-b0c7-4f12-8f27-6f2c08e5a49c&feed=F_u2pLhu",
         "at": "2026-12-05T08:23:48Z",
@@ -86541,15 +86547,15 @@
         "at": "2026-10-10T07:25:52Z",
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/967d764f-16ef-42f7-b77d-c265f4702686/3000x3000/cropped_1791617013901.jpg?aid=rss_feed",
         "t": "پادکست روانشناسی رنگ روان : نقشه راه انتخاب"
-      },
-      {
-        "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/bfc4cfe6-7755-45db-a610-57f8c0824d4b/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=bfc4cfe6-7755-45db-a610-57f8c0824d4b&feed=F_u2pLhu",
-        "at": "2026-10-07T08:43:14Z",
-        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/2db3b190-a854-4230-b239-ca437b1858b1/3000x3000/cropped_1791362427564.jpg?aid=rss_feed",
-        "t": "پادکست روانشناسی رنگ روان: فرار از خود"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T05:02:58Z",
+        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/04651c77-33c1-4827-a393-83571b5e1950/3000x3000/cover_001.png?aid=rss_feed",
+        "link": "https://bioe.ir/rang-ravan/",
+        "title": "پادکست روانشناسی رنگ روان : تيراندازى به مقدسات درذهن فانتزى هاى ممنوعه"
+      },
       {
         "at": "2026-12-05T08:23:48Z",
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/cd451dfc-9f14-4ae4-8c76-c1167640467a/3000x3000/cover_001.png?aid=rss_feed",
@@ -86561,12 +86567,6 @@
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/906e5c1f-6beb-4195-bf90-25f6479c0ca9/3000x3000/cover_001.png?aid=rss_feed",
         "link": "https://bioe.ir/rang-ravan/",
         "title": "پادکست روانشناسی رنگ روان :  فرسودگی خاموش"
-      },
-      {
-        "at": "2026-10-24T09:10:00Z",
-        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/c80287a9-1ed7-49b2-9527-7720de993794/3000x3000/cropped_1792759173693.jpg?aid=rss_feed",
-        "link": "https://bioe.ir/rang-ravan/",
-        "title": "پادکست روانشناسی رنگ روان : چرا تراپی یک ضرورت هست؟"
       }
     ],
     "recent_30d": [
@@ -86581,7 +86581,7 @@
       7,
       8,
       5,
-      1
+      2
     ],
     "status": "active"
   },
@@ -103482,10 +103482,10 @@
     "status": "active"
   },
   "roankao": {
-    "avg_gap_days": 9.1,
+    "avg_gap_days": 9.2,
     "avg_length": 40,
     "episodes": 90,
-    "eps_365": 16,
+    "eps_365": 15,
     "eps_90": 0,
     "first_at": "2024-01-27",
     "first_year": 1402,
