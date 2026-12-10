@@ -9442,8 +9442,8 @@
       0,
       0,
       0,
-      7,
-      5,
+      8,
+      4,
       0,
       0,
       0,
@@ -16371,8 +16371,8 @@
       0,
       0,
       2,
-      4,
       5,
+      4,
       4,
       4,
       5,
@@ -20399,8 +20399,8 @@
       2,
       2,
       5,
-      4,
       5,
+      4,
       2,
       0,
       0,
@@ -72025,7 +72025,7 @@
     "avg_length": 34,
     "episodes": 59,
     "eps_365": 10,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2020-04-23",
     "first_year": 1399,
     "last": "1405/09/06",
@@ -72114,8 +72114,8 @@
       0,
       1,
       1,
-      1,
-      1,
+      2,
+      0,
       2,
       1
     ],
@@ -73458,20 +73458,32 @@
   },
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
-    "avg_length": 13,
-    "episodes": 68,
-    "eps_365": 68,
-    "eps_90": 68,
+    "avg_length": 12,
+    "episodes": 70,
+    "eps_365": 70,
+    "eps_90": 70,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T04:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b18943a399c9f4997d648bd",
-    "last_title": "Airbnb | داستان کامل ایر‌بی‌ان بی؛ فروشنده تجربه",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T04:31:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b19f6ec8758031192fbdca8",
+    "last_title": "Binance #2 (2005 - 2013) | داستان بایننس؛ سی‌زی؛ از فیوژن سیستم تا آشنایی با بیت‌کوین",
     "max_length": 115,
     "median_length": 13,
-    "min_length": 3,
+    "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b19f6ec8758031192fbdca8/media.mp3",
+        "at": "2026-12-10T04:31:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863539901-3d6caac4-3d40-4e3d-a536-a7fdbad1ee65.jpeg",
+        "t": "Binance #2 (2005 - 2013) | داستان بایننس؛ سی‌زی؛ از فیوژن سیستم تا آشنایی با بیت‌کوین"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b19f597337dbc83eed23890/media.mp3",
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863227549-03ebe55d-b0ab-4440-aaaf-fb65e56368e9.jpeg",
+        "t": "Binance #1 | داستان بایننس؛ بزرگ‌ترین صرافی رمزارز دنیا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b18943a399c9f4997d648bd/media.mp3",
         "at": "2026-12-09T04:30:00Z",
@@ -73507,38 +73519,26 @@
         "at": "2026-12-04T18:59:11Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796420256823-fb47965a-407a-41ab-971b-e30ddbd9026d.jpeg",
         "t": "Airbnb #1 | داستان ایربی‌ان‌بی؛ خاطرات تشک بادی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b12f7e474e9ebcc86958cca/media.mp3",
-        "at": "2026-12-04T17:26:59Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796405027392-9e723fd8-10e8-4ad7-9d89-91917018293d.jpeg",
-        "t": "Toyota | داستان کامل تویوتا؛ بزرگ‌ترین خودروساز دنیا؛ میراث تویوتا"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b05255d062dc4efc000971b/media.mp3",
-        "at": "2026-12-01T11:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1795499144413-47017836-128b-4e58-806c-709dff8aaf54.jpeg",
-        "t": "Toyota #8 | (1990 - 2026) داستان تویوتا؛ فراتر از خودرو؛ مهندسی یک امپراتوری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T04:31:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863539901-3d6caac4-3d40-4e3d-a536-a7fdbad1ee65.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b19f6ec8758031192fbdca8",
+        "title": "Binance #2 (2005 - 2013) | داستان بایننس؛ سی‌زی؛ از فیوژن سیستم تا آشنایی با بیت‌کوین"
+      },
+      {
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863227549-03ebe55d-b0ab-4440-aaaf-fb65e56368e9.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b19f597337dbc83eed23890",
+        "title": "Binance #1 | داستان بایننس؛ بزرگ‌ترین صرافی رمزارز دنیا"
+      },
       {
         "at": "2026-12-09T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796772654958-dcbd0af6-d18f-42c2-b60a-a7661c9f8a17.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b18943a399c9f4997d648bd",
         "title": "Airbnb | داستان کامل ایر‌بی‌ان بی؛ فروشنده تجربه"
-      },
-      {
-        "at": "2026-12-08T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796468113826-a803235e-d809-4587-9632-648911eb0450.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13edf88bb2c8f3b03d6533",
-        "title": "Airbnb #5 (2015 - 2026) | داستان ایربی‌ان‌بی؛ از اجاره خانه تا ساختن تجربه سفر"
-      },
-      {
-        "at": "2026-12-07T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467858305-773e2c00-7d9b-4c62-8244-ad47e360deac.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b13ed761f77d4a31539086f",
-        "title": "Airbnb #4 (2010 - 2015) | داستان ایربی‌ان‌بی؛ ساختن یک برند جهانی از خانه به خانه"
       }
     ],
     "recent_30d": [
@@ -73553,7 +73553,7 @@
       0,
       1,
       36,
-      31
+      33
     ],
     "status": "active"
   },
@@ -85472,8 +85472,8 @@
       6,
       3,
       6,
-      7,
-      7,
+      8,
+      6,
       9,
       8,
       9
@@ -103735,8 +103735,8 @@
       0,
       7,
       11,
-      16,
-      16,
+      17,
+      15,
       15,
       15,
       15,
