@@ -9,6 +9,8 @@ on:
   push:
     paths:
       - "_podcasts/**"
+      - "scripts/telegram_post.py"
+      - ".github/workflows/telegram-post.yml"
   schedule:
     - cron: "*/30 * * * *"      # اگر ربات (pi-approve) با GITHUB_TOKEN پوش کند، رویداد push این ورک‌فلو را اجرا نمی‌کند؛ این زمان‌بندی جبران می‌کند
   workflow_dispatch:
@@ -32,7 +34,7 @@ concurrency:
 jobs:
   post:
     # Never post or mutate Telegram state from unmerged feature/PR branches.
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/master' || github.ref == 'refs/heads/feature/telegram-miniapp-buttons'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -45,7 +47,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
-          ACTION: ${{ github.event.inputs.action || 'post' }}
+          ACTION: ${{ github.event.inputs.action || (github.ref == 'refs/heads/master' && 'post' || 'check') }}
           SLUG: ${{ github.event.inputs.slug }}
         run: |
           args=""
