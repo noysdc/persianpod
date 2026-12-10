@@ -26,10 +26,9 @@ published: true
 ما اینجا چیزی رو جدی نمیگیریم، ما اینجاییم که به کمالگراییمون غلبه کنیم😄براتون شعر خوب، داستان و کتاب خودیاری میخونیم و از دغدغه‌های مشترکمون حرف میزنیم. ما کامل نیستیم ولی به اندازه‌ی کافی خوبیم🤗
 
 ## تازه‌ترین قسمت‌ها
-
-- [چهار خاخام](https://anchor.fm/savushun/episodes/ep-e10murf){:target="_blank" rel="noopener"}
-- [گرم بازآمدی محبوب سیم اندام سنگین دل](https://anchor.fm/savushun/episodes/ep-e10mlt5){:target="_blank" rel="noopener"}
-- [خوشا و خرّما وقتِ حبیبان، به بویِ صبح و بانگِ عندلیبان](https://anchor.fm/savushun/episodes/ep-e10ijoj){:target="_blank" rel="noopener"}
+- [چهار خاخام](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10murf){:target="_blank" rel="noopener"}
+- [گرم بازآمدی محبوب سیم اندام سنگین دل](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10mlt5){:target="_blank" rel="noopener"}
+- [خوشا و خرّما وقتِ حبیبان، به بویِ صبح و بانگِ عندلیبان](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10ijoj){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 خوف کست کاری از استودیو اکباتان هارر؛ پادکستی برای علاقه‌مندان به ژانر وحشت و داستان‌های عجیب غریب
 
 ## تازه‌ترین قسمت‌ها
-
-- Bonded by Blood - Prophecy
-- مار
-- Bonded by Blood - Black Sabbath - Master of Reality
+- [Bonded by Blood - Prophecy](https://s3.castbox.fm/26/b1/9b/20f63b4dd081d483abc39e3d45.mp3){:target="_blank" rel="noopener"}
+- [مار](https://s3.castbox.fm/f5/7f/c3/87aa404fd285dd7a4347afec24.mp3){:target="_blank" rel="noopener"}
+- [Bonded by Blood - Black Sabbath - Master of Reality](https://s3.castbox.fm/ae/b8/1a/2c5ca9425299e465bc5446688b.mp3){:target="_blank" rel="noopener"}
 
 ---
 

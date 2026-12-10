@@ -27,7 +27,6 @@ published: true
 اینجا از انسان خواهم گفت. از پیچیدگی‌ها و ظرافت‌هایش. به امید آنکه کمکی باشد برای یک زیستن واقعی.
 
 ## تازه‌ترین قسمت‌ها
-
 - [مردمِ زیبا، الیتِ زشت](https://podcasters.spotify.com/pod/show/abbaskal/episodes/ep-e3d205k){:target="_blank" rel="noopener"}
 - [حرف، از عمل شکست می‌خورد](https://podcasters.spotify.com/pod/show/abbaskal/episodes/ep-e39f54n){:target="_blank" rel="noopener"}
 - [ساختمان خراب می‌ریزد](https://podcasters.spotify.com/pod/show/abbaskal/episodes/ep-e38phfl){:target="_blank" rel="noopener"}

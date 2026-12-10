@@ -29,10 +29,10 @@ published: true
 کتابخوانی و کتاب صوتیگروه نمایشنامه خوانی آنلایندوره های تخصصی آموزش فن بیان به صورت خصوصی و آنلایندر هر کجای دنیا که هستید راحت فن بیان را در هر ساعت دلخواه خودتان از صفر تا صد یاد بگیرید.برای اطلاعات بیشتر در تلگرام به آیدی زیر پیام دهید@moshaverbayan آموزش فارکس از صفر تا صد Secretoftrade.comhttps://www.youtube.com/channel/UC2c6RJQiA7U7zbSZw--2UfQ/videosسرپرست امیر عنصریhttps://t.me/namayeshnamehonlinehttps://t.me/namayeshnamehonlineamoozeshhttps://www.instagram.com/amironsori.irاگر از ایران هستید و در پخش تاخیر دارید از (ف. شکن ) استفاده نمایید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [آموزش فارکس کتاب صوتی معامله گر منظم مارک داگلاس راز ترید](https://anchor.fm/amir-onsori/episodes/ep-e1564ej){:target="_blank" rel="noopener"}
-- [Forex Analysis Today EURUSD,GBPUSD,USDCAD,USDJPY July 29 2021_ every day 9:30 GMT](https://anchor.fm/amir-onsori/episodes/Forex-Analysis-Today-EURUSD-GBPUSD-USDCAD-USDJPY-July-29-2021_-every-day-930-GMT-e1563rp){:target="_blank" rel="noopener"}
-- [نمایشنامه مرغ هایی که از تخم مرغ پخته به دست می آید محمد چرمشیر‏telegram:@namayeshnamehonline](https://anchor.fm/amir-onsori/episodes/telegramnamayeshnamehonline-eq174q){:target="_blank" rel="noopener"}
+- [آموزش فارکس کتاب صوتی معامله گر منظم مارک داگلاس راز ترید](https://podcasters.spotify.com/pod/show/amir-onsori/episodes/ep-e1564ej){:target="_blank" rel="noopener"}
+- [Forex Analysis Today EURUSD,GBPUSD,USDCAD,USDJPY July 29 2021_ every day 9:30 GMT](https://podcasters.spotify.com/pod/show/amir-onsori/episodes/Forex-Analysis-Today-EURUSD-GBPUSD-USDCAD-USDJPY-July-29-2021_-every-day-930-GMT-e1563rp){:target="_blank" rel="noopener"}
+- [نمایشنامه مرغ هایی که از تخم مرغ پخته به دست می آید محمد چرمشیر
+‏telegram:@namayeshnamehonline](https://podcasters.spotify.com/pod/show/amir-onsori/episodes/telegramnamayeshnamehonline-eq174q){:target="_blank" rel="noopener"}
 
 ---
 

@@ -28,9 +28,8 @@ published: true
 در این پادکست، از ، و با تجربه‌ صحبت میکنیم. شیرین ناصری، مشاور و کوچ سلامت روان واعتماد به نفسه که پیشتر تهیه کننده‌ و مجری تلویزیون بوده و حالا با شما و مهمانانش از تجربه‌های ارزشمندی که در زندگی به دست آوردند صحبت میکنه. شما میتونید این پادکست رو به صورت تصویری در کانال یوتیوب شیرین تماشا کنید.لینک کانال یوتیوب:https://www.youtube.com/@iamshirinnصفحه اینستاگرام شیرین:@shirin.coaching@shirinnaseri.official.پ.ن. اسم قدیمی این پادکست «ترشحات ذهنی منو دوستم» است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ربط رعایت بهداشت جنسی با رستگاری چیست؟ +18](https://shows.acast.com/tajrobeh/episodes/18){:target="_blank" rel="noopener"}
-- [ویژه مصاحبه \\ بهار اسلامی](https://shows.acast.com/tajrobeh/episodes/667beca1ec0d32fbe3216a8f){:target="_blank" rel="noopener"}
+- [ویژه مصاحبه \\\\ بهار اسلامی](https://shows.acast.com/tajrobeh/episodes/667beca1ec0d32fbe3216a8f){:target="_blank" rel="noopener"}
 - [تجربه: چطور عشق و فرد مناسبم را پیدا کنم؟](https://shows.acast.com/tajrobeh/episodes/665f28f646cf460012b91b3f){:target="_blank" rel="noopener"}
 
 ---

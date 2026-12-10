@@ -26,10 +26,9 @@ published: true
 رمان صوتی هیچوقت دیر نیست چرخش کلید بیمار خاموش جنگل
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب صوتی جسد قسمت هشتم](https://anchor.fm/kiana-koolaii5/episodes/ep-e1o1qhd){:target="_blank" rel="noopener"}
-- [کتاب صوتی جسد قسمت هفتم](https://anchor.fm/kiana-koolaii5/episodes/ep-e1nejdq){:target="_blank" rel="noopener"}
-- [کتاب صوتی جسد قسمت ششم](https://anchor.fm/kiana-koolaii5/episodes/ep-e1mt52c){:target="_blank" rel="noopener"}
+- [کتاب صوتی جسد قسمت هشتم](https://podcasters.spotify.com/pod/show/kiana-koolaii5/episodes/ep-e1o1qhd){:target="_blank" rel="noopener"}
+- [کتاب صوتی جسد قسمت هفتم](https://podcasters.spotify.com/pod/show/kiana-koolaii5/episodes/ep-e1nejdq){:target="_blank" rel="noopener"}
+- [کتاب صوتی جسد قسمت ششم](https://podcasters.spotify.com/pod/show/kiana-koolaii5/episodes/ep-e1mt52c){:target="_blank" rel="noopener"}
 
 ---
 

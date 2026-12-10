@@ -27,9 +27,8 @@ published: true
 ورق گردان ، جاییه که واژه ها صدا می گیرن . اینجا کتاب ها فقط خونده نمیشن ، شنیده میشن ، زندگی می شن . با صدای من ، هر اپیزود یه سفره به دل داستان ها ، رمان های جهانی ولحظه هایی که فقط با واژه ساخته میشن . اگه دلت یه همراهی آروم ، یه روایت صمیمی و یه تجربه ی متفاوت از کتاب خوانیه ، ورق گردان منتظرته.گوش بده ، لمس کن و با من بخون صفحه دکلمه و شعر های ما ، در اینستاگرام @grayruhahttps://www.instagram.com/grayruha?igsh=OTA2aHRhbDdkazhvBecome a supporter of this podcast: https://www.spreaker.com/podcast/wrq-grdan--6738733/support.
 
 ## تازه‌ترین قسمت‌ها
-
-- [بخش چهارم ، در خیابان و جاهای همگانی ( قسمت ششم)](https://www.spreaker.com/episode/bkhsh-chharm-dr-khyaban-w-jahay-hmgany-qsmt-shshm--73024181){:target="_blank" rel="noopener"}
-- [بخش چهارم ، در خیابان و جاهای همگانی ( قسمت پنجم )](https://www.spreaker.com/episode/bkhsh-chharm-dr-khyaban-w-jahay-hmgany-qsmt-pnjm--72940969){:target="_blank" rel="noopener"}
+- [بخش چهارم ، در خیابان و جاهای همگانی ( قسمت  ششم)](https://www.spreaker.com/episode/bkhsh-chharm-dr-khyaban-w-jahay-hmgany-qsmt-shshm--73024181){:target="_blank" rel="noopener"}
+- [بخش چهارم ، در خیابان و جاهای همگانی ( قسمت  پنجم )](https://www.spreaker.com/episode/bkhsh-chharm-dr-khyaban-w-jahay-hmgany-qsmt-pnjm--72940969){:target="_blank" rel="noopener"}
 - [بخش چهارم ، در خیابان و جاهای همگانی ( قسمت چهارم )](https://www.spreaker.com/episode/bkhsh-chharm-dr-khyaban-w-jahay-hmgany-qsmt-chharm--72856081){:target="_blank" rel="noopener"}
 
 ---

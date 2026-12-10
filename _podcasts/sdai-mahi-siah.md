@@ -26,10 +26,9 @@ published: true
 مارکسیست هستیم بی‌طرف نیستیم، طرف ستم‌دیدگانیم وفاداریم به انقلاب سازش‌ناپذیر با استبداد و امپریالیسم بی‌پاپوش می‌توان از کویر گذشت، بی ستاره هرگز
 
 ## تازه‌ترین قسمت‌ها
-
 - [درس‌های فلسطین برای چپ؛ تزهایی برای شاعرانگیِ زمین](https://www.spreaker.com/episode/drs-hay-flstyn-bray-chp-tzhayy-bray-sha-rangyi-zmyn--63610573){:target="_blank" rel="noopener"}
 - [از بلاهت تا تبهکاری سازمان یافته، مقدمه‌ای برای شناخت ریشه‌های ظهور جنبش فاشیستی در ایران](https://www.spreaker.com/episode/az-blaht-ta-tbhkary-sazman-yafth-mqdmh-ay-bray-shnakht-ryshh-hay-zhwr-jnbsh-fashysty-dr-ayran--63509001){:target="_blank" rel="noopener"}
-- [ژیژک، دلقکِ دربارِ سرمایه‌داری بر اساس مقاله‌‌ای از #گابریل_راکهیل](https://www.spreaker.com/episode/zhyzhk-dlqki-drbari-srmayh-dary-br-asas-mqalh-ay-az-gabryl-rakhyl--62737504){:target="_blank" rel="noopener"}
+- [ژیژک، دلقکِ دربارِ سرمایه‌داری  بر اساس مقاله‌‌ای از #گابریل_راکهیل](https://www.spreaker.com/episode/zhyzhk-dlqki-drbari-srmayh-dary-br-asas-mqalh-ay-az-gabryl-rakhyl--62737504){:target="_blank" rel="noopener"}
 
 ---
 

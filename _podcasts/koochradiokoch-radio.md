@@ -27,7 +27,6 @@ published: true
 travel podcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [آرت رزیدنسی](https://dotcast.org/p/koochradio/9mth8map32/){:target="_blank" rel="noopener"}
 - [داروین (فینچر۲)](https://dotcast.org/p/koochradio/62/){:target="_blank" rel="noopener"}
 - [فینچر](https://dotcast.org/p/koochradio/1-51/){:target="_blank" rel="noopener"}

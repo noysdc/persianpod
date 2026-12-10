@@ -26,7 +26,6 @@ published: true
 قصه گویی و خواندن داستان‌های مختلف از جمله داستان‌های جدید و کلاسیک کودکان به زبان فارسی و آشنایی به فرهنگ و زبان ایرانی اگر قصه های ایرانی دوست دارید یا تازه زبان فارسی رو یاد گرفتید و میخواهید با شنیدن، زبان خود را قوی کنید پس جای درستی آمدید. امیدوارم از داستان‌ها لذت ببرید اگرعلاقمند به نوشتن یا گفتن داستان هستید برام پیام بزارید و به برنامه دعوت بشید تا برای شنوندگان عزیزمون با صدای خودتون داستان بگید Story reading in Farsi(Persian) for kids and adults who understand Farsi or trying to learn. I read new and classic Stories in Farsi. storytimeinfarsi@gmail.com youtube.com/storytimeinfarsi
 
 ## تازه‌ترین قسمت‌ها
-
 - [داوود و بیوه زن](https://podcasters.spotify.com/pod/show/storytimeinfarsi/episodes/ep-e1jvf4k){:target="_blank" rel="noopener"}
 - [نامه ای به خدا](https://podcasters.spotify.com/pod/show/storytimeinfarsi/episodes/ep-e17oblt){:target="_blank" rel="noopener"}
 - [داستان نیش عقرب از مجموعه داستانهای کلیله و دمنه](https://podcasters.spotify.com/pod/show/storytimeinfarsi/episodes/ep-e12hvbp){:target="_blank" rel="noopener"}
