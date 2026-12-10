@@ -26,9 +26,9 @@ published: true
 روان‌پزشک - روان‌درمانگر تحلیلی - زوج درمانگر
 
 ## تازه‌ترین قسمت‌ها
+- [برای من، اما نه با من](https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3){:target="_blank" rel="noopener"}
 - [ازدواج چیست؟](https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3){:target="_blank" rel="noopener"}
 - [پناهی برای اندیشیدن](https://s3.castbox.fm/38/df/a7/c531b9433eaa734c3383e2d0cc.mp3){:target="_blank" rel="noopener"}
-- [خیانت یا رابطه خارج‌ ازدواج؟](https://s3.castbox.fm/73/2b/4d/7f7d13459092d4f99d1ee60623.mp3){:target="_blank" rel="noopener"}
 
 ---
 

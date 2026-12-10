@@ -27,9 +27,9 @@ published: true
 یه گوشیدنی خوشمزه با طعم تاریخ.اینجا داستان های تاریخی تعریف می کنیم و سعی داریم به روایت ها، دیدگاه علمی داشته باشیم
 
 ## تازه‌ترین قسمت‌ها
+- [96) خسرو پرویز | خسروی دوم ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
 - [95) کسرای ایران | خسرو انوشیروان ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
 - [94) بهرام گور | بهرام پنجم ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
-- [93) رویای ایرانشهر بزرگ (3) | شاپور دوم ساسانی](https://majoonpod.ir){:target="_blank" rel="noopener"}
 
 ---
 

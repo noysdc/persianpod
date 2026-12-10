@@ -27,8 +27,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [اساطیر روم باستان - قسمت دوم و پایان](https://thothpodcast.com/){:target="_blank" rel="noopener"}
-- [اساطیر روم باستان - قسمت دوم و پایان](https://thothpodcast.com/){:target="_blank" rel="noopener"}
 - [گیلگمش - لوح دوم](https://thothpodcast.com/){:target="_blank" rel="noopener"}
+- [بررسی فیلم های اولیس 1954 و اودیسه نولان 2026](https://thothpodcast.com/){:target="_blank" rel="noopener"}
 
 ---
 
