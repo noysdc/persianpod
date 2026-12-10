@@ -25,10 +25,9 @@ published: true
 راشا راه شادی
 
 ## تازه‌ترین قسمت‌ها
-
-- [ملت عشق-قسمت پنجاه و نهم](https://anchor.fm/radiorasha/episodes/--e12siut){:target="_blank" rel="noopener"}
-- [ملت عشق-قسمت پنجاه و هشتم](https://anchor.fm/radiorasha/episodes/--e12sira){:target="_blank" rel="noopener"}
-- [ملت عشق-قسمت پنجاه و هفتم](https://anchor.fm/radiorasha/episodes/--e12shh1){:target="_blank" rel="noopener"}
+- [ملت عشق-قسمت پنجاه و نهم](https://podcasters.spotify.com/pod/show/radiorasha/episodes/--e12siut){:target="_blank" rel="noopener"}
+- [ملت عشق-قسمت پنجاه و هشتم](https://podcasters.spotify.com/pod/show/radiorasha/episodes/--e12sira){:target="_blank" rel="noopener"}
+- [ملت عشق-قسمت پنجاه و هفتم](https://podcasters.spotify.com/pod/show/radiorasha/episodes/--e12shh1){:target="_blank" rel="noopener"}
 
 ---
 

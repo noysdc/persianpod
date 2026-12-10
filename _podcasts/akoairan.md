@@ -27,10 +27,9 @@ published: true
 هر صبح با پادکست بازارهای جهانی از روندهای اقتصادی جهان آگاه شوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- پادکست بازارهای جهانی جمعه ۵ آذر ۱۳۹۹
-- پادکست بازارهای جهانی شنبه ۲9 آذر ۱۳۹۹
-- Podcast (online-audio-converter.com)
+- [پادکست بازارهای جهانی جمعه ۵ آذر ۱۳۹۹](https://shenoto.com/album/podcast/47123/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D8%AC%D9%87%D8%A7%D9%86%DB%8C%20%D8%AC%D9%85%D8%B9%D9%87%20%DB%B5%20%D8%A2%D8%B0%D8%B1%20%DB%B1%DB%B3%DB%B9%DB%B9){:target="_blank" rel="noopener"}
+- [پادکست بازارهای جهانی شنبه ۲9 آذر ۱۳۹۹](https://shenoto.com/album/podcast/46877/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D8%AC%D9%87%D8%A7%D9%86%DB%8C%20%D8%B4%D9%86%D8%A8%D9%87%20%DB%B29%20%D8%A2%D8%B0%D8%B1%20%DB%B1%DB%B3%DB%B9%DB%B9){:target="_blank" rel="noopener"}
+- [پادکست بازارهای جهانی پنجشنبه ۲۷ آذر ۱۳۹۹](https://shenoto.com/album/podcast/46752/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D8%AC%D9%87%D8%A7%D9%86%DB%8C%20%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87%20%DB%B2%DB%B7%20%D8%A2%D8%B0%D8%B1%20%DB%B1%DB%B3%DB%B9%DB%B9){:target="_blank" rel="noopener"}
 
 ---
 

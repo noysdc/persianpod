@@ -26,7 +26,6 @@ published: true
 در مجموعه‌ی «ایرانم»، دکلمه‌هایی نمادین و ادبی خواهید شنید که هر کدام از دلِ احساسات شخصی من برآمده‌اند. این مجموعه، بخشی از اشعار کتاب «تکثیر عاشقی» می‌باشد که منتشر شده و این کتاب را به استاد محمد علی طاهری تقدیم کرده‌ام . خوشحالم که اکنون می‌توانم این شعرها را با صدای خودم برای شما بخوانم. با من در این سفر به دنیای معانی همراه شوید
 
 ## تازه‌ترین قسمت‌ها
-
 - [تکثیر عاشقی](https://podcasters.spotify.com/pod/show/maryam-amiri2024/episodes/ep-e320uoe){:target="_blank" rel="noopener"}
 - [تکثیر عاشقی](https://podcasters.spotify.com/pod/show/maryam-amiri2024/episodes/ep-e320sqg){:target="_blank" rel="noopener"}
 - [تکثیر عاشقی](https://podcasters.spotify.com/pod/show/maryam-amiri2024/episodes/ep-e320p9n){:target="_blank" rel="noopener"}
