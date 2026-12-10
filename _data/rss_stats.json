@@ -4902,7 +4902,7 @@
     "avg_length": 18,
     "episodes": 224,
     "eps_365": 74,
-    "eps_90": 20,
+    "eps_90": 19,
     "first_at": "2023-12-16",
     "first_year": 1402,
     "last": "1405/09/14",
@@ -4991,8 +4991,8 @@
       0,
       4,
       7,
-      7,
-      5,
+      8,
+      4,
       7,
       8
     ],
@@ -49354,8 +49354,8 @@
     ],
     "recent_30d": [
       133,
-      34,
-      34,
+      36,
+      32,
       0,
       0,
       21,
@@ -61853,8 +61853,8 @@
       5,
       4,
       1,
-      5,
-      2
+      6,
+      1
     ],
     "status": "active"
   },
@@ -94893,8 +94893,8 @@
       0,
       1,
       9,
-      11,
-      13,
+      12,
+      12,
       12
     ],
     "status": "active"
@@ -100451,21 +100451,27 @@
     "status": "stopped"
   },
   "radiocrime-padkst-jnaii-radio-kraim": {
-    "avg_gap_days": 11.3,
-    "avg_length": 46,
-    "episodes": 93,
-    "eps_365": 32,
-    "eps_90": 21,
+    "avg_gap_days": 11.1,
+    "avg_length": 48,
+    "episodes": 94,
+    "eps_365": 33,
+    "eps_90": 22,
     "first_at": "2024-07-04",
     "first_year": 1403,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T15:30:00Z",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T15:30:00Z",
     "last_link": "https://radiocrimepodcast.com/",
-    "last_title": "قتل در خانه؛ یک شاهد ۱۴ ساله همه‌چیز را دید",
+    "last_title": "یک قتل، چند مظنون | پرونده امبر اسپردلین",
     "max_length": 82,
-    "median_length": 15,
+    "median_length": 16,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b16e9765020aa40ea971613/media.mp3",
+        "at": "2026-12-10T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796663490158-deb44b35-86e2-4720-832e-965c8e712ed2.jpeg",
+        "t": "یک قتل، چند مظنون | پرونده امبر اسپردلین"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b1440341f77d4a315567193/media.mp3",
         "at": "2026-12-07T15:30:00Z",
@@ -100507,15 +100513,15 @@
         "at": "2026-11-16T19:10:50Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1794856235707-c3c19eab-c865-4469-83d4-3fcb985f834e.jpeg",
         "t": "جنیفر پن؛ دختری که برای رسیدن به آزادی، خانواده‌اش را قربانی کرد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6af5ddc7d397467e34e76670/media.mp3",
-        "at": "2026-11-12T15:39:51Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1794497787424-d2b585b2-854e-4c09-a1e0-ee71f805b522.jpeg",
-        "t": "دوستی مرگبار | راز مرگ کیسی تری و دروغ‌های مگان ساندوال"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T15:30:00Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796663490158-deb44b35-86e2-4720-832e-965c8e712ed2.jpeg",
+        "link": "https://radiocrimepodcast.com/",
+        "title": "یک قتل، چند مظنون | پرونده امبر اسپردلین"
+      },
       {
         "at": "2026-12-07T15:30:00Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796488492414-df35ecd9-a639-43c5-befb-b686b3955979.jpeg",
@@ -100527,12 +100533,6 @@
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796312128074-b5080d2a-a048-4d4c-92d5-013a0d00bedc.jpeg",
         "link": "https://linktr.ee/RadioCrimepodcast",
         "title": "۱۶ سال فاصله بین دو جنایت؛ آیا ارنست پاین راز یک قتل قدیمی را پنهان می‌کرد؟"
-      },
-      {
-        "at": "2026-11-30T15:43:43Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796053058807-6201b1f2-31cb-4305-8b79-da0b5617c516.jpeg",
-        "link": "https://linktr.ee/RadioCrimepodcast",
-        "title": "قتل، DNA و اعترافات مشکوک؛ آیا پلیس قاتل واقعی رو پیدا کرده بود؟"
       }
     ],
     "recent_30d": [
@@ -100547,7 +100547,7 @@
       4,
       4,
       9,
-      8
+      9
     ],
     "status": "active"
   },
@@ -116596,19 +116596,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4324,
-    "eps_365": 753,
+    "episodes": 4325,
+    "eps_365": 754,
     "eps_90": 222,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/19",
-    "last_at": "2026-12-10T14:58:35Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1abe1a30c0d8ca7b96836f",
-    "last_title": "قسمت چهارهزار و سیصد و پنج",
+    "last_at": "2026-12-10T15:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1abe6f30c0d8ca7b96d0ba",
+    "last_title": "قسمت چهارهزار و سیصد و شش",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1abe6f30c0d8ca7b96d0ba/media.mp3",
+        "at": "2026-12-10T15:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و شش"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1abe1a30c0d8ca7b96836f/media.mp3",
         "at": "2026-12-10T14:58:35Z",
@@ -116643,14 +116648,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1478554bdd8745534d0495/media.mp3",
         "at": "2026-12-06T07:30:00Z",
         "t": "قسمت چهارهزار و دویست و نود و نه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1477a14ffd8682d01dced3/media.mp3",
-        "at": "2026-12-06T06:30:00Z",
-        "t": "قسمت چهارهزار و دویست و نود و هشت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T15:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1abe6f30c0d8ca7b96d0ba",
+        "title": "قسمت چهارهزار و سیصد و شش"
+      },
       {
         "at": "2026-12-10T14:58:35Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1abe1a30c0d8ca7b96836f",
@@ -116660,11 +116665,6 @@
         "at": "2026-12-08T07:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b171baf5020aa40eaab94f4",
         "title": "قسمت چهارهزار و سیصد و چهار"
-      },
-      {
-        "at": "2026-12-08T06:30:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b171b7375ec06d437d38f26",
-        "title": "قسمت چهارهزار و سیصد و سه"
       }
     ],
     "recent_30d": [
@@ -116673,12 +116673,12 @@
       56,
       0,
       2,
-      17,
+      18,
       103,
-      85,
-      101,
-      83,
-      72,
+      84,
+      102,
+      82,
+      73,
       67
     ],
     "status": "active"
@@ -118604,8 +118604,8 @@
       0,
       0,
       15,
-      72,
-      288,
+      74,
+      286,
       13
     ],
     "status": "active"
@@ -122516,21 +122516,27 @@
     "status": "stopped"
   },
   "zistn-ba-adbiat": {
-    "avg_gap_days": 16.4,
+    "avg_gap_days": 15.7,
     "avg_length": 15,
-    "episodes": 49,
-    "eps_365": 23,
-    "eps_90": 3,
+    "episodes": 50,
+    "eps_365": 24,
+    "eps_90": 4,
     "first_at": "2025-08-05",
     "first_year": 1404,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T15:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/93998a64-0ed7-4fd4-b83b-2b83fd33248e/play.mp3?v=1",
-    "last_title": "پیقولاد | دو شعر از ابوالفضل زرویی نصرآباد",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T15:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1",
+    "last_title": "حکایت زاهد تبریزی | بوستان سعدی",
     "max_length": 25,
     "median_length": 14,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1",
+        "at": "2026-12-10T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/artwork.jpg?v=2",
+        "t": "حکایت زاهد تبریزی | بوستان سعدی"
+      },
       {
         "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/93998a64-0ed7-4fd4-b83b-2b83fd33248e/play.mp3?v=1",
         "at": "2026-12-09T15:30:00Z",
@@ -122572,15 +122578,15 @@
         "at": "2026-08-04T17:52:55Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/4a05ac4c-50dc-4d39-80db-4166faa15a03/artwork.jpg?v=2",
         "t": "ایرج میرزا | شعر شراب و بخشی ازعارف‌نامه"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/d60952b5-1e27-4da2-9dd6-ffee77206eb1/play.mp3?v=1",
-        "at": "2026-07-27T16:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/d60952b5-1e27-4da2-9dd6-ffee77206eb1/artwork.jpg?v=2",
-        "t": "ابراهیم ادهم | مثنوی معنوی مولانا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/artwork.jpg?v=2",
+        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1",
+        "title": "حکایت زاهد تبریزی | بوستان سعدی"
+      },
       {
         "at": "2026-12-09T15:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/93998a64-0ed7-4fd4-b83b-2b83fd33248e/artwork.jpg?v=1",
@@ -122592,12 +122598,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/728bb489-23fe-4b3c-a071-6ff690d6b191/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/728bb489-23fe-4b3c-a071-6ff690d6b191/play.mp3?v=1",
         "title": "اژدها در بغداد | حکایتی از مثنوی معنوی | مولانا"
-      },
-      {
-        "at": "2026-12-07T15:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/eabf8f30-6f28-4b2c-b7a7-e62ad79c1a88/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/eabf8f30-6f28-4b2c-b7a7-e62ad79c1a88/play.mp3?v=1",
-        "title": "قاری قرآن | کتاب فیه ما فیه | مولانا"
       }
     ],
     "recent_30d": [
@@ -122612,7 +122612,7 @@
       2,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
