@@ -276,9 +276,13 @@ def check(token, chat):
     wh = tg(token, "getWebhookInfo")
     if wh.get("ok"):
         webhook_url = (wh.get("result") or {}).get("url") or ""
-        print("ℹ Webhook: " + ("تنظیم شده" if webhook_url else "تنظیم نشده (دریافت channel_post با getUpdates ممکن است)"))
         if webhook_url:
+            webhook_host = urllib.parse.urlparse(webhook_url).hostname or "نامشخص"
+            print(f"ℹ Webhook: تنظیم شده؛ میزبان: {webhook_host}")
+            print("! فقط نام میزبان نمایش داده شد؛ آدرس کامل webhook در گزارش چاپ نمی‌شود.")
             print("! برای خودکارسازی پست‌های دستی باید همین webhook فعلی حفظ و مسیر دریافت channel_post به آن اضافه شود؛ فعلاً آن را تغییر نمی‌دهیم.")
+        else:
+            print("ℹ Webhook: تنظیم نشده (دریافت channel_post با getUpdates ممکن است)")
     else:
         print("! وضعیت webhook قابل بررسی نبود: " + str(wh.get("description", "نامشخص")))
     state = load_state()
