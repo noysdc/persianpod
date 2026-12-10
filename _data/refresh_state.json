@@ -97,6 +97,23 @@
    "model": "gemini-3.6-flash",
    "result": "fixed"
   },
+  "aaoishn": {
+   "attempts": 1,
+   "error": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "result": "fetch_error"
+  },
+  "ainost-plas": {
+   "attempts": 0,
+   "error": "",
+   "fp": "0f653a9b92700684",
+   "last_result": "held",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-f",
+   "result": "held"
+  },
   "airan-dr-gzr-zman-nmaish-tarikh-airan": {
    "attempts": 0,
    "block_hash": "1b240de5f1b16725",
@@ -151,6 +168,17 @@
    "model": "gemini-3.8-flash",
    "result": "fixed"
   },
+  "aojalan-aojlan-aapo": {
+   "attempts": 0,
+   "block_hash": "8f817c4d33f6df15",
+   "error": "",
+   "fp": "ccccd56d7c4b4619",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ ",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "apofrkans": {
    "attempts": 0,
    "error": "",
@@ -170,6 +198,13 @@
    "last_result": "fetch_error",
    "last_run": "2026-12-07T12:04:58Z",
    "last_why": "URLError: <urlopen error timed out>",
+   "result": "fetch_error"
+  },
+  "bdon-orgh": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)",
    "result": "fetch_error"
   },
   "bibi-food-brai-zndgi-bhtr": {
@@ -217,6 +252,17 @@
    "last_run": "2026-12-07T12:04:58Z",
    "last_why": "URLError: <urlopen error timed out>",
    "result": "fetch_error"
+  },
+  "dr-jstjoi-zman-az-dst-rfth": {
+   "attempts": 0,
+   "block_hash": "5add062e87cbf040",
+   "error": "",
+   "fp": "85eb57bf531abcb6",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار ",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "film-fjr-roi-moj-aana": {
    "block_hash": "05989a6c67d3a433",
@@ -349,6 +395,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "nfir-shakh-gondor": {
+   "attempts": 0,
+   "block_hash": "55c3c5b2a6944642",
+   "error": "",
+   "fp": "4acf5992fd6f2a79",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مرورگر، نماینامه، گردید، پرانرژی، دیدارهای، فراق، برگیرنده، نماینامه های",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "padkst-hai-ktabkhanh-kakrin-farsi": {
    "attempts": 0,
    "block_hash": "748dabfbc275f934",
@@ -360,6 +417,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "pai-sib": {
+   "attempts": 0,
+   "block_hash": "7a13f5461f24acbe",
+   "error": "",
+   "fp": "83ddf0d10d3b41f9",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: رد شد (عدد بدون پشتوانه (51) در «از روخوانی کتاب‌های",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "pich-o-khm": {
    "attempts": 0,
    "block_hash": "5b328bb6cbc68bfd",
@@ -368,6 +436,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-09T17:24:32Z",
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: گذری، چندزبانگی، افزون، کلیات",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "pizain": {
+   "attempts": 0,
+   "block_hash": "f9a23a92963774fd",
+   "error": "",
+   "fp": "8b7ebdbf49c22fbf",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 8 ← 6)؛ بازبینی 2: اعمال شد (موارد مشکوک 6 ← 6)؛ 🧹 حذف خودکار جمله‌های دارای: بسترهای، میزبانانی، آوردند، پنلی، مدرسان، گرد",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -401,6 +480,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-09T17:24:32Z",
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: پیرامونی، پیگیر، فایت، رفتند، مبارزاتی، این پادکست",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-chshmh-khorshid": {
+   "attempts": 0,
+   "block_hash": "f040e83007a33a14",
+   "error": "",
+   "fp": "d8e0146d1e8fbe10",
+   "last_result": "fixed",
+   "last_run": "2026-12-10T17:17:00Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 4 ← 2)؛ بازبینی 2 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: متونی، مکتوبات",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -562,6 +652,12 @@
   }
  },
  "queue": [
+  "podcast-hich",
+  "radio-frnam",
+  "radio-starh-radio-setare",
+  "rzaalishah",
+  "sadi",
+  "tk-chi",
   "az-siri-bprs",
   "bookcast-ktab-soti",
   "bridh-skhnan-dktr-alhi-ghmshh-ai",
@@ -1884,6 +1980,8 @@
   "podcast-gramafon",
   "radio-nbz",
   "varesin-l-oarsin-mlkot",
-  "arbab-hlghh-ha-habit"
+  "arbab-hlghh-ha-habit",
+  "aaoishn",
+  "bdon-orgh"
  ]
 }
