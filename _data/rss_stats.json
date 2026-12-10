@@ -24940,21 +24940,27 @@
     "status": "stopped"
   },
   "dktr-ali-saghbi": {
-    "avg_gap_days": 13.4,
-    "avg_length": 35,
-    "episodes": 162,
-    "eps_365": 27,
-    "eps_90": 8,
+    "avg_gap_days": 13.2,
+    "avg_length": 33,
+    "episodes": 163,
+    "eps_365": 28,
+    "eps_90": 9,
     "first_at": "2020-06-13",
     "first_year": 1399,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T10:14:54Z",
-    "last_link": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
-    "last_title": "ازدواج چیست؟",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T10:44:25Z",
+    "last_link": "https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3",
+    "last_title": "برای من، اما نه با من",
     "max_length": 121,
-    "median_length": 55,
+    "median_length": 54,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3",
+        "at": "2026-12-10T10:44:25Z",
+        "i": "https://s3.castbox.fm/3d/35/e2/e5b8c34ef4bc41dfb004be516e.jpg",
+        "t": "برای من، اما نه با من"
+      },
       {
         "a": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
         "at": "2026-12-02T10:14:54Z",
@@ -24996,15 +25002,15 @@
         "at": "2026-09-17T06:45:42Z",
         "i": "https://s3.castbox.fm/aa/82/8e/46b12b4146bb2da3da2bc70e94.jpg",
         "t": "در جهان، هر کسی عزیز کسی‌ست"
-      },
-      {
-        "a": "https://s3.castbox.fm/d7/4f/1e/f46d554906be0f6de743e887e4.mp3",
-        "at": "2026-09-15T19:09:15Z",
-        "i": "https://s3.castbox.fm/61/d8/90/6a524f4253b9349701a8a8cca8.jpg",
-        "t": "رنگِ انتقام"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T10:44:25Z",
+        "i": "https://s3.castbox.fm/3d/35/e2/e5b8c34ef4bc41dfb004be516e.jpg",
+        "link": "https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3",
+        "title": "برای من، اما نه با من"
+      },
       {
         "at": "2026-12-02T10:14:54Z",
         "i": "https://s3.castbox.fm/08/24/d4/0bca8a4872991d84c334e12f9b.jpg",
@@ -25016,12 +25022,6 @@
         "i": "https://s3.castbox.fm/ab/1e/75/9383eb479890eb88dada54c64b.jpg",
         "link": "https://s3.castbox.fm/38/df/a7/c531b9433eaa734c3383e2d0cc.mp3",
         "title": "پناهی برای اندیشیدن"
-      },
-      {
-        "at": "2026-11-24T04:08:00Z",
-        "i": "https://s3.castbox.fm/fc/58/1f/75a4014800a820319dce725527.jpg",
-        "link": "https://s3.castbox.fm/73/2b/4d/7f7d13459092d4f99d1ee60623.mp3",
-        "title": "خیانت یا رابطه خارج‌ ازدواج؟"
       }
     ],
     "recent_30d": [
@@ -25036,7 +25036,7 @@
       3,
       2,
       3,
-      3
+      4
     ],
     "status": "active"
   },
