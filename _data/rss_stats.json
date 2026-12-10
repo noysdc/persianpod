@@ -80595,10 +80595,10 @@
     "status": "stopped"
   },
   "podcast-hoadari-prspolis": {
-    "avg_gap_days": 13.3,
+    "avg_gap_days": 13.6,
     "avg_length": 44,
     "episodes": 69,
-    "eps_365": 28,
+    "eps_365": 27,
     "eps_90": 14,
     "first_at": "2025-01-19",
     "first_year": 1403,
@@ -85781,21 +85781,27 @@
     "status": "active"
   },
   "podcast-pzshki-srm-atlaaat": {
-    "avg_gap_days": 21.5,
+    "avg_gap_days": 19.0,
     "avg_length": 24,
-    "episodes": 94,
-    "eps_365": 3,
-    "eps_90": 3,
+    "episodes": 95,
+    "eps_365": 4,
+    "eps_90": 4,
     "first_at": "2019-08-05",
     "first_year": 1398,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T17:48:00Z",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T11:53:21Z",
     "last_link": "https://rss.audiyacreators.one/cmisrvai3iyr6c4fsgxog",
-    "last_title": "اپیزود نود و یکم: چرا نمی شود به پزشک اعتماد کرد؟",
+    "last_title": "اپیزود نود و دوم:لاغری کودکان در سن مدرسه",
     "max_length": 70,
     "median_length": 21,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/audio/1139f21bb24e9173/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-10T11:53:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/1139f21bb24e9173/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "اپیزود نود و دوم:لاغری کودکان در سن مدرسه"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/audio/ce93bcdf140cc017/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-11-26T17:48:00Z",
@@ -85837,15 +85843,15 @@
         "at": "2025-11-13T08:18:39Z",
         "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/d5ae16dfde69e14f/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "اپیزود هشتاد و پنجم همراه بد ماجرا"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/audio/ad7c40efecf29ab9/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2025-11-06T05:59:33Z",
-        "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/ad7c40efecf29ab9/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "اپیزود هشتاد و چهارم ستون‌ها رو محکم کن!"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T11:53:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/1139f21bb24e9173/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmisrvai3iyr6c4fsgxog",
+        "title": "اپیزود نود و دوم:لاغری کودکان در سن مدرسه"
+      },
       {
         "at": "2026-11-26T17:48:00Z",
         "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/ce93bcdf140cc017/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -85857,12 +85863,6 @@
         "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/1ef92b6e9bf7056e/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmisrvai3iyr6c4fsgxog",
         "title": "اپیزود نودم: چرا در میانسالی چاق می شویم؟"
-      },
-      {
-        "at": "2026-10-14T00:55:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmisrvai3iyr6c4fsgxog/cover/15a5f715707ca433/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmisrvai3iyr6c4fsgxog",
-        "title": "اپیزود هشتاد و نهم چرا دارو نیست؟"
       }
     ],
     "recent_30d": [
@@ -85877,7 +85877,7 @@
       0,
       0,
       1,
-      2
+      3
     ],
     "status": "active"
   },
