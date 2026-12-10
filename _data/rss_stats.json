@@ -42660,7 +42660,7 @@
   },
   "jz-az-kl": {
     "avg_length": 15,
-    "episodes": 112,
+    "episodes": 108,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-11-05",
@@ -62948,21 +62948,26 @@
     "status": "stopped"
   },
   "msnoi-khoani": {
-    "avg_gap_days": 14.0,
+    "avg_gap_days": 13.7,
     "avg_length": 66,
-    "episodes": 315,
-    "eps_365": 25,
-    "eps_90": 12,
+    "episodes": 316,
+    "eps_365": 26,
+    "eps_90": 13,
     "first_at": "2019-02-07",
     "first_year": 1397,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T16:09:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mev9i",
-    "last_title": "قسمت سیصد و سیزدهم ابیات ۲۳۷۳۰ تا ۲۳۸۲۱",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T16:11:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevbq",
+    "last_title": "قسمت سیصد و چهاردهم ابیات ۲۳۸۲۲ تا ۲۳۹۳۵",
     "max_length": 89,
     "median_length": 48,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://anchor.fm/s/9109e20/podcast/play/123222842/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F77747147-bfda-5a6a-9c33-fc6de1db73b2.mp3",
+        "at": "2026-12-10T16:11:00Z",
+        "t": "قسمت سیصد و چهاردهم ابیات ۲۳۸۲۲ تا ۲۳۹۳۵"
+      },
       {
         "a": "https://anchor.fm/s/9109e20/podcast/play/123222770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2Febba1551-191f-7c27-f577-1b1c66f9359e.mp3",
         "at": "2026-12-03T16:09:00Z",
@@ -62997,14 +63002,14 @@
         "a": "https://anchor.fm/s/9109e20/podcast/play/123222433/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F1d8d9ae9-8ed9-3449-827b-c73c7f5af4df.mp3",
         "at": "2026-10-22T16:01:00Z",
         "t": "قسمت سیصد و هفتم ابیات ۲۳۰۹۲ تا ۲۳۲۲۵"
-      },
-      {
-        "a": "https://anchor.fm/s/9109e20/podcast/play/123221715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2Fea439e4a-e4d3-85e3-f8a6-b58f5171d8a1.mp3",
-        "at": "2026-10-15T15:58:00Z",
-        "t": "قسمت سیصد و ششم ابیات ۲۲۹۷۳ تا ۲۳۰۹۱"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T16:11:00Z",
+        "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevbq",
+        "title": "قسمت سیصد و چهاردهم ابیات ۲۳۸۲۲ تا ۲۳۹۳۵"
+      },
       {
         "at": "2026-12-03T16:09:00Z",
         "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mev9i",
@@ -63014,11 +63019,6 @@
         "at": "2026-11-26T16:08:00Z",
         "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mev86",
         "title": "قسمت سیصد و دوازدهم ابیات ۲۳۶۳۸ تا ۲۳۷۲۹"
-      },
-      {
-        "at": "2026-11-19T16:06:00Z",
-        "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mev64",
-        "title": "قسمت سیصد و یازدهم ابیات ۲۳۵۳۲ تا ۲۳۶۳۷"
       }
     ],
     "recent_30d": [
@@ -63033,7 +63033,7 @@
       5,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -76523,10 +76523,10 @@
     "status": "active"
   },
   "podcast-farsi-kraim-kst": {
-    "avg_gap_days": 29.3,
+    "avg_gap_days": 32.2,
     "avg_length": 72,
     "episodes": 63,
-    "eps_365": 12,
+    "eps_365": 11,
     "eps_90": 10,
     "first_at": "2023-04-10",
     "first_year": 1402,
@@ -87146,8 +87146,8 @@
       2,
       2,
       4,
-      4,
-      6,
+      5,
+      5,
       1,
       5,
       3
@@ -116598,7 +116598,7 @@
     "avg_length": 10,
     "episodes": 4325,
     "eps_365": 754,
-    "eps_90": 221,
+    "eps_90": 220,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/19",
@@ -116674,10 +116674,10 @@
       0,
       2,
       18,
-      103,
+      104,
       84,
       103,
-      81,
+      80,
       73,
       67
     ],
