@@ -23,6 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 PODCASTS = ROOT / "_podcasts"
 STATE = ROOT / "_data" / "tg_posts.json"
+UPDATE_OFFSET = ROOT / "_data" / "tg_update_offset.json"
 TEMPLATE = Path(__file__).resolve().parent / "tg_card_template.html"
 SITE = "https://persianpod.ir"
 API = os.environ.get("TELEGRAM_API_BASE", "https://api.telegram.org")
@@ -291,6 +292,60 @@ def check(token, chat):
     return 0
 
 
+
+def sync_manual_posts(token, chat):
+    """به پست‌های دستی کانال دکمه Mini App اضافه می‌کند؛ فقط وقتی webhook تنظیم نشده باشد."""
+    wh = tg(token, "getWebhookInfo")
+    if not wh.get("ok"):
+        print("manual-sync: وضعیت webhook نامشخص است؛ از ویرایش پست‌های دستی صرف‌نظر شد.")
+        return
+    webhook_url = (wh.get("result") or {}).get("url") or ""
+    if webhook_url:
+        print("manual-sync: webhook فعالی وجود دارد؛ برای جلوگیری از تداخل با webhook فعلی، polling اجرا نشد.")
+        return
+
+    try:
+        offset_data = json.loads(UPDATE_OFFSET.read_text(encoding="utf-8")) if UPDATE_OFFSET.exists() else {}
+        offset = int(offset_data.get("offset", 0))
+    except Exception:
+        offset = 0
+
+    updates = tg(token, "getUpdates", offset=offset, timeout=0,
+                 allowed_updates=json.dumps(["channel_post"], separators=(",", ":")))
+    if not updates.get("ok"):
+        print("manual-sync: دریافت channel_post ناموفق بود: " + str(updates.get("description", "خطای نامشخص")))
+        return
+
+    items = updates.get("result") or []
+    if not items:
+        return
+
+    target = str(chat).strip()
+    target_username = target.lstrip("@").lower() if target.startswith("@") else ""
+    for update in items:
+        update_id = int(update.get("update_id", 0))
+        post = update.get("channel_post")
+        if post:
+            ch = post.get("chat") or {}
+            same_chat = (target_username and str(ch.get("username", "")).lower() == target_username)
+            if not target_username:
+                same_chat = str(ch.get("id", "")) == target
+            if same_chat:
+                params = {
+                    "chat_id": ch.get("id"),
+                    "message_id": post.get("message_id"),
+                    "reply_markup": json.dumps(MINI_APP_BUTTON, ensure_ascii=False, separators=(",", ":")),
+                }
+                result = tg(token, "editMessageReplyMarkup", **params)
+                desc = str(result.get("description", "")).lower()
+                if not result.get("ok") and "message is not modified" not in desc:
+                    print(f"manual-sync: افزودن دکمه به message_id={post.get('message_id')} ناموفق بود: {result.get('description')}")
+                    break
+                print(f"manual-sync: دکمه به پست دستی message_id={post.get('message_id')} اضافه شد.")
+        UPDATE_OFFSET.parent.mkdir(exist_ok=True)
+        UPDATE_OFFSET.write_text(json.dumps({"offset": update_id + 1}) + "\\n", encoding="utf-8")
+
+
 def load_state():
     return json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else None
 
@@ -350,7 +405,7 @@ def main():
         print("TELEGRAM_BOT_TOKEN تنظیم نشده (باید «Repository secret» باشد، نه Variable یا Environment secret).", file=sys.stderr)
         return 1
 
-    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and s not in state and (not a.slug or s == a.slug)]
+    if not a.dry_run and token:\n        sync_manual_posts(token, chat)\n\n    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and s not in state and (not a.slug or s == a.slug)]
     if a.slug and not todo:
         print(f"{a.slug}: پیدا نشد، منتشر نشده، tg_skip دارد، یا قبلاً در tg_posts.json ثبت شده.")
         return 0
