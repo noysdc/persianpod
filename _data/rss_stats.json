@@ -102112,21 +102112,26 @@
     "status": "inactive"
   },
   "rhbri-droni": {
-    "avg_gap_days": 11.3,
+    "avg_gap_days": 11.4,
     "avg_length": 25,
-    "episodes": 59,
-    "eps_365": 32,
-    "eps_90": 6,
+    "episodes": 60,
+    "eps_365": 33,
+    "eps_90": 7,
     "first_at": "2025-04-10",
     "first_year": 1404,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T03:00:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3t0575",
-    "last_title": "گشودن جلسات کاری با مدیتیشن",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T03:00:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3tk8n2",
+    "last_title": "تمرین سوالات قدرتمند برای موفقیت و شکوفایی",
     "max_length": 49,
     "median_length": 23,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/1035f1fc8/podcast/play/130736290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F438487034-44100-2-9f9d36912aa3a8.m4a",
+        "at": "2026-12-10T03:00:00Z",
+        "t": "تمرین سوالات قدرتمند برای موفقیت و شکوفایی"
+      },
       {
         "a": "https://anchor.fm/s/1035f1fc8/podcast/play/130077349/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437585442-44100-2-e3845fcf41559.m4a",
         "at": "2026-11-26T03:00:00Z",
@@ -102161,14 +102166,14 @@
         "a": "https://anchor.fm/s/1035f1fc8/podcast/play/124765555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-26%2F430583130-44100-2-ede9fd604b373.m4a",
         "at": "2026-09-03T02:00:00Z",
         "t": "ده درگاه خوددوستی: شفقت، کفایت و … یک ملاقات"
-      },
-      {
-        "a": "https://anchor.fm/s/1035f1fc8/podcast/play/124054582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-11%2F429610610-44100-2-928b4533968b8.m4a",
-        "at": "2026-08-20T02:00:00Z",
-        "t": "شهود و فراآگاهی: تمرین‌های سوماتیک برای شناخت «آری» و «نه» بدن"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T03:00:00Z",
+        "link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3tk8n2",
+        "title": "تمرین سوالات قدرتمند برای موفقیت و شکوفایی"
+      },
       {
         "at": "2026-11-26T03:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3t0575",
@@ -102178,11 +102183,6 @@
         "at": "2026-11-12T03:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/---e3s18d3",
         "title": "یک-دو-سه بیزینس نو: دریافت شهودی برای خلق ارزش تجاری"
-      },
-      {
-        "at": "2026-10-29T03:00:00Z",
-        "link": "https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3r28gk",
-        "title": "مدیتیشن کودک درونت باید آینده‌اش را ببیند 🎨"
       }
     ],
     "recent_30d": [
@@ -102197,7 +102197,7 @@
       2,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
