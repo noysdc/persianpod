@@ -81593,8 +81593,8 @@
       1,
       2,
       4,
-      2,
-      1,
+      3,
+      0,
       3
     ],
     "status": "active"
@@ -119351,19 +119351,25 @@
   "tmrino": {
     "avg_gap_days": 1.2,
     "avg_length": 21,
-    "episodes": 710,
-    "eps_365": 300,
-    "eps_90": 24,
+    "episodes": 711,
+    "eps_365": 301,
+    "eps_90": 25,
     "first_at": "2019-09-13",
     "first_year": 1398,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T18:23:39Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tt96q",
-    "last_title": "آیا رژیم کتوژنیک به درد بدنسازی می خورد؟ (نسخه هوش مصنوعی)",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T13:44:56Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tut38",
+    "last_title": "پاستیل کراتین را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)",
     "max_length": 63,
     "median_length": 17,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/131084840/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F5d6d6bf8-3d8a-4e9c-1012-edcfe256636f.mp3",
+        "at": "2026-12-10T13:44:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796910281347-2e2d2bc56dd288.jpg",
+        "t": "پاستیل کراتین را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)"
+      },
       {
         "a": "https://anchor.fm/s/e3e4eb0/podcast/play/131031706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F1e266979-bd0e-18ed-1c75-43191eec17e9.mp3",
         "at": "2026-12-09T18:23:39Z",
@@ -119405,15 +119411,15 @@
         "at": "2026-11-27T17:39:36Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1795801148599-8fc5418e6be0c8.jpg",
         "t": "چگونه عدم تعادل عضلات باسن را برطرف کنیم؟ (نسخه هوش مصنوعی)"
-      },
-      {
-        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/129568560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F90c21e59-a5e1-f9a7-e8cf-058fdee91892.mp3",
-        "at": "2026-11-16T19:29:02Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1794857303033-72ec8ca78b4e8.jpg",
-        "t": "روش تمرینی تگزاس (نسخه هوش مصنوعی)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T13:44:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796910281347-2e2d2bc56dd288.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tut38",
+        "title": "پاستیل کراتین را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)"
+      },
       {
         "at": "2026-12-09T18:23:39Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796840609434-d9c14cac58514.jpg",
@@ -119425,12 +119431,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796731361816-90a056825296b.jpg",
         "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tqa6g",
         "title": "همه چیز در مورد کندی سوخت و ساز (نسخه هوش مصنوعی)"
-      },
-      {
-        "at": "2026-12-03T18:44:23Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796323359211-506ea260a5d398.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tglp6",
-        "title": "چگونه از بروز آکنه ناشی از مصرف پروتئین وی جلوگیری کنیم؟ (نسخه هوش مصنوعی)"
       }
     ],
     "recent_30d": [
@@ -119445,7 +119445,7 @@
       4,
       13,
       2,
-      9
+      10
     ],
     "status": "active"
   },
