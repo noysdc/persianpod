@@ -5,9 +5,9 @@ description: "راهنمای ساخت جامعه مخاطبان پادکست؛ �
 date: 2026-12-10 00:00:00 +0330
 permalink: /learn/building-a-community-with-a-podcast/
 source: "LinkedIn Learning؛ دوره Building a Community with a Podcast"
-source_url: "https://www.linkedin.com/learning/building-a-community-with-a-podcast"
+source_url: "https://git.ir/linkedin-building-a-community-with-a-podcast/"
 tags: ["آموزش", "رشد پادکست", "جامعه مخاطبان", "بازاریابی پادکست", "تعامل با شنونده", "درآمدزایی"]
-image: "/assets/img/learn/building-a-community-with-a-podcast.svg"
+image: "/assets/img/learn/building-a-community-with-a-podcast.webp"
 image_alt: "تصویرسازی میکروفون و نمادهای گفت‌وگو برای ساخت جامعه شنوندگان پادکست"
 image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 ---
@@ -161,9 +161,13 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 اگر شنونده فقط اپیزود را دریافت کند، شما یک برنامه صوتی دارید. اما وقتی بتواند تجربه‌اش را مطرح کند، در موضوع‌های آینده اثر بگذارد و با دیگر شنونده‌ها ارتباط پیدا کند، کم‌کم چیزی فراتر از مخاطب شکل می‌گیرد: یک جامعه.
 
-### منبع و مطالعه بیشتر
+### تهیه دوره و مطالعه بیشتر
 
-- [دوره Building a Community with a Podcast – LinkedIn Learning](https://www.linkedin.com/learning/building-a-community-with-a-podcast)؛ مدرس: Alex Chisnall و CRFT Productions.
+برای تهیه نسخه آموزشی معرفی‌شده، صفحه دوره در سایت گیت را ببینید:
+
+**[مشاهده و تهیه دوره Building a Community with a Podcast در گیت](https://git.ir/linkedin-building-a-community-with-a-podcast/)**
+
+صفحه اصلی دوره در لینکدین لرنینگ: [Building a Community with a Podcast](https://www.linkedin.com/learning/building-a-community-with-a-podcast)؛ مدرس: Alex Chisnall و CRFT Productions.
 - [راهنمای Spotify for Creators برای معرفی پادکست در شبکه‌های اجتماعی](https://creators.spotify.com/resources/how-to-promote-podcast-social-media).
 
 این مقاله بازنویسی و بومی‌سازی آموزشی ایده‌های دوره و منابع بالا است؛ متن پیاده‌سازی‌شده یا ترجمه رسمی دوره نیست.
