@@ -1,24 +1,27 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **16**
-- ردشده (تکراری یا از قبل موجود): 0
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **17**
+- ردشده (تکراری یا از قبل موجود): 1
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **241**
 
 ### منتقل‌شده
-- `airanm.md`
-- `akoairan.md`
-- `bashgah-msht-zni.md`
-- `dmokrasi-drkar.md`
-- `fiochr.md`
-- `mrbian-ksb-o-kar.md`
-- `nghdkst.md`
-- `noaans.md`
-- `podcast-ansan-dr-jstjoi-mana.md`
-- `podcast-doran-shkofaii.md`
-- `podcast-farsi-raok.md`
-- `podcast-mn-ionaitd.md`
-- `radio-aros.md`
-- `radio-frnad.md`
-- `radio-noisndgi.md`
-- `radio-rasha-ba-amin-izdani.md`
+- `bi-ktabi.md`
+- `dchar.md`
+- `khof-kst.md`
+- `koochradiokoch-radio.md`
+- `ktab-soti-msafran.md`
+- `ktab-soti-nmaishnamh-aanlain.md`
+- `ktabkst-kiana.md`
+- `orgh-grdan.md`
+- `podcast-brokifai.md`
+- `podcast-dktr-srglzaii.md`
+- `podcast-mkhtsr-o-mfid.md`
+- `sdai-mahi-siah.md`
+- `signal-gmshdh.md`
+- `skhnranihai-mrhom-dktr-shriati.md`
+- `sooshon.md`
+- `storytime-in-farsi-astori-taim-ain-farsi.md`
+- `tjrbh-ba-shirin.md`
 
+### ردشده
+- podcast-khonh-tkoni.md — تکراری (هم‌نام با سازنده‌ی متفاوت) با `let-s-read-books-together-ba-hm-ktab-bkhoanim.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1
