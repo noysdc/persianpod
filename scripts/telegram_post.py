@@ -343,7 +343,7 @@ def sync_manual_posts(token, chat):
                     break
                 print(f"manual-sync: دکمه به پست دستی message_id={post.get('message_id')} اضافه شد.")
         UPDATE_OFFSET.parent.mkdir(exist_ok=True)
-        UPDATE_OFFSET.write_text(json.dumps({"offset": update_id + 1}) + "\\n", encoding="utf-8")
+        UPDATE_OFFSET.write_text(json.dumps({"offset": update_id + 1}) + "\n", encoding="utf-8")
 
 
 def load_state():
@@ -405,7 +405,10 @@ def main():
         print("TELEGRAM_BOT_TOKEN تنظیم نشده (باید «Repository secret» باشد، نه Variable یا Environment secret).", file=sys.stderr)
         return 1
 
-    if not a.dry_run and token:\n        sync_manual_posts(token, chat)\n\n    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and s not in state and (not a.slug or s == a.slug)]
+    if not a.dry_run and token:
+        sync_manual_posts(token, chat)
+
+    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and s not in state and (not a.slug or s == a.slug)]
     if a.slug and not todo:
         print(f"{a.slug}: پیدا نشد، منتشر نشده، tg_skip دارد، یا قبلاً در tg_posts.json ثبت شده.")
         return 0
