@@ -26,10 +26,9 @@ published: true
 پادکست من یونایتد کاری از امیر موحد و کیارش مرتضوی که با رویکردی کاملا تعصبی به مسائل باشگاه منچستر یونایتد میپردازیم.... . #GGMU . اینستاگرام : . . https://instagram.com/podcast_man_united . . تلگرام : . . @Podcast_Man_United
 
 ## تازه‌ترین قسمت‌ها
-
-- اپیزود 70 : Same Club, Different Season - همان باشگاه، فصلی نو
-- اپیزود 69 : Season Review 24/25 - مرور فصل 24/25
-- اپیزود 68 : How Fragile We Are - چه شکننده هستیم
+- [اپیزود 70 : Same Club, Different Season - همان باشگاه، فصلی نو](https://s3.castbox.fm/f0/af/29/23fafb4fa29003ec10044b2421.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 69 : Season Review 24/25 - مرور فصل 24/25](https://s3.castbox.fm/54/08/d6/6044db4e9092dd99d07abc4489.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 68 : How Fragile We Are - چه شکننده هستیم](https://s3.castbox.fm/fe/71/3f/e3e3ab4c00b4447f8716535703.mp3){:target="_blank" rel="noopener"}
 
 ---
 

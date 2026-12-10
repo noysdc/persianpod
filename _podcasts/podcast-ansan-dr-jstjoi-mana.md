@@ -28,10 +28,9 @@ published: true
 YouTube:https://www.youtube.com/channel/UCFxgL2m9p82nq2Er-1CF0oA/?sub_confirmation=1Instagram:https://www.instagram.com/h.faryaghoobi/تهیه‌کننده و کارگردان: حمیدرضا فریعقوبیDirector: Hamidreza Faryaghoobi
 
 ## تازه‌ترین قسمت‌ها
-
+- [کتاب صوتی درمان شوپنهاور - قسمت پنجاه و دوم - پس از واقعه](https://hampodcast.ir/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%D9%87%D8%A7/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B5%D9%88%D8%AA%DB%8C-%D8%AF%D8%B1%D9%85%D8%A7%D9%86-%D8%B4%D9%88%D9%BE%D9%86%D9%87%D8%A7%D9%88%D8%B1/){:target="_blank" rel="noopener"}
 - [کتاب صوتی درمان شوپنهاور - قسمت پنجاه و یکم](https://www.youtube.com/channel/UCFxgL2m9p82nq2Er-1CF0oA/?sub_confirmation=1){:target="_blank" rel="noopener"}
 - [کتاب صوتی درمان شوپنهاور - قسمت پنجاهم](https://www.youtube.com/channel/UCFxgL2m9p82nq2Er-1CF0oA/?sub_confirmation=1){:target="_blank" rel="noopener"}
-- [کتاب صوتی درمان شوپنهاور - قسمت چهل و نهم](https://www.youtube.com/channel/UCFxgL2m9p82nq2Er-1CF0oA/?sub_confirmation=1){:target="_blank" rel="noopener"}
 
 ---
 

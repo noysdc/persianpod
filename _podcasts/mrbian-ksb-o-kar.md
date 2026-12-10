@@ -27,10 +27,9 @@ published: true
 در این کانال قصد داریم برای مربیان کسب و کار (مشاوران و مدرسان در حوزه کسب و کار) تجربیات و دانش خود را به اشتراک بگذاریم. لازم به ذکر است برای بدست آوردن این تجربیات باید هزینه‌های زیادی پرداخت شود.
 
 ## تازه‌ترین قسمت‌ها
-
-- شبکه بازاریابی
-- مغازه قهوه فروشی
-- معرفی کتاب در حوزه کسب و کار
+- [رادیو اقتصاد](https://shenoto.com/album/podcast/46126/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF){:target="_blank" rel="noopener"}
+- [رادیو اقتصاد](https://shenoto.com/album/podcast/45640/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF){:target="_blank" rel="noopener"}
+- [معرفی کتاب](https://shenoto.com/album/podcast/45303/%D9%85%D8%B9%D8%B1%D9%81%DB%8C%20%DA%A9%D8%AA%D8%A7%D8%A8){:target="_blank" rel="noopener"}
 
 ---
 

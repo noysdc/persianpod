@@ -27,7 +27,6 @@ published: true
 باشگاه مشت زنی، جایی که معجزه آغاز می شود. پادکست سینمایی باشگاه مشت‌زنی (Fight Club)، پادکستی درباره فیلم و سینما (سینمای ایران و سینمای جهان)
 
 ## تازه‌ترین قسمت‌ها
-
 - [نمای دور (دوم) - اپیزود ششم: سینمای خشونت (6)](https://podcasters.spotify.com/pod/show/fcpodcast/episodes/------6-e1e0t7u){:target="_blank" rel="noopener"}
 - [نمای نزدیک - اپیزود یازدهم](https://podcasters.spotify.com/pod/show/fcpodcast/episodes/--e1dfs19){:target="_blank" rel="noopener"}
 - [نمای دور (دوم) - اپیزود پنجم: سینمای خشونت (5)](https://podcasters.spotify.com/pod/show/fcpodcast/episodes/------5-e1d10hd){:target="_blank" rel="noopener"}

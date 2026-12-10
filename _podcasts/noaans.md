@@ -27,7 +27,6 @@ published: true
 نوآنس یک هفته درمیان در روزهای دوشنبه از یک کتاب پرطرفدار می‌گه
 
 ## تازه‌ترین قسمت‌ها
-
 - [78- ایجاد یک زندگی پرشور و هیجان‌انگیز](https://podcasters.spotify.com/pod/show/ain-ghain/episodes/78--e29gdlm){:target="_blank" rel="noopener"}
 - [77- آرامش (آلن دوباتن)](https://podcasters.spotify.com/pod/show/ain-ghain/episodes/77--e28sse4){:target="_blank" rel="noopener"}
 - [هدف‌گذاری و مسیر رسیدن به هدف (گفتگو با مریم اصغرپور)](https://podcasters.spotify.com/pod/show/ain-ghain/episodes/ep-e28lpsf){:target="_blank" rel="noopener"}

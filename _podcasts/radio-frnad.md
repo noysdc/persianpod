@@ -25,10 +25,9 @@ published: true
 مرحوم قاسم ایوبی (متولد 27 تیر 1342_ وفات در 3 آبان 1402) در تهران بود. وی دانش‌آموخته مقطع لیسانس در رشته‌های ادبیات فارسی از دانشگاه تهران و رشته‌ی فلسفه و منطق از دانشگاه علامه طباطبایی بوده و بخش عمده‌ای از سال‌های حیات خود را به آموزش و تدریس در دانشگاه‌های مطرح کشور صرف کرده بود. کانال حاضر به کوشش مرحوم با هدف ارتقای سطح علمی و ادبی عامه‌ی مردم و کمک به روشن‌دلان عزیز در مطالعه آثار نفیس تهیه شده است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قصه بكتاش و رابعه از سری داستانهای خيال انگيز ادبيات فارسي](https://shows.acast.com/radiofarnad/episodes/bektashvarabee0){:target="_blank" rel="noopener"}
 - [معنای زندگی قسمت پایانی چهارم](https://shows.acast.com/radiofarnad/episodes/manayezendegie04){:target="_blank" rel="noopener"}
-- [معنای زندگی](https://shows.acast.com/radiofarnad/episodes/65f7f2079d52c90016de3a1c){:target="_blank" rel="noopener"}
+- [معنای زندگی قسمت سوم](https://shows.acast.com/radiofarnad/episodes/manayezendegie03){:target="_blank" rel="noopener"}
 
 ---
 

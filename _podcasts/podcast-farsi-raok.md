@@ -26,7 +26,6 @@ published: true
 شنیدن داستان های خوب (داستان های کوتاه، کتاب های صوتی و معرفی کتاب)
 
 ## تازه‌ترین قسمت‌ها
-
 - [آرش کمانگیر](https://podcasters.spotify.com/pod/show/ravak/episodes/ep-e2f4kiu){:target="_blank" rel="noopener"}
 - [معرفی کتاب - راه هنرمند](https://podcasters.spotify.com/pod/show/ravak/episodes/--e15ldmm){:target="_blank" rel="noopener"}
 - [معرفی کتاب باشگاه پنج صبحی‌ها](https://podcasters.spotify.com/pod/show/ravak/episodes/ep-evic50){:target="_blank" rel="noopener"}

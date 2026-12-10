@@ -27,7 +27,6 @@ published: true
 در این برنامه، درغالب نمایش رادیویی، با نگاهی به زندگی نگار که خود نوجوان است مسائل و مشکلات و دغدغه های نوجوانان مورد بحث و بررسی قرار گرفته و راه کارهای تازه و عملی پیشنهاد می‌شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۷۱ – فصلی که به پایان رسید (قسمت پایانی)](https://share.transistor.fm/s/255b2bf7){:target="_blank" rel="noopener"}
 - [قسمت ۷۰ – همه با هم در یک جاده](https://share.transistor.fm/s/a72f7187){:target="_blank" rel="noopener"}
 - [قسمت ۶۹ – راه‌های ابراز محبت](https://share.transistor.fm/s/ef5f5b87){:target="_blank" rel="noopener"}
