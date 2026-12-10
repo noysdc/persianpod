@@ -38094,8 +38094,8 @@
       5,
       4,
       12,
-      9,
-      7,
+      10,
+      6,
       7,
       3,
       3,
@@ -42660,7 +42660,7 @@
   },
   "jz-az-kl": {
     "avg_length": 15,
-    "episodes": 108,
+    "episodes": 113,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-11-05",
@@ -57756,24 +57756,30 @@
     "status": "stopped"
   },
   "mdiroz": {
-    "avg_gap_days": 8.1,
-    "avg_length": 33,
+    "avg_gap_days": 8.0,
+    "avg_length": 34,
     "episodes": 100,
-    "eps_365": 45,
-    "eps_90": 17,
+    "eps_365": 46,
+    "eps_90": 18,
     "first_at": "2025-01-12",
     "first_year": 1403,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T14:09:44Z",
-    "last_link": "https://tehranpodcast.ir/%d9%85%d8%b1%da%af-%d8%aa%d9%85%d8%b1%da%a9%d8%b2/",
-    "last_title": "مرگ تمرکز",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T16:36:46Z",
+    "last_link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
+    "last_title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)",
     "max_length": 44,
     "median_length": 37,
     "min_length": 22,
     "play": [
       {
+        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/pakhsh.mp3",
+        "at": "2026-12-10T16:36:46Z",
+        "t": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
+      },
+      {
         "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/margetamarkoz.mp3",
         "at": "2026-12-07T14:09:44Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz.jpg",
         "t": "مرگ تمرکز"
       },
       {
@@ -57811,17 +57817,17 @@
         "at": "2026-11-10T11:30:53Z",
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/chekasizendegimara.jpg",
         "t": "چه کسی زندگی ما را زندگی می کند؟"
-      },
-      {
-        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/11/adamhaye-fake.mp3",
-        "at": "2026-11-10T11:15:36Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/fake.jpg",
-        "t": "آدم های فیک و آدم های اصل"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-10T16:36:46Z",
+        "link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
+        "title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
+      },
+      {
         "at": "2026-12-07T14:09:44Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz.jpg",
         "link": "https://tehranpodcast.ir/%d9%85%d8%b1%da%af-%d8%aa%d9%85%d8%b1%da%a9%d8%b2/",
         "title": "مرگ تمرکز"
       },
@@ -57830,12 +57836,6 @@
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/tavarom.jpg",
         "link": "https://tehranpodcast.ir/%d8%b4%d8%b1%da%a9%d8%aa-%d9%87%d8%a7-%d8%a8%d9%87-%d8%ae%d8%a7%d8%b7%d8%b1-%d8%aa%d9%88%d8%b1%d9%85-%d8%b2%d9%86%d8%af%d9%87-%d9%85%d8%a7%d9%86%d8%af%d9%87-%d8%a7%d9%86%d8%af%d8%8c-%d9%86%d9%87/",
         "title": "شرکت ها به خاطر تورم زنده مانده اند، نه به خاطر تفکر!"
-      },
-      {
-        "at": "2026-12-01T11:52:31Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/hamsarkarafarin.jpg",
-        "link": "https://tehranpodcast.ir/%d9%87%d9%85%d8%b3%d8%b1%d8%a7%d9%86-%da%a9%d8%a7%d8%b1%d8%a2%d9%81%d8%b1%db%8c%d9%86%d8%a7%d9%86/",
-        "title": "همسران کارآفرینان"
       }
     ],
     "recent_30d": [
@@ -57850,7 +57850,7 @@
       8,
       7,
       4,
-      6
+      7
     ],
     "status": "active"
   },
