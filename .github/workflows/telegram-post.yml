@@ -2,6 +2,8 @@ name: 14 Telegram post [auto, new podcasts]
 
 # پادکست تازه‌منتشرشده (published: false نباشد و در _data/tg_posts.json نباشد) را در کانال تلگرام پست می‌کند.
 # قبل از اولین استفاده یک بار با گزینه‌ی init اجرا کن تا پادکست‌های فعلی «قبلاً پست‌شده» ثبت شوند.
+# دکمه Mini App روی پست‌های خودکار در زمان ارسال می‌آید؛ پست‌های دستی در اجرای زمان‌بندی‌شده sync می‌شوند.
+# برای پست‌های دستی، ربات باید ادمین با Edit Messages باشد و webhook دیگری نباید فعال باشد.
 # Secret لازم: TELEGRAM_BOT_TOKEN (اختیاری: متغیر TELEGRAM_CHAT_ID؛ پیش‌فرض @persian_pod_ir)
 on:
   push:
@@ -57,7 +59,7 @@ jobs:
         run: |
           git config user.name  "persianpod-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add _data/tg_posts.json
+          git add _data/tg_posts.json _data/tg_update_offset.json
           git diff --cached --quiet && exit 0
           git commit -m "chore: telegram posts"
           for i in 1 2 3 4; do
