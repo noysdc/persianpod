@@ -47515,7 +47515,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       3,
       2,
       5,
@@ -58617,8 +58617,8 @@
       28,
       28,
       25,
-      28,
-      24
+      29,
+      23
     ],
     "status": "active"
   },
@@ -87544,21 +87544,27 @@
     "status": "active"
   },
   "podcast-sdai-tarikh": {
-    "avg_gap_days": 6.9,
+    "avg_gap_days": 6.8,
     "avg_length": 33,
-    "episodes": 74,
-    "eps_365": 52,
-    "eps_90": 14,
+    "episodes": 75,
+    "eps_365": 53,
+    "eps_90": 15,
     "first_at": "2025-02-07",
     "first_year": 1403,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T04:30:00Z",
-    "last_link": "https://shows.acast.com/sedayetarikh/episodes/6b15e34a8bb2c8f3b0f0ff31",
-    "last_title": "ناجی دروغین عراق",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T04:30:00Z",
+    "last_link": "https://shows.acast.com/sedayetarikh/episodes/6b15e40e4ffd8682d09fe38b",
+    "last_title": "دختران درخشان",
     "max_length": 78,
     "median_length": 33,
     "min_length": 16,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a5e58d340a5590cd939851/e/6b15e40e4ffd8682d09fe38b/media.mp3",
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1796596565371-9ffd692d-405f-409a-b2ec-5193a3e72f91.jpeg",
+        "t": "دختران درخشان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a5e58d340a5590cd939851/e/6b15e34a8bb2c8f3b0f0ff31/media.mp3",
         "at": "2026-12-07T04:30:00Z",
@@ -87600,15 +87606,15 @@
         "at": "2026-10-22T04:30:00Z",
         "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1792446475560-b308f791-34d8-4ab1-a50c-a53a07f643cf.jpeg",
         "t": "عملیات اسپری دریا"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a5e58d340a5590cd939851/e/6ad68ff18b2ae9105fc80f5e/media.mp3",
-        "at": "2026-10-20T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1792446322189-f2feaf0b-3ecb-4906-ae02-29e97b6c72fc.jpeg",
-        "t": "اَثَر اِسترایسند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1796596565371-9ffd692d-405f-409a-b2ec-5193a3e72f91.jpeg",
+        "link": "https://shows.acast.com/sedayetarikh/episodes/6b15e40e4ffd8682d09fe38b",
+        "title": "دختران درخشان"
+      },
       {
         "at": "2026-12-07T04:30:00Z",
         "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1796596402424-2d9b39b1-4d08-47f7-ac0e-985ce10a78fe.jpeg",
@@ -87620,12 +87626,6 @@
         "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1795647796897-85ffbbc1-06f3-411b-86ca-e31d85677dae.jpeg",
         "link": "https://shows.acast.com/sedayetarikh/episodes/6b0769eb37fa8fa0c4b37d5d",
         "title": "زنان آوار بردار"
-      },
-      {
-        "at": "2026-11-25T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/67a5e58d340a5590cd939851/1795564290668-171f340b-db97-43e0-9990-06946cb572cb.jpeg",
-        "link": "https://shows.acast.com/sedayetarikh/episodes/6b0625b18e063f5b51d3aee7",
-        "title": "تجاوز فاتحان بِرلین"
       }
     ],
     "recent_30d": [
@@ -87640,7 +87640,7 @@
       5,
       5,
       5,
-      4
+      5
     ],
     "status": "active"
   },
@@ -96937,8 +96937,8 @@
       0,
       0,
       0,
-      1,
-      4,
+      2,
+      3,
       5,
       8,
       9,
@@ -121454,21 +121454,27 @@
     "status": "inactive"
   },
   "zangetarikh": {
-    "avg_gap_days": 43.2,
-    "avg_length": 45,
-    "episodes": 94,
-    "eps_365": 9,
-    "eps_90": 5,
+    "avg_gap_days": 39.2,
+    "avg_length": 44,
+    "episodes": 95,
+    "eps_365": 10,
+    "eps_90": 6,
     "first_at": "2021-01-08",
     "first_year": 1399,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T04:30:00Z",
-    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/52",
-    "last_title": "اپیزود 52 تاریخ اساطیری ایران (حکومت اسکندر)",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T04:30:00Z",
+    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/53",
+    "last_title": "اپیزود 53 تاریخ اساطیری ایران (سر انجام اسکندر)",
     "max_length": 95,
     "median_length": 40,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b196bd08758031192b49a99/media.mp3",
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796827870468-0d364134-362f-4a51-8dd8-3eb207b3e134.jpeg",
+        "t": "اپیزود 53 تاریخ اساطیری ایران (سر انجام اسکندر)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b102ddf84e4ae0794990e0c/media.mp3",
         "at": "2026-12-03T04:30:00Z",
@@ -121509,14 +121515,15 @@
         "at": "2026-07-24T14:36:51Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1784903791332-c05434d5-be9c-4f5b-945c-536dbdfee6ae.jpeg",
         "t": "اپیزود 49 تاریخ هخامنشیان در یک نگاه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6a4617c43dd2dcc100d1f71a/media.mp3",
-        "at": "2026-07-02T07:48:27Z",
-        "t": "برگشتیم که مجددا شروع کنیم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796827870468-0d364134-362f-4a51-8dd8-3eb207b3e134.jpeg",
+        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/53",
+        "title": "اپیزود 53 تاریخ اساطیری ایران (سر انجام اسکندر)"
+      },
       {
         "at": "2026-12-03T04:30:00Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796221954161-75e34431-6eab-47d4-92c0-0a5c643badd7.jpeg",
@@ -121528,11 +121535,6 @@
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1795679174967-39712cb5-9e0c-4375-8312-52b9c2aecbc1.jpeg",
         "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/51",
         "title": "اپیزود 51 تاریخ اساطیری ایران (رویارویی دو برادر)"
-      },
-      {
-        "at": "2026-11-23T12:37:47Z",
-        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/ein",
-        "title": "از این به بعد زنگ تاریخ هر هفته اپیزود جدید داره. منتها به شرطی که در این فایل میشنوید"
       }
     ],
     "recent_30d": [
@@ -121547,7 +121549,7 @@
       1,
       0,
       1,
-      4
+      5
     ],
     "status": "active"
   },

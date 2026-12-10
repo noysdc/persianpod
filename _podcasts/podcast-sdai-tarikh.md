@@ -26,9 +26,9 @@ published: true
 ما در این پادکست در هر اپیزود ، روایتگر برگی از دفتر تاریخ هستیم هر اپیزود یه سفر جذاب به گذشته‌س جایی که رویدادهای بزرگ، زندگی شخصیت های تاثیرگذار و اتفاقات سرنوشت‌ساز تاریخ رو مرور می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [دختران درخشان](https://shows.acast.com/sedayetarikh/episodes/6b15e40e4ffd8682d09fe38b){:target="_blank" rel="noopener"}
 - [ناجی دروغین عراق](https://shows.acast.com/sedayetarikh/episodes/6b15e34a8bb2c8f3b0f0ff31){:target="_blank" rel="noopener"}
 - [زنان آوار بردار](https://shows.acast.com/sedayetarikh/episodes/6b0769eb37fa8fa0c4b37d5d){:target="_blank" rel="noopener"}
-- [تجاوز فاتحان بِرلین](https://shows.acast.com/sedayetarikh/episodes/6b0625b18e063f5b51d3aee7){:target="_blank" rel="noopener"}
 
 ---
 
