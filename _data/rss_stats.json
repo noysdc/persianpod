@@ -92148,21 +92148,27 @@
     "status": "active"
   },
   "radicalmim": {
-    "avg_gap_days": 24.8,
-    "avg_length": 67,
-    "episodes": 15,
-    "eps_365": 15,
-    "eps_90": 5,
+    "avg_gap_days": 23.9,
+    "avg_length": 65,
+    "episodes": 16,
+    "eps_365": 16,
+    "eps_90": 6,
     "first_at": "2025-12-16",
     "first_year": 1404,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T11:24:25Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3t5m4k",
-    "last_title": "رادیکال میم | ۱۵ | آرامش از نوعی دیگر",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T13:14:32Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3tuq3u",
+    "last_title": "تحلیل نمایشنامه قوی تر",
     "max_length": 115,
-    "median_length": 64,
-    "min_length": 30,
+    "median_length": 63,
+    "min_length": 25,
     "play": [
+      {
+        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/131081790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F51599830-17ae-348b-7c7d-26c411fa8d16.mp3",
+        "at": "2026-12-10T13:14:32Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1796908478297-69a2e56784eba.jpg",
+        "t": "تحلیل نمایشنامه قوی تر"
+      },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/130258516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F310b7dff-2820-8ef1-7b2d-5d62cbce9346.mp3",
         "at": "2026-11-28T11:24:25Z",
@@ -92204,15 +92210,15 @@
         "at": "2026-08-22T13:15:09Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1787404497465-ce52346868901.jpg",
         "t": "رادیکال میم | 9 | خدای کشتار"
-      },
-      {
-        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/123332353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F2338a4a6-777a-6e59-90dd-fdc62f836d5a.mp3",
-        "at": "2026-07-26T07:31:16Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1785222479978-c7d9c947808e1.jpg",
-        "t": "رادیکال میم | ۸ | نوای اسرار آمیز"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T13:14:32Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1796908478297-69a2e56784eba.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3tuq3u",
+        "title": "تحلیل نمایشنامه قوی تر"
+      },
       {
         "at": "2026-11-28T11:24:25Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1795864981986-fcaf3c8cbede68.jpg",
@@ -92224,12 +92230,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1794298137737-8ea4b9bbb1c13.jpg",
         "link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3s4jup",
         "title": "رادیکال میم | ۱۴ | قوی تر"
-      },
-      {
-        "at": "2026-10-18T10:57:28Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1792321053874-0a902312dc227.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3qmbem",
-        "title": "رادیکال میم | ۱۳ | در حضور باد"
       }
     ],
     "recent_30d": [
@@ -92244,7 +92244,7 @@
       2,
       2,
       2,
-      1
+      2
     ],
     "status": "active"
   },
