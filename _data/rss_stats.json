@@ -24262,19 +24262,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 69,
-    "eps_365": 69,
-    "eps_90": 69,
+    "episodes": 70,
+    "eps_365": 70,
+    "eps_90": 70,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep66",
-    "last_title": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep67",
+    "last_title": "اپیزود ۶۷: چرا به چیزی که دیگر جواب نمی‌دهد می‌چسبیم؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca97425cd570fa877b0ea/media.mp3",
+        "at": "2026-12-10T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791901480-1ffcdae5-b984-4767-ae45-352b296a5e7c.jpeg",
+        "t": "اپیزود ۶۷: چرا به چیزی که دیگر جواب نمی‌دهد می‌چسبیم؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca92925cd570fa877b0e9/media.mp3",
         "at": "2026-12-09T02:30:00Z",
@@ -24316,15 +24322,15 @@
         "at": "2026-12-03T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903172817-aca4b1ff-1de4-4e16-aa0d-6100564bc300.jpeg",
         "t": "اپیزود ۶۰: رابطه را کامل قطع کنم یا نه؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488144e77490687d2b956/media.mp3",
-        "at": "2026-12-02T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903155674-70535520-3697-4ca2-a9fc-045b7b8ef247.jpeg",
-        "t": "اپیزود ۵۹: چرا دلم برای آدم اشتباه تنگ می‌شود؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791901480-1ffcdae5-b984-4767-ae45-352b296a5e7c.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep67",
+        "title": "اپیزود ۶۷: چرا به چیزی که دیگر جواب نمی‌دهد می‌چسبیم؟"
+      },
       {
         "at": "2026-12-09T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
@@ -24336,12 +24342,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep65",
         "title": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟"
-      },
-      {
-        "at": "2026-12-07T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903272931-57f0ec45-3323-49a9-ac8c-d021fa04e807.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep64",
-        "title": "اپیزود ۶۴: کی آماده‌ی شروع دوباره‌ای؟"
       }
     ],
     "recent_30d": [
@@ -24354,7 +24354,7 @@
       0,
       0,
       0,
-      9,
+      10,
       30,
       30
     ],
@@ -58617,8 +58617,8 @@
       28,
       28,
       25,
-      27,
-      25
+      28,
+      24
     ],
     "status": "active"
   },
