@@ -280,7 +280,7 @@
     "rss": "https://tehranpodcast.ir/category/mashverpp/feed/"
   },
   "podcast-obmstr-plas": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://webmasterplus.ir/feed/"
   },
   "podcast-satori": {
