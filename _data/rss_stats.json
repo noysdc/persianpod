@@ -81198,21 +81198,27 @@
     "status": "active"
   },
   "podcast-jnaii-ki-aas": {
-    "avg_gap_days": 11.3,
-    "avg_length": 56,
-    "episodes": 135,
-    "eps_365": 32,
-    "eps_90": 12,
+    "avg_gap_days": 11.1,
+    "avg_length": 59,
+    "episodes": 136,
+    "eps_365": 33,
+    "eps_90": 13,
     "first_at": "2023-11-02",
     "first_year": 1402,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T11:38:27Z",
-    "last_link": "https://s3.castbox.fm/ed/05/48/d62ed64949adbc50825a6b37c9.mp3",
-    "last_title": "پِرِمیوم دهم \"جنگل ادامه دارد...\" (لینک در توضیحات)",
-    "max_length": 109,
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T16:00:47Z",
+    "last_link": "https://s3.castbox.fm/09/9b/bb/ea5e1e45dcb29de03636069796.mp3",
+    "last_title": "اپیزود 134 - واکو (یک از سه)",
+    "max_length": 124,
     "median_length": 51,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/09/9b/bb/ea5e1e45dcb29de03636069796.mp3",
+        "at": "2026-12-10T16:00:47Z",
+        "i": "https://s3.castbox.fm/54/ad/12/51b4ea4e13848db1646208142b.jpg",
+        "t": "اپیزود 134 - واکو (یک از سه)"
+      },
       {
         "a": "https://s3.castbox.fm/ed/05/48/d62ed64949adbc50825a6b37c9.mp3",
         "at": "2026-12-05T11:38:27Z",
@@ -81254,15 +81260,15 @@
         "at": "2026-10-20T06:37:14Z",
         "i": "https://s3.castbox.fm/83/9c/c6/d7edbe450a823cb40f018d6324.jpg",
         "t": "پرمیوم چهارم \"ت\"  (لینک در توضیحات)"
-      },
-      {
-        "a": "https://s3.castbox.fm/5f/1b/dc/ca01ee40d286547073416f48d2.mp3",
-        "at": "2026-10-16T09:05:25Z",
-        "i": "https://s3.castbox.fm/61/04/28/62ac8f4521ae8a718e8c93990e.jpg",
-        "t": "اپیزود 128 -انگیزه قتل - قسمت سوم و پایانی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T16:00:47Z",
+        "i": "https://s3.castbox.fm/54/ad/12/51b4ea4e13848db1646208142b.jpg",
+        "link": "https://s3.castbox.fm/09/9b/bb/ea5e1e45dcb29de03636069796.mp3",
+        "title": "اپیزود 134 - واکو (یک از سه)"
+      },
       {
         "at": "2026-12-05T11:38:27Z",
         "i": "https://s3.castbox.fm/8e/9e/26/bdde65446982262b76509c0c71.jpg",
@@ -81274,12 +81280,6 @@
         "i": "https://s3.castbox.fm/87/37/4f/b5e1d746e89c3725af0c95e427.jpg",
         "link": "https://s3.castbox.fm/69/0f/6c/69fb514c6bb5cda58bdc691775.mp3",
         "title": "اپیزود 133 - هیولای بلنگلو (پنج از پنج)"
-      },
-      {
-        "at": "2026-11-20T12:25:12Z",
-        "i": "https://s3.castbox.fm/58/28/c1/c6c4ff44cfb7adb5003da4c900.jpg",
-        "link": "https://s3.castbox.fm/e3/1a/5d/fa9f9c4d4aad5224ca2543a0e3.mp3",
-        "title": "اپیزود 132 - هیولای بلنگلو (چهار از پنج)"
       }
     ],
     "recent_30d": [
@@ -81294,7 +81294,7 @@
       5,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -82571,8 +82571,8 @@
       0,
       0,
       0,
-      2,
-      10,
+      3,
+      9,
       5,
       6,
       5,
@@ -120751,8 +120751,8 @@
       }
     ],
     "recent_30d": [
-      15,
-      36,
+      16,
+      35,
       5,
       4,
       0,
