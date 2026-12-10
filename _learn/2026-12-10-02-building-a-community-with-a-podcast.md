@@ -7,7 +7,7 @@ permalink: /learn/building-a-community-with-a-podcast/
 source: "LinkedIn Learning؛ دوره Building a Community with a Podcast"
 source_url: "https://git.ir/linkedin-building-a-community-with-a-podcast/"
 tags: ["آموزش", "رشد پادکست", "جامعه مخاطبان", "بازاریابی پادکست", "تعامل با شنونده", "درآمدزایی"]
-image: "/assets/img/learn/building-a-community-with-a-podcast.svg"
+image: "/assets/img/learn/2026-12-10-02-building-a-community-with-a-podcast.webp"
 image_alt: "تصویرسازی میکروفون و نمادهای گفت‌وگو برای ساخت جامعه شنوندگان پادکست"
 image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 ---
