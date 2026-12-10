@@ -91291,20 +91291,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 195,
-    "episodes": 172,
-    "eps_365": 172,
-    "eps_90": 172,
+    "avg_length": 194,
+    "episodes": 173,
+    "eps_365": 173,
+    "eps_90": 173,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T23:19:53Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Al-Musawi-Esfahani--Musa-e3ttpk8",
-    "last_title": "Al-Musawi-Esfahani, Musa",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T01:15:15Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Mirfendereski--Ahmad-e3tttum",
+    "last_title": "Mirfendereski, Ahmad",
     "max_length": 291,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131052950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fae23d992-1698-88be-c162-aa1d1c7b5958.mp3",
+        "at": "2026-12-10T01:15:15Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796865197263-af4b4ada19c208.jpg",
+        "t": "Mirfendereski, Ahmad"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131048520/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F1b8a305d-b3a5-8fd1-ed60-fa6c041910f1.mp3",
         "at": "2026-12-09T23:19:53Z",
@@ -91346,15 +91352,15 @@
         "at": "2026-12-04T23:09:49Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796425700731-488590dd479c68.jpg",
         "t": "Alavi-Kia, Hassan"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/130647199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2bbf53f0-19c7-dc02-0315-580934906aa0.mp3",
-        "at": "2026-12-04T04:23:56Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796358145353-cd20d34ab18258.jpg",
-        "t": "Afshar-Ghassemlou, Amir-Khosrow"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T01:15:15Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796865197263-af4b4ada19c208.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Mirfendereski--Ahmad-e3tttum",
+        "title": "Mirfendereski, Ahmad"
+      },
       {
         "at": "2026-12-09T23:19:53Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796858240888-3874457352a128.jpg",
@@ -91366,12 +91372,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796836016938-a6f8e4f623088.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Abadian--Bahman-e3tt4ki",
         "title": "Abadian, Bahman"
-      },
-      {
-        "at": "2026-12-09T15:19:34Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796829463989-7a5bec9428e76.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Moghadam--Gholam-Reza-e3tstle",
-        "title": "Moghadam, Gholam-Reza"
       }
     ],
     "recent_30d": [
@@ -91386,7 +91386,7 @@
       0,
       0,
       107,
-      65
+      66
     ],
     "status": "active"
   },
