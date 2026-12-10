@@ -19,8 +19,8 @@ pi_id: 7041629
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # اوجالان،اوجلان(آپو)
