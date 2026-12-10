@@ -49354,8 +49354,8 @@
     ],
     "recent_30d": [
       133,
-      33,
-      35,
+      34,
+      34,
       0,
       0,
       21,
@@ -108846,19 +108846,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 20,
-    "episodes": 134,
-    "eps_365": 134,
-    "eps_90": 70,
+    "episodes": 135,
+    "eps_365": 135,
+    "eps_90": 71,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T03:45:00Z",
-    "last_link": "https://bavexa.com/e/59314-dj-momtaz-rangarang04",
-    "last_title": "DJ Momtaz - Rangarang Ep.04",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T12:31:00Z",
+    "last_link": "https://bavexa.com/e/59351-ferovaal-nostalgia-club-06",
+    "last_title": "Ferovaal - NOSTALGIA CLUB Episode 06",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/59351/source.mp3",
+        "at": "2026-12-10T12:31:00Z",
+        "i": "https://cdn.bavexa.com/episodes/GnaoXfpcv7nXhmQe70z1llf4Bd700RGPQockqL6e.jpg",
+        "t": "Ferovaal - NOSTALGIA CLUB Episode 06"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/59314/source.mp3",
         "at": "2026-12-09T03:45:00Z",
@@ -108900,15 +108906,15 @@
         "at": "2026-12-02T05:53:00Z",
         "i": "https://cdn.bavexa.com/episodes/lZYWfjuAM4r8MXk2qLiC1HKYC2ZgkY74HbAsE8kw.jpg",
         "t": "Ferovaal - 1 Hour Autumn Remix"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/58910/source.mp3",
-        "at": "2026-12-01T13:50:00Z",
-        "i": "https://cdn.bavexa.com/episodes/oLl3RUWycomIJpwLn4SDQ3McT4V7wmNxddrNFY0T.jpg",
-        "t": "DJ WERSY - Agen EP.02"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T12:31:00Z",
+        "i": "https://cdn.bavexa.com/episodes/GnaoXfpcv7nXhmQe70z1llf4Bd700RGPQockqL6e.jpg",
+        "link": "https://bavexa.com/e/59351-ferovaal-nostalgia-club-06",
+        "title": "Ferovaal - NOSTALGIA CLUB Episode 06"
+      },
       {
         "at": "2026-12-09T03:45:00Z",
         "i": "https://cdn.bavexa.com/episodes/YPI4Q7qvtbvyGguRG3gAjqZfaYsY3mo9GUn19WvI.jpg",
@@ -108920,12 +108926,6 @@
         "i": "https://cdn.bavexa.com/episodes/uWXSaHqLkbjUjzVHXeElcmDXVTOYr2qxtdICmxyB.jpg",
         "link": "https://bavexa.com/e/59305-djfreak-barcode02",
         "title": "Dj Freak - Barcode Ep.02"
-      },
-      {
-        "at": "2026-12-07T06:10:00Z",
-        "i": "https://cdn.bavexa.com/episodes/Hv1Yo1EpMki9H2F7R1Iqw2HtPj3VqEcQ1pLGgY0o.jpg",
-        "link": "https://bavexa.com/e/59243-ferovaal-kaya-baroon-she",
-        "title": "Ferovaal X Kaya - Baroon She"
       }
     ],
     "recent_30d": [
@@ -108940,7 +108940,7 @@
       19,
       19,
       27,
-      24
+      25
     ],
     "status": "active"
   },
@@ -109134,11 +109134,11 @@
     "status": "active"
   },
   "shaaa-kst": {
-    "avg_gap_days": 164.0,
+    "avg_gap_days": 181.0,
     "avg_length": 88,
     "episodes": 70,
-    "eps_365": 2,
-    "eps_90": 0,
+    "eps_365": 3,
+    "eps_90": 1,
     "first_at": "2022-06-07",
     "first_year": 1401,
     "last": "1405/09/19",
@@ -109230,7 +109230,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -118604,8 +118604,8 @@
       0,
       0,
       15,
-      70,
-      290,
+      71,
+      289,
       13
     ],
     "status": "active"
