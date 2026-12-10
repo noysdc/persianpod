@@ -27920,8 +27920,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       3,
       1,
       3,
@@ -41857,8 +41857,8 @@
       2,
       0,
       0,
-      4,
       5,
+      4,
       1,
       11,
       12,
@@ -58608,8 +58608,8 @@
     ],
     "recent_30d": [
       20,
-      31,
-      27,
+      32,
+      26,
       30,
       26,
       29,
@@ -64179,7 +64179,7 @@
     "avg_gap_days": 1.8,
     "avg_length": 34,
     "episodes": 392,
-    "eps_365": 206,
+    "eps_365": 205,
     "eps_90": 91,
     "first_at": "2025-04-16",
     "first_year": 1404,
@@ -64261,18 +64261,18 @@
       }
     ],
     "recent_30d": [
-      22,
+      21,
       3,
       12,
       0,
       0,
-      5,
+      6,
       20,
-      25,
       24,
-      29,
+      24,
+      30,
       31,
-      31
+      30
     ],
     "status": "active"
   },
@@ -75921,10 +75921,10 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 11.7,
+    "avg_gap_days": 11.9,
     "avg_length": 45,
     "episodes": 244,
-    "eps_365": 32,
+    "eps_365": 31,
     "eps_90": 19,
     "first_at": "2019-07-06",
     "first_year": 1398,
@@ -79495,8 +79495,8 @@
       1,
       0,
       0,
-      3,
-      3,
+      4,
+      2,
       2,
       2,
       3,
@@ -86474,8 +86474,8 @@
       0,
       0,
       2,
-      3,
       4,
+      3,
       2,
       3,
       2,
@@ -89235,21 +89235,27 @@
     "status": "active"
   },
   "podcast-tarikhi-majon": {
-    "avg_gap_days": 20.4,
+    "avg_gap_days": 20.1,
     "avg_length": 54,
-    "episodes": 104,
-    "eps_365": 18,
-    "eps_90": 6,
+    "episodes": 105,
+    "eps_365": 19,
+    "eps_90": 7,
     "first_at": "2019-12-31",
     "first_year": 1398,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T01:30:00Z",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T01:30:00Z",
     "last_link": "https://majoonpod.ir",
-    "last_title": "95) کسرای ایران | خسرو انوشیروان ساسانی",
+    "last_title": "96) خسرو پرویز | خسروی دوم ساسانی",
     "max_length": 91,
     "median_length": 55,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6860ebc2653df36e7b81252f/e/6b1930de8d20e7683607ea17/media.mp3",
+        "at": "2026-12-10T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1796813896990-1f11c98f-23cf-4170-bb3e-485c0a41b143.jpeg",
+        "t": "96) خسرو پرویز | خسروی دوم ساسانی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6860ebc2653df36e7b81252f/e/6b06d6f4f0dac115d1a5eba4/media.mp3",
         "at": "2026-11-26T01:30:00Z",
@@ -89291,15 +89297,15 @@
         "at": "2026-08-31T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1788126654957-95a27eb6-8db2-4893-8b94-723da805e31b.jpeg",
         "t": "89) جنگ ظفار | سلطان قابوس بن سعید"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6860ebc2653df36e7b81252f/e/6a82321583128ee3d2090dab/media.mp3",
-        "at": "2026-08-17T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1786918147845-cfa148e5-bbc3-42b9-82bf-469b2bf28409.jpeg",
-        "t": "88) آخرین پادشاه | محمدظاهرشاه بارکزای"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-10T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1796813896990-1f11c98f-23cf-4170-bb3e-485c0a41b143.jpeg",
+        "link": "https://majoonpod.ir",
+        "title": "96) خسرو پرویز | خسروی دوم ساسانی"
+      },
       {
         "at": "2026-11-26T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1795613485299-3678236e-e027-4f6c-9186-0adb4bdbfdf9.jpeg",
@@ -89311,12 +89317,6 @@
         "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1794348682065-3fc44b49-e6d1-4b81-a491-39b3e2f48f80.jpeg",
         "link": "https://majoonpod.ir",
         "title": "94) بهرام گور | بهرام پنجم ساسانی"
-      },
-      {
-        "at": "2026-10-26T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6860ebc2653df36e7b81252f/1792962387124-43ea7b5f-f9d1-4ba1-a591-9628580e2ba1.jpeg",
-        "link": "https://majoonpod.ir",
-        "title": "93) رویای ایرانشهر بزرگ (3) | شاپور دوم ساسانی"
       }
     ],
     "recent_30d": [
@@ -89331,7 +89331,7 @@
       2,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -120770,7 +120770,7 @@
     "avg_gap_days": 7.6,
     "avg_length": 32,
     "episodes": 177,
-    "eps_365": 49,
+    "eps_365": 48,
     "eps_90": 17,
     "first_at": "2025-02-02",
     "first_year": 1403,
