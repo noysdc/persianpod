@@ -275,6 +275,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.dotcast.org/p/1orxtms6/feed.xml"
   },
+  "podcast-kolh-grd-kooleh-gard": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://blog.shab.ir/feed/podcast/"
+  },
   "podcast-mitoni": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/461e5b04/podcast/rss"
