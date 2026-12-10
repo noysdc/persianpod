@@ -35,6 +35,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
   },
+  "aaoishn": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -104,7 +108,7 @@
     "rss": "https://anchor.fm/s/5586a8d0/podcast/rss"
   },
   "dopamin": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 410 (Gone) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/dopaminecast/feed.xml"
   },
   "dorh-hai-aamozsh-zban-aalmani": {
@@ -362,6 +366,10 @@
   "roanshnasi-tghzih": {
     "error": "ValueError: no items in feed",
     "rss": "https://kermany.com/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%B1%D9%88%D8%A7%D9%86%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AA%D8%BA%D8%B0%DB%8C%D9%87/feed/"
+  },
+  "rzaalishah": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://121-library.com/podcasts/rezaalishah/xml/podcast.xml"
   },
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",

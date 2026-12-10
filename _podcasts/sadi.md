@@ -27,7 +27,6 @@ published: true
 مروری بر تمام آثار سعدی و دقت در ظرافت‌های آن/ خوانش و شرح: محمدرضا طاهری
 
 ## تازه‌ترین قسمت‌ها
-
 - [شماره شصت و نهم | غزل ۴۸ و ۴۹](https://shows.acast.com/saad/episodes/6a3ca7a1eeb75ff76e650cf6){:target="_blank" rel="noopener"}
 - [شماره شصت و هشتم | بوستان ۵۵ | باب چهارم](https://shows.acast.com/saad/episodes/6a2f3465cd02369494b602a1){:target="_blank" rel="noopener"}
 - [شماره شصت و هفتم | بوستان ۵۴ | باب چهارم](https://shows.acast.com/saad/episodes/6a2e71b2685069f99f8fe8b5){:target="_blank" rel="noopener"}

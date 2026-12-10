@@ -27,7 +27,6 @@ published: true
 سلام دوست من من دلارام هستم و این رادیو فرنامه در رادیو فرنام من برات داستان تعریف می کنم. داستان هایی که شما بچه ها اونو نوشتید داستان های عجیب و غریب، آموزنده، پر ماجرا و قشنگ دوست من اگر تو هم دوست داشتی می تونی داستان خودت رو چاپ کنی یا اونو بصورت صوتی به گوش همه برسونی راه های ارتباطی با انتشارات فرنام: اینستاگرام: @farnamkoodak واتس آپ و تلگرام:09375021757
 
 ## تازه‌ترین قسمت‌ها
-
 - [از جنس فرشته](https://podcasters.spotify.com/pod/show/radio-farnam/episodes/ep-e2sjtsp){:target="_blank" rel="noopener"}
 - [سبد مشکل گشا](https://podcasters.spotify.com/pod/show/radio-farnam/episodes/ep-e238k4m){:target="_blank" rel="noopener"}
 - [من و خواهرم دلارام](https://podcasters.spotify.com/pod/show/radio-farnam/episodes/ep-e233pu0){:target="_blank" rel="noopener"}

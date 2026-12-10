@@ -25,10 +25,9 @@ published: true
 Art
 
 ## تازه‌ترین قسمت‌ها
-
-- [رویاهای پدرم- باراک اوباما- بخش سوم- فصل هجدهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--------e25ns3i){:target="_blank" rel="noopener"}
-- [رویاهای پدرم- باراک اوباما- بخش سوم- فصل هفدهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--------e227080){:target="_blank" rel="noopener"}
-- [رویاهای پدرم- باراک اوباما- بخش سوم- فصل شانزدهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--------e21uac8){:target="_blank" rel="noopener"}
+- [نانسی پلوسی- فصل شانزدهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--e33t4c4){:target="_blank" rel="noopener"}
+- [نانسی پلوسی- فصل پانزدهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--e30nq8s){:target="_blank" rel="noopener"}
+- [نانسی پلوسی- فصل چهاردهم](https://podcasters.spotify.com/pod/show/paye-sib/episodes/--e30nq6h){:target="_blank" rel="noopener"}
 
 ---
 

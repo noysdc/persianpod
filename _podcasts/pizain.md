@@ -26,10 +26,9 @@ published: true
 پادکستی فارسی درباره دیزاین و فرهنگ طراحی (2013 تا 2021)، تهران ● A Persian podcast about design and its cultural context (2013–2021), Tehran. ● https://zil.ink/pesign
 
 ## تازه‌ترین قسمت‌ها
-
-- آموزش دیزاین: گفتگوها و جدل‌های اول شخص
-- آموزش دیزاین: عادت به خلاقیت
-- عادت‌های آموزشی: عادی‌سازی رکود
+- [آموزش دیزاین: گفتگوها و جدل‌های اول شخص](https://s3.castbox.fm/ad/61/bd/9ac1184645bf764c5749c9b780.mp3){:target="_blank" rel="noopener"}
+- [آموزش دیزاین: عادت به خلاقیت](https://s3.castbox.fm/ca/83/43/3075ac4af68e41883680a91ae6.mp3){:target="_blank" rel="noopener"}
+- [عادت‌های آموزشی: عادی‌سازی رکود](https://s3.castbox.fm/19/fc/65/f85d9240d1b279344d1780d154.mp3){:target="_blank" rel="noopener"}
 
 ---
 
