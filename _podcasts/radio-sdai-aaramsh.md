@@ -26,7 +26,7 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
-- [‎⁨  آخرین اپیزود از کتاب زن جگوار⁩](https://www.spreaker.com/episode/akhryn-apyzwd-az-ktab-zn-jgwar--76965374){:target="_blank" rel="noopener"}
+- [نجات خود، آغاز بلوغ زن /آخرین قسمت از کتاب زن جگوار⁩](https://www.spreaker.com/episode/njat-khwd-aghaz-blwgh-zn-akhryn-qsmt-az-ktab-zn-jgwar--76965374){:target="_blank" rel="noopener"}
 - [زن به چی تبدیل می‌شه بعد از رهاکردنِ خودِ قدیمی؟اپیزود۳ اولین ترجمه وروایت جگواروومن به زبان فارسی](https://www.spreaker.com/episode/zn-bh-chy-tbdyl-my-shh-b-d-az-rhakrdni-khwdi-qdymy-apyzwd3-awlyn-trjmh-wrwayt-jgwarwwmn-bh-zban-farsy--76958391){:target="_blank" rel="noopener"}
 - [چرا زن ها از قدرت واقعی خود میترسند: اپیزود دوم  کتاب جگوار وومن](https://www.spreaker.com/episode/chra-zn-ha-az-qdrt-waq-y-khwd-mytrsnd-apyzwd-dwm-ktab-jgwar-wwmn--76958380){:target="_blank" rel="noopener"}
 
