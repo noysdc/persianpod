@@ -7913,8 +7913,8 @@
       10,
       6,
       6,
-      5,
-      7,
+      6,
+      6,
       6,
       4,
       4,
@@ -98792,21 +98792,36 @@
     "status": "active"
   },
   "radio-karizma": {
-    "avg_gap_days": 1.1,
+    "avg_gap_days": 1.3,
     "avg_length": 11,
-    "episodes": 15,
-    "eps_365": 15,
-    "eps_90": 15,
+    "episodes": 18,
+    "eps_365": 18,
+    "eps_90": 18,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T21:16:42Z",
-    "last_link": "https://shows.acast.com/karizma/episodes/6b11dc3a3cd1cb09e136178e",
-    "last_title": "قسمت ۱۵: همین الان چی شد؟",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T21:26:58Z",
+    "last_link": "https://shows.acast.com/karizma/episodes/6b1b1922dec3a773ed19f89a",
+    "last_title": "قسمت ۱۸: محمد یا ممد؟",
     "max_length": 27,
-    "median_length": 8,
+    "median_length": 9,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b1b1922dec3a773ed19f89a/media.mp3",
+        "at": "2026-12-10T21:26:58Z",
+        "t": "قسمت ۱۸: محمد یا ممد؟"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b1b191ddec3a773ed19f621/media.mp3",
+        "at": "2026-12-10T21:26:53Z",
+        "t": "قسمت ۱۷: دستت چیو نشون می‌ده؟"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b1b1919c291d40ae0c82dad/media.mp3",
+        "at": "2026-12-10T21:26:49Z",
+        "t": "قسمت ۱۶: زخمی که فقط در خیال ماست"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b11dc3a3cd1cb09e136178e/media.mp3",
         "at": "2026-12-03T21:16:42Z",
@@ -98831,38 +98846,23 @@
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0b3fa8adf59e39f7014455/media.mp3",
         "at": "2026-11-28T20:55:04Z",
         "t": "قسمت ۱۱: اول ببین همیشه چطوره؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b089f9e184190a81825a5bf/media.mp3",
-        "at": "2026-11-26T21:07:42Z",
-        "t": "قسمت ۱۰: راز قدرتمندی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b05fa6badf1e02d02de0dfb/media.mp3",
-        "at": "2026-11-24T20:58:19Z",
-        "t": "قسمت ۹: چند ثانیه‌ی اول آشنایی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b04aaf4794e824f6232b47e/media.mp3",
-        "at": "2026-11-23T21:07:00Z",
-        "t": "قسمت ۸: بی‌اختیار یا انتخابی؟"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-03T21:16:42Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b11dc3a3cd1cb09e136178e",
-        "title": "قسمت ۱۵: همین الان چی شد؟"
+        "at": "2026-12-10T21:26:58Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b1b1922dec3a773ed19f89a",
+        "title": "قسمت ۱۸: محمد یا ممد؟"
       },
       {
-        "at": "2026-12-03T21:16:22Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b11dc268a789222c7cdb0af",
-        "title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
+        "at": "2026-12-10T21:26:53Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b1b191ddec3a773ed19f621",
+        "title": "قسمت ۱۷: دستت چیو نشون می‌ده؟"
       },
       {
-        "at": "2026-12-03T21:16:03Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b11dc133cd1cb09e135a4b3",
-        "title": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
+        "at": "2026-12-10T21:26:49Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b1b1919c291d40ae0c82dad",
+        "title": "قسمت ۱۶: زخمی که فقط در خیال ماست"
       }
     ],
     "recent_30d": [
@@ -98877,7 +98877,7 @@
       0,
       0,
       0,
-      15
+      18
     ],
     "status": "active"
   },
@@ -125755,21 +125755,36 @@
     "status": "active"
   },
   "zban-bdn": {
-    "avg_gap_days": 1.1,
+    "avg_gap_days": 1.3,
     "avg_length": 11,
-    "episodes": 15,
-    "eps_365": 15,
-    "eps_90": 15,
+    "episodes": 18,
+    "eps_365": 18,
+    "eps_90": 18,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T21:16:31Z",
-    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b11dc2f943b3cc612715558",
-    "last_title": "قسمت ۱۵: همین الان چی شد؟",
+    "last": "1405/09/19",
+    "last_at": "2026-12-10T21:26:56Z",
+    "last_link": "https://shows.acast.com/zabanebadan/episodes/6b1b1920418afd86e0f30887",
+    "last_title": "قسمت ۱۸: محمد یا ممد؟",
     "max_length": 27,
-    "median_length": 8,
+    "median_length": 9,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b1b1920418afd86e0f30887/media.mp3",
+        "at": "2026-12-10T21:26:56Z",
+        "t": "قسمت ۱۸: محمد یا ممد؟"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b1b191b77a3c25383807475/media.mp3",
+        "at": "2026-12-10T21:26:51Z",
+        "t": "قسمت ۱۷: دستت چیو نشون می‌ده؟"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b1b191677a3c25383807249/media.mp3",
+        "at": "2026-12-10T21:26:46Z",
+        "t": "قسمت ۱۶: زخمی که فقط در خیال ماست"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b11dc2f943b3cc612715558/media.mp3",
         "at": "2026-12-03T21:16:31Z",
@@ -125794,38 +125809,23 @@
         "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b0b3fa227c247dbfd121661/media.mp3",
         "at": "2026-11-28T20:54:58Z",
         "t": "قسمت ۱۱: اول ببین همیشه چطوره؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b089f976f4fe95e2d1f2a01/media.mp3",
-        "at": "2026-11-26T21:07:35Z",
-        "t": "قسمت ۱۰: راز قدرتمندی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b05fa66ced26bb723282cee/media.mp3",
-        "at": "2026-11-24T20:58:14Z",
-        "t": "قسمت ۹: چند ثانیه‌ی اول آشنایی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afce40c605c1e811d5a2be4/e/6b04aaee2cbb064312c00ab4/media.mp3",
-        "at": "2026-11-23T21:06:54Z",
-        "t": "قسمت ۸: بی‌اختیار یا انتخابی؟"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-03T21:16:31Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc2f943b3cc612715558",
-        "title": "قسمت ۱۵: همین الان چی شد؟"
+        "at": "2026-12-10T21:26:56Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b1b1920418afd86e0f30887",
+        "title": "قسمت ۱۸: محمد یا ممد؟"
       },
       {
-        "at": "2026-12-03T21:16:12Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc1c8a789222c7cda6d6",
-        "title": "قسمت ۱۴: زبان می‌گه آره اما بدن می‌گه نه"
+        "at": "2026-12-10T21:26:51Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b1b191b77a3c25383807475",
+        "title": "قسمت ۱۷: دستت چیو نشون می‌ده؟"
       },
       {
-        "at": "2026-12-03T21:15:54Z",
-        "link": "https://shows.acast.com/zabanebadan/episodes/6b11dc0a8a789222c7cda347",
-        "title": "قسمت ۱۳: همون حرکت، یه معنی دیگه"
+        "at": "2026-12-10T21:26:46Z",
+        "link": "https://shows.acast.com/zabanebadan/episodes/6b1b191677a3c25383807249",
+        "title": "قسمت ۱۶: زخمی که فقط در خیال ماست"
       }
     ],
     "recent_30d": [
@@ -125840,7 +125840,7 @@
       0,
       0,
       0,
-      15
+      18
     ],
     "status": "active"
   },
