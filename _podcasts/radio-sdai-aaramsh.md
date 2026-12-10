@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [کتابی که همه زنها باید بخوانند یا بشنوند، اولین ترجمه وبازنویسی کتاب زن جگوار](https://www.spreaker.com/episode/ktaby-kh-hmh-znha-bayd-bkhwannd-ya-bshnwnd-awlyn-trjmh-wbaznwysy-ktab-zn-jgwar--76957899){:target="_blank" rel="noopener"}
 - [کتاب زن شفاگر اپیزود پایانی](https://www.spreaker.com/episode/ktab-zn-shfagr-apyzwd-payany--76936355){:target="_blank" rel="noopener"}
 - [زن شفاگر اپیزود ۵/ عبور روح زن از وسوسه تا شفا](https://www.spreaker.com/episode/zn-shfagr-apyzwd-5-bwr-rwh-zn-az-wswsh-ta-shfa--76936332){:target="_blank" rel="noopener"}
-- [زن شفاگر اپیزود ۴/ کشف قدرت و اسرار روح زنانه](https://www.spreaker.com/episode/zn-shfagr-apyzwd-4-kshf-qdrt-w-asrar-rwh-znanh--76936303){:target="_blank" rel="noopener"}
 
 ---
 
