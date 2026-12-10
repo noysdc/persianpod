@@ -27,6 +27,8 @@ TEMPLATE = Path(__file__).resolve().parent / "tg_card_template.html"
 SITE = "https://persianpod.ir"
 API = os.environ.get("TELEGRAM_API_BASE", "https://api.telegram.org")
 CAPTION_MAX = 1024
+MINI_APP_URL = "https://t.me/persianpod_post_bot?startapp"
+MINI_APP_BUTTON = {"inline_keyboard": [[{"text": "🌐 ورود به پرشین‌پاد", "url": MINI_APP_URL}]]}
 FIXED_TAGS = ["پرشین_پاد", "پادکست_فارسی", "معرفی_پادکست"]
 MAX_TAGS = 10
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -189,7 +191,7 @@ def multipart(fields, files):
 
 
 def send_document(token, chat, filename, data, caption):
-    body, ctype = multipart({"chat_id": chat, "caption": caption, "parse_mode": "HTML"}, {"document": (filename, data, "text/html")})
+    body, ctype = multipart({"chat_id": chat, "caption": caption, "parse_mode": "HTML", "reply_markup": json.dumps(MINI_APP_BUTTON, ensure_ascii=False)}, {"document": (filename, data, "text/html")})
     req = urllib.request.Request(f"{API}/bot{token}/sendDocument", data=body, headers={"Content-Type": ctype})
     for attempt in range(3):
         try:
@@ -266,6 +268,18 @@ def check(token, chat):
         print("✗ ربات ادمین است ولی دسترسی «ارسال پیام» (Post Messages) را ندارد.")
         return 1
     print("✓ ربات ادمین است و می‌تواند پست کند.")
+    if r.get("can_edit_messages"):
+        print("✓ دسترسی ویرایش پست‌های دیگران (Edit Messages) فعال است؛ برای افزودن دکمه به پست‌های دستی لازم است.")
+    else:
+        print("! دسترسی Edit Messages فعال نیست؛ برای افزودن دکمه به پست‌های دستی باید در تنظیمات ادمین کانال فعال شود.")
+    wh = tg(token, "getWebhookInfo")
+    if wh.get("ok"):
+        webhook_url = (wh.get("result") or {}).get("url") or ""
+        print("ℹ Webhook: " + ("تنظیم شده" if webhook_url else "تنظیم نشده (دریافت channel_post با getUpdates ممکن است)"))
+        if webhook_url:
+            print("! برای خودکارسازی پست‌های دستی باید همین webhook فعلی حفظ و مسیر دریافت channel_post به آن اضافه شود؛ فعلاً آن را تغییر نمی‌دهیم.")
+    else:
+        print("! وضعیت webhook قابل بررسی نبود: " + str(wh.get("description", "نامشخص")))
     state = load_state()
     if state is None:
         print("! هنوز --init اجرا نشده (_data/tg_posts.json نیست).")
