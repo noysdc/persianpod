@@ -96684,20 +96684,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 189,
-    "episodes": 182,
-    "eps_365": 182,
-    "eps_90": 182,
+    "avg_length": 193,
+    "episodes": 183,
+    "eps_365": 183,
+    "eps_90": 183,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/20",
-    "last_at": "2026-12-11T19:43:43Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Hajiseyd-Djavadi--Hassan-e3u24as",
-    "last_title": "Hajiseyd-Djavadi, Hassan",
+    "last_at": "2026-12-11T22:59:39Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Gharib--Hormoz-e3u2e66",
+    "last_title": "Gharib, Hormoz",
     "max_length": 291,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131200646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F58d359d7-b2e1-08d9-4f3a-30ef83299a54.mp3",
+        "at": "2026-12-11T22:59:39Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797029889280-202e57bceb29d.jpg",
+        "t": "Gharib, Hormoz"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131190556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fde052a2c-f726-3ea3-fc3e-41304715c257.mp3",
         "at": "2026-12-11T19:43:43Z",
@@ -96739,15 +96745,15 @@
         "at": "2026-12-10T21:58:23Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796939779241-29aba74f00d888.jpg",
         "t": "Sharif-Emami, Jafar Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131117705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fe18db657-60af-08fe-268d-ac10a80dc2c4.mp3",
-        "at": "2026-12-10T21:55:50Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796939616820-efce5aa3dbf5a.jpg",
-        "t": "Sharif-Emami, Jafar Part 1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T22:59:39Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797029889280-202e57bceb29d.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Gharib--Hormoz-e3u2e66",
+        "title": "Gharib, Hormoz"
+      },
       {
         "at": "2026-12-11T19:43:43Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797018129896-fbd1f0019495a.jpg",
@@ -96759,12 +96765,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004696246-1f835171e0be4.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Naficy--Habib-Part-2-e3u1krm",
         "title": "Naficy, Habib Part 2"
-      },
-      {
-        "at": "2026-12-11T15:57:56Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004525619-913191e2894678.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Naficy--Habib-Part-1-e3u1kl6",
-        "title": "Naficy, Habib Part 1"
       }
     ],
     "recent_30d": [
@@ -96779,7 +96779,7 @@
       0,
       0,
       122,
-      60
+      61
     ],
     "status": "active"
   },
