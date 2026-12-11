@@ -5,19 +5,19 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **242**
 
 ### منتقل‌شده
-- `aimplnt.md`
-- `jlsat-roankaoi-o-frhng.md`
-- `ktabkhanh-kochk-farsismall-persian-library.md`
-- `mhrm-alhram.md`
-- `mlt-ashgh.md`
-- `mno-bshno.md`
-- `neophile-padkst-farsi.md`
-- `podcast-aanarshi.md`
-- `podcast-agzit.md`
-- `podcast-khoshfkri.md`
-- `radio-nbshth.md`
-- `radio-rishh.md`
-- `radiohastl.md`
-- `skht-afzar-kst.md`
-- `tlaot-thdiri-tndkhoani-ghraan-krim.md`
+- `aazad-bian.md`
+- `adonchr-pad-padkst-farsi.md`
+- `dastanhaye-maman-kian-khatrat-o-dastan-hai-maman-kian.md`
+- `jm-kst.md`
+- `khanh-bsktbal-airan.md`
+- `mjlh-hnri-psht-shnh.md`
+- `mjmoah-dma-dhkdh-mhr-ahsan.md`
+- `podcast-msihi-bh-farsi.md`
+- `podcast-roznh.md`
+- `podcast-sfhh-nmaish.md`
+- `radio-nim-faslh.md`
+- `rjb.md`
+- `romakst.md`
+- `shhran-zhapn-shahran-japan.md`
+- `zahra-ebadifard-aisi-tnha-rah-zndgi-jezus-is-de-enige-weg.md`
 
