@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [احمد شاملو | چه بی‌تابانه می‌خواهمت](https://shows.acast.com/sedaye-shaer/episodes/691458a17728b8766c383312){:target="_blank" rel="noopener"}
 - [فخرالدین مزارعی | زمان‌لرزه](https://shows.acast.com/sedaye-shaer/episodes/691c22b9589629f7d6b27901){:target="_blank" rel="noopener"}
 - [احمد شاملو | سرود آشنایی | با صدای آیدا](https://shows.acast.com/sedaye-shaer/episodes/691c224367ed28baec0eed9e){:target="_blank" rel="noopener"}
-- [شهریار | خان ننه | به زبان آذری](https://shows.acast.com/sedaye-shaer/episodes/691c2162589629f7d6b21f16){:target="_blank" rel="noopener"}
 
 ---
 

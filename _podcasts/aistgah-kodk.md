@@ -25,9 +25,9 @@ published: true
 سایت کودکان و مادران
 
 ## تازه‌ترین قسمت‌ها
+- [تاثیر قصه گفتن بر رشد کودک: چرا قصه‌گویی یکی از ارزشمندترین هدیه‌های والدین است؟](https://www.istgahekoodak.ir/impact-of-storytelling-on-child-development/){:target="_blank" rel="noopener"}
 - [خرس کوچولو و سایه‌های شب – داستانی درباره ترس از تاریکی](https://www.istgahekoodak.ir/child-afraid-of-darkness/){:target="_blank" rel="noopener"}
 - [بازی املای حروف هم‌صدا؛ تمرین آنلاین برای کودکان دبستانی](https://www.istgahekoodak.ir/homophone-letters-spelling-game/){:target="_blank" rel="noopener"}
-- [چگونه مسئولیت‌پذیری را به کودکان آموزش دهیم؟ ۱۰ راهکار کاربردی برای والدین](https://www.istgahekoodak.ir/teaching-responsibility-to-children/){:target="_blank" rel="noopener"}
 
 ---
 

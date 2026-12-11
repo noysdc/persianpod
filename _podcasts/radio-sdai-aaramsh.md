@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [خلاصه کتاب سیدارتا _ سفری آرام به درون رودخانه_ی زندگی](https://www.spreaker.com/episode/khlash-ktab-sydarta-sfry-aram-bh-drwn-rwdkhanh-y-zndgy--76957459){:target="_blank" rel="noopener"}
+- [کتاب قدرت حال از اکهارت تُله _ راز آرامش واقعی رو میخای بدونی؟](https://www.spreaker.com/episode/ktab-qdrt-hal-az-akhart-tulh-raz-aramsh-waq-y-rw-mykhay-bdwny--76952950){:target="_blank" rel="noopener"}
 - [فراموشی؛ بیماری خاموشِ قرن](https://www.spreaker.com/episode/framwshy-bymary-khamwshi-qrn--76967409){:target="_blank" rel="noopener"}
-- [نجات خود، آغاز بلوغ زن /آخرین قسمت از کتاب زن جگوار⁩](https://www.spreaker.com/episode/njat-khwd-aghaz-blwgh-zn-akhryn-qsmt-az-ktab-zn-jgwar--76965374){:target="_blank" rel="noopener"}
-- [زن به چی تبدیل می‌شه بعد از رهاکردنِ خودِ قدیمی؟اپیزود۳ اولین ترجمه وروایت جگواروومن به زبان فارسی](https://www.spreaker.com/episode/zn-bh-chy-tbdyl-my-shh-b-d-az-rhakrdni-khwdi-qdymy-apyzwd3-awlyn-trjmh-wrwayt-jgwarwwmn-bh-zban-farsy--76958391){:target="_blank" rel="noopener"}
 
 ---
 

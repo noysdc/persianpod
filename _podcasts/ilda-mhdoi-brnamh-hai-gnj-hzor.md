@@ -26,9 +26,9 @@ published: true
 در این‌جا پادکست‌های مربوط به برنامه‌های یلدا مهدوی که دوشنبه‌ها ساعت 19:30 به وقت ایران از شبکه 5 گنج حضور پخش می‌شود بارگذاری می‌شود.
 
 ## تازه‌ترین قسمت‌ها
+- [برنامه شماره ۲۲](https://podcasters.spotify.com/pod/show/yalda-mahdavi3/episodes/ep-e3u0nj5){:target="_blank" rel="noopener"}
 - [برنامه شماره ۲۱](https://podcasters.spotify.com/pod/show/yalda-mahdavi3/episodes/ep-e3su5ba){:target="_blank" rel="noopener"}
 - [برنامه شماره ۲۰](https://podcasters.spotify.com/pod/show/yalda-mahdavi3/episodes/ep-e3scp78){:target="_blank" rel="noopener"}
-- [برنامه شماره ۱۹](https://podcasters.spotify.com/pod/show/yalda-mahdavi3/episodes/ep-e3rkmg3){:target="_blank" rel="noopener"}
 
 ---
 
