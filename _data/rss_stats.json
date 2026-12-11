@@ -16875,8 +16875,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -20417,8 +20417,8 @@
       0,
       0,
       7,
-      3,
       4,
+      3,
       3,
       6,
       3,
@@ -29428,8 +29428,8 @@
       2,
       3,
       1,
-      4,
-      2,
+      5,
+      1,
       8
     ],
     "status": "active"
@@ -61210,8 +61210,8 @@
       0,
       13,
       14,
-      21,
-      8,
+      22,
+      7,
       14,
       30,
       16
@@ -65546,19 +65546,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 34,
-    "episodes": 392,
-    "eps_365": 204,
-    "eps_90": 90,
+    "episodes": 393,
+    "eps_365": 205,
+    "eps_90": 91,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T01:34:01Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/18-1405az",
-    "last_title": "چهارشنبه 18 آذر 1405",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T05:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/hraz",
+    "last_title": "بازپخش اپیزود ویژه: اسب",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b1495bd8bb2c8f3b07a9b47/media.mp3",
+        "at": "2026-12-11T05:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796511076125-f8596c52-f7d6-4bc4-b311-a6dc1fb64270.jpeg",
+        "t": "بازپخش اپیزود ویژه: اسب"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b17e40f399c9f49977424a2/media.mp3",
         "at": "2026-12-09T01:34:01Z",
@@ -65600,15 +65606,15 @@
         "at": "2026-12-03T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796252552168-b1de5f2b-79ea-45fd-b4ea-82a2a690cea1.jpeg",
         "t": "پنجشنبه 12 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b0f33c8fae4fdba037f8598/media.mp3",
-        "at": "2026-12-02T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796158302473-38bd3296-5191-43d2-8c40-92a22c0a1ffa.jpeg",
-        "t": "چهارشنبه 11 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T05:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796511076125-f8596c52-f7d6-4bc4-b311-a6dc1fb64270.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/hraz",
+        "title": "بازپخش اپیزود ویژه: اسب"
+      },
       {
         "at": "2026-12-09T01:34:01Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796782264974-b0b68eab-ed78-47af-859b-a7f53bb56f3d.jpeg",
@@ -65620,12 +65626,6 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796675625083-f9e549ef-cc57-4690-b0b7-0c47840a6ecb.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/17091405",
         "title": "سه‌شنبه 17 آذر 1405"
-      },
-      {
-        "at": "2026-12-07T14:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796511193130-1afaa3fc-596b-4e42-8dae-b10676acd757.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/ttraz",
-        "title": "بازپخش اپیزود ویژه: سفر در زمان"
       }
     ],
     "recent_30d": [
@@ -65640,7 +65640,7 @@
       25,
       30,
       31,
-      29
+      30
     ],
     "status": "active"
   },
@@ -81020,21 +81020,27 @@
     "status": "active"
   },
   "podcast-fotbali-fotbal-trapi": {
-    "avg_gap_days": 23.6,
-    "avg_length": 70,
-    "episodes": 117,
-    "eps_365": 16,
-    "eps_90": 11,
+    "avg_gap_days": 22.4,
+    "avg_length": 67,
+    "episodes": 118,
+    "eps_365": 17,
+    "eps_90": 12,
     "first_at": "2024-04-05",
     "first_year": 1403,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T08:45:45Z",
-    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
-    "last_title": "فصل7| قسمت8-2|رسوایی مانوئل نویر و خشم کور روی سکوها",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T05:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/play.mp3?v=1",
+    "last_title": "فصل7| قسمت9:هفته عجیب اروپا! از کامبک‌های باورنکردنی تا اشک‌های افشین امپراتور",
     "max_length": 136,
-    "median_length": 85,
+    "median_length": 84,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/play.mp3?v=1",
+        "at": "2026-12-11T05:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/artwork.jpg?v=1",
+        "t": "فصل7| قسمت9:هفته عجیب اروپا! از کامبک‌های باورنکردنی تا اشک‌های افشین امپراتور"
+      },
       {
         "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
         "at": "2026-12-06T08:45:45Z",
@@ -81076,15 +81082,15 @@
         "at": "2026-11-12T05:46:08Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/12e1fa3d-19e9-4db2-b1d3-51469e342ac9/artwork.jpg?v=1",
         "t": "فصل7| قسمت5| بخش اول:  سقوط شهر منچستر"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/58ac5c83-db2f-40f3-840c-11a65eb14c0f/play.mp3?v=1",
-        "at": "2026-11-05T13:36:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/58ac5c83-db2f-40f3-840c-11a65eb14c0f/artwork.jpg?v=1",
-        "t": "فصل7| قسمت4: حمله اخراجی به رونالدو!"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T05:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/play.mp3?v=1",
+        "title": "فصل7| قسمت9:هفته عجیب اروپا! از کامبک‌های باورنکردنی تا اشک‌های افشین امپراتور"
+      },
       {
         "at": "2026-12-06T08:45:45Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/artwork.jpg?v=1",
@@ -81096,12 +81102,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/27417c73-079f-407b-9c28-3cb226dcd948/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/27417c73-079f-407b-9c28-3cb226dcd948/play.mp3?v=1",
         "title": "فصل7| قسمت8-1| مالکان ۴۸ میلیارد دلاری کومو!"
-      },
-      {
-        "at": "2026-11-26T16:28:40Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9f270251-4d1e-4cd1-b826-5c0043ffd5f7/play.mp3?v=1",
-        "title": "فصل7| قسمت7:فرگوسن هم در ایجاد  این وضع مقصر است؟"
       }
     ],
     "recent_30d": [
@@ -81116,7 +81116,7 @@
       0,
       0,
       4,
-      7
+      8
     ],
     "status": "active"
   },
@@ -95848,21 +95848,26 @@
     "status": "stopped"
   },
   "radio-astartap-360": {
-    "avg_gap_days": 13.2,
-    "avg_length": 5,
-    "episodes": 345,
-    "eps_365": 28,
-    "eps_90": 10,
+    "avg_gap_days": 13.0,
+    "avg_length": 6,
+    "episodes": 346,
+    "eps_365": 29,
+    "eps_90": 11,
     "first_at": "2019-04-19",
     "first_year": 1398,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T05:30:41Z",
-    "last_link": "https://s3.castbox.fm/ac/cc/f0/3fec004f6f949004377b5421af.mp3",
-    "last_title": "05-09-13 خلاصه اخبار هفته",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T05:30:00Z",
+    "last_link": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
+    "last_title": "Startup360-Weekly-1405-09-20",
     "max_length": 90,
     "median_length": 5,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
+        "at": "2026-12-11T05:30:00Z",
+        "t": "Startup360-Weekly-1405-09-20"
+      },
       {
         "a": "https://s3.castbox.fm/ac/cc/f0/3fec004f6f949004377b5421af.mp3",
         "at": "2026-12-04T05:30:41Z",
@@ -95897,14 +95902,14 @@
         "a": "https://s3.castbox.fm/00/31/3f/3698b942058c1aa3f9b3238ac6.mp3",
         "at": "2026-10-23T05:30:01Z",
         "t": "05-08-01 خلاصه اخبار هفته"
-      },
-      {
-        "a": "https://s3.castbox.fm/13/fd/0f/b3395a4ccb8dcd3bd7f0b380ad.mp3",
-        "at": "2026-10-16T05:30:27Z",
-        "t": "05-07-24 خلاصه اخبار هفته"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T05:30:00Z",
+        "link": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
+        "title": "Startup360-Weekly-1405-09-20"
+      },
       {
         "at": "2026-12-04T05:30:41Z",
         "link": "https://s3.castbox.fm/ac/cc/f0/3fec004f6f949004377b5421af.mp3",
@@ -95914,11 +95919,6 @@
         "at": "2026-11-27T05:30:28Z",
         "link": "https://s3.castbox.fm/70/48/57/e354014d1398df348342c924c7.mp3",
         "title": "05-09-06 خلاصه اخبار هفته"
-      },
-      {
-        "at": "2026-11-20T05:30:45Z",
-        "link": "https://s3.castbox.fm/21/b9/92/f16e724987b5028a2f5ce41c17.mp3",
-        "title": "05-08-29 خلاصه اخبار هفته"
       }
     ],
     "recent_30d": [
@@ -95933,7 +95933,7 @@
       4,
       2,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -96819,8 +96819,8 @@
       0,
       0,
       0,
-      17,
-      3
+      18,
+      2
     ],
     "status": "active"
   },
@@ -99562,8 +99562,8 @@
       6,
       0,
       0,
-      7,
-      15,
+      8,
+      14,
       3,
       2,
       3,
@@ -118865,8 +118865,8 @@
       0,
       0,
       0,
-      3,
-      6,
+      4,
+      5,
       4
     ],
     "status": "active"
