@@ -26,7 +26,6 @@ published: true
 گفت‌‌وگوهای اکبر نبوی با اهالی سینما و تلويزيون
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیوقاف (۵۳) | گفت‌وگوی اکبرنبوی با رضا مقصودی](https://shows.acast.com/qafmedia02/episodes/673325129395568d27c03770){:target="_blank" rel="noopener"}
 - [رادیوقاف (۵۲) | گفت‌وگوی اکبرنبوی با گیتی خامنه](https://shows.acast.com/qafmedia02/episodes/672932d75b575bc851d46f5e){:target="_blank" rel="noopener"}
 - [رادیوقاف (۵۱) | گفت‌وگوی اکبرنبوی با کامران کوهستانی](https://shows.acast.com/qafmedia02/episodes/671fb9019b2f915baeae071e){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 آفتاب از شرق طلوع می‌کند این پادکست به مرور مطالب روزنامه پیرامون اتفاقات مهمی که در طول هفته گذشته منتشر شده می‌پردازد و با روزنامه‌نگارانی که این سوژه‌ها را پیگیری کرده‌اند مصاحبه می‌کند. با پادکست شرق شما از هیچ خبری جا نمی‌مانید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [صدای شرق ۱۸: واکسن سد راه دانش‌آموزان](https://shows.acast.com/shargh){:target="_blank" rel="noopener"}
-- [صدای شرق ۱۷: سرزمین آرزوهای محال](https://shows.acast.com/shargh){:target="_blank" rel="noopener"}
-- [صدای شرق ۱۶: خوزستان می‌سوزد](https://shows.acast.com/shargh){:target="_blank" rel="noopener"}
+- [تیلاپیا، داعش آب‌های ایران](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
+- [سعدی شیرازی نماد ایرانی بودن است](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
+- [فوتبال مسئله‌ی ملی است، نه سیاسی](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
 
 ---
 

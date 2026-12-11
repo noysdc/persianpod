@@ -26,7 +26,6 @@ published: true
 این پادکست، جایی است برای شنیدن خلاصه کتاب‌ها.کتاب‌ها با هوش مصنوعی خلاصه شده‌اند و این مرور گذرا بر کتاب ممکن است پیش از خواندن کتاب راهنمای شما باشد.در متن پادکست تلفظ بعضی از عبارات ممکن است، اشتباه باشد که می‌توان از آن چشم پوشید.خلاصهٔ کتاب هرگز جایگزین خواندن کتاب نیست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Talk](https://shows.acast.com/explorer/episodes/689dcc85436325e2782a6bce){:target="_blank" rel="noopener"}
 - [انسان خردمند | یووال نوح هراری](https://shows.acast.com/explorer/episodes/688f317f0bb12601f069045d){:target="_blank" rel="noopener"}
 - [کار عمیق | کال نیوپورت](https://shows.acast.com/explorer/episodes/688f4500c6d705dd3a2fa1ea){:target="_blank" rel="noopener"}

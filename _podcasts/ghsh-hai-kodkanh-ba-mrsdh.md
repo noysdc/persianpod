@@ -26,10 +26,9 @@ published: true
 مرسده هر شب یک قصه قشنگ و دوست داشتنی میگه. قصه ای که رویای شبهای پر ستاره بچه ها رو میسازه
 
 ## تازه‌ترین قسمت‌ها
-
-- [شب یلدا](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e1h3fq6){:target="_blank" rel="noopener"}
-- [رازی که دهن به دهن گشت (تقدیم به لاوینا از کانادا)](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e1eujdt){:target="_blank" rel="noopener"}
-- [یک خرید خوب](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e1el9qf){:target="_blank" rel="noopener"}
+- [سوپ هویج خانوم خرگوشه](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e14tlno){:target="_blank" rel="noopener"}
+- [ناری و مارال](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e14tl31){:target="_blank" rel="noopener"}
+- [دکتر خرسی](https://podcasters.spotify.com/pod/show/mersedeh-tells-stories/episodes/ep-e14ol2j){:target="_blank" rel="noopener"}
 
 ---
 

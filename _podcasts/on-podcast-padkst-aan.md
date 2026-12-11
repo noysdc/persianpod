@@ -26,7 +26,6 @@ published: true
 در هر اپیزود پادکست آن، داستان واقعی آدمها رو تعریف می‌کنیم تا سعی کنیم خودمون رو جاشون بذاریم. اینجا بیشتر بشنوید، دانلود و دنبال کنید: https://zil.ink/onpodcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [دریا بخون](https://castbox.fm/ch/1493166){:target="_blank" rel="noopener"}
 - [اپیزود پنجاه‌و‌دوم - آسمون آبی (آخر)](https://castbox.fm/ch/1493166){:target="_blank" rel="noopener"}
 - [اپیزود پنجاه‌و‌یکم - آسمون آبی (۳)](https://castbox.fm/ch/1493166){:target="_blank" rel="noopener"}

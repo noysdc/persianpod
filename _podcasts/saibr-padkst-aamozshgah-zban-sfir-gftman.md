@@ -25,10 +25,9 @@ published: true
 پادکست‌ آموزش زبان انگلیسی، کاری از موسسه سفیر گفتمان پادکست سفیر | safir podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- 05_(dwyen johnson)
-- 04-Personality types
-- 03_Psychology of colors
+- [Health and wellness](https://s3.castbox.fm/d1/19/01/8b39254c93a2279d0e40748d2f.mp3){:target="_blank" rel="noopener"}
+- [Scar story-1](https://s3.castbox.fm/3a/66/af/e1c43046dba126e45ece1d1641.mp3){:target="_blank" rel="noopener"}
+- [Dwayne ''The Rock" Johnson](https://s3.castbox.fm/be/18/05/b815404cd8aca2a03854b8ce57.mp3){:target="_blank" rel="noopener"}
 
 ---
 

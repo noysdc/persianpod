@@ -27,7 +27,6 @@ published: true
 آوای آرمان و امنيت نام پادكست‌های شرکت آرمان داده پويان می‌باشد كه به بررسی موضوعات گوناگون و جديدترين اخبار دنيای امنيت سايبری می‌پردازد. “امنیت بهینه را با ما تجربه کنید”
 
 ## تازه‌ترین قسمت‌ها
-
 - [آوای آرمان و امنیت شماره پنجاه و سه](https://podcasters.spotify.com/pod/show/armandata/episodes/ep-e22labl){:target="_blank" rel="noopener"}
 - [آوای آرمان و امنیت شماره پنجاه و دو](https://podcasters.spotify.com/pod/show/armandata/episodes/ep-e1m03ve){:target="_blank" rel="noopener"}
 - [آوای آرمان و امنیت شماره پنجاه و یک](https://podcasters.spotify.com/pod/show/armandata/episodes/ep-e1j1s7o){:target="_blank" rel="noopener"}
