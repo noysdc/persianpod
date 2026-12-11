@@ -26,7 +26,6 @@ published: true
 برنامه ای که خدا برای هریک از ما دارد همواره یک طرح محبت است . و بزرگترین شادی برای هر ایمانداری پاسخ دادن به این خواندگی ، و ارائه کردن تمامی وجود خود به خدمت خداوند است . خواهران و برادران عزیزم من زهرا عبادیفرد هستم و خوشحالم که با خواندن انجیل صوتی گامی هرچند کوچک در جهت آشنایی شما با عیسی مسیح برمیداریم همان راهی که زندگی خودم را دگرگون کرد
 
 ## تازه‌ترین قسمت‌ها
-
 - [نامه غلاطیان 🎄باب (۲-۱)](https://podcasters.spotify.com/pod/show/zahra-ebadifard/episodes/--e1tf217){:target="_blank" rel="noopener"}
 - [نامه دوم قرنتیان 🌼🌼باب (۱۳-۱۲-۱۱)](https://podcasters.spotify.com/pod/show/zahra-ebadifard/episodes/---e1s6lfs){:target="_blank" rel="noopener"}
 - [نامه دوم قرنتیان 🌼🌼باب (۱۰-۹)](https://podcasters.spotify.com/pod/show/zahra-ebadifard/episodes/--e1qnq4m){:target="_blank" rel="noopener"}

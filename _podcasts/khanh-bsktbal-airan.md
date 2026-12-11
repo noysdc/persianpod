@@ -27,10 +27,9 @@ published: true
 رادیو بسکتبال هر هفته جمعه حوالی ساعت 9 شب به وقت تهران از سایت خانه بسکتبال ایران پخش میشه، از اینکه برنامه‌های رادیو بسکتبال را میشنوید سپاسگزاریم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [برنامه شماره ۵۷ رادیو بسکتبال ایران – گفت و گوى اختصاصى با فرزانه فروتن فرد ملى پوش بسكتبال](https://anchor.fm/irbasketball/episodes/ep-e1f9mrp){:target="_blank" rel="noopener"}
-- [برنامه شماره ۵۶ رادیو بسکتبال ایران – بررسى بازيهاى تيم ملى بسكتبال در پنجره دوم جام جهانى](https://anchor.fm/irbasketball/episodes/ep-e1etsvf){:target="_blank" rel="noopener"}
-- [برنامه شماره ۵۵ رادیو بسکتبال ایران – زنجان؛ از مردان نمکی تا شکوه سلطانیه](https://anchor.fm/irbasketball/episodes/ep-e1en9ud){:target="_blank" rel="noopener"}
+- [برنامه شماره ۵۷ رادیو بسکتبال ایران – گفت و گوى اختصاصى با فرزانه فروتن فرد ملى پوش بسكتبال](https://podcasters.spotify.com/pod/show/irbasketball/episodes/ep-e1f9mrp){:target="_blank" rel="noopener"}
+- [برنامه شماره ۵۶ رادیو بسکتبال ایران – بررسى بازيهاى تيم ملى بسكتبال در پنجره دوم جام جهانى](https://podcasters.spotify.com/pod/show/irbasketball/episodes/ep-e1etsvf){:target="_blank" rel="noopener"}
+- [برنامه شماره ۵۵ رادیو بسکتبال ایران – زنجان؛ از مردان نمکی تا شکوه سلطانیه](https://podcasters.spotify.com/pod/show/irbasketball/episodes/ep-e1en9ud){:target="_blank" rel="noopener"}
 
 ---
 

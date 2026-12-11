@@ -27,10 +27,9 @@ published: true
 پادکست روزنه به بررسی مقالات و کتاب‌هایی از نویسندگان بهائی می‌پردازد که مشارکت جدیدی در زمینه‌های دانش مرتبط با خود داشته‌اند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل دوم - قسمت ۲۵: قابلیت و مساله توسعه](https://share.transistor.fm/s/b5a91b59){:target="_blank" rel="noopener"}
-- [فصل دوم - قسمت ۲۴: رابطه پیچیده آگاهی و عمل](https://share.transistor.fm/s/fd6c5e00){:target="_blank" rel="noopener"}
-- [فصل دوم - قسمت ۲۱: یک‌پارچگی دانش؛ بررسی انتقادی](https://share.transistor.fm/s/c64f196b){:target="_blank" rel="noopener"}
+- [فصل ۳ - قسمت ۱۹: بررسی مقاله «سیاست جدید تعامل: جامعه جهانی بهائی، سازمان ملل و برابری جنسیتی» (بخش ۴)](https://share.transistor.fm/s/5ce12de0){:target="_blank" rel="noopener"}
+- [فصل ۳ - قسمت ۱۸: بررسی مقاله «سیاست جدید تعامل: جامعه جهانی بهائی، سازمان ملل و برابری جنسیتی» (بخش ۳)](https://share.transistor.fm/s/d87688e9){:target="_blank" rel="noopener"}
+- [فصل ۳ - قسمت ۱۷: بررسی مقاله «سیاست جدید تعامل: جامعه جهانی بهائی، سازمان ملل و برابری جنسیتی» (بخش ۲)](https://share.transistor.fm/s/d9359906){:target="_blank" rel="noopener"}
 
 ---
 

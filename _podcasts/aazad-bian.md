@@ -26,10 +26,9 @@ published: true
 فايلهاى صوتي
 
 ## تازه‌ترین قسمت‌ها
-
-- [گزارش صدای نو از تجمعات اول ماه مه روز جهانی کارگر](https://anchor.fm/azadi-b/episodes/ep-e1i5a7n){:target="_blank" rel="noopener"}
-- [سه دیدگاه درباره جنبش معلمان](https://anchor.fm/azadi-b/episodes/ep-e1hojhh){:target="_blank" rel="noopener"}
-- [گزارش صدای نو- اسرین درکاله، اکرم نصیریان، مریم محمدی و ناهید شقاقی برای اجرای احکامشان به زندان فراخوانده شدند](https://anchor.fm/azadi-b/episodes/--e1gtgpj){:target="_blank" rel="noopener"}
+- [بحث علیرضا بیانی در کلاب هاوس، عنوان: سانتریسم و منشور مطالبات حداقلی](https://podcasters.spotify.com/pod/show/azadi-b/episodes/ep-e1vt52n){:target="_blank" rel="noopener"}
+- [گزارش صدای نو از تجمعات اول ماه مه روز جهانی کارگر](https://podcasters.spotify.com/pod/show/azadi-b/episodes/ep-e1i5a7n){:target="_blank" rel="noopener"}
+- [سه دیدگاه درباره جنبش معلمان](https://podcasters.spotify.com/pod/show/azadi-b/episodes/ep-e1hojhh){:target="_blank" rel="noopener"}
 
 ---
 

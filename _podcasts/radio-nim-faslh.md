@@ -26,7 +26,6 @@ published: true
 رادیو نیم‌فاصله، روایتگر داستان‌هاست؛ از دل کتاب‌ها تا قصه‌های زندگی نویسندگان. در هر قسمت از این پادکست، با روایت یک رمان یا داستان کوتاه و همینطور داستان یک نویسنده شما را همراهی می‌کنیم. از روایت‌های کلاسیک و ماندگار تا داستان‌های کمتر شنیده‌شده، نیم‌فاصله پلی است به دنیایی از قصه‌ها و خیال‌پردازی. موسیقی تیتراژ: کریستف رضایی کتاب های خوانده شده: اتوبوس پیر | ریچارد براتیگان و سپس هیچکس نبود (ده بچه زنگی) | آگاتا کریستی سنگی بر گوری | جلال آل احمد شهربازی | joyland | استیون کینگ
 
 ## تازه‌ترین قسمت‌ها
-
 - [استیون کینگ | شهربازی | قسمت هفدهم و پایانی](https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3misks){:target="_blank" rel="noopener"}
 - [استیون کینگ | شهربازی | قسمت شانزدهم](https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3ma6to){:target="_blank" rel="noopener"}
 - [استیون کینگ | شهربازی | قسمت پانزدهم](https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3m05ta){:target="_blank" rel="noopener"}

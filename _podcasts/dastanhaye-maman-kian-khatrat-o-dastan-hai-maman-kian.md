@@ -25,10 +25,9 @@ published: true
 Here are 40 stories that give you a glimpse into my mothers life from her childhood until now. با سپاس بسیار از استاد سعید شاهری برای هماهنگ کردن داستان‌ها ‌ و موسیقی.With deep gratitude to Saeed Shaheri for he arrangement of these stories. His expertise has made the stories come to life. For more details on his work please check: www.sazoavazmusic.ir
 
 ## تازه‌ترین قسمت‌ها
-
-- Farah jan va shagerdan داستان فرح جان و شاگردان
-- Dastan-e-Rahim & Alireza داستان رحیم و علیرضا
-- Story of Mr. Taroomi and Hamid joon (English)
+- [Farah jan va shagerdan داستان فرح جان و شاگردان](https://www.buzzsprout.com/1195226/episodes/6052588-farah-jan-va-shagerdan.mp3){:target="_blank" rel="noopener"}
+- [Dastan-e-Rahim & Alireza  داستان رحیم و علیرضا](https://www.buzzsprout.com/1195226/episodes/6052519-dastan-e-rahim-alireza.mp3){:target="_blank" rel="noopener"}
+- [Sofreh Khoshkeh  داستان سفره خوشکه](https://www.buzzsprout.com/1195226/episodes/6052648-sofreh-khoshkeh.mp3){:target="_blank" rel="noopener"}
 
 ---
 

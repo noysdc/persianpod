@@ -26,7 +26,6 @@ published: true
 روما با هدف تاثیرگذاری و تغییر نگرش و نیز ارتقا حرفه ای گری فعالیت می نماید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اعتماد بین فردی در عصر شبکه های اجتماعی](https://www.spreaker.com/episode/a-tmad-byn-frdy-dr-sr-shbkh-hay-ajtma-y--73480460){:target="_blank" rel="noopener"}
 - [اعتماد، آنگاه که هست و آنگاه که نیست](https://www.spreaker.com/episode/a-tmad-angah-kh-hst-w-angah-kh-nyst--73480505){:target="_blank" rel="noopener"}
 - [اعتماد در سپیده دم انسان](https://www.spreaker.com/episode/a-tmad-dr-spydh-dm-ansan--73480492){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 Christian talks, readings and content from whole range of contributors and views around the world shared in Farsi to build up your faith in Christ.
 
 ## تازه‌ترین قسمت‌ها
-
 - [#57 Importance of the Cross of Jesus ‎ اهمیت صلیب. در روز شنبه هفته مقدس](https://podcasters.spotify.com/pod/show/farsichristian/episodes/57-Importance-of-the-Cross-of-Jesus-e22n9uh){:target="_blank" rel="noopener"}
 - [#56 Chapters 23-24 Gospel of Luke انجیل لوقا فصل ۲۳ الی ۲۴](https://podcasters.spotify.com/pod/show/farsichristian/episodes/56-Chapters-23-24-Gospel-of-Luke-e1r2vo8){:target="_blank" rel="noopener"}
 - [#55 Chapters 21-22 Gospel of Luke انجیل لوقا فصل ۲۱الی ۲۲](https://podcasters.spotify.com/pod/show/farsichristian/episodes/55-Chapters-21-22-Gospel-of-Luke-e1q0ljj){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 در "جم کست" با هم به بهترین کتاب ها و داستان های صوتی ایران و جهان گوش میدهیم. #کتاب_صوتی #شازده_کوچولو #آنتوان_دوسنت_اگزوپری #احمد_شاملو #سه_قطره_خون #صادق_هدایت #هزار_خورشید_تابان #خالد_حسینی #مردی_که_هادلبرگ_را_به_تباهی_کشاند #مارک_تواین #عزاداران_بَیَل . #شب_نشینی_باشکوه . #واهمه_های_بینام_و_نشان . #غلامحسین_ساعدی . #همه_دروغ_میگویند . #ست_استوینز . #حاجی_آقا .
 
 ## تازه‌ترین قسمت‌ها
-
-- [۱۲_ حاجی آقا. نویسنده: صادق هدایت. قسمت پایانی.](https://anchor.fm/javid-cast/episodes/_-e1b9i4t){:target="_blank" rel="noopener"}
-- [۱۱_ حاجی آقا. نویسنده: صادق هدایت. قسمت یازدهم.](https://anchor.fm/javid-cast/episodes/_-e1at2qj){:target="_blank" rel="noopener"}
-- [۱۰_ حاجی آقا. نویسنده: صادق هدایت. قسمت دهم.](https://anchor.fm/javid-cast/episodes/_-e1ais1e){:target="_blank" rel="noopener"}
+- [۱۲_ حاجی آقا. نویسنده: صادق هدایت. قسمت پایانی.](https://podcasters.spotify.com/pod/show/javid-cast/episodes/_-e1b9i4t){:target="_blank" rel="noopener"}
+- [۱۱_ حاجی آقا. نویسنده: صادق هدایت. قسمت یازدهم.](https://podcasters.spotify.com/pod/show/javid-cast/episodes/_-e1at2qj){:target="_blank" rel="noopener"}
+- [۱۰_ حاجی آقا. نویسنده: صادق هدایت. قسمت دهم.](https://podcasters.spotify.com/pod/show/javid-cast/episodes/_-e1ais1e){:target="_blank" rel="noopener"}
 
 ---
 

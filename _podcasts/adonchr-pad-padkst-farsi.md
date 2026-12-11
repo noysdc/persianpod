@@ -27,10 +27,9 @@ published: true
 Adventure & Experience در این دوره از برنامه های پادکست رادیو ادونچر و تجربه قراره تجربه هامونو از موقعیت های ادونچر مختلف با هم به اشتراک بزاریم. به سفر ها ،کوهنوردی ، بک پکینگ ، سایکل توریسم و ماجرا های زندگی خواهیم پرداخت . شما هم میتونید ایده ها و تجربه های خودتونو برای ساخت برنامه ها در اختیارمون قرار بدید Instagram: adventure.podcast Clubhouse: adventure.pod https://youtube.com/@user-oo2tv1zf1
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود 59/ سفر با دوچرخه با مینا و ملیحه](https://podcasters.spotify.com/pod/show/adventurepod/episodes/59-e3027r4){:target="_blank" rel="noopener"}
 - [اپیزود 58/ از تهران تا استانبول با دوچرخه با مینا و ملیحه](https://podcasters.spotify.com/pod/show/adventurepod/episodes/58-e2ve0mc){:target="_blank" rel="noopener"}
-- [اپیزود 57/ از تهران تا استانبول با دوچرخه با مینا و ملیحه](https://podcasters.spotify.com/pod/show/adventurepod/episodes/57-e2un5f2){:target="_blank" rel="noopener"}
+- [اپیزود 56/ از تهران تا استانبول با دوچرخه با مینا و ملیحه](https://podcasters.spotify.com/pod/show/adventurepod/episodes/56-e2t7pt6){:target="_blank" rel="noopener"}
 
 ---
 

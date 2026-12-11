@@ -26,7 +26,6 @@ published: true
 پادکستهای این کانال برای فارسی زبانان و ایرانیانی که دوست دارند اطلاعات بیشتری در مورد اجتماع و فرهنگ و اقتصاد و غیره ژاپن داشته باشند است. این اطلاعات صرفا از طرف یه شهروند مقیم در ژاپن می باشد. در صورت تمایل پادکستها را به اشتراک بگذارید. با سپاس
 
 ## تازه‌ترین قسمت‌ها
-
 - [۵۵.چرا ارزش ین نسبت به دلار آمریکا کاهش می یابد؟ از این به بعد چه خواهد شد؟](https://podcasters.spotify.com/pod/show/shahranjapan/episodes/ep-e1hj6en){:target="_blank" rel="noopener"}
 - [۵۴.جنایات فجیع و حملات بی رویه در ژاپن](https://podcasters.spotify.com/pod/show/shahranjapan/episodes/ep-e1dtk6u){:target="_blank" rel="noopener"}
 - [۵۳.اخذ اقامت دائم در ژاپن](https://podcasters.spotify.com/pod/show/shahranjapan/episodes/ep-e166ol2){:target="_blank" rel="noopener"}
