@@ -96684,20 +96684,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 190,
-    "episodes": 181,
-    "eps_365": 181,
-    "eps_90": 181,
+    "avg_length": 189,
+    "episodes": 182,
+    "eps_365": 182,
+    "eps_90": 182,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/20",
-    "last_at": "2026-12-11T16:00:35Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Naficy--Habib-Part-2-e3u1krm",
-    "last_title": "Naficy, Habib Part 2",
+    "last_at": "2026-12-11T19:43:43Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Hajiseyd-Djavadi--Hassan-e3u24as",
+    "last_title": "Hajiseyd-Djavadi, Hassan",
     "max_length": 291,
     "median_length": 120,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131190556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fde052a2c-f726-3ea3-fc3e-41304715c257.mp3",
+        "at": "2026-12-11T19:43:43Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797018129896-fbd1f0019495a.jpg",
+        "t": "Hajiseyd-Djavadi, Hassan"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131174710/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F28752e1d-2431-16c0-a1c0-6ba171624425.mp3",
         "at": "2026-12-11T16:00:35Z",
@@ -96739,15 +96745,15 @@
         "at": "2026-12-10T21:55:50Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796939616820-efce5aa3dbf5a.jpg",
         "t": "Sharif-Emami, Jafar Part 1"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131054434/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F3e3e99e7-ceda-4f54-8128-a4735747d7ca.mp3",
-        "at": "2026-12-10T01:53:29Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796867516295-0da3dff45456e.jpg",
-        "t": "Katouzian, Homayoun"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T19:43:43Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797018129896-fbd1f0019495a.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Hajiseyd-Djavadi--Hassan-e3u24as",
+        "title": "Hajiseyd-Djavadi, Hassan"
+      },
       {
         "at": "2026-12-11T16:00:35Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004696246-1f835171e0be4.jpg",
@@ -96759,12 +96765,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004525619-913191e2894678.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Naficy--Habib-Part-1-e3u1kl6",
         "title": "Naficy, Habib Part 1"
-      },
-      {
-        "at": "2026-12-11T14:21:53Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796998815878-1c41bec20bfc9.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Ghashghaie--Mohammad-Nasser-Part-2-e3u1crm",
-        "title": "Ghashghaie, Mohammad-Nasser Part 2"
       }
     ],
     "recent_30d": [
@@ -96779,7 +96779,7 @@
       0,
       0,
       114,
-      67
+      68
     ],
     "status": "active"
   },
@@ -127361,7 +127361,7 @@
       }
     ],
     "recent_30d": [
-      56,
+      55,
       3,
       0,
       8,
