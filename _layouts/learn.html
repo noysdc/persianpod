@@ -53,7 +53,7 @@ permalink: /learn/
         <span class="pl-meta-label pl-own">مطلب پرشین‌پاد</span>
         {% if it.tags and it.tags.size > 0 %}
         <div class="pl-tags" aria-label="برچسب‌های مطلب">
-          {% assign sorted_tags = it.tags | sort_natural %}
+          {% assign sorted_tags = it.tags | sort_natural | slice: 0, 4 %}
           {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
         </div>
         {% endif %}

@@ -12,7 +12,7 @@ layout: default
     {% if page.date %}<time class="pl-post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y/%m/%d" }}</time>{% endif %}
     {% if page.tags and page.tags.size > 0 %}
     <div class="pl-tags" aria-label="برچسب‌های مطلب">
-      {% assign sorted_tags = page.tags | sort_natural %}
+      {% assign sorted_tags = page.tags | sort_natural | slice: 0, 4 %}
       {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
     </div>
     {% endif %}

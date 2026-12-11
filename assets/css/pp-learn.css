@@ -361,3 +361,59 @@ a.pl-src:hover { text-decoration: underline; }
   .pl-tags { gap: 6px; }
   .pl-tags .pl-tag { min-height: 29px; padding: 4px 10px; font-size: .76rem; }
 }
+
+
+/* ---------- نمایش مینیمال: حداکثر چهار برچسب با اندازه‌ی ثابت ---------- */
+.pl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  direction: rtl;
+}
+.pl-tags .pl-tag {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 1 88px;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  min-width: 0;
+  max-width: calc(50% - 3px);
+  height: 27px;
+  min-height: 27px;
+  margin: 0;
+  padding: 2px 7px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--card);
+  color: var(--mut);
+  font-size: .72rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  box-shadow: none;
+  transition: border-color .18s ease, color .18s ease, background-color .18s ease;
+}
+.pl-tags .pl-tag:hover {
+  border-color: var(--acc);
+  color: var(--acc);
+  background: var(--card);
+}
+.pl-post-meta .pl-tags { margin-top: 1px; }
+@media (max-width: 520px) {
+  .pl-tags { gap: 5px; }
+  .pl-tags .pl-tag {
+    flex-basis: 84px;
+    width: 84px;
+    height: 26px;
+    min-height: 26px;
+    font-size: .70rem;
+    border-radius: 8px;
+  }
+}
