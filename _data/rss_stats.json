@@ -16378,21 +16378,27 @@
     "status": "active"
   },
   "bplus": {
-    "avg_gap_days": 6.2,
+    "avg_gap_days": 6.3,
     "avg_length": 66,
-    "episodes": 304,
-    "eps_365": 58,
-    "eps_90": 11,
+    "episodes": 305,
+    "eps_365": 59,
+    "eps_90": 12,
     "first_at": "2018-05-01",
     "first_year": 1397,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T06:47:06Z",
-    "last_link": "https://shows.acast.com/bplus/episodes/6aebfc2d4e103f04defeb42c",
-    "last_title": "دولت رفاه و مدیریت منابع مشترک ملی در نروژ",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T18:07:23Z",
+    "last_link": "https://shows.acast.com/bplus/episodes/erdog",
+    "last_title": "ترکیه آرمانی اردوغان",
     "max_length": 131,
     "median_length": 58,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6ae9bf194ca6aa860408a24e/media.mp3",
+        "at": "2026-12-11T18:07:23Z",
+        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793703638041-b8e2586a-bae4-4eaa-8f8e-e87fdd602c87.jpeg",
+        "t": "ترکیه آرمانی اردوغان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6aebfc2d4e103f04defeb42c/media.mp3",
         "at": "2026-11-29T06:47:06Z",
@@ -16434,15 +16440,15 @@
         "at": "2026-10-22T14:14:40Z",
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1791791472412-dd0fbdc0-005f-4ea7-9fa0-42fc798db9ff.jpeg",
         "t": "عربستان بن سلمان؛ پرواز یا سقوط؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65417dfc6143f1001280fb90/e/6acda8e568b7ce6ffbfe072c/media.mp3",
-        "at": "2026-10-14T11:36:57Z",
-        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1791887103694-0545f5bb-258f-4381-8810-c0055b4c1283.jpeg",
-        "t": "خلاصه كتاب ارزش‌ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T18:07:23Z",
+        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793703638041-b8e2586a-bae4-4eaa-8f8e-e87fdd602c87.jpeg",
+        "link": "https://shows.acast.com/bplus/episodes/erdog",
+        "title": "ترکیه آرمانی اردوغان"
+      },
       {
         "at": "2026-11-29T06:47:06Z",
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793850194983-fd6f4884-f025-4d90-aca0-6bbb83dd2caf.jpeg",
@@ -16454,12 +16460,6 @@
         "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1793680816553-69cdb9f9-b20a-45aa-afdf-bf7af1be861a.jpeg",
         "link": "https://shows.acast.com/bplus/episodes/6ae967bb4ca6aa8604ee12c3",
         "title": "راز ماندگاری ایران جغرافیاست؟"
-      },
-      {
-        "at": "2026-11-18T08:36:52Z",
-        "i": "https://assets.pippa.io/shows/65417dfc6143f1001280fb90/1794990940701-034afd8e-1cc0-45e0-8959-04106134e171.jpeg",
-        "link": "https://shows.acast.com/bplus/episodes/6afd37b309470f94203d504e",
-        "title": "خلاصه کتاب پشه"
       }
     ],
     "recent_30d": [
@@ -16474,7 +16474,7 @@
       3,
       3,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -42564,7 +42564,7 @@
     "avg_length": 24,
     "episodes": 54,
     "eps_365": 54,
-    "eps_90": 31,
+    "eps_90": 30,
     "first_at": "2026-02-17",
     "first_year": 1404,
     "last": "1405/09/10",
@@ -42653,8 +42653,8 @@
       4,
       5,
       2,
-      9,
-      12,
+      10,
+      11,
       8,
       11
     ],
@@ -50346,8 +50346,8 @@
     ],
     "recent_30d": [
       132,
-      43,
-      25,
+      44,
+      24,
       0,
       0,
       23,
@@ -102275,8 +102275,8 @@
       0,
       6,
       0,
-      29,
-      6,
+      30,
+      5,
       14,
       0,
       38
@@ -123538,8 +123538,8 @@
       0,
       8,
       42,
-      89,
-      57,
+      91,
+      55,
       2,
       4,
       13,
