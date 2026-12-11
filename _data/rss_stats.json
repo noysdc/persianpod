@@ -24863,20 +24863,26 @@
   },
   "dili-mod": {
     "avg_gap_days": 1.0,
-    "avg_length": 18,
-    "episodes": 70,
-    "eps_365": 70,
-    "eps_90": 70,
+    "avg_length": 17,
+    "episodes": 71,
+    "eps_365": 71,
+    "eps_90": 71,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep67",
-    "last_title": "اپیزود ۶۷: چرا به چیزی که دیگر جواب نمی‌دهد می‌چسبیم؟",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep68",
+    "last_title": "اپیزود ۶۸: تسلیم شدی یا رها کردی؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca9c725cd570fa877b0eb/media.mp3",
+        "at": "2026-12-11T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791922577-e65d1de0-7799-441c-8f02-f783418cb523.jpeg",
+        "t": "اپیزود ۶۸: تسلیم شدی یا رها کردی؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca97425cd570fa877b0ea/media.mp3",
         "at": "2026-12-10T02:30:00Z",
@@ -24918,15 +24924,15 @@
         "at": "2026-12-04T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903192881-e73ec601-65b7-41b6-ac7d-a6c90de18d53.jpeg",
         "t": "اپیزود ۶۱: تنهایی بعد از او را چطور تاب بیاورم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af4882db34b266fc969c1c7/media.mp3",
-        "at": "2026-12-03T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903172817-aca4b1ff-1de4-4e16-aa0d-6100564bc300.jpeg",
-        "t": "اپیزود ۶۰: رابطه را کامل قطع کنم یا نه؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791922577-e65d1de0-7799-441c-8f02-f783418cb523.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep68",
+        "title": "اپیزود ۶۸: تسلیم شدی یا رها کردی؟"
+      },
       {
         "at": "2026-12-10T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791901480-1ffcdae5-b984-4767-ae45-352b296a5e7c.jpeg",
@@ -24938,12 +24944,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep66",
         "title": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟"
-      },
-      {
-        "at": "2026-12-08T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep65",
-        "title": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟"
       }
     ],
     "recent_30d": [
@@ -24956,7 +24956,7 @@
       0,
       0,
       0,
-      10,
+      11,
       30,
       30
     ],
@@ -31066,8 +31066,8 @@
       0,
       2,
       1,
-      1,
-      4,
+      2,
+      3,
       3,
       3,
       5,
@@ -73460,8 +73460,8 @@
     "recent_30d": [
       1,
       2,
-      3,
-      5,
+      4,
+      4,
       4,
       4,
       5,
@@ -88089,8 +88089,8 @@
       5,
       2,
       0,
-      0,
-      5,
+      1,
+      4,
       4,
       4,
       0,
@@ -90355,8 +90355,8 @@
       0,
       0,
       8,
-      7,
-      13,
+      8,
+      12,
       5,
       5,
       6,
@@ -91145,8 +91145,8 @@
     "recent_30d": [
       4,
       3,
-      1,
-      4,
+      2,
+      3,
       0,
       4,
       5,
@@ -120582,8 +120582,8 @@
       52,
       56,
       0,
-      2,
-      18,
+      3,
+      17,
       104,
       85,
       102,
@@ -124871,7 +124871,7 @@
     "avg_length": 32,
     "episodes": 177,
     "eps_365": 48,
-    "eps_90": 17,
+    "eps_90": 16,
     "first_at": "2025-02-02",
     "first_year": 1403,
     "last": "1405/09/18",
@@ -124960,8 +124960,8 @@
       4,
       4,
       4,
-      3,
-      8,
+      4,
+      7,
       5,
       4
     ],
