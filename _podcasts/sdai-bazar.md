@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [چرا گزارش تورم نوامبر به نفع دلار تمام شد؟](https://dotcast.org/p/bozvcayr/pi9onwca6s/){:target="_blank" rel="noopener"}
 - [چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟](https://dotcast.org/p/bozvcayr/cnwclikt83/){:target="_blank" rel="noopener"}
 - [چرا دلار ممکن است پس از افزایش نرخ فد افت کند؟](https://dotcast.org/p/bozvcayr/imwdlh9cx9/){:target="_blank" rel="noopener"}
-- [چرا دلار استرالیا پس از تثبیت نرخ به کف یک‌ساله رسید؟](https://dotcast.org/p/bozvcayr/tff6570ele/){:target="_blank" rel="noopener"}
 
 ---
 
