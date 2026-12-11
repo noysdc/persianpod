@@ -26,7 +26,6 @@ published: true
 در پادکست نئوفیل شما می‌توانید به آموزش‌های جمال قمری، نویسنده، مدرس و سخنران، گوش کنید. «نئوفیل عاشق هر موضوع جدید است»
 
 ## تازه‌ترین قسمت‌ها
-
 - [هنر مباحثه و تفکر انتقادی: قسمت هشتم](https://podcasters.spotify.com/pod/show/jamal-ghamari5/episodes/ep-e1t6ae7){:target="_blank" rel="noopener"}
 - [هنر مباحثه و تفکر انتقادی: قسمت هفتم](https://podcasters.spotify.com/pod/show/jamal-ghamari5/episodes/ep-e1srkv1){:target="_blank" rel="noopener"}
 - [هنر مباحثه و تفکر انتقادی: قسمت ششم](https://podcasters.spotify.com/pod/show/jamal-ghamari5/episodes/ep-e1smor5){:target="_blank" rel="noopener"}

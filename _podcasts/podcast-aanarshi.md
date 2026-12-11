@@ -26,10 +26,9 @@ published: true
 در آنارشی از روابط بین‌الملل و سیاست خارجی حرف می‌زنیم؛ با تمرکز بر مقاله‌ها و منابع معتبرInstagram | Telegram
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل سوم- نبض وقایع 18 مرداد 1404](https://shows.acast.com/anarchypod/episodes/mordad){:target="_blank" rel="noopener"}
-- [فصل سوم- نبض وقایع: 24 تیرماه 1404](https://shows.acast.com/anarchypod/episodes/24-1404){:target="_blank" rel="noopener"}
-- [فصل اول- دستکاری روانی در جنگ؛ رسانه‌های حامی اسرائیل چگونه واقعیت را تحریف می‌کنند؟](https://shows.acast.com/anarchypod/episodes/68631408f1f23373697db889){:target="_blank" rel="noopener"}
+- [نبض وقایع - ۱۴ خرداد ۱۴۰۵](https://player.rabt.space/podcast/333c7d2a-b223-4368-8597-f46eea3e6c4e/episode/75cd4f99-008a-4165-b129-1bf5365e729f/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [فصل اول - چرا جنگ؟ نقشه‌راه و دسته‌بندی دلایل وقوع جنگ](https://player.rabt.space/podcast/333c7d2a-b223-4368-8597-f46eea3e6c4e/episode/a3554a28-3407-4537-8baf-61d90e45d56f/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [فصل سوم- نبض وقایع 18 مرداد 1404](https://player.rabt.space/podcast/333c7d2a-b223-4368-8597-f46eea3e6c4e/episode/1a33aa2c-fef8-4e89-b41f-a0ea9bb9f530/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
 

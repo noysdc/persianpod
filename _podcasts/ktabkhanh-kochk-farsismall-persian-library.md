@@ -27,7 +27,6 @@ published: true
 قصه های فارسی برای بچه ها
 
 ## تازه‌ترین قسمت‌ها
-
 - [شیمو میره یک جای خوب بازی کنه با سنگ و‌چوب](https://podcasters.spotify.com/pod/show/smallpersianlibrary/episodes/ep-e1nki6b){:target="_blank" rel="noopener"}
 - [بزرگ قد یک دکمه](https://podcasters.spotify.com/pod/show/smallpersianlibrary/episodes/ep-e1jspe9){:target="_blank" rel="noopener"}
 - [آقا موش پستچی به تعطیلات می رود.](https://podcasters.spotify.com/pod/show/smallpersianlibrary/episodes/ep-e1jjoag){:target="_blank" rel="noopener"}

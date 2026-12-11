@@ -25,7 +25,6 @@ published: true
 راديو فارسى زبان منوبشنو را ميتوانيد هر سه شنبه ساعت 13:30 بوقت ايران روى شبكه راديوى ديجيتال گلوبال ، هر كجاى دنيا كه هستيد بشنويد . Global
 
 ## تازه‌ترین قسمت‌ها
-
 - [بازخوانى انقلاب سفيد بعد از شش دهه در سالروز آن](https://podcasters.spotify.com/pod/show/zohreh-shirkhodaie/episodes/ep-e1u2i9b){:target="_blank" rel="noopener"}
 - [سپاه ، نشست اتحاديه اروپا ١٦ ژانویه و پيام مشترك پنج چهره سرشناس اپوزيسيون](https://podcasters.spotify.com/pod/show/zohreh-shirkhodaie/episodes/ep-e1ti91k){:target="_blank" rel="noopener"}
 - [زواياى پيدا و پنهان مجازات اعدام](https://podcasters.spotify.com/pod/show/zohreh-shirkhodaie/episodes/ep-e1nr0do){:target="_blank" rel="noopener"}

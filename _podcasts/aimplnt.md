@@ -25,10 +25,9 @@ published: true
 شرح کامل ایمپلنت
 
 ## تازه‌ترین قسمت‌ها
-
-- [حساسیت گرما و سرما به ایمپلنت](https://anchor.fm/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1f9nju){:target="_blank" rel="noopener"}
-- [دکتر وحید دهقان: چرا گاها فک بعضی اشخاص صدا می دهد؟](https://anchor.fm/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1ee8io){:target="_blank" rel="noopener"}
-- [دکتر وحید دهقان: چرا ایمپلنت لق می شود؟](https://anchor.fm/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1cnmu9){:target="_blank" rel="noopener"}
+- [حساسیت گرما و سرما به ایمپلنت](https://podcasters.spotify.com/pod/show/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1f9nju){:target="_blank" rel="noopener"}
+- [دکتر وحید دهقان: چرا گاها فک بعضی اشخاص صدا می دهد؟](https://podcasters.spotify.com/pod/show/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1ee8io){:target="_blank" rel="noopener"}
+- [دکتر وحید دهقان: چرا ایمپلنت لق می شود؟](https://podcasters.spotify.com/pod/show/u0633u0648u062fu0627u0628u0647-u062cu0648u0627u062fu06cc/episodes/ep-e1cnmu9){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 رادیو نبشته به نقد و بررسی ادبیات داستانی می پردازد و می کوشد فضایی برای معرفی نویسندگان فارسی زبان ایجاد کند کاری از دانشجویان ادبیات فارسی در دانشگاه برکلی
 
 ## تازه‌ترین قسمت‌ها
-
-- [اگه خون دیدی بنویس](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3egls4){:target="_blank" rel="noopener"}
-- [مصاحبه آرش دبستانی با بی‌تا ملکوتی](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3d0mi8){:target="_blank" rel="noopener"}
-- [گفتگوی آرش دبستانی با زهره حکیمی](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3blgf3){:target="_blank" rel="noopener"}
+- [مصاحبه آرش دبستانی با پرتو نوری‌علا](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3sp26b){:target="_blank" rel="noopener"}
+- [مصاحبه‌ی آرش دبستانی با مهناز عطارها](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3qsm78){:target="_blank" rel="noopener"}
+- [مصاحبه‌ی آرش دبستانی با فرشته احمدی](https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3p45ej){:target="_blank" rel="noopener"}
 
 ---
 

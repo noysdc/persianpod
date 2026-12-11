@@ -25,7 +25,6 @@ published: true
 ملت عشق کتابی است پرفروش در ترکیه و البته ایران. شاید پیش از منتشر شدن این کتاب در ایران و استقبال بی‌نظیر از آن کمتر کسی الیف شافاک نویسنده ترک تبار آن را می‌شناخت. کتاب ملت عشق روایتی عارفانه از همه‌ی زندگی است و نه فقط عشق. روایتی که در رفت و برگشت‌های پی‌درپی در زمان حال و گذشته به خواننده ثابت می‌کند که درک زندگی ورای زمان و مکان و حتی سن و سال است. -گوینده : نازنین سلطانی-
 
 ## تازه‌ترین قسمت‌ها
-
 - [ملت عشق-59](https://podcasters.spotify.com/pod/show/nazaninsoltanigr/episodes/-59-e1fj50n){:target="_blank" rel="noopener"}
 - [ملت عشق-58](https://podcasters.spotify.com/pod/show/nazaninsoltanigr/episodes/-58-e1fj4vi){:target="_blank" rel="noopener"}
 - [ملت عشق-57](https://podcasters.spotify.com/pod/show/nazaninsoltanigr/episodes/-57-e1fj4u7){:target="_blank" rel="noopener"}

@@ -25,10 +25,9 @@ published: true
 رادیو هاستل اینجا یک هاستله که مسافرهاش از سفرهاو ماجراجویی هاشون میگن
 
 ## تازه‌ترین قسمت‌ها
-
-- [جهانگرد اپیزود سی و دوم](https://anchor.fm/mahmood-ansari6/episodes/ep-e1fdbf8){:target="_blank" rel="noopener"}
-- [جهانگرد اپیزود سی و یکم](https://anchor.fm/mahmood-ansari6/episodes/ep-e1fdbd0){:target="_blank" rel="noopener"}
-- [جهانگرد اپیزود 30](https://anchor.fm/mahmood-ansari6/episodes/30-e1fdb8q){:target="_blank" rel="noopener"}
+- [جهانگرد اپیزود سی و دوم](https://podcasters.spotify.com/pod/show/mahmood-ansari6/episodes/ep-e1fdbf8){:target="_blank" rel="noopener"}
+- [جهانگرد اپیزود سی و یکم](https://podcasters.spotify.com/pod/show/mahmood-ansari6/episodes/ep-e1fdbd0){:target="_blank" rel="noopener"}
+- [جهانگرد اپیزود 30](https://podcasters.spotify.com/pod/show/mahmood-ansari6/episodes/30-e1fdb8q){:target="_blank" rel="noopener"}
 
 ---
 

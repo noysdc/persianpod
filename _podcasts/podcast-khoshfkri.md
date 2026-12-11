@@ -27,7 +27,6 @@ published: true
 پادکست خوشفکری پر است از نکات مفید آموزشی و مصاحبه با صاحب نظران و افراد خبره برای کمک به رشد و موفقیت کسب و کارهای نوپا و استارتاپ
 
 ## تازه‌ترین قسمت‌ها
-
 - [شهامت نوآوری چیست و چرا رهبران کسب‌وکارها برای نوآوری به آن نیاز دارند؟](https://www.khoshfekri.com/all/innovation-courage/){:target="_blank" rel="noopener"}
 - [نسل Z چگونه بر جامعه، اقتصاد و سیاست ایران اثر می‌گذارد؟](https://www.khoshfekri.com/all/iran-gen-z/){:target="_blank" rel="noopener"}
 - [تامین مالی استارتاپ‌ها به روش ۳خ چگونه است؟](https://www.khoshfekri.com/funding/3f-fundrasing/){:target="_blank" rel="noopener"}

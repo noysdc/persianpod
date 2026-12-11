@@ -25,10 +25,9 @@ published: true
 «روانکاوی و فرهنگ» (ravankavi va farhang) سری جلساتی است که توسط روزبه توسرکانی (Ruzbeh Tusserkani) در دانشکدهٔ فنی دانشگاه تهران به صورت هفتگی برگزار می‌شود. این جلسات بیش از پنج سال ادامه داشته است. تاکنون تمرکز جلسات روی کارهای فروید و یونگ و به‌کارگیری آنها را در تحلیل پدیده‌های مختلف فرهنگی، اجتماعی و نقد آثار هنری بوده است. من به عنوان کسی که این سری جلسات رو تبدیل به پادکست کردم (برای دسترسی راحتتر) الزاما سخنان گفته شده رو تایید نمی‌کنم و با نگاهی انتقادی به این جلسات گوش میدم.
 
 ## تازه‌ترین قسمت‌ها
-
-- Session 64
-- Session 63
-- Session 62
+- [Session 64](https://s3.castbox.fm/1a/ea/eb/dec65e4b77976405ab32170243.mp3){:target="_blank" rel="noopener"}
+- [Session 63](https://s3.castbox.fm/b1/aa/07/7d2b1740abaca74de1b09529cd.mp3){:target="_blank" rel="noopener"}
+- [Session 62](https://s3.castbox.fm/a7/f1/a2/b4f78843c88ec1b60b57953e66.mp3){:target="_blank" rel="noopener"}
 
 ---
 
