@@ -123140,7 +123140,7 @@
       }
     ],
     "recent_30d": [
-      90,
+      89,
       56,
       52,
       0,
@@ -127316,21 +127316,27 @@
     "status": "active"
   },
   "vaghte-esterahat": {
-    "avg_gap_days": 2.0,
+    "avg_gap_days": 2.9,
     "avg_length": 11,
-    "episodes": 44,
-    "eps_365": 44,
-    "eps_90": 8,
+    "episodes": 45,
+    "eps_365": 45,
+    "eps_90": 9,
     "first_at": "2026-08-06",
     "first_year": 1405,
-    "last": "1405/08/11",
-    "last_at": "2026-11-02T18:26:14Z",
-    "last_link": "https://s3.castbox.fm/c2/b3/38/8bab024baaa6566d9924e79758.mp3",
-    "last_title": "مالیات خروج- معرفی پادکست وضعیت متاهل",
-    "max_length": 18,
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T19:04:36Z",
+    "last_link": "https://s3.castbox.fm/1a/d8/e8/a222fd43c6910ca95f6d062b77.mp3",
+    "last_title": "معرفی پادکست خارش ذهنی با حامد",
+    "max_length": 20,
     "median_length": 10,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/1a/d8/e8/a222fd43c6910ca95f6d062b77.mp3",
+        "at": "2026-12-11T19:04:36Z",
+        "i": "https://s3.castbox.fm/46/89/9a/37cc734b999156ea5116664155.jpg",
+        "t": "معرفی پادکست خارش ذهنی با حامد"
+      },
       {
         "a": "https://s3.castbox.fm/c2/b3/38/8bab024baaa6566d9924e79758.mp3",
         "at": "2026-11-02T18:26:14Z",
@@ -127372,15 +127378,15 @@
         "at": "2026-09-14T18:30:00Z",
         "i": "https://s3.castbox.fm/ad/4e/e1/65c1e344229a962da5bf98a8be.jpg",
         "t": "قرض دادم، نبخشیدم که !"
-      },
-      {
-        "a": "https://s3.castbox.fm/52/29/01/c6a6f1426bbd166739a50d4091.mp3",
-        "at": "2026-09-13T18:30:00Z",
-        "i": "https://s3.castbox.fm/59/7c/01/5e20f64679a0e0691d507e59c6.jpg",
-        "t": "شوخی کردم بابا، ناراحت شدی؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T19:04:36Z",
+        "i": "https://s3.castbox.fm/46/89/9a/37cc734b999156ea5116664155.jpg",
+        "link": "https://s3.castbox.fm/1a/d8/e8/a222fd43c6910ca95f6d062b77.mp3",
+        "title": "معرفی پادکست خارش ذهنی با حامد"
+      },
       {
         "at": "2026-11-02T18:26:14Z",
         "i": "https://s3.castbox.fm/f5/de/9e/7ac1174c429ad5b6c3b201d4ca.jpg",
@@ -127392,12 +127398,6 @@
         "i": "https://s3.castbox.fm/2b/ca/b4/b1b1fb41638e0582e2c7d0e7a2.jpg",
         "link": "https://s3.castbox.fm/e3/ef/61/4ffb2a4a0c8f877cb8297b927e.mp3",
         "title": "تو اول قطع کن"
-      },
-      {
-        "at": "2026-09-21T18:30:55Z",
-        "i": "https://s3.castbox.fm/36/37/60/29ff28424989fbf28841e510ba.jpg",
-        "link": "https://s3.castbox.fm/43/58/62/54f34f4626adc0b7eef25cbaef.mp3",
-        "title": "می‌ذارم اینجا، گم نشه"
       }
     ],
     "recent_30d": [
@@ -127412,7 +127412,7 @@
       27,
       7,
       1,
-      0
+      1
     ],
     "status": "active"
   },
