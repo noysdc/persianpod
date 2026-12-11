@@ -9079,8 +9079,8 @@
       8,
       2,
       0,
-      1,
-      7,
+      2,
+      6,
       8,
       0,
       0,
@@ -112493,19 +112493,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 76,
-    "eps_365": 76,
-    "eps_90": 76,
+    "episodes": 77,
+    "eps_365": 77,
+    "eps_90": 77,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0076-AvenGm0_",
-    "last_title": "خداوند روزی‌رسان (فراهم‌کننده ) است یعنی چه؟",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0077-d78ynakd",
+    "last_title": "عشق خداوند مشروط است یا بی‌قید و شرط؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/ab2dbfb1-188a-447b-896f-9f29fae82292/group-item/0aa01cf3-cc83-443b-b71c-dd1ce740e5bf/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-11T20:30:00Z",
+        "t": "عشق خداوند مشروط است یا بی‌قید و شرط؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/5c1f6234-54cc-451b-b3c0-b6ef8d7d5771/group-item/3769c3f5-2018-4f2c-80d6-4f4d236d4b9e/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-08T20:30:00Z",
@@ -112540,14 +112545,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/41ac269a-1ac6-4468-8653-41e278396e94/group-item/e1b9b24d-8843-4e9a-ac62-60057c1be0ae/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-02T20:30:00Z",
         "t": "چرا خداوند در کتاب مقدس چنین آشکار و پیداست اما امروزه پنهان به نظر می‌رسد؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/ceb253cc-3f66-490b-ab7f-0e2b44ef02e0/group-item/86c62996-f1cc-47d1-9a5b-1e19e48c436d/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-01T20:30:00Z",
-        "t": "چرا خدا می‌خواهد او را پرستش کنیم؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0077-d78ynakd",
+        "title": "عشق خداوند مشروط است یا بی‌قید و شرط؟"
+      },
       {
         "at": "2026-12-08T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0076-AvenGm0_",
@@ -112557,11 +112562,6 @@
         "at": "2026-12-07T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0075-X0uCsnG_",
         "title": "آیا خداوند با لذت و خوشی مخالف است؟"
-      },
-      {
-        "at": "2026-12-06T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0074-dllqt5Ts",
-        "title": "خدا روح است یعنی چه؟"
       }
     ],
     "recent_30d": [
@@ -112574,7 +112574,7 @@
       0,
       0,
       0,
-      18,
+      19,
       30,
       28
     ],
@@ -126987,7 +126987,7 @@
     "avg_gap_days": 1.4,
     "avg_length": 32,
     "episodes": 600,
-    "eps_365": 261,
+    "eps_365": 260,
     "eps_90": 65,
     "first_at": "2024-08-25",
     "first_year": 1403,
@@ -127059,6 +127059,9 @@
     ],
     "recent_30d": [
       22,
+      20,
+      22,
+      22,
       21,
       21,
       22,
@@ -127066,10 +127069,7 @@
       20,
       22,
       22,
-      21,
-      21,
-      22,
-      22
+      21
     ],
     "status": "active"
   },
@@ -127361,7 +127361,7 @@
       }
     ],
     "recent_30d": [
-      54,
+      53,
       3,
       0,
       8,
