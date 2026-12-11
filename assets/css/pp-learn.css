@@ -268,3 +268,29 @@ a.pl-src:hover { text-decoration: underline; }
     max-width: none;
   }
 }
+
+
+/* ---------- تگ‌های مقاله‌های آموزش: ترتیب پایدار و نمایش یکدست ---------- */
+.pl-post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pl-post-meta time {
+  flex: 0 0 auto;
+  margin-inline-end: 4px;
+}
+.pl-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 3px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--mut);
+  font-size: .78rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}

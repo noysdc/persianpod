@@ -10,7 +10,8 @@ layout: default
 
   <p class="pl-post-meta">
     {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y/%m/%d" }}</time>{% endif %}
-    {% for t in page.tags %}<span class="pl-tag">{{ t }}</span>{% endfor %}
+    {% assign sorted_tags = page.tags | sort_natural %}
+    {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
   </p>
 
   {% assign cover = page.image | default: '/assets/img/learn/persianpod-default-cover.webp' %}{% unless cover contains '://' %}{% assign cover = cover | relative_url | append: '?v=' | append: site.asset_v %}{% endunless %}
