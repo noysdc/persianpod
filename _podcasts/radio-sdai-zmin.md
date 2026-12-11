@@ -25,9 +25,9 @@ published: true
 صدای ما را از کهکشان راه شیری می‌شنوید ، اینجا کره‌ی زمین جایی که قلبمان می‌زند
 
 ## تازه‌ترین قسمت‌ها
+- [قصه‌تراپی 195 - پیوندهای نامرئی](https://s3.castbox.fm/19/f6/8e/02b5b5404b8921b0a69bb96c78.mp3){:target="_blank" rel="noopener"}
 - [قصه تراپی 194 - من دیگه درست‌بشو نیستم](https://s3.castbox.fm/4a/ea/53/78fc4e40459d69ab749a0d9b65.mp3){:target="_blank" rel="noopener"}
 - [قصه تراپی 193 - لنگری برای زندگی](https://s3.castbox.fm/a1/39/2c/6ee9684203a2a1c7b49b30ca1f.mp3){:target="_blank" rel="noopener"}
-- [قصه تراپی 190 - جادوی میسرا](https://s3.castbox.fm/b5/db/98/b58b3b49a0b3efefe3a229def6.mp3){:target="_blank" rel="noopener"}
 
 ---
 
