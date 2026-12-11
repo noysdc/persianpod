@@ -8,15 +8,10 @@ layout: default
   <h1>{{ page.title }}</h1>
   {% if page.description %}<p class="pl-post-lead">{{ page.description }}</p>{% endif %}
 
-  <div class="pl-post-meta">
-    {% if page.date %}<time class="pl-post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y/%m/%d" }}</time>{% endif %}
-    {% if page.tags and page.tags.size > 0 %}
-    <div class="pl-tags" aria-label="برچسب‌های مطلب">
-      {% assign sorted_tags = page.tags | sort_natural | slice: 0, 4 %}
-      {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
-    </div>
-    {% endif %}
-  </div>
+  <p class="pl-post-meta">
+    {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y/%m/%d" }}</time>{% endif %}
+    {% for t in page.tags %}<span class="pl-tag">{{ t }}</span>{% endfor %}
+  </p>
 
   {% assign cover = page.image | default: '/assets/img/learn/persianpod-default-cover.webp' %}{% unless cover contains '://' %}{% assign cover = cover | relative_url | append: '?v=' | append: site.asset_v %}{% endunless %}
   <figure class="pl-post-cover">
