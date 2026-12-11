@@ -64344,8 +64344,8 @@
       0,
       0,
       2,
-      2,
-      2
+      3,
+      1
     ],
     "status": "active"
   },
@@ -72625,8 +72625,8 @@
       0,
       0,
       0,
-      22,
-      1,
+      23,
+      0,
       0,
       0,
       1,
@@ -93229,21 +93229,27 @@
     "status": "active"
   },
   "podcast-shrgh": {
-    "avg_gap_days": 11.5,
+    "avg_gap_days": 11.4,
     "avg_length": 61,
-    "episodes": 84,
-    "eps_365": 30,
-    "eps_90": 11,
+    "episodes": 85,
+    "eps_365": 31,
+    "eps_90": 12,
     "first_at": "2020-06-22",
     "first_year": 1399,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T14:44:25Z",
+    "last": "1405/09/13",
+    "last_at": "2026-12-04T15:14:58Z",
     "last_link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-    "last_title": "تیلاپیا، داعش آب‌های ایران",
+    "last_title": "گفت‌وگوی احمد غلامی با عباس آخوندی | آرایش قدرت در ایران پساجنگ",
     "max_length": 127,
     "median_length": 28,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/879e1f3c731d2fa2/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-04T15:14:58Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/879e1f3c731d2fa2/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "گفت‌وگوی احمد غلامی با عباس آخوندی | آرایش قدرت در ایران پساجنگ"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/9b14692f40cd605d/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-11-27T14:44:25Z",
@@ -93285,15 +93291,15 @@
         "at": "2026-11-14T11:56:29Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cdbf0e1bdeb2f076/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "کارت تنگه هرمز سوختنی نیست"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/721c8290e4c477a4/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-03T12:21:10Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/721c8290e4c477a4/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "موتورسواری زنان | می‌آموزند اما گواهینامه نمی‌گیرند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-04T15:14:58Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/879e1f3c731d2fa2/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
+        "title": "گفت‌وگوی احمد غلامی با عباس آخوندی | آرایش قدرت در ایران پساجنگ"
+      },
       {
         "at": "2026-11-27T14:44:25Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/9b14692f40cd605d/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -93305,12 +93311,6 @@
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/e068dd6652bd0716/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
         "title": "سعدی شیرازی نماد ایرانی بودن است"
-      },
-      {
-        "at": "2026-11-25T13:55:30Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/0674a48766e1ec90/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-        "title": "فوتبال مسئله‌ی ملی است، نه سیاسی"
       }
     ],
     "recent_30d": [
@@ -93325,7 +93325,7 @@
       1,
       1,
       3,
-      7
+      8
     ],
     "status": "active"
   },
@@ -96778,8 +96778,8 @@
       0,
       0,
       0,
-      120,
-      62
+      122,
+      60
     ],
     "status": "active"
   },
@@ -112959,8 +112959,8 @@
       0,
       0,
       0,
-      12,
-      2,
+      13,
+      1,
       0,
       0,
       0,
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
