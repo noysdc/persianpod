@@ -417,3 +417,35 @@ a.pl-src:hover { text-decoration: underline; }
     border-radius: 8px;
   }
 }
+
+
+/* اصلاح نهایی: تگ‌های آموزش همیشه در یک ردیف افقی بمانند */
+.pl-tags {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  direction: rtl;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.pl-tags::-webkit-scrollbar { display: none; }
+.pl-tags .pl-tag {
+  flex: 0 0 88px;
+  width: 88px;
+  max-width: 88px;
+}
+@media (max-width: 520px) {
+  .pl-tags { gap: 5px; }
+  .pl-tags .pl-tag {
+    flex-basis: 84px;
+    width: 84px;
+    max-width: 84px;
+  }
+}
