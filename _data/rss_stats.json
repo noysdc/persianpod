@@ -101567,19 +101567,24 @@
   "radio-karizma": {
     "avg_gap_days": 1.3,
     "avg_length": 11,
-    "episodes": 18,
-    "eps_365": 18,
-    "eps_90": 18,
+    "episodes": 19,
+    "eps_365": 19,
+    "eps_90": 19,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T21:26:58Z",
-    "last_link": "https://shows.acast.com/karizma/episodes/6b1b1922dec3a773ed19f89a",
-    "last_title": "قسمت ۱۸: محمد یا ممد؟",
+    "last": "1405/09/20",
+    "last_at": "2026-12-11T21:00:13Z",
+    "last_link": "https://shows.acast.com/karizma/episodes/6b1c645ddec3a773eda66fa8",
+    "last_title": "قسمت ۱۹: زل نزن! فقط نگاه کن",
     "max_length": 27,
-    "median_length": 9,
+    "median_length": 8,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b1c645ddec3a773eda66fa8/media.mp3",
+        "at": "2026-12-11T21:00:13Z",
+        "t": "قسمت ۱۹: زل نزن! فقط نگاه کن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b1b1922dec3a773ed19f89a/media.mp3",
         "at": "2026-12-10T21:26:58Z",
@@ -101614,14 +101619,14 @@
         "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0f3637a251010def6027f5/media.mp3",
         "at": "2026-12-01T21:03:51Z",
         "t": "قسمت ۱۲: نشونه‌های دروغ"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/686a8a76eb5273b792010298/e/6b0b3fa8adf59e39f7014455/media.mp3",
-        "at": "2026-11-28T20:55:04Z",
-        "t": "قسمت ۱۱: اول ببین همیشه چطوره؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-11T21:00:13Z",
+        "link": "https://shows.acast.com/karizma/episodes/6b1c645ddec3a773eda66fa8",
+        "title": "قسمت ۱۹: زل نزن! فقط نگاه کن"
+      },
       {
         "at": "2026-12-10T21:26:58Z",
         "link": "https://shows.acast.com/karizma/episodes/6b1b1922dec3a773ed19f89a",
@@ -101631,11 +101636,6 @@
         "at": "2026-12-10T21:26:53Z",
         "link": "https://shows.acast.com/karizma/episodes/6b1b191ddec3a773ed19f621",
         "title": "قسمت ۱۷: دستت چیو نشون می‌ده؟"
-      },
-      {
-        "at": "2026-12-10T21:26:49Z",
-        "link": "https://shows.acast.com/karizma/episodes/6b1b1919c291d40ae0c82dad",
-        "title": "قسمت ۱۶: زخمی که فقط در خیال ماست"
       }
     ],
     "recent_30d": [
@@ -101650,7 +101650,7 @@
       0,
       0,
       0,
-      18
+      19
     ],
     "status": "active"
   },
