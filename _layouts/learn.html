@@ -49,10 +49,15 @@ permalink: /learn/
           {% if it.description %}<span class="pl-desc">{{ it.description }}</span>{% endif %}
         </span>
       </a>
-      <span class="pl-meta">
-        <span class="pl-own">مطلب پرشین‌پاد</span>
-        {% for t in it.tags %}<span class="pl-tag">{{ t }}</span>{% endfor %}
-      </span>
+      <div class="pl-meta">
+        <span class="pl-meta-label pl-own">مطلب پرشین‌پاد</span>
+        {% if it.tags and it.tags.size > 0 %}
+        <div class="pl-tags" aria-label="برچسب‌های مطلب">
+          {% assign sorted_tags = it.tags | sort_natural %}
+          {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
+        </div>
+        {% endif %}
+      </div>
     </li>
     {% endfor %}
 
@@ -69,10 +74,15 @@ permalink: /learn/
           {% if it.description %}<span class="pl-desc">{{ it.description }}</span>{% endif %}
         </span>
       </a>
-      <span class="pl-meta">
-        {% if it.source %}{% if it.podcast %}<a class="pl-src" href="{{ '/podcasts/' | relative_url }}{{ it.podcast }}/">{{ it.source }}</a>{% else %}<span class="pl-src">{{ it.source }}</span>{% endif %}{% endif %}
-        {% for t in it.tags %}<span class="pl-tag">{{ t }}</span>{% endfor %}
-      </span>
+      <div class="pl-meta">
+        {% if it.source %}{% if it.podcast %}<a class="pl-meta-label pl-src" href="{{ '/podcasts/' | relative_url }}{{ it.podcast }}/">{{ it.source }}</a>{% else %}<span class="pl-meta-label pl-src">{{ it.source }}</span>{% endif %}{% endif %}
+        {% if it.tags and it.tags.size > 0 %}
+        <div class="pl-tags" aria-label="برچسب‌های مطلب">
+          {% assign sorted_tags = it.tags | sort_natural %}
+          {% for t in sorted_tags %}<span class="pl-tag">{{ t | strip }}</span>{% endfor %}
+        </div>
+        {% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>
