@@ -143,10 +143,6 @@
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
-  "ghdrt-namhdod": {
-    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://unlimitedpower.ir/?feed=rss2"
-  },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/10b878fa0/podcast/rss"
@@ -234,6 +230,10 @@
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
+  },
+  "mhrm-alhram": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D9%85%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85/feed/"
   },
   "mhsolat-danlodi": {
     "error": "RuntimeError: HTTP 509 (Bandwidth Limit Exceeded) با UA «PersianPodBot/1.0 (+…»",
@@ -378,6 +378,10 @@
   "rikaori": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
+  },
+  "rjb": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D8%B1%D8%AC%D8%A8/feed/"
   },
   "roait-ahd": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
