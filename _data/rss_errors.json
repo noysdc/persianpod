@@ -160,7 +160,7 @@
     "rss": "https://media.rss.com/hirbod/feed.xml"
   },
   "hnr-jng": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -275,6 +275,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
   },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
+  },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
@@ -364,7 +368,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
