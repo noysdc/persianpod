@@ -25,9 +25,9 @@ published: true
 سلام من مونا هستم و اینجا براتون بیوگرافی تعریف میکنم.
 
 ## تازه‌ترین قسمت‌ها
-- [وندربیلت‌ها :قسمت دوم؛ مرگ امپراطور و میراثی خونین](https://shows.acast.com/biografi/episodes/6afea644543098e2b81a4f8b){:target="_blank" rel="noopener"}
-- [وندربیلت‌ها :قسمت اول؛ تولد یک امپراتوری](https://shows.acast.com/biografi/episodes/6afd56d2da978fb09069d985){:target="_blank" rel="noopener"}
-- [مقدمه‌ای بر عصر طلایی آمریکا](https://shows.acast.com/biografi/episodes/6afd5275bc3a834741527436){:target="_blank" rel="noopener"}
+- [وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت اول](https://shows.acast.com/biografi/episodes/6b1cfccfc339fc03000d14c0){:target="_blank" rel="noopener"}
+- [وندربیلت‌ها (فصل اول): تولد یک امپراتوری | قسمت دوم](https://shows.acast.com/biografi/episodes/6afea644543098e2b81a4f8b){:target="_blank" rel="noopener"}
+- [وندربیلت‌ها (فصل اول): تولد یک امپراتوری | قسمت اول](https://shows.acast.com/biografi/episodes/6afd56d2da978fb09069d985){:target="_blank" rel="noopener"}
 
 ---
 
