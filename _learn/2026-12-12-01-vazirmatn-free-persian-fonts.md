@@ -101,6 +101,68 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 وزیرمتن تنها گزینه نیست. چند پروژه دیگر هم وجود دارند که می‌توانند برای کاربردهای متفاوت مناسب باشند. پیش از استفاده تجاری یا بازتوزیع، مجوز نسخه‌ای را که از مخزن اصلی دریافت می‌کنید بررسی کنید.
 
+### مقایسهٔ دیداری فونت‌ها
+
+برای اینکه تفاوت حال‌وهوای قلم‌ها فقط در حد توضیح متنی نماند، نمونهٔ یک عبارت یکسان را در چند خانواده ببینید. نمونهٔ وزیرمتن از فایل‌های خود پرشین‌پاد بارگذاری می‌شود؛ نمونه‌های استعداد و لاله‌زار از فونت‌های وب Google Fonts استفاده می‌کنند. اگر اتصال به سرویس گوگل در دسترس نباشد، ممکن است آن دو نمونه با فونت جایگزین مرورگر نمایش داده شوند.
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@400;700&family=Lalezar&display=swap');
+@font-face {
+  font-family: 'PersianPod Vazirmatn';
+  src: url('/assets/fonts/Vazirmatn-RD-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PersianPod Vazirmatn';
+  src: url('/assets/fonts/Vazirmatn-RD-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.font-specimens {
+  direction: rtl;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 1.25rem 0 1.5rem;
+}
+.font-specimen {
+  border: 1px solid var(--border-color, #ddd);
+  border-radius: 14px;
+  padding: 16px;
+  background: var(--card-bg, rgba(127,127,127,.045));
+  min-width: 0;
+}
+.font-specimen-name { font-size: .88rem; font-weight: 700; margin-bottom: 12px; }
+.font-specimen-sample { font-size: 1.55rem; line-height: 1.9; margin: 0 0 8px; }
+.font-specimen-note { font-size: .78rem; opacity: .72; margin: 0; }
+.font-vazir { font-family: 'PersianPod Vazirmatn', sans-serif; }
+.font-estedad { font-family: 'Estedad', sans-serif; }
+.font-lalezar { font-family: 'Lalezar', sans-serif; }
+</style>
+
+<div class="font-specimens">
+  <div class="font-specimen">
+    <div class="font-specimen-name">وزیرمتن · Vazirmatn</div>
+    <p class="font-specimen-sample font-vazir">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="font-specimen-note font-vazir">خوانا و متعادل؛ مناسب متن و رابط کاربری</p>
+  </div>
+  <div class="font-specimen">
+    <div class="font-specimen-name">استعداد · Estedad</div>
+    <p class="font-specimen-sample font-estedad">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="font-specimen-note font-estedad">خانواده‌ای متنوع برای متن و تیتر</p>
+  </div>
+  <div class="font-specimen">
+    <div class="font-specimen-name">لاله‌زار · Lalezar</div>
+    <p class="font-specimen-sample font-lalezar">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="font-specimen-note font-lalezar">نمایشی و پرشخصیت؛ مناسب عنوان و پوستر</p>
+  </div>
+</div>
+
+این مقایسه برای دیدن تفاوت فرم حروف و حس کلی فونت‌هاست؛ نمایش نهایی ممکن است با توجه به بارگذاری فونت و مرورگر کمی فرق کند. برای مقایسهٔ دقیق‌تر، بهتر است فایل رسمی هر فونت را دریافت و در نرم‌افزار طراحی خودتان کنار هم امتحان کنید.
+
 ### استعداد (Estedad)
 
 استعداد خانواده‌فونتی متغیر با ظاهر امروزی است و برای رابط کاربری، وب و متن‌های دیجیتال گزینه‌ای قابل بررسی به شمار می‌رود.
