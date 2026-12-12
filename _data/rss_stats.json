@@ -60919,8 +60919,8 @@
       28,
       31,
       26,
-      26,
-      24,
+      27,
+      23,
       28,
       27,
       27,
@@ -85231,21 +85231,27 @@
     "status": "stopped"
   },
   "podcast-hoadari-prspolis": {
-    "avg_gap_days": 13.6,
+    "avg_gap_days": 13.4,
     "avg_length": 44,
-    "episodes": 69,
-    "eps_365": 27,
-    "eps_90": 14,
+    "episodes": 70,
+    "eps_365": 28,
+    "eps_90": 15,
     "first_at": "2025-01-19",
     "first_year": 1403,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T01:11:57Z",
-    "last_link": "https://s3.castbox.fm/54/8c/de/81ba0548159dc73c0f1b5e902d.MP3",
-    "last_title": "پرسپولیس ۳-۱ سپاهان؛ تارتار بالاخره از آزمون بزرگ سربلند بیرون آمد!",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T02:44:40Z",
+    "last_link": "https://s3.castbox.fm/76/26/11/2aadab4d36a61593c45075e7fa.MP3",
+    "last_title": "خطر لغو مجوز حرفه‌ای و شایعات نقل‌وانتقالاتی پرسپولیس",
     "max_length": 69,
     "median_length": 44,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/76/26/11/2aadab4d36a61593c45075e7fa.MP3",
+        "at": "2026-12-12T02:44:40Z",
+        "i": "https://s3.castbox.fm/88/7c/35/c1e62d41eb82ce593e4228048a.jpg",
+        "t": "خطر لغو مجوز حرفه‌ای و شایعات نقل‌وانتقالاتی پرسپولیس"
+      },
       {
         "a": "https://s3.castbox.fm/54/8c/de/81ba0548159dc73c0f1b5e902d.MP3",
         "at": "2026-12-05T01:11:57Z",
@@ -85287,15 +85293,15 @@
         "at": "2026-10-26T05:30:00Z",
         "i": "https://s3.castbox.fm/84/05/32/86270b41818f14eb2dc7cb35bd.jpg",
         "t": "پرسپولیس ۰-۱ فولاد | مشکل تارتار مقابل مدعیان چیست؟"
-      },
-      {
-        "a": "https://s3.castbox.fm/0d/f7/01/4adf0a492393dcac13e096f37b.MP3",
-        "at": "2026-10-20T10:06:38Z",
-        "i": "https://s3.castbox.fm/09/39/e1/b4fa254ab2983eeeff1ed80c23.jpg",
-        "t": "بررسی و تحلیل برد پرسپولیس ۳-۰ مس شهر بابک | سوپرگل صادقی و حواشی عجیب فوتبال ایران"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T02:44:40Z",
+        "i": "https://s3.castbox.fm/88/7c/35/c1e62d41eb82ce593e4228048a.jpg",
+        "link": "https://s3.castbox.fm/76/26/11/2aadab4d36a61593c45075e7fa.MP3",
+        "title": "خطر لغو مجوز حرفه‌ای و شایعات نقل‌وانتقالاتی پرسپولیس"
+      },
       {
         "at": "2026-12-05T01:11:57Z",
         "i": "https://s3.castbox.fm/01/0d/8c/2ee5ec48cd862d418f551b6900.jpg",
@@ -85307,12 +85313,6 @@
         "i": "https://s3.castbox.fm/86/02/cd/af00d443bab0dd649aceae5395.jpg",
         "link": "https://s3.castbox.fm/3f/9f/96/e95b704324a8c799a83f9ae50b.MP3",
         "title": "بررسی تساوی ۱-۱ پرسپولیس مقابل آلومینیوم در اراک | پیش‌بازی سپاهان"
-      },
-      {
-        "at": "2026-11-21T02:23:17Z",
-        "i": "https://s3.castbox.fm/7a/6b/df/96d95542a78c51739eae42d990.jpg",
-        "link": "https://s3.castbox.fm/0e/9e/b8/df603241ea98b7a5480fec107f.MP3",
-        "title": "بررسی برد ۳-۰ پرسپولیس مقابل پیکان؛ از «علیپور حیا کن» تا «علی آقای گل»!"
       }
     ],
     "recent_30d": [
@@ -85327,7 +85327,7 @@
       6,
       5,
       5,
-      4
+      5
     ],
     "status": "active"
   },
@@ -85617,8 +85617,8 @@
       }
     ],
     "recent_30d": [
-      0,
-      5,
+      1,
+      4,
       4,
       4,
       0,
