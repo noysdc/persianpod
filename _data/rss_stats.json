@@ -6520,8 +6520,8 @@
       0,
       4,
       8,
-      16,
-      18,
+      17,
+      17,
       10,
       0,
       0,
@@ -43513,10 +43513,10 @@
     "status": "active"
   },
   "jnaii-khoani": {
-    "avg_gap_days": 6.6,
+    "avg_gap_days": 6.7,
     "avg_length": 35,
     "episodes": 68,
-    "eps_365": 40,
+    "eps_365": 39,
     "eps_90": 0,
     "first_at": "2025-02-22",
     "first_year": 1403,
@@ -43598,7 +43598,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       2,
       3,
       0,
@@ -44295,8 +44295,8 @@
       0,
       0,
       0,
-      10,
-      3,
+      11,
+      2,
       3,
       0,
       6
@@ -124317,11 +124317,11 @@
       3,
       21,
       105,
-      87,
-      100,
+      88,
+      99,
       83,
-      71,
-      67
+      72,
+      66
     ],
     "status": "active"
   },
@@ -127171,19 +127171,25 @@
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
     "avg_length": 20,
-    "episodes": 452,
-    "eps_365": 256,
-    "eps_90": 94,
+    "episodes": 453,
+    "eps_365": 257,
+    "eps_90": 95,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/09/21",
-    "last_at": "2026-12-12T02:30:00Z",
-    "last_link": "https://youtu.be/IXhjCtbqFHg",
-    "last_title": "مدیتیشن عشق و پذیرش 🤍 |مدیتیشن قدردانی و صلح درون",
+    "last_at": "2026-12-12T16:30:00Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ad264c291d40ae0a561e8",
+    "last_title": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ad264c291d40ae0a561e8/media.mp3",
+        "at": "2026-12-12T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796919841267-524e6de9-7c8f-4cb9-ad25-ce5904928b3e.jpeg",
+        "t": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1a80e1f97b6287dce7395a/media.mp3",
         "at": "2026-12-12T02:30:00Z",
@@ -127225,15 +127231,15 @@
         "at": "2026-12-05T12:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796198874921-63e18248-193a-4f4a-a583-17656f83fd3c.jpeg",
         "t": "مدیتیشن| مدیتیشن رفع خستگی روز دریافت آرامش عمیق"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6ae97c2ca9e4dcb72542745b/media.mp3",
-        "at": "2026-12-03T17:09:08Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1793687886715-f1ec662b-0ab7-48ff-bdc4-5bbb1355acc1.jpeg",
-        "t": "جملات تاکیدی خواب عمیق آرامش قبل از خواب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796919841267-524e6de9-7c8f-4cb9-ad25-ce5904928b3e.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ad264c291d40ae0a561e8",
+        "title": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
+      },
       {
         "at": "2026-12-12T02:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796898682188-1e97b87b-2fe8-49c5-8c18-0e634729d525.jpeg",
@@ -127245,12 +127251,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1771953386067-08924db9-5f82-47f2-b6df-25145969149b.jpeg",
         "link": "https://shows.acast.com/tamrinemeditation/episodes/699ddd4f0e248fdc4f403267",
         "title": "مدیتیشن |مدیتیشن رهایی از کنترل و آرامش درونی"
-      },
-      {
-        "at": "2026-12-10T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1788613786667-2add4520-ecd6-4cb2-afc9-abae1d2e1a06.jpeg",
-        "link": "https://shows.acast.com/tamrinemeditation/episodes/6a9c14a20c72700615b77bb3",
-        "title": "جملات تاکیدی ثروت و فراوانی | باورهای پول‌ساز برای ذهن ناخودآگاه"
       }
     ],
     "recent_30d": [
@@ -127265,7 +127265,7 @@
       42,
       39,
       23,
-      32
+      33
     ],
     "status": "active"
   },
@@ -130526,10 +130526,10 @@
     "status": "stopped"
   },
   "zistn-ba-adbiat": {
-    "avg_gap_days": 15.2,
+    "avg_gap_days": 15.5,
     "avg_length": 15,
     "episodes": 51,
-    "eps_365": 25,
+    "eps_365": 24,
     "eps_90": 5,
     "first_at": "2025-08-05",
     "first_year": 1404,
@@ -130612,8 +130612,8 @@
     ],
     "recent_30d": [
       3,
-      2,
       3,
+      2,
       0,
       0,
       1,
