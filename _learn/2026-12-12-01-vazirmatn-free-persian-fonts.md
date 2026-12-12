@@ -34,9 +34,9 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 برای آشنایی با آثار و دریافت فایل‌ها، بهتر است از صفحه‌ها و مخزن رسمی پروژه استفاده کنید:
 
-- [وب‌سایت رسمی وزیرمتن](https://rastikerdar.github.io/vazirmatn/)
-- [مخزن رسمی وزیرمتن در GitHub](https://github.com/rastikerdar/vazirmatn)
-- [وزیرمتن در Google Fonts](https://fonts.google.com/specimen/Vazirmatn)
+- <a href="https://rastikerdar.github.io/vazirmatn/" target="_blank" rel="noopener noreferrer">وب‌سایت رسمی وزیرمتن</a>
+- <a href="https://github.com/rastikerdar/vazirmatn" target="_blank" rel="noopener noreferrer">مخزن رسمی وزیرمتن در GitHub</a>
+- <a href="https://fonts.google.com/specimen/Vazirmatn" target="_blank" rel="noopener noreferrer">وزیرمتن در Google Fonts</a>
 
 ## وزیرمتن چه ویژگی‌هایی دارد؟
 
@@ -50,7 +50,7 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 - مناسب برای وب‌سایت، اپلیکیشن، اسناد و طراحی‌های گرافیکی.
 - انتشار با مجوز SIL Open Font License در نسخه‌های مربوط به این مجوز.
 
-برای شروع، فایل فونت را از [بخش انتشار نسخه‌های رسمی وزیرمتن](https://github.com/rastikerdar/vazirmatn/releases) دریافت کنید و فایل مجوز همراه همان نسخه را نگه دارید.
+برای شروع، فایل فونت را از <a href="https://github.com/rastikerdar/vazirmatn/releases" target="_blank" rel="noopener noreferrer">بخش انتشار نسخه‌های رسمی وزیرمتن</a> دریافت کنید و فایل مجوز همراه همان نسخه را نگه دارید.
 
 ## آیا فونت هم کپی‌رایت دارد؟
 
@@ -78,9 +78,9 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 **یک ظرافت مهم:** مجوز OFL کپی‌رایت را حذف نمی‌کند؛ صاحب اثر همچنان صاحب حقوق اثر است و از طریق این مجوز، اجازه استفاده و بازتوزیع را با شرایط مشخص به دیگران می‌دهد. همچنین نسخه‌های قدیمی‌تر یک فونت ممکن است مجوز متفاوتی داشته باشند. همیشه فایل مجوز همان نسخه‌ای را که دریافت می‌کنید بررسی کنید.
 
 اسناد رسمی:
-- [متن و اطلاعات مجوز SIL OFL](https://openfontlicense.org/)
-- [پرسش‌های متداول رسمی OFL](https://openfontlicense.org/ofl-faq/)
-- [فایل مجوز در مخزن وزیرمتن](https://github.com/rastikerdar/vazirmatn/blob/master/OFL.txt)
+- <a href="https://openfontlicense.org/" target="_blank" rel="noopener noreferrer">متن و اطلاعات مجوز SIL OFL</a>
+- <a href="https://openfontlicense.org/ofl-faq/" target="_blank" rel="noopener noreferrer">پرسش‌های متداول رسمی OFL</a>
+- <a href="https://github.com/rastikerdar/vazirmatn/blob/master/OFL.txt" target="_blank" rel="noopener noreferrer">فایل مجوز در مخزن وزیرمتن</a>
 
 ## آیا استفاده از وزیرمتن برای پادکسترها رایگان است؟
 
@@ -103,101 +103,158 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 ### مقایسهٔ دیداری فونت‌ها
 
-برای اینکه تفاوت حال‌وهوای قلم‌ها فقط در حد توضیح متنی نماند، نمونهٔ یک عبارت یکسان را در چند خانواده ببینید. نمونهٔ وزیرمتن از فایل‌های خود پرشین‌پاد بارگذاری می‌شود؛ نمونه‌های استعداد و لاله‌زار از فونت‌های وب Google Fonts استفاده می‌کنند. اگر اتصال به سرویس گوگل در دسترس نباشد، ممکن است آن دو نمونه با فونت جایگزین مرورگر نمایش داده شوند.
+برای مقایسهٔ منصفانه، یک عبارت ثابت را در همهٔ نمونه‌ها می‌بینید. هر نمونه با فایل واقعی همان خانوادهٔ فونت رندر می‌شود؛ نه با فونت جایگزین یا تصویر شبیه‌سازی‌شده. فونت‌ها از فایل‌های رسمی پروژه‌ها بارگذاری می‌شوند. اگر دسترسی مرورگر به مخزن‌های GitHub برقرار نباشد، ممکن است فونت مربوط بارگذاری نشود و مرورگر از فونت جایگزین استفاده کند.
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@400;700&family=Lalezar&display=swap');
 @font-face {
-  font-family: 'PersianPod Vazirmatn';
+  font-family: 'PP Vazirmatn';
   src: url('/assets/fonts/Vazirmatn-RD-Regular.woff2') format('woff2');
   font-weight: 400;
-  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'PersianPod Vazirmatn';
+  font-family: 'PP Vazirmatn';
   src: url('/assets/fonts/Vazirmatn-RD-Bold.woff2') format('woff2');
   font-weight: 700;
-  font-style: normal;
   font-display: swap;
 }
-.font-specimens {
+@font-face {
+  font-family: 'PP Sahel';
+  src: url('https://raw.githubusercontent.com/rastikerdar/sahel-font/master/dist/Sahel.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Shabnam';
+  src: url('https://raw.githubusercontent.com/rastikerdar/shabnam-font/master/dist/Shabnam.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Samim';
+  src: url('https://raw.githubusercontent.com/rastikerdar/samim-font/master/dist/Samim.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Gandom';
+  src: url('https://raw.githubusercontent.com/rastikerdar/gandom-font/master/dist/Gandom.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Estedad';
+  src: url('https://raw.githubusercontent.com/aminabedi68/Estedad/master/fonts/webfonts/Estedad[wght].woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Lalezar';
+  src: url('https://raw.githubusercontent.com/BornaIz/Lalezar/master/fonts/webfonts/Lalezar-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+.pp-font-specimens {
   direction: rtl;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
   gap: 12px;
   margin: 1.25rem 0 1.5rem;
 }
-.font-specimen {
+.pp-font-specimen {
   border: 1px solid var(--border-color, #ddd);
   border-radius: 14px;
-  padding: 16px;
+  padding: 15px;
   background: var(--card-bg, rgba(127,127,127,.045));
   min-width: 0;
 }
-.font-specimen-name { font-size: .88rem; font-weight: 700; margin-bottom: 12px; }
-.font-specimen-sample { font-size: 1.55rem; line-height: 1.9; margin: 0 0 8px; }
-.font-specimen-note { font-size: .78rem; opacity: .72; margin: 0; }
-.font-vazir { font-family: 'PersianPod Vazirmatn', sans-serif; }
-.font-estedad { font-family: 'Estedad', sans-serif; }
-.font-lalezar { font-family: 'Lalezar', sans-serif; }
+.pp-font-specimen-name { font-size: .88rem; font-weight: 700; margin-bottom: 10px; }
+.pp-font-specimen-sample { font-size: 1.45rem; line-height: 1.9; margin: 0 0 8px; font-weight: 400; }
+.pp-font-specimen-note { font-size: .78rem; opacity: .75; margin: 0; line-height: 1.8; }
+.pp-vazir { font-family: 'PP Vazirmatn', sans-serif; }
+.pp-estedad { font-family: 'PP Estedad', sans-serif; }
+.pp-sahel { font-family: 'PP Sahel', sans-serif; }
+.pp-shabnam { font-family: 'PP Shabnam', sans-serif; }
+.pp-samim { font-family: 'PP Samim', sans-serif; }
+.pp-gandom { font-family: 'PP Gandom', sans-serif; }
+.pp-lalezar { font-family: 'PP Lalezar', sans-serif; }
 </style>
 
-<div class="font-specimens">
-  <div class="font-specimen">
-    <div class="font-specimen-name">وزیرمتن · Vazirmatn</div>
-    <p class="font-specimen-sample font-vazir">روایت، وقتی شنیدنی‌تر می‌شود</p>
-    <p class="font-specimen-note font-vazir">خوانا و متعادل؛ مناسب متن و رابط کاربری</p>
+<div class="pp-font-specimens">
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">وزیرمتن · Vazirmatn</div>
+    <p class="pp-font-specimen-sample pp-vazir">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-vazir">خنثی، امروزی و خوانا؛ مناسب متن و رابط کاربری</p>
   </div>
-  <div class="font-specimen">
-    <div class="font-specimen-name">استعداد · Estedad</div>
-    <p class="font-specimen-sample font-estedad">روایت، وقتی شنیدنی‌تر می‌شود</p>
-    <p class="font-specimen-note font-estedad">خانواده‌ای متنوع برای متن و تیتر</p>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">استعداد · Estedad</div>
+    <p class="pp-font-specimen-sample pp-estedad">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-estedad">خانوادهٔ متنوع با وزن‌های متعدد</p>
   </div>
-  <div class="font-specimen">
-    <div class="font-specimen-name">لاله‌زار · Lalezar</div>
-    <p class="font-specimen-sample font-lalezar">روایت، وقتی شنیدنی‌تر می‌شود</p>
-    <p class="font-specimen-note font-lalezar">نمایشی و پرشخصیت؛ مناسب عنوان و پوستر</p>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">ساحل · Sahel</div>
+    <p class="pp-font-specimen-sample pp-sahel">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-sahel">فرمی جمع‌وجور و مدرن</p>
+  </div>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">شبنم · Shabnam</div>
+    <p class="pp-font-specimen-sample pp-shabnam">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-shabnam">نرم و هندسی با حس دوستانه</p>
+  </div>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">صمیم · Samim</div>
+    <p class="pp-font-specimen-sample pp-samim">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-samim">ساده و مناسب خواندن متن</p>
+  </div>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">گندم · Gandom</div>
+    <p class="pp-font-specimen-sample pp-gandom">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-gandom">گرم و گرد؛ مناسب طراحی‌های صمیمی</p>
+  </div>
+  <div class="pp-font-specimen">
+    <div class="pp-font-specimen-name">لاله‌زار · Lalezar</div>
+    <p class="pp-font-specimen-sample pp-lalezar">روایت، وقتی شنیدنی‌تر می‌شود</p>
+    <p class="pp-font-specimen-note pp-lalezar">نمایشی و پرشخصیت؛ مناسب تیتر و پوستر</p>
   </div>
 </div>
 
-این مقایسه برای دیدن تفاوت فرم حروف و حس کلی فونت‌هاست؛ نمایش نهایی ممکن است با توجه به بارگذاری فونت و مرورگر کمی فرق کند. برای مقایسهٔ دقیق‌تر، بهتر است فایل رسمی هر فونت را دریافت و در نرم‌افزار طراحی خودتان کنار هم امتحان کنید.
+در این مقایسه، متن و اندازهٔ نمونه‌ها یکسان است تا تفاوت شکل حروف بهتر دیده شود. وزن فایل‌های اصلی در همهٔ نمونه‌ها Regular است؛ لاله‌زار یک وزن نمایشی دارد. برای انتخاب نهایی، علاوه بر ظاهر، خوانایی در اندازهٔ واقعی کاور یا صفحه را هم آزمایش کنید.
 
 ### استعداد (Estedad)
 
 استعداد خانواده‌فونتی متغیر با ظاهر امروزی است و برای رابط کاربری، وب و متن‌های دیجیتال گزینه‌ای قابل بررسی به شمار می‌رود.
 
-[مخزن رسمی استعداد در GitHub](https://github.com/aminabedi68/Estedad)
+<a href="https://github.com/aminabedi68/Estedad" target="_blank" rel="noopener noreferrer">مخزن رسمی استعداد در GitHub</a>
 
 ### ساحل (Sahel)
 
 ساحل از فونت‌های فارسی توسعه‌یافته توسط صابر راستی‌کردار است. ظاهر نرم و متعادل آن می‌تواند برای متن و رابط کاربری مناسب باشد.
 
-[مخزن رسمی ساحل](https://github.com/rastikerdar/sahel-font)
+<a href="https://github.com/rastikerdar/sahel-font" target="_blank" rel="noopener noreferrer">مخزن رسمی ساحل</a>
 
 ### شبنم (Shabnam)
 
 شبنم حال‌وهوایی نرم‌تر و گردتر دارد و برای طراحی‌هایی که می‌خواهند دوستانه‌تر به نظر برسند، ارزش امتحان کردن دارد.
 
-[مخزن رسمی شبنم](https://github.com/rastikerdar/shabnam-font)
+<a href="https://github.com/rastikerdar/shabnam-font" target="_blank" rel="noopener noreferrer">مخزن رسمی شبنم</a>
 
 ### صمیم (Samim)
 
 صمیم نیز از پروژه‌های صابر راستی‌کردار است و ظاهر صمیمی‌تری دارد؛ می‌توانید آن را برای نوشته‌های کوتاه و محتوای دیجیتال آزمایش کنید.
 
-[مخزن رسمی صمیم](https://github.com/rastikerdar/samim-font)
+<a href="https://github.com/rastikerdar/samim-font" target="_blank" rel="noopener noreferrer">مخزن رسمی صمیم</a>
 
 ### گندم (Gandom)
 
 گندم گزینه‌ای با حال‌وهوای متفاوت و مناسب بررسی برای طراحی‌های نوشتاری و روایی است.
 
-[مخزن رسمی گندم](https://github.com/rastikerdar/gandom-font)
+<a href="https://github.com/rastikerdar/gandom-font" target="_blank" rel="noopener noreferrer">مخزن رسمی گندم</a>
 
 ### لاله‌زار (Lalezar)
 
 لاله‌زار بیشتر یک فونت نمایشی و تیترمحور است تا فونتی برای متن طولانی؛ می‌تواند برای پوستر و عنوان‌های درشت جذاب باشد.
 
-[مخزن پروژه لاله‌زار](https://github.com/BornaIz/Lalezar)
+<a href="https://github.com/BornaIz/Lalezar" target="_blank" rel="noopener noreferrer">مخزن پروژه لاله‌زار</a>
 
 ## برای پادکست کدام فونت را انتخاب کنیم؟
 
@@ -235,8 +292,8 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 برای پیدا کردن گزینه‌های بیشتر می‌توانید مجموعه‌های گردآوری‌شده فونت‌های فارسی را بررسی کنید. این فهرست‌ها برای کشف پروژه‌ها مفیدند، اما مرجع نهایی مجوز نیستند؛ برای اطمینان باید به مخزن اصلی هر فونت مراجعه کنید.
 
-- [مجموعه فونت‌های فارسی در GitHub](https://github.com/alr-rashidi/Awesome-Persian-Fonts)
-- [Google Fonts](https://fonts.google.com/?subset=arabic)
+- <a href="https://github.com/alr-rashidi/Awesome-Persian-Fonts" target="_blank" rel="noopener noreferrer">مجموعه فونت‌های فارسی در GitHub</a>
+- <a href="https://fonts.google.com/?subset=arabic" target="_blank" rel="noopener noreferrer">Google Fonts</a>
 
 ## حرف آخر
 
@@ -254,17 +311,17 @@ image_credit: "تصویرسازی اختصاصی پرشین‌پاد"
 
 ### منابع و اسناد
 
-- [وب‌سایت رسمی وزیرمتن](https://rastikerdar.github.io/vazirmatn/)
-- [مخزن رسمی وزیرمتن و مستندات پروژه](https://github.com/rastikerdar/vazirmatn)
-- [وزیرمتن در Google Fonts](https://fonts.google.com/specimen/Vazirmatn)
-- [مجوز SIL Open Font License](https://openfontlicense.org/)
-- [پرسش‌های متداول رسمی OFL](https://openfontlicense.org/ofl-faq/)
-- [فونت استعداد](https://github.com/aminabedi68/Estedad)
-- [فونت ساحل](https://github.com/rastikerdar/sahel-font)
-- [فونت شبنم](https://github.com/rastikerdar/shabnam-font)
-- [فونت صمیم](https://github.com/rastikerdar/samim-font)
-- [فونت گندم](https://github.com/rastikerdar/gandom-font)
-- [فونت لاله‌زار](https://github.com/BornaIz/Lalezar)
-- [مجموعه فونت‌های فارسی در GitHub](https://github.com/alr-rashidi/Awesome-Persian-Fonts)
+- <a href="https://rastikerdar.github.io/vazirmatn/" target="_blank" rel="noopener noreferrer">وب‌سایت رسمی وزیرمتن</a>
+- <a href="https://github.com/rastikerdar/vazirmatn" target="_blank" rel="noopener noreferrer">مخزن رسمی وزیرمتن و مستندات پروژه</a>
+- <a href="https://fonts.google.com/specimen/Vazirmatn" target="_blank" rel="noopener noreferrer">وزیرمتن در Google Fonts</a>
+- <a href="https://openfontlicense.org/" target="_blank" rel="noopener noreferrer">مجوز SIL Open Font License</a>
+- <a href="https://openfontlicense.org/ofl-faq/" target="_blank" rel="noopener noreferrer">پرسش‌های متداول رسمی OFL</a>
+- <a href="https://github.com/aminabedi68/Estedad" target="_blank" rel="noopener noreferrer">فونت استعداد</a>
+- <a href="https://github.com/rastikerdar/sahel-font" target="_blank" rel="noopener noreferrer">فونت ساحل</a>
+- <a href="https://github.com/rastikerdar/shabnam-font" target="_blank" rel="noopener noreferrer">فونت شبنم</a>
+- <a href="https://github.com/rastikerdar/samim-font" target="_blank" rel="noopener noreferrer">فونت صمیم</a>
+- <a href="https://github.com/rastikerdar/gandom-font" target="_blank" rel="noopener noreferrer">فونت گندم</a>
+- <a href="https://github.com/BornaIz/Lalezar" target="_blank" rel="noopener noreferrer">فونت لاله‌زار</a>
+- <a href="https://github.com/alr-rashidi/Awesome-Persian-Fonts" target="_blank" rel="noopener noreferrer">مجموعه فونت‌های فارسی در GitHub</a>
 
 *این مقاله برای آشنایی و راهنمایی عمومی تهیه شده است و جایگزین مشاوره حقوقی نیست. شرایط مجوز هر فونت را از منبع اصلی و برای همان نسخه‌ای که دریافت می‌کنید بررسی کنید.*
