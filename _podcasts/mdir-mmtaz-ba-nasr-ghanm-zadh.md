@@ -26,10 +26,9 @@ published: true
 مدیر ممتاز پادکستی است که در آن به سفر تبدیل شدن از کارآفرین به یک مدیر عالی (مدیرعامل حرفه‌ای) و سپس رهبر پرداخته می‌شود. در فصل یکم به راه‌اندازی و مفاهیم استارتاپ ها و کارآفرینی پرداخته می‌شود
 
 ## تازه‌ترین قسمت‌ها
-
-- E51- Reza Malekzadeh - Partech | ساخت پلی از اروپا یه آمریکا برای استارتاپ‌ها
-- E50- Mona Hatami - IBM | پاگذاری به عرصه‌ی داده‌ها و هوش مصنوعی
-- E49- Saman Sahraei - SORSYS | استارتاپی که در پس‌زمینه‌ی کارخانه‌ها اثر می‌گذارد
+- [E51- Reza Malekzadeh - Partech | ساخت پلی از اروپا یه آمریکا برای استارتاپ‌ها](https://s3.castbox.fm/78/3d/e9/aff695424d880443dd840cff52.m4a){:target="_blank" rel="noopener"}
+- [E50- Mona Hatami - IBM | پاگذاری به عرصه‌ی داده‌ها و هوش مصنوعی](https://s3.castbox.fm/ee/fd/29/d2af5c4054b3ed4ef420fcea27.m4a){:target="_blank" rel="noopener"}
+- [E49- Saman Sahraei - SORSYS | استارتاپی که در پس‌زمینه‌ی کارخانه‌ها اثر می‌گذارد](https://s3.castbox.fm/9f/b6/09/dc5fe140b7a794356030993980.m4a){:target="_blank" rel="noopener"}
 
 ---
 

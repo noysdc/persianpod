@@ -26,10 +26,9 @@ published: true
 تقدیم به پرودگار جهان ها در داستانهای مقدس، داستانهایی از کتاب مقدس را می شنوید. توضیح: این داستانها بر اساس ترجمه تفسیری و با بیان ساده روایت شده اند و اصل متون در کانال تلگرام قرار داده شده است. سایر صفحات اجتماعی داستانهای مقدس را در لینک زیر دنبال کنید: zil.ink/dastanhayemoghadas?v=1
 
 ## تازه‌ترین قسمت‌ها
-
+- [قوم اسرائیل از کجا آمد؟](https://podcasters.spotify.com/pod/show/dastanhaye-moghadas/episodes/ep-e3o7jme){:target="_blank" rel="noopener"}
 - [اپیزود 54: مرگ خاندان اخاب و کشته شدن پیروان بعل](https://podcasters.spotify.com/pod/show/dastanhaye-moghadas/episodes/54-e2roqfi){:target="_blank" rel="noopener"}
 - [اپیزود 53: دوم پادشاهان باب نهم](https://podcasters.spotify.com/pod/show/dastanhaye-moghadas/episodes/53-e2pjhk6){:target="_blank" rel="noopener"}
-- [اپیزود 52: قحطی در سامره](https://podcasters.spotify.com/pod/show/dastanhaye-moghadas/episodes/52-e2ifse8){:target="_blank" rel="noopener"}
 
 ---
 

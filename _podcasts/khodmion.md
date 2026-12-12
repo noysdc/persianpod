@@ -26,7 +26,6 @@ published: true
 جمعه‌ها مستند-پادکست «خودمیون» جاییه برای گفت‌وگوهای بی‌واسطه، صمیمی و بی‌سانسور میان دوستان، جایی که هر قسمت مثل نشستن کنارهمه؛ حرف‌هایی درباره زندگی، خاطرات، مهاجرت، تنهایی، دلبستگی، هنر، روان‌شناسی و چیزهایی که معمولاً گفته نمی‌شن. ما توی «خودمیون» دنبال جواب نیستیم، دنبال شنیدن، تجربه کردن و شریک شدن در حال و هوای همدیگه‌ایم. بیا بشین پیش ما توی همون فضا با هم تجربه کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 51 - از کوبریک تا اسلش](https://podcasters.spotify.com/pod/show/farazbm/episodes/Episode-51---e39brhn){:target="_blank" rel="noopener"}
 - [Episode 50 - امیدهای جوانی](https://podcasters.spotify.com/pod/show/farazbm/episodes/Episode-50---e3923dm){:target="_blank" rel="noopener"}
 - [Episode 49 - پس‌باد زندگی](https://podcasters.spotify.com/pod/show/farazbm/episodes/Episode-49---e38okt7){:target="_blank" rel="noopener"}
