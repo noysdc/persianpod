@@ -127,10 +127,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
-  "drs-gftarhai-ghraan": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://s3.ir-thr-at1.arvanstorage.com/podcasts-quran/rt-quran.rss"
-  },
   "farks-ba-aitska": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/itscabrokers/feed.xml"
@@ -152,7 +148,7 @@
     "rss": "https://falsafidan.com/feed/"
   },
   "galri-film": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
@@ -162,10 +158,6 @@
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "han": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://rss.audiyacreators.one/cmispceibuk0wxtn1k1lx"
   },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -194,10 +186,6 @@
   "khatrh-angiz": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/category/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2/feed"
-  },
-  "kif-pol": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://www.omnycontent.com/d/playlist/05c002e0-37f2-42b5-a34d-b38c00523ad5/e53cb592-a850-4301-be13-b4290114a207/4aa88480-e187-40df-9128-b4290114a37f/podcast.rss"
   },
   "kit-aahng": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
@@ -255,10 +243,6 @@
     "error": "RuntimeError: HTTP 509 (Bandwidth Limit Exceeded) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://sinasharifzadeh.com/category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%DB%8C/feed/"
   },
-  "mimmpodcast": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://rss.audiyacreators.one/cmhwe10fp49z7yriygrn1"
-  },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
@@ -274,10 +258,6 @@
   "mozik-trki": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://www.aharri.ir/category/%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C/feed/"
-  },
-  "mtaors": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://feeds.simplecast.com/U4MnbHBx"
   },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -303,14 +283,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
   },
-  "podcast-dats": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://rss.audiyacreators.one/cmirr88fetztwmiq39efe"
-  },
-  "podcast-farsi-fikshn-fiction-podcast": {
-    "error": "RuntimeError: HTTP 504 (Gateway Time-out) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j"
-  },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
@@ -322,10 +294,6 @@
   "podcast-hai-aamozshi": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://www.zabanyaar.ir/category/english-podcast/feed"
-  },
-  "podcast-jor-digr": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://feeds.simplecast.com/ikkk3ru_"
   },
   "podcast-khakstri-roan": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -354,10 +322,6 @@
   "podcast-satori": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
-  },
-  "podcast-shrgh": {
-    "error": "RuntimeError: HTTP 504 (Gateway Time-out) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://feeds.simplecast.com/OoPuDm3E"
   },
   "podcast-zist-ngah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
