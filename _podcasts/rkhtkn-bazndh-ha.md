@@ -27,9 +27,9 @@ published: true
 بازنده‌ها باهمن! برنده‌ها تنهانکاری از: بهزاد عمرانی تهیه کننده: سیاوش صفاریان‌پور
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود شماره سی و پنج - رختکن بازنده‌ها - بازنده: مونا مهرجویی](https://www.spreaker.com/episode/apyzwd-shmarh-sy-w-pnj-rkhtkn-bazndh-ha-bazndh-mwna-mhrjwyy--76994463){:target="_blank" rel="noopener"}
 - [اپیزود شماره سی و چهار - رختکن بازنده‌ها - بازنده: تارا محسنی‌کیا](https://www.spreaker.com/episode/apyzwd-shmarh-sy-w-chhar-rkhtkn-bazndh-ha-bazndh-tara-mhsny-kya--76389529){:target="_blank" rel="noopener"}
 - [اپیزود شماره ۳۳ -رختکن بازنده‌ها-بازنده: علی‌رضا رحیمی](https://www.spreaker.com/episode/apyzwd-shmarh-33-rkhtkn-bazndh-ha-bazndh-ly-rda-rhymy--76055322){:target="_blank" rel="noopener"}
-- [اپیزود شماره سی و دو - رختکن بازنده‌ها - بازنده: پروین عمرانی](https://www.spreaker.com/episode/apyzwd-shmarh-sy-w-dw-rkhtkn-bazndh-ha-bazndh-prwyn-mrany--73938746){:target="_blank" rel="noopener"}
 
 ---
 

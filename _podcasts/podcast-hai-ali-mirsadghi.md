@@ -25,9 +25,9 @@ published: true
 روانشناس و برنده مقام دوم کتاب های خودیاری جهان
 
 ## تازه‌ترین قسمت‌ها
+- [اکت کست : قسمت سوم](https://s3.castbox.fm/e6/1b/ab/31fded44fc96917cfc4e7a564d.mp3){:target="_blank" rel="noopener"}
 - [اکت کست : قسمت دوم](https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3){:target="_blank" rel="noopener"}
 - [اکت کست : قسمت اول](https://s3.castbox.fm/df/8a/59/93cdfc4338b8faf8a1db6b12ea.mp3){:target="_blank" rel="noopener"}
-- [زندگی در شرایط ابهام|قسمت نخست-مواجهه با هیجانات](https://s3.castbox.fm/b1/c1/51/8c5e774a319f0e711bd786a5fb.mp3){:target="_blank" rel="noopener"}
 
 ---
 

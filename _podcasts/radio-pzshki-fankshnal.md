@@ -27,9 +27,9 @@ published: true
 رویکردی علمی که به جای سرکوب علائم، به دنبال کشف و رفع عدم تعادل‌های اصلی در بدن است
 
 ## تازه‌ترین قسمت‌ها
-- [قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-88%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/){:target="_blank" rel="noopener"}
-- [قسمت 87:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 9 ابان](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-87%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/){:target="_blank" rel="noopener"}
-- [قسمت 86: مدیریت دیابت با متخصصین کتونیا: خانم پورمومنی](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-86-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%ae/){:target="_blank" rel="noopener"}
+- [قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-92%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%ae%d8%a7/){:target="_blank" rel="noopener"}
+- [قسمت 91: مدیریت دیابت با متخصصین کتونیا: آقای تقی زاده 5آذر](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-91-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%a2/){:target="_blank" rel="noopener"}
+- [قسمت 90: مدیریت دیابت با متخصصین کتونیا: دکتر هاشمی 28آبان](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-90-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%af/){:target="_blank" rel="noopener"}
 
 ---
 

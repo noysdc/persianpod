@@ -27,9 +27,9 @@ published: true
 اینجا شعرهای فروغ فرخ‌زاد را با صدای خودش خواهیم شنید.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzkبرای تبلیغات صوتی و اسپانسرینگ پادکست‌های فارسی، به شنوتو مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-- [مصاحبه با فروغ فرخ‌زاد | پالایش شده](https://shenoto.com/album/podcast/1801643/%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87%20%D8%A8%D8%A7%20%D9%81%D8%B1%D9%88%D8%BA%20%D9%81%D8%B1%D8%AE%E2%80%8C%D8%B2%D8%A7%D8%AF%20%7C%20%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4%20%D8%B4%D8%AF%D9%87){:target="_blank" rel="noopener"}
-- [فروغ فرخ‌زاد | ایمان بیاوریم به آغاز فصل سرد (کامل)](https://shenoto.com/album/podcast/1136461/%D9%81%D8%B1%D9%88%D8%BA%20%D9%81%D8%B1%D8%AE%E2%80%8C%D8%B2%D8%A7%D8%AF%20%7C%20%D8%A7%DB%8C%D9%85%D8%A7%D9%86%20%D8%A8%DB%8C%D8%A7%D9%88%D8%B1%DB%8C%D9%85%20%D8%A8%D9%87%20%D8%A2%D8%BA%D8%A7%D8%B2%20%D9%81%D8%B5%D9%84%20%D8%B3%D8%B1%D8%AF%20%28%DA%A9%D8%A7%D9%85%D9%84%29){:target="_blank" rel="noopener"}
-- [فروغ فرخ‌زاد | عروسک کوکی | بدون سانسور](https://shenoto.com/album/podcast/1070205/%D9%81%D8%B1%D9%88%D8%BA%20%D9%81%D8%B1%D8%AE%E2%80%8C%D8%B2%D8%A7%D8%AF%20%7C%20%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%20%DA%A9%D9%88%DA%A9%DB%8C%20%7C%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%B3%D8%A7%D9%86%D8%B3%D9%88%D8%B1){:target="_blank" rel="noopener"}
+- [مصاحبه با فروغ فرخ‌زاد | پالایش شده](https://play.rabt.host/podcast/6864c5eb-af95-4275-8b7b-746634a0cedb/episode/ee0345d0-591d-488b-937d-a596354a97b6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فروغ فرخ‌زاد | ایمان بیاوریم به آغاز فصل سرد (کامل)](https://play.rabt.host/podcast/6864c5eb-af95-4275-8b7b-746634a0cedb/episode/f4859db1-5cd6-4363-801c-cc8a5568ea61/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فروغ فرخ‌زاد | عروسک کوکی | بدون سانسور](https://play.rabt.host/podcast/6864c5eb-af95-4275-8b7b-746634a0cedb/episode/791a8b1b-daa8-48d3-8930-0023658f4b11/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

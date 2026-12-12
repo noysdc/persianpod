@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [احمد شاملو | چه بی‌تابانه می‌خواهمت](https://shows.acast.com/sedaye-shaer/episodes/691458a17728b8766c383312){:target="_blank" rel="noopener"}
-- [فخرالدین مزارعی | زمان‌لرزه](https://shows.acast.com/sedaye-shaer/episodes/691c22b9589629f7d6b27901){:target="_blank" rel="noopener"}
-- [احمد شاملو | سرود آشنایی | با صدای آیدا](https://shows.acast.com/sedaye-shaer/episodes/691c224367ed28baec0eed9e){:target="_blank" rel="noopener"}
+- [مهدی اخوان ثالث | لحظه‌ی دیدار نزدیک است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86501624-f57c-4366-a3a0-4450f3fbab5f/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [محمدعلی جمال‌زاده | در ستایش عشق](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fbf4769e-1dee-4042-a112-14259bf3ed8f/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [یدالله رویایی | از دوستت دارم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/bb8cf336-0ac5-4889-ae6f-1bad55447859/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
 

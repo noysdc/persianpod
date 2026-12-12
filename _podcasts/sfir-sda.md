@@ -26,9 +26,9 @@ published: true
 سفیر صدا تقدیم می کند دوست عزیز اگر به این سبک پادکست ها علاقمند هستین ، ممنون میشم با فالو و لایک خودتون به من انرژی بدین و همچنین ممنون میشم نظرات خودتون رو واسم زیر همین ویدئو کامنت کنید. گوینده : سارا سمنانی
 
 ## تازه‌ترین قسمت‌ها
+- [قصه : اسکندر کبیر و سرزمین طلا](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3u3gld){:target="_blank" rel="noopener"}
 - [قصه: آستر رویه رو نگه میداره، نه رویه آستر رو](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3tk66h){:target="_blank" rel="noopener"}
 - [افسانه : دختر نارنج و ترنج](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3t5pcd){:target="_blank" rel="noopener"}
-- [افسانه : هفت خواهر که بی تقصیر طلاقشان دادن و ساربان بی نوا](https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3spci6){:target="_blank" rel="noopener"}
 
 ---
 
