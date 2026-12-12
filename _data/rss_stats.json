@@ -20481,8 +20481,8 @@
       1,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       0,
@@ -79175,21 +79175,27 @@
     "status": "active"
   },
   "podcast-dndanpzshki-bistori": {
-    "avg_gap_days": 11.2,
-    "avg_length": 81,
-    "episodes": 142,
-    "eps_365": 32,
-    "eps_90": 14,
+    "avg_gap_days": 11.1,
+    "avg_length": 80,
+    "episodes": 143,
+    "eps_365": 33,
+    "eps_90": 15,
     "first_at": "2022-08-24",
     "first_year": 1401,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T17:27:23Z",
-    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori136",
-    "last_title": "بیستوری ۱۳۶| سپنج ۴| پرونده دندانپزشکی در ادبیات داستانی",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T07:02:06Z",
+    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori137",
+    "last_title": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی",
     "max_length": 141,
     "median_length": 72,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b1cf16fdec3a773eddc5577/media.mp3",
+        "at": "2026-12-12T07:02:06Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797058715935-74dfb5c6-aa91-4c4d-95a4-0beb659e2024.jpeg",
+        "t": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b12f7fb1f77d4a315d3f8d4/media.mp3",
         "at": "2026-12-04T17:27:23Z",
@@ -79231,15 +79237,15 @@
         "at": "2026-11-01T19:20:22Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1793560775055-d1d95527-8faf-40cd-a65d-7ee29ad629a1.jpeg",
         "t": "بیستوری ۱۳۱| نازنین ادیبی بخش اول: از مترجم مهرآرابن تا مدیرعامل اشترومن خاورمیانه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6ade5fc851584c74d32cec5c/media.mp3",
-        "at": "2026-10-25T20:00:07Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1792958356575-167fcd55-ff7b-4bb9-b28d-bda6248d313d.jpeg",
-        "t": "بیستوری ۱۲۹| سپنج۲| پرونده دندانپزشکی در سینما"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T07:02:06Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797058715935-74dfb5c6-aa91-4c4d-95a4-0beb659e2024.jpeg",
+        "link": "https://shows.acast.com/bistoori/episodes/bistoori137",
+        "title": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی"
+      },
       {
         "at": "2026-12-04T17:27:23Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796405185328-f11e50e9-fba9-420a-a646-dc50e1b80cf5.jpeg",
@@ -79251,12 +79257,6 @@
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796208848363-957caf73-ae07-44e0-ab91-43873b29e41d.jpeg",
         "link": "https://shows.acast.com/bistoori/episodes/bistoori135",
         "title": "بیستوری ۱۳۵| دکتر احمد حائریان؛ بنیانگذار دانشکده دندانپزشکی یزد"
-      },
-      {
-        "at": "2026-11-21T09:55:19Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1795254869482-2e0f4113-0178-403b-9838-543e002d6ea7.jpeg",
-        "link": "https://shows.acast.com/bistoori/episodes/bistoori134",
-        "title": "بیستوری ۱۳۴| سپنج ۳| با حضور فیروزه گلسرخی و افشین قناد"
       }
     ],
     "recent_30d": [
@@ -79271,7 +79271,7 @@
       3,
       3,
       6,
-      5
+      6
     ],
     "status": "active"
   },
