@@ -27,9 +27,9 @@ published: true
 جایی برای شنیدن قصه ها و افسانه های ایران و جهان
 
 ## تازه‌ترین قسمت‌ها
+- [فرامرزنامه](https://www.youtube.com/watch?v=Mu2_QwxOit4){:target="_blank" rel="noopener"}
 - [دختر رستم](https://www.youtube.com/watch?v=g3lQYPViV1Y){:target="_blank" rel="noopener"}
 - [یزدگرد و بهرام](https://www.youtube.com/watch?v=9cUcpiubcWA){:target="_blank" rel="noopener"}
-- [بهرام گور و هفت پیکر](https://www.youtube.com/watch?v=3XnKRRqvpiI%26t=1s){:target="_blank" rel="noopener"}
 
 ---
 
