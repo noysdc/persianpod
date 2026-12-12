@@ -27,9 +27,9 @@ published: true
 اینجا شعرهای نیما یوشیج را با هم می‌شنویم.این پادکست بخشی از پادکست «شعر با صدای شاعر» است. جایی که در آن شعرهای معاصر با صدای شاعر منتشر می‌شود.برای دانلود شعرها به کانال تلگرام ما مراجعه کنید: t.me/schahrouzkپوستر کاور اصلی پادکست از Citoreh
 
 ## تازه‌ترین قسمت‌ها
-- [نیما یوشیج | نام بعضی نفرات | صدای احمد کیایی](https://shenoto.com/album/podcast/1223373/%D9%86%DB%8C%D9%85%D8%A7%20%DB%8C%D9%88%D8%B4%DB%8C%D8%AC%20%7C%20%D9%86%D8%A7%D9%85%20%D8%A8%D8%B9%D8%B6%DB%8C%20%D9%86%D9%81%D8%B1%D8%A7%D8%AA%20%7C%20%D8%B5%D8%AF%D8%A7%DB%8C%20%D8%A7%D8%AD%D9%85%D8%AF%20%DA%A9%DB%8C%D8%A7%DB%8C%DB%8C){:target="_blank" rel="noopener"}
-- [نیما یوشیج | مردگان موت](https://shenoto.com/album/podcast/473824/%D9%86%DB%8C%D9%85%D8%A7%20%DB%8C%D9%88%D8%B4%DB%8C%D8%AC%20%7C%20%D9%85%D8%B1%D8%AF%DA%AF%D8%A7%D9%86%20%D9%85%D9%88%D8%AA){:target="_blank" rel="noopener"}
-- [نیما یوشیج | لکه‌دارِ صبح](https://shenoto.com/album/podcast/395000/%D9%86%DB%8C%D9%85%D8%A7%20%DB%8C%D9%88%D8%B4%DB%8C%D8%AC%20%7C%20%D9%84%DA%A9%D9%87%E2%80%8C%D8%AF%D8%A7%D8%B1%D9%90%20%D8%B5%D8%A8%D8%AD){:target="_blank" rel="noopener"}
+- [نیما یوشیج | نام بعضی نفرات | صدای احمد کیایی](https://play.rabt.host/podcast/b993d6de-a9fd-4077-b720-17f1cd9c35f3/episode/1f2d4ed1-79cc-4733-bca0-a48a2fcd0d46/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [نیما یوشیج | مردگان موت](https://play.rabt.host/podcast/b993d6de-a9fd-4077-b720-17f1cd9c35f3/episode/f6d65f60-252a-42e3-b723-1dde519d6d29/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [نیما یوشیج | لکه‌دارِ صبح](https://play.rabt.host/podcast/b993d6de-a9fd-4077-b720-17f1cd9c35f3/episode/b7823f39-174c-4f56-b6d8-a2071038e401/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
