@@ -39941,21 +39941,27 @@
     "status": "stopped"
   },
   "hri-patr-ba-lomos": {
-    "avg_gap_days": 31.8,
-    "avg_length": 92,
-    "episodes": 211,
-    "eps_365": 12,
-    "eps_90": 2,
+    "avg_gap_days": 30.3,
+    "avg_length": 89,
+    "episodes": 212,
+    "eps_365": 13,
+    "eps_90": 3,
     "first_at": "2021-02-25",
     "first_year": 1399,
-    "last": "1405/09/07",
-    "last_at": "2026-11-28T14:10:28Z",
-    "last_link": "https://wzrcnt.com/lumos_s7e16",
-    "last_title": "یادگاران مرگ – فصل ۱۶: گادریکس هالو",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T13:30:00Z",
+    "last_link": "https://wzrcnt.com/lumos_s7e17",
+    "last_title": "یادگاران مرگ – فصل ۱۷: راز باتیلدا",
     "max_length": 164,
     "median_length": 83,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6b1bb9f216994c09b644ec86/media.mp3",
+        "at": "2026-12-12T13:30:00Z",
+        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1796978392186-d21b7997-14b0-40dd-9506-171e4cd28b4f.jpeg",
+        "t": "یادگاران مرگ – فصل ۱۷: راز باتیلدا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6b0ae0d6a8359a81e0c46772/media.mp3",
         "at": "2026-11-28T14:10:28Z",
@@ -39997,15 +40003,15 @@
         "at": "2026-06-13T14:22:07Z",
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1781360501826-27fb08c9-51cf-4e4e-9e19-59a541752ef4.jpeg",
         "t": "یادگاران مرگ - فصل ۱۰: داستان کریچر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6a21bbec1ddbe06b3af31c7f/media.mp3",
-        "at": "2026-06-06T13:30:00Z",
-        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1780595501047-c8936bdb-04ae-4b62-8f43-635b6ce6d2b3.jpeg",
-        "t": "یادگاران مرگ - فصل ۹: جایی برای اختفا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T13:30:00Z",
+        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1796978392186-d21b7997-14b0-40dd-9506-171e4cd28b4f.jpeg",
+        "link": "https://wzrcnt.com/lumos_s7e17",
+        "title": "یادگاران مرگ – فصل ۱۷: راز باتیلدا"
+      },
       {
         "at": "2026-11-28T14:10:28Z",
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1795874560316-3607d69b-78f5-428a-8bf5-9ec4aa53d1de.jpeg",
@@ -40017,12 +40023,6 @@
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1795245227431-0e538167-f447-4f4f-a52c-e5aa8c747c2d.jpeg",
         "link": "https://wzrcnt.com/lumos_s7e15/",
         "title": "یادگاران مرگ – فصل ۱۵: انتقام گابلین"
-      },
-      {
-        "at": "2026-07-11T13:30:00Z",
-        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1783645281839-9bbf55e8-6581-4904-95ed-27367d50e3a3.jpeg",
-        "link": "https://wzrcnt.com/lumos_s7e14/",
-        "title": "یادگاران مرگ – فصل ۱۴: دزد"
       }
     ],
     "recent_30d": [
@@ -40037,7 +40037,7 @@
       0,
       0,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -48234,9 +48234,9 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 199,
-    "eps_365": 199,
-    "eps_90": 199,
+    "episodes": 198,
+    "eps_365": 198,
+    "eps_90": 198,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/20",
@@ -48313,7 +48313,7 @@
       0,
       0,
       0,
-      55,
+      54,
       144
     ],
     "status": "active"
@@ -60156,8 +60156,8 @@
       6,
       9,
       6,
-      4,
-      7
+      5,
+      6
     ],
     "status": "active"
   },
@@ -81148,7 +81148,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       1,
       0,
@@ -115998,8 +115998,8 @@
       28,
       17,
       20,
-      21,
-      26,
+      22,
+      25,
       25
     ],
     "status": "active"
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
@@ -126234,8 +126234,8 @@
       0,
       0,
       17,
-      91,
-      268,
+      92,
+      267,
       12
     ],
     "status": "active"
