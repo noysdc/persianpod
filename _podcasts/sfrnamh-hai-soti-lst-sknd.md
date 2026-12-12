@@ -25,9 +25,9 @@ published: true
 لست سکند از سال 1390 و برای اولین در شبکه جهانی اینترنت فارسی زبانها بستر سفرنامه نویسی را برای کاربران فراهم کرد. از آن سال تاکنون بیش از 1300 سفرنامه در سایت منتشر شده و لست کسند به عنوان مهمترین و قدیمی ترین مرجع و بستر سفرنامه نویسی برای کاربران مبدل شده است. در این صفحه قصد داریم که سفرنامه هایی که توسط خود کاربر به صورت صوتی برای ما ارسال بشوند را در این صفحه منشتر نماییم
 
 ## تازه‌ترین قسمت‌ها
+- [Ehsan Ramsy - Deep Night Ep.05](https://bavexa.com/e/59586-ehsan-ramsy-deep-night-05){:target="_blank" rel="noopener"}
 - [Dj Sora - Sora Mix Ep.21](https://bavexa.com/e/59304-dj-sora-sora-mix-21){:target="_blank" rel="noopener"}
 - [Ferovaal - NOSTALGIA CLUB Episode 06](https://bavexa.com/e/59351-ferovaal-nostalgia-club-06){:target="_blank" rel="noopener"}
-- [DJ Momtaz - Rangarang Ep.04](https://bavexa.com/e/59314-dj-momtaz-rangarang04){:target="_blank" rel="noopener"}
 
 ---
 
