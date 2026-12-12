@@ -275,10 +275,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
   },
-  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
-  },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
@@ -410,10 +406,6 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
-  },
-  "sda": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
