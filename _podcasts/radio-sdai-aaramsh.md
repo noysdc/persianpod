@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [خلاصه کتاب زمینی نو _ کتابی از اکهارت توله که زندگی میلیون_ها نفر را تغییر داد](https://www.spreaker.com/episode/khlash-ktab-zmyny-nw-ktaby-az-akhart-twlh-kh-zndgy-mylywn-ha-nfr-ra-tghyyr-dad--76957591){:target="_blank" rel="noopener"}
 - [خلاصه کتاب بیشعوری _بیشعورهای دور و بر خود را بشناسید!](https://www.spreaker.com/episode/khlash-ktab-bysh-wry-bysh-wrhay-dwr-w-br-khwd-ra-bshnasyd--76957573){:target="_blank" rel="noopener"}
 - [خلاصه کتاب عشق، آزادی،تنهایی از اشو _ عشق ، رقصِ زندگی](https://www.spreaker.com/episode/khlash-ktab-shq-azady-tnhayy-az-ashw-shq-rqsi-zndgy--76957535){:target="_blank" rel="noopener"}
-- [خلاصه کتاب سیدارتا _ سفری آرام به درون رودخانه_ی زندگی](https://www.spreaker.com/episode/khlash-ktab-sydarta-sfry-aram-bh-drwn-rwdkhanh-y-zndgy--76957459){:target="_blank" rel="noopener"}
 
 ---
 
