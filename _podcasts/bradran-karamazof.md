@@ -26,10 +26,9 @@ published: true
 نوشته: داستایوفسکی ترجمه: مشفق همدانی گوینده: محمد رضا اسمعیل زاده من گوینده حرفه ای نیستم میخواهم همزمان با خواندن این کتاب فوق العاده برای شما هم صدام رو ضبط کنم تا لذت خواندنش را برای خودم دوچندان کنم. اگر در خواندنم ایراد و تپقی بود که قطعا هست به بزرگی خودتان ببخشید. در این پادکست هر کاراکتر با صدای خودش خوانده میشود تا خواننده هم تفاوت گوینده های مختلف را بتواند تشخیص دهد و هم بتواند با احساسات کاراکترها ارتباط بهتری بر قرار کند
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل چهار اپیزود ۷ بخش ۳](https://anchor.fm/mohammad-esmaeil/episodes/ep-e560be){:target="_blank" rel="noopener"}
-- [فصل چهار اپیزود ۷ بحش ۴](https://anchor.fm/mohammad-esmaeil/episodes/ep-e54dt4){:target="_blank" rel="noopener"}
-- [فصل چهارم اپیزود ۷ بخش دو](https://anchor.fm/mohammad-esmaeil/episodes/ep-e53hju){:target="_blank" rel="noopener"}
+- [فصل چهار اپیزود ۷ بخش ۳](https://podcasters.spotify.com/pod/show/mohammad-esmaeil/episodes/ep-e560be){:target="_blank" rel="noopener"}
+- [فصل چهار اپیزود ۷ بحش ۴](https://podcasters.spotify.com/pod/show/mohammad-esmaeil/episodes/ep-e54dt4){:target="_blank" rel="noopener"}
+- [فصل چهارم اپیزود ۷ بخش دو](https://podcasters.spotify.com/pod/show/mohammad-esmaeil/episodes/ep-e53hju){:target="_blank" rel="noopener"}
 
 ---
 

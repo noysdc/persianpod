@@ -26,10 +26,9 @@ published: true
 گپ و گفت با مدال‌آوران، مدرسین و دانش‌پژوهان علاقه‌مند به المپیادهای علمی
 
 ## تازه‌ترین قسمت‌ها
-
-- [سفر ششم به بیست سال بعد همراه با وحید طاووسی .:. 12 اسفند 1400](https://anchor.fm/irysc/episodes/12--1400-e1fbm1e){:target="_blank" rel="noopener"}
-- [ساعتی با المپیاد علوم زمین همراه با امیرمحسن افشاری و محمدمتین محمدخانی .:. 11 اسفند 1400](https://anchor.fm/irysc/episodes/11--1400-e1fbln8){:target="_blank" rel="noopener"}
-- [ساعتی با المپیاد شیمی همراه با رضا کریمی .:. 10 اسفند 1400](https://anchor.fm/irysc/episodes/10--1400-e1fblip){:target="_blank" rel="noopener"}
+- [سفر ششم به بیست سال بعد همراه با وحید طاووسی .:. 12 اسفند 1400](https://podcasters.spotify.com/pod/show/irysc/episodes/12--1400-e1fbm1e){:target="_blank" rel="noopener"}
+- [ساعتی با المپیاد علوم زمین همراه با امیرمحسن افشاری و محمدمتین محمدخانی .:. 11 اسفند 1400](https://podcasters.spotify.com/pod/show/irysc/episodes/11--1400-e1fbln8){:target="_blank" rel="noopener"}
+- [ساعتی با المپیاد شیمی همراه با رضا کریمی .:. 10 اسفند 1400](https://podcasters.spotify.com/pod/show/irysc/episodes/10--1400-e1fblip){:target="_blank" rel="noopener"}
 
 ---
 

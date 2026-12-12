@@ -26,10 +26,9 @@ published: true
 در هر قسمت از پادکست سکوت بره‌ها، رویا و فرهاد در مورد یکی از تابوهای فرهنگی/اجتماعی بحث و گفتگو می‌کنند.
 
 ## تازه‌ترین قسمت‌ها
-
+- [قسمت چهل‌ و‌ ششم: بدون عنوان](https://sokootebarrehapodcast.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa-%da%86%d9%87%d9%84%e2%80%8c-%d9%88%e2%80%8c-%d8%b4%d8%b4%d9%85-%d8%a8%d8%af%d9%88%d9%86-%d8%b9%d9%86%d9%88%d8%a7%d9%86/){:target="_blank" rel="noopener"}
 - [قسمت چهل‌ و‌ پنجم: ارگاسم و دیگر هیچ](https://sokootebarrehapodcast.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa%da%86%d9%87%d9%84%e2%80%8c%d9%88%e2%80%8c-%d9%be%d9%86%d8%ac%d9%85-%d8%a7%d8%b1%da%af%d8%a7%d8%b3%d9%85%d9%88-%d8%af%db%8c/){:target="_blank" rel="noopener"}
 - [قسمت چهل‌ و‌ چهارم: به صرف ابتذال!](https://sokootebarrehapodcast.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa%da%86%d9%87%d9%84%e2%80%8c%d9%88%e2%80%8c-%da%86%d9%87%d8%a7%d8%b1%d9%85%d8%a8%d9%87-%d8%b5%d8%b1%d9%81-%d8%a7%d8%a8%d8%aa/){:target="_blank" rel="noopener"}
-- [قسمت چهل‌ و‌ سوم: زنان علیه مردان!](https://sokootebarrehapodcast.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa%da%86%d9%87%d9%84%e2%80%8c%d9%88%e2%80%8c-%d8%b3%d9%88%d9%85-%d8%b2%d9%86%d8%a7%d9%86-%d8%b9%d9%84%db%8c%d9%87-%d9%85%d8%b1/){:target="_blank" rel="noopener"}
 
 ---
 

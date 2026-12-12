@@ -25,7 +25,6 @@ published: true
 بهترینِ خودت شو پادکستی برای به اشتراک گذاشتن ناب ترین ایده های دنیای رشد و موفقیت با شماست
 
 ## تازه‌ترین قسمت‌ها
-
 - [(۱)بهترین خودت شو: پروژه هوش مالی](https://podcasters.spotify.com/pod/show/behtarine-khodet-sho/episodes/ep-e3db07a){:target="_blank" rel="noopener"}
 - [بهترین خودت شو: (با فیلترشکن به پادکست‌ها گوش دهید!)](https://podcasters.spotify.com/pod/show/behtarine-khodet-sho/episodes/ep-e3dat14){:target="_blank" rel="noopener"}
 - [بهترین خودت شو: بازگشت علی یکانی! (بعد از یک سالَ و اندی)](https://podcasters.spotify.com/pod/show/behtarine-khodet-sho/episodes/ep-e3dasa0){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 ما ناداستان‌های دل مطبوعات قدیمی را روایت می‌کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۵۵: وقتی زمین می‌لرزد](https://podcasters.spotify.com/pod/show/rouznamechi/episodes/ep-eo1mf8){:target="_blank" rel="noopener"}
 - [اپیزود ۵۴: معضل حرمسرا و گله سعودی](https://podcasters.spotify.com/pod/show/rouznamechi/episodes/ep-eo1mcf){:target="_blank" rel="noopener"}
 - [اپیزود ۵۳: اعلیحضرت ناپلئون](https://podcasters.spotify.com/pod/show/rouznamechi/episodes/ep-eo1m9t){:target="_blank" rel="noopener"}

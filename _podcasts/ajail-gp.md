@@ -27,8 +27,7 @@ published: true
 در این پادکست از مدیریت کسب‌وکار در شرایط پیچیده و پرتغییر صحبت می‌کنیم. گفتگوهایی درباره‌ی شکاف‌ها و چالش‌های اجرای‫ تفکر اجایل و چارچوب‌هایی مانند اسکرام؛ مسائلی که هنگام پیاده‌سازی این روش‌ها با آن‌ها روبه‌رو می‌شویم. پدرام کشاورزی به عنوان اسکرام مستر و مدیر محصول میزبان شما در پادکست اجایل گپ است. www.agile-gap.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [آنونس معرفی آکادمی اجایل گپ](https://www.agile-gap.com/p/b02){:target="_blank" rel="noopener"}
+- [مانیفست دولت چابک با پدرام کشاورزی](https://www.agile-gap.com/p/agile-government){:target="_blank" rel="noopener"}
 - [در جستجوی بنیانی تغییرناپذیر در جهان همیشه متغیر با پدرام کشاورزی و علی سخایی](https://www.agile-gap.com/p/lifetime-principles-for-adaptability){:target="_blank" rel="noopener"}
 - [سیستم‌های تطبیق‌پذیر چه ویژگی‌هایی دارند؟ با علی سخایی](https://www.agile-gap.com/p/adaptability-features){:target="_blank" rel="noopener"}
 

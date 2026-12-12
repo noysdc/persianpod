@@ -26,7 +26,6 @@ published: true
 Kurdish Podcast for every Kurds around the world . Kurdish literature is literature written in the Kurdish languages. Literary Kurdish works have been written in each of the four main languages: Zaza, Gorani, Kurmanji and Sorani.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ماچی خودایی | وەرە یارم | شێعر: هێمن موکریانی | خوێندنەوە: ئارام موستەوفی](https://podcasters.spotify.com/pod/show/kurd-literature/episodes/ep-e3pduj5){:target="_blank" rel="noopener"}
 - [دڵشاد مەریوانی «بازرگانی جوان» شیعری خۆشەویستی](https://podcasters.spotify.com/pod/show/kurd-literature/episodes/ep-e3fhouv){:target="_blank" rel="noopener"}
 - [شیخ ڕەزای تاڵەبانی - Şêx Riza Talabanî - ڕۆژێ نەبوو ئەم دلبەرە بێڕەحمە وەفا کا](https://podcasters.spotify.com/pod/show/kurd-literature/episodes/--x-Riza-Talaban---e3faoi9){:target="_blank" rel="noopener"}

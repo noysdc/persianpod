@@ -26,10 +26,9 @@ published: true
 خوانش کتاب های کودکان به زبان انگلیسی و ترجمه فارسی آنها
 
 ## تازه‌ترین قسمت‌ها
-
-- [یه دونه بد](https://anchor.fm/dorsa_88/episodes/ep-e1ffoen){:target="_blank" rel="noopener"}
-- [THE BAD SEED](https://anchor.fm/dorsa_88/episodes/THE-BAD-SEED-e1f9kar){:target="_blank" rel="noopener"}
-- [سوآشبی و دریا](https://anchor.fm/dorsa_88/episodes/ep-e1f1uo4){:target="_blank" rel="noopener"}
+- [یه دونه بد](https://podcasters.spotify.com/pod/show/dorsa_88/episodes/ep-e1ffoen){:target="_blank" rel="noopener"}
+- [THE BAD SEED](https://podcasters.spotify.com/pod/show/dorsa_88/episodes/THE-BAD-SEED-e1f9kar){:target="_blank" rel="noopener"}
+- [سوآشبی و دریا](https://podcasters.spotify.com/pod/show/dorsa_88/episodes/ep-e1f1uo4){:target="_blank" rel="noopener"}
 
 ---
 

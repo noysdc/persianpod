@@ -27,7 +27,6 @@ published: true
 در این برنامه تهمینه و بهزاد در قالب گفتگوی دو نفره به بررسی و تحلیل انواع تعصب و عوارض آن در جهان و به خصوص در ایران می‌پردازند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۵۱ - دیدگاه‌های آیین بهائی (بخش 2)](https://share.transistor.fm/s/41a265cc){:target="_blank" rel="noopener"}
 - [قسمت ۵۰ - دیدگاه‌های آیین بهائی (بخش 1)](https://share.transistor.fm/s/102fadbc){:target="_blank" rel="noopener"}
 - [قسمت ۴۹ - آموزش بردباری به کودکان (بخش ۴)](https://share.transistor.fm/s/c9722057){:target="_blank" rel="noopener"}

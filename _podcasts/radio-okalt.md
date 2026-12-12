@@ -26,7 +26,6 @@ published: true
 آمادگی برای آزمون های حقوقی و وکالت
 
 ## تازه‌ترین قسمت‌ها
-
 - [خسارت وجه التزام و مسئولیت قراردادی](https://podcasters.spotify.com/pod/show/radio-vekalat/episodes/ep-e2jv9al){:target="_blank" rel="noopener"}
 - [درآمدهای غیر مالیاتی دولت](https://podcasters.spotify.com/pod/show/radio-vekalat/episodes/ep-e2frkud){:target="_blank" rel="noopener"}
 - [مالیات](https://podcasters.spotify.com/pod/show/radio-vekalat/episodes/ep-e2cnh9f){:target="_blank" rel="noopener"}

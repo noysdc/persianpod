@@ -25,7 +25,6 @@ published: true
 موسسه مشاوره ای مهاجرتی ملکپور
 
 ## تازه‌ترین قسمت‌ها
-
 - [مدارک مورد نیاز برای مهاجرت تحصیلی (شرایط+هزینه)](https://miemohajerat.net/documents-required-educational-immigration/){:target="_blank" rel="noopener"}
 - [بهترین شهرهای اتریش (بهترین شهرهای تحصیلی و توریستی)](https://miemohajerat.net/the-best-cities-austria/){:target="_blank" rel="noopener"}
 - [میزان تمکن مالی برای ویزای تحصیلی فنلاند (نحوه+میزان تمکن)](https://miemohajerat.net/finland-study-visa-financing/){:target="_blank" rel="noopener"}
