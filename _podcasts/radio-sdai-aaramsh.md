@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [کتاب ترک عادتهای کهنه پرفروش ترین و مهمترین کتاب دکتر جو دیسپنزا](https://www.spreaker.com/episode/ktab-trk-adthay-khnh-prfrwsh-tryn-w-mhmtryn-ktab-dktr-jw-dyspnza--76957735){:target="_blank" rel="noopener"}
+- [خلاصه کتاب ماورالطبیعی شدن از دکتر جو دیسپنزا__ تغییر واقعیت با قدرت ذهن](https://www.spreaker.com/episode/khlash-ktab-mawraltby-y-shdn-az-dktr-jw-dyspnza-tghyyr-waq-yt-ba-qdrt-dhhn--76957635){:target="_blank" rel="noopener"}
 - [خلاصه کتاب زمینی نو، کتابی از اکهارت توله که زندگی میلیونها نفر را تغییر داد](https://www.spreaker.com/episode/khlash-ktab-zmyny-nw-ktaby-az-akhart-twlh-kh-zndgy-mylywnha-nfr-ra-tghyyr-dad--76957591){:target="_blank" rel="noopener"}
-- [خلاصه کتاب بیشعوری _بیشعورهای دور و بر خود را بشناسید!](https://www.spreaker.com/episode/khlash-ktab-bysh-wry-bysh-wrhay-dwr-w-br-khwd-ra-bshnasyd--76957573){:target="_blank" rel="noopener"}
-- [خلاصه کتاب عشق، آزادی،تنهایی از اشو _ عشق ، رقصِ زندگی](https://www.spreaker.com/episode/khlash-ktab-shq-azady-tnhayy-az-ashw-shq-rqsi-zndgy--76957535){:target="_blank" rel="noopener"}
 
 ---
 
