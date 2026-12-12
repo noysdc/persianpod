@@ -25315,10 +25315,9 @@
     "status": "stopped"
   },
   "dchar": {
-    "avg_gap_days": 21.0,
     "avg_length": 67,
     "episodes": 64,
-    "eps_365": 2,
+    "eps_365": 1,
     "eps_90": 0,
     "first_at": "2022-10-11",
     "first_year": 1401,
@@ -59351,7 +59350,7 @@
       }
     ],
     "recent_30d": [
-      27,
+      26,
       0,
       5,
       0,
