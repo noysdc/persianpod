@@ -38513,10 +38513,10 @@
     "status": "stopped"
   },
   "hmsfr": {
-    "avg_gap_days": 39.2,
+    "avg_gap_days": 20.0,
     "avg_length": 64,
     "episodes": 66,
-    "eps_365": 10,
+    "eps_365": 9,
     "eps_90": 4,
     "first_at": "2023-06-27",
     "first_year": 1402,
@@ -62720,8 +62720,8 @@
     ],
     "recent_30d": [
       10,
-      18,
-      4,
+      19,
+      3,
       0,
       0,
       19,
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
@@ -116963,8 +116963,8 @@
     ],
     "recent_30d": [
       1,
-      0,
       1,
+      0,
       0,
       0,
       3,
@@ -124999,8 +124999,8 @@
       3,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
