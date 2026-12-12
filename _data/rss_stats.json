@@ -44584,8 +44584,8 @@
       1,
       4,
       5,
-      2,
-      12,
+      3,
+      11,
       9,
       8,
       11
@@ -45624,19 +45624,25 @@
   "kadi": {
     "avg_gap_days": 6.7,
     "avg_length": 14,
-    "episodes": 7,
-    "eps_365": 7,
-    "eps_90": 7,
+    "episodes": 8,
+    "eps_365": 8,
+    "eps_90": 8,
     "first_at": "2026-10-26",
     "first_year": 1405,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T14:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
-    "last_title": "اپیزود هفتم - بانو",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T20:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
+    "last_title": "اپیزود هشتم - The Story Of An Hour",
     "max_length": 22,
     "median_length": 13,
     "min_length": 10,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
+        "at": "2026-12-12T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/81b353cc-f5b0-41b0-9b77-123cdd328e2b/artwork.jpg?v=1",
+        "t": "اپیزود هشتم - The Story Of An Hour"
+      },
       {
         "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
         "at": "2026-12-06T14:30:00Z",
@@ -45682,6 +45688,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-12T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/81b353cc-f5b0-41b0-9b77-123cdd328e2b/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
+        "title": "اپیزود هشتم - The Story Of An Hour"
+      },
+      {
         "at": "2026-12-06T14:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/fe53bdbf-541b-4cf1-9d13-e438700d160d/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
@@ -45692,12 +45704,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/8b238a01-eb0b-41d1-9a09-2d771012790a/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/8b238a01-eb0b-41d1-9a09-2d771012790a/play.mp3?v=1",
         "title": "اپیزود ششم - دراز کشیدن بر تخت"
-      },
-      {
-        "at": "2026-11-22T14:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/59c7786e-4c7f-47ba-9ef0-0e9e643daff4/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/59c7786e-4c7f-47ba-9ef0-0e9e643daff4/play.mp3?v=1",
-        "title": "اپیزود پنجم - آخرین برگ"
       }
     ],
     "recent_30d": [
@@ -45712,7 +45718,7 @@
       0,
       0,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -115628,19 +115634,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 77,
-    "eps_365": 77,
-    "eps_90": 77,
+    "episodes": 78,
+    "eps_365": 78,
+    "eps_90": 78,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0077-d78ynakd",
-    "last_title": "عشق خداوند مشروط است یا بی‌قید و شرط؟",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0078-awMdaJYv",
+    "last_title": "چرا خدا اجازه می‌دهد اتفاقات خوب برای آدم‌های بد بیفتد؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/daa94c6a-ba48-4d8d-8b2e-1562d10526fc/group-item/d2b728db-6a08-40aa-8a85-b7fae0429bcd/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-12T20:30:00Z",
+        "t": "چرا خدا اجازه می‌دهد اتفاقات خوب برای آدم‌های بد بیفتد؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/ab2dbfb1-188a-447b-896f-9f29fae82292/group-item/0aa01cf3-cc83-443b-b71c-dd1ce740e5bf/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-11T20:30:00Z",
@@ -115675,14 +115686,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/8ba6c47f-212e-4edd-a3d4-ef12b880ac8f/group-item/3527ef3c-8d32-4561-b292-61afbc6401ae/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-03T20:30:00Z",
         "t": "تغییرناپذیری خداوند چیست؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/41ac269a-1ac6-4468-8653-41e278396e94/group-item/e1b9b24d-8843-4e9a-ac62-60057c1be0ae/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-02T20:30:00Z",
-        "t": "چرا خداوند در کتاب مقدس چنین آشکار و پیداست اما امروزه پنهان به نظر می‌رسد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0078-awMdaJYv",
+        "title": "چرا خدا اجازه می‌دهد اتفاقات خوب برای آدم‌های بد بیفتد؟"
+      },
       {
         "at": "2026-12-11T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0077-d78ynakd",
@@ -115692,11 +115703,6 @@
         "at": "2026-12-08T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0076-AvenGm0_",
         "title": "خداوند روزی‌رسان (فراهم‌کننده ) است یعنی چه؟"
-      },
-      {
-        "at": "2026-12-07T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0075-X0uCsnG_",
-        "title": "آیا خداوند با لذت و خوشی مخالف است؟"
       }
     ],
     "recent_30d": [
@@ -115709,7 +115715,7 @@
       0,
       0,
       0,
-      19,
+      20,
       30,
       28
     ],
@@ -120884,8 +120890,8 @@
       0,
       2,
       1,
-      0,
-      31,
+      1,
+      30,
       10
     ],
     "status": "active"
@@ -127843,8 +127849,8 @@
       105,
       88,
       99,
-      84,
-      73,
+      85,
+      72,
       64
     ],
     "status": "active"
@@ -130506,7 +130512,7 @@
     "avg_length": 32,
     "episodes": 600,
     "eps_365": 260,
-    "eps_90": 65,
+    "eps_90": 64,
     "first_at": "2024-08-25",
     "first_year": 1403,
     "last": "1405/09/19",
@@ -130576,6 +130582,9 @@
       }
     ],
     "recent_30d": [
+      21,
+      21,
+      22,
       22,
       20,
       22,
@@ -130584,10 +130593,7 @@
       21,
       22,
       22,
-      20,
-      22,
-      22,
-      21
+      20
     ],
     "status": "active"
   },
@@ -130778,7 +130784,7 @@
       }
     ],
     "recent_30d": [
-      14,
+      13,
       33,
       11,
       1,
@@ -130788,8 +130794,8 @@
       25,
       43,
       38,
-      23,
-      33
+      24,
+      32
     ],
     "status": "active"
   },
