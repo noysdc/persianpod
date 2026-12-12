@@ -27,9 +27,9 @@ published: true
 «اینجا می‌ریم سراغ جنایات واقعی. با هم دنبال این می‌گردیم که چی باعث می‌شه یه نفر دست به جنایت بزنه و همه‌چی از کجا شروع می‌شه.»
 
 ## تازه‌ترین قسمت‌ها
+- [بیست و نه | جیغ](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/b081689b-8eb1-450e-8ac7-d15753b3d580){:target="_blank" rel="noopener"}
 - [بیست و هشت | سریال پروفایل | فصل اول ، قسمت اخر : کنترل](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/6d77dfdb-d4d5-43dc-960e-3c57b371dd6f){:target="_blank" rel="noopener"}
 - [بیست و هفت | سریال پروفایل | فصل اول ، قسمت دوم : انباری](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/fbe5f0b6-6655-4c62-bf34-b0025e40f3d7){:target="_blank" rel="noopener"}
-- [بیست و شش | سریال پروفایل | فصل اول ، قسمت اول: دختران](https://redcircle.com/shows/03281b3e-2e41-4243-8743-4f4c1e6894ac/episodes/551af2bb-b27d-4303-93ee-258aad18ca0a){:target="_blank" rel="noopener"}
 
 ---
 
