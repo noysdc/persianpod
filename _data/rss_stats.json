@@ -3267,7 +3267,7 @@
     "avg_length": 83,
     "episodes": 38,
     "eps_365": 6,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2021-11-06",
     "first_year": 1400,
     "last": "1405/09/06",
@@ -3356,8 +3356,8 @@
       0,
       0,
       1,
-      1,
-      1,
+      2,
+      0,
       1,
       2
     ],
@@ -99444,10 +99444,10 @@
     "status": "active"
   },
   "prondh-hai-shkst-padkst-farsi": {
-    "avg_gap_days": 26.0,
+    "avg_gap_days": 46.0,
     "avg_length": 46,
     "episodes": 15,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 0,
     "first_at": "2025-04-02",
     "first_year": 1404,
