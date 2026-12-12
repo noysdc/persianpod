@@ -33822,21 +33822,27 @@
     "status": "active"
   },
   "ghootiatari-ghoti-atari": {
-    "avg_gap_days": 19.8,
+    "avg_gap_days": 19.1,
     "avg_length": 33,
-    "episodes": 157,
-    "eps_365": 19,
-    "eps_90": 10,
+    "episodes": 158,
+    "eps_365": 20,
+    "eps_90": 11,
     "first_at": "2023-05-26",
     "first_year": 1402,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T12:00:00Z",
-    "last_link": "https://shows.acast.com/ghootiatari/episodes/6b13ba241f77d4a31528f3fe",
-    "last_title": "فصل ششم اپیزود هفتم: چک و چونه",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T12:00:00Z",
+    "last_link": "https://shows.acast.com/ghootiatari/episodes/6b1d232b8a6c47888da4c21e",
+    "last_title": "فصل ششم اپیزود هشتم: برادر الهام",
     "max_length": 53,
-    "median_length": 36,
+    "median_length": 35,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66dd6594e3cb6d8da91497a2/e/6b1d232b8a6c47888da4c21e/media.mp3",
+        "at": "2026-12-12T12:00:00Z",
+        "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1797071401060-5594e25d-7831-43ca-94c0-546ea79e14ba.jpeg",
+        "t": "فصل ششم اپیزود هشتم: برادر الهام"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66dd6594e3cb6d8da91497a2/e/6b13ba241f77d4a31528f3fe/media.mp3",
         "at": "2026-12-05T12:00:00Z",
@@ -33878,15 +33884,15 @@
         "at": "2026-10-17T11:00:00Z",
         "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1792222084008-21859e70-4f7b-469c-8270-6c14b260ed09.jpeg",
         "t": "فصل ششم اپیزود اول: آچمز"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66dd6594e3cb6d8da91497a2/e/6ac0d49452a53844441f6533/media.mp3",
-        "at": "2026-10-03T11:00:00Z",
-        "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1791021841488-8a129f03-b5f9-4edf-bf6c-7007b8b49a89.jpeg",
-        "t": "فصل پنجم اپیزود سی اُم: قوز بالا قوز"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T12:00:00Z",
+        "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1797071401060-5594e25d-7831-43ca-94c0-546ea79e14ba.jpeg",
+        "link": "https://shows.acast.com/ghootiatari/episodes/6b1d232b8a6c47888da4c21e",
+        "title": "فصل ششم اپیزود هشتم: برادر الهام"
+      },
       {
         "at": "2026-12-05T12:00:00Z",
         "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1796453601927-4e867682-a7ad-40de-a641-33d7f673362f.jpeg",
@@ -33898,12 +33904,6 @@
         "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1795267403573-5912959c-e837-4cd8-a021-9e2602c1f676.jpeg",
         "link": "https://shows.acast.com/ghootiatari/episodes/6b019c6f8e8174f983f1acfe",
         "title": "فصل ششم اپیزود ششم: لازاروس"
-      },
-      {
-        "at": "2026-11-14T12:00:00Z",
-        "i": "https://assets.pippa.io/shows/66dd6594e3cb6d8da91497a2/1794654675316-79b23c9d-334a-4019-b1a9-de4fa4d2e258.jpeg",
-        "link": "https://shows.acast.com/ghootiatari/episodes/6af843ae34f69b9edd90ffdf",
-        "title": "فصل ششم اپیزود پنجم: رودرواسی"
       }
     ],
     "recent_30d": [
@@ -33918,7 +33918,7 @@
       5,
       3,
       4,
-      3
+      4
     ],
     "status": "active"
   },
@@ -62437,8 +62437,8 @@
       21,
       7,
       18,
-      26,
-      17
+      27,
+      16
     ],
     "status": "active"
   },
