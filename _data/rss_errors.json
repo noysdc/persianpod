@@ -160,7 +160,7 @@
     "rss": "https://media.rss.com/hirbod/feed.xml"
   },
   "hnr-jng": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -364,7 +364,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
