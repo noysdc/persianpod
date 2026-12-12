@@ -79175,21 +79175,27 @@
     "status": "active"
   },
   "podcast-dndanpzshki-bistori": {
-    "avg_gap_days": 11.1,
-    "avg_length": 80,
-    "episodes": 143,
-    "eps_365": 33,
-    "eps_90": 15,
+    "avg_gap_days": 10.8,
+    "avg_length": 82,
+    "episodes": 144,
+    "eps_365": 34,
+    "eps_90": 16,
     "first_at": "2022-08-24",
     "first_year": 1401,
     "last": "1405/09/21",
-    "last_at": "2026-12-12T07:02:06Z",
-    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori137",
-    "last_title": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی",
+    "last_at": "2026-12-12T11:45:07Z",
+    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori138",
+    "last_title": "بیستوری ۱۳۸| سپنج ۵| با حضور دکتر محمود وطن پور",
     "max_length": 141,
     "median_length": 72,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b1d33c38a6c47888daa49b4/media.mp3",
+        "at": "2026-12-12T11:45:07Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797075406970-5d16f3ab-9216-4505-81a0-0502ba922e27.jpeg",
+        "t": "بیستوری ۱۳۸| سپنج ۵| با حضور دکتر محمود وطن پور"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b1cf16fdec3a773eddc5577/media.mp3",
         "at": "2026-12-12T07:02:06Z",
@@ -79231,15 +79237,15 @@
         "at": "2026-11-01T19:25:44Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1793560862877-a3e6a7e1-5440-4129-b121-003874816939.jpeg",
         "t": "بیستوری ۱۳۱| نازنین ادیبی بخش دوم: فرهنگ سازمانی در اشترومن خاورمیانه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6ae790f698a5c8b2e30b2bc6/media.mp3",
-        "at": "2026-11-01T19:20:22Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1793560775055-d1d95527-8faf-40cd-a65d-7ee29ad629a1.jpeg",
-        "t": "بیستوری ۱۳۱| نازنین ادیبی بخش اول: از مترجم مهرآرابن تا مدیرعامل اشترومن خاورمیانه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T11:45:07Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797075406970-5d16f3ab-9216-4505-81a0-0502ba922e27.jpeg",
+        "link": "https://shows.acast.com/bistoori/episodes/bistoori138",
+        "title": "بیستوری ۱۳۸| سپنج ۵| با حضور دکتر محمود وطن پور"
+      },
       {
         "at": "2026-12-12T07:02:06Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797058715935-74dfb5c6-aa91-4c4d-95a4-0beb659e2024.jpeg",
@@ -79251,12 +79257,6 @@
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796405185328-f11e50e9-fba9-420a-a646-dc50e1b80cf5.jpeg",
         "link": "https://shows.acast.com/bistoori/episodes/bistoori136",
         "title": "بیستوری ۱۳۶| سپنج ۴| پرونده دندانپزشکی در ادبیات داستانی"
-      },
-      {
-        "at": "2026-12-02T10:54:57Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796208848363-957caf73-ae07-44e0-ab91-43873b29e41d.jpeg",
-        "link": "https://shows.acast.com/bistoori/episodes/bistoori135",
-        "title": "بیستوری ۱۳۵| دکتر احمد حائریان؛ بنیانگذار دانشکده دندانپزشکی یزد"
       }
     ],
     "recent_30d": [
@@ -79271,7 +79271,7 @@
       3,
       3,
       6,
-      6
+      7
     ],
     "status": "active"
   },
@@ -102825,8 +102825,8 @@
       3,
       6,
       8,
-      8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
