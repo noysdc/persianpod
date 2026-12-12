@@ -48313,8 +48313,8 @@
       0,
       0,
       0,
-      52,
-      148
+      53,
+      147
     ],
     "status": "active"
   },
@@ -80259,21 +80259,27 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 11.9,
+    "avg_gap_days": 11.6,
     "avg_length": 45,
-    "episodes": 244,
-    "eps_365": 31,
-    "eps_90": 19,
+    "episodes": 245,
+    "eps_365": 32,
+    "eps_90": 20,
     "first_at": "2019-07-06",
     "first_year": 1398,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T02:30:00Z",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T02:30:00Z",
     "last_link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-    "last_title": "آدمخوار آلمانی",
+    "last_title": "قتل برای فتیش جنسی",
     "max_length": 75,
     "median_length": 34,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/b1c936b86fb235c6/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-12T02:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/b1c936b86fb235c6/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "قتل برای فتیش جنسی"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/026329b19e89f0a7/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-08T02:30:00Z",
@@ -80315,15 +80321,15 @@
         "at": "2026-11-17T02:00:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/bb18a37dc6353c26/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "سطل آشغال"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/e5e7e76921d57a02/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-14T01:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/e5e7e76921d57a02/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "شش روز شکنجه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T02:30:00Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/b1c936b86fb235c6/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
+        "title": "قتل برای فتیش جنسی"
+      },
       {
         "at": "2026-12-08T02:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/026329b19e89f0a7/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -80335,12 +80341,6 @@
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/445ab2c608c54e2e/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
         "title": "حمام خون"
-      },
-      {
-        "at": "2026-12-01T01:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/d986c4f25eee4778/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-        "title": "تخت‌خواب خونی"
       }
     ],
     "recent_30d": [
@@ -80355,7 +80355,7 @@
       2,
       3,
       8,
-      8
+      9
     ],
     "status": "active"
   },
@@ -95507,10 +95507,10 @@
     "status": "stopped"
   },
   "podcast-zban-zir-zrh-bin": {
-    "avg_gap_days": 6.7,
+    "avg_gap_days": 6.5,
     "avg_length": 10,
     "episodes": 35,
-    "eps_365": 4,
+    "eps_365": 3,
     "eps_90": 0,
     "first_at": "2024-11-10",
     "first_year": 1403,
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
