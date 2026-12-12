@@ -26,10 +26,9 @@ published: true
 یه روزی دو تا رفیق قدیمی، همونایی که از نیمکتای خاک خورده راهنمایی باهم قد کشیده بودن، دلشون خواست یه گوشه دنج واسه خودشون بسازن؛ دور از این همه سروصدا، جایی که صداشون بلندتر شنیده بشه. قرارشون این بود قصه بگن… قصه‌هایی که باید یه روزی شنیده می شدن یکی رفت تو دل کمدی کهنه، جایی که بوی چوب و کتابای زردشده با گرمای نفساش قاطی می‌شد. بین لباسا، با یه چراغ کوچیک و میکروفنی ساده، قصه‌هاشو زمزمه کرد. اون یکی، فرسنگ‌ها دورتر، نشست پشت میزی که همه دنیاش بود. .و تو دل هیاهوی دنیا، «کمد دیواری» شکل گرفت .با کتابخوانی شروع کردیم .کمد دیواری هر شنبه و سه شنبه منتشر می شود
 
 ## تازه‌ترین قسمت‌ها
-
-- [رمان صوتی راز ( بخش یازدهم _ فصلهای ۳۱ تا ۳۳ )](https://podcasters.spotify.com/pod/show/soheil-fadayi/episodes/_-e3djn19){:target="_blank" rel="noopener"}
-- [رمان صوتی راز ( بخش دوازدهم _ فصلهای ۳۴ تا ۳۷ ) پایان](https://podcasters.spotify.com/pod/show/soheil-fadayi/episodes/_-e3djn39){:target="_blank" rel="noopener"}
 - [رمان صوتی راز ( بخش دهم _ فصلهای ۲۸ تا ۳۰ )](https://podcasters.spotify.com/pod/show/soheil-fadayi/episodes/_-e3djmsf){:target="_blank" rel="noopener"}
+- [رمان صوتی راز ( بخش هفتم _ فصلهای ۱۹ تا ۲۱ )](https://podcasters.spotify.com/pod/show/soheil-fadayi/episodes/_-e3djmbl){:target="_blank" rel="noopener"}
+- [رمان صوتی راز ( بخش پنجم _ فصلهای ۱۳ تا ۱۵ )](https://podcasters.spotify.com/pod/show/soheil-fadayi/episodes/_-e3cl1if){:target="_blank" rel="noopener"}
 
 ---
 

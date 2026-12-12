@@ -27,10 +27,9 @@ published: true
 ما توی چهارراه کامپیوتر مسائل کامپیوتری رو به زبان ساده بهتون توضیح میدیم و کمکتون میکنیم که بتونید بهتر فکر کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [49- مشکلات زیرساخت شبکه سازمان ها و شرکت ها در ایران](https://4rahecomputer.com){:target="_blank" rel="noopener"}
-- [48- گفت و گو درباره زیرساخت دیتاسنتر، امنیت،مجازی سازی و هوش مصنوعی](https://4rahecomputer.com){:target="_blank" rel="noopener"}
-- [47- آیا ما در دنیای شبیه سازی شده زندگی میکنیم؟ اثبات با علم کامپیوتر](https://4rahecomputer.com){:target="_blank" rel="noopener"}
+- [51 -  از لینوکس و سلف‌هاست تا بیت‌کوین و سرور خانگی](https://play.rabt.host/podcast/a00bfdbc-e840-4785-b988-6cbf5e556f32/episode/c85aa6a0-2240-4e25-ab49-6ae747e789ca/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [50-چطور وارد دنیای شبکه و سیسکو بشیم؟](https://play.rabt.host/podcast/a00bfdbc-e840-4785-b988-6cbf5e556f32/episode/bba82ab8-e4b5-4040-9268-d140357f14c8/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [49- مشکلات زیرساخت شبکه سازمان ها و شرکت ها در ایران](https://play.rabt.host/podcast/a00bfdbc-e840-4785-b988-6cbf5e556f32/episode/b96ad72b-371c-41f2-a712-0cf0f03530c7/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

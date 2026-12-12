@@ -26,7 +26,6 @@ published: true
 گروه فرهنگی آفتاب بستری برای درس و بحث و گفتگو پیرامون موضوعات فلسفی زیر نظر دکتر حسن مسعود، مدرس فلسفه در دانشگاه آلبرتا
 
 ## تازه‌ترین قسمت‌ها
-
 - [تمنای مهاجرت از ایران و عواقب آن](https://podcasters.spotify.com/pod/show/aftab24/episodes/ep-e321se5){:target="_blank" rel="noopener"}
 - [منطق کاربردی و سلامت ذهن](https://podcasters.spotify.com/pod/show/aftab24/episodes/ep-e2tlas6){:target="_blank" rel="noopener"}
 - [هویت‌های ایرانی](https://podcasters.spotify.com/pod/show/aftab24/episodes/ep-e21cpn2){:target="_blank" rel="noopener"}

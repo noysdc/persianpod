@@ -26,10 +26,9 @@ published: true
 چرا جیوه ؟ قدیم ترا ، هر موقع کلمه جیوه رو میشنیدم ، یاد سم و زهر و چیزای سمی میوفتادم ولی دیدم نمیشه یه عنصر فقط بدی داشته باشه تا این شد که رفتم کلی درباره ش تحقیق کردم و به نتایج جالبی رسیدم اولین نتیجه جالب این بود که ، ازجیوه در ملقمه کاری استفاده میکنن تا طلای خاص و ناب رو از خاک ، جدا کنن همین کافی بود تا ذهنیت نسبت به جیوه عوض بشه توی پادکستم تمام دغدغه م اینه که تو با تازه های دیجیتال مارکتینگ و تولید محتوا ، آشنا بشی و ازشون برای محتوا و بیزینس خودت استفاده کنی my instagram : hosein.ommi my linkedin: www.linkedin.com/in/hoseinommi my youtube hosein ommi
 
 ## تازه‌ترین قسمت‌ها
-
-- [از تبریز تا کسب درامد | چه قدر خوبه که تنها میشیم !](https://anchor.fm/hoseinommi/episodes/ep-e1o20aj){:target="_blank" rel="noopener"}
-- [پادکست جیوه | اپیزود چهارم | اگه چرخه یادگیری رو کامل بلد باشیم ، درامدمون بیشتر میشه . اما چرخه یادگیری چیه ؟](https://anchor.fm/hoseinommi/episodes/ep-e1n2eob){:target="_blank" rel="noopener"}
-- [پادکست جیوه | ایپزود سوم | جرقه اصلی اینفلوئنسر مارکتینگ و تاثیر انتخابات امریکا در بازاریابی محتوا - {پارت 2}](https://anchor.fm/hoseinommi/episodes/---2-e1mmvl0){:target="_blank" rel="noopener"}
+- [از تبریز تا کسب درامد | چه قدر خوبه که تنها میشیم !](https://podcasters.spotify.com/pod/show/hoseinommi/episodes/ep-e1o20aj){:target="_blank" rel="noopener"}
+- [پادکست جیوه | اپیزود چهارم | اگه چرخه یادگیری رو کامل بلد باشیم ، درامدمون بیشتر میشه . اما چرخه یادگیری چیه ؟](https://podcasters.spotify.com/pod/show/hoseinommi/episodes/ep-e1n2eob){:target="_blank" rel="noopener"}
+- [پادکست جیوه | ایپزود سوم | جرقه اصلی اینفلوئنسر مارکتینگ و تاثیر انتخابات امریکا در بازاریابی محتوا - {پارت 2}](https://podcasters.spotify.com/pod/show/hoseinommi/episodes/---2-e1mmvl0){:target="_blank" rel="noopener"}
 
 ---
 

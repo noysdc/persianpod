@@ -26,7 +26,6 @@ published: true
 مبارزاتی در دنیای دیجیتال در تقابل با تروریزم‌, فاشیسم, قومیت گرایی, حکومت دینی, استبداد
 
 ## تازه‌ترین قسمت‌ها
-
 - [کتاب صوتی | در مهمانی حاج آقا: داستان یک اعتراف (دو خاطره از زندان) | بخش ۱۷ تا پایان](https://podcasters.spotify.com/pod/show/iftherewasnowar/episodes/ep-e246p7n){:target="_blank" rel="noopener"}
 - [کتاب صوتی | در مهمانی حاج آقا: داستان یک اعتراف (دو خاطره از زندان) | بخش ۱۶ تا ۲۲](https://podcasters.spotify.com/pod/show/iftherewasnowar/episodes/ep-e246p1r){:target="_blank" rel="noopener"}
 - [کتاب صوتی | در مهمانی حاج آقا: داستان یک اعتراف (دو خاطره از زندان) | بخش ۱۱ تا ۱۵](https://podcasters.spotify.com/pod/show/iftherewasnowar/episodes/ep-e246ote){:target="_blank" rel="noopener"}

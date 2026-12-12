@@ -25,10 +25,9 @@ published: true
 ....جایی برای شنیده شدن قصه های نو
 
 ## تازه‌ترین قسمت‌ها
-
-- نمایشنامه خوانی صوتی دکتر دیوونه ها_قسمت 2
-- نمایشنامه صوتی دکتر دیوونه ها_قسمت 1
-- گمان ما و سخت جان مان
+- [نمایشنامه خوانی صوتی دکتر دیوونه ها_قسمت 2](https://s3.castbox.fm/7c/67/39/6a145c4cd68049e9ffb3b18eb7.mp3){:target="_blank" rel="noopener"}
+- [نمایشنامه صوتی دکتر دیوونه ها_قسمت 1](https://s3.castbox.fm/df/bf/1f/ba40cd4c44b05c07891aa8fae2.mp3){:target="_blank" rel="noopener"}
+- [گمان ما و سخت جان مان](https://s3.castbox.fm/d6/cb/d7/f497734a7ba567eadfb582e1a6.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,7 +25,6 @@ published: true
 معلولین در ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [danob khakastari](https://podcasters.spotify.com/pod/show/vahid-khabiri/episodes/danob-khakastari-e2emki7){:target="_blank" rel="noopener"}
 - [توی جاده نفس من در نمیاد](https://podcasters.spotify.com/pod/show/vahid-khabiri/episodes/ep-e2d4ean){:target="_blank" rel="noopener"}
 - [خداجونم اسیر این جاده شدم](https://podcasters.spotify.com/pod/show/vahid-khabiri/episodes/ep-e2d4e9r){:target="_blank" rel="noopener"}

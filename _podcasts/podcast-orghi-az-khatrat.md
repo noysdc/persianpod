@@ -27,7 +27,6 @@ published: true
 «پاره‌اى از خاطراتِ من از سال‌هاى دور و نزديک كه تار و پود لباسى كه امروز به تن دارم را ساخته‌اند...» ورقى از خاطرات سهیل کمالی در رادیو پیام دوست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ورقی از خاطرات ۴ - قسمت ۷ - نقطه آغاز](https://share.transistor.fm/s/5bfdd433){:target="_blank" rel="noopener"}
 - [ورقی از خاطرات ۴ - قسمت ۴ - كبوتر بچه اى در ميان خارستان](https://share.transistor.fm/s/c0dd7965){:target="_blank" rel="noopener"}
 - [ورقی از خاطرات ۴ - قسمت ۱ - چشمه آب حیات](https://share.transistor.fm/s/7e59c495){:target="_blank" rel="noopener"}

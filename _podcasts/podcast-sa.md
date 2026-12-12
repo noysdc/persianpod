@@ -26,10 +26,9 @@ published: true
 نگاهی متفاوت به موضوعات موضوعات ساده اما مهم
 
 ## تازه‌ترین قسمت‌ها
-
-- [چگونه تصمیم میگیریم-قسمت چهلمقسمت آخر](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/--e2khrv8){:target="_blank" rel="noopener"}
-- [چگونه تصمیم میگیریم-قسمت سی و هشتماستراتژی خارپشتی](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/--e2kdile){:target="_blank" rel="noopener"}
-- [چگونه تصمیم میگیریم-قسمت سی و هفتمآیکیا](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/--e2kdgak){:target="_blank" rel="noopener"}
+- [قسمت چهاردهم - خشم \[کورتیزون\]](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/--e3pko52){:target="_blank" rel="noopener"}
+- [قسمت سیزدهم - عادت \[۰3\] \[فرار\]](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/---3-e3pknm3){:target="_blank" rel="noopener"}
+- [قسمت دوازدهم - عادت \[۰2\] \[گلدیلاکس\]](https://podcasters.spotify.com/pod/show/sa__podcast/episodes/---2-e3pknjs){:target="_blank" rel="noopener"}
 
 ---
 
