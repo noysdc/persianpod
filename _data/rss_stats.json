@@ -43416,7 +43416,7 @@
     "avg_length": 24,
     "episodes": 54,
     "eps_365": 54,
-    "eps_90": 29,
+    "eps_90": 28,
     "first_at": "2026-02-17",
     "first_year": 1404,
     "last": "1405/09/10",
@@ -43505,8 +43505,8 @@
       4,
       5,
       2,
-      11,
-      10,
+      12,
+      9,
       8,
       11
     ],
@@ -57766,14 +57766,14 @@
       }
     ],
     "recent_30d": [
-      28,
+      27,
       0,
       5,
       0,
       3,
       22,
-      8,
-      22,
+      9,
+      21,
       16,
       15,
       0,
@@ -83438,21 +83438,27 @@
     "status": "stopped"
   },
   "podcast-ghraani-mhfl": {
-    "avg_gap_days": 4.4,
-    "avg_length": 19,
-    "episodes": 176,
-    "eps_365": 79,
-    "eps_90": 46,
+    "avg_gap_days": 4.3,
+    "avg_length": 18,
+    "episodes": 177,
+    "eps_365": 80,
+    "eps_90": 47,
     "first_at": "2024-06-09",
     "first_year": 1403,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T08:30:00Z",
-    "last_link": "https://www.buzzsprout.com/2371877/episodes/20246851-.mp3",
-    "last_title": "پادکست خانواده در قرآن | قسمت بیستم",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T07:30:00Z",
+    "last_link": "https://www.buzzsprout.com/2371877/episodes/20262576-.mp3",
+    "last_title": "پادکست خانواده در قرآن | قسمت بیست و یکم",
     "max_length": 39,
     "median_length": 22,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://www.buzzsprout.com/2371877/episodes/20262576-.mp3",
+        "at": "2026-12-12T07:30:00Z",
+        "i": "https://storage.buzzsprout.com/350vhrmq732pjcw90d8x8ikc9oi4?.jpg",
+        "t": "پادکست خانواده در قرآن | قسمت بیست و یکم"
+      },
       {
         "a": "https://www.buzzsprout.com/2371877/episodes/20246851-.mp3",
         "at": "2026-12-09T08:30:00Z",
@@ -83494,15 +83500,15 @@
         "at": "2026-11-25T12:30:00Z",
         "i": "https://storage.buzzsprout.com/dtur152hdw2t8ux5d9mb3vt9b93d?.jpg",
         "t": "پادکست خانواده در قرآن | قسمت چهاردهم"
-      },
-      {
-        "a": "https://www.buzzsprout.com/2371877/episodes/20173961-.mp3",
-        "at": "2026-11-24T13:30:00Z",
-        "i": "https://storage.buzzsprout.com/ex0t9mcxnwt6t3773bxjvr30am51?.jpg",
-        "t": "پادکست تفسیر سوره کوثر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T07:30:00Z",
+        "i": "https://storage.buzzsprout.com/350vhrmq732pjcw90d8x8ikc9oi4?.jpg",
+        "link": "https://www.buzzsprout.com/2371877/episodes/20262576-.mp3",
+        "title": "پادکست خانواده در قرآن | قسمت بیست و یکم"
+      },
       {
         "at": "2026-12-09T08:30:00Z",
         "i": "https://storage.buzzsprout.com/b7frarq42q6yr9uk02pd8nityux7?.jpg",
@@ -83514,12 +83520,6 @@
         "i": "https://storage.buzzsprout.com/2448mmwl8y4ziz7cj8w4b535uluf?.jpg",
         "link": "https://www.buzzsprout.com/2371877/episodes/20235896-.mp3",
         "title": "پادکست خانواده در قرآن | قسمت نوزدهم"
-      },
-      {
-        "at": "2026-12-05T06:30:00Z",
-        "i": "https://storage.buzzsprout.com/txg5zw3skoftzwsqje8jmgb1gf28?.jpg",
-        "link": "https://www.buzzsprout.com/2371877/episodes/20227314-.mp3",
-        "title": "پادکست خانواده در قرآن | قسمت هجدهم"
       }
     ],
     "recent_30d": [
@@ -83534,7 +83534,7 @@
       17,
       21,
       17,
-      8
+      9
     ],
     "status": "active"
   },
@@ -104176,21 +104176,36 @@
     "status": "active"
   },
   "radio-pzshki-fankshnal": {
-    "avg_gap_days": 3.9,
-    "avg_length": 46,
+    "avg_gap_days": 0.7,
+    "avg_length": 67,
     "episodes": 10,
     "eps_365": 10,
     "eps_90": 10,
-    "first_at": "2026-11-04",
+    "first_at": "2026-12-05",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T09:32:42Z",
-    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-88%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
-    "last_title": "قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان",
-    "max_length": 82,
-    "median_length": 37,
-    "min_length": 15,
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T08:31:55Z",
+    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-92%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%ae%d8%a7/",
+    "last_title": "قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر",
+    "max_length": 103,
+    "median_length": 79,
+    "min_length": 20,
     "play": [
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0092-Mahfel-Dr-Piran-19Azar.mp3",
+        "at": "2026-12-12T08:31:55Z",
+        "t": "قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر"
+      },
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0091-Mahfel-Mr-Taghizadeh-5Azar.mp3",
+        "at": "2026-12-12T08:29:57Z",
+        "t": "قسمت 91: مدیریت دیابت با متخصصین کتونیا: آقای تقی زاده 5آذر"
+      },
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0090-Mahfel-Dr-Hashemi-28Aban.mp3",
+        "at": "2026-12-12T08:27:55Z",
+        "t": "قسمت 90: مدیریت دیابت با متخصصین کتونیا: دکتر هاشمی 28آبان"
+      },
       {
         "a": "https://ketonia.life/functional-medicine/EPISODE0088-Mahfel-Mr-Tghizadeh-21Aban.mp3",
         "at": "2026-12-09T09:32:42Z",
@@ -104215,38 +104230,23 @@
         "a": "https://ketonia.life/functional-medicine/EPISODE0084-Mahfel-Mr-Tghizadeh-16mehr.mp3",
         "at": "2026-12-05T09:46:21Z",
         "t": "قسمت 84: جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0083-Mahfel-Dr-Niavarani-9mehr.mp3",
-        "at": "2026-12-05T09:45:39Z",
-        "t": "قسمت 83: جلسه مدیریت دیابت با دکتر هدا نیاورانی 9 مهرماه"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0082-Misdiagnosis-of-diabetes.mp3",
-        "at": "2026-12-05T09:44:08Z",
-        "t": "قسمت 82: تشخیص اشتباه نوع دیابت"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0081-early-action-on-diabetes.mp3",
-        "at": "2026-11-15T21:18:11Z",
-        "t": "قسمت 81 رادیو پزشکی فانکشنال به مناسبت روز جهانی دیابت"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-09T09:32:42Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-88%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
-        "title": "قسمت 88:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 21 آبان"
+        "at": "2026-12-12T08:31:55Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-92%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%ae%d8%a7/",
+        "title": "قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر"
       },
       {
-        "at": "2026-12-08T09:32:36Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-87%d8%ac%d9%84%d8%b3%d9%87-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d8%a2%d9%82%d8%a7%db%8c-%d8%aa%d9%82%db%8c-%d8%b2%d8%a7%d8%af/",
-        "title": "قسمت 87:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 9 ابان"
+        "at": "2026-12-12T08:29:57Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-91-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%a2/",
+        "title": "قسمت 91: مدیریت دیابت با متخصصین کتونیا: آقای تقی زاده 5آذر"
       },
       {
-        "at": "2026-12-07T09:32:29Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-86-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%ae/",
-        "title": "قسمت 86: مدیریت دیابت با متخصصین کتونیا: خانم پورمومنی"
+        "at": "2026-12-12T08:27:55Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-90-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%af/",
+        "title": "قسمت 90: مدیریت دیابت با متخصصین کتونیا: دکتر هاشمی 28آبان"
       }
     ],
     "recent_30d": [
@@ -104260,8 +104260,8 @@
       0,
       0,
       0,
-      2,
-      8
+      0,
+      10
     ],
     "status": "active"
   },
