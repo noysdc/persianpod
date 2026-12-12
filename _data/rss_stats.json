@@ -27181,8 +27181,8 @@
       0,
       0,
       0,
-      0,
-      1
+      1,
+      0
     ],
     "status": "active"
   },
@@ -40725,10 +40725,10 @@
     "status": "inactive"
   },
   "hzar-o-ik-shb": {
-    "avg_gap_days": 5.7,
+    "avg_gap_days": 5.8,
     "avg_length": 32,
     "episodes": 284,
-    "eps_365": 64,
+    "eps_365": 63,
     "eps_90": 21,
     "first_at": "2020-04-27",
     "first_year": 1399,
@@ -62436,8 +62436,8 @@
       15,
       21,
       7,
-      16,
-      28,
+      18,
+      26,
       17
     ],
     "status": "active"
@@ -116195,7 +116195,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 3,
     "eps_90": 1,
