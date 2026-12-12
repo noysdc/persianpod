@@ -2631,8 +2631,8 @@
       0,
       0,
       0,
-      7,
-      18,
+      8,
+      17,
       20,
       20,
       17,
@@ -55487,7 +55487,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 29,
+    "eps_90": 28,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -55576,8 +55576,8 @@
       0,
       0,
       2,
-      24,
-      19,
+      25,
+      18,
       8,
       2
     ],
@@ -62724,8 +62724,8 @@
       4,
       0,
       0,
-      18,
-      15,
+      19,
+      14,
       1,
       0,
       0,
@@ -84330,21 +84330,27 @@
     "status": "stopped"
   },
   "podcast-hai-ali-mirsadghi": {
-    "avg_gap_days": 59.8,
-    "avg_length": 36,
-    "episodes": 273,
-    "eps_365": 7,
-    "eps_90": 2,
+    "avg_gap_days": 51.7,
+    "avg_length": 35,
+    "episodes": 274,
+    "eps_365": 8,
+    "eps_90": 3,
     "first_at": "2020-05-27",
     "first_year": 1399,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T06:30:00Z",
-    "last_link": "https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3",
-    "last_title": "اکت کست : قسمت دوم",
+    "last": "1405/09/21",
+    "last_at": "2026-12-12T06:30:00Z",
+    "last_link": "https://s3.castbox.fm/e6/1b/ab/31fded44fc96917cfc4e7a564d.mp3",
+    "last_title": "اکت کست : قسمت سوم",
     "max_length": 132,
     "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/e6/1b/ab/31fded44fc96917cfc4e7a564d.mp3",
+        "at": "2026-12-12T06:30:00Z",
+        "i": "https://s3.castbox.fm/25/51/cc/e3d9084399924bc723d9f5e0a4.jpg",
+        "t": "اکت کست : قسمت سوم"
+      },
       {
         "a": "https://s3.castbox.fm/a6/0b/87/849fb4414a9ce6f0d84e293907.mp3",
         "at": "2026-12-09T06:30:00Z",
@@ -84386,15 +84392,15 @@
         "at": "2025-12-14T11:30:00Z",
         "i": "https://s3.castbox.fm/b2/41/e7/83cf6649609f0953dedecfcc65.jpg",
         "t": "snoopy|از اسنوپ‌داگ چه می‌آموزیم"
-      },
-      {
-        "a": "https://s3.castbox.fm/e1/9c/6d/cd56b648a6b8a11f8d7f045491.mp3",
-        "at": "2025-12-07T11:30:00Z",
-        "i": "https://s3.castbox.fm/2f/dc/18/5ba9b74150a2a5f606a595583a.jpg",
-        "t": "Ευδαιμονία|احساس رضایت از زندگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-12T06:30:00Z",
+        "i": "https://s3.castbox.fm/25/51/cc/e3d9084399924bc723d9f5e0a4.jpg",
+        "link": "https://s3.castbox.fm/e6/1b/ab/31fded44fc96917cfc4e7a564d.mp3",
+        "title": "اکت کست : قسمت سوم"
+      },
       {
         "at": "2026-12-09T06:30:00Z",
         "i": "https://s3.castbox.fm/29/e1/20/d07b604db7bff4afe3f9808cc6.jpg",
@@ -84406,12 +84412,6 @@
         "i": "https://s3.castbox.fm/21/b1/12/3f76ce4458a14610956ac9ede9.jpg",
         "link": "https://s3.castbox.fm/df/8a/59/93cdfc4338b8faf8a1db6b12ea.mp3",
         "title": "اکت کست : قسمت اول"
-      },
-      {
-        "at": "2026-02-22T10:19:35Z",
-        "i": "https://s3.castbox.fm/b5/e6/35/aa70af4e478e21282857ef84d8.jpg",
-        "link": "https://s3.castbox.fm/b1/c1/51/8c5e774a319f0e711bd786a5fb.mp3",
-        "title": "زندگی در شرایط ابهام|قسمت نخست-مواجهه با هیجانات"
       }
     ],
     "recent_30d": [
@@ -84426,7 +84426,7 @@
       0,
       0,
       0,
-      2
+      3
     ],
     "status": "active"
   },
