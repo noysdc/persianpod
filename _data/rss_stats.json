@@ -17922,8 +17922,8 @@
       0,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       0,
       0,
       0,
@@ -27370,21 +27370,26 @@
     "status": "stopped"
   },
   "dniai-slamt": {
-    "avg_gap_days": 1.5,
+    "avg_gap_days": 2.2,
     "avg_length": 52,
-    "episodes": 12,
-    "eps_365": 12,
-    "eps_90": 12,
+    "episodes": 13,
+    "eps_365": 13,
+    "eps_90": 13,
     "first_at": "2026-11-16",
     "first_year": 1405,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T13:44:33Z",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T10:40:28Z",
     "last_link": "https://persianmixradio.com",
-    "last_title": "بیماری‌ها و عفونت‌های مقاربتی",
+    "last_title": "بیماری‌های زنان",
     "max_length": 58,
     "median_length": 53,
     "min_length": 46,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6b1e761cdec3a773ed67e8da/media.mp3",
+        "at": "2026-12-13T10:40:28Z",
+        "t": "بیماری‌های زنان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6b12c3c2c67dfb8380847ea8/media.mp3",
         "at": "2026-12-04T13:44:33Z",
@@ -27424,15 +27429,14 @@
         "at": "2026-11-19T13:39:34Z",
         "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1795095564364-9bd4361e-e9f9-452b-ba21-cf5e63f9675d.jpeg",
         "t": "آمپول‌های لاغری (بخش اول): علم، آمار و هزینه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6afb09f921921e260269727e/e/6afefb653c298292f3d2967f/media.mp3",
-        "at": "2026-11-19T13:36:37Z",
-        "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1795095391908-f5c64b16-3a9f-4ecb-adea-0721989cf206.jpeg",
-        "t": "سپسیس و انتخاب خمیر دندان مناسب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T10:40:28Z",
+        "link": "https://persianmixradio.com",
+        "title": "بیماری‌های زنان"
+      },
       {
         "at": "2026-12-04T13:44:33Z",
         "i": "https://assets.pippa.io/shows/6afb09f921921e260269727e/1796391706953-2cafb895-b774-4265-b8aa-2bc447c60459.jpeg",
@@ -27443,11 +27447,6 @@
         "at": "2026-11-22T10:19:38Z",
         "link": "https://persianmixradio.com",
         "title": "سلامت دهان و دندان کودکان"
-      },
-      {
-        "at": "2026-11-20T12:41:46Z",
-        "link": "https://persianmixradio.com",
-        "title": "اختلال استرس پس از سانحه"
       }
     ],
     "recent_30d": [
@@ -27462,7 +27461,7 @@
       0,
       0,
       0,
-      12
+      13
     ],
     "status": "active"
   },
@@ -65751,6 +65750,52 @@
     ],
     "status": "active"
   },
+  "monozoki": {
+    "avg_length": 53,
+    "episodes": 1,
+    "eps_365": 1,
+    "eps_90": 1,
+    "first_at": "2026-12-13",
+    "first_year": 1405,
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T06:07:22Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/monozoki/episodes/ep-e3u4r04",
+    "last_title": "به خاطر جایگاه اجتماعی !!!",
+    "max_length": 53,
+    "median_length": 53,
+    "min_length": 53,
+    "play": [
+      {
+        "a": "https://anchor.fm/s/11b613638/podcast/play/131279300/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Fef594130-6fc0-5f77-7b23-b826f8111072.mp3",
+        "at": "2026-12-13T06:07:22Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47443230/47443230-1797142054585-cfab5d8476e42.jpg",
+        "t": "به خاطر جایگاه اجتماعی !!!"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2026-12-13T06:07:22Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47443230/47443230-1797142054585-cfab5d8476e42.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/monozoki/episodes/ep-e3u4r04",
+        "title": "به خاطر جایگاه اجتماعی !!!"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "status": "active"
+  },
   "mosighi": {
     "episodes": 10,
     "eps_365": 0,
@@ -89699,7 +89744,7 @@
         "a": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-05-13-34-49.mp3",
         "at": "2026-12-05T13:30:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-11-11-07-52.jpg",
-        "t": "۱. حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول"
+        "t": "۱. حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت اول"
       },
       {
         "a": "https://feed.dotcast.org/e/7nmh50se/blz7e7xt1e/2026-11-03-15-23-13.mp3",
@@ -89749,7 +89794,7 @@
         "at": "2026-12-05T13:30:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/1pt3c3qhm6/2026-12-11-11-07-52.jpg",
         "link": "https://dotcast.org/p/7nmh50se/1pt3c3qhm6/",
-        "title": "۱. حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول"
+        "title": "۱. حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت اول"
       }
     ],
     "recent_30d": [
@@ -129781,8 +129826,8 @@
       0,
       0,
       17,
-      99,
-      260,
+      100,
+      259,
       12
     ],
     "status": "active"

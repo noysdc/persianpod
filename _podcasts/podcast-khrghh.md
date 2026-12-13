@@ -29,7 +29,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [۳. حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت سوم](https://dotcast.org/p/7nmh50se/dt3wu9o0ai/){:target="_blank" rel="noopener"}
 - [۲. حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت دوم](https://dotcast.org/p/7nmh50se/gp4l3vnj34/){:target="_blank" rel="noopener"}
-- [۱. حدیث مرده بر دار کردن آن سوار که خواهد آمد / قسمت اول](https://dotcast.org/p/7nmh50se/1pt3c3qhm6/){:target="_blank" rel="noopener"}
+- [۱. حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت اول](https://dotcast.org/p/7nmh50se/1pt3c3qhm6/){:target="_blank" rel="noopener"}
 
 ---
 
