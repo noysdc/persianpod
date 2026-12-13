@@ -85009,10 +85009,10 @@
     "status": "stopped"
   },
   "podcast-fotbal-lb": {
-    "avg_gap_days": 8.9,
+    "avg_gap_days": 9.1,
     "avg_length": 171,
     "episodes": 652,
-    "eps_365": 42,
+    "eps_365": 41,
     "eps_90": 14,
     "first_at": "2019-06-20",
     "first_year": 1398,
@@ -90541,8 +90541,8 @@
     ],
     "recent_30d": [
       13,
-      4,
-      8,
+      5,
+      7,
       0,
       0,
       0,
@@ -114991,21 +114991,26 @@
     "status": "active"
   },
   "roznamh-khatrat-nasraldin-shah-dr-sfr-som-frngstan": {
-    "avg_gap_days": 20.2,
-    "avg_length": 28,
-    "episodes": 47,
-    "eps_365": 18,
-    "eps_90": 5,
+    "avg_gap_days": 19.9,
+    "avg_length": 27,
+    "episodes": 48,
+    "eps_365": 19,
+    "eps_90": 6,
     "first_at": "2024-08-03",
     "first_year": 1403,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T00:00:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3t5rug",
-    "last_title": "گفتار ۱۵ - دفتر۲",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T07:41:11Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3u4tpr",
+    "last_title": "گفتار ۱۶ - دفتر۲",
     "max_length": 43,
     "median_length": 30,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://anchor.fm/s/f94ce8bc/podcast/play/131282171/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F1f362918-c45a-4c3d-f4d8-cb51b2b310aa.mp3",
+        "at": "2026-12-13T07:41:11Z",
+        "t": "گفتار ۱۶ - دفتر۲"
+      },
       {
         "a": "https://anchor.fm/s/f94ce8bc/podcast/play/130264464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F6161bac0-1ec2-4015-c8c9-80b1b47f768c.mp3",
         "at": "2026-11-29T00:00:00Z",
@@ -115040,14 +115045,14 @@
         "a": "https://anchor.fm/s/f94ce8bc/podcast/play/124610019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-23%2Feb475717-a374-acbc-aa49-0a2d61ea609b.mp3",
         "at": "2026-08-23T11:22:33Z",
         "t": "گفتار ۹ - دفتر ۲"
-      },
-      {
-        "a": "https://anchor.fm/s/f94ce8bc/podcast/play/123846789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F4cfd715f-b568-02ff-6505-8e3615992588.mp3",
-        "at": "2026-08-09T00:00:00Z",
-        "t": "گفتار ۸ - دفتر ۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T07:41:11Z",
+        "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3u4tpr",
+        "title": "گفتار ۱۶ - دفتر۲"
+      },
       {
         "at": "2026-11-29T00:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3t5rug",
@@ -115057,11 +115062,6 @@
         "at": "2026-11-15T00:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3sc9c4",
         "title": "گفتار ۱۴ - دفتر ۲"
-      },
-      {
-        "at": "2026-10-25T00:59:25Z",
-        "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3r1g5i",
-        "title": "گفتار ۱۳ - دفتر ۲"
       }
     ],
     "recent_30d": [
@@ -115076,7 +115076,7 @@
       2,
       2,
       1,
-      2
+      3
     ],
     "status": "active"
   },
