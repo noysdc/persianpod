@@ -627,6 +627,17 @@
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-f",
    "result": "held"
   },
+  "gftar-aadinh": {
+   "attempts": 0,
+   "block_hash": "46c1830b844d738d",
+   "error": "",
+   "fp": "e020d313e9923df1",
+   "last_result": "fixed",
+   "last_run": "2026-12-13T16:39:31Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: منظرهای، لمپنیسم، ملزومات",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "ghaf-padkst-ghafpodcast": {
    "attempts": 0,
    "block_hash": "1b576e00ca8d26bc",
@@ -689,6 +700,17 @@
    "last_run": "2026-12-11T20:09:01Z",
    "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
    "result": "fetch_error"
+  },
+  "ghsh-hai-bom-ma": {
+   "attempts": 0,
+   "block_hash": "a7ecc19c46019dae",
+   "error": "",
+   "fp": "c26b87c723a61c0c",
+   "last_result": "fixed",
+   "last_run": "2026-12-13T16:39:31Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 1)؛ بازبینی 2: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: بازه",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "ghsh-hai-kodkanh-ba-mrsdh": {
    "attempts": 0,
@@ -852,6 +874,17 @@
    "last_run": "2026-12-12T18:01:11Z",
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 6 ← 6)؛ بازبینی 2: اعمال شد (موارد مشکوک 6 ← 3)؛ 🧹 حذف خودکار جمله‌های دارای: داده متمرکز، بحران منابع، تبدیل کرده",
    "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "kanal-sndli-ai-brai-andishh": {
+   "attempts": 0,
+   "block_hash": "9b94e96b7e537504",
+   "error": "",
+   "fp": "e0f6f0c981acdc24",
+   "last_result": "fixed",
+   "last_run": "2026-12-13T16:39:31Z",
+   "last_why": "6 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: تعمق، نظرهای، متن های",
+   "model": "gemini-3.6-flash",
    "result": "fixed"
   },
   "khaharaneh-khoahranh": {
@@ -1109,6 +1142,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "lnz": {
+   "attempts": 0,
+   "block_hash": "386d01132b6812c5",
+   "error": "",
+   "fp": "d2ac3d31aa192027",
+   "last_result": "fixed",
+   "last_run": "2026-12-13T16:39:31Z",
+   "last_why": "5 بخش | مدل: gemini-3.8-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 16 ← 5)؛ بازبینی 2: رد شد (کوتاه‌تر یا بدتر از پیش‌",
+   "model": "gemini-3.8-flash",
+   "result": "fixed"
+  },
   "majrai-mshroth": {
    "block_hash": "c17dcd2584d5c5dd",
    "fp": "7d8194333bcf36b0",
@@ -1263,6 +1307,12 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "monozoki": {
+   "attempts": 0,
+   "error": "",
+   "last_run": "2026-12-13T16:39:31Z",
+   "result": "skipped"
+  },
   "mossh-aamozshi-bsayr": {
    "attempts": 0,
    "error": "",
@@ -1410,6 +1460,17 @@
    "last_run": "2026-12-09T17:24:32Z",
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: اورژانسی، کارایی، اطرافیانشان، پویای",
    "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "padto": {
+   "attempts": 0,
+   "block_hash": "8ea159bc60f9cecf",
+   "error": "",
+   "fp": "dc3975b4c8c9fe1b",
+   "last_result": "fixed",
+   "last_run": "2026-12-13T16:39:31Z",
+   "last_why": "4 بخش | مدل: gemini-3.8-flash | مراحل: gemini-3.5-flash-lite: کپی از متن فعلی صفحه: «مسیر توسعه فردی و پیشرفت شغلی»؛ ساختار غیرمجاز در «نقشه‌ی موضوعی پادکست و بررسی ابعاد روانشناختی»؛ ساختار غیرمجاز د",
+   "model": "gemini-3.8-flash",
    "result": "fixed"
   },
   "pai-sib": {
@@ -2371,6 +2432,12 @@
   }
  },
  "queue": [
+  "podcast-asr-hshtm",
+  "radio-dstnoshth-ha",
+  "randevoo-padkst-farsi-randoo",
+  "sh-dghighh-bdahh",
+  "shkrin-hdis-sadi",
+  "zibaklik",
   "oinsh-aaoa",
   "padkst-bidarsho",
   "padkst-radiomhr",
