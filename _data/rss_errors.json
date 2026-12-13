@@ -3,6 +3,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.javadsharifian.com/vowel-poems/feed/"
   },
+  "60-sanih-ktab": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/feed/60sanieketab"
+  },
   "aahng-hai-zban-anglisi": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "rss": "http://zabandownload.com/language/english/%D8%B4%D8%B9%D8%B1-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
@@ -15,9 +19,17 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feeds.libsyn.com/419687/rss"
   },
+  "aakadmi-zban-dar": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/feed/zabandar"
+  },
   "aamozsh-aalmani-ba-doich-kst": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/deutschcast/feed/"
+  },
+  "aamozsh-ainstagram": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/instagram"
   },
   "aamozsh-blak-chin-o-kripto-ha": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -35,6 +47,14 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
+  "aghtsad-bama": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/feed/BAMAECONOMY"
+  },
+  "ahmd-shamlo": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/Ahmad-Shamlou"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -42,6 +62,22 @@
   "akhbar-o-mghalat": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://golbargmehr.com/category/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88-%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/feed/"
+  },
+  "akhlagh-brai-nojoanan": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/AkhlaghNojavanan"
+  },
+  "akoairan": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/ecoiran-podcast"
+  },
+  "alf-ghaf": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/alefquf"
+  },
+  "ali-akbr-iaghi-tbar": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/yaghitabar"
   },
   "amr-bh-marof-o-nhi-az-mnkr": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -54,6 +90,22 @@
   "ashgh-ziba": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://loveziba.com/feed/"
+  },
+  "aslam-mirzaii": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%d9%85%d8%af%d8%a7%d8%ad%db%8c/%d8%a7%d8%b3%d9%84%d8%a7%d9%85-%d9%85%db%8c%d8%b1%d8%b2%d8%a7%db%8c%db%8c/feed/"
+  },
+  "asmaail-khoii": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/Esmaeilkhoei"
+  },
+  "asranh-hnr": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/Eveningart"
+  },
+  "az-shnbh": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/shanbemag"
   },
   "baehsan": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -75,13 +127,33 @@
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://musiceiranian.ir/type/audio/feed"
   },
+  "bazar-srmaih-bors": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/feed/bazaresarmaye"
+  },
   "bazariabi-ba-hmid-sbaghi": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/08e76cc25e4849cfb964b07b784572cb.xml"
   },
+  "bazariabi-dr-ainstagram": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/instamarketing"
+  },
   "bi-ktabi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.omnycontent.com/d/playlist/05c002e0-37f2-42b5-a34d-b38c00523ad5/12e44c63-9a75-4e44-9ea3-b429015c2aa8/5b386722-7baf-4d05-9dc7-b429015c2ab4/podcast.rss"
+  },
+  "bid-arz": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/bidarz"
+  },
+  "bimh-saman": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/saman-insurance"
+  },
+  "bizhn-alhi": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://shenoto.net/service/api/feed/Bijan-Elahi"
   },
   "bookafe-bokafh": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -424,7 +496,7 @@
     "rss": "https://121-library.com/podcasts/rezaalishah/xml/podcast.xml"
   },
   "said-pnahi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://mp3movies.ir/author/saeed/feed"
   },
   "sdahai-mn": {
