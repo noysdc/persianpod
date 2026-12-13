@@ -436,7 +436,7 @@
     "rss": "https://mp3movies.ir/author/saeed/feed"
   },
   "sda": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
     "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
