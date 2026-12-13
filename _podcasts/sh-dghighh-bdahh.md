@@ -25,10 +25,9 @@ published: true
 سه دقیقه بداهه
 
 ## تازه‌ترین قسمت‌ها
-
-- چهل و پنجم
-- چهل و چهارم
-- چهل و سوم
+- [چهل و پنجم](https://s3.castbox.fm/90/e8/91/e5b0684808af7589fe6cb90990.mp3){:target="_blank" rel="noopener"}
+- [چهل و چهارم](https://s3.castbox.fm/b4/a2/84/29bd794b94bba631619bbe230c.mp3){:target="_blank" rel="noopener"}
+- [چهل و سوم](https://s3.castbox.fm/81/a3/e2/ccbcc7490980867f8dc5aeea2c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

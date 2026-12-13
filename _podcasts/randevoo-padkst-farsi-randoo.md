@@ -27,7 +27,6 @@ published: true
 راندوو پادکستیه که درون قراره یک رمان فرانسوی رو با هم بخونیم، ترجمه کنیم و اگه لازم شد توضیح بدیم و میتونه به درد کسایی بخوره که زبان فرانسه بلدند، دارند یاد می گیرند یا فقط به زبان فرانسه یا به صورت کلی تر به رمان علاقمندند
 
 ## تازه‌ترین قسمت‌ها
-
 - [Randevoo – S2E8](https://redcircle.com/shows/9d8d74ab-f3c6-4928-847b-e4bacd659950/episodes/d8f990ab-9e57-4795-82e6-a3fe1ea8e615){:target="_blank" rel="noopener"}
 - [Randevoo – S2E7](https://redcircle.com/shows/9d8d74ab-f3c6-4928-847b-e4bacd659950/episodes/f6489d28-064a-4999-a760-b6a5b531129b){:target="_blank" rel="noopener"}
 - [Randevoo – S2E6](https://redcircle.com/shows/9d8d74ab-f3c6-4928-847b-e4bacd659950/episodes/df7335c0-6dc3-4cbe-baad-b9b1fd0003f2){:target="_blank" rel="noopener"}

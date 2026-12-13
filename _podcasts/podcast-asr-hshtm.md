@@ -25,10 +25,9 @@ published: true
 پایگاه خبری عصر هشتم، رسانه‌ای برای انتشار اخبار حوزه فناوری اطلاعات و ارتباطات، اکوسیستم نوآوری کشور و محتوای دیجیتالی است. ما حفظ منابع خبری را جزء ارزش‌های خود می‌دانیم و تلاش میکنیم با معرفی و تحلیل کسب‌و کار‌های استارتاپی و همچنین شتابدهنده‌های حوزه‌های مختلف اطلاعات لازم را برای مخاطبان این حوزه فراهم آورد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست اختصاصی اکوسیستم نوآوری-اپیزود42-آقای هاشمی](https://anchor.fm/asre-hashtom/episodes/-42--e1c32s9){:target="_blank" rel="noopener"}
-- [کتابخانه صوتی اختصاصی اکوسیستم نوآوری-کتاب هفتم - جهانی سازی و رسانه های محلی](https://anchor.fm/asre-hashtom/episodes/-----e1c31on){:target="_blank" rel="noopener"}
-- [پادکست اختصاصی اکوسیستم نوآوری-اپیزود۴۱-استارتاپ ایزو ویزیت](https://anchor.fm/asre-hashtom/episodes/---e1avfht){:target="_blank" rel="noopener"}
+- [پادکست اختصاصی اکوسیستم نوآوری-اپیزود42-آقای هاشمی](https://podcasters.spotify.com/pod/show/asre-hashtom/episodes/-42--e1c32s9){:target="_blank" rel="noopener"}
+- [کتابخانه صوتی اختصاصی اکوسیستم نوآوری-کتاب هفتم - جهانی سازی و رسانه های محلی](https://podcasters.spotify.com/pod/show/asre-hashtom/episodes/-----e1c31on){:target="_blank" rel="noopener"}
+- [پادکست اختصاصی اکوسیستم نوآوری-اپیزود۴۱-استارتاپ ایزو ویزیت](https://podcasters.spotify.com/pod/show/asre-hashtom/episodes/---e1avfht){:target="_blank" rel="noopener"}
 
 ---
 

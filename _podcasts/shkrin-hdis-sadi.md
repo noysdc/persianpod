@@ -27,10 +27,9 @@ published: true
 آوایش غزلیات سعدی با شرح مختصری بر ابیات مشکل، هر اپیزود 5 غزل از دیوان سعدی. بر اساس تصحیح محمدعلی فروغی و منطبق بر متن گنجور. اجرا: مریم فقیهی‌کیا
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود 45 - غزل 221 تا 224 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-45-%d8%ba%d8%b2%d9%84-221-%d8%aa%d8%a7-224-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
-- [اپیزود 44 - غزل 216 تا 220 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-44-%d8%ba%d8%b2%d9%84-216-%d8%aa%d8%a7-220-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
-- [اپیزود 43 - غزل 211 تا 215 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-43-%d8%ba%d8%b2%d9%84-211-%d8%aa%d8%a7-215-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
+- [اپیزود 61 - غزل 296 تا 300 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-61-%d8%ba%d8%b2%d9%84-296-%d8%aa%d8%a7-300-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
+- [اپیزود 60 - غزل 291 تا 295 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-60-%d8%ba%d8%b2%d9%84-291-%d8%aa%d8%a7-295-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
+- [اپیزود 59 - غزل 286 تا 290 سعدی](https://tehranpodcast.ir/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-59-%d8%ba%d8%b2%d9%84-286-%d8%aa%d8%a7-290-%d8%b3%d8%b9%d8%af%db%8c/){:target="_blank" rel="noopener"}
 
 ---
 

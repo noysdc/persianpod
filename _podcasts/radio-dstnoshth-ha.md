@@ -27,10 +27,9 @@ published: true
 Radio Dastneveshteha podcast focuses on modern Iranian history utilizing various archives such as Harvard's Iranian Oral History Projects, and other notable archives. The first season covers various topics such as 1961 Teacher's General Strike, 1987 Mecca Incident, and 40 Years of Post-Revolution Iranian Music. Season 2, Ayatollah's Spokesman is a deep dive into Sadegh Ghotbzadeh's Personal and Political Life.
 
 ## تازه‌ترین قسمت‌ها
-
-- [سخنگوی آیت‌الله - اپیزود ۲۱ - در اندوه لبنان](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e34si9c){:target="_blank" rel="noopener"}
-- [سخنگوی آیت‌الله - اپیزود ۲۰ - برادران اسد](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e31u5fu){:target="_blank" rel="noopener"}
-- [سخنگوی آیت‌الله - اپیزود ۱۹- درمیان باغ‌های زیتون](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/-----e314ksa){:target="_blank" rel="noopener"}
+- [سخنگوی آیت‌الله - اپیزود ۲۴ - ایر خمینی](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e3rksgl){:target="_blank" rel="noopener"}
+- [سخنگوی آیت‌الله - اپیزود ۲۳ - پرواز انقلاب](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e3nijo5){:target="_blank" rel="noopener"}
+- [سخنگوی آیت‌الله - اپیزود ۲۲ - سخنگو](https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e3ibqa9){:target="_blank" rel="noopener"}
 
 ---
 

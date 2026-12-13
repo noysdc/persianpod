@@ -27,8 +27,7 @@ published: true
 دور هم کتابای مربوط به علوم پزشکی رو میخونیم و خلاصه شون رو میشنویم
 
 ## تازه‌ترین قسمت‌ها
-
-- [درآمدی بر فلسفه طب - medical philosophy 8](https://shenoto.com/album/podcast/110820/%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%DB%8C%20%D8%A8%D8%B1%20%D9%81%D9%84%D8%B3%D9%81%D9%87%20%D8%B7%D8%A8%20-%20medical%20%20philosophy%208){:target="_blank" rel="noopener"}
+- [درآمدی بر فلسفه طب - medical  philosophy 8](https://shenoto.com/album/podcast/110820/%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%DB%8C%20%D8%A8%D8%B1%20%D9%81%D9%84%D8%B3%D9%81%D9%87%20%D8%B7%D8%A8%20-%20medical%20%20philosophy%208){:target="_blank" rel="noopener"}
 - [درآمدی بر فلسفه طب - medical philosophy-7](https://shenoto.com/album/podcast/110527/%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%DB%8C%20%D8%A8%D8%B1%20%D9%81%D9%84%D8%B3%D9%81%D9%87%20%D8%B7%D8%A8%20-%20medical%20philosophy-7){:target="_blank" rel="noopener"}
 - [درآمدی بر فلسفه طب - medical philosophy-6](https://shenoto.com/album/podcast/110513/%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%DB%8C%20%D8%A8%D8%B1%20%D9%81%D9%84%D8%B3%D9%81%D9%87%20%D8%B7%D8%A8%20-%20medical%20philosophy-6){:target="_blank" rel="noopener"}
 

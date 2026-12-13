@@ -27,10 +27,9 @@ published: true
 زیباکلیک | مرجع تخصصی سلامت و زیباییزیباکلیک اولین و جامع ترین مرجع تخصصی زیبایی و سلامتی است. در زیباکلیک برای هر عارضه، انواع روش های درمانی نظیر (درمان های نوین پزشکی اعم از با جراحی و بدون جراحی، درمان های خانگی، طب ورزشی و ماساژ، طب سنتی- اسلامی وطب سوزنی) به صورت منظم و در قالب متن، کلیپ و پادکست در اختیار شما قرار می گیرد. همچنین محصولات مختلف و متناسب با هر حوزه نیز ارائه می شود. بدین ترتیب شما می توانید با آگاهی کامل به انتخاب روش درمانی مناسب اقدام نمایید و محصول مورد نیاز خود را نیز تهیه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فیلر بینی](https://anchor.fm/zibaclick/episodes/ep-e1gjht7){:target="_blank" rel="noopener"}
-- [عمل جراحی اتوپلاستی(زیبایی گوش)](https://anchor.fm/zibaclick/episodes/ep-e1gdnas){:target="_blank" rel="noopener"}
-- [تبخال چشمی: علائم، علت و عوارض](https://anchor.fm/zibaclick/episodes/ep-e119d1b){:target="_blank" rel="noopener"}
+- [سیاهی قوزک پا](https://podcasters.spotify.com/pod/show/zibaclick/episodes/ep-e1i209d){:target="_blank" rel="noopener"}
+- [درمان گودی زیر چشم در طب سنتی](https://podcasters.spotify.com/pod/show/zibaclick/episodes/ep-e1i2070){:target="_blank" rel="noopener"}
+- [زگیل تناسلی زنان](https://podcasters.spotify.com/pod/show/zibaclick/episodes/ep-e1i1vvk){:target="_blank" rel="noopener"}
 
 ---
 

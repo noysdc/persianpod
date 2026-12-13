@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- نظر من در مورد ازدواج سفید
-- چه زندگی‌ای رضایت‌بخش هست؟
-- والدین از چه فرزندی راضی هستند؟
+- [نظر من در مورد ازدواج سفید](https://s3.castbox.fm/e8/f0/5b/666c9f4918ae8d7b04b13e6908.mp3){:target="_blank" rel="noopener"}
+- [چه زندگی‌ای رضایت‌بخش هست؟](https://s3.castbox.fm/1e/6b/84/7f9bee4accb18890f7c2f06b94.mp3){:target="_blank" rel="noopener"}
+- [والدین از چه فرزندی راضی هستند؟](https://s3.castbox.fm/f9/f6/85/cf59df4328bfa103d3627f46fc.mp3){:target="_blank" rel="noopener"}
 
 ---
 
