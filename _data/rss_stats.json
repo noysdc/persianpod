@@ -79492,19 +79492,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 73,
-    "eps_365": 73,
-    "eps_90": 73,
+    "episodes": 74,
+    "eps_365": 74,
+    "eps_90": 74,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T16:15:30Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b1d73220697b48301f29c46",
-    "last_title": "از پادکست «استودیو» بشنوید؛ پنج قدم اول برای شروع تولید محتوا",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b1acaac418afd86e0cbe55e",
+    "last_title": "Binance #5 (Jul 2017 - Jan 2018) | داستان بایننس؛ شش ماه تا تاج‌گذاری؛ عرضه اولیه تا بزرگ ترین صرافی دنیا",
     "max_length": 115,
-    "median_length": 13,
+    "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1acaac418afd86e0cbe55e/media.mp3",
+        "at": "2026-12-13T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796917800599-26e7c3c6-07a9-4e21-85cc-4c82cc0aebc2.jpeg",
+        "t": "Binance #5 (Jul 2017 - Jan 2018) | داستان بایننس؛ شش ماه تا تاج‌گذاری؛ عرضه اولیه تا بزرگ ترین صرافی دنیا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1d73220697b48301f29c46/media.mp3",
         "at": "2026-12-12T16:15:30Z",
@@ -79546,15 +79552,15 @@
         "at": "2026-12-08T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796468113826-a803235e-d809-4587-9632-648911eb0450.jpeg",
         "t": "Airbnb #5 (2015 - 2026) | داستان ایربی‌ان‌بی؛ از اجاره خانه تا ساختن تجربه سفر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b13ed761f77d4a31539086f/media.mp3",
-        "at": "2026-12-07T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796467858305-773e2c00-7d9b-4c62-8244-ad47e360deac.jpeg",
-        "t": "Airbnb #4 (2010 - 2015) | داستان ایربی‌ان‌بی؛ ساختن یک برند جهانی از خانه به خانه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796917800599-26e7c3c6-07a9-4e21-85cc-4c82cc0aebc2.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1acaac418afd86e0cbe55e",
+        "title": "Binance #5 (Jul 2017 - Jan 2018) | داستان بایننس؛ شش ماه تا تاج‌گذاری؛ عرضه اولیه تا بزرگ ترین صرافی دنیا"
+      },
       {
         "at": "2026-12-12T16:15:30Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797091941533-0f0d11fe-175a-44ed-84f9-0ac30783fb74.jpeg",
@@ -79566,12 +79572,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796917290245-c76d0195-c03e-441e-9f2d-df7e393e58ab.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ac8d8c291d40ae09ff983",
         "title": "Binance #4 (Jun - Jul 2017) | داستان بایننس؛ بی‌ان‌بی روی کاغذ؛ وایت‌پیپر و نقشه راه صرافی"
-      },
-      {
-        "at": "2026-12-11T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796864223566-dbe546a1-3088-4da6-ab1a-dac2d4b7bba6.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b19f959337dbc83eed3a12c",
-        "title": "Binance #3 (2013 - 2017) | داستان بایننس؛ سی‌زی و یی‌هه؛ دو مسیر متفاوت، یک نقطه شروع"
       }
     ],
     "recent_30d": [
@@ -79586,7 +79586,7 @@
       0,
       1,
       39,
-      33
+      34
     ],
     "status": "active"
   },
@@ -95688,8 +95688,8 @@
       2,
       0,
       0,
-      8,
-      8,
+      9,
+      7,
       12,
       5,
       5,
@@ -118245,8 +118245,8 @@
       1,
       4,
       6,
-      4,
-      6,
+      5,
+      5,
       2
     ],
     "status": "active"
@@ -119035,8 +119035,8 @@
       0,
       1,
       3,
-      2,
       3,
+      2,
       2,
       3,
       4
@@ -127851,8 +127851,8 @@
       0,
       3,
       21,
-      105,
-      88,
+      106,
+      87,
       100,
       84,
       72,
