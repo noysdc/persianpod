@@ -57071,7 +57071,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 28,
+    "eps_90": 27,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -57160,8 +57160,8 @@
       0,
       0,
       3,
-      24,
-      19,
+      25,
+      18,
       7,
       2
     ],
@@ -100526,7 +100526,7 @@
         "t": "رادیکال میم | ۱۴ | قوی تر"
       },
       {
-        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/127658902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F1da53198-6daf-d54c-4e20-d7abe44dfd2e.mp3",
+        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/127658902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F260ca9d5-f40c-6b56-017f-f2929c88edad.mp3",
         "at": "2026-10-18T10:57:28Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1792321053874-0a902312dc227.jpg",
         "t": "رادیکال میم | ۱۳ | در حضور باد"
@@ -120510,21 +120510,27 @@
     "status": "stopped"
   },
   "shar-ba-sdai-shaar": {
-    "avg_gap_days": 0.3,
+    "avg_gap_days": 0.2,
     "avg_length": 3,
-    "episodes": 8,
-    "eps_365": 8,
-    "eps_90": 8,
+    "episodes": 9,
+    "eps_365": 9,
+    "eps_90": 9,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/09/22",
-    "last_at": "2026-12-13T03:47:13Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1",
-    "last_title": "حسین پناهی | کودکی‌ها",
+    "last_at": "2026-12-13T08:23:58Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1",
+    "last_title": "غلامحسین ساعدی | نامه‌ای به طاهره",
     "max_length": 4,
     "median_length": 3,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1",
+        "at": "2026-12-13T08:23:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ff78e88b-189d-4050-926e-b553b3fe8ba5/artwork.jpg?v=1",
+        "t": "غلامحسین ساعدی | نامه‌ای به طاهره"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1",
         "at": "2026-12-13T03:47:13Z",
@@ -120566,15 +120572,15 @@
         "at": "2026-12-10T17:25:35Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/fac1eda5-44a1-4784-be72-b61e8bd5c0a2/artwork.jpg?v=1",
         "t": "احمدرضا احمدی | بر این جاده‌ها"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/42b15874-2e0b-48f3-8701-7263bd7a17cd/play.mp3?v=1",
-        "at": "2026-12-10T16:44:10Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/42b15874-2e0b-48f3-8701-7263bd7a17cd/artwork.jpg?v=1",
-        "t": "هوشنگ ابتهاج | بوسه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T08:23:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ff78e88b-189d-4050-926e-b553b3fe8ba5/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1",
+        "title": "غلامحسین ساعدی | نامه‌ای به طاهره"
+      },
       {
         "at": "2026-12-13T03:47:13Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/730ff63a-d0a8-4017-806d-c7046caa9139/artwork.jpg?v=1",
@@ -120586,12 +120592,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/86501624-f57c-4366-a3a0-4450f3fbab5f/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86501624-f57c-4366-a3a0-4450f3fbab5f/play.mp3?v=1",
         "title": "مهدی اخوان ثالث | لحظه‌ی دیدار نزدیک است"
-      },
-      {
-        "at": "2026-12-12T14:24:44Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/fbf4769e-1dee-4042-a112-14259bf3ed8f/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fbf4769e-1dee-4042-a112-14259bf3ed8f/play.mp3?v=1",
-        "title": "محمدعلی جمال‌زاده | در ستایش عشق"
       }
     ],
     "recent_30d": [
@@ -120606,7 +120606,7 @@
       0,
       0,
       0,
-      8
+      9
     ],
     "status": "active"
   },
