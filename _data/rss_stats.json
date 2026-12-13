@@ -119491,7 +119491,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -128197,8 +128197,8 @@
       0,
       3,
       2,
-      1,
       2,
+      1,
       1,
       2,
       2,
@@ -130761,20 +130761,26 @@
   },
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
-    "avg_length": 21,
-    "episodes": 454,
-    "eps_365": 257,
-    "eps_90": 93,
+    "avg_length": 22,
+    "episodes": 455,
+    "eps_365": 258,
+    "eps_90": 94,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/09/22",
-    "last_at": "2026-12-13T08:30:00Z",
-    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ac77630c0d8ca7b9ba308",
-    "last_title": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب",
+    "last_at": "2026-12-13T14:16:18Z",
+    "last_link": "https://youtu.be/uNGQd0w-k6c",
+    "last_title": "مدیتیشن روز تولدت 🎂✨ مدیتیشن تولد؛ آغاز فصل جدید زندگی 🌸",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1e9ac0c339fc0300a0046a/media.mp3",
+        "at": "2026-12-13T14:16:18Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797167739606-52ecce62-7c6c-4e01-ad84-1013aa9c6b51.jpeg",
+        "t": "مدیتیشن روز تولدت 🎂✨ مدیتیشن تولد؛ آغاز فصل جدید زندگی 🌸"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ac77630c0d8ca7b9ba308/media.mp3",
         "at": "2026-12-13T08:30:00Z",
@@ -130816,15 +130822,15 @@
         "at": "2026-12-08T04:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796059933419-7b634e40-524b-4638-a467-b76d994aa418.jpeg",
         "t": "زیبایی زندگی را بپذیر 🌸 | مدیتیشن آرامش‌بخش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0fc594fae4fdba03afb2e6/media.mp3",
-        "at": "2026-12-07T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796195517224-f48b1d7d-f58a-4af7-937b-4371f38666d4.jpeg",
-        "t": "مدیتیشن انتخاب فرکانس بقیه‌ی روز✨مدیتیشن آرامش و انرژی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T14:16:18Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797167739606-52ecce62-7c6c-4e01-ad84-1013aa9c6b51.jpeg",
+        "link": "https://youtu.be/uNGQd0w-k6c",
+        "title": "مدیتیشن روز تولدت 🎂✨ مدیتیشن تولد؛ آغاز فصل جدید زندگی 🌸"
+      },
       {
         "at": "2026-12-13T08:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796916648569-35716f8a-e99b-44a9-82d8-bd3c2e6019dc.jpeg",
@@ -130836,12 +130842,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796919841267-524e6de9-7c8f-4cb9-ad25-ce5904928b3e.jpeg",
         "link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ad264c291d40ae0a561e8",
         "title": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
-      },
-      {
-        "at": "2026-12-12T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796898682188-1e97b87b-2fe8-49c5-8c18-0e634729d525.jpeg",
-        "link": "https://youtu.be/IXhjCtbqFHg",
-        "title": "مدیتیشن عشق و پذیرش 🤍 |مدیتیشن قدردانی و صلح درون"
       }
     ],
     "recent_30d": [
@@ -130856,7 +130856,7 @@
       45,
       37,
       23,
-      33
+      34
     ],
     "status": "active"
   },
