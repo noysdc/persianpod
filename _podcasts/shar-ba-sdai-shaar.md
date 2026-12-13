@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [رضا براهنی | آنچه نوشته‌ام](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [غلامحسین ساعدی | نامه‌ای به طاهره](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [حسین پناهی | کودکی‌ها](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مهدی اخوان ثالث | لحظه‌ی دیدار نزدیک است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86501624-f57c-4366-a3a0-4450f3fbab5f/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
