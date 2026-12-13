@@ -27,9 +27,9 @@ published: true
 موجز بأهم وآخر الأنباء
 
 ## تازه‌ترین قسمت‌ها
-- [موجز أخبار الساعة 4م 2026/12/13](https://arn.ps/podcasts/308034.html){:target="_blank" rel="noopener"}
-- [موجز أخبار الساعة 3 م 2026/12/13](https://arn.ps/podcasts/308031.html){:target="_blank" rel="noopener"}
-- [موجز أخبار الساعة 11 صباحاً 2026/12/13](https://arn.ps/podcasts/308027.html){:target="_blank" rel="noopener"}
+- [موجز أخبار الساعة 9م 2026/12/13](https://arn.ps/podcasts/308045.html){:target="_blank" rel="noopener"}
+- [موجز أخبار الساعة 8م 2026/12/13](https://arn.ps/podcasts/308044.html){:target="_blank" rel="noopener"}
+- [موجز أخبار الساعة 7م 2026/12/13](https://arn.ps/podcasts/308043.html){:target="_blank" rel="noopener"}
 
 ---
 
