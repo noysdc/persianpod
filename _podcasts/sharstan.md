@@ -26,7 +26,6 @@ published: true
 دکلمه بهترین اشعار شعرای نامدار افغانستان، ایران، تاجکستان و پاکستان
 
 ## تازه‌ترین قسمت‌ها
-
 - [رهایی چیست - منصور حلاج](https://www.spreaker.com/episode/rhayy-chyst-mnswr-hlaj--46394597){:target="_blank" rel="noopener"}
 - [رفتیم اگر ملول شدی از نشست ما - سعدی شیرازی](https://www.spreaker.com/episode/rftym-agr-mlwl-shdy-az-nshst-ma-s-dy-shyrazy--46394598){:target="_blank" rel="noopener"}
 - [ای سنایی گر هوای خوبرویان می‌کنی - حکیم سنایی غزنوی](https://www.spreaker.com/episode/ay-snayy-gr-hway-khwbrwyan-my-kny-hkym-snayy-ghznwy--46394608){:target="_blank" rel="noopener"}

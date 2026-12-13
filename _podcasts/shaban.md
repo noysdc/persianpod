@@ -25,10 +25,9 @@ published: true
 پایگاه تخصصی عرفان عملی شیعه
 
 ## تازه‌ترین قسمت‌ها
-
+- [بسته صوتی نیمه شعبان المعظم](https://www.komeily.com/%d8%a8%d8%b3%d8%aa%d9%87-%d8%b5%d9%88%d8%aa%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%da%a9%d9%85%db%8c%d9%84%db%8c-%d8%af%d8%b1-%d9%86%db%8c%d9%85%d9%87-%d8%b4%d8%b9%d8%a8%d8%a7%d9%86/){:target="_blank" rel="noopener"}
+- [آمادگی برای ورود به اشهر ثلاثه/شرح فرازی از مناجات شعبانیه](https://www.komeily.com/%d8%a2%d9%85%d8%a7%d8%af%da%af%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d9%88%d8%b1%d9%88%d8%af-%d8%a8%d9%87-%d8%a7%d8%b4%d9%87%d8%b1-%d8%ab%d9%84%d8%a7%d8%ab%d9%87/){:target="_blank" rel="noopener"}
 - [فایل صوتی مناسبتی میلاد حضرت امام حسین علیه السلام/شعبان المعظم ۱۴۴۶](https://www.komeily.com/%d9%85%db%8c%d9%84%d8%a7%d8%af-%d8%a7%d9%85%d8%a7%d9%85-%d8%ad%d8%b3%db%8c%d9%86-%db%b1%db%b4%db%b0%db%b3/){:target="_blank" rel="noopener"}
-- [آداب سرداب مقدس حضرت امام زمان (عج)](https://www.komeily.com/%d8%a2%d8%af%d8%a7%d8%a8-%d8%b3%d8%b1%d8%af%d8%a7%d8%a8-%d9%85%d9%82%d8%af%d8%b3-%d8%ad%d8%b6%d8%b1%d8%aa-%d8%a7%d9%85%d8%a7%d9%85-%d8%b2%d9%85%d8%a7%d9%86-%d8%b9%d8%ac/){:target="_blank" rel="noopener"}
-- [ویژگی‌های حضرت امام زمان (علیه‌السلام)](https://www.komeily.com/%d9%88%db%8c%da%98%da%af%db%8c%d9%87%d8%a7%db%8c-%d8%ad%d8%b6%d8%b1%d8%aa-%d8%a7%d9%85%d8%a7%d9%85-%d8%b2%d9%85%d8%a7%d9%86-%d8%b9%d9%84%db%8c%d9%87%d8%a7%d9%84%d8%b3%d9%84%d8%a7/){:target="_blank" rel="noopener"}
 
 ---
 

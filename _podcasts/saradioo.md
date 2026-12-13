@@ -26,10 +26,9 @@ published: true
 سلام:) اینجا هستم تا کتاب های مرتبط با تکنولوژی رو با هم بخونیم و لذت ببریم :)) هر کتابی نظرتونو جلب کرد برام ایمیل کنید تا در کنار هم بخونیمش . saradio2021@gmail.com شاد باشید سارا ؛)
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی کتاب تیمبوکتو](https://anchor.fm/u0633u0627u0631u062772/episodes/ep-e1g8t73){:target="_blank" rel="noopener"}
-- [فقط برای تفریح بخش آخر](https://anchor.fm/u0633u0627u0631u062772/episodes/ep-e1d1g58){:target="_blank" rel="noopener"}
-- [فقط برای تفریح بخش ۳۷](https://anchor.fm/u0633u0627u0631u062772/episodes/ep-e1d1g3e){:target="_blank" rel="noopener"}
+- [معرفی کتاب تیمبوکتو](https://podcasters.spotify.com/pod/show/u0633u0627u0631u062772/episodes/ep-e1g8t73){:target="_blank" rel="noopener"}
+- [فقط برای تفریح بخش آخر](https://podcasters.spotify.com/pod/show/u0633u0627u0631u062772/episodes/ep-e1d1g58){:target="_blank" rel="noopener"}
+- [فقط برای تفریح بخش ۳۷](https://podcasters.spotify.com/pod/show/u0633u0627u0631u062772/episodes/ep-e1d1g3e){:target="_blank" rel="noopener"}
 
 ---
 

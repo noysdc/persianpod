@@ -26,7 +26,6 @@ published: true
 چای آخر شب پادکستی برای آنهاست که گهگاه می‌خواهند خستگی و ملال روزمره را فراموش کنند و وارد دنیای رنگارنگ و خیال‌انگیزِ ادبیات فارسی شوند. Late Night Tea is a podcast for those who every now and then like to leave behind the boredom of day to day life, and delve into the colorful and imaginative world of classical Persian literature.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهل و دوم - مهران وزیر در چنگ سمک](https://podcasters.spotify.com/pod/show/latenighttea/episodes/--e1dma1h){:target="_blank" rel="noopener"}
 - [قسمت چهل و یکم - سمک در خانه‌ی مهران](https://podcasters.spotify.com/pod/show/latenighttea/episodes/--e1d4l5s){:target="_blank" rel="noopener"}
 - [قسمت چهلم - رسیدن مدد به ارمنشاه](https://podcasters.spotify.com/pod/show/latenighttea/episodes/--e1cmrk9){:target="_blank" rel="noopener"}

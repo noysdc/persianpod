@@ -27,7 +27,6 @@ published: true
 به پادکست ته کلاس خوش اومدید منم کوچیک شما، بنیامین عباسی‌ام ته کلاس نشستم و در مورد هرچی که پیش بیاد با رفیقام حرف میزنم. شما هم بیاین تو جمع ما ته کلاس بشینین🍺📿
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست ته کلاس - قسمت 44؛ چهره‌ی خداوند (نخستین)](https://podcasters.spotify.com/pod/show/benyamin-abasi-tahekelas/episodes/---44-e2fanan){:target="_blank" rel="noopener"}
 - [پادکست ته کلاس - قسمت 43 ؛ گفتگو با آبتین عزیز](https://podcasters.spotify.com/pod/show/benyamin-abasi-tahekelas/episodes/---43-e2bq6g9){:target="_blank" rel="noopener"}
 - [پادکست ته کلاس - قسمت 42 ؛ زندگی و داده‌ها](https://podcasters.spotify.com/pod/show/benyamin-abasi-tahekelas/episodes/---42-e2av5fd){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 تفسیر صوتی قرآن کریم - دکتر حمید رضا مستفید
 
 ## تازه‌ترین قسمت‌ها
-
-- [تفسیر الفاظ نماز](https://shenoto.com/album/podcast/67210/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%A7%D9%84%D9%81%D8%A7%D8%B8%20%D9%86%D9%85%D8%A7%D8%B2){:target="_blank" rel="noopener"}
-- [تفسیر سورۀ مبارک ناس](https://shenoto.com/album/podcast/67166/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%B3%D9%88%D8%B1%DB%80%20%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%20%D9%86%D8%A7%D8%B3){:target="_blank" rel="noopener"}
-- [تفسیر سورۀ مبارک ماعون](https://shenoto.com/album/podcast/67163/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%B3%D9%88%D8%B1%DB%80%20%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%20%D9%85%D8%A7%D8%B9%D9%88%D9%86){:target="_blank" rel="noopener"}
+- [تفسیر سوره مبارکه حمد - قسمت دهم](https://shenoto.com/album/podcast/129846/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%B3%D9%88%D8%B1%D9%87%20%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%D9%87%20%D8%AD%D9%85%D8%AF%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%87%D9%85){:target="_blank" rel="noopener"}
+- [تفسیر سوره مبارکه حمد - قسمت نهم](https://shenoto.com/album/podcast/129841/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%B3%D9%88%D8%B1%D9%87%20%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%D9%87%20%D8%AD%D9%85%D8%AF%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D9%86%D9%87%D9%85){:target="_blank" rel="noopener"}
+- [تفسیر سوره مبارکه حمد - قسمت هشتم](https://shenoto.com/album/podcast/129869/%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%B3%D9%88%D8%B1%D9%87%20%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%D9%87%20%D8%AD%D9%85%D8%AF%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D9%87%D8%B4%D8%AA%D9%85){:target="_blank" rel="noopener"}
 
 ---
 

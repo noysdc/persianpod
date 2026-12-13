@@ -26,7 +26,6 @@ published: true
 سلسله جلسات سخنرانی های موضوعی دکتر روزبه توسرکانی فصل اول - جدایی علم از دین فصل دوم: سرمايه‌سالاری، مردسالاری، آمريكا فصل سوم: تکامل فصل چهارم: نتايج فلسفی قضيّه‌ی گودل، فراروایت‌های صورتگرایی و شهودگرایی: تأمّلی در فلسفه‌ی ریاضی، فيزيك و هستی‌شناسی، علوم داده: ملاحظات فلسفی، پیش‌فرض‌های فیزیک فصل پنجم: تعارض علم و دين، گذار به «پارادایم سوم»: آينده‌ی علم و خداگرايی
 
 ## تازه‌ترین قسمت‌ها
-
 - [جدایی علم از دین - جلسه ۱۰](https://podcasters.spotify.com/pod/show/rt-speeches/episodes/--e1el2ef){:target="_blank" rel="noopener"}
 - [جدایی علم از دین - جلسه ۹](https://podcasters.spotify.com/pod/show/rt-speeches/episodes/--e1el2dk){:target="_blank" rel="noopener"}
 - [جدایی علم از دین - جلسه ۸](https://podcasters.spotify.com/pod/show/rt-speeches/episodes/--e1el2da){:target="_blank" rel="noopener"}

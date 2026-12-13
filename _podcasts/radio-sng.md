@@ -26,10 +26,9 @@ published: true
 ماجراهایی از زندگی بیرون از خانه، بیرون از شهر و بیرون از روال معمول. در این پادکست تجربیات جالب من در زندگی و مصاحبه با عزیزانی که ماجراهای جالبی دارند را می‌شنوید‌. سازنده: علی مراد
 
 ## تازه‌ترین قسمت‌ها
-
+- [یک استعاره، هما بدون فیلتر](https://podcasters.spotify.com/pod/show/radio-sang/episodes/ep-e3opv04){:target="_blank" rel="noopener"}
+- [زیباترین رنگ جهان](https://podcasters.spotify.com/pod/show/radio-sang/episodes/ep-e3nsoe2){:target="_blank" rel="noopener"}
 - [یک تجربه، ده روز مراقبه در دل کوه‌ها دو](https://podcasters.spotify.com/pod/show/radio-sang/episodes/ep-e1g0gqn){:target="_blank" rel="noopener"}
-- [یک تجربه، ده روز مراقبه در دل کوه‌ها یک](https://podcasters.spotify.com/pod/show/radio-sang/episodes/ep-e1g0gnr){:target="_blank" rel="noopener"}
-- [یک تجربه، باغ و بوقلمون‌ها سه](https://podcasters.spotify.com/pod/show/radio-sang/episodes/ep-e14j6t2){:target="_blank" rel="noopener"}
 
 ---
 

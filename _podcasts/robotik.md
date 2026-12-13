@@ -27,7 +27,6 @@ published: true
 نگاهی ساده به دنیای پیچیده رباتیک و هوش مصنوعی
 
 ## تازه‌ترین قسمت‌ها
-
 - [سی و هفتم: دنیای با سوپر هوش مصنوعی به چه شکلی خواهد بود؟](https://rss.com/podcasts/robo-tik/2318886){:target="_blank" rel="noopener"}
 - [سی و‌ ششم: اولین ربات انسان‌نمای تجاری: فیک یا واقعی؟](https://rss.com/podcasts/robo-tik/2303995){:target="_blank" rel="noopener"}
 - [سی و‌ پنجم: هشدارهای پدرخوانده به علاوه چند نکته](https://rss.com/podcasts/robo-tik/2119594){:target="_blank" rel="noopener"}

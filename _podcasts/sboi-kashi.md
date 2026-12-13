@@ -26,7 +26,6 @@ published: true
 بر سنگ زدم دوش سبوی کاشی / سرمست بُدم چو کردم این اوباشی (خیام)
 
 ## تازه‌ترین قسمت‌ها
-
 - [قصه‌ی چهل‌وسوم: ب پنج‌نقطه – آزیتا گندمی‌کال](https://sabuyekashi.ir/podcast/%d9%82%d8%b5%d9%87%db%8c-%da%86%d9%87%d9%84%d9%88%d8%b3%d9%88%d9%85-%d8%a8-%d9%be%d9%86%d8%ac%d9%86%d9%82%d8%b7%d9%87-%d8%a2%d8%b2%db%8c%d8%aa%d8%a7-%da%af%d9%86/){:target="_blank" rel="noopener"}
 - [قصه‌ی چهل‌ودوم: آقا مهدی زیگزالدوز – اکبر سردوزامی](https://sabuyekashi.ir/podcast/%d9%82%d8%b5%d9%87%db%8c-%da%86%d9%87%d9%84%d9%88%d8%af%d9%88%d9%85-%d8%a2%d9%82%d8%a7-%d9%85%d9%87%d8%af%db%8c-%d8%b2%db%8c%da%af%d8%b2%d8%a7%d9%84%d8%af%d9%88%d8%b2/){:target="_blank" rel="noopener"}
 - [قصه‌ی چهل‌ویکم: کرگدن – غزال امیری](https://sabuyekashi.ir/podcast/%d9%82%d8%b5%d9%87%db%8c-%da%86%d9%87%d9%84%d9%88%db%8c%da%a9%d9%85-%da%a9%d8%b1%da%af%d8%af%d9%86-%d8%ba%d8%b2%d8%a7%d9%84-%d8%a7%d9%85%db%8c%d8%b1%db%8c/){:target="_blank" rel="noopener"}
