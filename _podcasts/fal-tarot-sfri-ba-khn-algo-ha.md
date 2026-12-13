@@ -26,9 +26,9 @@ published: true
 من رضا هستم و توی این پادکست به همراه شخصیت های تاروت، سفری میکنیم به اعماق روان انسان و به بهانه این کارت ها کهن الگوهای جمعی رو بررسی میکنیمایمیل من جهت ارتباط و تبلیغاتRaadrezaa@gmail.com
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت شانزده: برج ویرانی](https://shows.acast.com/taroutreza/episodes/6b1e6801c339fc03008c99fb){:target="_blank" rel="noopener"}
 - [قسمت پانزده: دیو](https://shows.acast.com/taroutreza/episodes/6af7b7deda1c080cb94c8d71){:target="_blank" rel="noopener"}
 - [قسمت چهارده: اعتدال](https://shows.acast.com/taroutreza/episodes/6ac91b1de53019e890f7f84e){:target="_blank" rel="noopener"}
-- [قسمت سیزده: مرگ](https://shows.acast.com/taroutreza/episodes/6abceda006846f55a31c6c63){:target="_blank" rel="noopener"}
 
 ---
 
