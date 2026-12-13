@@ -129734,19 +129734,25 @@
   "thlil-jama-aghlani-aashora": {
     "avg_gap_days": 0.3,
     "avg_length": 21,
-    "episodes": 388,
-    "eps_365": 388,
-    "eps_90": 371,
+    "episodes": 389,
+    "eps_365": 389,
+    "eps_90": 372,
     "first_at": "2026-08-27",
     "first_year": 1405,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T10:08:16Z",
-    "last_link": "https://rss.com/podcasts/ashura-history/3403012",
-    "last_title": "بررسی سند زیارت جامعه کبیره {2}",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T11:18:19Z",
+    "last_link": "https://rss.com/podcasts/ashura-history/3412566",
+    "last_title": "بررسی سند زیارت جامعه کبیره {3}",
     "max_length": 39,
     "median_length": 22,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/410104/3412566/ashura-history/2026_12_13_11_17_30_0e94393b-ec66-479f-9617-5fc7413dac88.mp3",
+        "at": "2026-12-13T11:18:19Z",
+        "i": "https://media.rss.com/ashura-history/ep_cover_20261213_111710_73ea19bc9a22a71bb5b4459da8720b54.jpg",
+        "t": "بررسی سند زیارت جامعه کبیره {3}"
+      },
       {
         "a": "https://content.rss.com/episodes/410104/3403012/ashura-history/2026_12_10_10_07_45_26808d3a-4813-442f-a211-d8e218ca822c.mp3",
         "at": "2026-12-10T10:08:16Z",
@@ -129788,15 +129794,15 @@
         "at": "2026-11-26T07:41:09Z",
         "i": "https://media.rss.com/ashura-history/cover_5df29f3f16e99bcc0a4d1f00d985eb2b.jpg",
         "t": "اشاره به الزامات و مراحل شکل گیری الگوی انتظار و ظهور"
-      },
-      {
-        "a": "https://content.rss.com/episodes/410104/3380158/ashura-history/2026_12_03_11_44_04_3229164e-2227-41bb-9d0b-ed05c83e4809.mp3",
-        "at": "2026-11-24T08:01:19Z",
-        "i": "https://media.rss.com/ashura-history/cover_d8de0649ed079568deb3a9c431fb68f1.jpg",
-        "t": "20 سال تکاپو برای قیام امام حسین علیه‌السلام"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T11:18:19Z",
+        "i": "https://media.rss.com/ashura-history/ep_cover_20261213_111710_73ea19bc9a22a71bb5b4459da8720b54.jpg",
+        "link": "https://rss.com/podcasts/ashura-history/3412566",
+        "title": "بررسی سند زیارت جامعه کبیره {3}"
+      },
       {
         "at": "2026-12-10T10:08:16Z",
         "i": "https://media.rss.com/ashura-history/ep_cover_20261210_100711_4e78abf07e5e67b70c6ddf5776f85b9a.jpg",
@@ -129808,12 +129814,6 @@
         "i": "https://media.rss.com/ashura-history/ep_cover_20261208_172403_2a29fa51431c31c71c653c67edb0de1f.jpg",
         "link": "https://rss.com/podcasts/ashura-history/3396625",
         "title": "بررسی سند زیارت جامعه کبیره {1}"
-      },
-      {
-        "at": "2026-12-06T07:11:43Z",
-        "i": "https://media.rss.com/ashura-history/ep_cover_20261206_071050_49aad2f0bcb0300fd9947cc31ce770e7.jpg",
-        "link": "https://rss.com/podcasts/ashura-history/3387794",
-        "title": "امام شناسی در زیارت جامعه کبیره {1}"
       }
     ],
     "recent_30d": [
@@ -129828,7 +129828,7 @@
       17,
       100,
       259,
-      12
+      13
     ],
     "status": "active"
   },
