@@ -119435,7 +119435,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -123719,21 +123719,27 @@
     "status": "unknown"
   },
   "siri-dr-tarikh-o-frhng-airan": {
-    "avg_gap_days": 68.0,
+    "avg_gap_days": 60.0,
     "avg_length": 34,
-    "episodes": 158,
-    "eps_365": 6,
-    "eps_90": 3,
+    "episodes": 159,
+    "eps_365": 7,
+    "eps_90": 4,
     "first_at": "2020-12-10",
     "first_year": 1399,
-    "last": "1405/09/02",
-    "last_at": "2026-11-23T12:07:30Z",
-    "last_link": "https://s3.castbox.fm/02/e2/54/1512dd4890b6b97f25000b551b.m4a",
-    "last_title": "طلوع مجلس در ایران",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T10:22:12Z",
+    "last_link": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+    "last_title": "نسبت میان اخلاق و فرهنگ",
     "max_length": 56,
     "median_length": 31,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+        "at": "2026-12-13T10:22:12Z",
+        "i": "https://s3.castbox.fm/2c/49/b9/63922c415d891514461523d101.jpg",
+        "t": "نسبت میان اخلاق و فرهنگ"
+      },
       {
         "a": "https://s3.castbox.fm/02/e2/54/1512dd4890b6b97f25000b551b.m4a",
         "at": "2026-11-23T12:07:30Z",
@@ -123775,15 +123781,15 @@
         "at": "2025-12-04T08:04:30Z",
         "i": "https://s3.castbox.fm/90/cb/74/999b5c4977bc7b297e43eac2c3.jpg",
         "t": "ابن مقفع، دانشمندی که جان بر سر قلم گذاشت"
-      },
-      {
-        "a": "https://s3.castbox.fm/e4/0d/98/a6f64d4bf4b150adfdea58789d.m4a",
-        "at": "2025-11-20T09:29:52Z",
-        "i": "https://s3.castbox.fm/17/a8/81/16a75e44e5a8fa50dab8b786aa.jpg",
-        "t": "امام محمد غزالی - تحلیگر و نقاد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T10:22:12Z",
+        "i": "https://s3.castbox.fm/2c/49/b9/63922c415d891514461523d101.jpg",
+        "link": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+        "title": "نسبت میان اخلاق و فرهنگ"
+      },
       {
         "at": "2026-11-23T12:07:30Z",
         "i": "https://s3.castbox.fm/c4/7c/fc/14994e47b59e9ec5b34b9a0ee1.jpg",
@@ -123795,12 +123801,6 @@
         "i": "https://s3.castbox.fm/3b/40/c5/6fd21d4a8194667323359cc171.jpg",
         "link": "https://s3.castbox.fm/4d/01/4a/99c7f946d68b632ed4a7f21289.m4a",
         "title": "نگاهی به آسیبهای فرهنگی در فضای مجازی"
-      },
-      {
-        "at": "2026-10-18T09:45:20Z",
-        "i": "https://s3.castbox.fm/4c/91/a0/25711c42bebe5c27bc830fdc9b.jpg",
-        "link": "https://s3.castbox.fm/6a/1e/a0/9f6e4c470e9f6a87ab7ee98e3b.m4a",
-        "title": "ایران و زخمهایش"
       }
     ],
     "recent_30d": [
@@ -123815,7 +123815,7 @@
       0,
       0,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -132207,8 +132207,8 @@
       }
     ],
     "recent_30d": [
-      22,
-      30,
+      23,
+      29,
       4,
       4,
       0,
