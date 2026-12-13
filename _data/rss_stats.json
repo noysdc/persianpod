@@ -2545,7 +2545,7 @@
     "avg_length": 7,
     "episodes": 161,
     "eps_365": 95,
-    "eps_90": 25,
+    "eps_90": 24,
     "first_at": "2025-08-26",
     "first_year": 1404,
     "last": "1405/07/30",
@@ -2634,8 +2634,8 @@
       9,
       16,
       21,
-      19,
-      19,
+      20,
+      18,
       6,
       0
     ],
@@ -3256,8 +3256,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       4
     ],
     "status": "active"
@@ -3660,7 +3660,7 @@
     "avg_length": 10,
     "episodes": 86,
     "eps_365": 86,
-    "eps_90": 20,
+    "eps_90": 19,
     "first_at": "2026-07-06",
     "first_year": 1405,
     "last": "1405/09/11",
@@ -3749,8 +3749,8 @@
       0,
       10,
       36,
-      20,
-      11,
+      21,
+      10,
       8,
       1
     ],
@@ -5755,8 +5755,8 @@
     ],
     "recent_30d": [
       2,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       0,
@@ -8762,8 +8762,8 @@
     ],
     "recent_30d": [
       2,
-      0,
       1,
+      0,
       8,
       2,
       0,
@@ -15510,8 +15510,8 @@
       1,
       3,
       2,
-      3,
-      3,
+      4,
+      2,
       3
     ],
     "status": "active"
@@ -15809,19 +15809,25 @@
   "biografi": {
     "avg_gap_days": 9.8,
     "avg_length": 36,
-    "episodes": 133,
+    "episodes": 134,
     "eps_365": 38,
     "eps_90": 16,
     "first_at": "2023-03-08",
     "first_year": 1401,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T07:50:39Z",
-    "last_link": "https://shows.acast.com/biografi/episodes/6b1cfccfc339fc03000d14c0",
-    "last_title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت اول",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T07:00:47Z",
+    "last_link": "https://shows.acast.com/biografi/episodes/6b1d731e418afd86e0ea05f6",
+    "last_title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت دوم",
     "max_length": 64,
     "median_length": 40,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6b1d731e418afd86e0ea05f6/media.mp3",
+        "at": "2026-12-13T07:00:47Z",
+        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797090913191-89392022-4013-44dc-8d73-4abbdfa2016c.jpeg",
+        "t": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت دوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6b1cfccfc339fc03000d14c0/media.mp3",
         "at": "2026-12-12T07:50:39Z",
@@ -15863,15 +15869,15 @@
         "at": "2026-10-25T07:10:54Z",
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1792911757491-911d5f0f-bc55-4349-8bf5-7b8c9ac63a9a.jpeg",
         "t": "والت دیزنی (قسمت دوم)✨"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6adc53b5959e7ea69d8c678b/media.mp3",
-        "at": "2026-10-24T06:44:05Z",
-        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1792823872177-06b881c5-8b99-4bbd-bd22-7fe01184f821.jpeg",
-        "t": "(والت دیزنی( قسمت اول ✨"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T07:00:47Z",
+        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797090913191-89392022-4013-44dc-8d73-4abbdfa2016c.jpeg",
+        "link": "https://shows.acast.com/biografi/episodes/6b1d731e418afd86e0ea05f6",
+        "title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت دوم"
+      },
       {
         "at": "2026-12-12T07:50:39Z",
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797060179339-0597dadf-9036-44dc-be76-c248ba1f2017.jpeg",
@@ -15883,12 +15889,6 @@
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1795072927454-172c7402-b7ef-463b-b15a-6fa55fa54367.jpeg",
         "link": "https://shows.acast.com/biografi/episodes/6afea644543098e2b81a4f8b",
         "title": "وندربیلت‌ها (فصل اول): تولد یک امپراتوری | قسمت دوم"
-      },
-      {
-        "at": "2026-11-18T07:42:04Z",
-        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1794987531206-e31dc441-32c4-4064-9c3a-029a5cd1b751.jpeg",
-        "link": "https://shows.acast.com/biografi/episodes/6afd56d2da978fb09069d985",
-        "title": "وندربیلت‌ها (فصل اول): تولد یک امپراتوری | قسمت اول"
       }
     ],
     "recent_30d": [
@@ -15898,12 +15898,12 @@
       0,
       2,
       2,
-      3,
-      7,
-      3,
-      7,
+      5,
+      5,
       4,
-      5
+      7,
+      3,
+      6
     ],
     "status": "active"
   },
@@ -20366,8 +20366,8 @@
     ],
     "recent_30d": [
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -21290,21 +21290,27 @@
     "status": "inactive"
   },
   "danshgah-soti-chkidh-mandgar": {
-    "avg_gap_days": 6.3,
-    "avg_length": 46,
-    "episodes": 30,
-    "eps_365": 30,
-    "eps_90": 13,
+    "avg_gap_days": 6.2,
+    "avg_length": 47,
+    "episodes": 31,
+    "eps_365": 31,
+    "eps_90": 14,
     "first_at": "2026-06-10",
     "first_year": 1405,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T16:07:43Z",
-    "last_link": "https://omny.fm/shows/abstract/87ebb3e0-f49b-443a-9c51-b51d0105bb54",
-    "last_title": "خلاصه کتاب انسان در جستجوی معنا، ویکتور فرانکل، توسط دکتر اسفندیار خدایی در ۶۴ دقیقه",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T06:43:55Z",
+    "last_link": "https://omny.fm/shows/abstract/957f5e2e-9f46-4835-a331-b51f006ceaa6",
+    "last_title": "خلاصه کتاب انسان در جستجوی معنا، ویکتور فرانکل در ۶۴ دقیقه، توسط دکتر اسفندیار خدایی",
     "max_length": 75,
-    "median_length": 47,
+    "median_length": 48,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://traffic.omny.fm/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/957f5e2e-9f46-4835-a331-b51f006ceaa6/audio.mp3?utm_source=Podcast&in_playlist=9a743b9b-23ff-4f61-a709-b465007e39d7",
+        "at": "2026-12-13T06:43:55Z",
+        "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/957f5e2e-9f46-4835-a331-b51f006ceaa6/image.jpg?t=1797143795&size=Large",
+        "t": "خلاصه کتاب انسان در جستجوی معنا، ویکتور فرانکل در ۶۴ دقیقه، توسط دکتر اسفندیار خدایی"
+      },
       {
         "a": "https://traffic.omny.fm/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/87ebb3e0-f49b-443a-9c51-b51d0105bb54/audio.mp3?utm_source=Podcast&in_playlist=9a743b9b-23ff-4f61-a709-b465007e39d7",
         "at": "2026-12-11T16:07:43Z",
@@ -21346,15 +21352,15 @@
         "at": "2026-10-14T16:18:12Z",
         "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/91864069-229a-4fcc-bc7e-b4e30109f588/image.jpg?t=1791994102&size=Large",
         "t": "خلاصه صوتی کتاب ریشه‌های دیکتاتوری و دموکراسی، برینگتون مور در ۵۷ دقیقه"
-      },
-      {
-        "a": "https://traffic.omny.fm/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/64418c3e-d03a-498f-b6c9-b4dc00ea9111/audio.mp3?utm_source=Podcast&in_playlist=9a743b9b-23ff-4f61-a709-b465007e39d7",
-        "at": "2026-10-07T14:28:00Z",
-        "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/64418c3e-d03a-498f-b6c9-b4dc00ea9111/image.jpg?t=1791382445&size=Large",
-        "t": "خلاصه کتاب چرا ایران عقب ماند، نوشته کاظم علمداری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T06:43:55Z",
+        "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/957f5e2e-9f46-4835-a331-b51f006ceaa6/image.jpg?t=1797143795&size=Large",
+        "link": "https://omny.fm/shows/abstract/957f5e2e-9f46-4835-a331-b51f006ceaa6",
+        "title": "خلاصه کتاب انسان در جستجوی معنا، ویکتور فرانکل در ۶۴ دقیقه، توسط دکتر اسفندیار خدایی"
+      },
       {
         "at": "2026-12-11T16:07:43Z",
         "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/87ebb3e0-f49b-443a-9c51-b51d0105bb54/image.jpg?t=1797004379&size=Large",
@@ -21366,12 +21372,6 @@
         "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/e8d164bc-3343-4f70-91c2-b50d012552b6/image.jpg?t=1795628880&size=Large",
         "link": "https://omny.fm/shows/abstract/e8d164bc-3343-4f70-91c2-b50d012552b6",
         "title": "خلاصه صوتی کتاب گریز از آزادی، اریک فروم، در ۵۵ دقیقه"
-      },
-      {
-        "at": "2026-11-18T12:45:14Z",
-        "i": "https://www.omnycontent.com/d/clips/05c002e0-37f2-42b5-a34d-b38c00523ad5/3b076643-27b2-484a-bf6b-b465007e35f5/a4bb7cb5-69fd-4349-9724-b50600cef24e/image.jpg?t=1795005211&size=Large",
-        "link": "https://omny.fm/shows/abstract/a4bb7cb5-69fd-4349-9724-b50600cef24e",
-        "title": "خلاصه صوتی کتاب نظام سیاسی آمریکا به زبان ساده، در ۷۵ دقیقه"
       }
     ],
     "recent_30d": [
@@ -21386,7 +21386,7 @@
       3,
       6,
       4,
-      3
+      4
     ],
     "status": "active"
   },
@@ -26781,8 +26781,8 @@
     ],
     "recent_30d": [
       2,
-      7,
-      3,
+      8,
+      2,
       0,
       3,
       0,
@@ -29092,8 +29092,8 @@
       0,
       1,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -29305,21 +29305,27 @@
     "status": "active"
   },
   "fal-tarot-sfri-ba-khn-algo-ha": {
-    "avg_gap_days": 7.8,
+    "avg_gap_days": 8.9,
     "avg_length": 46,
-    "episodes": 21,
-    "eps_365": 21,
-    "eps_90": 3,
+    "episodes": 22,
+    "eps_365": 22,
+    "eps_90": 4,
     "first_at": "2026-06-09",
     "first_year": 1405,
-    "last": "1405/08/23",
-    "last_at": "2026-11-14T01:22:38Z",
-    "last_link": "https://shows.acast.com/taroutreza/episodes/6af7b7deda1c080cb94c8d71",
-    "last_title": "قسمت پانزده: دیو",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T09:40:19Z",
+    "last_link": "https://shows.acast.com/taroutreza/episodes/6b1e6801c339fc03008c99fb",
+    "last_title": "قسمت شانزده: برج ویرانی",
     "max_length": 68,
-    "median_length": 45,
+    "median_length": 44,
     "min_length": 28,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a27ad9a6642088a10907825/e/6b1e6801c339fc03008c99fb/media.mp3",
+        "at": "2026-12-13T09:40:19Z",
+        "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1797154809630-54b4773d-3b18-43c8-8be9-d0d1341d5a24.jpeg",
+        "t": "قسمت شانزده: برج ویرانی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a27ad9a6642088a10907825/e/6af7b7deda1c080cb94c8d71/media.mp3",
         "at": "2026-11-14T01:22:38Z",
@@ -29361,15 +29367,15 @@
         "at": "2026-08-09T15:17:08Z",
         "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1786288526519-d12ce761-10d6-4f19-a911-b8e4e226366f.jpeg",
         "t": "قسمت ده: چرخ اقبال (یکم)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a27ad9a6642088a10907825/e/6a7461fa72138046c6660ec5/media.mp3",
-        "at": "2026-08-06T10:29:14Z",
-        "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1786011976850-80b6d8c9-bc9d-4033-a935-b93974740780.jpeg",
-        "t": "ماندالا دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T09:40:19Z",
+        "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1797154809630-54b4773d-3b18-43c8-8be9-d0d1341d5a24.jpeg",
+        "link": "https://shows.acast.com/taroutreza/episodes/6b1e6801c339fc03008c99fb",
+        "title": "قسمت شانزده: برج ویرانی"
+      },
       {
         "at": "2026-11-14T01:22:38Z",
         "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1794619353813-9a250f27-cafc-44a2-bfc2-16d014c2b28a.jpeg",
@@ -29381,12 +29387,6 @@
         "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1791563645503-550df44e-dfc0-4459-be06-9f9ace3a914b.jpeg",
         "link": "https://shows.acast.com/taroutreza/episodes/6ac91b1de53019e890f7f84e",
         "title": "قسمت چهارده: اعتدال"
-      },
-      {
-        "at": "2026-09-30T11:08:17Z",
-        "i": "https://assets.pippa.io/shows/6a27ad9a6642088a10907825/1790766319359-ebc1dd46-298e-4c01-8410-13f4f90a1864.jpeg",
-        "link": "https://shows.acast.com/taroutreza/episodes/6abceda006846f55a31c6c63",
-        "title": "قسمت سیزده: مرگ"
       }
     ],
     "recent_30d": [
@@ -29401,7 +29401,7 @@
       3,
       2,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -34426,7 +34426,7 @@
     "avg_length": 17,
     "episodes": 94,
     "eps_365": 94,
-    "eps_90": 13,
+    "eps_90": 12,
     "first_at": "2026-05-07",
     "first_year": 1405,
     "last": "1405/07/05",
@@ -34500,12 +34500,12 @@
       0,
       0,
       0,
-      10,
+      11,
       29,
-      21,
+      20,
       0,
-      21,
-      13,
+      22,
+      12,
       0,
       0
     ],
@@ -35666,10 +35666,10 @@
     "status": "active"
   },
   "ghsh-hai-fsghli-ha-archives": {
-    "episodes": 10,
+    "episodes": 13,
     "eps_365": 0,
     "eps_90": 0,
-    "first_at": "2018-07-29",
+    "first_at": "2018-07-26",
     "first_year": 1397,
     "last": "1404/02/24",
     "last_at": "2025-05-14T20:31:50Z",
@@ -37135,11 +37135,11 @@
   },
   "ghsh-kodkanh-mtn-archives": {
     "avg_gap_days": 10.0,
-    "episodes": 10,
+    "episodes": 202,
     "eps_365": 3,
     "eps_90": 0,
-    "first_at": "2025-03-27",
-    "first_year": 1404,
+    "first_at": "2018-12-03",
+    "first_year": 1397,
     "last": "1405/04/03",
     "last_at": "2026-06-24T15:58:25Z",
     "last_link": "https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%81%db%8c%d9%86-%d9%81%db%8c%d9%86-%d9%88-%d8%ad%d8%a8%d8%a7%d8%a8%d9%87%d8%a7%db%8c%d8%b1%d9%86%da%af%db%8c/",
@@ -40633,8 +40633,8 @@
       8,
       4,
       3,
-      3,
-      2,
+      4,
+      1,
       2,
       2,
       2
@@ -43522,8 +43522,8 @@
       }
     ],
     "recent_30d": [
-      29,
-      6,
+      30,
+      5,
       0,
       0,
       0,
@@ -48556,8 +48556,8 @@
       5,
       4,
       4,
-      6,
-      5
+      7,
+      4
     ],
     "status": "active"
   },
@@ -48832,11 +48832,35 @@
     "eps_90": 100,
     "first_at": "2026-11-30",
     "first_year": 1405,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T15:17:33Z",
-    "last_link": "https://arn.ps/podcasts/308016.html",
-    "last_title": "موجز أخبار الساعة 5 م 2026/12/12",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T09:39:02Z",
+    "last_link": "https://arn.ps/podcasts/308027.html",
+    "last_title": "موجز أخبار الساعة 11 صباحاً 2026/12/13",
     "play": [
+      {
+        "a": "https://arn.ps/cached_uploads/view/2026/12/13/11-1797154735.mp3",
+        "at": "2026-12-13T09:39:02Z",
+        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
+        "t": "موجز أخبار الساعة 11 صباحاً 2026/12/13"
+      },
+      {
+        "a": "https://arn.ps/cached_uploads/view/2026/12/13/10-1797150863.mp3",
+        "at": "2026-12-13T08:35:42Z",
+        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
+        "t": "موجز أخبار الساعة 10 صباحاً 2026/12/13"
+      },
+      {
+        "a": "https://arn.ps/cached_uploads/view/2026/12/13/9-1797150862.mp3",
+        "at": "2026-12-13T08:35:17Z",
+        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
+        "t": "موجز أخبار الساعة 9 صباحاً 2026/12/13"
+      },
+      {
+        "a": "https://arn.ps/cached_uploads/view/2026/12/13/8-1797150862.mp3",
+        "at": "2026-12-13T08:34:47Z",
+        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
+        "t": "موجز أخبار الساعة 8 صباحاً 2026/12/13"
+      },
       {
         "a": "https://arn.ps/cached_uploads/view/2026/12/12/5-1797088649.mp3",
         "at": "2026-12-12T15:17:33Z",
@@ -48860,50 +48884,26 @@
         "at": "2026-12-12T15:15:54Z",
         "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
         "t": "موجز أخبار الساعة 2 م 2026/12/12"
-      },
-      {
-        "a": "https://arn.ps/cached_uploads/view/2026/12/12/12-1797070094.mp3",
-        "at": "2026-12-12T10:08:18Z",
-        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/06/18/newss-1687104553.jpg?_mhk=c8a3557cef639bab7a956d2348c7691c",
-        "t": "موجز أخبار الساعة 12م 2026/12/12"
-      },
-      {
-        "a": "https://arn.ps/cached_uploads/view/2026/12/12/11-1797068646.mp3",
-        "at": "2026-12-12T09:44:12Z",
-        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/06/18/newss-1687104553.jpg?_mhk=c8a3557cef639bab7a956d2348c7691c",
-        "t": "موجز أخبار الساعة 11ص 2026/12/12"
-      },
-      {
-        "a": "https://arn.ps/cached_uploads/view/2026/12/12/10-1797068415.mp3",
-        "at": "2026-12-12T09:40:20Z",
-        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/06/18/newss-1687104553.jpg?_mhk=c8a3557cef639bab7a956d2348c7691c",
-        "t": "موجز أخبار الساعة 10 ص 2026/12/12"
-      },
-      {
-        "a": "https://arn.ps/cached_uploads/view/2026/12/11/1-1796987349.mp3",
-        "at": "2026-12-11T11:09:12Z",
-        "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/06/18/newss-1687104553.jpg?_mhk=c8a3557cef639bab7a956d2348c7691c",
-        "t": "موجز أخبار الساعة 1م 2026/12/11"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-12T15:17:33Z",
+        "at": "2026-12-13T09:39:02Z",
         "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
-        "link": "https://arn.ps/podcasts/308016.html",
-        "title": "موجز أخبار الساعة 5 م 2026/12/12"
+        "link": "https://arn.ps/podcasts/308027.html",
+        "title": "موجز أخبار الساعة 11 صباحاً 2026/12/13"
       },
       {
-        "at": "2026-12-12T15:17:04Z",
+        "at": "2026-12-13T08:35:42Z",
         "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
-        "link": "https://arn.ps/podcasts/308015.html",
-        "title": "موجز أخبار الساعة 4 م 2026/12/12"
+        "link": "https://arn.ps/podcasts/308026.html",
+        "title": "موجز أخبار الساعة 10 صباحاً 2026/12/13"
       },
       {
-        "at": "2026-12-12T15:16:39Z",
+        "at": "2026-12-13T08:35:17Z",
         "i": "https://arn.ps/cached_uploads/crop2/1400/1400/n/2023/05/14/bodkast-1684080128.jpg?_mhk=66e6c007aaa8fead2a6538de0f7d5546",
-        "link": "https://arn.ps/podcasts/308014.html",
-        "title": "موجز أخبار الساعة 3 م 2026/12/12"
+        "link": "https://arn.ps/podcasts/308025.html",
+        "title": "موجز أخبار الساعة 9 صباحاً 2026/12/13"
       }
     ],
     "recent_30d": [
@@ -49421,11 +49421,26 @@
     "eps_90": 200,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T15:25:18Z",
-    "last_link": "http://ava.ganjoor.net/#/37879",
-    "last_title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۳۰۲ با خوانش نازنین بازیان",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T10:11:29Z",
+    "last_link": "http://ava.ganjoor.net/#/37880",
+    "last_title": "سعدی » گلستان » باب چهارم در فواید خاموشی » حکایت شمارهٔ ۱۰ با خوانش افسر آریا",
     "play": [
+      {
+        "a": "https://i.ganjoor.net/ap/41420-aa-202.mp3",
+        "at": "2026-12-13T10:11:29Z",
+        "t": "سعدی » گلستان » باب چهارم در فواید خاموشی » حکایت شمارهٔ ۱۰ با خوانش افسر آریا"
+      },
+      {
+        "a": "https://i.ganjoor.net/ap/41447-aa-435.mp3",
+        "at": "2026-12-13T10:11:29Z",
+        "t": "سعدی » گلستان » باب ششم در ضعف و پیری » حکایت شمارهٔ ۳ با خوانش افسر آریا"
+      },
+      {
+        "a": "https://i.ganjoor.net/ap/20012-aa-934.mp3",
+        "at": "2026-12-13T10:11:29Z",
+        "t": "شیخ محمود شبستری » گلشن راز » بخش ۱ - دیباچه با خوانش افسر آریا"
+      },
       {
         "a": "https://i.ganjoor.net/ap/4926-nb-157.mp3",
         "at": "2026-12-12T15:25:18Z",
@@ -49450,38 +49465,23 @@
         "a": "https://i.ganjoor.net/ap/30136-bs-415.mp3",
         "at": "2026-12-11T21:51:26Z",
         "t": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۶۷۸ با خوانش بهناز شکوهی"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/30137-bs-596.mp3",
-        "at": "2026-12-11T21:51:26Z",
-        "t": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۶۷۹ با خوانش بهناز شکوهی"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/30138-bs-201.mp3",
-        "at": "2026-12-11T21:51:26Z",
-        "t": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۶۸۰ با خوانش بهناز شکوهی"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/30141-bs-476.mp3",
-        "at": "2026-12-11T21:51:26Z",
-        "t": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۶۸۳ با خوانش بهناز شکوهی"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-12T15:25:18Z",
-        "link": "http://ava.ganjoor.net/#/37879",
-        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۳۰۲ با خوانش نازنین بازیان"
+        "at": "2026-12-13T10:11:29Z",
+        "link": "http://ava.ganjoor.net/#/37880",
+        "title": "سعدی » گلستان » باب چهارم در فواید خاموشی » حکایت شمارهٔ ۱۰ با خوانش افسر آریا"
       },
       {
-        "at": "2026-12-12T13:45:54Z",
-        "link": "http://ava.ganjoor.net/#/37878",
-        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۲۹۰ با خوانش نازنین بازیان"
+        "at": "2026-12-13T10:11:29Z",
+        "link": "http://ava.ganjoor.net/#/37881",
+        "title": "سعدی » گلستان » باب ششم در ضعف و پیری » حکایت شمارهٔ ۳ با خوانش افسر آریا"
       },
       {
-        "at": "2026-12-11T21:51:26Z",
-        "link": "http://ava.ganjoor.net/#/37868",
-        "title": "مولانا » دیوان شمس » رباعیات » رباعی شمارهٔ ۶۷۴ با خوانش بهناز شکوهی"
+        "at": "2026-12-13T10:11:29Z",
+        "link": "http://ava.ganjoor.net/#/37882",
+        "title": "شیخ محمود شبستری » گلشن راز » بخش ۱ - دیباچه با خوانش افسر آریا"
       }
     ],
     "recent_30d": [
@@ -49495,8 +49495,8 @@
       0,
       0,
       0,
-      56,
-      144
+      55,
+      145
     ],
     "status": "active"
   },
@@ -56277,8 +56277,8 @@
       0,
       0,
       0,
-      1,
-      50,
+      2,
+      49,
       0,
       0,
       0,
@@ -57071,7 +57071,7 @@
     "avg_length": 12,
     "episodes": 55,
     "eps_365": 55,
-    "eps_90": 28,
+    "eps_90": 27,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/08/24",
@@ -57160,8 +57160,8 @@
       0,
       0,
       3,
-      24,
-      19,
+      25,
+      18,
       7,
       2
     ],
@@ -58311,8 +58311,8 @@
     ],
     "recent_30d": [
       5,
-      3,
-      1,
+      4,
+      0,
       0,
       1,
       4,
@@ -59268,7 +59268,7 @@
     "avg_gap_days": 2.4,
     "avg_length": 35,
     "episodes": 297,
-    "eps_365": 124,
+    "eps_365": 123,
     "eps_90": 15,
     "first_at": "2025-09-16",
     "first_year": 1404,
@@ -59354,10 +59354,10 @@
       0,
       5,
       0,
-      5,
+      6,
+      19,
+      10,
       20,
-      9,
-      21,
       16,
       15,
       0,
@@ -64116,20 +64116,26 @@
   },
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.6,
-    "avg_length": 27,
-    "episodes": 173,
-    "eps_365": 138,
-    "eps_90": 61,
+    "avg_length": 28,
+    "episodes": 174,
+    "eps_365": 139,
+    "eps_90": 62,
     "first_at": "2025-08-07",
     "first_year": 1404,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T09:00:56Z",
-    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-awl--77004342",
-    "last_title": "خورشید نیمه شب-بخش اول",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T09:48:35Z",
+    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dwm--77024499",
+    "last_title": "خورشید نیمه شب-بخش دوم",
     "max_length": 59,
     "median_length": 37,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77024499/utf_8_b_2k7zinix2ltbjniv27iubxaz.mp3",
+        "at": "2026-12-13T09:48:35Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "t": "خورشید نیمه شب-بخش دوم"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77004342/utf_8_b_2k7zinix2ltbjnivinuxlm1wmw.mp3",
         "at": "2026-12-12T09:00:56Z",
@@ -64171,15 +64177,15 @@
         "at": "2026-12-03T16:46:01Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
         "t": "رمان خون بر برف-بخش پنجم"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76726274/utf_8_q_d8_ae_d9_88_d9_86_db_b4_mp3.mp3",
-        "at": "2026-12-01T11:23:28Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "t": "رمان خون بر برف-بخش چهارم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T09:48:35Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dwm--77024499",
+        "title": "خورشید نیمه شب-بخش دوم"
+      },
       {
         "at": "2026-12-12T09:00:56Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
@@ -64191,12 +64197,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
         "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-dhm-payan--76920278",
         "title": "رمان خون بر برف-بخش دهم-پایان"
-      },
-      {
-        "at": "2026-12-07T18:43:03Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-nhm--76901470",
-        "title": "رمان خون بر برف-بخش نهم"
       }
     ],
     "recent_30d": [
@@ -64209,9 +64209,9 @@
       14,
       22,
       6,
-      18,
-      27,
-      16
+      19,
+      26,
+      17
     ],
     "status": "active"
   },
@@ -64497,8 +64497,8 @@
       2,
       0,
       0,
-      19,
-      14,
+      20,
+      13,
       1,
       0,
       0,
@@ -69862,8 +69862,8 @@
       2,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       2,
       2,
       1,
@@ -71004,8 +71004,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       1,
       0,
       0
@@ -71545,10 +71545,10 @@
     "status": "stopped"
   },
   "nzami-gnjoi": {
-    "avg_gap_days": 139.5,
+    "avg_gap_days": 112.0,
     "avg_length": 47,
     "episodes": 137,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 1,
     "first_at": "2020-07-20",
     "first_year": 1399,
@@ -84411,8 +84411,8 @@
       1,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       2,
       0,
       2,
@@ -85009,10 +85009,10 @@
     "status": "stopped"
   },
   "podcast-fotbal-lb": {
-    "avg_gap_days": 8.9,
+    "avg_gap_days": 9.1,
     "avg_length": 171,
     "episodes": 652,
-    "eps_365": 42,
+    "eps_365": 41,
     "eps_90": 14,
     "first_at": "2019-06-20",
     "first_year": 1398,
@@ -85205,8 +85205,8 @@
       0,
       0,
       0,
-      5,
-      7
+      6,
+      6
     ],
     "status": "active"
   },
@@ -85704,10 +85704,10 @@
       0,
       0,
       0,
-      15,
-      18,
-      21,
       16,
+      17,
+      22,
+      15,
       9
     ],
     "status": "active"
@@ -90541,8 +90541,8 @@
     ],
     "recent_30d": [
       13,
-      4,
-      8,
+      5,
+      7,
       0,
       0,
       0,
@@ -94241,7 +94241,7 @@
     "avg_gap_days": 7.3,
     "avg_length": 19,
     "episodes": 93,
-    "eps_365": 51,
+    "eps_365": 50,
     "eps_90": 15,
     "first_at": "2025-02-10",
     "first_year": 1403,
@@ -94332,8 +94332,8 @@
       8,
       6,
       7,
-      7,
-      5,
+      8,
+      4,
       3
     ],
     "status": "active"
@@ -94808,10 +94808,10 @@
     "status": "active"
   },
   "podcast-roanshnasi-saikopad": {
-    "avg_gap_days": 10.6,
+    "avg_gap_days": 10.8,
     "avg_length": 65,
     "episodes": 204,
-    "eps_365": 35,
+    "eps_365": 34,
     "eps_90": 10,
     "first_at": "2021-06-18",
     "first_year": 1400,
@@ -94899,8 +94899,8 @@
       2,
       3,
       3,
-      5,
-      5,
+      6,
+      4,
       2,
       4,
       4
@@ -97572,8 +97572,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -100526,7 +100526,7 @@
         "t": "رادیکال میم | ۱۴ | قوی تر"
       },
       {
-        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/127658902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-18%2Fbb792cd7-9f35-b595-5208-714047853b69.mp3",
+        "a": "https://anchor.fm/s/10c1c09c8/podcast/play/127658902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F260ca9d5-f40c-6b56-017f-f2929c88edad.mp3",
         "at": "2026-10-18T10:57:28Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1792321053874-0a902312dc227.jpg",
         "t": "رادیکال میم | ۱۳ | در حضور باد"
@@ -100581,9 +100581,9 @@
       1,
       1,
       0,
+      1,
+      1,
       0,
-      1,
-      1,
       1,
       2,
       2,
@@ -105382,8 +105382,8 @@
     ],
     "recent_30d": [
       5,
-      11,
-      5,
+      12,
+      4,
       0,
       0,
       9,
@@ -108776,14 +108776,14 @@
     ],
     "recent_30d": [
       13,
-      11,
-      11,
+      12,
+      10,
       9,
       12,
       12,
-      11,
+      12,
       13,
-      11,
+      10,
       12,
       11,
       0
@@ -112599,7 +112599,7 @@
       }
     ],
     "recent_30d": [
-      12,
+      11,
       2,
       1,
       0,
@@ -113283,8 +113283,8 @@
       0,
       1,
       0,
-      0,
-      2,
+      1,
+      1,
       1,
       0,
       2
@@ -113539,12 +113539,12 @@
       }
     ],
     "recent_30d": [
-      6,
-      6,
+      7,
+      5,
       6,
       0,
-      7,
-      14,
+      9,
+      12,
       15,
       15,
       15,
@@ -114712,8 +114712,8 @@
       0,
       0,
       0,
-      0,
-      28,
+      1,
+      27,
       8
     ],
     "status": "active"
@@ -114991,21 +114991,26 @@
     "status": "active"
   },
   "roznamh-khatrat-nasraldin-shah-dr-sfr-som-frngstan": {
-    "avg_gap_days": 20.2,
-    "avg_length": 28,
-    "episodes": 47,
-    "eps_365": 18,
-    "eps_90": 5,
+    "avg_gap_days": 19.9,
+    "avg_length": 27,
+    "episodes": 48,
+    "eps_365": 19,
+    "eps_90": 6,
     "first_at": "2024-08-03",
     "first_year": 1403,
-    "last": "1405/09/08",
-    "last_at": "2026-11-29T00:00:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3t5rug",
-    "last_title": "گفتار ۱۵ - دفتر۲",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T07:41:11Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3u4tpr",
+    "last_title": "گفتار ۱۶ - دفتر۲",
     "max_length": 43,
     "median_length": 30,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://anchor.fm/s/f94ce8bc/podcast/play/131282171/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F1f362918-c45a-4c3d-f4d8-cb51b2b310aa.mp3",
+        "at": "2026-12-13T07:41:11Z",
+        "t": "گفتار ۱۶ - دفتر۲"
+      },
       {
         "a": "https://anchor.fm/s/f94ce8bc/podcast/play/130264464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F6161bac0-1ec2-4015-c8c9-80b1b47f768c.mp3",
         "at": "2026-11-29T00:00:00Z",
@@ -115040,14 +115045,14 @@
         "a": "https://anchor.fm/s/f94ce8bc/podcast/play/124610019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-23%2Feb475717-a374-acbc-aa49-0a2d61ea609b.mp3",
         "at": "2026-08-23T11:22:33Z",
         "t": "گفتار ۹ - دفتر ۲"
-      },
-      {
-        "a": "https://anchor.fm/s/f94ce8bc/podcast/play/123846789/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F4cfd715f-b568-02ff-6505-8e3615992588.mp3",
-        "at": "2026-08-09T00:00:00Z",
-        "t": "گفتار ۸ - دفتر ۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T07:41:11Z",
+        "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3u4tpr",
+        "title": "گفتار ۱۶ - دفتر۲"
+      },
       {
         "at": "2026-11-29T00:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3t5rug",
@@ -115057,11 +115062,6 @@
         "at": "2026-11-15T00:00:00Z",
         "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3sc9c4",
         "title": "گفتار ۱۴ - دفتر ۲"
-      },
-      {
-        "at": "2026-10-25T00:59:25Z",
-        "link": "https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3r1g5i",
-        "title": "گفتار ۱۳ - دفتر ۲"
       }
     ],
     "recent_30d": [
@@ -115076,7 +115076,7 @@
       2,
       2,
       1,
-      2
+      3
     ],
     "status": "active"
   },
@@ -117533,8 +117533,8 @@
     ],
     "recent_30d": [
       8,
-      10,
-      10,
+      11,
+      9,
       0,
       0,
       0,
@@ -117542,8 +117542,8 @@
       0,
       0,
       13,
-      22,
-      21
+      23,
+      20
     ],
     "status": "active"
   },
@@ -118542,10 +118542,10 @@
     "status": "active"
   },
   "sfir-sda": {
-    "avg_gap_days": 15.2,
+    "avg_gap_days": 15.5,
     "avg_length": 14,
     "episodes": 66,
-    "eps_365": 25,
+    "eps_365": 24,
     "eps_90": 13,
     "first_at": "2025-03-02",
     "first_year": 1403,
@@ -119048,7 +119048,7 @@
     "avg_length": 21,
     "episodes": 137,
     "eps_365": 137,
-    "eps_90": 72,
+    "eps_90": 71,
     "first_at": "2026-06-29",
     "first_year": 1405,
     "last": "1405/09/21",
@@ -119137,8 +119137,8 @@
       0,
       29,
       16,
-      20,
-      22,
+      21,
+      21,
       25,
       25
     ],
@@ -119434,10 +119434,10 @@
     "status": "active"
   },
   "shaaa-kst": {
-    "avg_gap_days": 181.0,
-    "avg_length": 88,
+    "avg_gap_days": 197.0,
+    "avg_length": 90,
     "episodes": 70,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 1,
     "first_at": "2022-06-07",
     "first_year": 1401,
@@ -120510,21 +120510,33 @@
     "status": "stopped"
   },
   "shar-ba-sdai-shaar": {
-    "avg_gap_days": 0.3,
-    "avg_length": 3,
-    "episodes": 8,
-    "eps_365": 8,
-    "eps_90": 8,
+    "avg_gap_days": 0.2,
+    "avg_length": 4,
+    "episodes": 10,
+    "eps_365": 10,
+    "eps_90": 10,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/09/22",
-    "last_at": "2026-12-13T03:47:13Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1",
-    "last_title": "حسین پناهی | کودکی‌ها",
-    "max_length": 4,
+    "last_at": "2026-12-13T08:24:15Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1",
+    "last_title": "رضا براهنی | آنچه نوشته‌ام",
+    "max_length": 12,
     "median_length": 3,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1",
+        "at": "2026-12-13T08:24:15Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6a042ca8-0051-4d1f-ad7e-b48375a9c338/artwork.jpg?v=1",
+        "t": "رضا براهنی | آنچه نوشته‌ام"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1",
+        "at": "2026-12-13T08:23:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ff78e88b-189d-4050-926e-b553b3fe8ba5/artwork.jpg?v=1",
+        "t": "غلامحسین ساعدی | نامه‌ای به طاهره"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1",
         "at": "2026-12-13T03:47:13Z",
@@ -120560,38 +120572,26 @@
         "at": "2026-12-10T17:36:06Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/68d3651a-4a32-40bb-a489-b602d1f0fabf/artwork.jpg?v=1",
         "t": "امیرحسین افراسیابی | تاک"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fac1eda5-44a1-4784-be72-b61e8bd5c0a2/play.mp3?v=1",
-        "at": "2026-12-10T17:25:35Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/fac1eda5-44a1-4784-be72-b61e8bd5c0a2/artwork.jpg?v=1",
-        "t": "احمدرضا احمدی | بر این جاده‌ها"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/42b15874-2e0b-48f3-8701-7263bd7a17cd/play.mp3?v=1",
-        "at": "2026-12-10T16:44:10Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/42b15874-2e0b-48f3-8701-7263bd7a17cd/artwork.jpg?v=1",
-        "t": "هوشنگ ابتهاج | بوسه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T08:24:15Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6a042ca8-0051-4d1f-ad7e-b48375a9c338/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1",
+        "title": "رضا براهنی | آنچه نوشته‌ام"
+      },
+      {
+        "at": "2026-12-13T08:23:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ff78e88b-189d-4050-926e-b553b3fe8ba5/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ff78e88b-189d-4050-926e-b553b3fe8ba5/play.mp3?v=1",
+        "title": "غلامحسین ساعدی | نامه‌ای به طاهره"
+      },
       {
         "at": "2026-12-13T03:47:13Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/730ff63a-d0a8-4017-806d-c7046caa9139/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/730ff63a-d0a8-4017-806d-c7046caa9139/play.mp3?v=1",
         "title": "حسین پناهی | کودکی‌ها"
-      },
-      {
-        "at": "2026-12-12T14:25:04Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/86501624-f57c-4366-a3a0-4450f3fbab5f/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86501624-f57c-4366-a3a0-4450f3fbab5f/play.mp3?v=1",
-        "title": "مهدی اخوان ثالث | لحظه‌ی دیدار نزدیک است"
-      },
-      {
-        "at": "2026-12-12T14:24:44Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/fbf4769e-1dee-4042-a112-14259bf3ed8f/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fbf4769e-1dee-4042-a112-14259bf3ed8f/play.mp3?v=1",
-        "title": "محمدعلی جمال‌زاده | در ستایش عشق"
       }
     ],
     "recent_30d": [
@@ -120606,7 +120606,7 @@
       0,
       0,
       0,
-      8
+      10
     ],
     "status": "active"
   },
@@ -121886,8 +121886,8 @@
       0,
       0,
       1,
-      2,
-      2
+      3,
+      1
     ],
     "status": "active"
   },
@@ -123719,21 +123719,27 @@
     "status": "unknown"
   },
   "siri-dr-tarikh-o-frhng-airan": {
-    "avg_gap_days": 68.0,
+    "avg_gap_days": 60.0,
     "avg_length": 34,
-    "episodes": 158,
-    "eps_365": 6,
-    "eps_90": 3,
+    "episodes": 159,
+    "eps_365": 7,
+    "eps_90": 4,
     "first_at": "2020-12-10",
     "first_year": 1399,
-    "last": "1405/09/02",
-    "last_at": "2026-11-23T12:07:30Z",
-    "last_link": "https://s3.castbox.fm/02/e2/54/1512dd4890b6b97f25000b551b.m4a",
-    "last_title": "طلوع مجلس در ایران",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T10:22:12Z",
+    "last_link": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+    "last_title": "نسبت میان اخلاق و فرهنگ",
     "max_length": 56,
     "median_length": 31,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+        "at": "2026-12-13T10:22:12Z",
+        "i": "https://s3.castbox.fm/2c/49/b9/63922c415d891514461523d101.jpg",
+        "t": "نسبت میان اخلاق و فرهنگ"
+      },
       {
         "a": "https://s3.castbox.fm/02/e2/54/1512dd4890b6b97f25000b551b.m4a",
         "at": "2026-11-23T12:07:30Z",
@@ -123775,15 +123781,15 @@
         "at": "2025-12-04T08:04:30Z",
         "i": "https://s3.castbox.fm/90/cb/74/999b5c4977bc7b297e43eac2c3.jpg",
         "t": "ابن مقفع، دانشمندی که جان بر سر قلم گذاشت"
-      },
-      {
-        "a": "https://s3.castbox.fm/e4/0d/98/a6f64d4bf4b150adfdea58789d.m4a",
-        "at": "2025-11-20T09:29:52Z",
-        "i": "https://s3.castbox.fm/17/a8/81/16a75e44e5a8fa50dab8b786aa.jpg",
-        "t": "امام محمد غزالی - تحلیگر و نقاد"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T10:22:12Z",
+        "i": "https://s3.castbox.fm/2c/49/b9/63922c415d891514461523d101.jpg",
+        "link": "https://s3.castbox.fm/57/49/e8/7d38d544e98ec0700cecb34096.mp3",
+        "title": "نسبت میان اخلاق و فرهنگ"
+      },
       {
         "at": "2026-11-23T12:07:30Z",
         "i": "https://s3.castbox.fm/c4/7c/fc/14994e47b59e9ec5b34b9a0ee1.jpg",
@@ -123795,16 +123801,10 @@
         "i": "https://s3.castbox.fm/3b/40/c5/6fd21d4a8194667323359cc171.jpg",
         "link": "https://s3.castbox.fm/4d/01/4a/99c7f946d68b632ed4a7f21289.m4a",
         "title": "نگاهی به آسیبهای فرهنگی در فضای مجازی"
-      },
-      {
-        "at": "2026-10-18T09:45:20Z",
-        "i": "https://s3.castbox.fm/4c/91/a0/25711c42bebe5c27bc830fdc9b.jpg",
-        "link": "https://s3.castbox.fm/6a/1e/a0/9f6e4c470e9f6a87ab7ee98e3b.m4a",
-        "title": "ایران و زخمهایش"
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       1,
       0,
@@ -123815,7 +123815,7 @@
       0,
       0,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -127851,12 +127851,12 @@
       0,
       3,
       21,
-      108,
+      109,
       85,
-      100,
-      85,
-      72,
-      63
+      99,
+      87,
+      71,
+      62
     ],
     "status": "active"
   },
@@ -129781,8 +129781,8 @@
       0,
       0,
       17,
-      98,
-      261,
+      99,
+      260,
       12
     ],
     "status": "active"
@@ -130705,20 +130705,26 @@
   },
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
-    "avg_length": 20,
-    "episodes": 453,
+    "avg_length": 21,
+    "episodes": 454,
     "eps_365": 257,
     "eps_90": 94,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T16:30:00Z",
-    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ad264c291d40ae0a561e8",
-    "last_title": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T08:30:00Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ac77630c0d8ca7b9ba308",
+    "last_title": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ac77630c0d8ca7b9ba308/media.mp3",
+        "at": "2026-12-13T08:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796916648569-35716f8a-e99b-44a9-82d8-bd3c2e6019dc.jpeg",
+        "t": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ad264c291d40ae0a561e8/media.mp3",
         "at": "2026-12-12T16:30:00Z",
@@ -130760,15 +130766,15 @@
         "at": "2026-12-07T03:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796195517224-f48b1d7d-f58a-4af7-937b-4371f38666d4.jpeg",
         "t": "مدیتیشن انتخاب فرکانس بقیه‌ی روز✨مدیتیشن آرامش و انرژی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0fd3fdb0dda5c66c3a5476/media.mp3",
-        "at": "2026-12-05T12:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796198874921-63e18248-193a-4f4a-a583-17656f83fd3c.jpeg",
-        "t": "مدیتیشن| مدیتیشن رفع خستگی روز دریافت آرامش عمیق"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T08:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796916648569-35716f8a-e99b-44a9-82d8-bd3c2e6019dc.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ac77630c0d8ca7b9ba308",
+        "title": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب"
+      },
       {
         "at": "2026-12-12T16:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796919841267-524e6de9-7c8f-4cb9-ad25-ce5904928b3e.jpeg",
@@ -130780,27 +130786,21 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796898682188-1e97b87b-2fe8-49c5-8c18-0e634729d525.jpeg",
         "link": "https://youtu.be/IXhjCtbqFHg",
         "title": "مدیتیشن عشق و پذیرش 🤍 |مدیتیشن قدردانی و صلح درون"
-      },
-      {
-        "at": "2026-12-11T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1771953386067-08924db9-5f82-47f2-b6df-25145969149b.jpeg",
-        "link": "https://shows.acast.com/tamrinemeditation/episodes/699ddd4f0e248fdc4f403267",
-        "title": "مدیتیشن |مدیتیشن رهایی از کنترل و آرامش درونی"
       }
     ],
     "recent_30d": [
       13,
-      33,
-      11,
+      34,
+      10,
       1,
       12,
       9,
       10,
       25,
-      43,
-      39,
+      44,
+      38,
       23,
-      32
+      33
     ],
     "status": "active"
   },
@@ -132207,8 +132207,8 @@
       }
     ],
     "recent_30d": [
-      22,
-      30,
+      23,
+      29,
       4,
       4,
       0,
@@ -133562,7 +133562,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       1,
       1,
       0,
