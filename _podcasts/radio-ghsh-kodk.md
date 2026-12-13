@@ -25,9 +25,9 @@ published: true
 امیدواریم از قصه‌ها لذت ببرید. قبل اینکه قصه‌ای رو برای کودکتون پخش کنید به گروه سنی قصه دقت کنید. رادیو قصه کودک خاله سمینا قصه شب قصه کودک کانال اصلی رادیو قصه قصه‌های کودکانه صوتی شب لالایی شب
 
 ## تازه‌ترین قسمت‌ها
-- [عمو نوروز](https://s3.castbox.fm/29/72/75/135eb44180aeb2ccb912b21161.mp3){:target="_blank" rel="noopener"}
-- [دکتر ترس نداره](https://s3.castbox.fm/4c/2a/f6/5c13d2445591278749f1e3a2c1.mp3){:target="_blank" rel="noopener"}
-- [اسبی ترسو](https://s3.castbox.fm/09/6e/dd/5ca2e7475ea72b23fac3fd8624.mp3){:target="_blank" rel="noopener"}
+- [ماجرای فین فین و حباب‌های‌رنگی](https://play.rabt.host/podcast/e46b9ee2-3087-491a-a35b-1e7f61de5599/episode/74e0a22c-fa26-4bcd-9466-502d595e7798/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [ماجرای خرگوش کوچولو وگوش‌های بلندش](https://play.rabt.host/podcast/e46b9ee2-3087-491a-a35b-1e7f61de5599/episode/a5a861b7-5e56-4807-b430-e082609ac975/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فری فرزه](https://play.rabt.host/podcast/e46b9ee2-3087-491a-a35b-1e7f61de5599/episode/de9bad85-5647-4182-8deb-e792fe5e99d0/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

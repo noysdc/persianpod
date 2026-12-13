@@ -26,9 +26,9 @@ published: true
 کتاب شنیداری مشاهدات و خاطرات ناصرالدین شاه در سفر به فرنگ تماس با من: all.about.iran.channel@gmail.com اینستاگرام: all_about__iran موسیقی متن: Desert City” by Kevin MacLeod Licensed under Creative Commons: By Attribution 4.0 License
 
 ## تازه‌ترین قسمت‌ها
+- [گفتار ۱۶ - دفتر۲](https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3u4tpr){:target="_blank" rel="noopener"}
 - [گفتار ۱۵ - دفتر۲](https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3t5rug){:target="_blank" rel="noopener"}
 - [گفتار ۱۴ - دفتر ۲](https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3sc9c4){:target="_blank" rel="noopener"}
-- [گفتار ۱۳ - دفتر ۲](https://podcasters.spotify.com/pod/show/hamidehkazemi/episodes/--e3r1g5i){:target="_blank" rel="noopener"}
 
 ---
 

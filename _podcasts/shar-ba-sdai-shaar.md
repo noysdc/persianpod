@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [مهدی اخوان ثالث | لحظه‌ی دیدار نزدیک است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86501624-f57c-4366-a3a0-4450f3fbab5f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [محمدعلی جمال‌زاده | در ستایش عشق](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fbf4769e-1dee-4042-a112-14259bf3ed8f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [یدالله رویایی | از دوستت دارم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/bb8cf336-0ac5-4889-ae6f-1bad55447859/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [پروین اعتصامی | ای گربه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d5b0603f-cfd4-4ef5-8626-1075b2c32325/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [نادر نادرپور  | آینده‌ای در گذشته](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f9753a3c-a08b-49ce-8b12-da89bb566c74/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی | آنچه نوشته‌ام](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 جایی برای کتاب و زندگی
 
 ## تازه‌ترین قسمت‌ها
+- [«هزاران مسیری که هرگز به مقصد نرسیده‌اند»](https://shows.acast.com/pishkhan/episodes/6b1d35b28a6c47888daad5ec){:target="_blank" rel="noopener"}
 - [ذهن‌های پراکنده](https://shows.acast.com/pishkhan/episodes/adhd){:target="_blank" rel="noopener"}
 - [به بهانه‌ی سریال «شرق بهشت»: آنچه دوربین نتوانست از شاهکار اشتاین‌بک نشان دهد](https://shows.acast.com/pishkhan/episodes/6af80efb34f69b9edd86a155){:target="_blank" rel="noopener"}
-- [اگه بعداً خودمو نبخشم چی؟](https://shows.acast.com/pishkhan/episodes/ifiamotsuffiient){:target="_blank" rel="noopener"}
 
 ---
 
