@@ -26,9 +26,9 @@ published: true
 ناشتا یه رفیقه که خبرای روز رو سریع، دوستانه و بامزه براتون تعریف می کنه. با ناشتا بمونید تا از دنیا عقب نمونید. (به جز جمعه ها و روزهای تعطیل)
 
 ## تازه‌ترین قسمت‌ها
+- [یکشنبه 22 آذر 1405](https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/221405){:target="_blank" rel="noopener"}
 - [شنبه 21 آذر 1405 - اپیزود ویژه: شیرینی](https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/21-1405){:target="_blank" rel="noopener"}
 - [بازپخش اپیزود ویژه: اسب](https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/hraz){:target="_blank" rel="noopener"}
-- [چهارشنبه 18 آذر 1405](https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/18-1405az){:target="_blank" rel="noopener"}
 
 ---
 
