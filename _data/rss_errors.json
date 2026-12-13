@@ -36,7 +36,7 @@
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
   },
   "aaoishn": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
   "aistgah-mosighi": {
