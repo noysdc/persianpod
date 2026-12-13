@@ -90907,19 +90907,24 @@
   "podcast-khoab-kodkanh": {
     "avg_gap_days": 9.6,
     "avg_length": 9,
-    "episodes": 172,
-    "eps_365": 38,
-    "eps_90": 10,
+    "episodes": 173,
+    "eps_365": 39,
+    "eps_90": 11,
     "first_at": "2022-02-16",
     "first_year": 1400,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T22:14:15Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3tmk83",
-    "last_title": "فرانکلین به اردو می رود",
+    "last": "1405/09/22",
+    "last_at": "2026-12-13T22:43:49Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3u66b3",
+    "last_title": "لاکی دوست پیدا می کند",
     "max_length": 34,
     "median_length": 10,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/51d21800/podcast/play/131323683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439300734-44100-2-15de5df6b164d8.m4a",
+        "at": "2026-12-13T22:43:49Z",
+        "t": "لاکی دوست پیدا می کند"
+      },
       {
         "a": "https://anchor.fm/s/51d21800/podcast/play/130813635/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438594703-44100-2-9bd6752e9f147.m4a",
         "at": "2026-12-06T22:14:15Z",
@@ -90954,14 +90959,14 @@
         "a": "https://anchor.fm/s/51d21800/podcast/play/127309613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F433946292-44100-2-ab05fe91d3cea.m4a",
         "at": "2026-10-11T22:15:34Z",
         "t": "روز بازیافت"
-      },
-      {
-        "a": "https://anchor.fm/s/51d21800/podcast/play/126828834/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F433339301-44100-2-2ecc373da4373.m4a",
-        "at": "2026-10-04T22:33:51Z",
-        "t": "پپا با کامپیوتر بازی می کند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-13T22:43:49Z",
+        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3u66b3",
+        "title": "لاکی دوست پیدا می کند"
+      },
       {
         "at": "2026-12-06T22:14:15Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3tmk83",
@@ -90971,11 +90976,6 @@
         "at": "2026-11-29T21:55:14Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3t7tod",
         "title": "دایناسور جدید جرج"
-      },
-      {
-        "at": "2026-11-15T22:28:55Z",
-        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3sem6o",
-        "title": "پپا و ماجرا جویی در روز پاییزی"
       }
     ],
     "recent_30d": [
@@ -90990,7 +90990,7 @@
       2,
       4,
       3,
-      3
+      4
     ],
     "status": "active"
   },
@@ -122438,7 +122438,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
