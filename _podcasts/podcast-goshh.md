@@ -26,7 +26,6 @@ published: true
 پادکست گوشه همان رادیوسرگذشت سابق است و گوشه‌ای‌ست برای شنیدن تاریخ موسیقی ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [۵۹- «امضای آخر»](https://podcasters.spotify.com/pod/show/radiosargozasht/episodes/--e2ivvds){:target="_blank" rel="noopener"}
 - [۵۸- «زمستان است»](https://podcasters.spotify.com/pod/show/radiosargozasht/episodes/--e2ivvav){:target="_blank" rel="noopener"}
 - [۵۷- «شب، سکوت، کویر»](https://podcasters.spotify.com/pod/show/radiosargozasht/episodes/--e2hcut9){:target="_blank" rel="noopener"}

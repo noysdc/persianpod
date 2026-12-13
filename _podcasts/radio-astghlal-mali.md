@@ -27,7 +27,6 @@ published: true
 خلاصه صوتی بهترین کتاب‌های دنیا که در مورد پول، سرمایه‌گذاری و حال خوب پولی نوشته شده است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [خلاصه صوتی کتاب میلیونر خودکار](https://podcasters.spotify.com/pod/show/em-radio/episodes/ep-e8iv0o){:target="_blank" rel="noopener"}
 - [بلیت طلایی زندگی - قسمت 22 و پایانی](https://podcasters.spotify.com/pod/show/em-radio/episodes/---22-e6dnut){:target="_blank" rel="noopener"}
 - [بلیت طلایی زندگی قسمت 21](https://podcasters.spotify.com/pod/show/em-radio/episodes/21-e6dnts){:target="_blank" rel="noopener"}

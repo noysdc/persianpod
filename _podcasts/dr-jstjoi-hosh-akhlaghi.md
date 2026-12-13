@@ -27,10 +27,9 @@ published: true
 هوش اخلاقی، مجموعه‌ای از توانایی‌ها و مهارت‌های شناختی است، كه به ما توانایی توجه، پذيرش و عمل اخلاقی را می‌دهد. شناختن موقعیت‌های اخلاقی، و انتخاب رفتاری متناسب با آن موقعیت، و بی‌تفاوت نماندن، نمونه‌هایی از مهارت‌های شناختی در هوش اخلاقی هستند. با اين تعريف، هوش اخلاقی قوه و استعدادی است كه هر چه بيشتر در خودمان پرورش بدهيم، واكنش‌های ما كم‌تر آنی، هيجانی و بيشتر مبتنی بر اخلاق اصیل و خرد و عقل سليم خواهند بود. برای مطالعه مقالات در زمینه‌ی هوش اخلاقی به سایت زیر مراجعه فرمایید: http://www.metisblog.com اینستاگرام هوش اخلاقی: https://instagram.com/ethicalintelligence?utm_medium=copy_link
 
 ## تازه‌ترین قسمت‌ها
-
-- [43- قضاوت](https://sites.libsyn.com/426731/episode-43){:target="_blank" rel="noopener"}
-- [42- خودبرتربینی](https://sites.libsyn.com/426731/episode-42){:target="_blank" rel="noopener"}
-- [اپیزود ویژه: گفتگوی پوریا صحرانورد با فرزاد صباغ‌پور در مورد کتاب در جستجوی هوش اخلاقی](https://sites.libsyn.com/426731/t8kvrnedu23z){:target="_blank" rel="noopener"}
+- [۴۸- هوشیاری اخلاقی](https://podcasters.spotify.com/pod/show/farzad-sabaghpour7/episodes/--e3to9bf){:target="_blank" rel="noopener"}
+- [47- بحران معنا](https://podcasters.spotify.com/pod/show/farzad-sabaghpour7/episodes/47--e3tbk10){:target="_blank" rel="noopener"}
+- [46- سقوط اخلاقی](https://podcasters.spotify.com/pod/show/farzad-sabaghpour7/episodes/46--e3tbjqs){:target="_blank" rel="noopener"}
 
 ---
 

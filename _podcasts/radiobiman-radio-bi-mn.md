@@ -26,10 +26,9 @@ published: true
 سری پادکست های نمایشی "رادیو بی من" با رویکرد طنز_روانشناسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [استرس 2](https://anchor.fm/radio-biman/episodes/2-e1nslrn){:target="_blank" rel="noopener"}
-- [استرس۱](https://anchor.fm/radio-biman/episodes/ep-e1n83pa){:target="_blank" rel="noopener"}
-- [حسادت](https://anchor.fm/radio-biman/episodes/ep-e1mile2){:target="_blank" rel="noopener"}
+- [استرس 2](https://podcasters.spotify.com/pod/show/radio-biman/episodes/2-e1nslrn){:target="_blank" rel="noopener"}
+- [استرس۱](https://podcasters.spotify.com/pod/show/radio-biman/episodes/ep-e1n83pa){:target="_blank" rel="noopener"}
+- [حسادت](https://podcasters.spotify.com/pod/show/radio-biman/episodes/ep-e1mile2){:target="_blank" rel="noopener"}
 
 ---
 

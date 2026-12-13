@@ -26,10 +26,9 @@ published: true
 زندگی با محوریت سرمایه گذاری کلمات کلیدی: بیتکوین | ارز دیجیتال | کریپتو | بورس | طلا | مدیریت مالی | بازارهای مالی | اتریوم | قرارداد هوشمند | ترید | سرمایه گذاری | کریپتوکارنسی | NFT | متاورس | اقتصاد | bitcoin | blockchain | crypto
 
 ## تازه‌ترین قسمت‌ها
-
-- سادگی نهایت پیچیدگی‌ست | بخش اول
-- سرمایه‌ گذار تاب آور | بخش دوم
-- سرمایه گذار تاب آور | بخش اول
+- [سادگی نهایت پیچیدگی‌ست | بخش اول](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/81/d1/d4/ff4537482f93fbb2d79b819160.mp3){:target="_blank" rel="noopener"}
+- [سرمایه‌ گذار تاب آور | بخش دوم](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/cf/d1/48/af6aa64c5fa58ee74a8293c0f8.mp3){:target="_blank" rel="noopener"}
+- [سرمایه گذار تاب آور | بخش اول](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/c1/c4/c1/e611ba45d0b82d68aa6efd825c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

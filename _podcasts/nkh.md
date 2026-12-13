@@ -26,7 +26,6 @@ published: true
 پادکست «نخ» جاییه که من کنجکاوی‌هام رو دنبال می‌کنم؛ از هر دری سخنی هست اما فقط چیزهایی که واقعاً ارزش کشف کردن دارن. اینجا سرنخ‌های ساده‌ای پیدا می‌کنیم که به عمق مسائل پیچیده می‌رسن. خلاصه، کوتاه و واقعی.
 
 ## تازه‌ترین قسمت‌ها
-
 - [عادت‌های اتمی: جرقه نه، آتیش بساز](https://podcasters.spotify.com/pod/show/naakh/episodes/ep-e3cm8u8){:target="_blank" rel="noopener"}
 - [عزت نفس: پیشران ایده‌ها](https://podcasters.spotify.com/pod/show/naakh/episodes/ep-e3clon8){:target="_blank" rel="noopener"}
 - [صداقت رادیکال: اون لبخند مال تو نیست](https://podcasters.spotify.com/pod/show/naakh/episodes/ep-e3clm46){:target="_blank" rel="noopener"}

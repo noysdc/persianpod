@@ -27,10 +27,9 @@ published: true
 روایت تولد و زیست ابرقهرمان ها و کتاب‌های مصور
 
 ## تازه‌ترین قسمت‌ها
-
+- [Herolic– E42 – Black Widow](https://shows.acast.com/herolic/episodes/6b1a50fa33fb7608debf5e08){:target="_blank" rel="noopener"}
 - [Herolic– E41 – Punisher-02-Year One](https://shows.acast.com/herolic/episodes/6a9e71c3fe3b7e34fd273b92){:target="_blank" rel="noopener"}
 - [Herolic– E40 – Punisher-01-Born](https://shows.acast.com/herolic/episodes/6a9b9ca02a7730b896952290){:target="_blank" rel="noopener"}
-- [Herolic - اجرای زنده وی فور وندتا](https://shows.acast.com/herolic/episodes/6a6efda388c5585c8596330e){:target="_blank" rel="noopener"}
 
 ---
 
