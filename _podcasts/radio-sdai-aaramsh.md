@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [خلاصه کتابی از دلورِس کَنون، سفری به دنیای روح بین مرگ و زندگی](https://www.spreaker.com/episode/khlash-ktaby-az-dlwris-kanwn-sfry-bh-dnyay-rwh-byn-mrg-w-zndgy--77012587){:target="_blank" rel="noopener"}
 - [‎⁨خلاصه کتاب «شفا در درون شماست» دکترجو دیسپنزا/ راز شفا با قدرت ذهن⁩](https://www.spreaker.com/episode/khlash-ktab-shfa-dr-drwn-shmast-dktrjw-dyspnza-raz-shfa-ba-qdrt-dhhn--77013552){:target="_blank" rel="noopener"}
 - [کتاب ترک عادتهای کهنه پرفروش ترین و مهمترین کتاب دکتر جو دیسپنزا](https://www.spreaker.com/episode/ktab-trk-adthay-khnh-prfrwsh-tryn-w-mhmtryn-ktab-dktr-jw-dyspnza--76957735){:target="_blank" rel="noopener"}
-- [خلاصه کتاب ماورالطبیعی شدن از دکتر جو دیسپنزا__ تغییر واقعیت با قدرت ذهن](https://www.spreaker.com/episode/khlash-ktab-mawraltby-y-shdn-az-dktr-jw-dyspnza-tghyyr-waq-yt-ba-qdrt-dhhn--76957635){:target="_blank" rel="noopener"}
 
 ---
 
