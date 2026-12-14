@@ -26,7 +26,6 @@ published: true
 پادکست 40 هفته مجموعه ای از 40 اپیزود است که در آن مجموعه راهنمایی های لازم برای هر هفته از 40 هفته ی بارداری ارایه شده است.https://40hafteh.com/
 
 ## تازه‌ترین قسمت‌ها
-
 - [هفته سی و هشتم](https://shows.acast.com/40hafteh/episodes/649145f57fcd43001187a90c){:target="_blank" rel="noopener"}
 - [هفته سی و هفتم](https://shows.acast.com/40hafteh/episodes/649145dacf8a21001173b2ba){:target="_blank" rel="noopener"}
 - [هفته سی و ششم](https://shows.acast.com/40hafteh/episodes/6491452f0f281e0011e33321){:target="_blank" rel="noopener"}

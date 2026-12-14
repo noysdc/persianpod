@@ -25,10 +25,9 @@ published: true
 بزرگترین رسانه دوستداران استاد محمدرضا و همایون شجریان
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت سی و هشتم : زمستان است
-- قسمت سی و هفتم : پیوند مهر
-- قسمت سی و ششم : هست شب
+- [قسمت سی و هشتم : زمستان است](https://s3.castbox.fm/19/d2/b6/72a60146cab357de8c17f44eae.mp3){:target="_blank" rel="noopener"}
+- [قسمت سی و هفتم : پیوند مهر](https://s3.castbox.fm/a2/2d/ec/23256440ec8198dec87ee8644e.mp3){:target="_blank" rel="noopener"}
+- [قسمت سی و ششم : هست شب](https://s3.castbox.fm/9f/d3/52/1c186b45cf88f71a97eeba23de.mp3){:target="_blank" rel="noopener"}
 
 ---
 

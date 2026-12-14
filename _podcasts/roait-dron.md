@@ -26,7 +26,6 @@ published: true
 پادكستى براى داستان ها وتجربه هاى واقعى كه ما رو به خودمون تزديك تر مى كنه🤍 برای ارتباط با ما، ارسال داستان‌ها، نظرات، و پیشنهادات، می‌توانید از طریق ایمیل زیر با ما در تماس باشید: ravayatedaroonpodcast@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [جنوب🎙️روایت درون🎙️](https://podcasters.spotify.com/pod/show/podcast-ravayatedaroon/episodes/ep-e3ndgis){:target="_blank" rel="noopener"}
 - [مسیر🎙️روایت درون🎙️](https://podcasters.spotify.com/pod/show/podcast-ravayatedaroon/episodes/ep-e3ndgb6){:target="_blank" rel="noopener"}
 - [ادامه🎙️روایت درون🎙️](https://podcasters.spotify.com/pod/show/podcast-ravayatedaroon/episodes/ep-e3ndfup){:target="_blank" rel="noopener"}

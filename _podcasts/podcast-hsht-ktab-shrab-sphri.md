@@ -27,10 +27,9 @@ published: true
 خوانش اشعار سهراب سپهری قسمت جدید بزودی... اینستاگرام instagram.com/hashtketabpodcast کانال تلگرام https://t.me/hashtketabpodcast کاری از محمد مرتضوی instagram.com/mxmtz پادکست فارسی
 
 ## تازه‌ترین قسمت‌ها
-
-- سی و شش - پاداش
-- سی و پنج - مرگ رنگ
-- سی و چهار - ای شور، ای قدیم
+- [سی و شش - پاداش](https://s3.castbox.fm/cf/7a/04/9df6d44b8bbe223ba19d6b3505.m4a){:target="_blank" rel="noopener"}
+- [سی و پنج - مرگ رنگ](https://s3.castbox.fm/e5/c2/ab/0fa3ba4bd7bf10fb81d8703860.m4a){:target="_blank" rel="noopener"}
+- [سی و چهار - ای شور، ای قدیم](https://s3.castbox.fm/c7/88/2e/9f0b404cb19ee39d1fe07580f2.m4a){:target="_blank" rel="noopener"}
 
 ---
 

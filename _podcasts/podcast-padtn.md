@@ -25,10 +25,9 @@ published: true
 این پادکست گفت و گو محور با مردم دل جامعه در هر اپیزود مصاحبه میکنه تا قدمی برای امیدواری و حال خوب و مسئولیت‌ پذیری اجتماعی برداشته باشه. موضوعات و به طبع آن مهمانان برنامه طیف شان از کارشناس و متخصص تا شهروندانی با زندگی های خاص و متفاوت و حتی عام و عادی و خلاصه همه جوره می باشد.
 
 ## تازه‌ترین قسمت‌ها
-
+- [اپیزود هیجدهم، فصل دوم/ ترومای میدل ایست و روان امیدوار!/ گفتگو با هدی پورکاوه، روانشناس بالینی](https://podcasters.spotify.com/pod/show/amirparsa-tajik/episodes/ep-e3noi49){:target="_blank" rel="noopener"}
 - [اپیزود هفدهم، فصل دوم/ گیتارو با خودت نبر هوش مصنوعی!/ گفتگو با شروین شهبازی (رهبر ارکستر موسیقی)](https://podcasters.spotify.com/pod/show/amirparsa-tajik/episodes/ep-e3blivr){:target="_blank" rel="noopener"}
 - [اپیزود شانزدهم، فصل دوم/ شاهنامه آخرش خوشه آقای قاضی! / گفتگو با احسان حجتی (نویسنده و پژوهشگر)](https://podcasters.spotify.com/pod/show/amirparsa-tajik/episodes/ep-e38hq0e){:target="_blank" rel="noopener"}
-- [اپیزود پانزدهم، فصل دوم/ از قیطریه و سین سوگ تا اورنج کانتی و عین عشق/ گفتگو با غزاله صدر](https://podcasters.spotify.com/pod/show/amirparsa-tajik/episodes/ep-e363jqr){:target="_blank" rel="noopener"}
 
 ---
 

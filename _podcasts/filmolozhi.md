@@ -28,10 +28,9 @@ published: true
 بررسی تکنولوژی و هنر سینما در برنامه فیلمولوژی به میزبانی اویس وولف، کارگردان و تهیه کننده مقیم سوئد. Link: 🔴Spotify: https://open.spotify.com/show/4c8SxHd1D85pLFQjVCAP5d?si=_qrhdR6yTF6MgcvAUGyPqw 🔴Castbox https://castbox.fm/vd/372767475 🔴Apple Podcast: https://podcasts.apple.com/se/podcast/cinema-technology-filmology/id1540575620?l=en 🔴Youtube: https://www.youtube.com/c/AlirezaBadiee
 
 ## تازه‌ترین قسمت‌ها
-
-- فیلمولوژی - بررسی فیلم قاتلان ماه کامل ساخته مارتین اسکورسیزی - Killer Of Flower Moon
-- فیلمولوژی - بررسی فیلم هفت ساخته دیوید فینچر - Seven
-- تحلیل و بررسی فیلم اوپنهایمر اثر کریستوفر نولان - Oppenheimer
+- [فیلمولوژی - بررسی فیلم قاتلان ماه کامل ساخته مارتین اسکورسیزی - Killer Of Flower Moon](https://s3.castbox.fm/72/0b/a4/f163614856810c6c92d437e31c.mp3){:target="_blank" rel="noopener"}
+- [فیلمولوژی - بررسی فیلم هفت ساخته دیوید فینچر - Seven](https://s3.castbox.fm/b3/00/1b/31dae1449fb4d0ac36b235f2e4.mp3){:target="_blank" rel="noopener"}
+- [تحلیل و بررسی فیلم اوپنهایمر اثر کریستوفر نولان - Oppenheimer](https://s3.castbox.fm/2e/33/46/2d4b6c4199a788cc26d36e04bc.mp3){:target="_blank" rel="noopener"}
 
 ---
 

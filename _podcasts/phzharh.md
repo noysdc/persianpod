@@ -26,7 +26,6 @@ published: true
 پَہ‌ژاره، سرزمین روایت‌های گم‌شده‌ست؛ دنیایی که از دل اندوه زاده شد و با صدای سکوت جان گرفت.به ما گوشزد کرد که از سکوت نغمه بساز شاید شنیدنی شدو هر اپیزود، تکه‌ای از روحی‌ست که در میان خاطره و خیال، در جست‌وجوی معنا قدم می‌زنه. اینجا صدا، پناه می‌بره به واژه؛ و واژه، می‌لرزه روی مرز درد و امید.پَہ‌ژاره جایی‌ست برای اون‌هایی که هنوز به زیبایی اندوه ایمان دارن.Instagram :@pazha_re
 
 ## تازه‌ترین قسمت‌ها
-
 - [‎⁨‌دشت پروانه های رنگی – پیله آخر⁩](https://www.spreaker.com/episode/dsht-prwanh-hay-rngy-pylh-akhr--73622873){:target="_blank" rel="noopener"}
 - [‎⁨‌دشت پروانه های رنگی – آخرین ساقه⁩](https://www.spreaker.com/episode/dsht-prwanh-hay-rngy-akhryn-saqh--73043604){:target="_blank" rel="noopener"}
 - [‎⁨دشت پروانه های رنگی– امواج بال های آبی⁩](https://www.spreaker.com/episode/dsht-prwanh-hay-rngy-amwaj-bal-hay-aby--72858458){:target="_blank" rel="noopener"}

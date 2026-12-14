@@ -27,10 +27,9 @@ published: true
 سلام، من آرش مدرسی هستم، محقق و مشاور نوآوری، و تحت عنوان «هایلایت» قسمت‌هایی از کتاب‌هایی را که مطالعه می‌کنم به اشتراک میگذارم. هر کتاب را در یک فصل (season) و تعدادی اپیزود حدود 10 تا 20 دقیقه‌ مرور می‌کنم. هدفم خوانش (روخوانی) یا خلاصه کردن کتاب‌ها نیست، بلکه فقط مفاهیم جدید، جالب و مهم از هر کتاب را همراه با تجربه‌‌های شخصی و مثال‌هایی خارج از متن به اشتراک میگذارم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب قبایل نوشته ست گادیت](https://anchor.fm/arashmodaresi/episodes/ep-e1gh609){:target="_blank" rel="noopener"}
-- [شادی و آشتی با کسی که هستیم](https://anchor.fm/arashmodaresi/episodes/ep-e1g4apu){:target="_blank" rel="noopener"}
-- [شادی و مجال تجربه شکست](https://anchor.fm/arashmodaresi/episodes/ep-e1g2pnc){:target="_blank" rel="noopener"}
+- [کتاب قبایل نوشته ست گادیت](https://podcasters.spotify.com/pod/show/arashmodaresi/episodes/ep-e1gh609){:target="_blank" rel="noopener"}
+- [شادی و آشتی با کسی که هستیم](https://podcasters.spotify.com/pod/show/arashmodaresi/episodes/ep-e1g4apu){:target="_blank" rel="noopener"}
+- [شادی و مجال تجربه شکست](https://podcasters.spotify.com/pod/show/arashmodaresi/episodes/ep-e1g2pnc){:target="_blank" rel="noopener"}
 
 ---
 

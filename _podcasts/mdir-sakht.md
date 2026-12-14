@@ -26,10 +26,9 @@ published: true
 مدیر ساخت یک پادکست خودمونی هست که به موضوعات مختلفی تو زمینه مدیریت ساخت، عمران و در کل صنعت ساختمان می پردازد. هدف ما به اشتراک گذاشتن تجربیات و دانشمون هست و خیلی دوست داریم نظرات شما رو هم بشنویم. ارادت - امیر و محمد
 
 ## تازه‌ترین قسمت‌ها
-
-- #37 - Kaveh Akbari (Data Center Construction) | کاوه اکبری (طراحی و اجرای دیتا سنتر)
-- #36 - Siavash Hakim Elahi (Sr Principal Data Scientist at Autodesk) | سیاوش حکیم الهی | اتودسک
-- #35 - Emotional Quotient (EQ) for Construction Managers | هوش هیجانی در مدیریت ساخت
+- [#37 - Kaveh Akbari (Data Center Construction) | کاوه اکبری (طراحی  و اجرای دیتا سنتر)](https://s3.castbox.fm/cc/7f/e9/cde24243aea8084d50e19b7d01.mp3){:target="_blank" rel="noopener"}
+- [#36 - Siavash Hakim Elahi (Sr Principal Data Scientist at Autodesk) | سیاوش حکیم الهی | اتودسک](https://s3.castbox.fm/12/90/9d/1738d94305953191359d3083e5.mp3){:target="_blank" rel="noopener"}
+- [#35 - Emotional Quotient (EQ) for Construction Managers | هوش هیجانی در مدیریت ساخت](https://s3.castbox.fm/cb/7d/d7/5e0bae4b21a7a97b6e2e1cb45e.mp4){:target="_blank" rel="noopener"}
 
 ---
 

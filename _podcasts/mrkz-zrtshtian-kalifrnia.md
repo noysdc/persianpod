@@ -27,10 +27,9 @@ published: true
 پادکست مرکز زرتشتیان کالیفرنیا
 
 ## تازه‌ترین قسمت‌ها
-
-- [جشن فروردین‌گان](https://anchor.fm/czcorg/episodes/ep-e1guaul){:target="_blank" rel="noopener"}
-- [داستان گردآفرید](https://anchor.fm/czcorg/episodes/ep-e1dsjtc){:target="_blank" rel="noopener"}
-- [جشن مهرگان](https://anchor.fm/czcorg/episodes/ep-e18372h){:target="_blank" rel="noopener"}
+- [جشن فروردین‌گان](https://podcasters.spotify.com/pod/show/czcorg/episodes/ep-e1guaul){:target="_blank" rel="noopener"}
+- [داستان گردآفرید](https://podcasters.spotify.com/pod/show/czcorg/episodes/ep-e1dsjtc){:target="_blank" rel="noopener"}
+- [جشن مهرگان](https://podcasters.spotify.com/pod/show/czcorg/episodes/ep-e18372h){:target="_blank" rel="noopener"}
 
 ---
 

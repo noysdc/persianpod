@@ -27,7 +27,6 @@ published: true
 رو به راه؛ اینجا از بدن و ذهن و زندگی حرف می‌زنیم؛ از چیزایی که حال‌مون رو بهتر می‌کنن، چیزایی که خرابش می‌کنن و چیزایی که کاش زودتر می‌دونستیم. علمی، خودمونی و بدون ادا.
 
 ## تازه‌ترین قسمت‌ها
-
 - [انواع عمل بای‌پس معده؛ کدام روش بهتر است؟](https://tehranpodcast.ir/%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%b9%d9%85%d9%84-%d8%a8%d8%a7%db%8c%d9%be%d8%b3-%d9%85%d8%b9%d8%af%d9%87%d8%9b-%da%a9%d8%af%d8%a7%d9%85-%d8%b1%d9%88%d8%b4-%d8%a8%d9%87%d8%aa%d8%b1-%d8%a7/){:target="_blank" rel="noopener"}
 - [تب بعد از اسلیو و بای‌پس؛ طبیعیه یا خطرناکه؟](https://tehranpodcast.ir/%d8%aa%d8%a8-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b2-%d8%a7%d8%b3%d9%84%db%8c%d9%88-%d9%88-%d8%a8%d8%a7%db%8c%d9%be%d8%b3%d8%9b-%d8%b7%d8%a8%db%8c%d8%b9%db%8c%d9%87-%db%8c%d8%a7-%d8%ae%d8%b7%d8%b1/){:target="_blank" rel="noopener"}
 - [تهوع بعد از اسلیو و بای‌پس؛ کی باید نگران بشیم؟](https://tehranpodcast.ir/%d8%aa%d9%87%d9%88%d8%b9-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b2-%d8%a7%d8%b3%d9%84%db%8c%d9%88-%d9%88-%d8%a8%d8%a7%db%8c%d9%be%d8%b3%d8%9b-%da%a9%db%8c-%d8%a8%d8%a7%db%8c%d8%af-%d9%86%da%af%d8%b1/){:target="_blank" rel="noopener"}
