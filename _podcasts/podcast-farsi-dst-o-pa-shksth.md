@@ -26,7 +26,6 @@ published: true
 سلام دوستان. من الیور هستم٬ یه آلمانی که داره فارسی یاد میگره٬ و خوش آمدید به برنامه دست و پا شکسته. پادکستی که با فارسیِ دست و پا شکسته حرف می زنم Welcome to the Dast-o Pa Shekaste "Broken Hand and Leg" Podcast. In this Podcast, I, Oliver, a German who is learning Persian, talk about language learning, philosophy, and life, and occasionally interview native speakers of Persian all while speaking "dast-o pa shekaste", i.e., in broken Persian.
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP39 Dast-o Pa Shekaste (دست و پا شکسته) - آزادی ونزوئلا](https://podcasters.spotify.com/pod/show/oliver-konradt/episodes/EP39-Dast-o-Pa-Shekaste-------e3d612n){:target="_blank" rel="noopener"}
 - [EP38 Dast-o Pa Shekaste (دست و پا شکسته) - اعدام](https://podcasters.spotify.com/pod/show/oliver-konradt/episodes/EP38-Dast-o-Pa-Shekaste-------e3csq4q){:target="_blank" rel="noopener"}
 - [EP37 Dast-o Pa Shekaste (دست و پا شکسته) - Random Talk #1](https://podcasters.spotify.com/pod/show/oliver-konradt/episodes/EP37-Dast-o-Pa-Shekaste-------Random-Talk-1-e38k9fi){:target="_blank" rel="noopener"}

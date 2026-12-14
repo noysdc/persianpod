@@ -25,10 +25,9 @@ published: true
 پادکست ایرانمهر.مهران مرتضوی
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست ایرانمهر ۳۸_مرتضوی_سخنوران جهانی,سعدی و حافظ](https://anchor.fm/mehran-mortazavi/episodes/__-e1kfg25){:target="_blank" rel="noopener"}
-- [پادکست ایرانمهر ۳۷_مرتضوی_ابادان،شهر رویاها](https://anchor.fm/mehran-mortazavi/episodes/__-e1jg3ml){:target="_blank" rel="noopener"}
-- [پادکست ایرانمهر ۳۴_مرتضوی_نوروز](https://anchor.fm/mehran-mortazavi/episodes/__-e1fon92){:target="_blank" rel="noopener"}
+- [پادکست ایرانمهر ۷۴- مرتضوی](https://podcasters.spotify.com/pod/show/mehran-mortazavi/episodes/--e3t8i3h){:target="_blank" rel="noopener"}
+- [پادکست ایرانمهر ۵۵_مرتضوی](https://podcasters.spotify.com/pod/show/mehran-mortazavi/episodes/_-e2jnnkh){:target="_blank" rel="noopener"}
+- [پادکست ایرانمهر ۵۴_مرتضوی](https://podcasters.spotify.com/pod/show/mehran-mortazavi/episodes/_-e2ji6hp){:target="_blank" rel="noopener"}
 
 ---
 

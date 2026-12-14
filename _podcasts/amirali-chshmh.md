@@ -26,7 +26,6 @@ published: true
 انتشار داستان‌های کوتاه صوتی به شکل پادکست
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل دوم مجموعه زنیستون - بخش نوزدهم](https://shenoto.com/album/podcast/116754/%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87%20%D8%B2%D9%86%DB%8C%D8%B3%D8%AA%D9%88%D9%86%20-%20%D8%A8%D8%AE%D8%B4%20%D9%86%D9%88%D8%B2%D8%AF%D9%87%D9%85){:target="_blank" rel="noopener"}
 - [فصل دوم مجموعه زنیستون - بخش هجدهم](https://shenoto.com/album/podcast/116833/%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87%20%D8%B2%D9%86%DB%8C%D8%B3%D8%AA%D9%88%D9%86%20-%20%D8%A8%D8%AE%D8%B4%20%D9%87%D8%AC%D8%AF%D9%87%D9%85){:target="_blank" rel="noopener"}
 - [فصل دوم مجموعه زنیستون - بخش هفدهم](https://shenoto.com/album/podcast/116793/%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87%20%D8%B2%D9%86%DB%8C%D8%B3%D8%AA%D9%88%D9%86%20-%20%D8%A8%D8%AE%D8%B4%20%D9%87%D9%81%D8%AF%D9%87%D9%85){:target="_blank" rel="noopener"}

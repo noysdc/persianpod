@@ -25,10 +25,9 @@ published: true
 پادکست روزانه تیم زوتکس گیمینگ
 
 ## تازه‌ترین قسمت‌ها
-
-- رادیو زد 52 | Radio Z 52
-- رادیو زد 44 | Radio Z 44
-- رادیو زد 43 | Radio Z 43
+- [رادیو زد 52 | Radio Z 52](https://s3.castbox.fm/c3/7d/2b/5fe1c84994b22642f74476579e.mp3){:target="_blank" rel="noopener"}
+- [رادیو زد 44 | Radio Z 44](https://s3.castbox.fm/db/92/45/9def9646b1a12b5b9af3bf2854.mp3){:target="_blank" rel="noopener"}
+- [رادیو زد 43 | Radio Z 43](https://s3.castbox.fm/9c/cb/56/cda28742a4a6d379fc91dbb1a5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

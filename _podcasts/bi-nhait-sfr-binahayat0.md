@@ -28,7 +28,6 @@ published: true
 ما در بی نهایت صفر با خالق ها گفتگو می کنیم با کسایی که به صفر های این بی نهایت با یک ایده، یک شروع، یک خلاقیت معنا بخشیدن.https://www.instagram.com/bi_nahayat.0?igsh=MWJ0OTlma3ZpOWJleQ==..https://www.youtube.com/channel/UCFfpA_KBRUIxDsjiytX2_lA
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سی و پنجم_نیلوفر فرهود_ قصه‌گوی بازار](https://www.instagram.com/alikhanabdullahi?igsh=MWwyMmo2dDJxdTdpZg==){:target="_blank" rel="noopener"}
 - [اپیزود سی و چهارم_عمو حبیب محمدی_ قصه‌ی گلیم‌بافی از نائین](https://www.instagram.com/alikhanabdullahi?igsh=MWwyMmo2dDJxdTdpZg==){:target="_blank" rel="noopener"}
 - [اپیزود سی و سوم_محمد علی غلامی_ خالق قصه‌ی قاصد](https://www.instagram.com/alikhanabdullahi?igsh=MWwyMmo2dDJxdTdpZg==){:target="_blank" rel="noopener"}
