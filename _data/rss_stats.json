@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      204,
-      237,
+      211,
+      230,
       0,
       0,
       0,
@@ -62805,24 +62805,30 @@
     "status": "stopped"
   },
   "mdiroz": {
-    "avg_gap_days": 8.0,
+    "avg_gap_days": 7.9,
     "avg_length": 34,
     "episodes": 100,
-    "eps_365": 46,
-    "eps_90": 17,
+    "eps_365": 47,
+    "eps_90": 18,
     "first_at": "2025-01-12",
     "first_year": 1403,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T16:36:46Z",
-    "last_link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
-    "last_title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T09:27:51Z",
+    "last_link": "https://tehranpodcast.ir/%d8%ac%d8%a7%d9%85%d8%b9%d9%87-%d9%87%d9%85%d9%87-%da%86%db%8c%d8%b2-%d8%af%d8%a7%d9%86-%da%86%d8%b1%d8%a7-%d9%86%d9%85%db%8c-%d8%aa%d9%88%d8%a7%d9%86%db%8c%d9%85-%d8%a8%da%af%d9%88%db%8c%db%8c/",
+    "last_title": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟",
     "max_length": 44,
     "median_length": 37,
     "min_length": 22,
     "play": [
       {
+        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/hamechizdani.mp3",
+        "at": "2026-12-14T09:27:51Z",
+        "t": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟"
+      },
+      {
         "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/pakhsh.mp3",
         "at": "2026-12-10T16:36:46Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz-1-1.png",
         "t": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
       },
       {
@@ -62860,17 +62866,17 @@
         "at": "2026-11-12T13:29:36Z",
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/cherakyanat-mikonim.jpg",
         "t": "چرا خیانت می کنیم؟"
-      },
-      {
-        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/11/chekasizendegima-ra-zendegimikonad.mp3",
-        "at": "2026-11-10T11:30:53Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/chekasizendegimara.jpg",
-        "t": "چه کسی زندگی ما را زندگی می کند؟"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-14T09:27:51Z",
+        "link": "https://tehranpodcast.ir/%d8%ac%d8%a7%d9%85%d8%b9%d9%87-%d9%87%d9%85%d9%87-%da%86%db%8c%d8%b2-%d8%af%d8%a7%d9%86-%da%86%d8%b1%d8%a7-%d9%86%d9%85%db%8c-%d8%aa%d9%88%d8%a7%d9%86%db%8c%d9%85-%d8%a8%da%af%d9%88%db%8c%db%8c/",
+        "title": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟"
+      },
+      {
         "at": "2026-12-10T16:36:46Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz-1-1.png",
         "link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
         "title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
       },
@@ -62879,12 +62885,6 @@
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz.jpg",
         "link": "https://tehranpodcast.ir/%d9%85%d8%b1%da%af-%d8%aa%d9%85%d8%b1%da%a9%d8%b2/",
         "title": "مرگ تمرکز"
-      },
-      {
-        "at": "2026-12-05T20:53:00Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/tavarom.jpg",
-        "link": "https://tehranpodcast.ir/%d8%b4%d8%b1%da%a9%d8%aa-%d9%87%d8%a7-%d8%a8%d9%87-%d8%ae%d8%a7%d8%b7%d8%b1-%d8%aa%d9%88%d8%b1%d9%85-%d8%b2%d9%86%d8%af%d9%87-%d9%85%d8%a7%d9%86%d8%af%d9%87-%d8%a7%d9%86%d8%af%d8%8c-%d9%86%d9%87/",
-        "title": "شرکت ها به خاطر تورم زنده مانده اند، نه به خاطر تفکر!"
       }
     ],
     "recent_30d": [
@@ -62899,7 +62899,7 @@
       9,
       6,
       5,
-      6
+      7
     ],
     "status": "active"
   },
@@ -95845,8 +95845,8 @@
       3,
       0,
       0,
-      5,
-      8,
+      6,
+      7,
       6,
       7,
       8,
@@ -122044,8 +122044,8 @@
       16,
       20,
       23,
-      23,
-      27
+      24,
+      26
     ],
     "status": "active"
   },
