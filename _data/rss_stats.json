@@ -16762,10 +16762,10 @@
     "status": "active"
   },
   "bookcast-ktab-soti": {
-    "avg_gap_days": 6.3,
+    "avg_gap_days": 6.4,
     "avg_length": 32,
     "episodes": 466,
-    "eps_365": 58,
+    "eps_365": 57,
     "eps_90": 16,
     "first_at": "2020-04-21",
     "first_year": 1399,
@@ -17429,8 +17429,8 @@
     "recent_30d": [
       4,
       1,
-      1,
-      11,
+      2,
+      10,
       11,
       5,
       4,
@@ -53279,19 +53279,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 726,
-    "eps_365": 603,
-    "eps_90": 200,
+    "episodes": 727,
+    "eps_365": 604,
+    "eps_90": 201,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/23",
-    "last_at": "2026-12-14T16:16:05Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b201515d67fac720c833675",
-    "last_title": "معرفی کتاب - آخرین هدیه - 2026",
+    "last_at": "2026-12-14T16:30:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2015a512f14f6e2fdcdba6",
+    "last_title": "آخرین هدیه -2026 - بخش اول",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2015a512f14f6e2fdcdba6/media.mp3",
+        "at": "2026-12-14T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265136620-6fde6d11-d6d2-4a23-a432-e023998f68e1.jpeg",
+        "t": "آخرین هدیه -2026 - بخش اول"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b201515d67fac720c833675/media.mp3",
         "at": "2026-12-14T16:16:05Z",
@@ -53333,15 +53339,15 @@
         "at": "2026-12-12T18:15:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797095793721-1fd5e256-4721-4784-9588-ae3ed56e784e.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش چهل و یکم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b1d81dac339fc03003a646a/media.mp3",
-        "at": "2026-12-12T17:45:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797095698339-2552500b-3c79-4f82-98f7-7737346f13a6.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش چهلم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265136620-6fde6d11-d6d2-4a23-a432-e023998f68e1.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b2015a512f14f6e2fdcdba6",
+        "title": "آخرین هدیه -2026 - بخش اول"
+      },
       {
         "at": "2026-12-14T16:16:05Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797264952681-0ab212dd-6752-460b-9603-ed4918d046fb.jpeg",
@@ -53353,12 +53359,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797165421105-7299b840-3e3a-4d5e-b46f-44c31a1d4175.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b1e903c8a6c47888d259469",
         "title": "تجربه م از خوندن کتاب من و تو دوباره و دوباره  دوباره - 2026"
-      },
-      {
-        "at": "2026-12-13T17:32:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797165032456-36fd827f-497c-4c96-b1fc-8f8c39135f3f.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b1e900cdec3a773ed71d748",
-        "title": "من و تو، دوباره و دوباره - بخش چلو  پنجم - پایان"
       }
     ],
     "recent_30d": [
@@ -53373,7 +53373,7 @@
       55,
       64,
       60,
-      76
+      77
     ],
     "status": "active"
   },
@@ -115315,21 +115315,27 @@
     "status": "inactive"
   },
   "roait-lain": {
-    "avg_gap_days": 9.4,
+    "avg_gap_days": 9.3,
     "avg_length": 69,
-    "episodes": 48,
-    "eps_365": 39,
-    "eps_90": 14,
+    "episodes": 49,
+    "eps_365": 40,
+    "eps_90": 15,
     "first_at": "2025-11-17",
     "first_year": 1404,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T15:50:30Z",
-    "last_link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/46460451-3801-401a-b9fe-ec58b66abcc6/play.mp3?v=1",
-    "last_title": "آسمان ایران در محاصره قسمت اول کابوس در ارتفاع",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T16:39:33Z",
+    "last_link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/play.mp3?v=1",
+    "last_title": "آسمان ایران در محاصره قسمت دوم بحران در کابین",
     "max_length": 110,
-    "median_length": 53,
+    "median_length": 54,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/play.mp3?v=1",
+        "at": "2026-12-14T16:39:33Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/artwork.jpg?v=1",
+        "t": "آسمان ایران در محاصره قسمت دوم بحران در کابین"
+      },
       {
         "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/46460451-3801-401a-b9fe-ec58b66abcc6/play.mp3?v=1",
         "at": "2026-12-09T15:50:30Z",
@@ -115371,15 +115377,15 @@
         "at": "2026-10-30T17:24:56Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/ff120400-082a-4ca8-8968-aa07942dd313/artwork.jpg?v=1",
         "t": "سیلک رود قسمت پایانی میراث"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/fa29689b-b8f4-4d9d-8b4f-7613af0fdb05/play.mp3?v=1",
-        "at": "2026-10-27T18:13:54Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/fa29689b-b8f4-4d9d-8b4f-7613af0fdb05/artwork.jpg?v=2",
-        "t": "سیلک رود قسمت دوم شکار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T16:39:33Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/play.mp3?v=1",
+        "title": "آسمان ایران در محاصره قسمت دوم بحران در کابین"
+      },
       {
         "at": "2026-12-09T15:50:30Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/46460451-3801-401a-b9fe-ec58b66abcc6/artwork.jpg?v=1",
@@ -115391,12 +115397,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/28236624-e892-4ce0-a765-c3ac1bd1ecea/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/28236624-e892-4ce0-a765-c3ac1bd1ecea/play.mp3?v=1",
         "title": "آندری چیکاتیلو | قصاب روستوف"
-      },
-      {
-        "at": "2026-11-18T17:19:43Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/9651497f-722a-4afd-8b14-54b2466275e8/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/9651497f-722a-4afd-8b14-54b2466275e8/play.mp3?v=1",
-        "title": "پسران قذافی قسمت دوم میراث یک سقوط"
       }
     ],
     "recent_30d": [
@@ -115411,7 +115411,7 @@
       6,
       6,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -122341,7 +122341,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -131160,19 +131160,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4338,
-    "eps_365": 751,
-    "eps_90": 224,
+    "episodes": 4339,
+    "eps_365": 752,
+    "eps_90": 225,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/23",
-    "last_at": "2026-12-14T14:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1ebadc418afd86e0606a98",
-    "last_title": "قسمت چهارهزار و سیصد و بیست",
+    "last_at": "2026-12-14T16:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1ebca68a6c47888d37567b",
+    "last_title": "قسمت چهارهزار و سیصد و بیست و یک",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1ebca68a6c47888d37567b/media.mp3",
+        "at": "2026-12-14T16:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و بیست و یک"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1ebadc418afd86e0606a98/media.mp3",
         "at": "2026-12-14T14:30:00Z",
@@ -131207,14 +131212,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1eb35ddec3a773ed7f42c5/media.mp3",
         "at": "2026-12-13T15:01:48Z",
         "t": "قسمت چهارهزار و سیصد و چهارده"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1ac9d0dec3a773edf26b40/media.mp3",
-        "at": "2026-12-11T15:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و سیزده"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T16:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1ebca68a6c47888d37567b",
+        "title": "قسمت چهارهزار و سیصد و بیست و یک"
+      },
       {
         "at": "2026-12-14T14:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1ebadc418afd86e0606a98",
@@ -131224,11 +131229,6 @@
         "at": "2026-12-14T06:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1eb971dec3a773ed81e637",
         "title": "قسمت چهارهزار و سیصد و نوزده"
-      },
-      {
-        "at": "2026-12-14T05:30:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b1eb915418afd86e05f8b74",
-        "title": "قسمت چهارهزار و سیصد و هجده"
       }
     ],
     "recent_30d": [
@@ -131243,7 +131243,7 @@
       95,
       84,
       72,
-      68
+      69
     ],
     "status": "active"
   },
