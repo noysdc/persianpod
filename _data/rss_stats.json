@@ -15897,21 +15897,27 @@
     "status": "active"
   },
   "biografi": {
-    "avg_gap_days": 9.8,
-    "avg_length": 36,
-    "episodes": 134,
-    "eps_365": 38,
-    "eps_90": 16,
+    "avg_gap_days": 9.6,
+    "avg_length": 35,
+    "episodes": 135,
+    "eps_365": 39,
+    "eps_90": 17,
     "first_at": "2023-03-08",
     "first_year": 1401,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T07:00:47Z",
-    "last_link": "https://shows.acast.com/biografi/episodes/6b1d731e418afd86e0ea05f6",
-    "last_title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت دوم",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T06:39:45Z",
+    "last_link": "https://shows.acast.com/biografi/episodes/6b1d7c4a418afd86e0ecf1b0",
+    "last_title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت آخر",
     "max_length": 64,
     "median_length": 40,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6b1d7c4a418afd86e0ecf1b0/media.mp3",
+        "at": "2026-12-14T06:39:45Z",
+        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797094384733-2c80c68f-7330-4389-9cc4-8e0e2f224013.jpeg",
+        "t": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت آخر"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6b1d731e418afd86e0ea05f6/media.mp3",
         "at": "2026-12-13T07:00:47Z",
@@ -15953,15 +15959,15 @@
         "at": "2026-10-26T07:32:10Z",
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1792999414852-cb854a3c-b28b-4615-8060-c0dc5f9b8e15.jpeg",
         "t": "والت دیزنی (قسمت آخر)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6517d338ebbe5d0011a4ac1b/e/6addab7e025813dc0cf58220/media.mp3",
-        "at": "2026-10-25T07:10:54Z",
-        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1792911757491-911d5f0f-bc55-4349-8bf5-7b8c9ac63a9a.jpeg",
-        "t": "والت دیزنی (قسمت دوم)✨"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T06:39:45Z",
+        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797094384733-2c80c68f-7330-4389-9cc4-8e0e2f224013.jpeg",
+        "link": "https://shows.acast.com/biografi/episodes/6b1d7c4a418afd86e0ecf1b0",
+        "title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت آخر"
+      },
       {
         "at": "2026-12-13T07:00:47Z",
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797090913191-89392022-4013-44dc-8d73-4abbdfa2016c.jpeg",
@@ -15973,12 +15979,6 @@
         "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1797060179339-0597dadf-9036-44dc-be76-c248ba1f2017.jpeg",
         "link": "https://shows.acast.com/biografi/episodes/6b1cfccfc339fc03000d14c0",
         "title": "وندربیلت‌ها (فصل دوم): دربار آمریکایی؛ کاخ، الماس و جنون | قسمت اول"
-      },
-      {
-        "at": "2026-11-19T07:33:24Z",
-        "i": "https://assets.pippa.io/shows/6517d338ebbe5d0011a4ac1b/1795072927454-172c7402-b7ef-463b-b15a-6fa55fa54367.jpeg",
-        "link": "https://shows.acast.com/biografi/episodes/6afea644543098e2b81a4f8b",
-        "title": "وندربیلت‌ها (فصل اول): تولد یک امپراتوری | قسمت دوم"
       }
     ],
     "recent_30d": [
@@ -15988,12 +15988,12 @@
       0,
       2,
       2,
-      5,
-      5,
+      6,
+      4,
       4,
       7,
       3,
-      6
+      7
     ],
     "status": "active"
   },
@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      36,
-      405,
+      42,
+      399,
       0,
       0,
       0,
@@ -91975,7 +91975,7 @@
     "avg_gap_days": 2.6,
     "avg_length": 53,
     "episodes": 312,
-    "eps_365": 29,
+    "eps_365": 28,
     "eps_90": 0,
     "first_at": "2024-11-20",
     "first_year": 1403,
@@ -122438,7 +122438,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
