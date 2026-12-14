@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [محمد صالح‌علا | سینه‌ام دکان عطاریست](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/cfac0558-4dbd-4faf-92c7-a0f72ca09a2a/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [هوشنگ ابتهاج | نگاه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/11bfea35-8f54-43f2-9c3b-09787f5fd3a7/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [پروین اعتصامی | ای گربه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d5b0603f-cfd4-4ef5-8626-1075b2c32325/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [نادر نادرپور  | آینده‌ای در گذشته](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f9753a3c-a08b-49ce-8b12-da89bb566c74/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | آنچه نوشته‌ام](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a042ca8-0051-4d1f-ad7e-b48375a9c338/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
