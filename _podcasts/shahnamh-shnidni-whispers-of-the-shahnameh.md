@@ -26,9 +26,9 @@ published: true
 با خواندن و گزارش از سیروس ملکی With reading and narration by Sirus Maleki
 
 ## تازه‌ترین قسمت‌ها
+- [بزم حافظ و رزم فردوسی | نبرد سهراب و گردآفرید در دژ سپید - ۳۸](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3u6fig){:target="_blank" rel="noopener"}
+- [آغاز داستان رستم و سهراب و رازهای نسخه‌شناسی شاهنامه | نشست ۳۷ شاهنامه‌خوانی (انجمن ایرانشهر) Daily Persian Tales, ادب پارسی](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/Daily-Persian-Tales-e3u6fa0){:target="_blank" rel="noopener"}
 - [۳۶- کاووس در بند هاماوران و آمدن رستم](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3u6ejj){:target="_blank" rel="noopener"}
-- [۳۵ -سلطنت کیکاووس در شاهنامه](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3u6e53){:target="_blank" rel="noopener"}
-- [نشست -۳۴ شاهنامه خوانی از فتح دژ سپید تا نیرنگ هاماوران و پیوند کاووس با سودابه](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3u6btn){:target="_blank" rel="noopener"}
 
 ---
 
