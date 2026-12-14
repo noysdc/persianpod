@@ -28,9 +28,9 @@ published: true
 🎧 کنجکاوی در دنیای کسب و کار، با نگاه علمی‎.برای اسپانسر شدن با این شماره تماس بگیرید:09965691194. کامیونیتی کارکست:https://t.me/KarcastCommunity.وبسایت کارکست:https://karcast.ir.ویرگول کارکست:https://virgool.io/@Karcast
 
 ## تازه‌ترین قسمت‌ها
+- [۸۵: اعتماد](https://dotcast.org/p/karcast/r3cvmc51iv/){:target="_blank" rel="noopener"}
 - [۸۴: آیکیا](https://dotcast.org/p/karcast/ev33fyjo3m/){:target="_blank" rel="noopener"}
 - [۸۳: مدیریت بحران](https://dotcast.org/p/karcast/g8dmd9t6ql/){:target="_blank" rel="noopener"}
-- [۸۲: کمیابی](https://dotcast.org/p/karcast/oicf4uma7v/){:target="_blank" rel="noopener"}
 
 ---
 

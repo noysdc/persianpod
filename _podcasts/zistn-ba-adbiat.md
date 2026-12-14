@@ -28,9 +28,9 @@ published: true
 در این خانه واژه‌ها را نفس می‌کشیم، زیر باران شعر خیس می‌شویم. اینجا سرزمین ترانه و شعر است، همراه ما شوید تا در هوای ادبیات فارسی نفسی تازه کنیم. پادکست عبدالجبار کاکایی و زیستن با شعر و ادبیات.حتما با فیلترشکن بشنوید..صفحه ما در یوتیوب:https://www.youtube.com/@ajkakaei .حمایت مالی و تبلیغات:kakaei.contact@gmail.comBecome a supporter of this podcast: https://www.spreaker.com/podcast/zystn-ba-adbyat-bdaljbar-kakayy--7232940/support.
 
 ## تازه‌ترین قسمت‌ها
+- [راز رنج | مثنوی معنوی | مولانا](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/47626081-5926-4850-9e4b-d0b311af0bd6/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [مرغان و پادشاه | حکایتی از مخزن‌الاسرار نظامی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/49c0aff5-9582-4868-b547-49ad96afac53/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [حکایت زاهد تبریزی | بوستان سعدی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [پیقولاد | دو شعر از ابوالفضل زرویی نصرآباد](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/93998a64-0ed7-4fd4-b83b-2b83fd33248e/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

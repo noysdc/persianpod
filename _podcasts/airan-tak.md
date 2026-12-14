@@ -28,9 +28,9 @@ published: true
 محمد فاضلی در این پادکست با متخصصان عرصه‌های مختلف درباره مشکلات و مسائل ایران گفت‌وگو می‌کند تا ایران را از زوایای مختلف بشناسد و بشناساند.کانال یوتوب ایران‌تاک:https://www.youtube.com/@irantalks روش‌های حمایت مالی:🔸 حمایت ریالی از طریق ریمیت:https://reymit.ir/irantalk🔸 حمایت ریالی کارت به کارت:5041721070999579به نام مسعود امجدیان🔸 حمایت ارزی از طریق پتریون:https://www.patreon.com/daghdaghetalkحمایت با ارز دیجیتال (تتر-ولت خصوصی):USDT (TRC20)TXgFzo7cNeyKkMiWJPKyyzaUeBvTN52SQPUSDT (ERC20)0x64c883ce33474f586272ffb759154d5d9985d9a7USDT (BEP20)0x64C883ce33474f586272ffb759154d5D9985D9a7 برای پیشنهادها و تبلیغات در پادکست فارسی با ما در ارتباط باشید:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
+- [امیرحسین خالقی |  از یازده سپتامبر تا جنگ هرمز | بازنگری در لیبرالیسم](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/86f2c7ec-7e18-4b26-85aa-7302b7b4b05b/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [جعفر شیرعلی‌نیا |  کشتن صنعت: این جنگ علیه آبادانی منطقه است](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/03f34ffd-94b3-413d-becc-bfc329bbd940/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [محسن میلانی | ایران و آمریکا: لحظه تصمیم است!](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/c21741bb-57f1-4f4f-8e80-4a4a54e27918/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مصطفی مهرآیین | جامعه-حکومت ناخوش (بخش اول)](https://play.rabt.host/podcast/c1866f5f-0b2c-4047-9ad1-1a7a4c345d75/episode/7d7b12b5-1d1a-4870-b6cf-5c169d67de9e/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

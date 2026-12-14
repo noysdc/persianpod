@@ -1,25 +1,26 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **17**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **18**
 - ردشده (تکراری یا از قبل موجود): 0
-- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **242**
+- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `aaoai-dron.md`
-- `chai-aakhr-shb.md`
-- `dmokrasi-drkar-plas.md`
-- `podcast-alf.md`
-- `podcast-th-klas.md`
-- `prozhh-tarikh-shfahi-bniad-mtalaat-airan.md`
-- `radio-minab-jnob.md`
-- `radio-sng.md`
-- `robotik.md`
-- `saradioo.md`
-- `sboi-kashi.md`
-- `shaban.md`
-- `sharstan.md`
-- `skhnrani-hai-mozoai.md`
-- `tamin-gran-snat.md`
-- `tfsir-ghraan-krim.md`
-- `tjli-hghight.md`
+- `dastanhai-parsi-khn.md`
+- `fikakst.md`
+- `filshat.md`
+- `gagalnd.md`
+- `ih-lghmh-gp-bznim.md`
+- `jn-brdh-tamlat-flsfi.md`
+- `khak-tabnak.md`
+- `ktab-plh-plh-ta-mlaghat-khda.md`
+- `ktab-soti-nora-rhro.md`
+- `ktab-told-asrayil-noshth-sadgh-zibaklam.md`
+- `podcast-aamozsh-gram.md`
+- `podcast-dart.md`
+- `podcast-farsi-oabi-sabi.md`
+- `podcast-iogn.md`
+- `podcast-rahbr.md`
+- `radio-ainlait.md`
+- `radio-falnik.md`
+- `shiriakht.md`
 
