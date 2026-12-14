@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [استرالیا یاد ۱۶ قربانی حمله تروریستی بوندای را در نخستین سالگرد آن گرامی می دارد](https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-marks-first-anniversary-of-bondi-terror-attack-as-world-leaders-meet-for-tense-g20-summit-in-miami/e2k5hhyrb){:target="_blank" rel="noopener"}
 - [انتشار گزارش میان‌سال بودجه دولت فدرال استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-government-unveils-its-mid-year-budget-update/0m6fy06q6){:target="_blank" rel="noopener"}
 - [صرفه جویی بی سابقه در بودجه استرالیا، موج حملات سایبری و پایان دوران نتانیاهو در اسرائیل](https://www.sbs.com.au/language/persian/fa/podcast-episode/record-budget-savings-a-cyber-attack-wave-and-the-end-of-the-netanyahu-era/nqmuaol3c){:target="_blank" rel="noopener"}
-- [موج حملات سایبری میلیون ها مشتری وولورس و سازمان پست استرالیا را تحت تأثیر قرار داد؛ احضار سفیر ایران در لندن و انتقاد تند روبیو از زلنسکی](https://www.sbs.com.au/language/persian/fa/podcast-episode/cyberattacks-hit-millions-of-woolworths-and-australia-post-customers-uk-summons-irans-envoy-over-spying-charge-rubio-calls-zelensky-ungrateful/45e4pp6dl){:target="_blank" rel="noopener"}
 
 ---
 
