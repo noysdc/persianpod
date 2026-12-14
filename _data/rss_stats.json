@@ -41323,8 +41323,8 @@
       11,
       7,
       4,
-      3,
       4,
+      3,
       1,
       2,
       2,
@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      177,
-      264,
+      184,
+      257,
       0,
       0,
       0,
@@ -73440,8 +73440,8 @@
       0,
       0,
       0,
-      4,
-      1,
+      5,
+      0,
       0,
       0,
       0,
@@ -79760,19 +79760,25 @@
   "podcast-astorh-shnasi-thot": {
     "avg_gap_days": 8.3,
     "avg_length": 47,
-    "episodes": 187,
-    "eps_365": 44,
-    "eps_90": 16,
+    "episodes": 188,
+    "eps_365": 45,
+    "eps_90": 17,
     "first_at": "2024-04-12",
     "first_year": 1403,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T10:00:00Z",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T09:00:00Z",
     "last_link": "https://thothpodcast.com/",
-    "last_title": "اساطیر روم باستان - قسمت دوم و پایان",
+    "last_title": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان",
     "max_length": 90,
     "median_length": 39,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1eefd1418afd86e076653f/media.mp3",
+        "at": "2026-12-14T09:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797188646215-852b3f21-7e1e-4ec3-ada7-bce98afd6c4d.jpeg",
+        "t": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576934ffd8682d0774bb9/media.mp3",
         "at": "2026-12-09T10:00:00Z",
@@ -79814,15 +79820,15 @@
         "at": "2026-11-15T13:41:30Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794749955927-e31d159b-5fba-4d9e-9489-8f7d0a0e8654.jpeg",
         "t": "گیلگمش - لوح اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6af84ef328531eda45343a4d/media.mp3",
-        "at": "2026-11-14T12:07:14Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794660511125-8febe119-d36c-4b8a-8a15-6f79c8615375.jpeg",
-        "t": "به محفل تحوت بپیوندین"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T09:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797188646215-852b3f21-7e1e-4ec3-ada7-bce98afd6c4d.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان"
+      },
       {
         "at": "2026-12-09T10:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
@@ -79834,12 +79840,6 @@
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795871337448-33a04fa8-a3a3-46e0-8cd7-8529aced4f12.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "گیلگمش - لوح دوم"
-      },
-      {
-        "at": "2026-12-02T10:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
       }
     ],
     "recent_30d": [
@@ -79854,7 +79854,7 @@
       3,
       3,
       5,
-      8
+      9
     ],
     "status": "active"
   },
@@ -110997,8 +110997,8 @@
       10,
       10,
       11,
-      12,
-      12,
+      13,
+      11,
       13,
       11,
       12,
