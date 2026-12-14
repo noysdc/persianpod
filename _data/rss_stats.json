@@ -1281,8 +1281,8 @@
       0,
       0,
       0,
-      8,
-      4,
+      10,
+      2,
       0,
       0,
       0,
@@ -3750,7 +3750,7 @@
     "avg_length": 10,
     "episodes": 86,
     "eps_365": 86,
-    "eps_90": 19,
+    "eps_90": 18,
     "first_at": "2026-07-06",
     "first_year": 1405,
     "last": "1405/09/11",
@@ -3839,8 +3839,8 @@
       0,
       11,
       35,
-      21,
-      11,
+      22,
+      10,
       7,
       1
     ],
@@ -7794,8 +7794,8 @@
       0,
       8,
       2,
-      1,
-      3
+      2,
+      2
     ],
     "status": "active"
   },
@@ -19295,8 +19295,8 @@
       0,
       30,
       22,
-      23,
-      30,
+      24,
+      29,
       5
     ],
     "status": "active"
@@ -24718,21 +24718,33 @@
     "status": "active"
   },
   "dastan-zndgi-mn-ba-aiman-khrmi-nzhad": {
-    "avg_gap_days": 36.8,
-    "avg_length": 154,
-    "episodes": 250,
-    "eps_365": 10,
-    "eps_90": 6,
+    "avg_gap_days": 32.3,
+    "avg_length": 146,
+    "episodes": 252,
+    "eps_365": 12,
+    "eps_90": 8,
     "first_at": "2021-11-04",
     "first_year": 1400,
-    "last": "1405/08/29",
-    "last_at": "2026-11-20T17:23:10Z",
-    "last_link": "https://s3.castbox.fm/2b/6d/31/897da84e878f383b085032aa52.mp3",
-    "last_title": "ٍEP 126 - Ali Najefi (بدون موسیقی)",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T10:25:46Z",
+    "last_link": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+    "last_title": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)",
     "max_length": 315,
-    "median_length": 137,
+    "median_length": 136,
     "min_length": 41,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+        "at": "2026-12-14T10:25:46Z",
+        "i": "https://s3.castbox.fm/7d/bf/18/7761334ea2acefe46f03502bf2.jpg",
+        "t": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)"
+      },
+      {
+        "a": "https://s3.castbox.fm/d3/30/fd/9f079943ab8a989d89b8e04d09.mp3",
+        "at": "2026-12-14T10:24:22Z",
+        "i": "https://s3.castbox.fm/55/15/16/01bd664345a9a23a79f1d76e1c.jpg",
+        "t": "EP 127 -  Dr. Kamyar A. Majlan (با موسیقی)"
+      },
       {
         "a": "https://s3.castbox.fm/2b/6d/31/897da84e878f383b085032aa52.mp3",
         "at": "2026-11-20T17:23:10Z",
@@ -24768,38 +24780,26 @@
         "at": "2026-10-08T15:57:31Z",
         "i": "https://s3.castbox.fm/24/bb/fa/d23d4b4ba5b690b4eaee6dfcfa.jpg",
         "t": "Ep 124 - Dr. Kamyar A. Majlan (با موسیقی)"
-      },
-      {
-        "a": "https://s3.castbox.fm/23/31/67/76676d4d38a7ac01fd7b1efe35.mp3",
-        "at": "2026-08-19T05:43:10Z",
-        "i": "https://s3.castbox.fm/25/a1/14/c96e5a436ea4288bb9236fdbd7.jpg",
-        "t": "Ep 123 - Dr. Abbas Haddadi (بدون موسیقی)"
-      },
-      {
-        "a": "https://s3.castbox.fm/da/09/63/1a47a6459f929d48886ab69b3d.mp3",
-        "at": "2026-08-19T05:41:51Z",
-        "i": "https://s3.castbox.fm/18/0a/cc/d2bef9489bbf0fe8330e20378a.jpg",
-        "t": "Ep 123 - Dr. Abbas Haddadi (با موسیقی)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T10:25:46Z",
+        "i": "https://s3.castbox.fm/7d/bf/18/7761334ea2acefe46f03502bf2.jpg",
+        "link": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+        "title": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)"
+      },
+      {
+        "at": "2026-12-14T10:24:22Z",
+        "i": "https://s3.castbox.fm/55/15/16/01bd664345a9a23a79f1d76e1c.jpg",
+        "link": "https://s3.castbox.fm/d3/30/fd/9f079943ab8a989d89b8e04d09.mp3",
+        "title": "EP 127 -  Dr. Kamyar A. Majlan (با موسیقی)"
+      },
       {
         "at": "2026-11-20T17:23:10Z",
         "i": "https://s3.castbox.fm/93/6c/81/ce9c1c4416854afbba23d39ace.jpg",
         "link": "https://s3.castbox.fm/2b/6d/31/897da84e878f383b085032aa52.mp3",
         "title": "ٍEP 126 - Ali Najefi (بدون موسیقی)"
-      },
-      {
-        "at": "2026-11-20T17:19:03Z",
-        "i": "https://s3.castbox.fm/15/98/56/48ad9b49a8a13515062e5ebc06.jpg",
-        "link": "https://s3.castbox.fm/fd/f9/b3/912c0a4efdb67f001508974fed.mp3",
-        "title": "Ep 126 - Ali Najefi (با موسیقی)"
-      },
-      {
-        "at": "2026-10-30T17:20:42Z",
-        "i": "https://s3.castbox.fm/c9/9e/11/c58fdc46fa88b8a9e01e1ea89b.jpg",
-        "link": "https://s3.castbox.fm/54/e8/08/75cbd64e7b9c127063e8b72cda.mp3",
-        "title": "EP 125 - Pardis Taherzadeh (بدون موسیقی)"
       }
     ],
     "recent_30d": [
@@ -24814,7 +24814,7 @@
       2,
       2,
       2,
-      2
+      4
     ],
     "status": "active"
   },
@@ -41323,8 +41323,8 @@
       11,
       7,
       4,
-      3,
       4,
+      3,
       1,
       2,
       2,
@@ -50196,10 +50196,10 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 200,
-    "eps_365": 200,
-    "eps_90": 200,
-    "first_at": "2026-11-01",
+    "episodes": 199,
+    "eps_365": 199,
+    "eps_90": 199,
+    "first_at": "2026-11-02",
     "first_year": 1405,
     "last": "1405/09/22",
     "last_at": "2026-12-13T10:11:29Z",
@@ -50275,7 +50275,7 @@
       0,
       0,
       0,
-      56,
+      55,
       144
     ],
     "status": "active"
@@ -53460,8 +53460,8 @@
     ],
     "recent_30d": [
       130,
-      53,
-      15,
+      54,
+      14,
       0,
       0,
       27,
@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      177,
-      264,
+      273,
+      168,
       0,
       0,
       0,
@@ -60134,11 +60134,11 @@
       0,
       5,
       0,
-      7,
-      18,
+      8,
+      17,
       11,
-      20,
-      15,
+      21,
+      14,
       15,
       0,
       0
@@ -62805,24 +62805,30 @@
     "status": "stopped"
   },
   "mdiroz": {
-    "avg_gap_days": 8.0,
+    "avg_gap_days": 7.9,
     "avg_length": 34,
     "episodes": 100,
-    "eps_365": 46,
-    "eps_90": 17,
+    "eps_365": 47,
+    "eps_90": 18,
     "first_at": "2025-01-12",
     "first_year": 1403,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T16:36:46Z",
-    "last_link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
-    "last_title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T09:27:51Z",
+    "last_link": "https://tehranpodcast.ir/%d8%ac%d8%a7%d9%85%d8%b9%d9%87-%d9%87%d9%85%d9%87-%da%86%db%8c%d8%b2-%d8%af%d8%a7%d9%86-%da%86%d8%b1%d8%a7-%d9%86%d9%85%db%8c-%d8%aa%d9%88%d8%a7%d9%86%db%8c%d9%85-%d8%a8%da%af%d9%88%db%8c%db%8c/",
+    "last_title": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟",
     "max_length": 44,
     "median_length": 37,
     "min_length": 22,
     "play": [
       {
+        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/hamechizdani.mp3",
+        "at": "2026-12-14T09:27:51Z",
+        "t": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟"
+      },
+      {
         "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/pakhsh.mp3",
         "at": "2026-12-10T16:36:46Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz-1-1.png",
         "t": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
       },
       {
@@ -62860,17 +62866,17 @@
         "at": "2026-11-12T13:29:36Z",
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/cherakyanat-mikonim.jpg",
         "t": "چرا خیانت می کنیم؟"
-      },
-      {
-        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/11/chekasizendegima-ra-zendegimikonad.mp3",
-        "at": "2026-11-10T11:30:53Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/chekasizendegimara.jpg",
-        "t": "چه کسی زندگی ما را زندگی می کند؟"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-14T09:27:51Z",
+        "link": "https://tehranpodcast.ir/%d8%ac%d8%a7%d9%85%d8%b9%d9%87-%d9%87%d9%85%d9%87-%da%86%db%8c%d8%b2-%d8%af%d8%a7%d9%86-%da%86%d8%b1%d8%a7-%d9%86%d9%85%db%8c-%d8%aa%d9%88%d8%a7%d9%86%db%8c%d9%85-%d8%a8%da%af%d9%88%db%8c%db%8c/",
+        "title": "جامعه همه چیز دان! | چرا نمی توانیم بگوییم نمی دانم!؟"
+      },
+      {
         "at": "2026-12-10T16:36:46Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz-1-1.png",
         "link": "https://tehranpodcast.ir/%d8%b3%d8%b1%d9%86%d9%88%d8%b4%d8%aa-%d8%b4%d8%b1%da%a9%d8%aa%d9%87%d8%a7%db%8c-%d9%be%d8%ae%d8%b4-%da%86%d9%87-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%d8%b4%d8%af%d8%9f-%d9%88%db%8c%da%98%d9%87-%d8%b5/",
         "title": "سرنوشت شرکتهای پخش چه خواهد شد؟| (ویژه صنعت پخش)"
       },
@@ -62879,12 +62885,6 @@
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/marge-tamarkoz.jpg",
         "link": "https://tehranpodcast.ir/%d9%85%d8%b1%da%af-%d8%aa%d9%85%d8%b1%da%a9%d8%b2/",
         "title": "مرگ تمرکز"
-      },
-      {
-        "at": "2026-12-05T20:53:00Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/tavarom.jpg",
-        "link": "https://tehranpodcast.ir/%d8%b4%d8%b1%da%a9%d8%aa-%d9%87%d8%a7-%d8%a8%d9%87-%d8%ae%d8%a7%d8%b7%d8%b1-%d8%aa%d9%88%d8%b1%d9%85-%d8%b2%d9%86%d8%af%d9%87-%d9%85%d8%a7%d9%86%d8%af%d9%87-%d8%a7%d9%86%d8%af%d8%8c-%d9%86%d9%87/",
-        "title": "شرکت ها به خاطر تورم زنده مانده اند، نه به خاطر تفکر!"
       }
     ],
     "recent_30d": [
@@ -62899,7 +62899,7 @@
       9,
       6,
       5,
-      6
+      7
     ],
     "status": "active"
   },
@@ -65086,19 +65086,25 @@
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.6,
     "avg_length": 28,
-    "episodes": 174,
-    "eps_365": 138,
-    "eps_90": 62,
+    "episodes": 175,
+    "eps_365": 139,
+    "eps_90": 63,
     "first_at": "2025-08-07",
     "first_year": 1404,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T09:48:35Z",
-    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dwm--77024499",
-    "last_title": "خورشید نیمه شب-بخش دوم",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T10:12:51Z",
+    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-swm--77045384",
+    "last_title": "خورشید نیمه شب-بخش سوم",
     "max_length": 59,
     "median_length": 37,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77045384/utf_8_b_2k7zinix2ltbjniv27mubxaz.mp3",
+        "at": "2026-12-14T10:12:51Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "t": "خورشید نیمه شب-بخش سوم"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77024499/utf_8_b_2k7zinix2ltbjniv27iubxaz.mp3",
         "at": "2026-12-13T09:48:35Z",
@@ -65140,15 +65146,15 @@
         "at": "2026-12-04T10:38:03Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
         "t": "رمان خون بر برف-بخش ششم"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76820996/utf_8_b_2k7zinmginio2leg2kjysdmbinu1lm1wmw.mp3",
-        "at": "2026-12-03T16:46:01Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "t": "رمان خون بر برف-بخش پنجم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T10:12:51Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-swm--77045384",
+        "title": "خورشید نیمه شب-بخش سوم"
+      },
       {
         "at": "2026-12-13T09:48:35Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
@@ -65160,12 +65166,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-awl--77004342",
         "title": "خورشید نیمه شب-بخش اول"
-      },
-      {
-        "at": "2026-12-08T11:12:53Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "link": "https://www.spreaker.com/episode/rman-khwn-br-brf-bkhsh-dhm-payan--76920278",
-        "title": "رمان خون بر برف-بخش دهم-پایان"
       }
     ],
     "recent_30d": [
@@ -65178,9 +65178,9 @@
       15,
       22,
       5,
-      20,
-      25,
-      17
+      21,
+      24,
+      18
     ],
     "status": "active"
   },
@@ -71563,7 +71563,7 @@
       }
     ],
     "recent_30d": [
-      10,
+      9,
       0,
       0,
       0,
@@ -73440,8 +73440,8 @@
       0,
       0,
       0,
-      4,
-      1,
+      5,
+      0,
       0,
       0,
       0,
@@ -79758,21 +79758,27 @@
     "status": "stopped"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.3,
+    "avg_gap_days": 8.4,
     "avg_length": 47,
-    "episodes": 187,
+    "episodes": 188,
     "eps_365": 44,
-    "eps_90": 16,
+    "eps_90": 17,
     "first_at": "2024-04-12",
     "first_year": 1403,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T10:00:00Z",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T09:00:00Z",
     "last_link": "https://thothpodcast.com/",
-    "last_title": "اساطیر روم باستان - قسمت دوم و پایان",
+    "last_title": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان",
     "max_length": 90,
     "median_length": 39,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1eefd1418afd86e076653f/media.mp3",
+        "at": "2026-12-14T09:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797188646215-852b3f21-7e1e-4ec3-ada7-bce98afd6c4d.jpeg",
+        "t": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b1576934ffd8682d0774bb9/media.mp3",
         "at": "2026-12-09T10:00:00Z",
@@ -79814,15 +79820,15 @@
         "at": "2026-11-15T13:41:30Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794749955927-e31d159b-5fba-4d9e-9489-8f7d0a0e8654.jpeg",
         "t": "گیلگمش - لوح اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6af84ef328531eda45343a4d/media.mp3",
-        "at": "2026-11-14T12:07:14Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1794660511125-8febe119-d36c-4b8a-8a15-6f79c8615375.jpeg",
-        "t": "به محفل تحوت بپیوندین"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T09:00:00Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797188646215-852b3f21-7e1e-4ec3-ada7-bce98afd6c4d.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "فصل پنجم - اساطیر هند - مهابهاراتا: نیاکان"
+      },
       {
         "at": "2026-12-09T10:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796568596272-697669f8-3d47-4e48-a3ca-5ac10e852c0a.jpeg",
@@ -79834,12 +79840,6 @@
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795871337448-33a04fa8-a3a3-46e0-8cd7-8529aced4f12.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "گیلگمش - لوح دوم"
-      },
-      {
-        "at": "2026-12-02T10:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
       }
     ],
     "recent_30d": [
@@ -79854,7 +79854,7 @@
       3,
       3,
       5,
-      8
+      9
     ],
     "status": "active"
   },
@@ -86511,7 +86511,7 @@
       }
     ],
     "recent_30d": [
-      10,
+      9,
       0,
       0,
       0,
@@ -87033,7 +87033,7 @@
     "avg_length": 18,
     "episodes": 177,
     "eps_365": 80,
-    "eps_90": 46,
+    "eps_90": 45,
     "first_at": "2024-06-09",
     "first_year": 1403,
     "last": "1405/09/21",
@@ -87122,8 +87122,8 @@
       0,
       0,
       16,
-      17,
-      23,
+      18,
+      22,
       14,
       9
     ],
@@ -88926,7 +88926,7 @@
     "avg_length": 44,
     "episodes": 70,
     "eps_365": 28,
-    "eps_90": 15,
+    "eps_90": 14,
     "first_at": "2025-01-19",
     "first_year": 1403,
     "last": "1405/09/21",
@@ -89015,8 +89015,8 @@
       0,
       1,
       3,
-      6,
-      6,
+      7,
+      5,
       4,
       5
     ],
@@ -92963,8 +92963,8 @@
       1,
       0,
       0,
-      0,
-      5,
+      1,
+      4,
       3,
       2,
       0,
@@ -95845,8 +95845,8 @@
       3,
       0,
       0,
-      5,
-      8,
+      6,
+      7,
       6,
       7,
       8,
@@ -110997,8 +110997,8 @@
       10,
       10,
       11,
-      12,
-      12,
+      13,
+      11,
       13,
       11,
       12,
@@ -114829,7 +114829,7 @@
     "avg_length": 32,
     "episodes": 158,
     "eps_365": 40,
-    "eps_90": 24,
+    "eps_90": 23,
     "first_at": "2025-02-05",
     "first_year": 1403,
     "last": "1405/09/22",
@@ -114918,8 +114918,8 @@
       0,
       0,
       6,
-      9,
-      8,
+      10,
+      7,
       9,
       7
     ],
@@ -120365,19 +120365,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 19,
-    "episodes": 516,
-    "eps_365": 87,
-    "eps_90": 56,
+    "episodes": 517,
+    "eps_365": 88,
+    "eps_90": 57,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T11:20:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/pi9onwca6s/",
-    "last_title": "چرا گزارش تورم نوامبر به نفع دلار تمام شد؟",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T10:10:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/i0nyocx2r5/",
+    "last_title": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/i0nyocx2r5/2026-12-14-10-23-45.mp3",
+        "at": "2026-12-14T10:10:00Z",
+        "t": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/pi9onwca6s/2026-12-11-11-47-55.mp3",
         "at": "2026-12-11T11:20:00Z",
@@ -120412,14 +120417,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/lln313jobe/2026-12-03-11-38-24.mp3",
         "at": "2026-12-03T11:20:00Z",
         "t": "ریزش بیت‌کوین و آزمون دلار پیش از گزارش اشتغال"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/fq7h2g0tds/2026-12-02-11-09-07.mp3",
-        "at": "2026-12-02T11:00:00Z",
-        "t": "چرا سهام و دلار هم‌زمان صعود کردند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T10:10:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/i0nyocx2r5/",
+        "title": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
+      },
       {
         "at": "2026-12-11T11:20:00Z",
         "link": "https://dotcast.org/p/bozvcayr/pi9onwca6s/",
@@ -120429,15 +120434,10 @@
         "at": "2026-12-10T08:40:00Z",
         "link": "https://dotcast.org/p/bozvcayr/cnwclikt83/",
         "title": "چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟"
-      },
-      {
-        "at": "2026-12-09T11:10:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/imwdlh9cx9/",
-        "title": "چرا دلار ممکن است پس از افزایش نرخ فد افت کند؟"
       }
     ],
     "recent_30d": [
-      7,
+      6,
       11,
       9,
       0,
@@ -120448,7 +120448,7 @@
       0,
       14,
       22,
-      20
+      21
     ],
     "status": "active"
   },
@@ -122044,8 +122044,8 @@
       16,
       20,
       23,
-      23,
-      27
+      24,
+      26
     ],
     "status": "active"
   },
@@ -131330,8 +131330,8 @@
     ],
     "recent_30d": [
       79,
-      64,
-      44,
+      65,
+      43,
       0,
       4,
       20,
@@ -133365,8 +133365,8 @@
       0,
       0,
       19,
-      107,
-      250,
+      108,
+      249,
       13
     ],
     "status": "active"
@@ -135892,8 +135892,8 @@
       }
     ],
     "recent_30d": [
-      25,
-      27,
+      26,
+      26,
       4,
       4,
       0,
@@ -136002,8 +136002,8 @@
       4,
       3,
       4,
-      7,
-      5,
+      8,
+      4,
       4
     ],
     "status": "active"
