@@ -26,9 +26,9 @@ published: true
 با خواندن و گزارش از سیروس ملکی With reading and narration by Sirus Maleki
 
 ## تازه‌ترین قسمت‌ها
+- [نشست -۳۴ شاهنامه خوانی از فتح دژ سپید تا نیرنگ هاماوران و پیوند کاووس با سودابه](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3u6btn){:target="_blank" rel="noopener"}
 - [نبرد مرگبار رستم با دیو سپید و طلسم سنگ شدن شاه مازندران! ۳۳](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/ep-e3tn46h){:target="_blank" rel="noopener"}
 - [۳۲ لذتِ شعر از کجاست؟ چهار لایهٔ لذت ادبیات شاهنامه خوانی نشست ۳۲ هفت خان رستم](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/ep-e3setg8){:target="_blank" rel="noopener"}
-- [۳۱ - هفت خوان رستم در شاهنامه](https://podcasters.spotify.com/pod/show/parsiadab9/episodes/--e3qmvdj){:target="_blank" rel="noopener"}
 
 ---
 
