@@ -26,9 +26,9 @@ published: true
 مجموعه سخنرانی های دکتر هلاکویی
 
 ## تازه‌ترین قسمت‌ها
+- [دربارهٔ خطر جنگ در ماههای دسامبر و ژانویه](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/gmvs9cvbtvjk){:target="_blank" rel="noopener"}
 - [کپیتالیسم، سوسیالیسم، کمونیسم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/dktvx5kjhxyw){:target="_blank" rel="noopener"}
 - [رابطه ای که مرد هم پسر هست و هم پدر](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/7y7mhsagbc6x){:target="_blank" rel="noopener"}
-- [پسر ۱۸ ساله ای علايم بیماری روانی را نشان میدهد](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/7qu66dfsg3d9){:target="_blank" rel="noopener"}
 
 ---
 
