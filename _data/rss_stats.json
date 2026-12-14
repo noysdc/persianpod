@@ -69901,19 +69901,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 36,
-    "episodes": 395,
-    "eps_365": 205,
-    "eps_90": 91,
+    "episodes": 396,
+    "eps_365": 206,
+    "eps_90": 92,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/221405",
-    "last_title": "یکشنبه 22 آذر 1405",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T01:42:28Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/23-1405az",
+    "last_title": "دوشنبه 23 آذر 1405",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b1f49506e3c4d5ef92ec255/media.mp3",
+        "at": "2026-12-14T01:42:28Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797212334965-951e7f99-d628-4011-81fe-46025a1c6f08.jpeg",
+        "t": "دوشنبه 23 آذر 1405"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b1db0c80697b4830109635b/media.mp3",
         "at": "2026-12-13T01:30:00Z",
@@ -69955,15 +69961,15 @@
         "at": "2026-12-07T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796588872463-335e4db4-63b3-4a4a-bc3d-fecc5c4414c5.jpeg",
         "t": "دوشنبه 16 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b14949f4bdd874553586d15/media.mp3",
-        "at": "2026-12-06T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796510823233-46ae43b1-aa81-4939-a1c2-3686dca47b95.jpeg",
-        "t": "یکشنبه 15 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T01:42:28Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797212334965-951e7f99-d628-4011-81fe-46025a1c6f08.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/23-1405az",
+        "title": "دوشنبه 23 آذر 1405"
+      },
       {
         "at": "2026-12-13T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797107704807-cc548b06-2b18-4be6-bd4e-7df55952d150.jpeg",
@@ -69975,12 +69981,6 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797020258936-227c9fa2-deac-4af3-a71a-c743489512e3.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/21-1405",
         "title": "شنبه 21 آذر 1405 - اپیزود ویژه: شیرینی"
-      },
-      {
-        "at": "2026-12-11T05:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796511076125-f8596c52-f7d6-4bc4-b311-a6dc1fb64270.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/hraz",
-        "title": "بازپخش اپیزود ویژه: اسب"
       }
     ],
     "recent_30d": [
@@ -69995,7 +69995,7 @@
       26,
       32,
       29,
-      30
+      31
     ],
     "status": "active"
   },
