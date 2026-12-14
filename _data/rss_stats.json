@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      117,
-      324,
+      124,
+      317,
       0,
       0,
       0,
@@ -79850,8 +79850,8 @@
       1,
       6,
       3,
-      7,
-      4,
+      8,
+      3,
       3,
       5,
       8
@@ -122438,7 +122438,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -134391,19 +134391,25 @@
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
     "avg_length": 22,
-    "episodes": 455,
-    "eps_365": 258,
-    "eps_90": 93,
+    "episodes": 456,
+    "eps_365": 259,
+    "eps_90": 94,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T14:16:18Z",
-    "last_link": "https://youtu.be/uNGQd0w-k6c",
-    "last_title": "مدیتیشن روز تولدت 🎂✨ مدیتیشن تولد؛ آغاز فصل جدید زندگی 🌸",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T07:57:10Z",
+    "last_link": "https://youtu.be/Ri43BWG7drk",
+    "last_title": "ارتعاشت را بالا ببر و با انرژی تازه بدرخش! ✨ | مدیتیشن قدرتمند. مدیتیشن",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1f9b13d787b21245840f26/media.mp3",
+        "at": "2026-12-14T07:57:10Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797233266382-a8d1c5b0-d21f-4df9-908a-59f6a4ad43cb.jpeg",
+        "t": "ارتعاشت را بالا ببر و با انرژی تازه بدرخش! ✨ | مدیتیشن قدرتمند. مدیتیشن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1e9ac0c339fc0300a0046a/media.mp3",
         "at": "2026-12-13T14:16:18Z",
@@ -134445,15 +134451,15 @@
         "at": "2026-12-09T03:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796295946323-9316299a-ceb8-413d-81fb-bf8e057afdc0.jpeg",
         "t": "مراقبه پاکسازی انرژی مراقبه ذهن✨| آرامش فوری ذهن"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b0db39740016c65374cfb18/media.mp3",
-        "at": "2026-12-08T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796059933419-7b634e40-524b-4638-a467-b76d994aa418.jpeg",
-        "t": "زیبایی زندگی را بپذیر 🌸 | مدیتیشن آرامش‌بخش"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T07:57:10Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797233266382-a8d1c5b0-d21f-4df9-908a-59f6a4ad43cb.jpeg",
+        "link": "https://youtu.be/Ri43BWG7drk",
+        "title": "ارتعاشت را بالا ببر و با انرژی تازه بدرخش! ✨ | مدیتیشن قدرتمند. مدیتیشن"
+      },
       {
         "at": "2026-12-13T14:16:18Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797167739606-52ecce62-7c6c-4e01-ad84-1013aa9c6b51.jpeg",
@@ -134465,12 +134471,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796916648569-35716f8a-e99b-44a9-82d8-bd3c2e6019dc.jpeg",
         "link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ac77630c0d8ca7b9ba308",
         "title": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب"
-      },
-      {
-        "at": "2026-12-12T16:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797228909715-795b2bb0-a459-48f8-8bec-3e9112a4ab17.jpeg",
-        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b1ad264c291d40ae0a561e8",
-        "title": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
       }
     ],
     "recent_30d": [
@@ -134485,7 +134485,7 @@
       45,
       37,
       22,
-      34
+      35
     ],
     "status": "active"
   },
