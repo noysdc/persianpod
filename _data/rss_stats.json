@@ -51424,8 +51424,8 @@
       4,
       2,
       4,
-      4,
-      6,
+      5,
+      5,
       5,
       5,
       6,
@@ -100758,8 +100758,8 @@
       2,
       2,
       1,
-      7,
-      7,
+      8,
+      6,
       1,
       4,
       5,
@@ -101341,20 +101341,38 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 197,
-    "episodes": 185,
-    "eps_365": 185,
-    "eps_90": 185,
+    "avg_length": 202,
+    "episodes": 188,
+    "eps_365": 188,
+    "eps_90": 188,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/23",
-    "last_at": "2026-12-14T01:02:58Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-2-e3u6d2m",
-    "last_title": "Zahedi, Ardeshir Part 2",
+    "last_at": "2026-12-14T01:10:53Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-5-e3u6deh",
+    "last_title": "Zahedi, Ardeshir Part 5",
     "max_length": 291,
-    "median_length": 120,
+    "median_length": 121,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131330961/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fac26c02a-2d2e-5ce6-e015-b68661d552af.mp3",
+        "at": "2026-12-14T01:10:53Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210525840-97daf66cdb4908.jpg",
+        "t": "Zahedi, Ardeshir Part 5"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131330843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F80a19276-00e4-cea3-5d5d-293376352cd6.mp3",
+        "at": "2026-12-14T01:08:14Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210382037-5f742c19d3d6c.jpg",
+        "t": "Zahedi, Ardeshir Part 4"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131330698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Ff8915326-aa11-df57-1623-5a5caceb7183.mp3",
+        "at": "2026-12-14T01:05:48Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210207578-0c3de227da2498.jpg",
+        "t": "Zahedi, Ardeshir Part 3"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131330582/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2Fb5442247-d151-351c-3c13-4037a9692d85.mp3",
         "at": "2026-12-14T01:02:58Z",
@@ -101384,44 +101402,26 @@
         "at": "2026-12-11T16:00:35Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004696246-1f835171e0be4.jpg",
         "t": "Naficy, Habib Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131174502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fab5ea199-346c-7159-0ca8-8f21fa6ce385.mp3",
-        "at": "2026-12-11T15:57:56Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797004525619-913191e2894678.jpg",
-        "t": "Naficy, Habib Part 1"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131166518/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F0be4a290-caeb-eb54-cf44-f72f70f488f2.mp3",
-        "at": "2026-12-11T14:21:53Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796998815878-1c41bec20bfc9.jpg",
-        "t": "Ghashghaie, Mohammad-Nasser Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131166310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F5e7fb2d1-fa6a-2850-7c4d-acf69f883a16.mp3",
-        "at": "2026-12-11T14:19:59Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1796998669647-81aacc1a26a9a.jpg",
-        "t": "Ghashghaie, Mohammad-Nasser Part 1"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-14T01:02:58Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210040798-74f6af1ad12d68.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-2-e3u6d2m",
-        "title": "Zahedi, Ardeshir Part 2"
+        "at": "2026-12-14T01:10:53Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210525840-97daf66cdb4908.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-5-e3u6deh",
+        "title": "Zahedi, Ardeshir Part 5"
       },
       {
-        "at": "2026-12-14T01:00:22Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797209906638-d0d8111b066bb.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-1-e3u6cve",
-        "title": "Zahedi, Ardeshir Part 1"
+        "at": "2026-12-14T01:08:14Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210382037-5f742c19d3d6c.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-4-e3u6dar",
+        "title": "Zahedi, Ardeshir Part 4"
       },
       {
-        "at": "2026-12-11T22:59:39Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797029889280-202e57bceb29d.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Gharib--Hormoz-e3u2e66",
-        "title": "Gharib, Hormoz"
+        "at": "2026-12-14T01:05:48Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210207578-0c3de227da2498.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-3-e3u6d6a",
+        "title": "Zahedi, Ardeshir Part 3"
       }
     ],
     "recent_30d": [
@@ -101436,7 +101436,7 @@
       0,
       0,
       124,
-      61
+      64
     ],
     "status": "active"
   },
@@ -122438,7 +122438,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
