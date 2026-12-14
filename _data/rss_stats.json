@@ -1281,8 +1281,8 @@
       0,
       0,
       0,
-      9,
-      3,
+      10,
+      2,
       0,
       0,
       0,
@@ -24718,21 +24718,27 @@
     "status": "active"
   },
   "dastan-zndgi-mn-ba-aiman-khrmi-nzhad": {
-    "avg_gap_days": 35.5,
-    "avg_length": 150,
-    "episodes": 251,
-    "eps_365": 11,
-    "eps_90": 7,
+    "avg_gap_days": 32.3,
+    "avg_length": 146,
+    "episodes": 252,
+    "eps_365": 12,
+    "eps_90": 8,
     "first_at": "2021-11-04",
     "first_year": 1400,
     "last": "1405/09/23",
-    "last_at": "2026-12-14T10:24:22Z",
-    "last_link": "https://s3.castbox.fm/d3/30/fd/9f079943ab8a989d89b8e04d09.mp3",
-    "last_title": "EP 127 -  Dr. Kamyar A. Majlan (با موسیقی)",
+    "last_at": "2026-12-14T10:25:46Z",
+    "last_link": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+    "last_title": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)",
     "max_length": 315,
-    "median_length": 137,
+    "median_length": 136,
     "min_length": 41,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+        "at": "2026-12-14T10:25:46Z",
+        "i": "https://s3.castbox.fm/7d/bf/18/7761334ea2acefe46f03502bf2.jpg",
+        "t": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)"
+      },
       {
         "a": "https://s3.castbox.fm/d3/30/fd/9f079943ab8a989d89b8e04d09.mp3",
         "at": "2026-12-14T10:24:22Z",
@@ -24774,15 +24780,15 @@
         "at": "2026-10-08T15:57:31Z",
         "i": "https://s3.castbox.fm/24/bb/fa/d23d4b4ba5b690b4eaee6dfcfa.jpg",
         "t": "Ep 124 - Dr. Kamyar A. Majlan (با موسیقی)"
-      },
-      {
-        "a": "https://s3.castbox.fm/23/31/67/76676d4d38a7ac01fd7b1efe35.mp3",
-        "at": "2026-08-19T05:43:10Z",
-        "i": "https://s3.castbox.fm/25/a1/14/c96e5a436ea4288bb9236fdbd7.jpg",
-        "t": "Ep 123 - Dr. Abbas Haddadi (بدون موسیقی)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T10:25:46Z",
+        "i": "https://s3.castbox.fm/7d/bf/18/7761334ea2acefe46f03502bf2.jpg",
+        "link": "https://s3.castbox.fm/10/80/25/0e927a4ab18dc90ed24a2287ab.mp3",
+        "title": "EP 127 - Dr. Kamyar A. Majlan (بدون موسیقی)"
+      },
       {
         "at": "2026-12-14T10:24:22Z",
         "i": "https://s3.castbox.fm/55/15/16/01bd664345a9a23a79f1d76e1c.jpg",
@@ -24794,12 +24800,6 @@
         "i": "https://s3.castbox.fm/93/6c/81/ce9c1c4416854afbba23d39ace.jpg",
         "link": "https://s3.castbox.fm/2b/6d/31/897da84e878f383b085032aa52.mp3",
         "title": "ٍEP 126 - Ali Najefi (بدون موسیقی)"
-      },
-      {
-        "at": "2026-11-20T17:19:03Z",
-        "i": "https://s3.castbox.fm/15/98/56/48ad9b49a8a13515062e5ebc06.jpg",
-        "link": "https://s3.castbox.fm/fd/f9/b3/912c0a4efdb67f001508974fed.mp3",
-        "title": "Ep 126 - Ali Najefi (با موسیقی)"
       }
     ],
     "recent_30d": [
@@ -24814,7 +24814,7 @@
       2,
       2,
       2,
-      3
+      4
     ],
     "status": "active"
   },
@@ -53460,8 +53460,8 @@
     ],
     "recent_30d": [
       130,
-      53,
-      15,
+      54,
+      14,
       0,
       0,
       27,
@@ -55307,8 +55307,8 @@
       0,
       0,
       0,
-      266,
-      175,
+      273,
+      168,
       0,
       0,
       0,
@@ -60134,11 +60134,11 @@
       0,
       5,
       0,
-      7,
-      18,
+      8,
+      17,
       11,
-      20,
-      15,
+      21,
+      14,
       15,
       0,
       0
@@ -79758,10 +79758,10 @@
     "status": "stopped"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.3,
+    "avg_gap_days": 8.4,
     "avg_length": 47,
     "episodes": 188,
-    "eps_365": 45,
+    "eps_365": 44,
     "eps_90": 17,
     "first_at": "2024-04-12",
     "first_year": 1403,
@@ -87033,7 +87033,7 @@
     "avg_length": 18,
     "episodes": 177,
     "eps_365": 80,
-    "eps_90": 46,
+    "eps_90": 45,
     "first_at": "2024-06-09",
     "first_year": 1403,
     "last": "1405/09/21",
@@ -87122,8 +87122,8 @@
       0,
       0,
       16,
-      17,
-      23,
+      18,
+      22,
       14,
       9
     ],
@@ -92963,8 +92963,8 @@
       1,
       0,
       0,
-      0,
-      5,
+      1,
+      4,
       3,
       2,
       0,
@@ -120365,19 +120365,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 19,
-    "episodes": 516,
-    "eps_365": 87,
-    "eps_90": 56,
+    "episodes": 517,
+    "eps_365": 88,
+    "eps_90": 57,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T11:20:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/pi9onwca6s/",
-    "last_title": "چرا گزارش تورم نوامبر به نفع دلار تمام شد؟",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T10:10:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/i0nyocx2r5/",
+    "last_title": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/i0nyocx2r5/2026-12-14-10-23-45.mp3",
+        "at": "2026-12-14T10:10:00Z",
+        "t": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/pi9onwca6s/2026-12-11-11-47-55.mp3",
         "at": "2026-12-11T11:20:00Z",
@@ -120412,14 +120417,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/lln313jobe/2026-12-03-11-38-24.mp3",
         "at": "2026-12-03T11:20:00Z",
         "t": "ریزش بیت‌کوین و آزمون دلار پیش از گزارش اشتغال"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/fq7h2g0tds/2026-12-02-11-09-07.mp3",
-        "at": "2026-12-02T11:00:00Z",
-        "t": "چرا سهام و دلار هم‌زمان صعود کردند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T10:10:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/i0nyocx2r5/",
+        "title": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
+      },
       {
         "at": "2026-12-11T11:20:00Z",
         "link": "https://dotcast.org/p/bozvcayr/pi9onwca6s/",
@@ -120429,11 +120434,6 @@
         "at": "2026-12-10T08:40:00Z",
         "link": "https://dotcast.org/p/bozvcayr/cnwclikt83/",
         "title": "چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟"
-      },
-      {
-        "at": "2026-12-09T11:10:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/imwdlh9cx9/",
-        "title": "چرا دلار ممکن است پس از افزایش نرخ فد افت کند؟"
       }
     ],
     "recent_30d": [
@@ -120448,7 +120448,7 @@
       0,
       14,
       22,
-      20
+      21
     ],
     "status": "active"
   },
