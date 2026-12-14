@@ -3353,21 +3353,27 @@
     "status": "active"
   },
   "aaoai-mhit-zist": {
-    "avg_gap_days": 23.2,
-    "avg_length": 83,
-    "episodes": 38,
-    "eps_365": 6,
-    "eps_90": 3,
+    "avg_gap_days": 22.2,
+    "avg_length": 82,
+    "episodes": 39,
+    "eps_365": 7,
+    "eps_90": 4,
     "first_at": "2021-11-06",
     "first_year": 1400,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T07:50:17Z",
-    "last_link": "https://rss.com/podcasts/avaemohitzist/3360695",
-    "last_title": "اتاق توسعه | اپیزود ۶ | هوش محیط زیستی (آنچه نمیدانیم؟!)",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T05:27:51Z",
+    "last_link": "https://rss.com/podcasts/avaemohitzist/3415384",
+    "last_title": "اتاق توسعه | اپیزود ۷ | خوانش فصل سوم کتاب هوش محیط زیستی (آنچه که نمیدانیم؟!)",
     "max_length": 170,
-    "median_length": 65,
+    "median_length": 60,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/89104/3415384/avaemohitzist/2026_12_14_05_27_39_2191cb07-a025-4feb-8946-237dbd96ec57.mp3",
+        "at": "2026-12-14T05:27:51Z",
+        "i": "https://media.rss.com/avaemohitzist/ep_cover_20261214_052737_023273538e0dc90908dadd86db0d6773.png",
+        "t": "اتاق توسعه | اپیزود ۷ | خوانش فصل سوم کتاب هوش محیط زیستی (آنچه که نمیدانیم؟!)"
+      },
       {
         "a": "https://content.rss.com/episodes/89104/3360695/avaemohitzist/2026_11_27_07_50_03_075e2cf3-8804-49fb-8494-3e6e2430e904.mp3",
         "at": "2026-11-27T07:50:17Z",
@@ -3409,15 +3415,15 @@
         "at": "2023-03-17T01:11:56Z",
         "i": "https://media.rss.com/avaemohitzist/ep_cover_20230317_010333_60731bfc8e895beba73fa0beea9d7180.jpg",
         "t": "اقتصاد سیاسی محیط زیست (جلسه ۱۰ - جمع بندی کارگاه اقتصاد سیاسی محیط زیست)"
-      },
-      {
-        "a": "https://content.rss.com/episodes/89104/831720/avaemohitzist/2023_02_18_22_48_18_6bdac917-3dc7-42b4-8c22-8a3731448b21.mp3",
-        "at": "2023-02-18T23:34:26Z",
-        "i": "https://media.rss.com/avaemohitzist/ep_cover_20230218_100242_17105108c2308ddffbe60312e3540979.jpg",
-        "t": "اقتصاد سیاسی محیط زیست (جلسه ۹ -نقد نظریه ها و دیدگاه های اقتصاد سیاسی محیط زیست)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T05:27:51Z",
+        "i": "https://media.rss.com/avaemohitzist/ep_cover_20261214_052737_023273538e0dc90908dadd86db0d6773.png",
+        "link": "https://rss.com/podcasts/avaemohitzist/3415384",
+        "title": "اتاق توسعه | اپیزود ۷ | خوانش فصل سوم کتاب هوش محیط زیستی (آنچه که نمیدانیم؟!)"
+      },
       {
         "at": "2026-11-27T07:50:17Z",
         "i": "https://media.rss.com/avaemohitzist/ep_cover_20261127_171613_0a17c4114773f30a0838a96b325d8ad6.png",
@@ -3429,12 +3435,6 @@
         "i": "https://media.rss.com/avaemohitzist/ep_cover_20261127_040109_5a24e2391cf0deaa77f97b3252bb2b94.png",
         "link": "https://rss.com/podcasts/avaemohitzist/3360359",
         "title": "اتاق توسعه | اپیزود ۵ | خوانش فصل دوم کتاب هوش محیط زیستی (سبز بودن سراب است؟!)"
-      },
-      {
-        "at": "2026-10-23T02:52:15Z",
-        "i": "https://media.rss.com/avaemohitzist/ep_cover_20261023_025205_f84dc074b09ba88bd274e51937e1cb5d.png",
-        "link": "https://rss.com/podcasts/avaemohitzist/3258572",
-        "title": "اتاق توسعه | اپیزود ۴ | هوش محیط زیستی («سبز»  یک سراب است؟!)"
       }
     ],
     "recent_30d": [
@@ -3449,7 +3449,7 @@
       2,
       0,
       1,
-      2
+      3
     ],
     "status": "active"
   },
@@ -86622,8 +86622,8 @@
       0,
       0,
       0,
-      6,
-      6
+      7,
+      5
     ],
     "status": "active"
   },
@@ -131333,11 +131333,11 @@
       64,
       44,
       0,
-      3,
-      21,
-      110,
+      4,
+      20,
+      111,
       88,
-      98,
+      97,
       84,
       72,
       65
