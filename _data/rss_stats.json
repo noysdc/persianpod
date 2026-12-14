@@ -53279,19 +53279,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 727,
-    "eps_365": 604,
-    "eps_90": 201,
+    "episodes": 728,
+    "eps_365": 605,
+    "eps_90": 202,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/23",
-    "last_at": "2026-12-14T16:30:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2015a512f14f6e2fdcdba6",
-    "last_title": "آخرین هدیه -2026 - بخش اول",
+    "last_at": "2026-12-14T17:00:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2015a866d1285ed8041e29",
+    "last_title": "آخرین هدیه -2026 - بخش دوم",
     "max_length": 40,
     "median_length": 17,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2015a866d1285ed8041e29/media.mp3",
+        "at": "2026-12-14T17:00:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265168389-48c1a2d7-ba62-4d89-becf-e0b94b50b66f.jpeg",
+        "t": "آخرین هدیه -2026 - بخش دوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2015a512f14f6e2fdcdba6/media.mp3",
         "at": "2026-12-14T16:30:00Z",
@@ -53333,15 +53339,15 @@
         "at": "2026-12-12T18:41:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797095994753-27dde361-9f5d-48aa-b7d0-e785c86eebfc.jpeg",
         "t": "من و تو، دوباره و دوباره - بخش چهل و دوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b1d822ddec3a773ed0f8caa/media.mp3",
-        "at": "2026-12-12T18:15:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797095793721-1fd5e256-4721-4784-9588-ae3ed56e784e.jpeg",
-        "t": "من و تو، دوباره و دوباره - بخش چهل و یکم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T17:00:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265168389-48c1a2d7-ba62-4d89-becf-e0b94b50b66f.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b2015a866d1285ed8041e29",
+        "title": "آخرین هدیه -2026 - بخش دوم"
+      },
       {
         "at": "2026-12-14T16:30:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265136620-6fde6d11-d6d2-4a23-a432-e023998f68e1.jpeg",
@@ -53353,12 +53359,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797264952681-0ab212dd-6752-460b-9603-ed4918d046fb.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b201515d67fac720c833675",
         "title": "معرفی کتاب - آخرین هدیه - 2026"
-      },
-      {
-        "at": "2026-12-13T18:23:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797165421105-7299b840-3e3a-4d5e-b46f-44c31a1d4175.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b1e903c8a6c47888d259469",
-        "title": "تجربه م از خوندن کتاب من و تو دوباره و دوباره  دوباره - 2026"
       }
     ],
     "recent_30d": [
@@ -53372,7 +53372,7 @@
       62,
       55,
       64,
-      60,
+      61,
       77
     ],
     "status": "active"
@@ -80905,8 +80905,8 @@
       0,
       0,
       1,
-      39,
-      35
+      40,
+      34
     ],
     "status": "active"
   },
@@ -90882,8 +90882,8 @@
       }
     ],
     "recent_30d": [
-      4,
       5,
+      4,
       2,
       0,
       2,
@@ -122341,7 +122341,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
