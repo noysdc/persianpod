@@ -26,10 +26,9 @@ published: true
 بيا يه كم حرف زدن و باهم تمرين كنيم.باور كن حرف زدن خيلي از مشكلات و حل ميكنه. بياين يكم باهم گپ بزنيم.يكم از روزگارمون بگيم و بشنويم.ما به هم احتياج داريم.آگاهي مسئوليت ِ ماست. انتشارش ، تعهد ماست ❤️
 
 ## تازه‌ترین قسمت‌ها
-
-- [در مهم ترين لحظات تاريخ تحول زمين هستيم.تحولات را خوب ببين و انتخاب كن كره شمالي باشي يا كره جنوبي](https://anchor.fm/2211/episodes/ep-e1f49vt){:target="_blank" rel="noopener"}
-- [شاهد تكرار بي پايان تاريخ هستيم اگر آگاه نباشيم.](https://anchor.fm/2211/episodes/ep-e1bjm1k){:target="_blank" rel="noopener"}
-- [(پارت٥ مخصوص تجزيه طلبان) از ظهور پيشه وري](https://anchor.fm/2211/episodes/ep-e19v4eb){:target="_blank" rel="noopener"}
+- [دور ترین آینده ی خودت رو در چند سال بعد میبینی؟](https://podcasters.spotify.com/pod/show/2211/episodes/ep-e2a5dlt){:target="_blank" rel="noopener"}
+- [در مهم ترين لحظات تاريخ تحول زمين هستيم.تحولات را خوب ببين و انتخاب كن كره شمالي باشي يا كره جنوبي](https://podcasters.spotify.com/pod/show/2211/episodes/ep-e1f49vt){:target="_blank" rel="noopener"}
+- [شاهد تكرار بي پايان تاريخ هستيم اگر آگاه نباشيم.](https://podcasters.spotify.com/pod/show/2211/episodes/ep-e1bjm1k){:target="_blank" rel="noopener"}
 
 ---
 

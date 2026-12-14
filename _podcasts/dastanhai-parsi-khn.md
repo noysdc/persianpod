@@ -27,10 +27,9 @@ published: true
 Persian Ancient stories for big kids شاپرک پادکست داستانهای بزرگ و کوچک قصه ‌های كهن، مانند تمام داستانهای فولكلور به ما کمک می‌کند که پیوندمان را با گذشته خویش حفظ کنیم، از گنجینه ی ادبیات گذشته بهره بگیریم و دایره‌ ی واژگانمان را تقویت کنیم. این پادكست با زبانی ساده، سعى در اين دارد كه در اين امر گام بردارد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [S2_E35_ The iron eating mouse _ موش آهنخوار](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-25T23_00_00-08_00){:target="_blank" rel="noopener"}
-- [S2_E34_ The dreamer _ درویش خیالباف](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-18T23_00_00-08_00){:target="_blank" rel="noopener"}
-- [S2_E33_ The educated donkey _ مرزبان نامـــــــه ـ الاغ سـواد دار](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-14T11_02_37-08_00){:target="_blank" rel="noopener"}
+- [Episode 35: S2_E35_ The iron eating mouse  _ موش آهنخوار](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-25T23_00_00-08_00){:target="_blank" rel="noopener"}
+- [Episode 34: S2_E34_ The dreamer _ درویش خیالباف](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-18T23_00_00-08_00){:target="_blank" rel="noopener"}
+- [Episode 33: S2_E33_ The educated donkey  _ مرزبان نامـــــــه ـ الاغ سـواد دار](https://www.podomatic.com/podcasts/shabparak/episodes/2021-11-14T11_02_37-08_00){:target="_blank" rel="noopener"}
 
 ---
 

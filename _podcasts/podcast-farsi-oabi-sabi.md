@@ -26,10 +26,9 @@ published: true
 توی این پادکست با کنار هم گذاشتن قطعات پازل زندگی بهتر، سعی میکنیم به آرامش ذهنی ای که دنبالش بودیم برسیم
 
 ## تازه‌ترین قسمت‌ها
-
-- S3_13_5_WRONG_BELIEFS_ABOUT_BELIEFS
-- S3_12_THE_NEW_CIGARETTES
-- 39 - 7 Odd Questions // هفت سؤال خانمان‌دوز
+- [S3_13_5_WRONG_BELIEFS_ABOUT_BELIEFS](https://s3.castbox.fm/bc/0c/83/745bc14b48abe1bf86f2b7a054.mp3){:target="_blank" rel="noopener"}
+- [S3_12_THE_NEW_CIGARETTES](https://s3.castbox.fm/1d/16/d8/910b3d415e92d2ba0440de0d86.mp3){:target="_blank" rel="noopener"}
+- [39 - 7 Odd Questions // هفت سؤال خانمان‌دوز](https://s3.castbox.fm/3d/1b/6d/ff90fc4c008fb176c3f05d215b.mp3){:target="_blank" rel="noopener"}
 
 ---
 

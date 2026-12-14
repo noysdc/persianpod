@@ -26,7 +26,6 @@ published: true
 یک پادکست غیر تخصصی با موضوعات متفاوت. گاهی یک گپ دوستانه و بدون سانسور در مورد مسائلی که کمتر ازش صحبت می‌شه، گاهی هم معرفی یک شخصیت سرشناس و حتی ناشناس.
 
 ## تازه‌ترین قسمت‌ها
-
 - [سواد اطلاعاتی چیست و چرا همه ما باید بهش مجهز باشیم؟ #41](https://podcasters.spotify.com/pod/show/fikacast/episodes/41-e1amp32){:target="_blank" rel="noopener"}
 - [تعادل ذهن و بدن امیر حکیم جوادی #40](https://podcasters.spotify.com/pod/show/fikacast/episodes/40-e1a20n3){:target="_blank" rel="noopener"}
 - [آندومتریوز چیست؟ گفتگو با دکتر شاهین خزعلی #39](https://podcasters.spotify.com/pod/show/fikacast/episodes/39-e19b06a){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 اینجا قرار بود بخش دومی از یک سه گانه داستانی باشد، اما نشد. نشد‌که حقیقتا فشار افسردگی در زمانی که این متن آغاز می شد به حدی بود که توانایی کنترل متن و‌ در چهارچوب داستانی درآوردنش نبود. این شد که سراسر متن شد بخش هایی پراکنده و گاه نامرتبط که بیش از آنکه ساختار داستانی داشته باشد، خودنوشتی بیمارگونه است -توجه : مناسب بالای سی سال- گروه تلگرامی (جن برده) بحث آزاد : https://t.me/+oOgQwQz59t85M2Nk
 
 ## تازه‌ترین قسمت‌ها
-
 - [سی و‌نه : مرگ وارد می شود](https://podcasters.spotify.com/pod/show/enslaved/episodes/ep-e2qoqe1){:target="_blank" rel="noopener"}
 - [سی و‌هشت : دستگاه تحلیلی بقایی](https://podcasters.spotify.com/pod/show/enslaved/episodes/ep-e2q0iui){:target="_blank" rel="noopener"}
 - [سی و هفت : آنیمای درون‌من](https://podcasters.spotify.com/pod/show/enslaved/episodes/ep-e2pu46j){:target="_blank" rel="noopener"}

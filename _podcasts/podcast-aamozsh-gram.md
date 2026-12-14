@@ -27,10 +27,9 @@ published: true
 کنکور دیگه اصلا غول نیست .در این کانال و صفحه ی اینستاگرام آموزش گرام مطالب بسیار مفید و کاربردی برای شما دانش آموزان عزیز قرار میدیم ! تیم ما مدت هاست برای تهیه ی مطالب به نحو احسن در تلاشه انشالله که نهایت استفاده رو ببرید 🌹✨ پادکست آموزشی و انگیزشی آموزش گرام نشانی صفحه ی اینستاگرام آموزش گرام: amoozeshgram_com به دوستانتون خبر بدید !⚡️🤍 @AmoozeshGram_Com Https://t.meAmoozeshGram_Com
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی رشته های مدیریت](https://anchor.fm/karafarinn/episodes/ep-e1eo5mf){:target="_blank" rel="noopener"}
-- [معرفی رشته مهندسی پزشکی Biomedical Engineering](https://anchor.fm/karafarinn/episodes/Biomedical-Engineering-e1eo5kb){:target="_blank" rel="noopener"}
-- [هوشمندانه درس بخوانید نه زیاد !](https://anchor.fm/karafarinn/episodes/ep-e1eo5hk){:target="_blank" rel="noopener"}
+- [پادکست افزایش تمرکز و دقت حواس ویژه مطالعه مهندس امیر فخری](https://podcasters.spotify.com/pod/show/karafarinn/episodes/ep-e2u2hva){:target="_blank" rel="noopener"}
+- [معرفی رشته های مدیریت](https://podcasters.spotify.com/pod/show/karafarinn/episodes/ep-e1eo5mf){:target="_blank" rel="noopener"}
+- [معرفی رشته مهندسی پزشکی Biomedical Engineering](https://podcasters.spotify.com/pod/show/karafarinn/episodes/Biomedical-Engineering-e1eo5kb){:target="_blank" rel="noopener"}
 
 ---
 

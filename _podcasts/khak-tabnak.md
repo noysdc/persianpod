@@ -27,7 +27,6 @@ published: true
 برنامه‌ای درباره ایران و آینده ایران.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت 40](https://share.transistor.fm/s/90c50ff9){:target="_blank" rel="noopener"}
 - [قسمت 39](https://share.transistor.fm/s/fa1e46ca){:target="_blank" rel="noopener"}
 - [قسمت 38](https://share.transistor.fm/s/25bad691){:target="_blank" rel="noopener"}

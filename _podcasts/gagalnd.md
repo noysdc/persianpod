@@ -25,7 +25,6 @@ published: true
 این پادکست برای خندیدن شما عزیزان تهیه شده و جنبه طنز داره امیدوارم که از شنیدنش لذت ببرید
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیژن و منیژه](https://podcasters.spotify.com/pod/show/gagaland/episodes/ep-e217qnp){:target="_blank" rel="noopener"}
 - [سیاوش و میلف حشری](https://podcasters.spotify.com/pod/show/gagaland/episodes/ep-e1vv3a2){:target="_blank" rel="noopener"}
 - [کستم و سهراب](https://podcasters.spotify.com/pod/show/gagaland/episodes/ep-e1vsi14){:target="_blank" rel="noopener"}

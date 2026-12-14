@@ -26,10 +26,9 @@ published: true
 پادکست فیل یک پادکست تخصصی درباره ی سینماست. اینجا سعی می کنیم با هم چیزهای جدید یاد بگیریم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت آخر](https://anchor.fm/filshot/episodes/--e1cf2lk){:target="_blank" rel="noopener"}
-- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت پنجم](https://anchor.fm/filshot/episodes/--e1cf2l0){:target="_blank" rel="noopener"}
-- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت چهارم](https://anchor.fm/filshot/episodes/--e1cf2p5){:target="_blank" rel="noopener"}
+- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت آخر](https://podcasters.spotify.com/pod/show/filshot/episodes/--e1cf2lk){:target="_blank" rel="noopener"}
+- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت پنجم](https://podcasters.spotify.com/pod/show/filshot/episodes/--e1cf2l0){:target="_blank" rel="noopener"}
+- [گفت‌وگوی نسیم نجفی و امیرحسین سیادت در مورد فیلم‌های جشنواره‌ی سینما ‌حقیقت۱۴ - قسمت چهارم](https://podcasters.spotify.com/pod/show/filshot/episodes/--e1cf2p5){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 اگر به حوزه شبکه علاقه مند هستید، ادمین شبکه و یا مدیری هستید که نیاز به اطلاعات بیشتر در این حوزه دارید؛ پیشنهاد می‌کنیم مشترک پادکستهای ما شوید. در این مجموعه، هر دفعه سراغ یک پرونده در حوزه شبکه و تجهیزات آن می‌رویم و در مورد آن گفتگو می‌کنیم. سرور و استوریجهای اچ پی از موضوعات داغ و پر گفتگوی ما هستند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چگونه صدای فن سرور را کم کنیم؟ | Decreasing Server Fan Speed](https://podcasters.spotify.com/pod/show/falnic/episodes/Decreasing-Server-Fan-Speed-e1nd9lh){:target="_blank" rel="noopener"}
 - [باتری سرور | Server Battery](https://podcasters.spotify.com/pod/show/falnic/episodes/Server-Battery-e1m1hvo){:target="_blank" rel="noopener"}
 - [راهنمای خرید لپ تاپ | Laptop Buying Guide](https://podcasters.spotify.com/pod/show/falnic/episodes/Laptop-Buying-Guide-e1kdv5r){:target="_blank" rel="noopener"}

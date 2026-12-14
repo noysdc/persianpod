@@ -27,7 +27,6 @@ published: true
 شیر یا خط ٫ یک پادکست تخصصی٫ ولی دوستانه٫ در مورد بیت کوین٫ رمزارزها٫ دیفای و ماهیت نوین تکنولوژی بلاکچین است. ShirYaKhat (Obverse and reverse in Farsi) is a community-driven Farsi podcast on the topic of blockchain and decentralized technologies. We cover a wide range of subjects, such as recent trends to philosophy of markets. https://shiryakhat.net/ نظرات ارايه شده در این گفتگو ها نظرات شخصی بوده و جهت حمایت و علیه گروه خاصی نیست.
 
 ## تازه‌ترین قسمت‌ها
-
 - [شیر یا خط | Privacy in Blockchain: Right or Crime Tool? (S07E07) حریم خصوصی در بلاکچین – حق یا ابزار جرم؟](https://podcasters.spotify.com/pod/show/shiryakhat/episodes/Privacy-in-Blockchain-Right-or-Crime-Tool--S07E07-e375mrr){:target="_blank" rel="noopener"}
 - [AI & Blockchain: When Code Writes Back | (S07E06) | هوش مصنوعی و بلاکچین: همگرایی فناوری‌ها](https://podcasters.spotify.com/pod/show/shiryakhat/episodes/AI--Blockchain-When-Code-Writes-Back--S07E06-e336gv7){:target="_blank" rel="noopener"}
 - [شیر یا خط - هاردفورک پکترا و تغییرات جدید در اتریوم | (S07E05) | Ethereum Pectra Upgrade](https://podcasters.spotify.com/pod/show/shiryakhat/episodes/----------S07E05--Ethereum-Pectra-Upgrade-e2vpqjn){:target="_blank" rel="noopener"}
