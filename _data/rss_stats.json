@@ -19498,10 +19498,10 @@
     "status": "active"
   },
   "chekideh-plus": {
-    "avg_gap_days": 107.3,
+    "avg_gap_days": 152.0,
     "avg_length": 17,
     "episodes": 24,
-    "eps_365": 4,
+    "eps_365": 3,
     "eps_90": 1,
     "first_at": "2025-02-12",
     "first_year": 1403,
@@ -20563,8 +20563,8 @@
       0,
       0,
       5,
-      2,
       3,
+      2,
       0
     ],
     "status": "active"
@@ -72921,7 +72921,7 @@
       }
     ],
     "recent_30d": [
-      8,
+      7,
       0,
       0,
       0,
@@ -111185,21 +111185,27 @@
     "status": "stopped"
   },
   "radio-oaldgri": {
-    "avg_gap_days": 42.9,
-    "avg_length": 21,
-    "episodes": 83,
-    "eps_365": 9,
-    "eps_90": 7,
+    "avg_gap_days": 38.8,
+    "avg_length": 20,
+    "episodes": 84,
+    "eps_365": 10,
+    "eps_90": 8,
     "first_at": "2021-10-11",
     "first_year": 1400,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T18:30:00Z",
-    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7",
-    "last_title": "یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T18:30:00Z",
+    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b201aeba4ef7152c94bf402",
+    "last_title": "پادکست معرفی کتاب برای والد و کودک",
     "max_length": 62,
     "median_length": 26,
-    "min_length": 4,
+    "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b201aeba4ef7152c94bf402/media.mp3",
+        "at": "2026-12-14T18:30:00Z",
+        "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1797266556602-180fadd2-409c-408f-b5c8-b9330615f617.jpeg",
+        "t": "پادکست معرفی کتاب برای والد و کودک"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b18383aced573913bd1b2b7/media.mp3",
         "at": "2026-12-08T18:30:00Z",
@@ -111236,15 +111242,15 @@
         "at": "2026-10-07T02:30:00Z",
         "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1793520985899-f28afd93-0ced-4507-b63c-e196be8e9ecb.jpeg",
         "t": "چگونه فرزندمان دلبسته ایمن می‌شود؟ مراحل شکل‌گیری دلبستگی + ۱۰ راهکار عملی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/695df48f64fe6d2127a62d6e/media.mp3",
-        "at": "2026-01-07T05:52:14Z",
-        "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1793521045093-2bac21fe-f964-47d1-99bc-cb418ab4669a.jpeg",
-        "t": "اپیزود 74- ویژگی های والدین در دو سبک والدگری بی تفاوت  و قاطع"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T18:30:00Z",
+        "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1797266556602-180fadd2-409c-408f-b5c8-b9330615f617.jpeg",
+        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b201aeba4ef7152c94bf402",
+        "title": "پادکست معرفی کتاب برای والد و کودک"
+      },
       {
         "at": "2026-12-08T18:30:00Z",
         "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7",
@@ -111254,11 +111260,6 @@
         "at": "2026-11-30T20:06:17Z",
         "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b0dd73b40016c65375b7995",
         "title": "نقشه راه والدگری برای خانواده‌های مقیم خارج از کشور"
-      },
-      {
-        "at": "2026-11-21T06:37:43Z",
-        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b013c384f7f96174de0652c",
-        "title": "آراد چطور وارد باشگاه شد و ماند؟ روایتی از راهبری آگاهانه کودک"
       }
     ],
     "recent_30d": [
@@ -111273,7 +111274,7 @@
       0,
       2,
       2,
-      3
+      4
     ],
     "status": "active"
   },
@@ -114787,21 +114788,27 @@
     "status": "stopped"
   },
   "radiocrime-padkst-jnaii-radio-kraim": {
-    "avg_gap_days": 10.8,
-    "avg_length": 50,
-    "episodes": 95,
-    "eps_365": 34,
-    "eps_90": 23,
+    "avg_gap_days": 10.5,
+    "avg_length": 51,
+    "episodes": 96,
+    "eps_365": 35,
+    "eps_90": 24,
     "first_at": "2024-07-04",
     "first_year": 1403,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T15:30:00Z",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T18:35:37Z",
     "last_link": "https://radiocrimepodcast.com/",
-    "last_title": "از همسر داغدار تا متهم به قتل؛ پرونده جنایی اریکا پدروزا",
+    "last_title": "راز پالتوی قرمز؛ ناپدید شدن مرموز لیزا جیمسون",
     "max_length": 82,
     "median_length": 16,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b2036f712f14f6e2feea5f3/media.mp3",
+        "at": "2026-12-14T18:35:37Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1797273098853-8d4b0d5e-a6b8-4ae2-b33b-ce080b7627db.jpeg",
+        "t": "راز پالتوی قرمز؛ ناپدید شدن مرموز لیزا جیمسون"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b19c2d8337dbc83eeb9c1f7/media.mp3",
         "at": "2026-12-12T15:30:00Z",
@@ -114843,15 +114850,15 @@
         "at": "2026-11-26T17:18:57Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795713409826-117622b4-53ef-4256-982a-9b491441b37f.jpeg",
         "t": "تونی کروترز | اعدامی که متوقف شد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6aff2c642c093095d7db4c7b/media.mp3",
-        "at": "2026-11-19T17:05:41Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1795106817227-5b467200-95d7-43de-8647-c08819eb3d4f.jpeg",
-        "t": "آخرین روزهای زندگی الی همل؛ روایتی تکان‌دهنده از خشونت خانگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T18:35:37Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1797273098853-8d4b0d5e-a6b8-4ae2-b33b-ce080b7627db.jpeg",
+        "link": "https://radiocrimepodcast.com/",
+        "title": "راز پالتوی قرمز؛ ناپدید شدن مرموز لیزا جیمسون"
+      },
       {
         "at": "2026-12-12T15:30:00Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796850344308-bf71fa0a-4405-4d2b-a7cc-bc827c5bc2fb.jpeg",
@@ -114863,12 +114870,6 @@
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796663490158-deb44b35-86e2-4720-832e-965c8e712ed2.jpeg",
         "link": "https://radiocrimepodcast.com/",
         "title": "یک قتل، چند مظنون | پرونده امبر اسپردلین"
-      },
-      {
-        "at": "2026-12-07T15:30:00Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796488492414-df35ecd9-a639-43c5-befb-b686b3955979.jpeg",
-        "link": "https://radiocrimepodcast.com/",
-        "title": "قتل در خانه؛ یک شاهد ۱۴ ساله همه‌چیز را دید"
       }
     ],
     "recent_30d": [
@@ -114883,7 +114884,7 @@
       3,
       6,
       8,
-      9
+      10
     ],
     "status": "active"
   },
@@ -137081,8 +137082,8 @@
       0,
       8,
       51,
-      110,
-      28,
+      111,
+      27,
       2,
       3,
       13,
