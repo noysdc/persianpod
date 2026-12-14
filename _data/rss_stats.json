@@ -67279,8 +67279,8 @@
       4,
       4,
       1,
-      6,
-      1
+      7,
+      0
     ],
     "status": "active"
   },
@@ -105646,8 +105646,8 @@
       0,
       2,
       9,
-      13,
-      12,
+      14,
+      11,
       10
     ],
     "status": "active"
@@ -137160,8 +137160,8 @@
       3,
       2,
       7,
-      0,
-      6
+      1,
+      5
     ],
     "status": "active"
   },
@@ -137847,21 +137847,27 @@
     "status": "stopped"
   },
   "zistn-ba-adbiat": {
-    "avg_gap_days": 15.5,
+    "avg_gap_days": 15.0,
     "avg_length": 15,
-    "episodes": 51,
-    "eps_365": 24,
-    "eps_90": 5,
+    "episodes": 52,
+    "eps_365": 25,
+    "eps_90": 6,
     "first_at": "2025-08-05",
     "first_year": 1404,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T15:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/49c0aff5-9582-4868-b547-49ad96afac53/play.mp3?v=1",
-    "last_title": "مرغان و پادشاه | حکایتی از مخزن‌الاسرار نظامی",
+    "last": "1405/09/23",
+    "last_at": "2026-12-14T15:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/47626081-5926-4850-9e4b-d0b311af0bd6/play.mp3?v=1",
+    "last_title": "راز رنج | مثنوی معنوی | مولانا",
     "max_length": 25,
     "median_length": 14,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/47626081-5926-4850-9e4b-d0b311af0bd6/play.mp3?v=1",
+        "at": "2026-12-14T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/47626081-5926-4850-9e4b-d0b311af0bd6/artwork.jpg?v=1",
+        "t": "راز رنج | مثنوی معنوی | مولانا"
+      },
       {
         "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/49c0aff5-9582-4868-b547-49ad96afac53/play.mp3?v=1",
         "at": "2026-12-12T15:30:00Z",
@@ -137903,15 +137909,15 @@
         "at": "2026-08-17T19:49:07Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/074f5bb5-c8ee-4c72-b9e6-cc1d83f26d30/artwork.jpg?v=2",
         "t": "شاهزاده و گدا | حکایتی از بوستان سعدی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/ad15431a-adee-4244-9c3a-60628c92645f/play.mp3?v=1",
-        "at": "2026-08-10T17:09:38Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/ad15431a-adee-4244-9c3a-60628c92645f/artwork.jpg?v=2",
-        "t": "حکایتی از مثنوی معنوی | رنجانیدن امیری خفته‌ای را کی مار در دهانش رفته بود"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-14T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/47626081-5926-4850-9e4b-d0b311af0bd6/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/47626081-5926-4850-9e4b-d0b311af0bd6/play.mp3?v=1",
+        "title": "راز رنج | مثنوی معنوی | مولانا"
+      },
       {
         "at": "2026-12-12T15:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/49c0aff5-9582-4868-b547-49ad96afac53/artwork.jpg?v=1",
@@ -137923,12 +137929,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/artwork.jpg?v=2",
         "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1",
         "title": "حکایت زاهد تبریزی | بوستان سعدی"
-      },
-      {
-        "at": "2026-12-09T15:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/93998a64-0ed7-4fd4-b83b-2b83fd33248e/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/93998a64-0ed7-4fd4-b83b-2b83fd33248e/play.mp3?v=1",
-        "title": "پیقولاد | دو شعر از ابوالفضل زرویی نصرآباد"
       }
     ],
     "recent_30d": [
@@ -137943,7 +137943,7 @@
       2,
       0,
       0,
-      5
+      6
     ],
     "status": "active"
   },
