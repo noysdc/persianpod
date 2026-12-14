@@ -18,8 +18,8 @@ pi_id: 4722277
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # أخبار أجيال
