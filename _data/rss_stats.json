@@ -17040,21 +17040,27 @@
     "status": "active"
   },
   "bnshin-dmi": {
-    "avg_gap_days": 113.7,
+    "avg_gap_days": 90.0,
     "avg_length": 22,
-    "episodes": 10,
-    "eps_365": 4,
-    "eps_90": 2,
+    "episodes": 11,
+    "eps_365": 5,
+    "eps_90": 3,
     "first_at": "2025-09-06",
     "first_year": 1404,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T17:04:52Z",
-    "last_link": "https://www.spreaker.com/episode/11-shb-awl-syah--77081262",
-    "last_title": "11- شب اول (سیاه)",
+    "last": "1405/09/24",
+    "last_at": "2026-12-15T20:25:10Z",
+    "last_link": "https://www.spreaker.com/episode/14-shb-chharm-srkh--77082530",
+    "last_title": "14- شب چهارم ( سرخ)",
     "max_length": 29,
-    "median_length": 22,
+    "median_length": 23,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77082530/episode.mp3",
+        "at": "2026-12-15T20:25:10Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/333eda2fe89e04ec77d83d3448ebaa82.jpg",
+        "t": "14- شب چهارم ( سرخ)"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77081262/episode.mp3",
         "at": "2026-11-26T17:04:52Z",
@@ -17096,15 +17102,15 @@
         "at": "2025-09-06T16:42:38Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8ae79651bf1f28f92b6f27b8ecc2d9b1.jpg",
         "t": "4- بدیدم قبر دولتمند و درویش"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/71827285/audio.mp3",
-        "at": "2025-09-06T16:42:21Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a95748ce0b747019947d7577627ca3c8.jpg",
-        "t": "3- از دور تماشا کن"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-15T20:25:10Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/333eda2fe89e04ec77d83d3448ebaa82.jpg",
+        "link": "https://www.spreaker.com/episode/14-shb-chharm-srkh--77082530",
+        "title": "14- شب چهارم ( سرخ)"
+      },
       {
         "at": "2026-11-26T17:04:52Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b8d06841856cf0d24fea2ee04fe82a18.jpg",
@@ -17116,12 +17122,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3c0b87749176ee577b281a306c44de65.jpg",
         "link": "https://www.spreaker.com/episode/dygr-gumt-nmy-knm--75209302",
         "title": "دیگر گُمت نمی‌کنم"
-      },
-      {
-        "at": "2026-08-23T11:15:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/12979d664b3fe17176e313ce57d5b48e.jpg",
-        "link": "https://www.spreaker.com/episode/8-w-any-ahbk-ant--74574525",
-        "title": "8-  و إنی أحبّک أنت"
       }
     ],
     "recent_30d": [
@@ -17136,7 +17136,7 @@
       1,
       1,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -67114,8 +67114,8 @@
       16,
       22,
       4,
-      21,
-      26,
+      22,
+      25,
       17
     ],
     "status": "active"
@@ -135207,8 +135207,8 @@
       0,
       7,
       25,
-      107,
-      86,
+      108,
+      85,
       98,
       81,
       72,
