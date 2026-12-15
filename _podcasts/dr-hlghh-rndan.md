@@ -25,10 +25,9 @@ published: true
 در حلقه رندان صدای طنز ایرانکاری از دفتر طنز حوزه هنری و موسسه فرهنگی و هنری سپهر سوره هنر
 
 ## تازه‌ترین قسمت‌ها
-
-- [مرد چینی در قفس ببر](https://anchor.fm/darhalgheyerendan/episodes/ep-e19823n){:target="_blank" rel="noopener"}
-- [مناظره پیتزا و کله‌پاچه](https://anchor.fm/darhalgheyerendan/episodes/ep-e18g856){:target="_blank" rel="noopener"}
-- [کمپوت و تفنگ](https://anchor.fm/darhalgheyerendan/episodes/ep-e17oou8){:target="_blank" rel="noopener"}
+- [مرد چینی در قفس ببر](https://podcasters.spotify.com/pod/show/darhalgheyerendan/episodes/ep-e19823n){:target="_blank" rel="noopener"}
+- [مناظره پیتزا و کله‌پاچه](https://podcasters.spotify.com/pod/show/darhalgheyerendan/episodes/ep-e18g856){:target="_blank" rel="noopener"}
+- [کمپوت و تفنگ](https://podcasters.spotify.com/pod/show/darhalgheyerendan/episodes/ep-e17oou8){:target="_blank" rel="noopener"}
 
 ---
 

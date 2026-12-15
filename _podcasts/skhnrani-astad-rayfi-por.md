@@ -26,7 +26,6 @@ published: true
 سخنرانی های استاد رائفی پور در آرشیو رسمی از سال 88 به ترتیب آپلود خواهند شد؛ سعی ما اینکه هر یکشنبه، سه شنبه و پنجشنبه یک سخنرانی رو قرار بدیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [شیطان شناسی](https://podcasters.spotify.com/pod/show/masaf-1389/episodes/ep-evbd6n){:target="_blank" rel="noopener"}
 - [راز ذریه](https://podcasters.spotify.com/pod/show/masaf-1389/episodes/ep-evbagk){:target="_blank" rel="noopener"}
 - [مهدویت تاریخ](https://podcasters.spotify.com/pod/show/masaf-1389/episodes/ep-esn4e6){:target="_blank" rel="noopener"}

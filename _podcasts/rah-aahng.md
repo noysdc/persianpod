@@ -25,10 +25,9 @@ published: true
 با راه آهنگ، آهنگ های خاص را از دست نمیدید😉 آهنگ های به روز، چالش های تیک تاکی و... سبک های رپ، پاپ، قدیمی، دنس و... به زبان های فارسی، انگلیسی، فرانسوی، ایتالیایی، کره ای و هر زبان دیگه ای🤩
 
 ## تازه‌ترین قسمت‌ها
-
-- Sacred - Citizen Soldier
-- Artistry - Jacob Lee
-- Face Me - Hila
+- [Sacred - Citizen Soldier](https://s3.castbox.fm/fe/a5/c8/7ea4ff461285ab06857b898d93.mp3){:target="_blank" rel="noopener"}
+- [Artistry - Jacob Lee](https://s3.castbox.fm/33/34/af/93487c4ce9bd39b5418cf90f06.mp3){:target="_blank" rel="noopener"}
+- [Face Me - Hila](https://s3.castbox.fm/a4/0b/79/7b09f64a869897468374fba663.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکستی برای گفت‌وگو در مورد اقتصاد-سیاسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [محمدحسین شریف‌زادگان | مکانیسم ماشه و سناریوهای پیش رو](https://win-win.podbean.com){:target="_blank" rel="noopener"}
-- [فرخ نگهدار | برخی در جنگ بی‌شرمانه طرف دشمن بودند](https://win-win.podbean.com){:target="_blank" rel="noopener"}
-- [علیرضا رجایی | تکوین دولت‌ سرمایه‌داری در ایران؟](https://win-win.podbean.com){:target="_blank" rel="noopener"}
+- [گفت‌وگوی شرق با حسین مرعشی درباره ضرورت‌های ایران پس از جنگ | زمان خوشه‌چینی ایران است](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
+- [جنگ‌های اخیر از نوع تمدنی هستند](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
+- [جنگ تمام نشده است](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 رادیو مثلث با نگاهی طنز به نقد مسائل اجتماعی و سیاسی روز می پردازد
 
 ## تازه‌ترین قسمت‌ها
-
 - [طنز خز های مجازی(قسمت37رادیو کمدی مثلث،نقدی درباره فضای مجازی بخصوص اینستا)](https://podcasters.spotify.com/pod/show/mosalas-radio/episodes/37-em97fb){:target="_blank" rel="noopener"}
 - [طنز در رکود رکورد زدیم.(قسمت36رادیو کمدی مثلث)](https://podcasters.spotify.com/pod/show/mosalas-radio/episodes/36-em97bg){:target="_blank" rel="noopener"}
 - [آب در هاون و ما تشنه لبان میگردیم](https://podcasters.spotify.com/pod/show/mosalas-radio/episodes/ep-em675r){:target="_blank" rel="noopener"}

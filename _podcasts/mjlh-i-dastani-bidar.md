@@ -27,10 +27,9 @@ published: true
 در بیدار به داستان کوتاه ایرانی می‌پردازیم با انتشار داستان، مقاله، نقد، ترجمه، و پادکست. باور داریم که داستان‌خوانی و داستان‌نویسی برای رشد فرهنگ، درک یکدیگر، و شناخت خویشتن سودمند است. این سخن ماست «ما بیداریم که ببینیم، بشناسیم، بنویسیم، و بشنویم.» bidarnameh.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [ماهی‌های قرمز و آبشار](http://bidarnameh.com/%D9%85%D8%A7%D9%87%DB%8C%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%82%D8%B1%D9%85%D8%B2-%D9%88-%D8%A2%D8%A8%D8%B4%D8%A7%D8%B1/){:target="_blank" rel="noopener"}
-- [آهو در نیویورک](http://bidarnameh.com/%D8%A2%D9%87%D9%88-%D8%AF%D8%B1-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9/){:target="_blank" rel="noopener"}
-- [تونل](http://bidarnameh.com/%D8%AA%D9%88%D9%86%D9%84-%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%D8%AA/){:target="_blank" rel="noopener"}
+- [ماهی‌های قرمز و آبشار](https://bidarnameh.com/%D9%85%D8%A7%D9%87%DB%8C%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%82%D8%B1%D9%85%D8%B2-%D9%88-%D8%A2%D8%A8%D8%B4%D8%A7%D8%B1/){:target="_blank" rel="noopener"}
+- [آهو در نیویورک](https://bidarnameh.com/%D8%A2%D9%87%D9%88-%D8%AF%D8%B1-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9/){:target="_blank" rel="noopener"}
+- [تونل](https://bidarnameh.com/%D8%AA%D9%88%D9%86%D9%84-%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%D8%AA/){:target="_blank" rel="noopener"}
 
 ---
 

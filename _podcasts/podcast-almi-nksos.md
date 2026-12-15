@@ -27,10 +27,9 @@ published: true
 در پادکست علمی نکسوس، کاوشی عمیق در دنیای شگفت‌انگیز علوم زیستی خواهیم داشت. در این پادکست به پیچیدگی‌های حیات و تازه‌های علمی می‌پردازیم. جدیترین مطالب علمی را از منابع معتبر بررسی می‌کنیم. به زبان کاملا ساده «نکسوس» در زیست‌شناسی، به معنی نقطه اتصال، پیوند یا مرکز ارتباط است. نکسوس نمادی از ارتباط عمیق و بنیادین بین شاخه‌های مختلف علوم زیستی (مثل فیزیولوژی، ژنتیک، بیوشیمی، پزشکی و...) است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [۳۶— دانشمندهای مصنوعی: آیا هوش مصنوعی جایگزین تیم تحقیقاتی می‌شود؟](https://redcircle.com/shows/65526ae0-a4eb-4881-9799-be6cd6741d4e/episodes/efb55c04-1f11-49a6-a1f0-9a3f0c5f3b5c){:target="_blank" rel="noopener"}
-- [۳۵— درمان دیابت نوع یک در یک قدمی: ویرایش ژنی CRISPR ناجی بیماران](https://redcircle.com/shows/65526ae0-a4eb-4881-9799-be6cd6741d4e/episodes/099f52c5-23af-441f-aa5e-903df20abf64){:target="_blank" rel="noopener"}
-- [۳۴— فستینگ متناوب: یه رژیم مُد روز یا کلید سلامتی پایدار؟](https://redcircle.com/shows/65526ae0-a4eb-4881-9799-be6cd6741d4e/episodes/83e8bbb7-01ed-4b95-af9c-9ea514b09409){:target="_blank" rel="noopener"}
+- [۵۷— ژن‌های محافظ در برابر آلزایمر و زوال عقل چگونه عمل می‌کنند؟](https://www.spreaker.com/episode/57-zhn-hay-mhafz-dr-brabr-alzaymr-w-zwal-ql-chgwnh-ml-my-knnd--76933996){:target="_blank" rel="noopener"}
+- [۵۶— تأثیر هوش مصنوعی بر خلاقیت، زبان و تنوع فرهنگی انسان](https://www.spreaker.com/episode/56-tathyr-hwsh-msnw-y-br-khlaqyt-zban-w-tnw-frhngy-ansan--76930422){:target="_blank" rel="noopener"}
+- [۵۵— آیا ویروس‌های غول‌پیکر روده ما منشأ بیماری آبله بوده‌اند؟](https://www.spreaker.com/episode/55-aya-wyrws-hay-ghwl-pykr-rwdh-ma-mnsha-bymary-ablh-bwdh-and--76902961){:target="_blank" rel="noopener"}
 
 ---
 
