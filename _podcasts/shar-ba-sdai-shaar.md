@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [اقبال لاهوری | گر به تو افتدم نظر چهره به چهره رو به رو](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2e55d342-30aa-40be-8415-cdc8af0a90c9/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [محمد صالح‌علا | سینه‌ام دکان عطاریست](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/cfac0558-4dbd-4faf-92c7-a0f72ca09a2a/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [هوشنگ ابتهاج | نگاه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/11bfea35-8f54-43f2-9c3b-09787f5fd3a7/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [حسین منزوی | خيال خام پلنگ من به سوي ماه پريدن بود](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e6951f1f-8715-4b86-a586-91ea4409e7cb/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [یدالله رویایی | میوه‌های ملال](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2a56182f-fb34-4b34-bbfa-e18eaadab53d/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [اقبال لاهوری | گر به تو افتدم نظر چهره به چهره رو به رو](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2e55d342-30aa-40be-8415-cdc8af0a90c9/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
 

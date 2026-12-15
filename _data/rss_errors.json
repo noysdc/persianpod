@@ -183,6 +183,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/496b86b0/podcast/rss"
   },
+  "idallh-roiaii": {
+    "error": "ParseError: no element found: line 1, column 0",
+    "rss": "https://shenoto.net/service/api/feed/Yadollah-Royaei"
+  },
   "interpretation-of-quran-with-ali-behzadnia-tfsir-soti": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.alibehzadnia.com'. (_ssl.c:1011)>",
     "rss": "https://www.alibehzadnia.com/audio/podcast.rss"
@@ -478,10 +482,6 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
-  },
-  "tarikh-bihghi-a-tarikh-beyhaqi": {
-    "error": "ParseError: no element found: line 1, column 0",
-    "rss": "https://shenoto.net/service/api/feed/Tarikhbeyhaghi"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
