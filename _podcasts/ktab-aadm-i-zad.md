@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
+- [آخرین هدیه -2026 - بخش هشتم](https://shows.acast.com/statusmarried/episodes/6b2169b4fa006b3107262653){:target="_blank" rel="noopener"}
 - [آخرین هدیه -2026 - بخش هفتم](https://shows.acast.com/statusmarried/episodes/6b213dfeea3ac8f2e3347e76){:target="_blank" rel="noopener"}
 - [آخرین هدیه -2026 - بخش ششم](https://shows.acast.com/statusmarried/episodes/6b213d3d69e72c235a0b5929){:target="_blank" rel="noopener"}
-- [آخرین هدیه -2026 - بخش پنجم](https://shows.acast.com/statusmarried/episodes/6b213ba54c6a68c8d74363d2){:target="_blank" rel="noopener"}
 
 ---
 
