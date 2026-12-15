@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [دلار در سقف ۲۱ ماهه؛ آیا تورم تولیدکننده ورق را برمی‌گرداند؟](https://dotcast.org/p/bozvcayr/2kzlo23wkt/){:target="_blank" rel="noopener"}
 - [هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی](https://dotcast.org/p/bozvcayr/i0nyocx2r5/){:target="_blank" rel="noopener"}
 - [چرا گزارش تورم نوامبر به نفع دلار تمام شد؟](https://dotcast.org/p/bozvcayr/pi9onwca6s/){:target="_blank" rel="noopener"}
-- [چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟](https://dotcast.org/p/bozvcayr/cnwclikt83/){:target="_blank" rel="noopener"}
 
 ---
 

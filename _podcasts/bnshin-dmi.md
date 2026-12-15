@@ -26,9 +26,9 @@ published: true
 شب ، هندزفری
 
 ## تازه‌ترین قسمت‌ها
+- [14- شب چهارم ( سرخ)](https://www.spreaker.com/episode/14-shb-chharm-srkh--77082530){:target="_blank" rel="noopener"}
+- [11- شب اول (سیاه)](https://www.spreaker.com/episode/11-shb-awl-syah--77081262){:target="_blank" rel="noopener"}
 - [دیگر گُمت نمی‌کنم](https://www.spreaker.com/episode/dygr-gumt-nmy-knm--75209302){:target="_blank" rel="noopener"}
-- [8-  و إنی أحبّک أنت](https://www.spreaker.com/episode/8-w-any-ahbk-ant--74574525){:target="_blank" rel="noopener"}
-- [7- فال شب یلدا](https://www.spreaker.com/episode/7-fal-shb-ylda--71827279){:target="_blank" rel="noopener"}
 
 ---
 

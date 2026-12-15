@@ -1,23 +1,28 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **15**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **20**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `40-hfth.md`
-- `filmolozhi.md`
-- `ghabcast-ghab-kst.md`
-- `glbang-shjrian.md`
-- `hailait.md`
-- `khsht-kham.md`
-- `mdir-sakht.md`
-- `mntgh-altir.md`
-- `mrkz-zrtshtian-kalifrnia.md`
-- `phzharh.md`
-- `podcast-bdahh.md`
-- `podcast-hsht-ktab-shrab-sphri.md`
-- `podcast-padtn.md`
-- `ro-bh-rah.md`
-- `roait-dron.md`
+- `aksprt-tak.md`
+- `anrzhi-gp.md`
+- `bdon-sansor-no-censorship.md`
+- `brd-brd.md`
+- `dastanhai-kotah-lili.md`
+- `dr-hlghh-rndan.md`
+- `gdar.md`
+- `gftgoi-shirin.md`
+- `gzidh-skhnan-aait-allh-sid-ali-mhmd-dstghib.md`
+- `ktab-kst.md`
+- `mjlh-i-dastani-bidar.md`
+- `podcast-almi-nksos.md`
+- `podcast-bshno.md`
+- `podcast-radio-bot.md`
+- `podcast-slam-hmsaih.md`
+- `podcast-talk-on.md`
+- `radio-msls.md`
+- `rah-aahng.md`
+- `skhnrani-astad-rayfi-por.md`
+- `xavradio-radio-zhao.md`
 
