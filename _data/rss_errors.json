@@ -120,11 +120,11 @@
     "rss": "https://anchor.fm/s/5586a8d0/podcast/rss"
   },
   "dmokrasi-drkar": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@democracydarkar/feed.xml"
   },
   "dmokrasi-drkar-plas": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@democracydarkarplus/feed.xml"
   },
   "dopamin": {
@@ -466,10 +466,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
