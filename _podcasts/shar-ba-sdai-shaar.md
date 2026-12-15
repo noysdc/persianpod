@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [سعدی | دیدار یار غایب](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2ac1159b-3d9b-45d3-8d41-155d94f88e31/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سیاوش کسرایی | باور](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4ded218c-08ef-493d-b2e3-c0a3e81a4d8d/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [حسین منزوی | خيال خام پلنگ من به سوي ماه پريدن بود](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e6951f1f-8715-4b86-a586-91ea4409e7cb/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [یدالله رویایی | میوه‌های ملال](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2a56182f-fb34-4b34-bbfa-e18eaadab53d/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [اقبال لاهوری | گر به تو افتدم نظر چهره به چهره رو به رو](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2e55d342-30aa-40be-8415-cdc8af0a90c9/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
 
