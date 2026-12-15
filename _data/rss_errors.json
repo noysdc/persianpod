@@ -240,7 +240,7 @@
     "rss": "https://aliazad.ir/feed/"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: HTTP 504 (Gateway Timeout) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "malino": {
@@ -432,7 +432,7 @@
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
   },
   "rikaori": {
-    "error": "RuntimeError: HTTP 504 (Gateway Timeout) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
