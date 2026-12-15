@@ -92,8 +92,8 @@
       0,
       1,
       0,
-      1,
       2,
+      1,
       1,
       1,
       2
@@ -8173,8 +8173,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0
     ],
     "status": "active"
@@ -109449,20 +109449,25 @@
   },
   "radio-hosh": {
     "avg_gap_days": 0.9,
-    "avg_length": 14,
-    "episodes": 56,
-    "eps_365": 56,
-    "eps_90": 56,
+    "avg_length": 15,
+    "episodes": 57,
+    "eps_365": 57,
+    "eps_90": 57,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T14:29:22Z",
-    "last_link": "https://share.transistor.fm/s/2cba8d1c",
-    "last_title": "‏‫LingSante-3.1-flash: هوش مصنوعی پزشکی Ant Group متن‌باز شد‬",
+    "last": "1405/09/24",
+    "last_at": "2026-12-15T12:17:11Z",
+    "last_link": "https://share.transistor.fm/s/8825e731",
+    "last_title": "‏‫OpenAI Skydive: ChatGPT حالا با سرعت بالا مک شما را کنترل می‌کند‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/8825e731/b80b7196.mp3",
+        "at": "2026-12-15T12:17:11Z",
+        "t": "‏‫OpenAI Skydive: ChatGPT حالا با سرعت بالا مک شما را کنترل می‌کند‬"
+      },
       {
         "a": "https://media.transistor.fm/2cba8d1c/f4b4af8c.mp3",
         "at": "2026-12-14T14:29:22Z",
@@ -109497,14 +109502,14 @@
         "a": "https://media.transistor.fm/f123c9d1/83a3b93a.mp3",
         "at": "2026-12-03T10:07:33Z",
         "t": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
-      },
-      {
-        "a": "https://media.transistor.fm/816c229e/e3a74c8c.mp3",
-        "at": "2026-12-02T10:05:06Z",
-        "t": "‏‫Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-15T12:17:11Z",
+        "link": "https://share.transistor.fm/s/8825e731",
+        "title": "‏‫OpenAI Skydive: ChatGPT حالا با سرعت بالا مک شما را کنترل می‌کند‬"
+      },
       {
         "at": "2026-12-14T14:29:22Z",
         "link": "https://share.transistor.fm/s/2cba8d1c",
@@ -109514,11 +109519,6 @@
         "at": "2026-12-10T09:18:35Z",
         "link": "https://share.transistor.fm/s/d685f132",
         "title": "‏‫ICEBERG: هوش مصنوعی MIT برای شناسایی مولکول‌های ناشناخته‬"
-      },
-      {
-        "at": "2026-12-09T07:19:09Z",
-        "link": "https://share.transistor.fm/s/3b4775c3",
-        "title": "‏‫Nano Banana 3؛ مدل تصویری جدید Google با لایه و پس‌زمینه شفاف‬"
       }
     ],
     "recent_30d": [
@@ -109533,7 +109533,7 @@
       0,
       0,
       35,
-      21
+      22
     ],
     "status": "active"
   },
@@ -113987,8 +113987,8 @@
       0,
       0,
       2,
-      0,
       1,
+      0,
       1,
       1,
       11,
