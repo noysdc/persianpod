@@ -4408,8 +4408,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -5741,8 +5741,8 @@
       0,
       0,
       0,
-      5,
-      7,
+      6,
+      6,
       7,
       5,
       8,
@@ -11848,14 +11848,14 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       0,
       0,
       0,
       0,
       0,
-      3,
-      5,
+      4,
+      4,
       3,
       0,
       0,
@@ -17331,8 +17331,8 @@
       3,
       0,
       1,
-      4,
-      3,
+      5,
+      2,
       7,
       9,
       5,
@@ -49211,8 +49211,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      3,
+      3,
       2,
       2,
       4
@@ -54923,19 +54923,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 732,
-    "eps_365": 608,
-    "eps_90": 203,
+    "episodes": 733,
+    "eps_365": 609,
+    "eps_90": 204,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/24",
-    "last_at": "2026-12-15T17:00:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b213d3d69e72c235a0b5929",
-    "last_title": "آخرین هدیه -2026 - بخش ششم",
+    "last_at": "2026-12-15T17:30:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b213dfeea3ac8f2e3347e76",
+    "last_title": "آخرین هدیه -2026 - بخش هفتم",
     "max_length": 40,
-    "median_length": 17,
+    "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b213dfeea3ac8f2e3347e76/media.mp3",
+        "at": "2026-12-15T17:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797340576218-4dc7fb41-addd-4678-91e8-86a229d6a398.jpeg",
+        "t": "آخرین هدیه -2026 - بخش هفتم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b213d3d69e72c235a0b5929/media.mp3",
         "at": "2026-12-15T17:00:00Z",
@@ -54977,15 +54983,15 @@
         "at": "2026-12-14T16:16:05Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797264952681-0ab212dd-6752-460b-9603-ed4918d046fb.jpeg",
         "t": "معرفی کتاب - آخرین هدیه - 2026"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b1e903c8a6c47888d259469/media.mp3",
-        "at": "2026-12-13T18:23:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797165421105-7299b840-3e3a-4d5e-b46f-44c31a1d4175.jpeg",
-        "t": "تجربه م از خوندن کتاب من و تو دوباره و دوباره  دوباره - 2026"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-15T17:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797340576218-4dc7fb41-addd-4678-91e8-86a229d6a398.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b213dfeea3ac8f2e3347e76",
+        "title": "آخرین هدیه -2026 - بخش هفتم"
+      },
       {
         "at": "2026-12-15T17:00:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797340301345-9a9b90f2-3913-43d5-9bce-ae3369171839.jpeg",
@@ -54997,27 +55003,21 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797323035523-531298df-ca7c-4436-9bac-55c278cd67f6.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b213ba54c6a68c8d74363d2",
         "title": "آخرین هدیه -2026 - بخش پنجم"
-      },
-      {
-        "at": "2026-12-14T18:01:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797265310329-a8ddf383-4cd6-4b68-b6f0-3ef9d03c52df.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2017d29768621b5fa90a98",
-        "title": "آخرین هدیه -2026 - بخش چهارم"
       }
     ],
     "recent_30d": [
-      124,
-      60,
-      8,
+      123,
+      61,
+      7,
       0,
       0,
       27,
       60,
       62,
       56,
-      61,
-      65,
-      77
+      62,
+      64,
+      78
     ],
     "status": "active"
   },
@@ -84966,7 +84966,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -133489,8 +133489,8 @@
       0,
       5,
       3,
-      0,
-      6,
+      1,
+      5,
       5
     ],
     "status": "active"
@@ -137237,8 +137237,8 @@
       0,
       0,
       20,
-      125,
-      232,
+      126,
+      231,
       13
     ],
     "status": "active"
