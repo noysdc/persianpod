@@ -25,10 +25,9 @@ published: true
 فربد قطبى هستم يه ديجيتال ماركتر عاشق يادگيرى در پادکست های اکسپرت تاک با متخصصین تجربیات مون رو در حوزه دیجیتال‌مارکتینگ، کسب و کار، استارتاپ ها، منابع انسانی و زندگی به اشتراك ميزاریم
 
 ## تازه‌ترین قسمت‌ها
-
-- چرا نباید دیجیتال مارکتر بشیم؟-گپ و گفت با متخصصین دیجیتال مارکتینگ
-- چجوری یک تیم دیجیتال مارکتینگ تشکیل بدیم؟ - گپ و گفت با محمد خادم الفقرا
-- نکات کلیدی گوگل ادز برای کسب و کارهای کوچک -گپ و گفت با هاتف تالویی
+- [EP 43| Iman Ghazizadeh| Senior Digital Marketing Analyst- تجربه کاریابی و زندگی درآمریکا](https://s3.castbox.fm/43/30/76/953ada4607bbd65b8170f73c88.mp3){:target="_blank" rel="noopener"}
+- [EP 42| Mehran Ghorbani| Software Engineer- تجربه کاریابی و زندگی درآلمان](https://s3.castbox.fm/f4/5e/b5/a628fb4ace80d58574c6ef6b84.mp3){:target="_blank" rel="noopener"}
+- [EP 41| Arina MalekanFard | Human Resources Data Analyst -](https://s3.castbox.fm/b0/88/c6/0b8492454181debbac658a14ff.mp3){:target="_blank" rel="noopener"}
 
 ---
 

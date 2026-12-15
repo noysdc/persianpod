@@ -26,10 +26,9 @@ published: true
 .اینجا پناهگاه امن قصه هاست. پناهگاه جایی است که داستانهای ما به هم گره می خورندبرای حمابت از ما و پادکستمون،‌ ما رو با دیکران به اشتراک بگذارید و اکر خواستید کمک مالی داشته باشید به لینک زیر مراجعه فرمایید. حمایت از ما کاملا اختیاری است.https://hamibash.com/shirinstyle
 
 ## تازه‌ترین قسمت‌ها
-
 - [پناه بر آدمیزاد](https://www.spreaker.com/episode/pnah-br-admyzad--73308531){:target="_blank" rel="noopener"}
-- [پناه بر أدمیزاد](https://www.spreaker.com/episode/pnah-br-admyzad--73254345){:target="_blank" rel="noopener"}
-- [اجرای زنده پناهگاه](https://shows.acast.com/shirinstyle/episodes/6a297b77518f9f10eb82c3dc){:target="_blank" rel="noopener"}
+- [پناه بر خودزنی](https://www.spreaker.com/episode/pnah-br-khwdzny--73167305){:target="_blank" rel="noopener"}
+- [پناه بر طبیعت](https://www.spreaker.com/episode/pnah-br-tby-t--73167308){:target="_blank" rel="noopener"}
 
 ---
 

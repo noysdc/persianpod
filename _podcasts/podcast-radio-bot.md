@@ -27,7 +27,6 @@ published: true
 رادیو بوت، به بهانه تکنولوژی
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیوبوت شماره سی و پنج](https://podcasters.spotify.com/pod/show/radioboot/episodes/ep-e32dh60){:target="_blank" rel="noopener"}
 - [رادیوبوت شماره سی و چهار](https://podcasters.spotify.com/pod/show/radioboot/episodes/ep-e32dgtl){:target="_blank" rel="noopener"}
 - [رادیوبوت شماره سی و سه](https://podcasters.spotify.com/pod/show/radioboot/episodes/ep-e32dg9v){:target="_blank" rel="noopener"}

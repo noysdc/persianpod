@@ -26,7 +26,6 @@ published: true
 آن‌سوی هیاهــــــــــــــــــــــو
 
 ## تازه‌ترین قسمت‌ها
-
 - [جرات ادامه دادن یا امید رسیدن](https://podcasters.spotify.com/pod/show/ali-fatehi1/episodes/ep-e3n9f8t){:target="_blank" rel="noopener"}
 - [جنبش سبز؛ از خیابان تا حافظه](https://podcasters.spotify.com/pod/show/ali-fatehi1/episodes/ep-e3u2cmv){:target="_blank" rel="noopener"}
 - [حکومت، جنگ و رضایت عمومی](https://podcasters.spotify.com/pod/show/ali-fatehi1/episodes/ep-e3u47eu){:target="_blank" rel="noopener"}

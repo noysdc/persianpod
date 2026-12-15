@@ -25,10 +25,9 @@ published: true
 پادکستی در خصوص گپ‌های حوزه‌ی انرژی We fill the gaps... #EnergyGap
 
 ## تازه‌ترین قسمت‌ها
-
-- MarketGap S03E09
-- MarketGap S03E08
-- MarketGap S03E07
+- [MarketGap S03E09](https://s3.castbox.fm/27/0b/de/83cdac41deb17cff0c2120219d.mp3){:target="_blank" rel="noopener"}
+- [MarketGap S03E08](https://s3.castbox.fm/1a/0a/d1/b29a574ed5a9d623f180ddf7be.mp3){:target="_blank" rel="noopener"}
+- [MarketGap S03E07](https://s3.castbox.fm/2a/02/72/1d48c141c9a0f084852d15555d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

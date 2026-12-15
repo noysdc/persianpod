@@ -27,7 +27,6 @@ published: true
 همه حرف هایی برای گفتن و شنیدن داریم. بی آن که با قیچی به جان خود و کلاممان بیفتیم، حرف بزنیم! It must be such a relief to be able to talk with your naked mind and soul in this hypocritical world of ours! So here we go!
 
 ## تازه‌ترین قسمت‌ها
-
 - [Here goes nothing!](https://podcasters.spotify.com/pod/show/golnaztavakolian/episodes/Here-goes-nothing-e1jqgqn){:target="_blank" rel="noopener"}
 - [Take a break from social media! Part one](https://podcasters.spotify.com/pod/show/golnaztavakolian/episodes/Take-a-break-from-social-media--Part-one-e1fe3gs){:target="_blank" rel="noopener"}
 - [No more movies please!](https://podcasters.spotify.com/pod/show/golnaztavakolian/episodes/No-more-movies-please-e1cv9f9){:target="_blank" rel="noopener"}

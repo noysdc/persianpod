@@ -25,7 +25,6 @@ published: true
 من سپیده هستم و «بِشنو» زاده‌ی عشق من به غرق شدن در دنیای ادبیات است. در اینجا آنچه که خوانده و دوست می‌دارم را با شما به اشتراک خواهم گذاشت.
 
 ## تازه‌ترین قسمت‌ها
-
 - [رضا دلدار نیک](https://podcasters.spotify.com/pod/show/beshnopodcast/episodes/ep-egju9q){:target="_blank" rel="noopener"}
 - [همه باید فمینیست باشیم - بخش سیزده تا پانزده](https://podcasters.spotify.com/pod/show/beshnopodcast/episodes/--edpjv2){:target="_blank" rel="noopener"}
 - [همه باید فمینیست باشیم - بخش ده تا دوازده](https://podcasters.spotify.com/pod/show/beshnopodcast/episodes/--edfu85){:target="_blank" rel="noopener"}

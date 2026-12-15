@@ -26,10 +26,9 @@ published: true
 داستانهای کوتاه لیلی
 
 ## تازه‌ترین قسمت‌ها
-
 - [مراسم خاکسپاری همراه با رقص](https://podcasters.spotify.com/pod/show/leili-bahadori/episodes/ep-e1dmtdh){:target="_blank" rel="noopener"}
-- [خاکسپاری همراه با رقص](https://anchor.fm/leili-bahadori/episodes/ep-e1d2j0h){:target="_blank" rel="noopener"}
 - [خلاقیت یک زن کار آفرین](https://podcasters.spotify.com/pod/show/leili-bahadori/episodes/ep-e1cvrp4){:target="_blank" rel="noopener"}
+- [ناپدید شدن اشخاص در کشور ژاپن](https://podcasters.spotify.com/pod/show/leili-bahadori/episodes/ep-e1coq8l){:target="_blank" rel="noopener"}
 
 ---
 

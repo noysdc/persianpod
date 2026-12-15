@@ -5,24 +5,24 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `aksprt-tak.md`
-- `anrzhi-gp.md`
-- `bdon-sansor-no-censorship.md`
-- `brd-brd.md`
-- `dastanhai-kotah-lili.md`
-- `dr-hlghh-rndan.md`
-- `gdar.md`
-- `gftgoi-shirin.md`
-- `gzidh-skhnan-aait-allh-sid-ali-mhmd-dstghib.md`
-- `ktab-kst.md`
-- `mjlh-i-dastani-bidar.md`
-- `podcast-almi-nksos.md`
-- `podcast-bshno.md`
-- `podcast-radio-bot.md`
-- `podcast-slam-hmsaih.md`
-- `podcast-talk-on.md`
-- `radio-msls.md`
-- `rah-aahng.md`
-- `skhnrani-astad-rayfi-por.md`
-- `xavradio-radio-zhao.md`
+- `adl-joian.md`
+- `astadiom.md`
+- `bamdad-no.md`
+- `chlh-i-dastan.md`
+- `kadr-galri-kadrkst-cadregallery-cadrecast.md`
+- `ktab-p-z.md`
+- `ktab-soti-chgonh-nmirim.md`
+- `mjlh-shnidari-nbsht.md`
+- `mscast-am-as-kst.md`
+- `podcast-bsiar-hm-khob.md`
+- `podcast-doshnbh-ha-ba-kodkt.md`
+- `podcast-fotbali-fotimo.md`
+- `podcast-mdonak.md`
+- `podcast-mhdi-sfaii.md`
+- `podcast-moj-msbt.md`
+- `radio-hich-kidz.md`
+- `shorms.md`
+- `srzmin-lbkhnd.md`
+- `yekloser-ik-lozr.md`
+- `zng-ansha.md`
 
