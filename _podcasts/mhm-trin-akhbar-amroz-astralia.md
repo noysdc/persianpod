@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [چالش وولورس برای پر کردن قفسه‌هایش با با نزدیک شدن به کریسمس](https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-struggles-to-keep-shelves-stocked-as-christmas-approaches/v99mxv6pf){:target="_blank" rel="noopener"}
+- [حمله سایبری به وولورس؛ بحران کمبود مواد غذایی در استرالیا و زیان ۱۸۰ میلیون دلاری](https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-cyberattack-180-million-in-lost-sales-as-food-shortages-hit-australia/iccrl4h06){:target="_blank" rel="noopener"}
 - [استرالیا یاد ۱۶ قربانی حمله تروریستی بوندای را در نخستین سالگرد آن گرامی می دارد](https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-marks-first-anniversary-of-bondi-terror-attack-as-world-leaders-meet-for-tense-g20-summit-in-miami/e2k5hhyrb){:target="_blank" rel="noopener"}
-- [انتشار گزارش میان‌سال بودجه دولت فدرال استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-government-unveils-its-mid-year-budget-update/0m6fy06q6){:target="_blank" rel="noopener"}
-- [صرفه جویی بی سابقه در بودجه استرالیا، موج حملات سایبری و پایان دوران نتانیاهو در اسرائیل](https://www.sbs.com.au/language/persian/fa/podcast-episode/record-budget-savings-a-cyber-attack-wave-and-the-end-of-the-netanyahu-era/nqmuaol3c){:target="_blank" rel="noopener"}
 
 ---
 
