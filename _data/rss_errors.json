@@ -187,6 +187,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.pod.co/hese-khob"
   },
+  "hsin-mnzoi": {
+    "error": "ParseError: no element found: line 1, column 0",
+    "rss": "https://shenoto.net/service/api/feed/Hossein-Monzavi"
+  },
   "hzar-o-sd-oazhh-ro-hzm-kn-ba-jimz-gobble-down-1100-with": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/496b86b0/podcast/rss"
@@ -474,6 +478,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "simin-bhbhani": {
+    "error": "ParseError: no element found: line 1, column 0",
+    "rss": "https://shenoto.net/service/api/feed/Simin-Behbehani"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
