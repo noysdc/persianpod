@@ -187,10 +187,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/496b86b0/podcast/rss"
   },
-  "idallh-roiaii": {
-    "error": "ParseError: no element found: line 1, column 0",
-    "rss": "https://shenoto.net/service/api/feed/Yadollah-Royaei"
-  },
   "interpretation-of-quran-with-ali-behzadnia-tfsir-soti": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.alibehzadnia.com'. (_ssl.c:1011)>",
     "rss": "https://www.alibehzadnia.com/audio/podcast.rss"
@@ -266,10 +262,6 @@
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
-  },
-  "mhnds-khradpor": {
-    "error": "ParseError: unclosed CDATA section: line 176, column 0",
-    "rss": "http://kharradpour.com/category/ms-project/feed/"
   },
   "mhsolat-danlodi": {
     "error": "RuntimeError: HTTP 509 (Bandwidth Limit Exceeded) با UA «PersianPodBot/1.0 (+…»",
@@ -482,6 +474,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shar-o-ghsh-khoani": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
