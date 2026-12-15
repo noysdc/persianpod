@@ -319,9 +319,17 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
   },
+  "podcast-dats": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://rss.audiyacreators.one/cmirr88fetztwmiq39efe"
+  },
   "podcast-farsi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/5cf6cc94/podcast/rss"
+  },
+  "podcast-farsi-fikshn-fiction-podcast": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
