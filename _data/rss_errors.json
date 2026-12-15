@@ -179,10 +179,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.pod.co/hese-khob"
   },
-  "hsin-mnzoi": {
-    "error": "ParseError: no element found: line 1, column 0",
-    "rss": "https://shenoto.net/service/api/feed/Hossein-Monzavi"
-  },
   "hzar-o-sd-oazhh-ro-hzm-kn-ba-jimz-gobble-down-1100-with": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/496b86b0/podcast/rss"
@@ -420,7 +416,7 @@
     "rss": "http://namlik.me/rss/218"
   },
   "radio-starh-radio-setare": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
     "rss": "https://www.radiosetare.com/feed/podcast/radiosetare/"
   },
   "radio-tion": {
@@ -434,10 +430,6 @@
   "radioni": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
-  },
-  "rdram": {
-    "error": "ParseError: no element found: line 1, column 0",
-    "rss": "https://shenoto.net/service/api/feed/REDRUM"
   },
   "rikaori": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
