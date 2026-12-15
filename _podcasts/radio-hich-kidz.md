@@ -27,10 +27,9 @@ published: true
 رادیو هیچ کیدز، پادکست رادیوئی مجموعه منجنیق است
 
 ## تازه‌ترین قسمت‌ها
-
+- [پادکست پیچ | شماره‌ی دوازده | رویای گذار](https://podcasters.spotify.com/pod/show/hichkids/episodes/ep-e3q1qac){:target="_blank" rel="noopener"}
+- [پادکست پیچ | شماره‌ی ده | جنگ با ما چه کرد؟](https://podcasters.spotify.com/pod/show/hichkids/episodes/ep-e3jm3f4){:target="_blank" rel="noopener"}
 - [پادکست پیچ | شماره‌ی هشت | جنگ علیه زنان: خشونت ساختارمند و مقاومت از پایین](https://podcasters.spotify.com/pod/show/hichkids/episodes/ep-e2lq3cl){:target="_blank" rel="noopener"}
-- [پادکست پیچ | شماره‌ی هفت | گپ از چپ : قیام ژینا - تکینگی، تقاطع، تداوم](https://podcasters.spotify.com/pod/show/hichkids/episodes/--e2i7gat){:target="_blank" rel="noopener"}
-- [پادکست پیچ | شماره‌ی شش | گپ از چپ: ما همه با هم...؟](https://podcasters.spotify.com/pod/show/hichkids/episodes/ep-e2bpqoh){:target="_blank" rel="noopener"}
 
 ---
 

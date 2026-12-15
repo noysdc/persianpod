@@ -27,10 +27,9 @@ published: true
 در این پادکست میزبان افرادی هستیم که بدون ترس از قضاوت شدن، صادقانه، شفاف و بدون سانسور درباره شکست‌های خودشون صحبت میکنن. این پادکست روایت باختن‌ها، نرسیدن‌ها و نشدن‌هاست. شکست‌هایی که نقطه عطف زندگی آدم‌ها بودن.
 
 ## تازه‌ترین قسمت‌ها
-
-- [لوزر 36 - محمد (دعوت)](https://shows.acast.com/yekloser-/episodes/66cc74e91aad6cbae9d7aa24){:target="_blank" rel="noopener"}
-- [لوزر 34 - فریبا](https://shows.acast.com/yekloser-/episodes/66cc70c51aad6cbae9d69026){:target="_blank" rel="noopener"}
-- [لوزر 33 - ساناز](https://shows.acast.com/yekloser-/episodes/66cc6b5b75ce4cc6b93b82a6){:target="_blank" rel="noopener"}
+- [روایت امیّد](https://shows.acast.com/yekloser-/episodes/6ac8b5c63b41843137223276){:target="_blank" rel="noopener"}
+- [درنگی در قسمت "پاپیون"](https://shows.acast.com/yekloser-/episodes/6a524c348716ffeabe246cd1){:target="_blank" rel="noopener"}
+- [پاپیون](https://shows.acast.com/yekloser-/episodes/6a3e66e70ad3211686eedc61){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 گروه وکلای عدل جویان امین صدر با هدف ارائه مشاوره حقوقی تخصصی توسط وکلای پایه یک دادگستری، افتخار قبول وکالت صدها پرونده حقوقی، کیفری، خانوادگی، ملکی، ثبتی و ... را دارد
 
 ## تازه‌ترین قسمت‌ها
-
+- [شرایط وکالت بلاعزل در طلاق و حق طلاق زن](https://adljooyan.com/%d9%88%da%a9%d8%a7%d9%84%d8%aa-%d8%a8%d9%84%d8%a7%d8%b9%d8%b2%d9%84-%d8%af%d8%b1-%d8%b7%d9%84%d8%a7%d9%82/){:target="_blank" rel="noopener"}
+- [وکیل فروش مال غیر ، نحوه شکایت و نمونه رای](https://adljooyan.com/%d9%88%da%a9%db%8c%d9%84-%d9%81%d8%b1%d9%88%d8%b4-%d9%85%d8%a7%d9%84-%d8%ba%db%8c%d8%b1-%d8%8c-%d8%b4%da%a9%d8%a7%db%8c%d8%aa-%d9%81%d8%b1%d9%88%d8%b4-%d9%85%d8%a7%d9%84-%d8%ba%db%8c%d8%b1-%d8%8c/){:target="_blank" rel="noopener"}
 - [مجازات مدیریت سایت های شرط بندی](https://adljooyan.com/%d9%85%d8%ac%d8%a7%d8%b2%d8%a7%d8%aa-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%b3%d8%a7%db%8c%d8%aa-%d9%87%d8%a7%db%8c-%d8%b4%d8%b1%d8%b7-%d8%a8%d9%86%d8%af%db%8c/){:target="_blank" rel="noopener"}
-- [اهمیت داشتن کد ثنا](https://adljooyan.com/%d8%a7%d9%87%d9%85%db%8c%d8%aa-%d8%af%d8%a7%d8%b4%d8%aa%d9%86-%da%a9%d8%af-%d8%ab%d9%86%d8%a7/){:target="_blank" rel="noopener"}
-- [استثناعات ممنوع الخروجی](https://adljooyan.com/%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%b9%d8%a7%d8%aa-%d9%85%d9%85%d9%86%d9%88%d8%b9-%d8%a7%d9%84%d8%ae%d8%b1%d9%88%d8%ac%db%8c/){:target="_blank" rel="noopener"}
 
 ---
 

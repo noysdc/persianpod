@@ -26,7 +26,6 @@ published: true
 خوانش کتاب هایی در مورد سوگ، مرگ و زندگی
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل 33- درس‌هایی که فقط فقدان می‌دهد](https://shows.acast.com/ketabpaz/episodes/33){:target="_blank" rel="noopener"}
 - [فصل 32 - کتاب‌هایی که جواب ندادند](https://shows.acast.com/ketabpaz/episodes/32){:target="_blank" rel="noopener"}
 - [فصل 31 -وقتی درمانگر، بیمار خودش می‌شود](https://shows.acast.com/ketabpaz/episodes/31){:target="_blank" rel="noopener"}

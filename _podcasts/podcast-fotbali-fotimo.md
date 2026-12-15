@@ -26,10 +26,9 @@ published: true
 به پادکست فوتبالی فوتیمو خوش آمدید. در این پادکست هر هفته یک روایت جذاب فوتبالی را با هم مرور می‌کنیم و درباره مهم‌ترین رویدادهای هفته گپ می‌زنیم. تهیه کنندگان: شهریار نوبهار، روزبه پناهی، اردلان کاظمی
 
 ## تازه‌ترین قسمت‌ها
-
 - [Footeamo E35](https://podcasters.spotify.com/pod/show/footeamo/episodes/Footeamo-E35-e1dhubr){:target="_blank" rel="noopener"}
 - [Footeamo E34](https://podcasters.spotify.com/pod/show/footeamo/episodes/Footeamo-E34-e1dhud3){:target="_blank" rel="noopener"}
-- [Footeamo E33](https://podcasters.spotify.com/pod/show/footeamo/episodes/Footeamo-E33-e1dhucp){:target="_blank" rel="noopener"}
+- [Footeamo E32](https://podcasters.spotify.com/pod/show/footeamo/episodes/Footeamo-E32-e1dhubo){:target="_blank" rel="noopener"}
 
 ---
 

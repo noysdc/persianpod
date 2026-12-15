@@ -26,7 +26,6 @@ published: true
 چله‌ی داستان . . تصمیم گرفتیم در این روزهایی که خواسته و ناخواسته باید در خانه بمانیم، به مدت چهل شب، هر شب یک داستان کوتاه، یک روایت و یا یک سفرنامه را بخوانیم و با شما به اشتراک بذاریم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چله‌ی داستان | شب سی و پنجم | خرچنگ | قسمت دوم](https://podcasters.spotify.com/pod/show/poliino/episodes/ep-ed2ga0){:target="_blank" rel="noopener"}
 - [چله‌ی داستان | شب سی و چهارم | خرچنگ | قسمت اول](https://podcasters.spotify.com/pod/show/poliino/episodes/ep-ed0ha3){:target="_blank" rel="noopener"}
 - [چله‌ی داستان | شب سی و سوم | تا حالا عکاس کشته‌ای؟](https://podcasters.spotify.com/pod/show/poliino/episodes/ep-ed0h4p){:target="_blank" rel="noopener"}

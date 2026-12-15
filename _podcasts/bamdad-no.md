@@ -27,7 +27,6 @@ published: true
 با درودی فراوان پرستو قاسمی هستم ، کارشناس ارشد تئاتر و پژوهشگر. هدف از راه اندازی این ظرفیت فرهنگی، ایجاد فضایی چند وجهی است ،تحت عنوان «بامداد نو» که بتوان از رهگذر آن مضامین و مفاهیمی ساخته و پرداخته شود که به شناخت ضرورت های فرهنگی و اجتماعی منجر شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [شاهنامه ی فردوسی](https://tehranpodcast.ir/%d8%b4%d8%a7%d9%87%d9%86%d8%a7%d9%85%d9%87-%db%8c-%d9%81%d8%b1%d8%af%d9%88%d8%b3%db%8c/){:target="_blank" rel="noopener"}
 - [فرهنگ](https://tehranpodcast.ir/%d9%81%d8%b1%d9%87%d9%86%da%af/){:target="_blank" rel="noopener"}
 - [تاتر درمانی](https://tehranpodcast.ir/%d8%aa%d8%a7%d8%aa%d8%b1-%d8%af%d8%b1%d9%85%d8%a7%d9%86%db%8c/){:target="_blank" rel="noopener"}

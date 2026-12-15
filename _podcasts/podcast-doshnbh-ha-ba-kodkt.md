@@ -26,10 +26,9 @@ published: true
 کودکِت، یک مجله اینترنتی است. هر هفته در روزهای دوشنبه، یک چالش در اینستاگرام کودکت برای والدین مطرح می شود و متخصصین حوزه کودک به این چالش پاسخ می‌دهند. پاسخ ها را در پادکست دوشنبه ها با کودکت بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت سی و پنج - حرف زدن در مورد نمادهای خیالی مانند فرشته مهربان](https://anchor.fm/koodaket/episodes/--eakku9){:target="_blank" rel="noopener"}
-- [قسمت سی و چهار - مراقبت از کودک در محیط بیرون از خانه](https://anchor.fm/koodaket/episodes/--eakkr2){:target="_blank" rel="noopener"}
-- [قسمت سی و سه- آموزش بخشیدن و تقسیم کردن به کودک](https://anchor.fm/koodaket/episodes/--eaivka){:target="_blank" rel="noopener"}
+- [قسمت سی و پنج - حرف زدن در مورد نمادهای خیالی مانند فرشته مهربان](https://podcasters.spotify.com/pod/show/koodaket/episodes/--eakku9){:target="_blank" rel="noopener"}
+- [قسمت سی و چهار - مراقبت از کودک در محیط بیرون از خانه](https://podcasters.spotify.com/pod/show/koodaket/episodes/--eakkr2){:target="_blank" rel="noopener"}
+- [قسمت سی و سه- آموزش بخشیدن و تقسیم کردن به کودک](https://podcasters.spotify.com/pod/show/koodaket/episodes/--eaivka){:target="_blank" rel="noopener"}
 
 ---
 

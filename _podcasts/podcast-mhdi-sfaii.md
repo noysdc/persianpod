@@ -26,10 +26,9 @@ published: true
 محتوای تاثیرگذار با صدایی خاصمهدی صفاییInsta : mehdi_safaei_sadeghTelegram channel : mehdisafaei98
 
 ## تازه‌ترین قسمت‌ها
-
-- [عشق در یک نگاه](https://anchor.fm/mahdi-safaei/episodes/ep-eu7bm0){:target="_blank" rel="noopener"}
-- [ولنتاین](https://anchor.fm/mahdi-safaei/episodes/ep-eqcbjf){:target="_blank" rel="noopener"}
-- [زندگی](https://anchor.fm/mahdi-safaei/episodes/ep-eqa3fu){:target="_blank" rel="noopener"}
+- [عشق در یک نگاه](https://podcasters.spotify.com/pod/show/mahdi-safaei/episodes/ep-eu7bm0){:target="_blank" rel="noopener"}
+- [ولنتاین](https://podcasters.spotify.com/pod/show/mahdi-safaei/episodes/ep-eqcbjf){:target="_blank" rel="noopener"}
+- [زندگی](https://podcasters.spotify.com/pod/show/mahdi-safaei/episodes/ep-eqa3fu){:target="_blank" rel="noopener"}
 
 ---
 

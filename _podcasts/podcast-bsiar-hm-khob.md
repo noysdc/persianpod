@@ -26,8 +26,7 @@ published: true
 پادکستی درباره موضوعات علمی، اقتصادی، اجتماعی، فرهنگی، برای آنانکه می‌خواهند صداهایی متفاوت بشنوند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [بزرگ‌ترین خطری که تمدن بشری را تهدید می‌کند چیست؟ بخش چهارم Episode Notes* (1414/4000) • برخی نظریه‌پردازان چنین گمانه‌زنی کرده‌اند که خانوا](https://rss.com/podcasts/besiyarhamkhoobpodcast/2313735){:target="_blank" rel="noopener"}
+- [بزرگ‌ترین خطری که تمدن بشری را تهدید می‌کند چیست؟  بخش چهارم Episode Notes*  (1414/4000) • برخی نظریه‌پردازان چنین گمانه‌زنی کرده‌اند که خانواده هسته‌ای که از ی](https://rss.com/podcasts/besiyarhamkhoobpodcast/2313735){:target="_blank" rel="noopener"}
 - [بزرگترین خطری که تمدن بشری را تهدید می‌کند، چیست؟ بخش سوم](https://rss.com/podcasts/besiyarhamkhoobpodcast/2302331){:target="_blank" rel="noopener"}
 - [بزرگترین خطری که بشریت را تهدید می‌کند، چیست؟ بخش دوم](https://rss.com/podcasts/besiyarhamkhoobpodcast/2288750){:target="_blank" rel="noopener"}
 

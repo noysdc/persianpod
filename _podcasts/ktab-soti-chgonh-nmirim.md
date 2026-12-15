@@ -25,10 +25,9 @@ published: true
 یادداشت هایی در ستایش زندگی.اثر نادیا شه مهر
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت 33 (پایان) . وَ مرگ...](https://anchor.fm/ladan-ch/episodes/33-e172p26){:target="_blank" rel="noopener"}
-- [قسمت 32. Run baby Run](https://anchor.fm/ladan-ch/episodes/32--Run-baby-Run-e16vqbq){:target="_blank" rel="noopener"}
-- [قسمت 31. اَندوه](https://anchor.fm/ladan-ch/episodes/31-e16ru6e){:target="_blank" rel="noopener"}
+- [شازده کوچولو🤴. پایان (آخر)](https://podcasters.spotify.com/pod/show/ladan-ch/episodes/ep-e24pb91){:target="_blank" rel="noopener"}
+- [شازده کوچولو🤴. 27 پایان (1)](https://podcasters.spotify.com/pod/show/ladan-ch/episodes/27--1-e24pb3m){:target="_blank" rel="noopener"}
+- [شازده کوچولو🤴. 25](https://podcasters.spotify.com/pod/show/ladan-ch/episodes/25-e24paik){:target="_blank" rel="noopener"}
 
 ---
 

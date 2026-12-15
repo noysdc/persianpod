@@ -26,7 +26,6 @@ published: true
 در ام اس کست از ام اس صحبت می کنیم یک گفت و گوی کاملا تخصصیبا حضور دکتر ایمان ادیبی(فلوشیپ ام اس)-هیئت علمی دانشگاه علوم پزشکی اصفهان
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 34: Aging in MS](https://dotcast.org/p/MSCAST/x6cdxw8ljh/){:target="_blank" rel="noopener"}
 - [Episode 33: Journal watch - 2022 highlights](https://dotcast.org/p/MSCAST/mxv8dap3lp/){:target="_blank" rel="noopener"}
 - [Episode 32: Journal watch - 2022 highlights](https://dotcast.org/p/MSCAST/5m6v9mxw8l/){:target="_blank" rel="noopener"}

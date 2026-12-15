@@ -26,7 +26,6 @@ published: true
 کادر گالری، یک گالری تخصصی عکاسی است که به صورت آنلاین فعالیت می کند. در بخش مجله این سایت بصورت ماهیانه یک پادکست(کادرکست) بصورت تخصصی در زمینه عکاسی هنری منتشر می‌شود. https://cadregallery.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود 33: دیگری در قاب، نگاهی به عکاسی قوم نگاری](https://podcasters.spotify.com/pod/show/cadregallery/episodes/33-e36f89q){:target="_blank" rel="noopener"}
 - [اپیزود 32: عکاسی مفهومی و الویت ایده](https://podcasters.spotify.com/pod/show/cadregallery/episodes/32-e32eocq){:target="_blank" rel="noopener"}
 - [اپیزود 31: بررسی تحولات عکاسی مد در گذر زمان](https://podcasters.spotify.com/pod/show/cadregallery/episodes/31-e3017ah){:target="_blank" rel="noopener"}

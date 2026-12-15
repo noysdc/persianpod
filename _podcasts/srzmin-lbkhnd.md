@@ -27,7 +27,6 @@ published: true
 قصه‌های سرزمین لبخند برای کودکان و نوجوانان با صدای شیرین بهرام شاه محمدلو (آقای حکایتی)
 
 ## تازه‌ترین قسمت‌ها
-
 - [عروسک دریایی - قصه کودکانه](https://shenoto.com/album/podcast/1225575/%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%20%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C%20-%20%D9%82%D8%B5%D9%87%20%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87){:target="_blank" rel="noopener"}
 - [دوستی - قصه کودکانه](https://shenoto.com/album/podcast/941391/%D8%AF%D9%88%D8%B3%D8%AA%DB%8C%20-%20%D9%82%D8%B5%D9%87%20%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87){:target="_blank" rel="noopener"}
 - [شادی کوچک - قصه کودکانه](https://shenoto.com/album/podcast/323810/%D8%B4%D8%A7%D8%AF%DB%8C%20%DA%A9%D9%88%DA%86%DA%A9%20-%20%D9%82%D8%B5%D9%87%20%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87){:target="_blank" rel="noopener"}

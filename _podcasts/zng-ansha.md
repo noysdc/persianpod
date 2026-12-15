@@ -25,10 +25,9 @@ published: true
 صفحه اینستاگرام ما را دنبال کنید instagram.com/zang_e_ensha کانال تلگرام ما : t.me/zang_e_ensha
 
 ## تازه‌ترین قسمت‌ها
-
-- موضوع سی و پنجم : تبلیغات
-- موضوع سی و چهارم : سانسور
-- موضوع سی و سوم : نابرده رنج
+- [موضوع سی و پنجم : تبلیغات](https://s3.castbox.fm/b4/5d/0e/0e0ee7476880de6f772454d140.mp3){:target="_blank" rel="noopener"}
+- [موضوع سی و چهارم : سانسور](https://s3.castbox.fm/5a/3c/ae/71bd004e60a4f735e2b19b1276.mp3){:target="_blank" rel="noopener"}
+- [موضوع سی و سوم : نابرده رنج](https://s3.castbox.fm/b5/df/f6/017d914c82aeb24e31c3db4d95.mp3){:target="_blank" rel="noopener"}
 
 ---
 
