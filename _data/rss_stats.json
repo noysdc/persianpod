@@ -5006,7 +5006,7 @@
     "last_link": "https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=1",
     "last_title": "شب سی و هشتم _ افسانه هزار و یک شب",
     "max_length": 25,
-    "median_length": 23,
+    "median_length": 24,
     "min_length": 9,
     "play": [
       {
@@ -129725,21 +129725,26 @@
     "status": "stopped"
   },
   "shokhi-ba-tarikh": {
-    "avg_gap_days": 8.6,
+    "avg_gap_days": 8.5,
     "avg_length": 30,
-    "episodes": 102,
-    "eps_365": 23,
-    "eps_90": 10,
+    "episodes": 103,
+    "eps_365": 24,
+    "eps_90": 11,
     "first_at": "2023-08-09",
     "first_year": 1402,
-    "last": "1405/09/17",
-    "last_at": "2026-12-08T05:30:00Z",
-    "last_link": "https://www.radiofarda.com/a/33914948.html",
-    "last_title": "جنگ تریاک؛ وقتی «دود» از چین بلند می‌شود",
+    "last": "1405/09/24",
+    "last_at": "2026-12-15T09:52:31Z",
+    "last_link": "https://www.radiofarda.com/a/33920161.html",
+    "last_title": "دیکتاتور توگو؛ شوهر شوهران؛ پدر ملت",
     "max_length": 43,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://rfe-audio-ns.akamaized.net/frd/2026/12/15/88aa5a6e-5d95-4c1b-342b-08df407f9921_hq.mp3",
+        "at": "2026-12-15T09:52:31Z",
+        "t": "دیکتاتور توگو؛ شوهر شوهران؛ پدر ملت"
+      },
       {
         "a": "https://rfe-audio-ns.akamaized.net/frd/2026/12/07/dcc834f5-8f56-4261-9c1b-08df3eea91fd_hq.mp3",
         "at": "2026-12-08T05:30:00Z",
@@ -129774,14 +129779,14 @@
         "a": "https://rfe-audio-ns.akamaized.net/frd/2026/10/13/f6216c07-42f3-4606-e6ec-08df13afe2a0_hq.mp3",
         "at": "2026-10-13T09:23:01Z",
         "t": "اشتباهاتی که زیادی گران تمام شدند"
-      },
-      {
-        "a": "https://rfe-audio-ns.akamaized.net/frd/2026/10/05/bbb4223a-2246-4d04-434a-08df13a884cb_hq.mp3",
-        "at": "2026-10-06T06:30:00Z",
-        "t": "قتل در سفارت؛ الماس در دربار تزار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-15T09:52:31Z",
+        "link": "https://www.radiofarda.com/a/33920161.html",
+        "title": "دیکتاتور توگو؛ شوهر شوهران؛ پدر ملت"
+      },
       {
         "at": "2026-12-08T05:30:00Z",
         "link": "https://www.radiofarda.com/a/33914948.html",
@@ -129791,11 +129796,6 @@
         "at": "2026-12-01T06:30:00Z",
         "link": "https://www.radiofarda.com/a/33908688.html",
         "title": "صد قسمت و شِش ماجرای عجیب تاریخی"
-      },
-      {
-        "at": "2026-11-24T06:30:00Z",
-        "link": "https://www.radiofarda.com/a/33904307.html",
-        "title": "ساسانیان؛ چهارصد سال قدرت، بیست سال سقوط"
       }
     ],
     "recent_30d": [
@@ -129810,7 +129810,7 @@
       5,
       4,
       2,
-      4
+      5
     ],
     "status": "active"
   },
