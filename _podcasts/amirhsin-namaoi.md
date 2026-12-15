@@ -27,7 +27,6 @@ published: true
 مطالب این پادکست برای شما که می‌خواهید دانش و مهارت‌های خود را عمیق‌تر و کاربردی‌تر کنید. https://instagram.com/amirnamavi
 
 ## تازه‌ترین قسمت‌ها
-
 - [عصر جدید کارآفرینی | آماطوری با حسین طاهری](https://podcasters.spotify.com/pod/show/amirnamavi/episodes/ep-epve25){:target="_blank" rel="noopener"}
 - [تفکر سیستمی | آماطوری با دکتر علیرضا سلیمی](https://podcasters.spotify.com/pod/show/amirnamavi/episodes/ep-epvdg7){:target="_blank" rel="noopener"}
 - [تفکر سرمایه‌گذاری | آماطوری با حسین عظیمی](https://podcasters.spotify.com/pod/show/amirnamavi/episodes/ep-epvd5e){:target="_blank" rel="noopener"}

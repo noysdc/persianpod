@@ -26,7 +26,6 @@ published: true
 ♦️ پادکست ایران پاد جهت به اشتراک گذاری نظرات دو هم میهن در رابطه با دغدغه های این روزهای خطیر ایران عزیزمان و برای آگاهی رسانی به میهن دوستان تهیه شده است. لطفا در به اشتراک گذاری آن با دیگر هموطنان کوشا بوده و نظرات خود را با ایمیل زیر ارسال نمائید: IranPod2@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [پوست اندازی جمهوری اسلامی](https://podcasters.spotify.com/pod/show/iranpod/episodes/ep-e3llm0b){:target="_blank" rel="noopener"}
 - [ایران چگونه آزاد میشود؟](https://podcasters.spotify.com/pod/show/iranpod/episodes/ep-e3l3khe){:target="_blank" rel="noopener"}
 - [ترور شاهزاده رضا پهلوی](https://podcasters.spotify.com/pod/show/iranpod/episodes/ep-e3jre5u){:target="_blank" rel="noopener"}

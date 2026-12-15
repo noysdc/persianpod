@@ -25,10 +25,9 @@ published: true
 داستان خانه خالی
 
 ## تازه‌ترین قسمت‌ها
-
-- [باران آمد اینطور شد](https://anchor.fm/baharantheatregroup/episodes/ep-e1n9h2u){:target="_blank" rel="noopener"}
-- [میز یک کارمند](https://anchor.fm/baharantheatregroup/episodes/ep-e1meaf7){:target="_blank" rel="noopener"}
-- [قصه ای و غصه ای](https://anchor.fm/baharantheatregroup/episodes/ep-e1linjn){:target="_blank" rel="noopener"}
+- [بلبل حلبی](https://podcasters.spotify.com/pod/show/baharantheatregroup/episodes/ep-e3cuf9q){:target="_blank" rel="noopener"}
+- [مادر نمونه‌ی من](https://podcasters.spotify.com/pod/show/baharantheatregroup/episodes/ep-e3b1cnd){:target="_blank" rel="noopener"}
+- [پرنده باز](https://podcasters.spotify.com/pod/show/baharantheatregroup/episodes/ep-e39nm9a){:target="_blank" rel="noopener"}
 
 ---
 

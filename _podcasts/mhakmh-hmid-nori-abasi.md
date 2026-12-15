@@ -25,10 +25,9 @@ published: true
 کلابِ محاکمهٔ حمید نوری (عباسی) تمامی جلسات محاکمهٔ حمید نوری، متهم به مشارکت در کشتار زندانی‌های سیاسی در تابستان 1367، را به صورت زنده پخش می‌کند. در این پادکست گفتگوهای بین حاضرین در زمان تنفس‌های دادگاه منتشر می‌شود. این کلاب را می‌توانید از طریق لینکِ زیر دنبال کنید: https://www.clubhouse.com/club/%D9%85%D8%AD%D8%A7%DA%A9%D9%85%D9%87-%D8%AD%D9%85%DB%8C%D8%AF-%D9%86%D9%88%D8%B1%DB%8C%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C
 
 ## تازه‌ترین قسمت‌ها
-
-- [شماره ۳۵ - حمید اشتری: حاج داوود رحمانی حتی جیرهٔ غذای زندانی‌ها را می‌دزدید](https://anchor.fm/hamid-nouris-trial/episodes/--e1ctku0){:target="_blank" rel="noopener"}
-- [شماره ۳۴ - مریم نوری: در زندان هیچ‌وقت غذای کافی نداشتیم](https://anchor.fm/hamid-nouris-trial/episodes/--e1crr6u){:target="_blank" rel="noopener"}
-- [شماره ۳۳ - سیامک نادری: در زندان همه چیز ممنوع بود](https://anchor.fm/hamid-nouris-trial/episodes/--e1cop1j){:target="_blank" rel="noopener"}
+- [شماره ۳۵ - حمید اشتری: حاج داوود رحمانی حتی جیرهٔ غذای زندانی‌ها را می‌دزدید](https://podcasters.spotify.com/pod/show/hamid-nouris-trial/episodes/--e1ctku0){:target="_blank" rel="noopener"}
+- [شماره ۳۴ - مریم نوری: در زندان هیچ‌وقت غذای کافی نداشتیم](https://podcasters.spotify.com/pod/show/hamid-nouris-trial/episodes/--e1crr6u){:target="_blank" rel="noopener"}
+- [شماره ۳۳ - سیامک نادری: در زندان همه چیز ممنوع بود](https://podcasters.spotify.com/pod/show/hamid-nouris-trial/episodes/--e1cop1j){:target="_blank" rel="noopener"}
 
 ---
 

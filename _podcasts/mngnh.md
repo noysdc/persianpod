@@ -26,10 +26,9 @@ published: true
 قصه تولد، ایده، مشکلات و راه حل های رشد کسب و کارها، از نگاهی متفاوت و کمی چالشی
 
 ## تازه‌ترین قسمت‌ها
-
-- [E 34 - طراحی لباس، برندسازی پوشاک، موفقیت در اینستاگرام - با هانیه عرب، برند جانان](https://shows.acast.com/manganehpodcast/episodes/693bd7c09278bf5c1c212176){:target="_blank" rel="noopener"}
-- [E 33 - یوتیوبر شدن، فیلم و سریال، کسب درآمد از راه محتوا - با محسن فیلم باز](https://shows.acast.com/manganehpodcast/episodes/693bd56ff817d7dbe8409905){:target="_blank" rel="noopener"}
-- [E 32 - مهمترین نکات خرید ساعت، ساعت‌باز بودن کسب و کاره یا علاقه؟ - با فربد پناهی](https://shows.acast.com/manganehpodcast/episodes/692abcc1094cd392321dadb8){:target="_blank" rel="noopener"}
+- [E57 - از تجربه سیلیکون‌ولی تا آینده استارتاپ‌ها در عصر هوش مصنوعی – با سهیل علوی](https://shows.acast.com/manganehpodcast/episodes/6b1d49ffdd5caa0f5ca1d5d4){:target="_blank" rel="noopener"}
+- [E56 - سفر به ۱۰۶ کشور؛ خطرات، ماجراجویی‌ها و درآمد یک جهانگرد – با بنیامین رضایی](https://shows.acast.com/manganehpodcast/episodes/6b1293ba943b3cc612b199b0){:target="_blank" rel="noopener"}
+- [E55 - چطور کاری رو پیدا کنیم که ازش لذت ببریم؟ | کامبیز اخباری](https://shows.acast.com/manganehpodcast/episodes/6b09c4757055afc8386b0973){:target="_blank" rel="noopener"}
 
 ---
 

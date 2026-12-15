@@ -25,10 +25,9 @@ published: true
 مخاطب مدیرفا همه فعالین صنعت و کسب و کار در ایران هستند . ما در مدیرفا معتقدیم برای بهبود احوال عمومی کشور نیاز به بهبود صنعت داریم و برای بهبود صنعت نیاز به آموزش مدیران صنعت . مدیرفا پادکست تخصصی همه فعالین صنعت و کسب و کارهای مختلف است به خصوص مدیران در همه سطوح و لایه های سازمانی
 
 ## تازه‌ترین قسمت‌ها
-
-- MODIRFA 36
-- modirfa 35
-- modirfa 34
+- [MODIRFA 36](https://s3.castbox.fm/05/48/03/4aa73a4448b989f40d9df94af0.mp3){:target="_blank" rel="noopener"}
+- [modirfa 35](https://s3.castbox.fm/7c/16/82/4819f84ff28830234d491e5535.mp3){:target="_blank" rel="noopener"}
+- [modirfa 34](https://s3.castbox.fm/35/e4/16/1514e74cb591dcff38aed7e8a7.mp3){:target="_blank" rel="noopener"}
 
 ---
 

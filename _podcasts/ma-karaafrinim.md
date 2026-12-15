@@ -27,10 +27,9 @@ published: true
 در این پادکست ، دو هفته در میان با کارآفرینان عادی و معمولی از میان مردم شهر و روستا گفت و گو میکنیم و از راه و رسم آنها در زندگی شغلی و کسب و کارشان می پرسیم ، ما هر کسی را که از یک منبع درآمد ثابت برخوردارد نباشد و با سعی و تلاش شخصی و بدون اتکاء به دیگران زندگی خود و وابستگانش را اداره نماید ،‌کارآفرین می دانیم و باورداریم که داستان زندگی آنها برای بسیاری از جوان های جویای راه زندگی مفید خواهد بود.در هفته های میانی این گفتگوها ، از کارآفرینان با سابقه تر دعوت میکنیم تا از تجربیات خود برای ما بگویند و گفتارهای کارآفرینی حاصل این بخش از برنامه هاست .
 
 ## تازه‌ترین قسمت‌ها
-
-- [گفتارهای کارآفرینی](https://anchor.fm/we-r-entrepreneurs/episodes/ep-e18qn71){:target="_blank" rel="noopener"}
-- [گفت و شنودی با محمد جعفر اکبری ، وکیل پایه یک دادگستری و کارآفرین](https://anchor.fm/we-r-entrepreneurs/episodes/ep-e18qn43){:target="_blank" rel="noopener"}
-- [گفتارهای کارآفرینی](https://anchor.fm/we-r-entrepreneurs/episodes/ep-e18qn1v){:target="_blank" rel="noopener"}
+- [گفتارهای کارآفرینی](https://podcasters.spotify.com/pod/show/we-r-entrepreneurs/episodes/ep-e18qn71){:target="_blank" rel="noopener"}
+- [گفت و شنودی با محمد جعفر اکبری ، وکیل پایه یک دادگستری و کارآفرین](https://podcasters.spotify.com/pod/show/we-r-entrepreneurs/episodes/ep-e18qn43){:target="_blank" rel="noopener"}
+- [گفتارهای کارآفرینی](https://podcasters.spotify.com/pod/show/we-r-entrepreneurs/episodes/ep-e18qn1v){:target="_blank" rel="noopener"}
 
 ---
 

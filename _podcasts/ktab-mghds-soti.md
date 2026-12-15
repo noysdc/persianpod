@@ -26,10 +26,9 @@ published: true
 🔵اناجیل صوتی در این مکان گرد آوری شده است🔵 📣لطفاً این پادکست ها را با دوستداران مسیحی به اشتراک بگذارید📣 🇳🇱 مریم بنی الحسینی - اسنیک - هلند 🇳🇱
 
 ## تازه‌ترین قسمت‌ها
-
-- [💛( بخش پایانی )اعمال رسولان 7💛](https://anchor.fm/maryam6504/episodes/7-e1a2np0){:target="_blank" rel="noopener"}
-- [💛اعمال رسولان 6💛](https://anchor.fm/maryam6504/episodes/6-e1a2nkf){:target="_blank" rel="noopener"}
-- [💛اعمال رسولان 5💛](https://anchor.fm/maryam6504/episodes/5-e1a2nh2){:target="_blank" rel="noopener"}
+- [💛( بخش پایانی )اعمال رسولان 7💛](https://podcasters.spotify.com/pod/show/maryam6504/episodes/7-e1a2np0){:target="_blank" rel="noopener"}
+- [💛اعمال رسولان 6💛](https://podcasters.spotify.com/pod/show/maryam6504/episodes/6-e1a2nkf){:target="_blank" rel="noopener"}
+- [💛اعمال رسولان 5💛](https://podcasters.spotify.com/pod/show/maryam6504/episodes/5-e1a2nh2){:target="_blank" rel="noopener"}
 
 ---
 

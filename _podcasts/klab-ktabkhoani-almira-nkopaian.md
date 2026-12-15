@@ -26,7 +26,6 @@ published: true
 در این پادکست قراره به صدای خانم‌هایی گوش بدیم که هرکدوم با عشق و علاقه، براتون قسمتهایی از کتاب‌‌های مفید رو روایت میکنن تا در کنار هم رشد و پیشرفت کنیم🌱⏳
 
 ## تازه‌ترین قسمت‌ها
-
 - [راز دختران موفق - پارت ۱۰](https://podcasters.spotify.com/pod/show/elmira-nekouclub/episodes/--e1rg8kb){:target="_blank" rel="noopener"}
 - [راز دختران موفق - پارت ۹](https://podcasters.spotify.com/pod/show/elmira-nekouclub/episodes/--e1rg86a){:target="_blank" rel="noopener"}
 - [راز دختران موفق - پارت ۸](https://podcasters.spotify.com/pod/show/elmira-nekouclub/episodes/--e1k6f8t){:target="_blank" rel="noopener"}

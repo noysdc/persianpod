@@ -25,10 +25,9 @@ published: true
 کتاب های صوتی باصدای فرزانه شریفی
 
 ## تازه‌ترین قسمت‌ها
-
-- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۹](https://anchor.fm/farzaneh-sharifi/episodes/ep-e18nlqv){:target="_blank" rel="noopener"}
-- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۸](https://anchor.fm/farzaneh-sharifi/episodes/ep-e18nkuo){:target="_blank" rel="noopener"}
-- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۷](https://anchor.fm/farzaneh-sharifi/episodes/ep-e18njv7){:target="_blank" rel="noopener"}
+- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۹](https://podcasters.spotify.com/pod/show/farzaneh-sharifi/episodes/ep-e18nlqv){:target="_blank" rel="noopener"}
+- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۸](https://podcasters.spotify.com/pod/show/farzaneh-sharifi/episodes/ep-e18nkuo){:target="_blank" rel="noopener"}
+- [میلیونر یک شبه(حکایت دولت و فرزانگی)اپیزود ۷](https://podcasters.spotify.com/pod/show/farzaneh-sharifi/episodes/ep-e18njv7){:target="_blank" rel="noopener"}
 
 ---
 

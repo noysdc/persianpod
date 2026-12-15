@@ -26,10 +26,9 @@ published: true
 اگر به دنبال ساخت فروشگاه اینترنتی هستید یا سایت فروشگاهی دارید که بازدید و فروش خوبی نداره پیشنهاد می کنیم پادکست های ما را بشنوید و حتما حتما به کار بگیرید
 
 ## تازه‌ترین قسمت‌ها
-
-- [معرفی ابزار های چت آنلاین سایت](https://anchor.fm/webpouya/episodes/ep-e1cvu25){:target="_blank" rel="noopener"}
-- [بهترین شرکت طراحی سایت در ایران](https://anchor.fm/webpouya/episodes/ep-e1cvpjg){:target="_blank" rel="noopener"}
-- [عوامل موفقیت یک فروشگاه اینترنتی](https://anchor.fm/webpouya/episodes/ep-e1cvphh){:target="_blank" rel="noopener"}
+- [سئو داخلی چیست؟ تکنیک های on page seo](https://podcasters.spotify.com/pod/show/webpouya/episodes/on-page-seo-e1vkm4k){:target="_blank" rel="noopener"}
+- [سئو کلا سیاه چیست؟](https://podcasters.spotify.com/pod/show/webpouya/episodes/ep-e1vkjuk){:target="_blank" rel="noopener"}
+- [بازنویسی محتوا چیست و چطور انجام می شود؟](https://podcasters.spotify.com/pod/show/webpouya/episodes/ep-e1vgrds){:target="_blank" rel="noopener"}
 
 ---
 
