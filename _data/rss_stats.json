@@ -84609,8 +84609,8 @@
       0,
       3,
       0,
-      0,
-      3,
+      1,
+      2,
       0,
       2,
       1
@@ -110115,7 +110115,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       2,
       0,
       0,
@@ -110805,20 +110805,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 196,
-    "episodes": 191,
-    "eps_365": 191,
-    "eps_90": 191,
+    "avg_length": 193,
+    "episodes": 192,
+    "eps_365": 192,
+    "eps_90": 192,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/25",
-    "last_at": "2026-12-16T00:42:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Kia--Haj-Ali-e3ub5us",
-    "last_title": "Kia, Haj-Ali",
+    "last_at": "2026-12-16T14:25:54Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rajavi--Massoud-e3ucfm6",
+    "last_title": "Rajavi, Massoud",
     "max_length": 291,
     "median_length": 121,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131529862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Fc49723bb-1115-e680-eaee-8980294da5ac.mp3",
+        "at": "2026-12-16T14:25:54Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797431072181-74f9186c34e6e.jpg",
+        "t": "Rajavi, Massoud"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131487132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Fa4ae1825-2057-7b42-aa92-1838f4564148.mp3",
         "at": "2026-12-16T00:42:00Z",
@@ -110860,15 +110866,15 @@
         "at": "2026-12-14T01:02:58Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210040798-74f6af1ad12d68.jpg",
         "t": "Zahedi, Ardeshir Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131330478/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F89079300-a2cc-0e51-2ac9-6188a7777935.mp3",
-        "at": "2026-12-14T01:00:22Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797209906638-d0d8111b066bb.jpg",
-        "t": "Zahedi, Ardeshir Part 1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T14:25:54Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797431072181-74f9186c34e6e.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Rajavi--Massoud-e3ucfm6",
+        "title": "Rajavi, Massoud"
+      },
       {
         "at": "2026-12-16T00:42:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797381522625-8bcde1c3cb15e8.jpg",
@@ -110880,12 +110886,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797293391494-5f64f06a69a93.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Khorsandi--Hadi-e3u8nbl",
         "title": "Khorsandi, Hadi"
-      },
-      {
-        "at": "2026-12-14T01:13:13Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210682096-ee81a945ff4a78.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-6-e3u6did",
-        "title": "Zahedi, Ardeshir Part 6"
       }
     ],
     "recent_30d": [
@@ -110900,7 +110900,7 @@
       0,
       0,
       136,
-      55
+      56
     ],
     "status": "active"
   },
@@ -135532,10 +135532,10 @@
     "status": "active"
   },
   "sharkhoani-hai-khsro-shkibaii": {
-    "avg_gap_days": 13.2,
+    "avg_gap_days": 13.8,
     "avg_length": 5,
     "episodes": 105,
-    "eps_365": 19,
+    "eps_365": 18,
     "eps_90": 0,
     "first_at": "2024-11-08",
     "first_year": 1403,
@@ -143339,8 +143339,8 @@
       36,
       0,
       7,
-      28,
-      107,
+      29,
+      106,
       83,
       98,
       82,
@@ -145829,8 +145829,8 @@
       0,
       0,
       1,
-      4,
-      4,
+      5,
+      3,
       1
     ],
     "status": "active"
@@ -149652,21 +149652,27 @@
     "status": "stopped"
   },
   "zhn-aaram-o-khlagh": {
-    "avg_gap_days": 14.8,
+    "avg_gap_days": 15.1,
     "avg_length": 13,
-    "episodes": 94,
-    "eps_365": 24,
-    "eps_90": 12,
+    "episodes": 95,
+    "eps_365": 25,
+    "eps_90": 13,
     "first_at": "2023-06-01",
     "first_year": 1402,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T20:00:00Z",
-    "last_link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b000a7e322405712c94dcda",
-    "last_title": "شش ستون عزت نفس، جلسه ششم ؛ صداقت با خودم",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T14:23:46Z",
+    "last_link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/3night-night1",
+    "last_title": "سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن",
     "max_length": 22,
     "median_length": 11,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6b229ef185f7c07138464364/media.mp3",
+        "at": "2026-12-16T14:23:46Z",
+        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797430860368-9f4ef8fb-99e1-4c29-8591-66d1564d0e13.jpeg",
+        "t": "سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6b000a7e322405712c94dcda/media.mp3",
         "at": "2026-11-24T20:00:00Z",
@@ -149708,15 +149714,15 @@
         "at": "2026-10-14T15:00:00Z",
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1791536908117-c2d8093c-27d3-4095-9e69-9ed9a121cd83.jpeg",
         "t": "درس های گذشته من"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6ac767c0eea51f2aa3c53193/media.mp3",
-        "at": "2026-10-12T19:30:00Z",
-        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1791452842737-8b16f806-727a-4f7f-be1c-851217f701dd.jpeg",
-        "t": "من آن هستم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T14:23:46Z",
+        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797430860368-9f4ef8fb-99e1-4c29-8591-66d1564d0e13.jpeg",
+        "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/3night-night1",
+        "title": "سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن"
+      },
       {
         "at": "2026-11-24T20:00:00Z",
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1795164772293-49b74a4d-ecfa-4385-b5c6-53d38f5fdb46.jpeg",
@@ -149728,12 +149734,6 @@
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1795163537830-6fc8c4bc-3b60-4245-a4aa-9fbb46fa8237.jpeg",
         "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0005ca357d3a43adf8ddaf",
         "title": "شش ستون عزت نفس، جلسه پنجم ؛ هدف زندگیم"
-      },
-      {
-        "at": "2026-11-20T08:12:42Z",
-        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1795162196915-a5ced1b0-5b79-4990-9d82-e31f0069b32b.jpeg",
-        "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0000fa11cce4ba9637ec75",
-        "title": "شش ستون عزت نفس، جلسه چهارم ؛ ابراز وجود"
       }
     ],
     "recent_30d": [
@@ -149744,11 +149744,11 @@
       0,
       1,
       3,
-      2,
       3,
+      2,
       6,
       1,
-      5
+      6
     ],
     "status": "active"
   },
@@ -150134,8 +150134,8 @@
       0,
       0,
       0,
-      2,
-      1,
+      3,
+      0,
       1,
       0,
       0,

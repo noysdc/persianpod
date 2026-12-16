@@ -26,9 +26,9 @@ published: true
 اینجا قراره با خودمون آشتی کنیم، ذهنمون رو آروم کنیم و شادی و آرامش واقعی رو از درون تجربه کنیم. 💛
 
 ## تازه‌ترین قسمت‌ها
+- [سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن](https://shows.acast.com/thhn-aram-o-khlak/episodes/3night-night1){:target="_blank" rel="noopener"}
 - [شش ستون عزت نفس، جلسه ششم ؛ صداقت با خودم](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b000a7e322405712c94dcda){:target="_blank" rel="noopener"}
 - [شش ستون عزت نفس، جلسه پنجم ؛ هدف زندگیم](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0005ca357d3a43adf8ddaf){:target="_blank" rel="noopener"}
-- [شش ستون عزت نفس، جلسه چهارم ؛ ابراز وجود](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b0000fa11cce4ba9637ec75){:target="_blank" rel="noopener"}
 
 ---
 
