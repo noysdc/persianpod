@@ -27,9 +27,9 @@ published: true
 Khoresht-e Tech is a podcast in Persian about the world of tech. We discuss recently introduced gadgets or devices, the latest technical innovations, even the top viral videos hitting social media. Presented by Peyman Jamali, Executive Producer of SBS Persian and longtime tech nerd. - "خورشت تکنولوژی" یک پادکست هفتگی به زبان فارسی است. پادکستی که در آن از گجت ها یا ابزار تکنولوژیکی جدید گرفته تا نوآوری های جدید در جهان فن آوری و یا حتی ویدئوها و اخبار داغ در شبکه های اجتماعی می پردازیم.
 
 ## تازه‌ترین قسمت‌ها
+- [شکست انسان از ربات؛ واقعا چه چیزی پشت موج حملات سایبری در استرالیاست؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/cheaper-faster-and-more-frequent-whats-really-behind-the-surge-in-cyberattacks-in-australia/3b1rizknh){:target="_blank" rel="noopener"}
 - [به کمک هوش مصنوعی، یک «آخرالزمان سایبری» در راه است؛ چطور آماده شویم؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-ai-cyber-apocalypse-is-coming-how-can-we-prepare/mpvootbt6){:target="_blank" rel="noopener"}
 - [نفوذ هکرها به اطلاعات ۱۴ میلیون مشتری وولورس، سرقت کارت های بانکی با هوش مصنوعی و کشف والابی های ۴۲ هزار ساله](https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-breach-ai-powered-card-theft-and-42-000-year-old-seafaring-wallabies-australias-top-tech-and-science-news/7wuvujxig){:target="_blank" rel="noopener"}
-- [اسپیس‌اکس استفاده نظامی ایران از استارلینک علیه آمریکا را تکذیب کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/spacex-denies-iran-used-starlink-for-military-operations-against-the-us/wgy7h62di){:target="_blank" rel="noopener"}
 
 ---
 

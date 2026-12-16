@@ -27,9 +27,9 @@ published: true
 تمرینو ناشر تخصصی بدنسازی و ارائه دهنده برنامه‌های روز بدنسازی است در این سلسله پادکست‌ها در مورد مسائل مرتبط و گاهی اوقات غیرمرتبط با بدنسازی صحبت می‌کنیم😉
 
 ## تازه‌ترین قسمت‌ها
+- [دناتوره شدن پروتئین چیست؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ubrnu){:target="_blank" rel="noopener"}
 - [پاستیل کراتین را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tut38){:target="_blank" rel="noopener"}
 - [آیا رژیم کتوژنیک به درد بدنسازی می خورد؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tt96q){:target="_blank" rel="noopener"}
-- [همه چیز در مورد کندی سوخت و ساز (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tqa6g){:target="_blank" rel="noopener"}
 
 ---
 

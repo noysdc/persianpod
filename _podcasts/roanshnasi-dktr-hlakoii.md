@@ -26,9 +26,9 @@ published: true
 مجموعه سخنرانی های دکتر هلاکویی
 
 ## تازه‌ترین قسمت‌ها
+- [وطن پرستیِ مثبت، ملی گرایی و پنجاه روز آینده](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/l3i7t4prbvq0){:target="_blank" rel="noopener"}
 - [دربارهٔ خطر جنگ در ماههای دسامبر و ژانویه](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/gmvs9cvbtvjk){:target="_blank" rel="noopener"}
 - [کپیتالیسم، سوسیالیسم، کمونیسم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/dktvx5kjhxyw){:target="_blank" rel="noopener"}
-- [رابطه ای که مرد هم پسر هست و هم پدر](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/7y7mhsagbc6x){:target="_blank" rel="noopener"}
 
 ---
 
