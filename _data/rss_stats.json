@@ -53375,16 +53375,21 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 199,
+    "episodes": 200,
     "eps_365": 199,
     "eps_90": 199,
     "first_at": "2026-11-02",
     "first_year": 1405,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T19:49:09Z",
-    "last_link": "http://ava.ganjoor.net/#/37885",
-    "last_title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۲۹۷ با خوانش نازنین بازیان",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T02:58:03Z",
+    "last_link": "http://ava.ganjoor.net/#/37886",
+    "last_title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۷۸۰ با خوانش کیوان عاروان",
     "play": [
+      {
+        "a": "https://i.ganjoor.net/ap/3404-ke-662.mp3",
+        "at": "2026-12-16T02:58:03Z",
+        "t": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۷۸۰ با خوانش کیوان عاروان"
+      },
       {
         "a": "https://i.ganjoor.net/ap/4921-nb-903.mp3",
         "at": "2026-12-14T19:49:09Z",
@@ -53419,14 +53424,14 @@
         "a": "https://i.ganjoor.net/ap/4926-nb-157.mp3",
         "at": "2026-12-12T15:25:18Z",
         "t": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۳۰۲ با خوانش نازنین بازیان"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/4914-nb-313.mp3",
-        "at": "2026-12-12T13:45:54Z",
-        "t": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۲۹۰ با خوانش نازنین بازیان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T02:58:03Z",
+        "link": "http://ava.ganjoor.net/#/37886",
+        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۷۸۰ با خوانش کیوان عاروان"
+      },
       {
         "at": "2026-12-14T19:49:09Z",
         "link": "http://ava.ganjoor.net/#/37885",
@@ -53436,11 +53441,6 @@
         "at": "2026-12-14T19:05:47Z",
         "link": "http://ava.ganjoor.net/#/37884",
         "title": "اوحدی مراغه‌ای » دیوان اشعار » غزلیات » غزل شمارهٔ ۷۹۲ با خوانش امیر محمدی"
-      },
-      {
-        "at": "2026-12-14T12:11:02Z",
-        "link": "http://ava.ganjoor.net/#/37883",
-        "title": "حافظ » غزلیات » غزل شمارهٔ ۱۴۸ با خوانش محمدرضا ضیاء"
       }
     ],
     "recent_30d": [
@@ -67943,19 +67943,25 @@
   "mhm-trin-akhbar-amroz-astralia": {
     "avg_gap_days": 1.1,
     "avg_length": 8,
-    "episodes": 1023,
-    "eps_365": 324,
-    "eps_90": 78,
+    "episodes": 1024,
+    "eps_365": 325,
+    "eps_90": 79,
     "first_at": "2023-11-21",
     "first_year": 1402,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T04:36:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-struggles-to-keep-shelves-stocked-as-christmas-approaches/v99mxv6pf",
-    "last_title": "چالش وولورس برای پر کردن قفسه‌هایش با با نزدیک شدن به کریسمس",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T02:47:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/a-historic-trade-deal-between-australia-and-the-european-union/vqwvb02yj",
+    "last_title": "توافق تجاری تاریخی میان استرالیا و اتحادیه اروپا",
     "max_length": 16,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261216134804_189813-persian-bd989912-731a-4994-b618-37a1afa19687.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-7ca2-d339-adf3-7cb2f3050000&dur_cat=2",
+        "at": "2026-12-16T02:47:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261216135126_951368-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "t": "توافق تجاری تاریخی میان استرالیا و اتحادیه اروپا"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261215153641_087964-persian-42702c3e-14ce-4db5-bfb4-e36aed97bf33.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-77ac-dd71-a1ae-7fbcc7910000&dur_cat=3",
         "at": "2026-12-15T04:36:00Z",
@@ -67997,15 +68003,15 @@
         "at": "2026-12-09T03:26:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261209145024_375871-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "t": "از احتمال افزایش دوباره نرخ بهره در استرالیا تا قدرت‌ گیری تاریخی راست افراطی در آلمان"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261208163520_021528-persian-cc870b6f-93ce-45e3-ad71-625d4ea753cf.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-540b-dec4-adee-5f8f323a0000&dur_cat=3",
-        "at": "2026-12-08T05:34:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261208163524_552315-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "t": "شمار مرگ‌ومیر در بازداشتگاه‌های استرالیا به بالاترین میزان در ۴۷ سال گذشته رسید"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T02:47:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261216135126_951368-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/a-historic-trade-deal-between-australia-and-the-european-union/vqwvb02yj",
+        "title": "توافق تجاری تاریخی میان استرالیا و اتحادیه اروپا"
+      },
       {
         "at": "2026-12-15T04:36:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261215153833_437280-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
@@ -68017,12 +68023,6 @@
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261215121122_207465-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-cyberattack-180-million-in-lost-sales-as-food-shortages-hit-australia/iccrl4h06",
         "title": "حمله سایبری به وولورس؛ بحران کمبود مواد غذایی در استرالیا و زیان ۱۸۰ میلیون دلاری"
-      },
-      {
-        "at": "2026-12-14T02:26:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261214132734_858067-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-marks-first-anniversary-of-bondi-terror-attack-as-world-leaders-meet-for-tense-g20-summit-in-miami/e2k5hhyrb",
-        "title": "استرالیا یاد ۱۶ قربانی حمله تروریستی بوندای را در نخستین سالگرد آن گرامی می دارد"
       }
     ],
     "recent_30d": [
@@ -68037,7 +68037,7 @@
       27,
       28,
       27,
-      23
+      24
     ],
     "status": "active"
   },
