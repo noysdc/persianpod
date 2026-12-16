@@ -5,6 +5,8 @@ description: "آیا Podcasting 2.0 برای پادکست‌های فارسی ق
 date: 2026-12-16 12:00:00 +0330
 permalink: /learn/podcasting-2-iranian-podcasters/
 tags: ["آموزش", "Podcasting 2.0", "پادکست فارسی", "RSS", "مخاطب ایرانی", "انتشار پادکست"]
+image: "/assets/img/learn/2026-12-16-03-podcasting-2-iranian-podcasters.webp"
+image_alt: "تصویر جلد راهنمای Podcasting 2.0 برای پادکسترهای ایرانی"
 ---
 ## آیا Podcasting 2.0 برای پادکست‌های فارسی هم کاربرد دارد؟
 
@@ -472,6 +474,14 @@ Podcasting 2.0 می‌تواند فرصت خوبی برای توسعه‌ی پا
 - [مخزن Podcast Namespace](https://github.com/Podcastindex-org/podcast-namespace)
 
 ---
+
+
+## ادامه‌ی مسیر
+
+برای تکمیل این راهنما و مراجعه به جزئیات فنی، دو مقاله‌ی دیگر این مجموعه را هم بخوانید:
+
+- [Podcasting 2.0 چیست؟ آشنایی با نسل تازه‌ی پادکست](/learn/podcasting-2-what-is/)
+- [راهنمای عملی استفاده از امکانات Podcasting 2.0](/learn/podcasting-2-practical-guide/)
 
 ## درباره‌ی این مجموعه
 
