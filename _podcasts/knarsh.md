@@ -26,10 +26,9 @@ published: true
 من رام عضدی هستم و همواره ادبیات رو در کناااار درس و مشق و کار و زندگی‌ام دنبال کردم و می‌کنم. پادکست کنارش جاییه که من توش از گپ‌و‌گفت هر روزه‌ام با ادبیات، حرف میزنم. World literature enthusiast Raam Azodi journeys through everyday life with literature, from Persian classical poetry to contemporary storytelling mediums. {Episodes are not in chronological order & you don’t need to start at the beginning, so feel free to jump in wherever you like!} Find me on social media with @RaamAzodi Support the show by visiting https://www.paypal.com/paypalme/RaamAzodi or https://hamibash.com/kenareshpodcast
 
 ## تازه‌ترین قسمت‌ها
-
+- [۳۳ - بهادر خان جوج زن](https://shows.acast.com/kenaresh/episodes/s4e33){:target="_blank" rel="noopener"}
 - [۳۲ - در جریانِ داستان](https://Kenaresh.podbean.com/e/s3e32/){:target="_blank" rel="noopener"}
 - [۳۱ - بین‌الزبانی](https://Kenaresh.podbean.com/e/s3e31/){:target="_blank" rel="noopener"}
-- [۳۰ - گمشده](https://Kenaresh.podbean.com/e/s3e30/){:target="_blank" rel="noopener"}
 
 ---
 

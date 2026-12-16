@@ -26,7 +26,6 @@ published: true
 اینجا درمورد تابلوهای نقاشی حرف میزنیم. تاریخ و داستان پشتشون، جزئیاتشون و اینکه کلا توی اون تابلو چه اتفاقی داره میفته.من موید هستم، به پادکست جسو خوش اومدید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [مسیح مرده در قبر](https://shows.acast.com/gso-or-gesso/episodes/68e7cddade9a2a62c440cfa5){:target="_blank" rel="noopener"}
 - [ناپلئون ، از اوج تا سقوط](https://shows.acast.com/gso-or-gesso/episodes/683e09c7e646ff832554f651){:target="_blank" rel="noopener"}
 - [ناپلئون ، از ژنرال تا امپراتور](https://shows.acast.com/gso-or-gesso/episodes/68013abaf4bf76eb41869d66){:target="_blank" rel="noopener"}

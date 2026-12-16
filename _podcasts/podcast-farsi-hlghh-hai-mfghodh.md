@@ -27,7 +27,6 @@ published: true
 توی این پادکست در جستجوی حلقه های مفقوده ای هستیم که ما انسان ها هزاران سال در جستجوی آنها هستیم و هزاران سوالِ بی پاسخ رو با خودمون همچنان حمل میکنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ویژه نوروز 1400](https://missedlinkspodcast.com/nowruz-1400/){:target="_blank" rel="noopener"}
 - [ویژه روز پدر](https://missedlinkspodcast.com/%d9%88%db%8c%da%98%d9%87-%d8%b1%d9%88%d8%b2-%d9%be%d8%af%d8%b1/){:target="_blank" rel="noopener"}
 - [29:ادعای ارتباط با خدا در ادیان و مذاهب، دعاوی عرفانهای گوناگون](https://missedlinkspodcast.com/29%d8%a7%d8%af%d8%b9%d8%a7%db%8c-%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a8%d8%a7-%d8%ae%d8%af%d8%a7-%d8%af%d8%b1-%d8%a7%d8%af%db%8c%d8%a7%d9%86-%d9%88-%d9%85%d8%b0%d8%a7%d9%87%d8%a8%d8%8c-%d8%af/){:target="_blank" rel="noopener"}

@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [افشین یداللهی | من عاشق چشمت شدم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5427e69b-9a5c-4054-8556-76e8611ec66b/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سعدی | دیدار یار غایب](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2ac1159b-3d9b-45d3-8d41-155d94f88e31/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سیاوش کسرایی | باور](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4ded218c-08ef-493d-b2e3-c0a3e81a4d8d/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی | جنگ است اسماعیل (برش سوم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f61e17e1-5255-436d-86aa-4ce93cbd7067/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی |  ای شاعر نسلی تهیدست (برش دوم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e4b5953b-ab45-46d6-893e-7f1a2a0d0437/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی | باغ‌های بنفش و جنون و بوسه (برش اول)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fbb61790-1556-4cf1-bb09-6427fae8ff83/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

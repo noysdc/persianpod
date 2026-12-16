@@ -25,10 +25,9 @@ published: true
 داستان هایی در حوالی زاگرس را خواهید شنید، متن تمامی اپیزودهای این کانال در بلاگ https://thymeflower.ir/ نیز در دسترس می‌باشد
 
 ## تازه‌ترین قسمت‌ها
-
-- Taas Story - داستان کوتاه تاس
-- Telephon - داستان کوتاه تلفن
-- Koche Maa - داستان کوتاه کوچه ما
+- [Taas Story - داستان کوتاه تاس](https://s3.castbox.fm/76/51/30/5fbb8348ca93bff9c70f2d5753.mp3){:target="_blank" rel="noopener"}
+- [Telephon - داستان کوتاه تلفن](https://s3.castbox.fm/84/3a/b7/f9b77c40ff80c8026a6a239a9c.mp3){:target="_blank" rel="noopener"}
+- [Koche Maa -  داستان کوتاه کوچه ما](https://s3.castbox.fm/7b/1b/24/8efc5f4eeebf98bf69f69ba331.mp3){:target="_blank" rel="noopener"}
 
 ---
 

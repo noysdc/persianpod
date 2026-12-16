@@ -26,10 +26,9 @@ published: true
 سلام، من مونا هستم و اینجا براتون بیوگرافی تعریف میکنم .😊 podcastbiography@gmail.com آدرس تلگرام : https://t.me/BiographyPodcast
 
 ## تازه‌ترین قسمت‌ها
-
-- اطلاعیه بسسسسسیار مهم
-- رابرت کندی،قربانی دوم
-- زندگی پر ماجرای لی هاروی آزولد
+- [اطلاعیه بسسسسسیار مهم](https://s3.castbox.fm/ff/1a/4d/32281b45d8bf311da68dbc4ee8.mp3){:target="_blank" rel="noopener"}
+- [رابرت کندی،قربانی دوم](https://s3.castbox.fm/bf/d8/08/41729d4f21a30a0b4d8c98659a.mp3){:target="_blank" rel="noopener"}
+- [زندگی پر ماجرای لی هاروی آزولد](https://s3.castbox.fm/96/aa/d0/afebe14ddd8e926df9c61685be.mp3){:target="_blank" rel="noopener"}
 
 ---
 

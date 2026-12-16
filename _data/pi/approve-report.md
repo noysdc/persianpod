@@ -1,24 +1,24 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **16**
-- ردشده (تکراری یا از قبل موجود): 0
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **14**
+- ردشده (تکراری یا از قبل موجود): 1
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `bngah-shadmani.md`
-- `joanmrd-nam-digr-to.md`
-- `jso.md`
-- `klam-bhroz-abasi.md`
-- `knarsh.md`
-- `ktab-ha-hm-shbt-mi-knnd.md`
-- `podcast-farsi-2435299.md`
-- `podcast-farsi-biografi.md`
-- `podcast-farsi-hlghh-hai-mfghodh.md`
-- `podcast-farsi-ril-kst.md`
-- `podcast-mali-o-aghtsadi-ecotalk.md`
-- `radio-mtmm.md`
-- `ri-ra.md`
-- `skhnrani-fn-bian-o-artbatat.md`
-- `sozsh-adrak.md`
-- `zagros-stories-dastan-hai-hoali-zagrs.md`
+- `aampazh.md`
+- `ahng-shmali.md`
+- `frdanamh.md`
+- `hzaro-ik-kst.md`
+- `karbank.md`
+- `ktab-soti-ktab-froshi-24saath-aaghai-pnambra.md`
+- `mnsan-mnaba-ansani.md`
+- `podcast-shor.md`
+- `podcast-sinmaslf.md`
+- `radio-aamozgar.md`
+- `radio-goshh.md`
+- `radio-jiring.md`
+- `shm-shin.md`
+- `talkshod-telepodcast-tlh-padkst-tak-shd.md`
 
+### ردشده
+- akotak.md — تکراری (عنوان و سازنده یکسان) با `podcast-mali-o-aghtsadi-ecotalk.md`؛ در _drafts ماند. اگر مطمئنی تکراری نیست FORCE=1

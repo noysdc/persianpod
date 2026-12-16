@@ -25,10 +25,9 @@ published: true
 کمک می کنیم که بهتر بتوانید صحبت کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اگر این 8 تکنیک شروع سخنرانی را ندانید نمی توانید شروع جذابی داشته باشید](https://paknezhad.com/%d8%b4%d8%b1%d9%88%d8%b9-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c/){:target="_blank" rel="noopener"}
-- [کلمات خوب و کلمات فن بیان برای جذاب صحبت کردن](https://paknezhad.com/%da%a9%d9%84%d9%85%d8%a7%d8%aa-%d8%ae%d9%88%d8%a8-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d8%af-%d8%a8%d9%87-%d9%86%d9%81%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%ac%d8%b0%d8%a7%d8%a8/){:target="_blank" rel="noopener"}
-- [حرف زدن درست و جذابیت درونی را چطور میشه یاد گرفت؟](https://paknezhad.com/%d8%ad%d8%b1%d9%81-%d8%b2%d8%af%d9%86-%d8%af%d8%b1%d8%b3%d8%aa-%d9%88-%d8%ac%d8%b0%d8%a7%d8%a8%db%8c%d8%aa-%d8%af%d8%b1%d9%88%d9%86%db%8c-%d9%88-%da%a9%d9%84%d8%a7%d9%85%db%8c/){:target="_blank" rel="noopener"}
+- [چگونه جذابیت کلامی داشته باشیم](https://paknezhad.com/jazabiyat-kalami/){:target="_blank" rel="noopener"}
+- [راهکارهای تقویت آموزش هوش کلامی](https://paknezhad.com/verbal-intelligence/){:target="_blank" rel="noopener"}
+- [جادوی کلمات فن بیان](https://paknezhad.com/the-magic-of-words/){:target="_blank" rel="noopener"}
 
 ---
 

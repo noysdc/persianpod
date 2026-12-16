@@ -25,10 +25,9 @@ published: true
 کلام بهروز عباسی عشق، مهر، محبت حلقه مفقوده
 
 ## تازه‌ترین قسمت‌ها
-
-- پادکست قدرت خیال
-- اسرار زیبایی روح
-- قبض روح در صور
+- [مسئولیت پذیری](https://s3.castbox.fm/d9/a7/02/1579de40f6910c65b243878eda.mp3){:target="_blank" rel="noopener"}
+- [مترجم درون](https://s3.castbox.fm/a3/0a/54/fc4f784622839ac4315bcf1f9e.mp3){:target="_blank" rel="noopener"}
+- [انعطافmp3](https://s3.castbox.fm/e8/ea/e9/f0d4754707a90fc841d4add17e.mp3){:target="_blank" rel="noopener"}
 
 ---
 
