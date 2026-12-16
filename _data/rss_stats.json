@@ -65583,8 +65583,8 @@
       0,
       5,
       0,
-      10,
-      15,
+      11,
+      14,
       11,
       23,
       13,
@@ -84053,20 +84053,26 @@
     "status": "stopped"
   },
   "podcast-aadmhai-mamoli": {
-    "avg_length": 135,
-    "episodes": 114,
-    "eps_365": 0,
-    "eps_90": 0,
+    "avg_length": 139,
+    "episodes": 115,
+    "eps_365": 1,
+    "eps_90": 1,
     "first_at": "2022-06-24",
     "first_year": 1401,
-    "last": "1404/07/30",
-    "last_at": "2025-10-22T10:45:04Z",
-    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b2274e93453b83326e8d2a3",
-    "last_title": "عضویت در آموک - دسترسی به اپیزودهای صوتی، وبینارها، کتاب‌ها، ابزارها و کامیونیتی",
-    "max_length": 230,
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T14:38:02Z",
+    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b22a24b0cfc0e8ec358bcca",
+    "last_title": "اپیزود صدوسیزدهم | علی میرفردوس، تک لید، مهندس نرم‌افزار و ماشین لرنینگ | هوش مصنوعی مولد و تحولات شغلی",
+    "max_length": 236,
     "median_length": 129,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b22a24b0cfc0e8ec358bcca/media.mp3",
+        "at": "2026-12-16T14:38:02Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797431162567-b4f44fa4-8545-465a-9472-9f1ec776f6d6.jpeg",
+        "t": "اپیزود صدوسیزدهم | علی میرفردوس، تک لید، مهندس نرم‌افزار و ماشین لرنینگ | هوش مصنوعی مولد و تحولات شغلی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-09cadca80f9e4cb8be9fafb82cacdc75/media.mp3",
         "at": "2025-10-22T10:45:04Z",
@@ -84108,15 +84114,15 @@
         "at": "2025-01-05T09:43:49Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/86b68aee5c4ec177ab3fca9c58d43307.jpg",
         "t": "اپیزود صدوهشتم | منا خاکزادان، رشد کسب‌وکار با نگاه کارآفرینانه | ساختن مسیر شغلی موفق با وجود تمام چالش‌ها"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-2e87f1943cd2496a8cd5795152ed9ab3/media.mp3",
-        "at": "2024-12-29T07:39:40Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/7f0de0223ec9fad33b323b0aa10d57b2.jpg",
-        "t": "اپیزود صدوهفتم | علیرضا نجفیان، جراح پلاستیک در آمریکا، عکاس و کوهنورد | مسیر شغلی جراحی عمومی و تخصصی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T14:38:02Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797431162567-b4f44fa4-8545-465a-9472-9f1ec776f6d6.jpeg",
+        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b22a24b0cfc0e8ec358bcca",
+        "title": "اپیزود صدوسیزدهم | علی میرفردوس، تک لید، مهندس نرم‌افزار و ماشین لرنینگ | هوش مصنوعی مولد و تحولات شغلی"
+      },
       {
         "at": "2025-10-22T10:45:04Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/cdb23882992dee8fb51a88cb2f6d0a51.jpg",
@@ -84128,12 +84134,6 @@
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/56e576ecab04c3cc521298473cc1dd0c.jpg",
         "link": "https://shows.acast.com/ordmen-podcast/episodes/6b22755f3453b83326e90f36",
         "title": "توقف کست‌باکس و تغییر پلتفرم اپیزودهای صوتی"
-      },
-      {
-        "at": "2025-02-02T08:07:55Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/419b9e734e57046f3eb20d52f242dec1.jpg",
-        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2274cb91450651df4d4895",
-        "title": "اپیزود صدودوازدهم | مریم افتخاری،‌ دکترای برق، سرپرست فنی پروژه در آلمان | مسیر شغلی رهبری فنی"
       }
     ],
     "recent_30d": [
@@ -84148,7 +84148,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -133857,7 +133857,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
