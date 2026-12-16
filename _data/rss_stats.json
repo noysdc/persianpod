@@ -29776,21 +29776,27 @@
     "status": "stopped"
   },
   "doxpodcast": {
-    "avg_gap_days": 20.6,
+    "avg_gap_days": 20.2,
     "avg_length": 69,
-    "episodes": 107,
-    "eps_365": 18,
-    "eps_90": 5,
+    "episodes": 108,
+    "eps_365": 19,
+    "eps_90": 6,
     "first_at": "2020-10-02",
     "first_year": 1399,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T04:30:00Z",
-    "last_link": "https://doxpodcast.com/episodes/rising-phoenix-paralympics/",
-    "last_title": "اپیزود صد و ششم - ققنوس برخاسته",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T04:30:00Z",
+    "last_link": "https://doxpodcast.com/episodes/",
+    "last_title": "اپیزود صد و هفتم - تله عسل انویدیا",
     "max_length": 89,
     "median_length": 70,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/653820e8bc6f9000122c7492/e/6b21a89dfa006b3107478d40/media.mp3",
+        "at": "2026-12-16T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1797370323486-99d6e45d-8196-4c89-a83f-4272050e6157.jpeg",
+        "t": "اپیزود صد و هفتم - تله عسل انویدیا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/653820e8bc6f9000122c7492/e/6b0f3272a251010def5edcf5/media.mp3",
         "at": "2026-12-02T04:30:00Z",
@@ -29832,15 +29838,15 @@
         "at": "2026-08-19T03:00:00Z",
         "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1787070375655-f83d903d-808b-443b-ab1b-56272950f2e6.jpeg",
         "t": "اپیزود صدم - اینترنت ملی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/653820e8bc6f9000122c7492/e/6a68fe770ee147a124a87708/media.mp3",
-        "at": "2026-07-29T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1786098150534-8f01463a-2cd5-4959-9387-f71ed69afb7f.jpeg",
-        "t": "اپیزود نود و نهم- بمب اتمی افریقای جنوبی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1797370323486-99d6e45d-8196-4c89-a83f-4272050e6157.jpeg",
+        "link": "https://doxpodcast.com/episodes/",
+        "title": "اپیزود صد و هفتم - تله عسل انویدیا"
+      },
       {
         "at": "2026-12-02T04:30:00Z",
         "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1796158331723-a0b746c3-711b-4120-a06f-7d822293f6f1.jpeg",
@@ -29852,12 +29858,6 @@
         "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1794340661364-e77f1859-8acc-4b8c-b4ea-512238d7c175.jpeg",
         "link": "https://doxpodcast.com/episodes/hare-krishna-movement",
         "title": "اپیزود صد و پنجم- هاره کریشنا"
-      },
-      {
-        "at": "2026-10-28T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/653820e8bc6f9000122c7492/1793024933936-bbda9899-40cf-46e9-adcc-2c4ba6e66384.jpeg",
-        "link": "https://doxpodcast.com/episodes/kumare-guru/",
-        "title": "اپیزود صد و چهارم- کوماره، دنیای گوروها"
       }
     ],
     "recent_30d": [
@@ -29872,7 +29872,7 @@
       2,
       2,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -86652,19 +86652,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 76,
-    "eps_365": 76,
-    "eps_90": 76,
+    "episodes": 77,
+    "eps_365": 77,
+    "eps_90": 77,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T04:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b1acec746abbcf5086e10e4",
-    "last_title": "Binance #7 (2018 - 2021) | داستان بایننس؛ رگولاتوری؛ یک صرافی جهانی در برابر قوانین کشورها",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad179418afd86e0cefd9b",
+    "last_title": "Binance #8 (2022) | داستان بایننس؛ پشت‌پرده؛ از صرافی متمرکز تا ساخت شبکه اختصاصی",
     "max_length": 115,
     "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1ad179418afd86e0cefd9b/media.mp3",
+        "at": "2026-12-16T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919412086-88943b05-2846-4c33-9a58-be979bd174ff.jpeg",
+        "t": "Binance #8 (2022) | داستان بایننس؛ پشت‌پرده؛ از صرافی متمرکز تا ساخت شبکه اختصاصی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1acec746abbcf5086e10e4/media.mp3",
         "at": "2026-12-15T04:30:00Z",
@@ -86706,15 +86712,15 @@
         "at": "2026-12-10T04:31:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863539901-3d6caac4-3d40-4e3d-a536-a7fdbad1ee65.jpeg",
         "t": "Binance #2 (2005 - 2013) | داستان بایننس؛ سی‌زی؛ از فیوژن سیستم تا آشنایی با بیت‌کوین"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b19f597337dbc83eed23890/media.mp3",
-        "at": "2026-12-10T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796863227549-03ebe55d-b0ab-4440-aaaf-fb65e56368e9.jpeg",
-        "t": "Binance #1 | داستان بایننس؛ بزرگ‌ترین صرافی رمزارز دنیا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919412086-88943b05-2846-4c33-9a58-be979bd174ff.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad179418afd86e0cefd9b",
+        "title": "Binance #8 (2022) | داستان بایننس؛ پشت‌پرده؛ از صرافی متمرکز تا ساخت شبکه اختصاصی"
+      },
       {
         "at": "2026-12-15T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796918877029-edbf7382-6d6a-4e5a-93a7-8dc69325f2ea.jpeg",
@@ -86726,12 +86732,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796918187784-d9b88853-2be6-4d08-864c-d46619e139ed.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1acc67c291d40ae0a22d5d",
         "title": "Binance #6 (2018) | داستان بایننس؛ خروج از چین؛ به‌دنبال خانه از شانگهای تا جزایر کمین"
-      },
-      {
-        "at": "2026-12-13T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796917800599-26e7c3c6-07a9-4e21-85cc-4c82cc0aebc2.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1acaac418afd86e0cbe55e",
-        "title": "Binance #5 (Jul 2017 - Jan 2018) | داستان بایننس؛ شش ماه تا تاج‌گذاری؛ عرضه اولیه تا بزرگ ترین صرافی دنیا"
       }
     ],
     "recent_30d": [
@@ -86746,7 +86746,7 @@
       0,
       1,
       41,
-      34
+      35
     ],
     "status": "active"
   },
