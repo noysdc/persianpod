@@ -69737,8 +69737,8 @@
       22,
       4,
       23,
-      24,
-      17
+      25,
+      16
     ],
     "status": "active"
   },
@@ -128481,7 +128481,7 @@
     "avg_length": 17,
     "episodes": 44,
     "eps_365": 32,
-    "eps_90": 11,
+    "eps_90": 10,
     "first_at": "2025-09-25",
     "first_year": 1404,
     "last": "1405/09/19",
@@ -128570,8 +128570,8 @@
       2,
       4,
       4,
-      4,
-      4,
+      5,
+      3,
       4,
       3
     ],
@@ -145069,6 +145069,107 @@
       4,
       1,
       1
+    ],
+    "status": "active"
+  },
+  "vala": {
+    "avg_gap_days": 7.0,
+    "avg_length": 30,
+    "episodes": 8,
+    "eps_365": 8,
+    "eps_90": 2,
+    "first_at": "2026-08-10",
+    "first_year": 1405,
+    "last": "1405/07/06",
+    "last_at": "2026-09-28T20:41:55Z",
+    "last_link": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/c2bd016a-d261-4dfd-b968-62b7f057d469/play.mp3?v=1",
+    "last_title": "قسمت هشتم: باران‌زادها",
+    "max_length": 50,
+    "median_length": 28,
+    "min_length": 21,
+    "play": [
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/c2bd016a-d261-4dfd-b968-62b7f057d469/play.mp3?v=1",
+        "at": "2026-09-28T20:41:55Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/c2bd016a-d261-4dfd-b968-62b7f057d469/artwork.jpg?v=389",
+        "t": "قسمت هشتم: باران‌زادها"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/bc8441b2-e88f-4aae-8fc4-92408a1f4a16/play.mp3?v=1",
+        "at": "2026-09-21T19:31:47Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/bc8441b2-e88f-4aae-8fc4-92408a1f4a16/artwork.jpg?v=391",
+        "t": "قسمت هفتم: جنگل‌های هیرکانی"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/d0fd6f70-527e-425b-8b72-10be512995c6/play.mp3?v=1",
+        "at": "2026-09-14T20:13:23Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/d0fd6f70-527e-425b-8b72-10be512995c6/artwork.jpg?v=391",
+        "t": "قسمت ششم: آبی و قرمز"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/7edc3e1d-d60c-4ef4-8536-bff2e10425ee/play.mp3?v=1",
+        "at": "2026-09-07T19:43:33Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/7edc3e1d-d60c-4ef4-8536-bff2e10425ee/artwork.jpg?v=389",
+        "t": "قسمت پنجم: سنجاق سر"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/35be0881-712b-45d7-80be-848d0eb9684d/play.mp3",
+        "at": "2026-08-31T16:30:01Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/35be0881-712b-45d7-80be-848d0eb9684d/artwork.jpg?v=389",
+        "t": "قسمت چهارم: مونوتروپا"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/4f4009bb-b4ea-476f-a466-8530b238f783/play.mp3",
+        "at": "2026-08-24T20:47:20Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/4f4009bb-b4ea-476f-a466-8530b238f783/artwork.jpg?v=391",
+        "t": "قسمت سوم: سایه"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/f28aa515-9024-4199-9ab9-2b86bff2c10c/play.mp3",
+        "at": "2026-08-17T17:28:21Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/f28aa515-9024-4199-9ab9-2b86bff2c10c/artwork.jpg?v=389",
+        "t": "قسمت دوم: چشم بند"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/87421cca-35cf-4278-a914-e8bc64068d73/play.mp3",
+        "at": "2026-08-10T14:25:28Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/87421cca-35cf-4278-a914-e8bc64068d73/artwork.jpg?v=389",
+        "t": "قسمت اول: اَرَنگه"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2026-09-28T20:41:55Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/c2bd016a-d261-4dfd-b968-62b7f057d469/artwork.jpg?v=389",
+        "link": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/c2bd016a-d261-4dfd-b968-62b7f057d469/play.mp3?v=1",
+        "title": "قسمت هشتم: باران‌زادها"
+      },
+      {
+        "at": "2026-09-21T19:31:47Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/bc8441b2-e88f-4aae-8fc4-92408a1f4a16/artwork.jpg?v=391",
+        "link": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/bc8441b2-e88f-4aae-8fc4-92408a1f4a16/play.mp3?v=1",
+        "title": "قسمت هفتم: جنگل‌های هیرکانی"
+      },
+      {
+        "at": "2026-09-14T20:13:23Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episodes/d0fd6f70-527e-425b-8b72-10be512995c6/artwork.jpg?v=391",
+        "link": "https://play.rabt.host/podcast/7df3f3b0-6628-43f2-9aa3-dd25b6459c24/episode/d0fd6f70-527e-425b-8b72-10be512995c6/play.mp3?v=1",
+        "title": "قسمت ششم: آبی و قرمز"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      2,
+      0,
+      0
     ],
     "status": "active"
   },
