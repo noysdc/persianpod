@@ -15,6 +15,14 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feeds.libsyn.com/419687/rss"
   },
+  "aakhr-shb-ba-roh": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/5f5e4a4ce92546deac875b1d8e2665f4.xml"
+  },
+  "aalbom-fotbal": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "http://rss.castbox.fm/everest/769924eefa1a4bdcaf8100ef771547ba.xml"
+  },
   "aamozsh-aalmani-ba-doich-kst": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/deutschcast/feed/"
@@ -31,13 +39,29 @@
     "error": "RuntimeError: HTTP 418 (reauthentication required) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
   },
+  "aamozsh-zban-anglisi-ba-amin": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "http://rss.castbox.fm/everest/e3f02ce34af24c25be117c2c908949b8.xml"
+  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
   },
+  "aan-soi-mrg": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/167f6274153a44518e1409ead18ceb3f.xml"
+  },
+  "aaoahai-km-shnidh-az-diroz-ta-amroz": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/75a10719603741949e349e22c8cb831c.xml"
+  },
   "aaoishn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
+  },
+  "abdit-o-ik-roz": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/8a2b3e8415fb4e659fd0db5d93483b9e.xml"
   },
   "ahsan-ashrfi": {
     "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
@@ -207,6 +231,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/jung-khaani/feed/"
   },
+  "kanal-roanshnas-zhra-rzaii-zoj-drmangr-o-drman-hai-frdi": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/16562debb35948e6a31da1f7d3049fb9.xml"
+  },
   "khaharaneh-khoahranh": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://khaharaneh.libsyn.com/rss"
@@ -330,6 +358,10 @@
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
+  },
+  "podcast-asr-mbarzh": {
+    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://rss.castbox.fm/everest/a304cb2059214de991bc96497b6c6a46.xml"
   },
   "podcast-farsi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -498,10 +530,6 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
-  },
-  "tranh-ofaii": {
-    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
