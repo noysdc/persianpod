@@ -27,9 +27,9 @@ published: true
 من اروند طباطبایی هستم و در پادکست "هوش اشیا" به بررسی دنیای اینترنت اشیا (IoT) می‌پردازم. هدفم این است که به شما، دیدگاه جامع از این فناوری ارائه بدهم و در کنار آن، فرصت‌های شغلی و بازار کار این حوزه را نیز بررسی کنم. با من همراه شوید و ببینید چگونه اشیا در اطراف‌مان می‌توانند هوشمندتر شوند. هر اپیزود شامل بحث درباره چالش‌ها و موفقیت‌ها و گفت‌وگو با متخصصان این عرصه خواهد بود. اگر به این موضوعات علاقه دارید و می‌خواهید اطلاعات بیشتری کسب کنید، دنبال کردن من برگ برنده‌ی شما خواهد بود!
 
 ## تازه‌ترین قسمت‌ها
+- [EP82 - Tensor Group | چطور ربات‌های ایرانی وارد شرکت پست شدند و به درآمد رسیدند؟](https://podcasters.spotify.com/pod/show/arvand/episodes/EP82---Tensor-Group-e3ubfu8){:target="_blank" rel="noopener"}
 - [EP81 عرفان طاهرخانی CEO @ Linkap | روایت یک دهه اینترنت اشیا در ایران؛ از شعب بانک تا پتروشیمی](https://podcasters.spotify.com/pod/show/arvand/episodes/EP81---CEO--Linkap-e3rdc8n){:target="_blank" rel="noopener"}
 - [EP80 Ehsan Majidy CEO @ NiraSystem | آینده مهندسان در ایران؛ از بقا در بحران تا فرصت‌های هوش مصنوعی](https://podcasters.spotify.com/pod/show/arvand/episodes/EP80-Ehsan-Majidy-CEO--NiraSystem-e3qbed2){:target="_blank" rel="noopener"}
-- [EP79 پوریا افضلی CTO @ Mammut Connect | چطور یک محصول IoT را وسط قطعی اینترنت پایدار نگه می‌داریم؟](https://podcasters.spotify.com/pod/show/arvand/episodes/EP79---CTO--Mammut-Connect-----IoT-e3ppb2d){:target="_blank" rel="noopener"}
 
 ---
 

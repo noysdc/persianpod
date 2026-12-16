@@ -43663,21 +43663,27 @@
     "status": "stopped"
   },
   "hosh-ashia": {
-    "avg_gap_days": 51.3,
-    "avg_length": 99,
-    "episodes": 81,
-    "eps_365": 7,
-    "eps_90": 3,
+    "avg_gap_days": 50.6,
+    "avg_length": 101,
+    "episodes": 82,
+    "eps_365": 8,
+    "eps_90": 4,
     "first_at": "2020-01-19",
     "first_year": 1398,
-    "last": "1405/08/08",
-    "last_at": "2026-10-30T11:12:17Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/arvand/episodes/EP81---CEO--Linkap-e3rdc8n",
-    "last_title": "EP81 عرفان طاهرخانی CEO @ Linkap | روایت یک دهه اینترنت اشیا در ایران؛ از شعب بانک تا پتروشیمی",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T04:31:06Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/arvand/episodes/EP82---Tensor-Group-e3ubfu8",
+    "last_title": "EP82 - Tensor Group | چطور ربات‌های ایرانی وارد شرکت پست شدند و به درآمد رسیدند؟",
     "max_length": 133,
     "median_length": 82,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://anchor.fm/s/110e615c/podcast/play/131497352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F764a309a-3c16-6cd3-8f82-59fab46ab9fe.mp3",
+        "at": "2026-12-16T04:31:06Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1797395295878-5464712f2af3f.jpg",
+        "t": "EP82 - Tensor Group | چطور ربات‌های ایرانی وارد شرکت پست شدند و به درآمد رسیدند؟"
+      },
       {
         "a": "https://anchor.fm/s/110e615c/podcast/play/128413399/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2Fb36bf2ae-1465-c420-fd71-45ef4f085ef7.mp3",
         "at": "2026-10-30T11:12:17Z",
@@ -43719,15 +43725,15 @@
         "at": "2025-12-26T09:22:22Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1766736658170-88f86c71ac786.jpg",
         "t": "Ep75 - Reza Khosravi | IoT & IIoT Expert از رزبری پای تا تصمیم گیری در عصر Ai و Digital Twin"
-      },
-      {
-        "a": "https://anchor.fm/s/110e615c/podcast/play/111831258/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-28%2Fd84bd7e9-8f40-bc94-ea03-14fb62aa32f0.mp3",
-        "at": "2025-11-29T09:50:40Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1764319992489-41bb4d6d3acf1.jpg",
-        "t": "EP74 - Ayeh Ghofrani COO @ Carpo | کارپو از جایی ارزش می‌سازه که بقیه فقط GPS می‌بینن"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T04:31:06Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1797395295878-5464712f2af3f.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/arvand/episodes/EP82---Tensor-Group-e3ubfu8",
+        "title": "EP82 - Tensor Group | چطور ربات‌های ایرانی وارد شرکت پست شدند و به درآمد رسیدند؟"
+      },
       {
         "at": "2026-10-30T11:12:17Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1793356807054-f65fb5a40c57.jpg",
@@ -43739,12 +43745,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1791743412389-d0d579e97a25d.jpg",
         "link": "https://podcasters.spotify.com/pod/show/arvand/episodes/EP80-Ehsan-Majidy-CEO--NiraSystem-e3qbed2",
         "title": "EP80 Ehsan Majidy CEO @ NiraSystem | آینده مهندسان در ایران؛ از بقا در بحران تا فرصت‌های هوش مصنوعی"
-      },
-      {
-        "at": "2026-10-02T19:57:14Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2761551/2761551-1790971049024-a85d74a16a31.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/arvand/episodes/EP79---CTO--Mammut-Connect-----IoT-e3ppb2d",
-        "title": "EP79 پوریا افضلی CTO @ Mammut Connect | چطور یک محصول IoT را وسط قطعی اینترنت پایدار نگه می‌داریم؟"
       }
     ],
     "recent_30d": [
@@ -43759,7 +43759,7 @@
       0,
       2,
       1,
-      0
+      1
     ],
     "status": "active"
   },
@@ -131183,7 +131183,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 88,
+    "avg_length": 90,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
