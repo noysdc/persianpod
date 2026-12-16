@@ -1,28 +1,24 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **20**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **16**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `adl-joian.md`
-- `astadiom.md`
-- `bamdad-no.md`
-- `chlh-i-dastan.md`
-- `kadr-galri-kadrkst-cadregallery-cadrecast.md`
-- `ktab-p-z.md`
-- `ktab-soti-chgonh-nmirim.md`
-- `mjlh-shnidari-nbsht.md`
-- `mscast-am-as-kst.md`
-- `podcast-bsiar-hm-khob.md`
-- `podcast-doshnbh-ha-ba-kodkt.md`
-- `podcast-fotbali-fotimo.md`
-- `podcast-mdonak.md`
-- `podcast-mhdi-sfaii.md`
-- `podcast-moj-msbt.md`
-- `radio-hich-kidz.md`
-- `shorms.md`
-- `srzmin-lbkhnd.md`
-- `yekloser-ik-lozr.md`
-- `zng-ansha.md`
+- `bngah-shadmani.md`
+- `joanmrd-nam-digr-to.md`
+- `jso.md`
+- `klam-bhroz-abasi.md`
+- `knarsh.md`
+- `ktab-ha-hm-shbt-mi-knnd.md`
+- `podcast-farsi-2435299.md`
+- `podcast-farsi-biografi.md`
+- `podcast-farsi-hlghh-hai-mfghodh.md`
+- `podcast-farsi-ril-kst.md`
+- `podcast-mali-o-aghtsadi-ecotalk.md`
+- `radio-mtmm.md`
+- `ri-ra.md`
+- `skhnrani-fn-bian-o-artbatat.md`
+- `sozsh-adrak.md`
+- `zagros-stories-dastan-hai-hoali-zagrs.md`
 
