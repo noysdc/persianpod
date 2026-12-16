@@ -108832,20 +108832,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 197,
-    "episodes": 190,
-    "eps_365": 190,
-    "eps_90": 190,
+    "avg_length": 196,
+    "episodes": 191,
+    "eps_365": 191,
+    "eps_90": 191,
     "first_at": "2026-11-01",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T00:11:49Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Khorsandi--Hadi-e3u8nbl",
-    "last_title": "Khorsandi, Hadi",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T00:42:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Kia--Haj-Ali-e3ub5us",
+    "last_title": "Kia, Haj-Ali",
     "max_length": 291,
     "median_length": 121,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131487132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Fa4ae1825-2057-7b42-aa92-1838f4564148.mp3",
+        "at": "2026-12-16T00:42:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797381522625-8bcde1c3cb15e8.jpg",
+        "t": "Kia, Haj-Ali"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131406645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2Fb027e94a-3058-7f8c-dd8d-89ce5580d8a1.mp3",
         "at": "2026-12-15T00:11:49Z",
@@ -108887,15 +108893,15 @@
         "at": "2026-12-14T01:00:22Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797209906638-d0d8111b066bb.jpg",
         "t": "Zahedi, Ardeshir Part 1"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131200646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F58d359d7-b2e1-08d9-4f3a-30ef83299a54.mp3",
-        "at": "2026-12-11T22:59:39Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797029889280-202e57bceb29d.jpg",
-        "t": "Gharib, Hormoz"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T00:42:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797381522625-8bcde1c3cb15e8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Kia--Haj-Ali-e3ub5us",
+        "title": "Kia, Haj-Ali"
+      },
       {
         "at": "2026-12-15T00:11:49Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797293391494-5f64f06a69a93.jpg",
@@ -108907,12 +108913,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210682096-ee81a945ff4a78.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-6-e3u6did",
         "title": "Zahedi, Ardeshir Part 6"
-      },
-      {
-        "at": "2026-12-14T01:10:53Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797210525840-97daf66cdb4908.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zahedi--Ardeshir-Part-5-e3u6deh",
-        "title": "Zahedi, Ardeshir Part 5"
       }
     ],
     "recent_30d": [
@@ -108927,7 +108927,7 @@
       0,
       0,
       136,
-      54
+      55
     ],
     "status": "active"
   },
