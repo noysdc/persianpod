@@ -8067,10 +8067,10 @@
     "status": "stopped"
   },
   "aknon": {
-    "avg_gap_days": 3.5,
+    "avg_gap_days": 2.8,
     "avg_length": 65,
     "episodes": 631,
-    "eps_365": 7,
+    "eps_365": 6,
     "eps_90": 0,
     "first_at": "2020-09-05",
     "first_year": 1399,
@@ -10227,8 +10227,8 @@
       8,
       2,
       0,
-      2,
-      6,
+      3,
+      5,
       8,
       0,
       0,
@@ -18191,8 +18191,8 @@
     ],
     "recent_30d": [
       7,
-      6,
-      3,
+      7,
+      2,
       0,
       2,
       4,
@@ -34930,10 +34930,10 @@
     "status": "active"
   },
   "frogh-frkhzad": {
-    "avg_gap_days": 93.5,
+    "avg_gap_days": 174.0,
     "avg_length": 6,
     "episodes": 23,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 0,
     "first_at": "2025-01-13",
     "first_year": 1403,
@@ -68561,21 +68561,27 @@
     "status": "stopped"
   },
   "midnightcast": {
-    "avg_gap_days": 33.2,
-    "avg_length": 60,
-    "episodes": 51,
-    "eps_365": 11,
-    "eps_90": 4,
+    "avg_gap_days": 31.9,
+    "avg_length": 59,
+    "episodes": 52,
+    "eps_365": 12,
+    "eps_90": 5,
     "first_at": "2018-07-14",
     "first_year": 1397,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T17:45:46Z",
-    "last_link": "https://shows.acast.com/midnightcast/episodes/a-forgotten-odyssey",
-    "last_title": "ادیسه؛ فراموش شدنی (نقد و بررسی فیلم ادیسهِ نولان)",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T09:19:57Z",
+    "last_link": "https://shows.acast.com/midnightcast/episodes/freedom-against-freedom",
+    "last_title": "نقد و بررسی فیلم فیورد؛ آزادی علیه آزادی",
     "max_length": 125,
-    "median_length": 49,
+    "median_length": 48,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624bbbaa006ae30013d6f945/e/6b2257bd5da54aea565079e4/media.mp3",
+        "at": "2026-12-16T09:19:57Z",
+        "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1797412569153-8ecebae1-74b5-40cd-abbc-1334ab9984dd.jpeg",
+        "t": "نقد و بررسی فیلم فیورد؛ آزادی علیه آزادی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624bbbaa006ae30013d6f945/e/6b08705019eabcafe8f3c0fa/media.mp3",
         "at": "2026-11-26T17:45:46Z",
@@ -68617,15 +68623,15 @@
         "at": "2026-07-14T13:15:23Z",
         "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1784034511075-8f31ca14-d481-47fb-ae8d-380f5fadbb84.jpeg",
         "t": "شیفتگی؛ پدیده امسال سینما (نقد، تحلیل و بررسی فیلم Obsession)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624bbbaa006ae30013d6f945/e/6a48fc3d04fac73b241deb78/media.mp3",
-        "at": "2026-07-04T12:27:38Z",
-        "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1783167837341-c90bb4b9-44a9-47a1-8c7b-52c84c3f0863.jpeg",
-        "t": "جیسریس ولاریون؛ تراژدی راب استارک، زخم‌های جان اسنو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T09:19:57Z",
+        "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1797412569153-8ecebae1-74b5-40cd-abbc-1334ab9984dd.jpeg",
+        "link": "https://shows.acast.com/midnightcast/episodes/freedom-against-freedom",
+        "title": "نقد و بررسی فیلم فیورد؛ آزادی علیه آزادی"
+      },
       {
         "at": "2026-11-26T17:45:46Z",
         "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1795714585915-e7ca5850-1d5f-49b1-a4b4-206bbe4ba4e5.jpeg",
@@ -68637,12 +68643,6 @@
         "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1793890042875-22bf5b65-0289-4675-8f2e-1795e597478b.jpeg",
         "link": "https://shows.acast.com/midnightcast/episodes/6aecafd45e56bd617c66ec5e",
         "title": "مارتین اسکورسیزی؛ بنیاد (قصه نگاتیو، نابودی و نجات فیلم‌ها)"
-      },
-      {
-        "at": "2026-10-11T14:03:44Z",
-        "i": "https://assets.pippa.io/shows/624bbbaa006ae30013d6f945/1791726904825-5698f9f4-82ce-4fad-a9af-01fa1fab1cb9.jpeg",
-        "link": "https://shows.acast.com/midnightcast/episodes/spiderman-evolution",
-        "title": "داستان اسپایدرمن؛ فرگشت در تاریخ سینما"
       }
     ],
     "recent_30d": [
@@ -68657,7 +68657,7 @@
       0,
       2,
       1,
-      1
+      2
     ],
     "status": "active"
   },
@@ -89880,8 +89880,8 @@
       1,
       0,
       0,
-      3,
-      1,
+      4,
+      0,
       0,
       0,
       1,
@@ -115723,7 +115723,7 @@
     "avg_gap_days": 5.2,
     "avg_length": 44,
     "episodes": 261,
-    "eps_365": 70,
+    "eps_365": 69,
     "eps_90": 20,
     "first_at": "2023-08-10",
     "first_year": 1402,
@@ -127031,10 +127031,9 @@
     "status": "stopped"
   },
   "rza-brahni": {
-    "avg_gap_days": 205.0,
     "avg_length": 6,
     "episodes": 39,
-    "eps_365": 2,
+    "eps_365": 1,
     "eps_90": 0,
     "first_at": "2025-01-14",
     "first_year": 1403,
@@ -143771,7 +143770,7 @@
     "avg_gap_days": 1.3,
     "avg_length": 21,
     "episodes": 712,
-    "eps_365": 290,
+    "eps_365": 288,
     "eps_90": 26,
     "first_at": "2019-09-13",
     "first_year": 1398,
