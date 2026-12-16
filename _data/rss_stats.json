@@ -2226,7 +2226,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -28610,7 +28610,7 @@
     "avg_length": 33,
     "episodes": 163,
     "eps_365": 28,
-    "eps_90": 8,
+    "eps_90": 7,
     "first_at": "2020-06-13",
     "first_year": 1399,
     "last": "1405/09/19",
@@ -28694,13 +28694,13 @@
       1,
       9,
       1,
-      0,
-      3,
+      1,
+      2,
       0,
       0,
       1,
-      4,
-      1,
+      5,
+      0,
       3,
       4
     ],
@@ -101347,7 +101347,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      1,
       0,
       0,
       0,
@@ -132386,19 +132386,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.3,
     "avg_length": 4,
-    "episodes": 19,
-    "eps_365": 19,
-    "eps_90": 19,
+    "episodes": 20,
+    "eps_365": 20,
+    "eps_90": 20,
     "first_at": "2026-12-10",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T17:07:01Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2ac1159b-3d9b-45d3-8d41-155d94f88e31/play.mp3?v=1",
-    "last_title": "سعدی | دیدار یار غایب",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T06:41:12Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5427e69b-9a5c-4054-8556-76e8611ec66b/play.mp3?v=1",
+    "last_title": "افشین یداللهی | من عاشق چشمت شدم",
     "max_length": 12,
     "median_length": 3,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5427e69b-9a5c-4054-8556-76e8611ec66b/play.mp3?v=1",
+        "at": "2026-12-16T06:41:12Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/5427e69b-9a5c-4054-8556-76e8611ec66b/artwork.jpg?v=1",
+        "t": "افشین یداللهی | من عاشق چشمت شدم"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/2ac1159b-3d9b-45d3-8d41-155d94f88e31/play.mp3?v=1",
         "at": "2026-12-15T17:07:01Z",
@@ -132440,15 +132446,15 @@
         "at": "2026-12-14T07:53:27Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/11bfea35-8f54-43f2-9c3b-09787f5fd3a7/artwork.jpg?v=1",
         "t": "هوشنگ ابتهاج | نگاه"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d5b0603f-cfd4-4ef5-8626-1075b2c32325/play.mp3?v=1",
-        "at": "2026-12-13T16:27:27Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d5b0603f-cfd4-4ef5-8626-1075b2c32325/artwork.jpg?v=1",
-        "t": "پروین اعتصامی | ای گربه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T06:41:12Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/5427e69b-9a5c-4054-8556-76e8611ec66b/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5427e69b-9a5c-4054-8556-76e8611ec66b/play.mp3?v=1",
+        "title": "افشین یداللهی | من عاشق چشمت شدم"
+      },
       {
         "at": "2026-12-15T17:07:01Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/2ac1159b-3d9b-45d3-8d41-155d94f88e31/artwork.jpg?v=1",
@@ -132460,12 +132466,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/4ded218c-08ef-493d-b2e3-c0a3e81a4d8d/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4ded218c-08ef-493d-b2e3-c0a3e81a4d8d/play.mp3?v=1",
         "title": "سیاوش کسرایی | باور"
-      },
-      {
-        "at": "2026-12-15T05:39:32Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/e6951f1f-8715-4b86-a586-91ea4409e7cb/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e6951f1f-8715-4b86-a586-91ea4409e7cb/play.mp3?v=1",
-        "title": "حسین منزوی | خيال خام پلنگ من به سوي ماه پريدن بود"
       }
     ],
     "recent_30d": [
@@ -132480,7 +132480,7 @@
       0,
       0,
       0,
-      19
+      20
     ],
     "status": "active"
   },
@@ -140512,8 +140512,8 @@
       36,
       0,
       7,
-      25,
-      108,
+      26,
+      107,
       85,
       98,
       81,
