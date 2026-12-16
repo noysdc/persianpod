@@ -103,6 +103,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "aampazh": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: سقف پر شد",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: سقف پر شد",
+   "result": "fetch_error"
+  },
   "aan-soi-mrg": {
    "attempts": 0,
    "block_hash": "8b172de66a005f96",
@@ -209,6 +216,13 @@
    "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: آزمونی، پیامدها، متبلور، بکشاند، دقتی",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "ahng-shmali": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "aidh-pzi": {
    "attempts": 0,
@@ -928,6 +942,17 @@
    "last_run": "2026-12-11T20:09:01Z",
    "result": "skipped"
   },
+  "frdanamh": {
+   "attempts": 0,
+   "block_hash": "02fc14531101a63c",
+   "error": "",
+   "fp": "662ef100e21748a3",
+   "last_result": "fixed",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: سالانه، سنا",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "frhng-asil-airan-the-original-culture-of-iran": {
    "attempts": 0,
    "block_hash": "57dce5f6cd35a8c4",
@@ -1233,6 +1258,13 @@
    "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
    "result": "fetch_error"
   },
+  "hzaro-ik-kst": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "iaddasht-hai-amir-asdallh-alm": {
    "attempts": 0,
    "block_hash": "9c38cf5043c17e0c",
@@ -1369,6 +1401,13 @@
    "last_why": "6 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: تعمق، نظرهای، متن های",
    "model": "gemini-3.6-flash",
    "result": "fixed"
+  },
+  "karbank": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: سقف پر شد",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: سقف پر شد",
+   "result": "fetch_error"
   },
   "khaharaneh-khoahranh": {
    "attempts": 1,
@@ -1675,6 +1714,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "ktab-soti-ktab-froshi-24saath-aaghai-pnambra": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "ktab-soti-lbkhnd-kaghzi": {
    "block_hash": "8d3f90eb005e566c",
    "fp": "e9961faa4c6e640d",
@@ -1980,6 +2026,13 @@
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: مطلعان، شیرخدایی، حکومتی، مقطعی، حقوقدانان، این پادکست",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "mnsan-mnaba-ansani": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "mntgh-altir": {
    "attempts": 0,
@@ -2477,6 +2530,21 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "podcast-farsi-2435299": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "result": "fetch_error"
+  },
+  "podcast-farsi-biografi": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "podcast-farsi-dst-o-pa-shksth": {
    "attempts": 0,
    "block_hash": "45301fb228502916",
@@ -2485,6 +2553,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-14T19:00:14Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: نامتعارف، نامطلوب، ملایم، فرسودگی، هنجارهای",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-farsi-hlghh-hai-mfghodh": {
+   "attempts": 0,
+   "block_hash": "e7ecefbbc46d01da",
+   "error": "",
+   "fp": "fe56a10e075a4f46",
+   "last_result": "fixed",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.5-flash-lite: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: زیرعنوان، شکافتن، بخشیش، ترها، پررنگی، مدعیات، عقیدتی، ناامیدی",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -2509,6 +2588,13 @@
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 9 ← 3)؛ بازبینی 2: اعمال شد (موارد مشکوک 3 ← 2)؛ 🧹 حذف خودکار جمله‌های دارای: منظومه ی، قسمت ها",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "podcast-farsi-ril-kst": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "podcast-fotbali-fotimo": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
@@ -2654,6 +2740,13 @@
    "last_result": "fetch_error",
    "last_run": "2026-12-12T18:58:04Z",
    "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "result": "fetch_error"
+  },
+  "podcast-mali-o-aghtsadi-ecotalk": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "result": "fetch_error"
   },
   "podcast-mdonak": {
@@ -2825,6 +2918,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "podcast-shor": {
+   "attempts": 0,
+   "block_hash": "030f973a48d05fb1",
+   "error": "",
+   "fp": "9852f98a6ae43483",
+   "last_result": "fixed",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 2)؛ بازبینی 2 با gemini-3.5-flash-lite: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: همکلام، وبوی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "podcast-shrgh": {
    "attempts": 0,
    "block_hash": "614ca8623bd67a0a",
@@ -2835,6 +2939,13 @@
    "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: سقف پر شد؛ بازبینی 1: اعمال شد (موارد مشکوک 2 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "podcast-sinmaslf": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "podcast-th-klas": {
    "attempts": 0,
@@ -2857,6 +2968,19 @@
    "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 2 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: سدسازی",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "psyence": {
+   "attempts": 0,
+   "error": "",
+   "last_run": "2026-12-16T14:20:00Z",
+   "result": "skipped"
+  },
+  "radio-aamozgar": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "radio-almpiad-aairisk": {
    "attempts": 0,
@@ -2930,6 +3054,13 @@
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. بازبینی 1: رد شد (ساختار غیرمجاز در «سینما و تلویزیون از زبان فیلم‌سازان و مدیران»؛ ساختار غیرمجاز در «ادبیات، شعر و هنرهای نمایشی»؛ ساختار غی",
    "result": "held"
   },
+  "radio-goshh": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "radio-hzb-dmkrat-airan": {
    "attempts": 0,
    "block_hash": "930ee93e0623a03f",
@@ -2960,6 +3091,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "radio-jiring": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "radio-klinik-roanshnasi-roabt-radioclinic-persian": {
    "attempts": 0,
    "block_hash": "6a71114b1cb0f4c8",
@@ -2979,6 +3117,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-13T18:29:57Z",
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: محورهایی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "radio-mtmm": {
+   "attempts": 0,
+   "block_hash": "4d7a2dc9fad23e4d",
+   "error": "",
+   "fp": "6b249bfef13502b5",
+   "last_result": "fixed",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "2 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: ساختاریافته، است که، و بیزینس",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -3163,6 +3312,13 @@
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "ri-ra": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "rjb": {
    "attempts": 0,
@@ -3355,6 +3511,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "shm-shin": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "shrh-jnod-aghl-o-jhl": {
    "attempts": 0,
    "error": "",
@@ -3393,6 +3556,13 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.5-flash-lite: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: ساختاریافته، طائف، محورهای، پردامنه، نمایان، نبردها، نشانگر، نبوی",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "skhnrani-fn-bian-o-artbatat": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
   },
   "skhnrani-hai-mozoai": {
    "attempts": 0,
@@ -3482,6 +3652,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "sozsh-adrak": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
+   "result": "fetch_error"
+  },
   "storytime-in-farsi-astori-taim-ain-farsi": {
    "attempts": 0,
    "block_hash": "c841303e296d4a7c",
@@ -3490,6 +3667,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-10T18:57:37Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 4 ← 1)؛ بازبینی 2: اعمال شد (موارد مشکوک 1 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: برنامه شکل",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "talkshod-telepodcast-tlh-padkst-tak-shd": {
+   "attempts": 0,
+   "block_hash": "f9a1265e2894e3f5",
+   "error": "",
+   "fp": "86fd3b6c74ad59d9",
+   "last_result": "fixed",
+   "last_run": "2026-12-16T14:20:00Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (ساختار غیرمجاز در «نقشه‌ی موضوعی پادکست از نوآوری تا تحقیقات بازار»؛ ساختار غیرمجاز در «مسیر برنامه در گذر زمان و بررسی چالش‌های اکوسیستم»",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -3598,16 +3786,6 @@
   }
  },
  "queue": [
-  "podcast-farsi-2435299",
-  "podcast-farsi-biografi",
-  "podcast-farsi-hlghh-hai-mfghodh",
-  "podcast-farsi-ril-kst",
-  "podcast-mali-o-aghtsadi-ecotalk",
-  "psyence",
-  "radio-mtmm",
-  "ri-ra",
-  "skhnrani-fn-bian-o-artbatat",
-  "sozsh-adrak",
   "vala",
   "zagros-stories-dastan-hai-hoali-zagrs",
   "radio-hich-kidz",
@@ -4957,6 +5135,24 @@
   "roait-dron",
   "atagh-ahia",
   "mjlh-aintrnti-tnasb-andam",
-  "podcast-fotbali-fotimo"
+  "podcast-fotbali-fotimo",
+  "aampazh",
+  "ahng-shmali",
+  "hzaro-ik-kst",
+  "karbank",
+  "ktab-soti-ktab-froshi-24saath-aaghai-pnambra",
+  "mnsan-mnaba-ansani",
+  "podcast-sinmaslf",
+  "radio-aamozgar",
+  "radio-goshh",
+  "radio-jiring",
+  "shm-shin",
+  "podcast-farsi-2435299",
+  "podcast-farsi-biografi",
+  "podcast-farsi-ril-kst",
+  "podcast-mali-o-aghtsadi-ecotalk",
+  "ri-ra",
+  "skhnrani-fn-bian-o-artbatat",
+  "sozsh-adrak"
  ]
 }
