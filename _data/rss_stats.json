@@ -90986,21 +90986,27 @@
     "status": "active"
   },
   "podcast-farsi-ksho": {
-    "avg_gap_days": 35.0,
+    "avg_gap_days": 40.3,
     "avg_length": 92,
-    "episodes": 43,
-    "eps_365": 9,
-    "eps_90": 1,
+    "episodes": 44,
+    "eps_365": 10,
+    "eps_90": 2,
     "first_at": "2023-10-21",
     "first_year": 1402,
-    "last": "1405/07/01",
-    "last_at": "2026-09-23T13:46:35Z",
-    "last_link": "https://shows.acast.com/keshow/episodes/6ab3d83b432e34fa457b15f4",
-    "last_title": "کشوی آدمیزاد- اسپین‌آف دوم دکتر حامد وحدتی‌نسب",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T13:02:43Z",
+    "last_link": "https://shows.acast.com/keshow/episodes/6b228bf34b2f10184cd5c89f",
+    "last_title": "کشوی بابک چمن‌آرا",
     "max_length": 140,
-    "median_length": 84,
+    "median_length": 85,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673de8ae93bec8617f346a30/e/6b228bf34b2f10184cd5c89f/media.mp3",
+        "at": "2026-12-16T13:02:43Z",
+        "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1797425772518-ed44f03f-64fe-4843-94d0-39ef91804403.jpeg",
+        "t": "کشوی بابک چمن‌آرا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/673de8ae93bec8617f346a30/e/6ab3d83b432e34fa457b15f4/media.mp3",
         "at": "2026-09-23T13:46:35Z",
@@ -91042,15 +91048,15 @@
         "at": "2026-06-03T13:28:00Z",
         "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1780488066547-55303f44-058e-4103-8317-94a36c23e8d2.jpeg",
         "t": "کشوی زروان روح‌بخشان"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/673de8ae93bec8617f346a30/e/69a09323519334f04998c2b8/media.mp3",
-        "at": "2026-02-26T18:38:27Z",
-        "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1772130808038-732a5d15-64f4-4071-8c3d-cc6ae7faaf82.jpeg",
-        "t": "کشوی عباس وریج کاظمی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T13:02:43Z",
+        "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1797425772518-ed44f03f-64fe-4843-94d0-39ef91804403.jpeg",
+        "link": "https://shows.acast.com/keshow/episodes/6b228bf34b2f10184cd5c89f",
+        "title": "کشوی بابک چمن‌آرا"
+      },
       {
         "at": "2026-09-23T13:46:35Z",
         "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1790170819135-6eafd917-755f-4a3f-82f6-e367407c0713.jpeg",
@@ -91062,12 +91068,6 @@
         "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1788866974633-aeb2055d-589d-4e87-b2d2-4bd9e056e6a1.jpeg",
         "link": "https://shows.acast.com/keshow/episodes/6a9ff395d024784c99a5eea3",
         "title": "کشوی آدمیزاد- اسپین‌آف اول دکتر حامد وحدتی‌نسب"
-      },
-      {
-        "at": "2026-08-06T12:31:13Z",
-        "i": "https://assets.pippa.io/shows/673de8ae93bec8617f346a30/1786017632403-6f5f0079-0565-4dd8-a619-593bad1a45d2.jpeg",
-        "link": "https://shows.acast.com/keshow/episodes/6a747e91676fd7391f5263d9",
-        "title": "کشوی پوریا عالمی"
       }
     ],
     "recent_30d": [
@@ -91082,7 +91082,7 @@
       1,
       1,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -148447,8 +148447,8 @@
       3,
       1,
       2,
-      3,
-      5,
+      4,
+      4,
       4,
       4,
       5,
