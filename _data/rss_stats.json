@@ -43853,8 +43853,8 @@
       1,
       0,
       0,
-      0,
       1,
+      0,
       1,
       0,
       2,
@@ -50951,21 +50951,27 @@
     "status": "active"
   },
   "kapitan": {
-    "avg_gap_days": 24.5,
-    "avg_length": 75,
-    "episodes": 85,
-    "eps_365": 15,
-    "eps_90": 8,
+    "avg_gap_days": 23.7,
+    "avg_length": 74,
+    "episodes": 86,
+    "eps_365": 16,
+    "eps_90": 9,
     "first_at": "2023-07-25",
     "first_year": 1402,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T10:38:12Z",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T10:39:19Z",
     "last_link": "https://t.me/CaptainFPLPodcast",
-    "last_title": "اپیزود چهاردهم | گلچین | فری‌هیت 14",
+    "last_title": "اپیزود پانزدهم | منچستر شهر گمشده | هت‌‌تریک جکسون",
     "max_length": 132,
     "median_length": 75,
     "min_length": 27,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6b226a5791450651df4766df/media.mp3",
+        "at": "2026-12-16T10:39:19Z",
+        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1797416510038-afa73d38-d420-455e-aa52-d738006ccbb1.jpeg",
+        "t": "اپیزود پانزدهم | منچستر شهر گمشده | هت‌‌تریک جکسون"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6b114695999d920bf349128d/media.mp3",
         "at": "2026-12-03T10:38:12Z",
@@ -51007,15 +51013,15 @@
         "at": "2026-10-15T15:30:00Z",
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1792064839698-f67e4311-fc3f-4d03-b54c-4692b955376a.jpeg",
         "t": "هفته هفتم - مانی بال | بازیِ اعداد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/64b4f4dc71b6290011f2b886/e/6ac2e9a15558f9dbe23e02d9/media.mp3",
-        "at": "2026-10-05T06:00:00Z",
-        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1791158526351-ca22b61a-19b0-47bc-b7c6-3c5dcf91f804.jpeg",
-        "t": "هفته ششم - بازگشت از تعطیلات؛ سیتی در دادگاه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T10:39:19Z",
+        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1797416510038-afa73d38-d420-455e-aa52-d738006ccbb1.jpeg",
+        "link": "https://t.me/CaptainFPLPodcast",
+        "title": "اپیزود پانزدهم | منچستر شهر گمشده | هت‌‌تریک جکسون"
+      },
       {
         "at": "2026-12-03T10:38:12Z",
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1796294014831-0097a48a-56d1-4d7a-a115-4b85b731e36f.jpeg",
@@ -51027,12 +51033,6 @@
         "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1796030124350-e3b3b082-61c4-4fbe-b277-ceb0400de19a.jpeg",
         "link": "https://t.me/CaptainFPLPodcast",
         "title": "اپیزود سیزدهم | شب‌نشینی"
-      },
-      {
-        "at": "2026-11-26T08:24:21Z",
-        "i": "https://assets.pippa.io/shows/64b4f4dc71b6290011f2b886/1795681274765-5a276db7-3637-49f3-afc2-f464e28706d1.jpeg",
-        "link": "https://t.me/CaptainFPLPodcast",
-        "title": "هفته دوازدهم | نبرد بندر"
       }
     ],
     "recent_30d": [
@@ -51047,7 +51047,7 @@
       3,
       2,
       2,
-      4
+      5
     ],
     "status": "active"
   },
