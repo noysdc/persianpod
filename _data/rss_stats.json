@@ -75760,8 +75760,8 @@
       8,
       5,
       4,
-      3,
-      5,
+      4,
+      4,
       3,
       4,
       6
@@ -129844,9 +129844,9 @@
       0,
       0,
       0,
-      23,
+      24,
       30,
-      28
+      27
     ],
     "status": "active"
   },
@@ -133266,8 +133266,8 @@
     "status": "stopped"
   },
   "sfr-mtlgh": {
-    "avg_length": 103,
-    "episodes": 12,
+    "avg_length": 110,
+    "episodes": 25,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2023-09-05",
@@ -133277,7 +133277,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2p8rh5",
     "last_title": "سفر بیست و ششم، همسفر با زهره کمساری",
     "max_length": 150,
-    "median_length": 101,
+    "median_length": 107,
     "min_length": 75,
     "play": [
       {
@@ -133305,6 +133305,12 @@
         "t": "سفر بیست و سوم، همسفر با پارسا عابدینی"
       },
       {
+        "a": "https://anchor.fm/s/e884f1f0/podcast/play/87840483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-10%2F38b439bb-7b81-448c-684b-2d18bf177021.mp3",
+        "at": "2024-06-10T14:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1718018816225-3c6538fbc5e2.jpg",
+        "t": "سفر بیست و دو، همسفر با آیدا شاه قاسمی"
+      },
+      {
         "a": "https://anchor.fm/s/e884f1f0/podcast/play/86874194/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2024-4-17%2F377930084-44100-2-1e21d55b3afac.mp3",
         "at": "2024-05-18T14:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1715970724926-68ada45d4770f.jpg",
@@ -133321,12 +133327,6 @@
         "at": "2024-03-08T13:57:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1709915005211-6b958ec473a13.jpg",
         "t": "سفر نوزدهم، همسفر با امیرحسن دایی"
-      },
-      {
-        "a": "https://anchor.fm/s/e884f1f0/podcast/play/83087664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-23%2Fa2dea5d9-e3d0-d51c-c3bc-a942fd79e94c.mp3",
-        "at": "2024-02-23T14:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1708691814791-27860a396f7c4.jpg",
-        "t": "سفر هجدهم، همسفر با مو، ژانتین و علیرضا"
       }
     ],
     "recent": [
@@ -135905,7 +135905,7 @@
       }
     ],
     "recent_30d": [
-      7,
+      6,
       0,
       0,
       0,
@@ -146696,16 +146696,21 @@
     "episodes": 600,
     "eps_365": 261,
     "eps_90": 64,
-    "first_at": "2024-08-28",
+    "first_at": "2024-08-29",
     "first_year": 1403,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0028-UA5lkzEj",
-    "last_title": "پیدایش ۹: ۱۸ تا ۲۹ و ۱۰: ۱ تا ۳۲",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0029-7hbfhHE0",
+    "last_title": "پیدایش ۱۱: ۱ تا ۳۲",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/8acb3999-aa9b-4784-89e1-11f2b1c162bf/group-item/c26a1a88-049c-4334-9dce-43942c2c6b7b/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-16T20:30:00Z",
+        "t": "پیدایش ۱۱: ۱ تا ۳۲"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/5328998c-97c1-4fa2-807d-a7abca4146f2/group-item/48b334f4-6e1d-461f-8f38-992793145edd/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-15T20:30:00Z",
@@ -146740,14 +146745,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/c8eaac0d-f712-44ba-b1c8-15bf232c4d20/group-item/d3705a8c-b7c4-436d-b5f9-377208ce496d/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-07T20:30:00Z",
         "t": "پيدايش ۵: ۱ تا ۳۲"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/9c6c2347-c070-40fb-9772-95eb0f22de51/group-item/f25030a8-8ee9-4f20-92d9-9c6bc2ac9593/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-12-06T20:30:00Z",
-        "t": "پيدايش ۴: ۱۷ تا ۲۶"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0029-7hbfhHE0",
+        "title": "پیدایش ۱۱: ۱ تا ۳۲"
+      },
       {
         "at": "2026-12-15T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0028-UA5lkzEj",
@@ -146757,14 +146762,12 @@
         "at": "2026-12-14T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0027-vRwAjUHj",
         "title": "پیدایش ۹: ۱ تا ۱۷"
-      },
-      {
-        "at": "2026-12-13T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0026-ygVSL3Sa",
-        "title": "پیدایش ۸: ۱ تا ۲۲"
       }
     ],
     "recent_30d": [
+      22,
+      22,
+      20,
       22,
       22,
       21,
@@ -146773,9 +146776,6 @@
       22,
       20,
       22,
-      22,
-      21,
-      21,
       22
     ],
     "status": "active"
