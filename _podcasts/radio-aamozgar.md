@@ -26,7 +26,6 @@ published: true
 رادیویی از همه جا در مورد همه چیز
 
 ## تازه‌ترین قسمت‌ها
-
 - [گپ و نوش #۱۱](https://podcasters.spotify.com/pod/show/avisas/episodes/ep-engml3){:target="_blank" rel="noopener"}
 - [گپ و نوش #۱۰](https://podcasters.spotify.com/pod/show/avisas/episodes/ep-emrro8){:target="_blank" rel="noopener"}
 - [گپ و نوش #۹](https://podcasters.spotify.com/pod/show/avisas/episodes/ep-emkdvr){:target="_blank" rel="noopener"}

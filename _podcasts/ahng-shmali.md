@@ -22,10 +22,9 @@ published: true
 # اهنگ شمالی
 
 ## تازه‌ترین قسمت‌ها
-
-- گلچین مازندرانی (5)
-- گلچین مازندرانی (4)
-- گلچین مازندرانی (3)
+- [گلچین مازندرانی (5)](https://s3.castbox.fm/f8/ed/4a/4c93b144d2a87338b292af89f4.mp3){:target="_blank" rel="noopener"}
+- [گلچین مازندرانی (4)](https://s3.castbox.fm/34/a5/46/b141624279980a72c4790d8381.mp3){:target="_blank" rel="noopener"}
+- [گلچین مازندرانی (3)](https://s3.castbox.fm/ef/f0/76/8ff0f24784bcbe5cf096017558.mp3){:target="_blank" rel="noopener"}
 
 ---
 

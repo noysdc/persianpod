@@ -25,7 +25,6 @@ published: true
 رادیو جیرینگ یک رسانه صوتی است که رسالتش ایجاد محتوای آموزش سرمایه گذاری و اقتصاد است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیو جیرینگ14: زمان چرخش نهایی بازار](https://podcasters.spotify.com/pod/show/radiojiring/episodes/14-e12ad55){:target="_blank" rel="noopener"}
 - [رادیو جیرینگ13_بخش دوم: دکتر خدام در بازار کنونی چه می کند؟](https://podcasters.spotify.com/pod/show/radiojiring/episodes/13_-e121i6t){:target="_blank" rel="noopener"}
 - [رادیو جیرینگ13_بخش اول: دکتر محمود خدام؛ شروع کار از پایین ترین سطح](https://podcasters.spotify.com/pod/show/radiojiring/episodes/13_-e121hvm){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 پادکست آمپاژ که در اون سعی میکنیم اتفاقات و صداهایی که به چشم و گوش نمیان رو، نمایان کنیم. 959981
 
 ## تازه‌ترین قسمت‌ها
-
-- Sir Dagh
-- Phallus 2
-- Phallus
+- [Sir Dagh](https://s3.castbox.fm/82/c9/a5/fb303043ea93cbb01a304f1d2e.mp3){:target="_blank" rel="noopener"}
+- [Phallus 2](https://s3.castbox.fm/f0/88/4c/5e12774bfbb1cb0c559172a6e9.mp3){:target="_blank" rel="noopener"}
+- [Phallus](https://s3.castbox.fm/97/16/10/d28c474dc8a314d92757a3fe29.mp3){:target="_blank" rel="noopener"}
 
 ---
 

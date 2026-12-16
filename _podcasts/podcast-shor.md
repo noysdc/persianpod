@@ -25,10 +25,9 @@ published: true
 گفت و گو با آدم ها در مورد همه چی
 
 ## تازه‌ترین قسمت‌ها
-
-- پادکست شور #032 گفت و گو با بامداد
-- پادکست شور #031 گفت و گو با ساسان مجیدیان
-- پادکست شور #030 گفت و گو با ساسان سندی
+- [شور - خلاصه کتاب ریشه شناسی](https://s3.castbox.fm/de/d3/ea/c2d9ac4fcc8abdbae066759fde.mp3){:target="_blank" rel="noopener"}
+- [پادکست شور #032 گفت و گو با بامداد](https://s3.castbox.fm/58/51/fa/5b18d348e9a680bc8280fd6ce2.mp3){:target="_blank" rel="noopener"}
+- [پادکست شور #031 گفت و گو با ساسان مجیدیان](https://s3.castbox.fm/6d/51/f2/e4c67f4e23b502fb29fc251f61.mp3){:target="_blank" rel="noopener"}
 
 ---
 

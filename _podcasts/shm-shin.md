@@ -26,7 +26,6 @@ published: true
 پادکستی برای توییتر فارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [ShamShin - Episode 30 (With Amin)](https://castbox.fm/ch/3594068){:target="_blank" rel="noopener"}
 - [ShamShin - Episode 29 (With Bardia)](https://castbox.fm/ch/3594068){:target="_blank" rel="noopener"}
 - [ShamShin - Episode 28 (With Payam Mirza)](https://castbox.fm/ch/3594068){:target="_blank" rel="noopener"}

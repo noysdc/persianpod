@@ -27,7 +27,6 @@ published: true
 صدای کاربانک رسانه ایست از زبان کاربانک که به موضوعات مرتبط با استخدام، مسیر شغلی و مدیریت در منابع انسانی می پردازد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [میز کار من](https://shenoto.com/album/podcast/24835/%D9%85%DB%8C%D8%B2%20%DA%A9%D8%A7%D8%B1%20%D9%85%D9%86){:target="_blank" rel="noopener"}
 - [نقش منابع انسانی در سازمان ها](https://shenoto.com/album/podcast/24038/%D9%86%D9%82%D8%B4%20%D9%85%D9%86%D8%A7%D8%A8%D8%B9%20%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%20%D9%87%D8%A7){:target="_blank" rel="noopener"}
 - [کار کردن در شرکت چارگون چگونه است؟](https://shenoto.com/album/podcast/24037/%DA%A9%D8%A7%D8%B1%20%DA%A9%D8%B1%D8%AF%D9%86%20%D8%AF%D8%B1%20%D8%B4%D8%B1%DA%A9%D8%AA%20%DA%86%D8%A7%D8%B1%DA%AF%D9%88%D9%86%20%DA%86%DA%AF%D9%88%D9%86%D9%87%20%D8%A7%D8%B3%D8%AA%D8%9F){:target="_blank" rel="noopener"}

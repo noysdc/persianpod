@@ -27,7 +27,6 @@ published: true
 It's a Podcast about Cinema, Theater and Performing arts.سینماسلف، پادکستی درباره‌ی سینما، تئاتر و هنرهای نمایشی
 
 ## تازه‌ترین قسمت‌ها
-
 - [E32 (Review): The Beast (2023) | جانور](https://shows.acast.com/cinemaself/episodes/e32-review-the-beast-2023){:target="_blank" rel="noopener"}
 - [E31 (Deep Dive) : The Third Part of The Night (1971) | سومین بخش شب](https://shows.acast.com/cinemaself/episodes/e31-deep-dive-the-third-part-of-the-night-1971){:target="_blank" rel="noopener"}
 - [E30 (Review): The Third Part of The Night (1971) | سومین بخش شب](https://shows.acast.com/cinemaself/episodes/e30-review-the-third-part-of-the-night-1971){:target="_blank" rel="noopener"}
