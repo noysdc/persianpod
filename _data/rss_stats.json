@@ -57943,20 +57943,26 @@
   },
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
-    "avg_length": 22,
-    "episodes": 738,
-    "eps_365": 614,
+    "avg_length": 21,
+    "episodes": 739,
+    "eps_365": 615,
     "eps_90": 205,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/25",
-    "last_at": "2026-12-16T18:00:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2299196dcc7c0cc1c44461",
-    "last_title": "آخرین هدیه -2026 - بخش دوازدهم",
+    "last_at": "2026-12-16T18:32:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b22c3f798415c8790551e18",
+    "last_title": "معرفی پادکست خارش ذهنی - برنج با موتور قرمز",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b22c3f798415c8790551e18/media.mp3",
+        "at": "2026-12-16T18:32:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797440427718-cddae5c8-a821-434e-be46-827ceab31bfd.jpeg",
+        "t": "معرفی پادکست خارش ذهنی - برنج با موتور قرمز"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2299196dcc7c0cc1c44461/media.mp3",
         "at": "2026-12-16T18:00:00Z",
@@ -57998,15 +58004,15 @@
         "at": "2026-12-15T17:00:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797340301345-9a9b90f2-3913-43d5-9bce-ae3369171839.jpeg",
         "t": "آخرین هدیه -2026 - بخش ششم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b213ba54c6a68c8d74363d2/media.mp3",
-        "at": "2026-12-15T16:20:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797323035523-531298df-ca7c-4436-9bac-55c278cd67f6.jpeg",
-        "t": "آخرین هدیه -2026 - بخش پنجم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T18:32:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797440427718-cddae5c8-a821-434e-be46-827ceab31bfd.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b22c3f798415c8790551e18",
+        "title": "معرفی پادکست خارش ذهنی - برنج با موتور قرمز"
+      },
       {
         "at": "2026-12-16T18:00:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797429085197-2aead386-7882-446d-84a4-79c86f95242a.jpeg",
@@ -58018,12 +58024,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797429013266-7d89a88a-2595-498a-bcab-56be27cdabe3.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b22976bccaa85c547ea783c",
         "title": "آخرین هدیه -2026 - بخش یازدهم"
-      },
-      {
-        "at": "2026-12-16T16:55:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797428900351-d53c2fb7-d879-4307-9511-b12dae286baa.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2297246dcc7c0cc1c30183",
-        "title": "آخرین هدیه -2026 - بخش دهم"
       }
     ],
     "recent_30d": [
@@ -58035,10 +58035,10 @@
       28,
       63,
       61,
-      57,
-      61,
+      58,
+      60,
       63,
-      81
+      82
     ],
     "status": "active"
   },
@@ -89155,8 +89155,8 @@
       }
     ],
     "recent_30d": [
-      4,
-      3,
+      5,
+      2,
       3,
       4,
       4,
