@@ -26,10 +26,9 @@ published: true
 پادکستی درباره تاریخچه و مردمان موسیقی کوچه‌بازاری کاری از: بهاءالدین مرشدی تهیه‌کننده: رادیوگوشه
 
 ## تازه‌ترین قسمت‌ها
-
-- [بنگاه شادمانی / قسمت سی‌ودوم / مرد ترانه‌های فیلمفارسی](https://anchor.fm/bongaheshademani/episodes/ep-e1dhbm2){:target="_blank" rel="noopener"}
-- [بنگاه شادمانی / قسمت سی‌ویکم/ مورچه داره](https://anchor.fm/bongaheshademani/episodes/ep-e19584i){:target="_blank" rel="noopener"}
-- [بنگاه شادمانی / قسمت سی‌ام / غزل‌ها و ایرج](https://anchor.fm/bongaheshademani/episodes/ep-e18r6nt){:target="_blank" rel="noopener"}
+- [بنگاه شادمانی / قسمت سی‌ودوم / مرد ترانه‌های فیلمفارسی](https://podcasters.spotify.com/pod/show/bongaheshademani/episodes/ep-e1dhbm2){:target="_blank" rel="noopener"}
+- [بنگاه شادمانی / قسمت سی‌ویکم/ مورچه داره](https://podcasters.spotify.com/pod/show/bongaheshademani/episodes/ep-e19584i){:target="_blank" rel="noopener"}
+- [بنگاه شادمانی / قسمت سی‌ام / غزل‌ها و ایرج](https://podcasters.spotify.com/pod/show/bongaheshademani/episodes/ep-e18r6nt){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 کتاب ها هم صحبت می کنند تلاشیست برای لمس ذهن و قلبتان - با چشمان بسته کتاب بخوانید و مارا به دوستانتان معرفی کنید
 
 ## تازه‌ترین قسمت‌ها
-
-- [زنی که مردش را گم کرد اثر صادق هدایت](https://anchor.fm/ketabha/episodes/ep-e1nge55){:target="_blank" rel="noopener"}
-- [جز از کل اثر استیو تولتز (تلخیص شده)](https://anchor.fm/ketabha/episodes/ep-e1jabpv){:target="_blank" rel="noopener"}
-- [وانهاده اثر سیمون دوبووار](https://anchor.fm/ketabha/episodes/ep-e1hm8to){:target="_blank" rel="noopener"}
+- [دمیان اثر هرمان هسه](https://podcasters.spotify.com/pod/show/ketabghoft/episodes/ep-eu6sao){:target="_blank" rel="noopener"}
+- [جز از کل اثر استیو تولتز (تلخیص شده)](https://podcasters.spotify.com/pod/show/ketabghoft/episodes/ep-e1jabpv){:target="_blank" rel="noopener"}
+- [هنر ظریف بی‌خیالی اثر مارک منسون بخش سوم](https://podcasters.spotify.com/pod/show/ketabghoft/episodes/ep-e2t38o4){:target="_blank" rel="noopener"}
 
 ---
 

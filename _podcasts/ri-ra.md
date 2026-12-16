@@ -26,10 +26,9 @@ published: true
 پادکست شعر معاصر؛ هر قسمت با محوریت یک شعر
 
 ## تازه‌ترین قسمت‌ها
-
+- [فصل 2، قسمت 4: تا شام آخر](https://shows.acast.com/rr-or-rira/episodes/2-4){:target="_blank" rel="noopener"}
 - [فصل2، قسمت3: میراث](https://shows.acast.com/rr-or-rira/episodes/2-3){:target="_blank" rel="noopener"}
 - [فصل 2، قسمت 2: سرود برای مرد روشن که به سایه رفت](https://shows.acast.com/rr-or-rira/episodes/2-2){:target="_blank" rel="noopener"}
-- [فصل 2، قسمت 1: برف](https://shows.acast.com/rr-or-rira/episodes/2-1){:target="_blank" rel="noopener"}
 
 ---
 
