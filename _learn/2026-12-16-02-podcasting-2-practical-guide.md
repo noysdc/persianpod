@@ -292,8 +292,8 @@ Podcasting 2.0 زمانی مفید است که قابلیت‌هایش به شک
 ## منابع و مستندات
 
 - [مستندات رسمی Podcast Namespace](https://podcasting2.org/docs/podcast-namespace)
-- [راهنمای رسمی افزودن Transcript](https://podcasting2.org/docs/guides/add-transcripts)
-- [راهنمای رسمی Chapters](https://podcasting2.org/docs/guides/add-cloud-chapters)
+- [راهنمای رسمی افزودن Transcript](https://podcasting2.org/docs/guides/how-to-add-transcripts-to-your-podcast)
+- [راهنمای رسمی Chapters](https://podcasting2.org/docs/guides/how-to-add-cloud-chapters-to-your-podcast)
 - [مستندات Transcript](https://podcasting2.org/docs/podcast-namespace/tags/transcript)
 - [مستندات Chapters](https://podcasting2.org/docs/podcast-namespace/tags/chapters)
 - [مستندات Person](https://podcasting2.org/docs/podcast-namespace/tags/person)
