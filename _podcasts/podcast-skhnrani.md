@@ -27,7 +27,7 @@ published: true
 در مجموعه پادکست سخنرانی بخش‌هایی از سخنرانی‌های اندیشمندان و پژوهشگرانی که هر ساله در کنفرانس‌های جامعه بهائی سخنرانی می‌کنند را می‌شنوید.
 
 ## تازه‌ترین قسمت‌ها
-- [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران ( بخش آخر)](https://share.transistor.fm/s/fb7fa2e2){:target="_blank" rel="noopener"}
+- [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۴)](https://share.transistor.fm/s/fb7fa2e2){:target="_blank" rel="noopener"}
 - [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۳)](https://share.transistor.fm/s/729e0bb7){:target="_blank" rel="noopener"}
 - [گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران - (بخش۲)](https://share.transistor.fm/s/642b6b72){:target="_blank" rel="noopener"}
 
