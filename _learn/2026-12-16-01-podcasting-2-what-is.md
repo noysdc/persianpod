@@ -5,6 +5,8 @@ description: "Podcasting 2.0 مجموعه‌ای از استانداردهای �
 date: 2026-12-16 12:02:00 +0330
 permalink: /learn/podcasting-2-what-is/
 tags: ["آموزش", "Podcasting 2.0", "RSS", "استاندارد پادکست", "انتشار پادکست"]
+image: "/assets/img/learn/2026-12-16-01-podcasting-2-what-is.webp"
+image_alt: "تصویر جلد مقاله‌ی آشنایی با Podcasting 2.0 و امکانات RSS"
 ---
 ## پادکست بعدی چه شکلی خواهد بود؟
 
@@ -377,3 +379,10 @@ Transcript، Chapters، Soundbite، Person، Funding و Podroll فقط بخشی 
 - [فهرست ابزارهای انتشار](https://podcasting2.org/publishing-tools)
 
 ---
+
+## ادامه‌ی مسیر
+
+اگر با مفهوم Podcasting 2.0 آشنا شده‌اید، در مقاله‌ی بعدی می‌توانید یاد بگیرید چطور قابلیت‌های آن را به فید پادکست خود اضافه کنید:
+
+- [راهنمای عملی استفاده از امکانات Podcasting 2.0](/learn/podcasting-2-practical-guide/)
+- [Podcasting 2.0 برای پادکسترهای ایرانی؛ فرصت‌ها و محدودیت‌ها](/learn/podcasting-2-iranian-podcasters/)
