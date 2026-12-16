@@ -26,7 +26,6 @@ published: true
 «هویهٔ مورد نظر در سردخانه پوسید»
 
 ## تازه‌ترین قسمت‌ها
-
 - [۰/۲۵](https://www.spreaker.com/episode/0-25--57805387){:target="_blank" rel="noopener"}
 - [۳۰](https://www.spreaker.com/episode/30--57701371){:target="_blank" rel="noopener"}
 - [۲۹](https://www.spreaker.com/episode/29--57599193){:target="_blank" rel="noopener"}

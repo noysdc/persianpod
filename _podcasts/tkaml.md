@@ -27,10 +27,9 @@ published: true
 پادستی درباره تکامل
 
 ## تازه‌ترین قسمت‌ها
-
-- تکامل 32
-- تکامل 31
-- تکامل 30
+- [پادکست تکامل - قسمت سی‌ و دوم](https://shenoto.com/album/podcast/44337/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AA%DA%A9%D8%A7%D9%85%D9%84%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B3%DB%8C%E2%80%8C%20%D9%88%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
+- [پادکست تکامل - قسمت سی‌ و یکم](https://shenoto.com/album/podcast/44223/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AA%DA%A9%D8%A7%D9%85%D9%84%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B3%DB%8C%E2%80%8C%20%D9%88%20%DB%8C%DA%A9%D9%85){:target="_blank" rel="noopener"}
+- [پادکست تکامل - قسمت سی‌ام](https://shenoto.com/album/podcast/44140/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AA%DA%A9%D8%A7%D9%85%D9%84%20-%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B3%DB%8C%E2%80%8C%D8%A7%D9%85){:target="_blank" rel="noopener"}
 
 ---
 
