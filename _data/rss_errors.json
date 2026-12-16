@@ -260,7 +260,7 @@
     "rss": "https://feeds.sounder.fm/16420/rss.xml"
   },
   "mami-ban": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/momyban/feed/"
   },
   "marktplatz-zban-aalmani-dr-aghtsad": {
