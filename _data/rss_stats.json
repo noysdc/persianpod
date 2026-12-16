@@ -27928,19 +27928,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 75,
-    "eps_365": 75,
-    "eps_90": 75,
+    "episodes": 76,
+    "eps_365": 76,
+    "eps_90": 76,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep72",
-    "last_title": "اپیزود ۷۲: با نبود یک عزیز چطور سر کنیم؟",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep73",
+    "last_title": "اپیزود ۷۳: وقتی جوانی و سلامتی می‌رود",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa9825cd570fa877b0f0/media.mp3",
+        "at": "2026-12-16T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792005300-754d5513-fece-4013-8de7-5ad9e1396964.jpeg",
+        "t": "اپیزود ۷۳: وقتی جوانی و سلامتی می‌رود"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa6825cd570fa877b0ef/media.mp3",
         "at": "2026-12-15T02:30:00Z",
@@ -27982,15 +27988,15 @@
         "at": "2026-12-09T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
         "t": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6af488d19ecc04d0a226e61b/media.mp3",
-        "at": "2026-12-08T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1795903256067-fb5524dc-710a-4662-826c-e7b96af61015.jpeg",
-        "t": "اپیزود ۶۵: رابطه‌ی جدید درمان است یا فرار؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792005300-754d5513-fece-4013-8de7-5ad9e1396964.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep73",
+        "title": "اپیزود ۷۳: وقتی جوانی و سلامتی می‌رود"
+      },
       {
         "at": "2026-12-15T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791991120-1ced4dcc-f3e4-4885-8673-fbdae21296c1.jpeg",
@@ -28002,12 +28008,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791976379-b517f732-5695-4c1a-bd3f-83df9776e027.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep71",
         "title": "اپیزود ۷۱: با «ای کاش»ها چه کنم؟"
-      },
-      {
-        "at": "2026-12-13T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791959106-f88b65e2-6a2f-4da7-a9a5-a7fc6811e37d.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep70",
-        "title": "اپیزود ۷۰: از دست دادن چطور بزرگ‌مان می‌کند؟"
       }
     ],
     "recent_30d": [
@@ -117038,21 +117038,26 @@
     "status": "stopped"
   },
   "radio-oaldgri": {
-    "avg_gap_days": 38.8,
-    "avg_length": 20,
-    "episodes": 84,
-    "eps_365": 10,
-    "eps_90": 8,
+    "avg_gap_days": 35.0,
+    "avg_length": 19,
+    "episodes": 85,
+    "eps_365": 11,
+    "eps_90": 9,
     "first_at": "2021-10-11",
     "first_year": 1400,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T18:30:00Z",
-    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b201aeba4ef7152c94bf402",
-    "last_title": "انتقال معرفی کتاب ها به پادکست جدید معرفی کتاب برای والد و کودک",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T02:30:00Z",
+    "last_link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b2189e563b7181936e1df07",
+    "last_title": "فرمانده یا تکیه‌گاه؟ ۱۰ باور اشتباهی که کودکان را از پدر دور می‌کند",
     "max_length": 62,
-    "median_length": 26,
+    "median_length": 25,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b2189e563b7181936e1df07/media.mp3",
+        "at": "2026-12-16T02:30:00Z",
+        "t": "فرمانده یا تکیه‌گاه؟ ۱۰ باور اشتباهی که کودکان را از پدر دور می‌کند"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6b201aeba4ef7152c94bf402/media.mp3",
         "at": "2026-12-14T18:30:00Z",
@@ -117089,15 +117094,14 @@
         "at": "2026-10-14T02:30:00Z",
         "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1793520917238-6bf0478e-786a-430d-9290-f08e5fa2ad82.jpeg",
         "t": "20 باور و رفتار غلط والد در سه سال اول زندگی کودک"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62e78125a143fb001220f40c/e/6ac5298c67a2ec2840f11416/media.mp3",
-        "at": "2026-10-07T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1793520985899-f28afd93-0ced-4507-b63c-e196be8e9ecb.jpeg",
-        "t": "چگونه فرزندمان دلبسته ایمن می‌شود؟ مراحل شکل‌گیری دلبستگی + ۱۰ راهکار عملی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T02:30:00Z",
+        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b2189e563b7181936e1df07",
+        "title": "فرمانده یا تکیه‌گاه؟ ۱۰ باور اشتباهی که کودکان را از پدر دور می‌کند"
+      },
       {
         "at": "2026-12-14T18:30:00Z",
         "i": "https://assets.pippa.io/shows/62e78125a143fb001220f40c/1797266556602-180fadd2-409c-408f-b5c8-b9330615f617.jpeg",
@@ -117108,11 +117112,6 @@
         "at": "2026-12-08T18:30:00Z",
         "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b18383aced573913bd1b2b7",
         "title": "یا والد بی‌نقص یا والد فاجعه! | خروج از بازی صفر و صد در فرزندپروری"
-      },
-      {
-        "at": "2026-11-30T20:06:17Z",
-        "link": "https://shows.acast.com/rdo-oldr-dst-ronshns-od-o-old/episodes/6b0dd73b40016c65375b7995",
-        "title": "نقشه راه والدگری برای خانواده‌های مقیم خارج از کشور"
       }
     ],
     "recent_30d": [
@@ -117127,7 +117126,7 @@
       0,
       2,
       2,
-      4
+      5
     ],
     "status": "active"
   },
@@ -145133,20 +145132,26 @@
   },
   "vidathereader": {
     "avg_gap_days": 7.6,
-    "avg_length": 32,
-    "episodes": 177,
-    "eps_365": 48,
-    "eps_90": 15,
+    "avg_length": 30,
+    "episodes": 178,
+    "eps_365": 49,
+    "eps_90": 16,
     "first_at": "2025-02-02",
     "first_year": 1403,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T06:21:13Z",
-    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/play.mp3?v=1",
-    "last_title": "رودین _بخش نهم",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T02:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/34166909-819e-4e03-95e7-8144f72d9259/play.mp3?v=1",
+    "last_title": "رودین_بخش دهم",
     "max_length": 78,
     "median_length": 27,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/34166909-819e-4e03-95e7-8144f72d9259/play.mp3?v=1",
+        "at": "2026-12-16T02:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/34166909-819e-4e03-95e7-8144f72d9259/artwork.jpg?v=1",
+        "t": "رودین_بخش دهم"
+      },
       {
         "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/play.mp3?v=1",
         "at": "2026-12-09T06:21:13Z",
@@ -145188,15 +145193,15 @@
         "at": "2026-10-28T09:52:45Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/09ce40ee-4f18-4643-84e3-3f51a841d1c7/artwork.jpg?v=1",
         "t": "رودین _بخش سوم"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/79c8e3f7-1cd9-46e8-9b06-0e9eb0a91a6c/play.mp3?v=2",
-        "at": "2026-10-20T20:36:00Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/79c8e3f7-1cd9-46e8-9b06-0e9eb0a91a6c/artwork.jpg?v=120",
-        "t": "رودین _بخش دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T02:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/34166909-819e-4e03-95e7-8144f72d9259/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/34166909-819e-4e03-95e7-8144f72d9259/play.mp3?v=1",
+        "title": "رودین_بخش دهم"
+      },
       {
         "at": "2026-12-09T06:21:13Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/8969294e-36eb-493e-9bfc-2ca6a61ae5fd/artwork.jpg?v=1",
@@ -145208,12 +145213,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/be2eb333-b619-47ac-b330-5808a587d4a4/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/be2eb333-b619-47ac-b330-5808a587d4a4/play.mp3?v=1",
         "title": "رودین _بخش هشتم"
-      },
-      {
-        "at": "2026-11-25T07:00:57Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/21059de6-e00d-4f29-8a35-645f3d8132c2/episodes/9ef5f53b-7aea-4889-a2bb-de5799414fd8/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/21059de6-e00d-4f29-8a35-645f3d8132c2/episode/9ef5f53b-7aea-4889-a2bb-de5799414fd8/play.mp3?v=5",
-        "title": "رودین _بخش هفتم"
       }
     ],
     "recent_30d": [
@@ -145221,14 +145220,14 @@
       4,
       2,
       1,
-      4,
       5,
+      4,
       4,
       3,
       5,
       7,
       4,
-      4
+      5
     ],
     "status": "active"
   },
