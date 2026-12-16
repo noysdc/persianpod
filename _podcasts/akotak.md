@@ -26,7 +26,6 @@ published: true
 تو «اکوتاک» به زبان ساده با مفاهیم کاربردی اقتصاد از جمله سواد مالی آشنا می‌شوید. هر اپیزود جدید اکوتاک به یکی از اصول پرکاربرد و روز دنیا می‌پردازه و بهتون کمک می‌کنه یاد بگیرید چطور دارایی‌هاتون رو بهتر مدیریت کنید و البته برای پول‌ درآوردن هم هوشمندانه‌تر از قبل قدم بردارید. اکوتاک کاری از تیم آموزین، مرکز آموزش کارگزاری فارابی با ما در تماس باشید: Ecotalk@irfarabi.com آدرس سایت آموزین: https://irfarabi.com/amoozin/
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود 16 فصل دو - از موجود زنده اقتصاد، تا مهمترین مهارت سال 2030](https://podcasters.spotify.com/pod/show/amoozinvest/episodes/16-------------2030-e1s31co){:target="_blank" rel="noopener"}
 - [2030 اپیزود 15 فصل دو - هوش احساسی؛ مهارتی برای کار در](https://podcasters.spotify.com/pod/show/amoozinvest/episodes/2030--15-----e1rnhhb){:target="_blank" rel="noopener"}
 - [اپیزود 14 فصل دو - دوستان شما چقدر روی آینده‌تون تاثیرگذارن؟](https://podcasters.spotify.com/pod/show/amoozinvest/episodes/14-----e1rcc7f){:target="_blank" rel="noopener"}
