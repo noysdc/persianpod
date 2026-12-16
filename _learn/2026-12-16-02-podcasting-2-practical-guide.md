@@ -5,6 +5,8 @@ description: "در این راهنمای عملی یاد می‌گیرید چط�
 date: 2026-12-16 12:01:00 +0330
 permalink: /learn/podcasting-2-practical-guide/
 tags: ["آموزش", "Podcasting 2.0", "راهنمای عملی", "RSS", "Transcript", "Chapters"]
+image: "/assets/img/learn/2026-12-16-02-podcasting-2-practical-guide.webp"
+image_alt: "تصویر جلد راهنمای عملی استفاده از قابلیت‌های Podcasting 2.0"
 ---
 ## از شناخت امکانات تا استفاده‌ی واقعی
 
@@ -562,3 +564,10 @@ Podroll برای پیشنهاد پادکست‌های مرتبط به مخاطب
 - [فهرست اپلیکیشن‌ها](https://podcasting2.org/apps)
 
 ---
+
+## ادامه‌ی مسیر
+
+حالا که با روش اضافه کردن قابلیت‌ها به فید آشنا شدید، پیشنهاد می‌کنیم راهنمای مخصوص پادکسترهای ایرانی را هم بخوانید تا بتوانید امکانات مناسب را با توجه به شرایط انتشار و مخاطبان فارسی‌زبان انتخاب کنید:
+
+- [Podcasting 2.0 برای پادکسترهای ایرانی؛ فرصت‌ها و محدودیت‌ها](/learn/podcasting-2-iranian-podcasters/)
+- [بازگشت به معرفی Podcasting 2.0 و شناخت قابلیت‌ها](/learn/podcasting-2-what-is/)
