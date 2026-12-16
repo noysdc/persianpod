@@ -295,28 +295,34 @@
       0,
       0,
       0,
-      4,
       5,
+      4,
       0
     ],
     "status": "active"
   },
   "1kalameh": {
-    "avg_gap_days": 5.5,
+    "avg_gap_days": 5.7,
     "avg_length": 19,
-    "episodes": 9,
-    "eps_365": 9,
-    "eps_90": 9,
+    "episodes": 10,
+    "eps_365": 10,
+    "eps_90": 10,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T11:48:32Z",
-    "last_link": "https://shenoto.com/album/podcast/1903496/اپیزود هشتم- الگوی غربی توسعه",
-    "last_title": "اپیزود هشتم- الگوی غربی توسعه",
+    "last": "1405/09/25",
+    "last_at": "2026-12-16T16:06:20Z",
+    "last_link": "https://shenoto.com/album/podcast/1905164/اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)",
+    "last_title": "اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)",
     "max_length": 25,
-    "median_length": 20,
+    "median_length": 19,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/a1b873a1-f96a-11f1-9fd7-e249e0cf7cca.mp3",
+        "at": "2026-12-16T16:06:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9578674/f8b596d3fdc041afc66af6cc01ef07d354ec2fd4a445d0c1bd21c3329714c3e5/3000.png",
+        "t": "اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/75338c29-f3c6-11f1-b8d5-96d58b5d871b.mp3",
         "at": "2026-12-09T11:48:32Z",
@@ -358,15 +364,15 @@
         "at": "2026-10-25T23:25:29Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/c6916411-95e6-4585-9899-1048c2cc9c3d/cover/3000.jpg",
         "t": "اپیزود دوم,توسعه به مثابه آزادی"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/cb3f1659-d0bb-11f1-a965-d650353aed9a.mp3",
-        "at": "2026-10-25T21:34:01Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/2a4d9dc9-00e5-40fd-9b62-45876d90cffc/cover/3000.jpg",
-        "t": "اپیزود اول ثروت چیست ؟ توسعه کدام است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T16:06:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9578674/f8b596d3fdc041afc66af6cc01ef07d354ec2fd4a445d0c1bd21c3329714c3e5/3000.png",
+        "link": "https://shenoto.com/album/podcast/1905164/اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)",
+        "title": "اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)"
+      },
       {
         "at": "2026-12-09T11:48:32Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9465463/94564384661dc40179c1e949d485490960da0029678da8d748bb8d22bb7db295/3000.png",
@@ -378,12 +384,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/c9a7d3a3-3bca-4668-8981-acac7d6345f3/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/1900079/اپیزود هفتم: اعتماد، فرهنگ و سرمایه اجتماعی",
         "title": "اپیزود هفتم: اعتماد، فرهنگ و سرمایه اجتماعی"
-      },
-      {
-        "at": "2026-11-21T21:58:21Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/df447c90-030e-4b02-9fc3-61bfcd6a9a12/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1898798/اپیزود ششم-قدرت دولت و قدرت جامعه",
-        "title": "اپیزود ششم-قدرت دولت و قدرت جامعه"
       }
     ],
     "recent_30d": [
@@ -398,7 +398,7 @@
       0,
       0,
       6,
-      3
+      4
     ],
     "status": "active"
   },
@@ -36527,8 +36527,8 @@
       0,
       0,
       15,
-      19,
-      4,
+      20,
+      3,
       0,
       1,
       0,
@@ -42510,9 +42510,9 @@
     "min_length": 16,
     "play": [
       {
-        "a": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/audio/cmvc5m22k0001ic06agcb2epc/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "a": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/audio/cmispe8i401ntlb04upyivakn/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2023-04-20T16:00:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/cover/cmvc5m22k0001ic06agcb2epc/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/cover/cmispe8i401ntlb04upyivakn/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "هان! قصه‌ی ارباب معرفت | شب سی‌ام ـ هین ندارد آخر از آغاز گوی"
       },
       {
@@ -42561,7 +42561,7 @@
     "recent": [
       {
         "at": "2023-04-20T16:00:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/cover/cmvc5m22k0001ic06agcb2epc/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmispceibuk0wxtn1k1lx/cover/cmispe8i401ntlb04upyivakn/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmispceibuk0wxtn1k1lx",
         "title": "هان! قصه‌ی ارباب معرفت | شب سی‌ام ـ هین ندارد آخر از آغاز گوی"
       },
@@ -143551,19 +143551,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4344,
-    "eps_365": 749,
-    "eps_90": 227,
+    "episodes": 4345,
+    "eps_365": 750,
+    "eps_90": 228,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/25",
-    "last_at": "2026-12-16T15:29:24Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b22ae5298415c8790497f1e",
-    "last_title": "قسمت چهارهزار و سیصد و بیست و شش",
+    "last_at": "2026-12-16T16:00:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b22aea0febf8fd875fa08dc",
+    "last_title": "قسمت چهارهزار و سیصد و بیست و هفت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b22aea0febf8fd875fa08dc/media.mp3",
+        "at": "2026-12-16T16:00:00Z",
+        "t": "قسمت چهارهزار و سیصد و بیست و هفت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b22ae5298415c8790497f1e/media.mp3",
         "at": "2026-12-16T15:29:24Z",
@@ -143598,14 +143603,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1ebadc418afd86e0606a98/media.mp3",
         "at": "2026-12-14T14:30:00Z",
         "t": "قسمت چهارهزار و سیصد و بیست"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b1eb971dec3a773ed81e637/media.mp3",
-        "at": "2026-12-14T06:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و نوزده"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-16T16:00:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b22aea0febf8fd875fa08dc",
+        "title": "قسمت چهارهزار و سیصد و بیست و هفت"
+      },
       {
         "at": "2026-12-16T15:29:24Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b22ae5298415c8790497f1e",
@@ -143615,11 +143620,6 @@
         "at": "2026-12-15T15:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b214dbc69e72c235a13be37",
         "title": "قسمت چهارهزار و سیصد و بیست و پنج"
-      },
-      {
-        "at": "2026-12-15T14:15:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b214b64c923f293a15e004a",
-        "title": "قسمت چهارهزار و سیصد و بیست و چهار"
       }
     ],
     "recent_30d": [
@@ -143634,7 +143634,7 @@
       98,
       82,
       71,
-      74
+      75
     ],
     "status": "active"
   },
@@ -146974,8 +146974,8 @@
       0,
       11,
       51,
-      118,
-      17,
+      119,
+      16,
       2,
       3,
       13,
