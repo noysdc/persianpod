@@ -1,15 +1,14 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **7**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **6**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `adaih-o-ziarat.md`
-- `compile-podcast-padkst-kampail.md`
-- `ik-o-nim.md`
-- `iotiob-kst.md`
-- `pnjrh-khlaghit.md`
-- `radio-aaoizh.md`
-- `thart-khial.md`
+- `astad-sid-hsin-momni.md`
+- `dastan-plas.md`
+- `ktab-soti-965271.md`
+- `mhart-hai-znashoii.md`
+- `podcast-dnadanpad.md`
+- `podcast-ghsh-ha.md`
 
