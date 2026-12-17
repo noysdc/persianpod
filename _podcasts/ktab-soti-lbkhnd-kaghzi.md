@@ -26,9 +26,9 @@ published: true
 داستان های کوتاه طنز از نویسندگان مشهور جهان
 
 ## تازه‌ترین قسمت‌ها
+- [قصه پردازها](https://www.spreaker.com/episode/qsh-prdazha--77110286){:target="_blank" rel="noopener"}
 - [دشمنی خونین تادواتر](https://www.spreaker.com/episode/dshmny-khwnyn-tadwatr--76389386){:target="_blank" rel="noopener"}
 - [شوخی های استرینگهام](https://www.spreaker.com/episode/shwkhy-hay-astryngham--76370632){:target="_blank" rel="noopener"}
-- [پس زمینه](https://www.spreaker.com/episode/ps-zmynh--76302622){:target="_blank" rel="noopener"}
 
 ---
 
