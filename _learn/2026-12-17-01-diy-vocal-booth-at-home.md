@@ -7,6 +7,7 @@ permalink: /learn/diy-vocal-booth-at-home/
 tags: ["آموزش", "ضبط صدا", "آکوستیک", "DIY", "استودیو خانگی", "پادکست"]
 image: "/assets/img/learn/diy-vocal-booth.webp"
 image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دادن میکروفون"
+image_version: "4c2252a"
 ---
 
 # باکس کوچک ضبط صدا چیست؟
