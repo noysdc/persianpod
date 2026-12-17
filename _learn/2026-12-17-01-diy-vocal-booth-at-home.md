@@ -29,9 +29,23 @@ image_alt: "تصویر راهنمای ساخت باکس آکوستیک خانگ�
 
 این اندازه‌ها نسخه‌ی ثابت و اجباری نیستند. اگر فضای خانه کوچک‌تر است، می‌توانی عرض و عمق را کمی کاهش بدهی؛ اما آن‌قدر فضا را تنگ نکن که میکروفون و بدن تو به دیواره‌ها نزدیک شوند. فضای بسیار کوچک ممکن است صدایی گرفته و جعبه‌ای ایجاد کند.
 
-![نمای شماتیک باکس آکوستیک خانگی با سه دیواره، سقف نیمه‌باز و ورودی پرده‌ای](/assets/img/learn/diy-vocal-booth-layout.svg)
+<figure>
+  <a href="https://static.wixstatic.com/media/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp/v1/fill/w_1125%2Ch_2000%2Cal_c%2Cq_90%2Cenc_auto/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp" target="_blank" rel="noopener noreferrer">
+    <img src="https://static.wixstatic.com/media/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp/v1/fill/w_1125%2Ch_2000%2Cal_c%2Cq_90%2Cenc_auto/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp" alt="نمای واقعی فضای ضبط وکال خانگی ساخته‌شده با پوشش‌های آکوستیک" loading="lazy">
+  </a>
+  <figcaption>نمونه‌ی واقعی فضای ضبط خانگی؛ عکس از <a href="https://www.shuntervo.com/post/building-my-first-voice-acting-vocal-booth-pvc-frame-acoustic-blankets" target="_blank" rel="noopener noreferrer">راهنمای تصویری Shelley Hunter</a>.</figcaption>
+</figure>
 
 در این طراحی، هدف ساخت یک اتاقک کاملاً بسته نیست. ورودی باید قابل بازشدن باشد و هوا باید آزادانه جریان داشته باشد. اگر می‌خواهی مدت طولانی ضبط کنی، تهویه از هر لایه‌ی اضافه‌ی پتو مهم‌تر است.
+
+برای دیدن یک نمونه‌ی واقعی دیگر، این عکس از فضای ضبطی است که یک گوینده با سازه‌ی مستقل و پتوهای آکوستیک ساخته است:
+
+<figure>
+  <a href="https://vocalboothtogo.s18.cdn-upgates.com/l/l67bc354dac7b5-dsc03416-1-hlavni-part-compress.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://vocalboothtogo.s18.cdn-upgates.com/l/l67bc354dac7b5-dsc03416-1-hlavni-part-compress.jpg" alt="نمای بیرونی باکس ضبط خانگی با پتوهای ضخیم آویزان‌شده روی سازه" loading="lazy">
+  </a>
+  <figcaption>نمونه‌ی واقعی ارسالی یک گوینده؛ منتشرشده با توضیح پروژه در <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
+</figure>
 
 ## وسایل و ابزار موردنیاز
 
@@ -88,7 +102,12 @@ image_alt: "تصویر راهنمای ساخت باکس آکوستیک خانگ�
 
 ۵. قاب را روی سطح صاف قرار بده و آن را از چند جهت آرام تکان بده. اگر لق می‌زند، پیش از نصب پوشش‌ها اتصالات و پایه‌ها را اصلاح کن.
 
-![قاب PVC با پایه‌های عمودی و میله‌های افقی برای ساخت اتاقک ضبط قابل‌حمل](/assets/img/learn/diy-vocal-booth-frame.svg)
+<figure>
+  <a href="https://vocalboothtogo.s18.cdn-upgates.com/6/667bc353436ae2-dsc03412-small.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="https://vocalboothtogo.s18.cdn-upgates.com/6/667bc353436ae2-dsc03412-small.jpg" alt="نمونه‌ی واقعی باکس ضبط خانگی با دیواره‌های پتویی و میکروفون" loading="lazy">
+  </a>
+  <figcaption>نمونه‌ی واقعی باکس ضبط ساخته‌شده با پوشش‌های آکوستیک؛ تصویر منتشرشده در <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
+</figure>
 
 **ایمنی سازه:** قاب PVC برای نگه‌داشتن پتو طراحی شده، نه تحمل وزن بدن یا تجهیزات سنگین. هیچ وسیله‌ی سنگینی را از سقف آن آویزان نکن. اگر باکس بلند است یا احتمال برخورد و واژگونی وجود دارد، پایه‌ها را با وزنه‌ی مطمئن پایدار کن. از نصب در محل رفت‌وآمد کودکان یا حیوانات خانگی خودداری کن.
 
@@ -189,11 +208,19 @@ image_alt: "تصویر راهنمای ساخت باکس آکوستیک خانگ�
 
 در این ویدیو، گروه Deity Microphones یک فضای ضبط قابل‌حمل را با لوله‌های PVC و پتوهای ضخیم می‌سازد. ایده‌ی اصلی آن به پروژه‌ی این مقاله نزدیک است و می‌توانی مراحل اتصال قاب و نصب پوشش‌ها را به‌صورت تصویری ببینی.
 
-[![ویدیوی آموزشی ساخت باکس ضبط قابل‌حمل با لوله PVC و پتوهای ضخیم](https://img.youtube.com/vi/D9pHxVCkof4/hqdefault.jpg)](https://www.youtube.com/watch?v=D9pHxVCkof4)
+<div class="pl-video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/D9pHxVCkof4" title="آموزش ساخت باکس ضبط قابل‌حمل با PVC و پتوهای ضخیم — Deity Microphones" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
 
 **تماشای ویدیو در یوتیوب:** [How To Build a DIY Vocal Booth For Under $200 — Deity Microphones](https://www.youtube.com/watch?v=D9pHxVCkof4)
 
-یک نمونه‌ی دیگر هم از ساخت باکس ماژولار و قابل‌حمل وجود دارد که برای آشنایی با ساختارهای محکم‌تر مفید است: [DIY Vocal Booth (ISO Booth) — Tom Goss](https://www.youtube.com/watch?v=bgrgz5jG87Y).
+یک آموزش تصویری دیگر از کانال Voices هم مراحل طراحی، برش لوله‌ها، مونتاژ و تست صدا را نشان می‌دهد:
+
+<div class="pl-video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/sIHNUQhyNJo" title="ساخت باکس ضبط PVC و پتوهای آکوستیک — Voices" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+[مشاهده‌ی ویدیوی Voices در یوتیوب](https://www.youtube.com/watch?v=sIHNUQhyNJo).
 
 ## چک‌لیست نهایی پیش از ضبط
 
