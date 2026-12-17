@@ -28,10 +28,9 @@ published: true
 A podcast in Persian. یکی از ما ملانصرالدین و دیگری بهلول؛ شما؟ شما می توانید هرکسی باشید. به خودتان مربوط است... می خواهیم حرف بزنیم؛ بی آنکه ادعای خاصی داشته باشیم. دو انسان عادی، با تناقض ها و کشمکش هایی که هر روزه با آن دست به گریبان هستند. نه قرار است چیزی یاد بدهیم، نه قرار است چیزی یاد بگیریم. فقط می خواهیم حرف بزنیم؛ چرا که از عمل کردن می ترسیم. راه ارتباط با ما: https://www.instagram.com/Donadanpod/ https://t.me/DonadanPod
 
 ## تازه‌ترین قسمت‌ها
-
 - [DonadanPod_E31" امید بگیر به جاش "](https://podcasters.spotify.com/pod/show/donadanpod/episodes/DonadanPod_E31-eh11uc){:target="_blank" rel="noopener"}
 - [DonadanPod_E30" اسمی ندارم "](https://podcasters.spotify.com/pod/show/donadanpod/episodes/DonadanPod_E30-egmamr){:target="_blank" rel="noopener"}
-- [کندوکاو_سرمایه مارکس فصل ششم و هفتم](https://anchor.fm/donadanpod/episodes/_-egigqq){:target="_blank" rel="noopener"}
+- [DonadanPod_E29" برای ما خاطره است "](https://podcasters.spotify.com/pod/show/donadanpod/episodes/DonadanPod_E29-egci8f){:target="_blank" rel="noopener"}
 
 ---
 

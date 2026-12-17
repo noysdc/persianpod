@@ -26,10 +26,9 @@ published: true
 پادکست داستان پلاس، خوانش داستان ها و روایت هایی از زندگی ما توسط نویسندگان و چهره های شناخته شده است که خوانش آن ها توسط نویسندگان،گویندگان و چهره های محبوب شما انجام می شود. انتخاب داستان ها و روایت ها با همکاری مجله داستان است. داستان پلاس شنبه و سه شنبه هر هفته منتشر می شود. داستان را باید شنید..
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست ضل ظلیل](https://shenoto.com/album/56112/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%B6%D9%84%20%D8%B8%D9%84%DB%8C%D9%84){:target="_blank" rel="noopener"}
-- [پادکست مصائب شیرین](https://shenoto.com/album/55981/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D9%85%D8%B5%D8%A7%D8%A6%D8%A8%20%D8%B4%DB%8C%D8%B1%DB%8C%D9%86){:target="_blank" rel="noopener"}
-- [پادکست ساعت ده صبح](https://shenoto.com/album/55891/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%B3%D8%A7%D8%B9%D8%AA%20%D8%AF%D9%87%20%D8%B5%D8%A8%D8%AD){:target="_blank" rel="noopener"}
+- [پادکست ضل ظلیل](https://shenoto.com/album/podcast/56112/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%B6%D9%84%20%D8%B8%D9%84%DB%8C%D9%84){:target="_blank" rel="noopener"}
+- [پادکست مصائب شیرین](https://shenoto.com/album/podcast/55981/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D9%85%D8%B5%D8%A7%D8%A6%D8%A8%20%D8%B4%DB%8C%D8%B1%DB%8C%D9%86){:target="_blank" rel="noopener"}
+- [پادکست ساعت ده صبح](https://shenoto.com/album/podcast/55891/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%B3%D8%A7%D8%B9%D8%AA%20%D8%AF%D9%87%20%D8%B5%D8%A8%D8%AD){:target="_blank" rel="noopener"}
 
 ---
 

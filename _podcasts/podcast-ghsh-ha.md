@@ -26,10 +26,9 @@ published: true
 قصه‌ها به مناسبت صدمین سال صعود حضرت عبدالبهاء توسط پارسا فنائیان تهیه شده. در این برنامه، باربد روحانی و مهران ایمانی برای ما قصه‌هایی از زندگی حضرت عبدالبهاء را تعریف می‌کنند تا ما بیش‌تر با زندگی آن حضرت آشنا بشیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۳۰ - من همان هیچم](https://share.transistor.fm/s/9f86f921){:target="_blank" rel="noopener"}
 - [قسمت ۲۹ - رقص در مسافرخانه](https://share.transistor.fm/s/2a9bb59f){:target="_blank" rel="noopener"}
-- [قصه‌ها - قسمت ۱۵ - محبت بی قید و شرط](https://share.transistor.fm/s/54f618ca){:target="_blank" rel="noopener"}
+- [قسمت ۲۸ - حضرت عبدالبهاء و حاجی علی اکبر](https://share.transistor.fm/s/15a1fdf7){:target="_blank" rel="noopener"}
 
 ---
 

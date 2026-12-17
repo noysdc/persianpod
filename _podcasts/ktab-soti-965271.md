@@ -27,10 +27,9 @@ published: true
 من کتاب میخونم شما گوش کنید، امیدوارم لذت ببرید. این کانال در دوران قرنطینه‌ی کرونا شروع شد و ای کاش زودتر شروع می‌شد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [نگرش تا تغییر - فصل دوم](https://anchor.fm/fred-naderian/episodes/--efos0f){:target="_blank" rel="noopener"}
-- [نگرش تا تغییر - فصل اول](https://anchor.fm/fred-naderian/episodes/--efdt0s){:target="_blank" rel="noopener"}
-- [ماهی قرمز بزرگ _ فصل هشتم_ قسمت دوم](https://anchor.fm/fred-naderian/episodes/_--_-ef42t9){:target="_blank" rel="noopener"}
+- [نگرش تا تغییر - فصل دوم](https://podcasters.spotify.com/pod/show/fred-naderian/episodes/--efos0f){:target="_blank" rel="noopener"}
+- [نگرش تا تغییر - فصل اول](https://podcasters.spotify.com/pod/show/fred-naderian/episodes/--efdt0s){:target="_blank" rel="noopener"}
+- [ماهی قرمز بزرگ _ فصل هشتم_ قسمت دوم](https://podcasters.spotify.com/pod/show/fred-naderian/episodes/_--_-ef42t9){:target="_blank" rel="noopener"}
 
 ---
 
