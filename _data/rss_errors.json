@@ -124,7 +124,7 @@
     "rss": "https://www.tsvst.ir/category/music-style/rap-trap/feed/"
   },
   "danlod-raigan-ktab-soti-panth-aa": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://panteashop.ir/feed/"
   },
   "dastan-hai-hzar-o-ik-shb": {
@@ -335,6 +335,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
   },
+  "podcast-aaoa": {
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://podcast.thermmedia.com/feed/podcast/avapodcast/"
+  },
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
@@ -512,7 +516,7 @@
     "rss": "https://www.nicetech.ir/feed/"
   },
   "tranh-ofaii": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
