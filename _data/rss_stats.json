@@ -91747,8 +91747,8 @@
       0,
       0,
       0,
-      0,
-      25,
+      1,
+      24,
       8,
       4,
       2
@@ -129981,7 +129981,7 @@
     "avg_gap_days": 2.8,
     "avg_length": 34,
     "episodes": 295,
-    "eps_365": 133,
+    "eps_365": 132,
     "eps_90": 46,
     "first_at": "2021-12-30",
     "first_year": 1400,
@@ -135951,19 +135951,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 22,
-    "episodes": 141,
-    "eps_365": 141,
-    "eps_90": 73,
+    "episodes": 142,
+    "eps_365": 142,
+    "eps_90": 74,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T03:30:00Z",
-    "last_link": "https://bavexa.com/e/59982-dj-kourosh-level-up-20",
-    "last_title": "DJ Kourosh - Level Up Ep.20 (Amir Tataloo Collection)",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T11:30:00Z",
+    "last_link": "https://bavexa.com/e/60028-farzad-joveiny-persian-happy-mix-02",
+    "last_title": "Farzad Joveiny - Persian Happy Mix Ep.02",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/60028/source.mp3",
+        "at": "2026-12-17T11:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/cs9m9Pm58LLkvDX3rXOnXgzhek9HBXklzg30HClr.jpg",
+        "t": "Farzad Joveiny - Persian Happy Mix Ep.02"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/59982/source.mp3",
         "at": "2026-12-16T03:30:00Z",
@@ -136005,15 +136011,15 @@
         "at": "2026-12-10T12:31:00Z",
         "i": "https://cdn.bavexa.com/episodes/GnaoXfpcv7nXhmQe70z1llf4Bd700RGPQockqL6e.jpg",
         "t": "Ferovaal - NOSTALGIA CLUB Episode 06"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/59314/source.mp3",
-        "at": "2026-12-09T03:45:00Z",
-        "i": "https://cdn.bavexa.com/episodes/YPI4Q7qvtbvyGguRG3gAjqZfaYsY3mo9GUn19WvI.jpg",
-        "t": "DJ Momtaz - Rangarang Ep.04"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T11:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/cs9m9Pm58LLkvDX3rXOnXgzhek9HBXklzg30HClr.jpg",
+        "link": "https://bavexa.com/e/60028-farzad-joveiny-persian-happy-mix-02",
+        "title": "Farzad Joveiny - Persian Happy Mix Ep.02"
+      },
       {
         "at": "2026-12-16T03:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/nNRxgY74KufmICQfR215vtP2gxyORRnGAo5U7XWu.jpg",
@@ -136025,12 +136031,6 @@
         "i": "https://cdn.bavexa.com/episodes/qhf6mwOYKzkAqJM5p0gRaEe6iHl4zcxqubnTnvzb.jpg",
         "link": "https://bavexa.com/e/59727-dj-darbuka-darbcast-02",
         "title": "Dj Darbuka - Darbcast Ep.02"
-      },
-      {
-        "at": "2026-12-14T04:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/6TFLkepPP0TfeI7M7c5JB9GDKEnpdwSC3pHmalUy.jpg",
-        "link": "https://bavexa.com/e/59686-sami-beigi-remix",
-        "title": "ریمیکس بهترین و شادترین آهنگ های سامی بیگی"
       }
     ],
     "recent_30d": [
@@ -136045,7 +136045,7 @@
       19,
       21,
       26,
-      26
+      27
     ],
     "status": "active"
   },
@@ -146204,7 +146204,7 @@
       }
     ],
     "recent_30d": [
-      71,
+      70,
       77,
       31,
       0,
@@ -146214,8 +146214,8 @@
       84,
       98,
       78,
-      72,
-      76
+      73,
+      75
     ],
     "status": "active"
   },
