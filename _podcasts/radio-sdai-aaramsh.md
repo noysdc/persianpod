@@ -28,7 +28,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [وقتی زن قدرت واقعی خودش را به یاد می‌آورد | پایان زن ستاره‌ای](https://www.spreaker.com/episode/wqty-zn-qdrt-waq-y-khwdsh-ra-bh-yad-my-awrd-payan-zn-starh-ay--77078588){:target="_blank" rel="noopener"}
 - [وقتی که زن به سرچشمه قدرتش می‌رسد| اولین ترجمه و روایت کتاب زن ستاره ای / اپیزود ۳](https://www.spreaker.com/episode/wqty-kh-zn-bh-srchshmh-qdrtsh-my-rsd-awlyn-trjmh-w-rwayt-ktab-zn-starh-ay-apyzwd-3--77078559){:target="_blank" rel="noopener"}
-- [شبی که زن،خورشید را در ناف خود زایید |اولین ترجمه و بازنویسی کتاب زن ستاره ای| اپیزود دوم](https://www.spreaker.com/episode/shby-kh-zn-khwrshyd-ra-dr-naf-khwd-zayyd-awlyn-trjmh-w-baznwysy-ktab-zn-starh-ay-apyzwd-dwm--77078544){:target="_blank" rel="noopener"}
+- [خلاصه کتاب چه کسی پنیرمرا را جابجا کرد؟ راز ساده_ای که زندگی_تو تغییر میده](https://www.spreaker.com/episode/khlash-ktab-chh-ksy-pnyrmra-ra-jabja-krd-raz-sadh-ay-kh-zndgy-tw-tghyyr-mydh--76957769){:target="_blank" rel="noopener"}
 
 ---
 
