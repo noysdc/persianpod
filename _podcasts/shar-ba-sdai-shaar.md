@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [رضا براهنی | شُرّا (دیروز من چقدر عاشق بودم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/48249710-2d24-4b03-913f-9fe3990c09bb/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [مهدی اخوان ثالث | دریچه‌ها](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/44730af4-fd47-474f-aafc-63385ea6385d/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [رضا براهنی | معامله‌ی عصر ما (برش هفتم و آخر)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a1cf7a4b-9e60-436b-b181-2894339b1902/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | اسماعیل در تیمارستان (برش ششم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d69339c-4d68-442f-8a7b-44d297e9628a/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | عینکت را بردار اسماعیل (برش پنجم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ee63b15-a980-4499-bc07-81d0135e2e3a/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
