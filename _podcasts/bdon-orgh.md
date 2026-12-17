@@ -26,9 +26,9 @@ published: true
 البودكاست الذي تعرفون، الحلقات طويلة و الضيوف مرتاحين
 
 ## تازه‌ترین قسمت‌ها
+- [هل نفقد السيطرة على الذكاء الاصطناعي؟ | د.محمد زهران](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep198mz-JSrS_Al1){:target="_blank" rel="noopener"}
 - [إلى أين تتجه أمريكا؟ | حسن بايكر](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep197hp-qWXd57aB){:target="_blank" rel="noopener"}
 - [ما الذي يجعل زواجك ناجحًا؟ | ديما نجار](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep196dn-luaTn6gL){:target="_blank" rel="noopener"}
-- [لاجئون داخل الوطن: الفلسطينيون في إسرائيل | سامي أبو شحادة](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep195sb-QA6wIkw_){:target="_blank" rel="noopener"}
 
 ---
 
