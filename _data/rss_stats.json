@@ -21782,8 +21782,8 @@
       0,
       33,
       20,
-      26,
-      26,
+      27,
+      25,
       5
     ],
     "status": "active"
@@ -73979,8 +73979,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      3,
+      3,
       5,
       1,
       7,
@@ -135748,8 +135748,8 @@
     "status": "stopped"
   },
   "sfr-mtlgh": {
-    "avg_length": 110,
-    "episodes": 25,
+    "avg_length": 103,
+    "episodes": 12,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2023-09-05",
@@ -135759,7 +135759,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2p8rh5",
     "last_title": "سفر بیست و ششم، همسفر با زهره کمساری",
     "max_length": 150,
-    "median_length": 107,
+    "median_length": 101,
     "min_length": 75,
     "play": [
       {
@@ -135787,12 +135787,6 @@
         "t": "سفر بیست و سوم، همسفر با پارسا عابدینی"
       },
       {
-        "a": "https://anchor.fm/s/e884f1f0/podcast/play/87840483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-10%2F38b439bb-7b81-448c-684b-2d18bf177021.mp3",
-        "at": "2024-06-10T14:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1718018816225-3c6538fbc5e2.jpg",
-        "t": "سفر بیست و دو، همسفر با آیدا شاه قاسمی"
-      },
-      {
         "a": "https://anchor.fm/s/e884f1f0/podcast/play/86874194/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2024-4-17%2F377930084-44100-2-1e21d55b3afac.mp3",
         "at": "2024-05-18T14:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1715970724926-68ada45d4770f.jpg",
@@ -135809,6 +135803,12 @@
         "at": "2024-03-08T13:57:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1709915005211-6b958ec473a13.jpg",
         "t": "سفر نوزدهم، همسفر با امیرحسن دایی"
+      },
+      {
+        "a": "https://anchor.fm/s/e884f1f0/podcast/play/83087664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-23%2Fa2dea5d9-e3d0-d51c-c3bc-a942fd79e94c.mp3",
+        "at": "2024-02-23T14:30:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1708691814791-27860a396f7c4.jpg",
+        "t": "سفر هجدهم، همسفر با مو، ژانتین و علیرضا"
       }
     ],
     "recent": [
