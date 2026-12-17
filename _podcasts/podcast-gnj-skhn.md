@@ -26,7 +26,6 @@ published: true
 Masnavi Manavi (مثنوی معنوی)
 
 ## تازه‌ترین قسمت‌ها
-
 - [(Part 27,28)( 578-594 )](https://www.spreaker.com/episode/part-27-28-578-594--65584097){:target="_blank" rel="noopener"}
 - [(Part 26)( 565-577 )](https://www.spreaker.com/episode/part-26-565-577--65533452){:target="_blank" rel="noopener"}
 - [(Part 25)( 549-564)](https://www.spreaker.com/episode/part-25-549-564--65414135){:target="_blank" rel="noopener"}

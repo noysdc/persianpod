@@ -26,7 +26,6 @@ published: true
 هوش مصنوعی و تکنولوژی های جدید به خاطر تازه بودن، ممکنه گاهی باعث گس شدن طعم تجربه زیسته شما بشن... اینجا اما قراره توی دنیای هوش مصنوعی آپدیت بشیم و به روز بمونیم میزبان: پوریا حداد تهیه کننده: اکرم زمانی
 
 ## تازه‌ترین قسمت‌ها
-
 - [29- سریال هوش مصنوعی در کسب و کار: آموزش](https://podcasters.spotify.com/pod/show/pooria-haddad/episodes/29--e3cvreb){:target="_blank" rel="noopener"}
 - [29- سریال هوش مصنوعی در کسب و کار: پزشکی](https://podcasters.spotify.com/pod/show/pooria-haddad/episodes/29--e3cvr9k){:target="_blank" rel="noopener"}
 - [28- سریال هوش مصنوعی در کسب و کار: کشاورزی](https://podcasters.spotify.com/pod/show/pooria-haddad/episodes/28--e3cvr3t){:target="_blank" rel="noopener"}

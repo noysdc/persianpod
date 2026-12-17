@@ -26,7 +26,6 @@ published: true
 مجال – مجله الکترونیکی فرهنگی و اجتماعی. اینجا مجالی است برای اندیشیدن، شنیدن و بازخوانی رویدادها. بخش‌های اصلی: مجال اندیشه: تحلیل و بررسی موضوعات سیاسی، فرهنگی و اجتماعی مجال دیدن: گفت‌وگوها و روایت‌هایی از هنر و هنرمندان مجال رخداد: مرور و تحلیل رویدادهای تاریخی مهم با حضور صاحب‌نظران پیشخوان مجال: مرور صفحه اول روزنامه‌ها و رسانه‌های معتبر جهان با ما همراه باشید! Majaal | A Persian-language socio-cultural magazine exploring history, society, politics, and art.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چپ‌ها، اسلام‌گراها و حجاب اجباری | گفتگوی آزاده بغدادی با منصوره حسینی یگانه](https://podcasters.spotify.com/pod/show/ali-fatehi6/episodes/ep-e39d9vg){:target="_blank" rel="noopener"}
 - [آیا حجاب اجباری در ایران تمام شد؟ | گفتگوی آزاده بغدادی با حسین قاضیان](https://podcasters.spotify.com/pod/show/ali-fatehi6/episodes/ep-e39d7fn){:target="_blank" rel="noopener"}
 - [از تبعیض تا گذار | گفت‌وگوی آزاده بغدادی با مریم سطوت»](https://podcasters.spotify.com/pod/show/ali-fatehi6/episodes/ep-e38oupk){:target="_blank" rel="noopener"}

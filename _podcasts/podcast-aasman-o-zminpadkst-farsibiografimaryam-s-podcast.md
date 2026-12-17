@@ -27,7 +27,6 @@ published: true
 آین مجموعه دلگفته های داستان زندگی من میان آسمان و زمین و جنگ من با واقعیتهای تلح و شیرین است اینجا سفره دلم را به صورت یک مجموعه با کسانی که من را نمیشناسند در میان خواهم گذاشت امیدوارم من را همراهی کنید اینجا خانه کلام خودمانی من است خواهش من این است که من را خیلی قضاوت نکنید این کلامی که میشنوید متعلق به یک دختر از درون جامعه شما است و محصول مشترکی از فرهنگی است که به آن میبالیم و مخلوطی از تخریبهای که بر تنه احساسی و شخصیتی به یکدیگر وارد میکنیم داستان من شاید داستان خواهر تو باشد یا داستان خود تو، شاید هم تو هم اینجا خودت را در داستان من پیدا کنی و بخشی از آن باشي مريم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت سی و یک](https://podcasters.spotify.com/pod/show/maryam-nikkhah6/episodes/ep-e2n31iv){:target="_blank" rel="noopener"}
 - [Episode 30 - It gets so ugly,,,,](https://podcasters.spotify.com/pod/show/maryam-nikkhah6/episodes/Episode-30---It-gets-so-ugly-e2jj0lg){:target="_blank" rel="noopener"}
 - [Episode 29 - I gave him an opportunity, hoping he would find himself.](https://podcasters.spotify.com/pod/show/maryam-nikkhah6/episodes/Episode-29---I-gave-him-an-opportunity--hoping-he-would-find-himself-e2eeuo7){:target="_blank" rel="noopener"}
