@@ -114570,8 +114570,8 @@
       0,
       1,
       2,
-      2,
-      2,
+      3,
+      1,
       2
     ],
     "status": "active"
@@ -134365,19 +134365,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 19,
-    "episodes": 519,
-    "eps_365": 87,
-    "eps_90": 59,
+    "episodes": 520,
+    "eps_365": 88,
+    "eps_90": 60,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T11:00:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/3ff4ajywwg/",
-    "last_title": "معمای قدرت دلار؛ چرا افت بازده اوراق مانع صعود دلار نشد؟",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T10:40:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/5y8ezyp542/",
+    "last_title": "پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/5y8ezyp542/2026-12-17-10-52-16.mp3",
+        "at": "2026-12-17T10:40:00Z",
+        "t": "پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/3ff4ajywwg/2026-12-16-11-22-05.mp3",
         "at": "2026-12-16T11:00:00Z",
@@ -134412,14 +134417,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/tff6570ele/2026-12-08-10-56-27.mp3",
         "at": "2026-12-08T10:40:00Z",
         "t": "چرا دلار استرالیا پس از تثبیت نرخ به کف یک‌ساله رسید؟"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/kb8c1nhfz4/2026-12-07-11-10-38.mp3",
-        "at": "2026-12-07T10:30:00Z",
-        "t": "بررسی فرصت‌های معاملاتی احتمالی در دلار استرالیا و نیوزیلند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T10:40:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/5y8ezyp542/",
+        "title": "پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟"
+      },
       {
         "at": "2026-12-16T11:00:00Z",
         "link": "https://dotcast.org/p/bozvcayr/3ff4ajywwg/",
@@ -134429,11 +134434,6 @@
         "at": "2026-12-15T10:50:00Z",
         "link": "https://dotcast.org/p/bozvcayr/2kzlo23wkt/",
         "title": "دلار در سقف ۲۱ ماهه؛ آیا تورم تولیدکننده ورق را برمی‌گرداند؟"
-      },
-      {
-        "at": "2026-12-14T10:10:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/i0nyocx2r5/",
-        "title": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
       }
     ],
     "recent_30d": [
@@ -134448,7 +134448,7 @@
       0,
       16,
       21,
-      22
+      23
     ],
     "status": "active"
   },
@@ -135748,8 +135748,8 @@
     "status": "stopped"
   },
   "sfr-mtlgh": {
-    "avg_length": 103,
-    "episodes": 12,
+    "avg_length": 110,
+    "episodes": 25,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2023-09-05",
@@ -135759,7 +135759,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/armin-ap/episodes/ep-e2p8rh5",
     "last_title": "سفر بیست و ششم، همسفر با زهره کمساری",
     "max_length": 150,
-    "median_length": 101,
+    "median_length": 107,
     "min_length": 75,
     "play": [
       {
@@ -135787,6 +135787,12 @@
         "t": "سفر بیست و سوم، همسفر با پارسا عابدینی"
       },
       {
+        "a": "https://anchor.fm/s/e884f1f0/podcast/play/87840483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-10%2F38b439bb-7b81-448c-684b-2d18bf177021.mp3",
+        "at": "2024-06-10T14:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1718018816225-3c6538fbc5e2.jpg",
+        "t": "سفر بیست و دو، همسفر با آیدا شاه قاسمی"
+      },
+      {
         "a": "https://anchor.fm/s/e884f1f0/podcast/play/86874194/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2024-4-17%2F377930084-44100-2-1e21d55b3afac.mp3",
         "at": "2024-05-18T14:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1715970724926-68ada45d4770f.jpg",
@@ -135803,12 +135809,6 @@
         "at": "2024-03-08T13:57:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/38910268/38910268-1709915005211-6b958ec473a13.jpg",
         "t": "سفر نوزدهم، همسفر با امیرحسن دایی"
-      },
-      {
-        "a": "https://anchor.fm/s/e884f1f0/podcast/play/83087664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-23%2Fa2dea5d9-e3d0-d51c-c3bc-a942fd79e94c.mp3",
-        "at": "2024-02-23T14:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38910268/38910268-1708691814791-27860a396f7c4.jpg",
-        "t": "سفر هجدهم، همسفر با مو، ژانتین و علیرضا"
       }
     ],
     "recent": [
