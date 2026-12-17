@@ -26,10 +26,9 @@ published: true
 رادیوآویژ مسیری است برای بازفهم معماری، و در این مسیر به واسطه‌ی مدیوم پادکست همراه هم خواهیم بود. #معماری #پادکست_معماری #پادکست_فارسی لینک زیر برای شماست اگر تصمیم به حمایت از فعالیت رادیو آویژ دارید: hamibash.com/avizhradio
 
 ## تازه‌ترین قسمت‌ها
-
-- Avizh Radio | SYNOPSIS | Episode 07: Authenticity (PER)
-- Avizh Radio | SYNTHESIS-Episode 17 : Yaser Mousapour
-- Avizh Radio | SYNTHESIS | Episode 16: Ahamd Hosseini - Zahra Akbari
+- [Avizh Radio | SYNOPSIS | Episode 07: Authenticity (PER)](https://s3.castbox.fm/3c/57/db/b5c8e14fa592db49012c9189aa.mp3){:target="_blank" rel="noopener"}
+- [Avizh Radio | SYNTHESIS-Episode 17 : Yaser Mousapour](https://s3.castbox.fm/7c/d5/45/080c024f33b44046ef91a1bf98.mp3){:target="_blank" rel="noopener"}
+- [Avizh Radio | SYNTHESIS | Episode 16: Ahamd Hosseini - Zahra Akbari](https://s3.castbox.fm/eb/f4/3d/8bb43e4591bff5985ef5f299d8.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,7 +25,6 @@ published: true
 کتاب شرح مراتب طهارت جناب استاد صمدی آملی بعنوان اولین کتابی است که سالکان حقیقت ابتدا به خواندن آن می کنند. جلد اول کتاب شرح مراتب طهارت از همین جلسات پیاده شده و بصورت کتاب به طبع رسیده اما جلد دوم آن از این قاعده مستثناست. این کتاب تا بحال چندین بار بدو صورت تک جلدی و دوجلدی به چاپ رسیده است. مراتب طهارت: طهارت ظاهر طهارت حواس پنجگانه طهارت قوای عملیه طهارت باطن طهارت خیال طهارت ذهن طهارت عقل طهارت قلب طهارت روح طهارت حقیقت انسانیه طهارت خاصه انسان
 
 ## تازه‌ترین قسمت‌ها
-
 - [مجلس سی ام – تطهیر سر انسان از ارباب مقیده](https://podcasters.spotify.com/pod/show/mohammad-jafari80/episodes/ep-e1hnoiu){:target="_blank" rel="noopener"}
 - [مجلس بیست و نهم – سرّ انسان و رب مطلق و مقید](https://podcasters.spotify.com/pod/show/mohammad-jafari80/episodes/ep-e1hnoge){:target="_blank" rel="noopener"}
 - [مجلس بیست و هشتم – انواع ارتباط انسان با خداوند](https://podcasters.spotify.com/pod/show/mohammad-jafari80/episodes/ep-e1hnofu){:target="_blank" rel="noopener"}

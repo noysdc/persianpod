@@ -27,7 +27,6 @@ published: true
 این روز‌ها فعالیت در یوتیوب به عنوان یوتیوبر خیلی بیشتر از قبل مورد توجه مخاطب‌های فارسی زبان قرارگرفته و چیزی که یوتیوب رو برای ما جذاب‌تر میکنه درآمد ارزی حاصل از این فعالیته. مسترتیوب در این پادکست قصد داره سوالات رایجی که ذهن خلاق شما مخاطبین عزیزمون در باره یوتیوب، فعالیت به عنوان یوتیوبر، کسب درآمد از یوتیوب و نقد کردن درآمدش به وجود اومده رو به ساده‌ترین زبان پاسخ بده. با ما همراه باشید
 
 ## تازه‌ترین قسمت‌ها
-
 - [برترین‌های یوتیوب در سال ۲۰۲۲](https://podcasters.spotify.com/pod/show/mastertubevip/episodes/ep-e1vmanb){:target="_blank" rel="noopener"}
 - [پنج راه عملی برای افزایش ایمپرشن در یوتیوب](https://podcasters.spotify.com/pod/show/mastertubevip/episodes/ep-e1vmal2){:target="_blank" rel="noopener"}
 - [ایمپرشن در یوتیوب چیست و چرا باید به آن توجه کرد؟](https://podcasters.spotify.com/pod/show/mastertubevip/episodes/ep-e1vmajk){:target="_blank" rel="noopener"}

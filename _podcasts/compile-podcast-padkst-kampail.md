@@ -26,10 +26,9 @@ published: true
 پادکستی از طرف یه برنامه نویس برای برنامه نویس ها. دنیای برنامه نویسی یه دنیاییه که هر کد نویسی یه سفر متفاوتی توش تجربه میکنه ، پر از جذابیت ها و شکست ها. این پادکست راجع به سفر شخصی خودم هست، مواردی که ذهنم را مشغول کرده و دغدغه ی ذهنی من بوده.
 
 ## تازه‌ترین قسمت‌ها
-
-- [نگاه اجمالی به کتاب تست چابک (Agile Testing)](https://raaminz.github.io/compilepodcast){:target="_blank" rel="noopener"}
-- [JUnit 5 Tutorial معرفی](https://raaminz.github.io/compilepodcast){:target="_blank" rel="noopener"}
-- [دربارهٔ Gradle](https://raaminz.github.io/compilepodcast){:target="_blank" rel="noopener"}
+- [آخرین قسمت از پادکست کامپایل](https://ramin.tech/podcast){:target="_blank" rel="noopener"}
+- [حریم خصوصی در اینترنت 2](https://ramin.tech/podcast){:target="_blank" rel="noopener"}
+- [GNU Emacs - ویرایشگر ایمکس](https://ramin.tech/podcast){:target="_blank" rel="noopener"}
 
 ---
 

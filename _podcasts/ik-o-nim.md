@@ -27,7 +27,6 @@ published: true
 YekoNim is a dynamic podcast ’t about immigration or only for people like us—it's about sharing our unique perspectives on different topics. Join us for interesting talks about our interests, challenges, and the world around us.
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP30 - Hopeless Romantic](https://podcasters.spotify.com/pod/show/yekonim/episodes/EP30---Hopeless-Romantic-e339m82){:target="_blank" rel="noopener"}
 - [EP29 - Freewill & Determinism | جبر و اختیار](https://podcasters.spotify.com/pod/show/yekonim/episodes/EP29---Freewill--Determinism-e3294jp){:target="_blank" rel="noopener"}
 - [EP28 - Rise of Nerds | ظهور نردها](https://podcasters.spotify.com/pod/show/yekonim/episodes/EP28---Rise-of-Nerds-e31bgug){:target="_blank" rel="noopener"}
