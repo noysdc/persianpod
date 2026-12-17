@@ -113475,20 +113475,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 201,
-    "episodes": 204,
-    "eps_365": 204,
-    "eps_90": 204,
+    "avg_length": 196,
+    "episodes": 205,
+    "eps_365": 205,
+    "eps_90": 205,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/26",
-    "last_at": "2026-12-17T02:05:34Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Madjidi--Abdolmadjid-Part-2-e3ue1gs",
-    "last_title": "Madjidi, Abdolmadjid Part 2",
+    "last_at": "2026-12-17T17:57:58Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Khosrovani--Parviz-e3ufinm",
+    "last_title": "Khosrovani, Parviz",
     "max_length": 291,
     "median_length": 121,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131631286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdc30ea70-d670-9cd9-e622-405822335be7.mp3",
+        "at": "2026-12-17T17:57:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797530213968-04e4013dc5713.jpg",
+        "t": "Khosrovani, Parviz"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131580892/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F98806bec-2ba8-6965-39d7-8b3163a76c13.mp3",
         "at": "2026-12-17T02:05:34Z",
@@ -113530,15 +113536,15 @@
         "at": "2026-12-17T00:49:55Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797468464550-7099cbe6770c4.jpg",
         "t": "Moghaddam-Maraghehie, Rahmatollah Part 1"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131541815/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2Ff130be55-e080-6d8b-c378-1b12cfae07b9.mp3",
-        "at": "2026-12-16T17:39:30Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797442653988-42a6116f87452.jpg",
-        "t": "Banisadr, Abolhassan Part 3"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T17:57:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797530213968-04e4013dc5713.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Khosrovani--Parviz-e3ufinm",
+        "title": "Khosrovani, Parviz"
+      },
       {
         "at": "2026-12-17T02:05:34Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797473030301-1e9f501e6e6de.jpg",
@@ -113550,12 +113556,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797472900372-0f17027bf43598.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Madjidi--Abdolmadjid-Part-1-e3ue1cv",
         "title": "Madjidi, Abdolmadjid Part 1"
-      },
-      {
-        "at": "2026-12-17T00:59:59Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797469018025-35b34b2262dc2.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Mahbod--Ahmad-Part-3-e3udt4k",
-        "title": "Mahbod, Ahmad Part 3"
       }
     ],
     "recent_30d": [
@@ -113570,7 +113570,7 @@
       0,
       0,
       137,
-      67
+      68
     ],
     "status": "active"
   },
@@ -148329,8 +148329,8 @@
       0,
       0,
       22,
-      144,
-      212,
+      145,
+      211,
       13
     ],
     "status": "active"
