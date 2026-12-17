@@ -1,13 +1,7 @@
+# غیرفعال‌شده: جایگزین آن podcast-refresh.yml است. فقط دستی قابل اجراست.
 name: 20 Podcast profile maintenance
 
 on:
-  push:
-    paths:
-      - scripts/update_podcast_profiles.py
-      - scripts/test_update_podcast_profiles.py
-      - scripts/update_rss.py
-      - scripts/test_update_rss_recent.py
-      - .github/workflows/podcast-profile-maintenance.yml
   workflow_dispatch:
     inputs:
       mode:
