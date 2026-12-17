@@ -26,10 +26,9 @@ published: true
 Conversations between two astronauts | صحبت‌های دو فضانورد Twitter & IG: @chetparakani
 
 ## تازه‌ترین قسمت‌ها
-
-- [EP30 Eyde kazaei 2](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/EP30-Eyde-kazaei-2-e2i802a){:target="_blank" rel="noopener"}
-- [Bongah e chet parakani 29 | What's gone is gone](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/Bongah-e-chet-parakani-29--Whats-gone-is-gone-e2hm53d){:target="_blank" rel="noopener"}
-- [Bongah e chet parakani 28 | what the hell are we talking about?](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/Bongah-e-chet-parakani-28--what-the-hell-are-we-talking-about-e2h9use){:target="_blank" rel="noopener"}
+- [Bongah e chet parakani #34](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/Bongah-e-chet-parakani-34-e346kut){:target="_blank" rel="noopener"}
+- [Bongah e chet parakani #33](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/Bongah-e-chet-parakani-33-e337ord){:target="_blank" rel="noopener"}
+- [Bongah e chet parakani 32 | The third](https://podcasters.spotify.com/pod/show/the-chet-broadcasting-company/episodes/Bongah-e-chet-parakani-32--The-third-e2u6926){:target="_blank" rel="noopener"}
 
 ---
 

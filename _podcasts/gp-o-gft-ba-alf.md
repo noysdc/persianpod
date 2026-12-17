@@ -27,10 +27,9 @@ published: true
 🎙️ [گپ و گفت] در این کانال، میزبان گفتگوهای عمیق و صمیمانه با چهره‌های شاخص دنیای کسب‌وکار، هنر، ورزش و فرهنگ هستیم. هر قسمت پر است از داستان‌های واقعی، درس‌های ناب و تجربیات ناب که می‌تونن الهام‌بخش مسیر تو باشن. بیا بشنو از زبان خودِ آن‌ها که چطور مسیرشون رو ساختن و با چالش‌ها مقابله کردن.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اشکان خطیبی؛ از هنر تا ایستادن برای آزادی - Ashkan Khatibi Interview with Aleph](https://podcasters.spotify.com/pod/show/aleph-podcast7/episodes/--Ashkan-Khatibi-Interview-with-Aleph-e3naueb){:target="_blank" rel="noopener"}
 - [:soccer:️ مسیر جام جهانی ۲۰۲۶ | Road to FIFA World Cup 2026 – Episode 7](https://podcasters.spotify.com/pod/show/aleph-podcast7/episodes/soccer------Road-to-FIFA-World-Cup-2026--Episode-7-e3m7ajh){:target="_blank" rel="noopener"}
-- [⚽️ مسیر جام جهانی ۲۰۲۶ | Road to FIFA World Cup 2026 – Episode 6](https://podcasters.spotify.com/pod/show/aleph-podcast7/episodes/Road-to-FIFA-World-Cup-2026--Episode-6-e3lkocb){:target="_blank" rel="noopener"}
+- [⚽️ مسیر جام جهانی ۲۰۲۶ | Road to FIFA World Cup 2026 – Episode 6](https://podcasters.spotify.com/pod/show/aleph-podcast7/episodes/Road-to-FIFA-World-Cup-2026--Episode-6-e3lkocb){:target="_blank" rel="noopener"}
 
 ---
 

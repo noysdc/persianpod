@@ -26,7 +26,6 @@ published: true
 . به خوانش و شرح اشعار، کلام و ادبیات می پردازیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [گرد عرصه تسلیم](https://podcasters.spotify.com/pod/show/mohammad6634/episodes/ep-e3m8uv7){:target="_blank" rel="noopener"}
 - [خطبه در بیان توحید از امام علی علیه السلام](https://podcasters.spotify.com/pod/show/mohammad6634/episodes/ep-e3ltua5){:target="_blank" rel="noopener"}
 - [شخص حیا](https://podcasters.spotify.com/pod/show/mohammad6634/episodes/ep-e3lmel7){:target="_blank" rel="noopener"}

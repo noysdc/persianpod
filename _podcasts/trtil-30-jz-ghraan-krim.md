@@ -27,7 +27,6 @@ published: true
 ترتیل 30 جزء قرآن کریم با صدای استاد عباس امام جمعه
 
 ## تازه‌ترین قسمت‌ها
-
 - [تلاوت جزء 30](https://listen.hubhopper.com/episode/tlawt-jz-30-1759810720/32942635){:target="_blank" rel="noopener"}
 - [تلاوت جزء 29](https://listen.hubhopper.com/episode/tlawt-jz-29-1759632921/32941957){:target="_blank" rel="noopener"}
 - [تلاوت جزء 28](https://listen.hubhopper.com/episode/tlawt-jz-28/32931160){:target="_blank" rel="noopener"}
