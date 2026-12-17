@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
-- [شبی که زن،خورشید را در ناف خود زایید |اولین ترجمه و بازنویسی کتاب زن ستاره ای| اپیزود دوم](https://www.spreaker.com/episode/shby-kh-zn-khwrshyd-ra-dr-naf-khwd-zayyd-awlyn-trjmh-w-baznwysy-ktab-zn-starh-ay-apyzwd-dwm--77078544){:target="_blank" rel="noopener"}
-- [بیداری زن برای تغییر جهان |اولین ترجمه و بازنویسی کتاب زن ستاره ای| اپیزود اول](https://www.spreaker.com/episode/bydary-zn-bray-tghyyr-jhan-awlyn-trjmh-w-baznwysy-ktab-zn-starh-ay-apyzwd-awl--77078529){:target="_blank" rel="noopener"}
-- [‎⁨خلاصه کتاب انواع زنان/هفت چهره پنهان زنانگی⁩](https://www.spreaker.com/episode/khlash-ktab-anwa-znan-hft-chhrh-pnhan-znangy--77013590){:target="_blank" rel="noopener"}
+- [وقتی زن قدرت واقعی خودش را به یاد می‌آورد | پایان زن ستاره‌ای](https://www.spreaker.com/episode/wqty-zn-qdrt-waq-y-khwdsh-ra-bh-yad-my-awrd-payan-zn-starh-ay--77078588){:target="_blank" rel="noopener"}
+- [وقتی که زن به سرچشمه قدرتش می‌رسد| اولین ترجمه و روایت کتاب زن ستاره ای / اپیزود ۳](https://www.spreaker.com/episode/wqty-kh-zn-bh-srchshmh-qdrtsh-my-rsd-awlyn-trjmh-w-rwayt-ktab-zn-starh-ay-apyzwd-3--77078559){:target="_blank" rel="noopener"}
+- [خلاصه کتاب چه کسی پنیرمرا را جابجا کرد؟ راز ساده_ای که زندگی_تو تغییر میده](https://www.spreaker.com/episode/khlash-ktab-chh-ksy-pnyrmra-ra-jabja-krd-raz-sadh-ay-kh-zndgy-tw-tghyyr-mydh--76957769){:target="_blank" rel="noopener"}
 
 ---
 
