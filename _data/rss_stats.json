@@ -32574,8 +32574,8 @@
       0,
       0,
       0,
-      3,
-      5,
+      4,
+      4,
       3,
       1,
       2,
@@ -76439,19 +76439,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 35,
-    "episodes": 398,
+    "episodes": 399,
     "eps_365": 206,
-    "eps_90": 90,
+    "eps_90": 91,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/25-1405az",
-    "last_title": "چهارشنبه 25 آذر 1405",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T01:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/2614059",
+    "last_title": "پنجشنبه 26 آذر 1405",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b23009a0cfc0e8ec38c88dd/media.mp3",
+        "at": "2026-12-17T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797455964327-2b2fbd3c-9243-4e26-b420-bb80d6e064e8.jpeg",
+        "t": "پنجشنبه 26 آذر 1405"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b21c2e769e72c235a58153c/media.mp3",
         "at": "2026-12-16T01:30:00Z",
@@ -76493,15 +76499,15 @@
         "at": "2026-12-09T01:34:01Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796782264974-b0b68eab-ed78-47af-859b-a7f53bb56f3d.jpeg",
         "t": "چهارشنبه 18 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b1718d84ffd8682d01a2f41/media.mp3",
-        "at": "2026-12-08T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1796675625083-f9e549ef-cc57-4690-b0b7-0c47840a6ecb.jpeg",
-        "t": "سه‌شنبه 17 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797455964327-2b2fbd3c-9243-4e26-b420-bb80d6e064e8.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/2614059",
+        "title": "پنجشنبه 26 آذر 1405"
+      },
       {
         "at": "2026-12-16T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797374530048-6c83ffbf-4999-486d-a4f9-17cfe7423471.jpeg",
@@ -76513,25 +76519,19 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797288138365-78d5ee1b-470d-4ee0-ac84-2123c563a191.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/24091405",
         "title": "سه‌شنبه 24 آذر 1405"
-      },
-      {
-        "at": "2026-12-14T01:42:28Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797212334965-951e7f99-d628-4011-81fe-46025a1c6f08.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/23-1405az",
-        "title": "دوشنبه 23 آذر 1405"
       }
     ],
     "recent_30d": [
-      16,
+      15,
       8,
       7,
       0,
       0,
       11,
       20,
-      23,
-      27,
-      29,
+      24,
+      26,
+      30,
       31,
       30
     ],
@@ -91938,10 +91938,10 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 11.0,
+    "avg_gap_days": 11.1,
     "avg_length": 45,
     "episodes": 247,
-    "eps_365": 34,
+    "eps_365": 33,
     "eps_90": 22,
     "first_at": "2019-07-06",
     "first_year": 1398,
@@ -98480,8 +98480,8 @@
       0,
       0,
       0,
-      1,
-      4,
+      2,
+      3,
       1,
       3,
       5,
@@ -105183,13 +105183,13 @@
       0,
       0,
       2,
-      4,
-      4,
+      5,
+      3,
       1,
       3,
       3,
-      1,
-      3
+      2,
+      2
     ],
     "status": "active"
   },
@@ -136676,8 +136676,8 @@
       0,
       0,
       0,
-      1,
-      3,
+      2,
+      2,
       1
     ],
     "status": "active"
