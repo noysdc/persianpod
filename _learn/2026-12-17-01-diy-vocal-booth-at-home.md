@@ -19,6 +19,8 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
 
 این راهنما روی همین ایده تمرکز دارد: یک باکس کوچک، رومیزی، سبک و قابل‌ساخت با وسایلی که تهیه‌کردنشان دشوار نیست؛ نه اتاقک PVC، نه سازه‌ی چندمتری و نه خرید مجموعه‌ای از تجهیزات گران‌قیمت.
 
+> **یک نکته پیش از دیدن نمونه‌ها:** تمام عکس‌ها و ویدیوهای این مقاله صرفاً برای آشنایی و ایده‌گرفتن هستند؛ قرار نیست دقیقاً همان وسیله، ابعاد یا مصالح را کپی کنید. با توجه به نوع میکروفون، فضای ضبط، بودجه و وسایلی که در دسترس دارید، می‌توانید طرح ساده‌تر و متناسب با شرایط خودتان بسازید. حتی یک جعبه‌ی محکم و چند قطعه جاذب مناسب هم می‌تواند نقطه‌ی شروع آزمایش باشد.
+
 ## این باکس چه مشکلی را حل می‌کند؟
 
 وقتی صحبت می‌کنی، صدا فقط در یک مسیر مستقیم به میکروفون نمی‌رسد. بخشی از آن به میز، دیوار، پنجره و دیگر سطوح سخت برخورد می‌کند و با کمی تأخیر به میکروفون برمی‌گردد. میکروفون این بازتاب‌ها را هم ضبط می‌کند و نتیجه ممکن است صدایی شبیه صحبت‌کردن در یک اتاق خالی باشد.
@@ -35,7 +37,7 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
   <a href="https://transom.org/wp-content/uploads/2013/04/HomeRecording-CubeAKG.jpg" target="_blank" rel="noopener noreferrer">
     <img src="https://transom.org/wp-content/uploads/2013/04/HomeRecording-CubeAKG.jpg" alt="نمونه واقعی باکس رومیزی پارچه‌ای با فوم آکوستیک در اطراف میکروفون" loading="lazy">
   </a>
-  <figcaption>نمونه‌ی واقعی Porta-Booth؛ میکروفون داخل باکس است و گوینده بیرون آن صحبت می‌کند. تصویر از گزارش آزمایشی <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
+  <figcaption>در این نمونه، باکس به شکل یک مکعب کوچک ساخته شده و فوم‌ها دیواره‌های اطراف میکروفون را پوشانده‌اند؛ دهانه‌ی روبه‌گوینده باز است. ایده‌ای که می‌توان از آن گرفت، پوشاندن چند سطح نزدیک میکروفون است، نه لزوماً ساخت همین مکعب با همین اندازه. تصویر از گزارش آزمایشی <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
 </figure>
 
 این تصویر نکته‌ی مهمی را نشان می‌دهد: باکس قرار نیست دور سر گوینده بسته شود. میکروفون داخل جعبه قرار می‌گیرد، دهانه رو به گوینده است و فضای کافی برای نشستن، خواندن متن و نفس‌کشیدن باقی می‌ماند.
@@ -54,30 +56,29 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
 
 اگر یک تکه فوم سالم از بسته‌بندی یا تشک قدیمی در خانه داری، می‌توانی از آن برای ساخت نمونه‌ی اولیه استفاده کنی؛ اما هر فومی جاذب آکوستیک مناسبی نیست. فوم بسته‌بندی و اسفنج‌های بسیار نرم یا نازک الزاماً عملکرد فوم آکوستیک را ندارند. بهتر است آن‌ها را راه‌حل آزمایشی بدانی، نه نتیجه‌ای تضمین‌شده.
 
-
 ## نمونه‌های واقعی از باکس‌ها و اتاقک‌های ضبط
 
-این تصاویر از پروژه‌ها و نمونه‌های واقعی منتشرشده در وب‌سایت سازندگان و کاربران انتخاب شده‌اند. آن‌ها را به‌عنوان نمونه‌ی شکل و چیدمان ببین؛ لازم نیست برای ساخت باکس کوچک رومیزی، تمام ابعاد یا سازه‌ی این نمونه‌ها را کپی کنی.
+این شش تصویر از پروژه‌ها و نمونه‌های واقعی منتشرشده در وب‌سایت سازندگان و کاربران انتخاب شده‌اند. بعضی از آن‌ها باکس کوچک میکروفون‌اند و بعضی فضای ضبط بزرگ‌تری را نشان می‌دهند. هدف فقط دیدن ایده‌هایی مثل شکل بدنه، محل قرارگیری فوم و نحوه‌ی پوشاندن سطوح است؛ **این‌ها نمونه‌اند، نه الگوی اجباری ساخت.** با وسایل موجود و متناسب با فضای خودتان، طرحی ساده و کاربردی تهیه کنید.
 
 <figure>
   <a href="https://static.wixstatic.com/media/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp/v1/fill/w_1125%2Ch_2000%2Cal_c%2Cq_90%2Cenc_auto/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp" target="_blank" rel="noopener noreferrer">
     <img src="https://static.wixstatic.com/media/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp/v1/fill/w_1125%2Ch_2000%2Cal_c%2Cq_90%2Cenc_auto/69bb61_556f2c7862a34d03a70552fa072c39b7~mv2.webp" alt="نمونه واقعی ساخت باکس و فضای ضبط خانگی با پتوهای آکوستیک" loading="lazy">
   </a>
-  <figcaption>نمونه‌ی ساخت خانگی با پوشش‌های جاذب و سازه‌ی سبک؛ این مدل از باکس رومیزی بزرگ‌تر است و صرفاً برای مقایسه‌ی شیوه‌ی پوشاندن سطوح آورده شده. منبع: <a href="https://www.shuntervo.com/post/building-my-first-voice-acting-vocal-booth-pvc-frame-acoustic-blankets" target="_blank" rel="noopener noreferrer">Shelley Hunter</a>.</figcaption>
+  <figcaption>این تصویر یک فضای ضبط خانگی با سازه و پوشش‌های جاذب را نشان می‌دهد؛ از آن می‌توان ایده‌ی استفاده از لایه‌های نرم برای کاهش بازتاب را گرفت. این سازه از باکس رومیزی بزرگ‌تر است و لازم نیست آن را بازسازی کنید؛ فقط از اصل پوشاندن سطوحی که نزدیک میکروفون‌اند الهام بگیرید. منبع: <a href="https://www.shuntervo.com/post/building-my-first-voice-acting-vocal-booth-pvc-frame-acoustic-blankets" target="_blank" rel="noopener noreferrer">Shelley Hunter</a>.</figcaption>
 </figure>
 
 <figure>
   <a href="https://vocalboothtogo.s18.cdn-upgates.com/l/l67bc354dac7b5-dsc03416-1-hlavni-part-compress.jpg" target="_blank" rel="noopener noreferrer">
     <img src="https://vocalboothtogo.s18.cdn-upgates.com/l/l67bc354dac7b5-dsc03416-1-hlavni-part-compress.jpg" alt="نمونه واقعی فضای ضبط قابل حمل با پوشش آکوستیک" loading="lazy">
   </a>
-  <figcaption>نمونه‌ی دیگری از چیدمان قابل‌حمل برای ضبط صدا؛ تصویر از <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
+  <figcaption>این نمونه، یک سازه‌ی قابل‌حمل با پوشش آکوستیکی را نشان می‌دهد. نکته‌ی قابل‌استفاده، سبک‌بودن و امکان جمع‌کردن یا جابه‌جایی مجموعه است؛ برای یک باکس کوچک می‌توانید همین ایده را در ابعادی بسیار جمع‌وجورتر اجرا کنید. تصویر از <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
 </figure>
 
 <figure>
   <a href="https://vocalboothtogo.s18.cdn-upgates.com/6/667bc353436ae2-dsc03412-small.jpg" target="_blank" rel="noopener noreferrer">
     <img src="https://vocalboothtogo.s18.cdn-upgates.com/6/667bc353436ae2-dsc03412-small.jpg" alt="نمای دیگری از نمونه باکس و فضای ضبط قابل حمل" loading="lazy">
   </a>
-  <figcaption>نمایی دیگر از نمونه‌ی ضبط قابل‌حمل؛ منبع: <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
+  <figcaption>این زاویه، شکل کلی سازه و نحوه‌ی قرارگرفتن پوشش‌ها را بهتر نشان می‌دهد. اگر فضای کمی دارید، می‌توانید فقط بخش پشت و دو طرف میکروفون را با یک بدنه‌ی کوچک پوشش دهید؛ نیازی به ساخت قاب بزرگ این تصویر نیست. منبع: <a href="https://www.vocalboothtogo.co.uk/a/professional-and-clean-recordings-all-you-need-is-pvc-pipes-and-our-blankets" target="_blank" rel="noopener noreferrer">VocalBoothToGo</a>.</figcaption>
 </figure>
 
 ## روش اول: ساخت باکس با جعبه‌ی مقوایی
@@ -106,7 +107,7 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
   <a href="https://transom.org/wp-content/uploads/2013/04/HomeRecording-CubeIPhoneSm.jpg" target="_blank" rel="noopener noreferrer">
     <img src="https://transom.org/wp-content/uploads/2013/04/HomeRecording-CubeIPhoneSm.jpg" alt="نمای نزدیک فوم‌های آکوستیک داخل باکس ضبط کوچک" loading="lazy">
   </a>
-  <figcaption>در این نمونه، فوم روی دیواره‌های داخلی قرار گرفته و میکروفون از سمت دهانه به گوینده نزدیک است. تصویر از <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
+  <figcaption>این نمای نزدیک، چیدمان فوم روی دیواره‌های داخلی را نشان می‌دهد. ایده‌ی اصلی این است که سطوح جاذب در اطراف و پشت میکروفون قرار بگیرند، درحالی‌که سمت گوینده باز بماند. لازم نیست تعداد یا شکل قطعات فوم دقیقاً مثل تصویر باشد. تصویر از <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
 </figure>
 
 ### ۴. فوم را نصب کن
@@ -145,7 +146,7 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
   <a href="https://transom.org/wp-content/uploads/2013/05/Yowei-Booth-CubeCloset-700-235x243.jpg" target="_blank" rel="noopener noreferrer">
     <img src="https://transom.org/wp-content/uploads/2013/05/Yowei-Booth-CubeCloset-700-235x243.jpg" alt="نمونه استفاده از باکس تاشوی ضبط صدا در فضای خانگی" loading="lazy">
   </a>
-  <figcaption>نمونه‌ای از استفاده‌ی باکس تاشو در کنار فضای ضبط خانگی؛ تصویر از گزارش <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
+  <figcaption>این عکس نمونه‌ای از قرارگرفتن باکس در یک فضای واقعی ضبط خانگی است. می‌توانید از آن برای تصور اندازه‌ی باکس در کنار وسایل معمول اتاق ایده بگیرید؛ طرح نهایی را با ابعاد میز و میکروفون خودتان هماهنگ کنید. تصویر از گزارش <a href="https://transom.org/2013/voice-recording-in-the-home-studio/" target="_blank" rel="noopener noreferrer">Transom</a>.</figcaption>
 </figure>
 
 یکی از مزیت‌های این مدل آن است که وقتی ضبط تمام شد، می‌توانی فوم‌ها را بیرون بیاوری و باکس را جمع کنی. برای همین لازم نیست یک سازه‌ی دائمی روی میزت باقی بماند.
@@ -181,45 +182,51 @@ image_alt: "باکس کوچک رومیزی آکوستیک برای قرار دا
 
 برای دیدن نمونه‌ی کلاسیک Porta-Booth و چیدمان فوم‌ها هم می‌توانی گزارش تصویری [Transom](https://transom.org/2013/voice-recording-in-the-home-studio/) و توضیحات [Harlan Hogan در VoiceOverXtra](https://voiceoverxtra.com/home-studio-the-porta-booth-for-quality-recordings-on-the-go-on-the-cheap-by/) را ببینی.
 
-
 ## ویدیوهای آموزشی و نمونه‌های عملی
 
-برای اینکه فقط به توضیح نوشتاری اکتفا نکنی، این ویدیوها را هم ببین. چند ویدیو درباره‌ی ساخت باکس کوچک و قابل‌حمل میکروفون‌اند و چند مورد، نمونه‌های نزدیک به ساخت DIY و تبدیل کمد یا فضای کوچک به محل ضبط را نشان می‌دهند. هر ویدیو را با توجه به مدل موردنظر خودت انتخاب کن.
+این ویدیوها نمونه‌های متنوعی از ساخت باکس، استفاده از پوشش‌های جاذب و آماده‌کردن فضای ضبط را نشان می‌دهند. همه‌ی آن‌ها دقیقاً درباره‌ی باکس رومیزی کوچک نیستند؛ بعضی برای آشنایی با اصول کلی و دیدن راه‌حل‌های جایگزین مفیدند. هنگام تماشا، فقط ایده‌هایی را انتخاب کنید که با فضای ضبط و وسایل خودتان سازگارند.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/D9pHxVCkof4" title="Deity Microphones - DIY vocal booth" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای ویدیوی Deity Microphones](https://www.youtube.com/watch?v=D9pHxVCkof4)
+**[تماشای ویدیوی Deity Microphones](https://www.youtube.com/watch?v=D9pHxVCkof4)**  
+این ویدیو را برای دیدن اصول کلی آماده‌سازی یک محدوده‌ی ضبط و بررسی پوشش‌های اطراف میکروفون ببینید؛ لازم نیست تمام ساختار نمایش‌داده‌شده را تکرار کنید.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/jir87bwoQoQ" title="Casey Tyler - DIY vocal booth under 100 dollars" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای ویدیوی Casey Tyler؛ ساخت نمونه‌ی کم‌هزینه](https://www.youtube.com/watch?v=jir87bwoQoQ) — مبلغی که سازنده در ویدیو ذکر می‌کند مربوط به زمان ساخت خودش است و قیمت روز یا هزینه‌ی قطعی برای همه محسوب نمی‌شود.
+**[تماشای ویدیوی Casey Tyler؛ ساخت نمونه‌ی کم‌هزینه](https://www.youtube.com/watch?v=jir87bwoQoQ)**  
+این نمونه برای ایده‌گرفتن از انتخاب مصالح و ساخت با بودجه‌ی محدود مفید است. مبلغی که سازنده در ویدیو ذکر می‌کند مربوط به زمان ساخت خودش است و قیمت روز یا هزینه‌ی قطعی برای همه محسوب نمی‌شود.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/dTyS1E3pTJ4" title="VocalBoothToGo - Turning a small closet into a booth" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای ویدیوی VocalBoothToGo درباره‌ی تبدیل کمد کوچک به فضای ضبط](https://www.youtube.com/watch?v=dTyS1E3pTJ4)
+**[تماشای ویدیوی VocalBoothToGo درباره‌ی تبدیل کمد کوچک به فضای ضبط](https://www.youtube.com/watch?v=dTyS1E3pTJ4)**  
+این ویدیو باکس رومیزی نیست، اما می‌تواند برای شناخت تأثیر پوشاندن سطوح بزرگ‌تر و انتخاب محل ضبط ایده بدهد.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/sIHNUQhyNJo" title="Voices - home vocal recording booth" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای ویدیوی Voices](https://www.youtube.com/watch?v=sIHNUQhyNJo)
+**[تماشای ویدیوی Voices](https://www.youtube.com/watch?v=sIHNUQhyNJo)**  
+یک نمونه‌ی دیگر برای آشنایی با راهکارهای ضبط صدای گفتار در خانه؛ به تفاوت میان کنترل بازتاب و جلوگیری از ورود صدای بیرون توجه کنید.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/c-aBlRIZ8Ks" title="DIY cheap vocal booth" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای ویدیوی ساخت باکس کم‌هزینه](https://youtu.be/c-aBlRIZ8Ks)
+**[تماشای ویدیوی ساخت باکس کم‌هزینه](https://youtu.be/c-aBlRIZ8Ks)**  
+برای دیدن یک راه‌حل ساده و الهام‌گرفتن از شکل کلی باکس و مواد قابل‌دسترس.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/CV5Rl-IK-eo" title="DIY Portable Recording Studio inspired by Porta-Booth" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای نمونه‌ی کلاسیک DIY Portable Recording Studio](https://www.youtube.com/watch?v=CV5Rl-IK-eo)
+**[تماشای نمونه‌ی کلاسیک DIY Portable Recording Studio](https://www.youtube.com/watch?v=CV5Rl-IK-eo)**  
+این پروژه به ایده‌ی Porta-Booth نزدیک است و برای دیدن ساختار یک استودیوی قابل‌حمل کوچک کاربرد دارد.
 
 <div class="pl-video-embed">
   <iframe src="https://www.youtube-nocookie.com/embed/iYUhLtr8RiE" title="Harlan Hogan - Tour of the Porta-Booth Pro" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-- [تماشای معرفی Porta-Booth Pro توسط Harlan Hogan](https://www.youtube.com/watch?v=iYUhLtr8RiE)
+**[تماشای معرفی Porta-Booth Pro توسط Harlan Hogan](https://www.youtube.com/watch?v=iYUhLtr8RiE)**  
+نمونه‌ی تجاری و آماده‌ی این ایده را نشان می‌دهد؛ از آن برای شناخت چیدمان و کاربرد باکس استفاده کنید، نه به‌عنوان فهرست خرید ضروری.
 
 ## چطور بفهمیم باکس درست کار می‌کند؟
 
