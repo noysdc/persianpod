@@ -28426,19 +28426,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 18,
-    "episodes": 76,
-    "eps_365": 76,
-    "eps_90": 76,
+    "episodes": 77,
+    "eps_365": 77,
+    "eps_90": 77,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep73",
-    "last_title": "اپیزود ۷۳: وقتی جوانی و سلامتی می‌رود",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep74",
+    "last_title": "اپیزود ۷۴: مهاجرت و گم کردن خود قبلی",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caabf25cd570fa877b0f1/media.mp3",
+        "at": "2026-12-17T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792019000-db7e5db3-701f-4004-9908-8e6cb7543786.jpeg",
+        "t": "اپیزود ۷۴: مهاجرت و گم کردن خود قبلی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa9825cd570fa877b0f0/media.mp3",
         "at": "2026-12-16T02:30:00Z",
@@ -28480,15 +28486,15 @@
         "at": "2026-12-10T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791901480-1ffcdae5-b984-4767-ae45-352b296a5e7c.jpeg",
         "t": "اپیزود ۶۷: چرا به چیزی که دیگر جواب نمی‌دهد می‌چسبیم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca92925cd570fa877b0e9/media.mp3",
-        "at": "2026-12-09T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796768281824-88a3801a-71d4-4a80-bf51-35ba74d90142.jpeg",
-        "t": "اپیزود ۶۶: چرا ول‌کردن این‌قدر سخت است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792019000-db7e5db3-701f-4004-9908-8e6cb7543786.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep74",
+        "title": "اپیزود ۷۴: مهاجرت و گم کردن خود قبلی"
+      },
       {
         "at": "2026-12-16T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792005300-754d5513-fece-4013-8de7-5ad9e1396964.jpeg",
@@ -28500,12 +28506,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791991120-1ced4dcc-f3e4-4885-8673-fbdae21296c1.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep72",
         "title": "اپیزود ۷۲: با نبود یک عزیز چطور سر کنیم؟"
-      },
-      {
-        "at": "2026-12-14T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791976379-b517f732-5695-4c1a-bd3f-83df9776e027.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep71",
-        "title": "اپیزود ۷۱: با «ای کاش»ها چه کنم؟"
       }
     ],
     "recent_30d": [
@@ -28518,7 +28518,7 @@
       0,
       0,
       0,
-      16,
+      17,
       30,
       30
     ],
@@ -147159,8 +147159,8 @@
       53,
       3,
       0,
-      11,
-      54,
+      12,
+      53,
       123,
       9,
       2,
@@ -148682,7 +148682,7 @@
     "avg_gap_days": 7.6,
     "avg_length": 30,
     "episodes": 178,
-    "eps_365": 49,
+    "eps_365": 48,
     "eps_90": 16,
     "first_at": "2025-02-02",
     "first_year": 1403,
