@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><style>text{font-family:Vazirmatn,'Noto Sans Arabic',sans-serif;fill:#edf2f2}.label{font-size:28px}.small{font-size:22px}.pipe{stroke:#e6b74d;stroke-width:16;fill:none;stroke-linecap:round;stroke-linejoin:round}.joint{fill:#60777d;stroke:#d7e1df;stroke-width:4}.dim{stroke:#8da5a8;stroke-width:3;fill:none}</style></defs>
+<rect width="1200" height="650" rx="28" fill="#121d29"/>
+<text x="600" y="58" font-size="34" text-anchor="middle" font-weight="bold">قاب ساده‌ی PVC؛ پیش از نصب پتوها</text>
+<path d="M360 520 L360 190 L780 95 L780 430 L360 520 L760 610 L1040 505 L1040 175 L780 95 M360 190 L650 285 L1040 175 M650 285 L650 610 M360 520 L650 610 L1040 505" class="pipe"/>
+<g class="joint"><circle cx="360" cy="190" r="15"/><circle cx="780" cy="95" r="15"/><circle cx="1040" cy="175" r="15"/><circle cx="360" cy="520" r="15"/><circle cx="650" cy="610" r="15"/><circle cx="1040" cy="505" r="15"/></g>
+<path d="M260 190 L260 520 M245 190 L275 190 M245 520 L275 520" class="dim"/>
+<text x="220" y="360" class="label" text-anchor="middle">۲۰۰ سانتی‌متر</text>
+<path d="M360 565 L650 635 M360 550 L360 580 M650 620 L650 648" class="dim"/>
+<text x="510" y="640" class="small" text-anchor="middle">حدود ۱۲۰ سانتی‌متر</text>
+<text x="900" y="575" class="small" text-anchor="middle">اتصالات باید متناسب با قطر لوله باشند</text>
+<text x="900" y="610" class="small" text-anchor="middle">و قاب پیش از پوشاندن، پایدار شود.</text>
+</svg>
