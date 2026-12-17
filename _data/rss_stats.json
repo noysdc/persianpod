@@ -31798,8 +31798,8 @@
     ],
     "recent_30d": [
       1,
-      0,
       1,
+      0,
       0,
       1,
       0,
@@ -88408,19 +88408,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 15,
-    "episodes": 78,
-    "eps_365": 78,
-    "eps_90": 78,
+    "episodes": 79,
+    "eps_365": 79,
+    "eps_90": 79,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T17:00:22Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b22c3a70cfc0e8ec36b0f48",
-    "last_title": "از «استودیو» بشنوید؛ چطور از تولید محتوا، رسانه محتوایی بسازیم؟",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad2fcc291d40ae0a59408",
+    "last_title": "Binance #9 (Nov 2022) | داستان بایننس؛ نه روز تا سقوط؛ از شراکت تا فروپاشی صرافی رقیب",
     "max_length": 115,
     "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1ad2fcc291d40ae0a59408/media.mp3",
+        "at": "2026-12-17T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919977005-760e2e42-30f1-48cb-a117-4fa35eaff69b.jpeg",
+        "t": "Binance #9 (Nov 2022) | داستان بایننس؛ نه روز تا سقوط؛ از شراکت تا فروپاشی صرافی رقیب"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b22c3a70cfc0e8ec36b0f48/media.mp3",
         "at": "2026-12-16T17:00:22Z",
@@ -88462,15 +88468,15 @@
         "at": "2026-12-12T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796917290245-c76d0195-c03e-441e-9f2d-df7e393e58ab.jpeg",
         "t": "Binance #4 (Jun - Jul 2017) | داستان بایننس؛ بی‌ان‌بی روی کاغذ؛ وایت‌پیپر و نقشه راه صرافی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b19f959337dbc83eed3a12c/media.mp3",
-        "at": "2026-12-11T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796864223566-dbe546a1-3088-4da6-ab1a-dac2d4b7bba6.jpeg",
-        "t": "Binance #3 (2013 - 2017) | داستان بایننس؛ سی‌زی و یی‌هه؛ دو مسیر متفاوت، یک نقطه شروع"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919977005-760e2e42-30f1-48cb-a117-4fa35eaff69b.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad2fcc291d40ae0a59408",
+        "title": "Binance #9 (Nov 2022) | داستان بایننس؛ نه روز تا سقوط؛ از شراکت تا فروپاشی صرافی رقیب"
+      },
       {
         "at": "2026-12-16T17:00:22Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797440355214-d7552519-295e-40a5-a61c-e010e7284873.jpeg",
@@ -88482,12 +88488,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797440188120-048d6d97-6a81-428a-8af3-37db3ecda2d6.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b22c34e4164413c5039047e",
         "title": "از «استودیو» بشنوید؛ پنج قدم اول برای شروع تولید محتوا"
-      },
-      {
-        "at": "2026-12-16T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919412086-88943b05-2846-4c33-9a58-be979bd174ff.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad179418afd86e0cefd9b",
-        "title": "Binance #8 (2022) | داستان بایننس؛ پشت‌پرده؛ از صرافی متمرکز تا ساخت شبکه اختصاصی"
       }
     ],
     "recent_30d": [
@@ -88502,7 +88502,7 @@
       0,
       1,
       42,
-      35
+      36
     ],
     "status": "active"
   },
