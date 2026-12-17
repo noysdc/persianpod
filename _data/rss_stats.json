@@ -29104,21 +29104,27 @@
     "status": "stopped"
   },
   "dktr-ali-saghbi": {
-    "avg_gap_days": 13.2,
-    "avg_length": 33,
-    "episodes": 163,
-    "eps_365": 28,
-    "eps_90": 7,
+    "avg_gap_days": 13.0,
+    "avg_length": 31,
+    "episodes": 164,
+    "eps_365": 29,
+    "eps_90": 8,
     "first_at": "2020-06-13",
     "first_year": 1399,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T10:44:25Z",
-    "last_link": "https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3",
-    "last_title": "برای من، اما نه با من",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T08:01:00Z",
+    "last_link": "https://s3.castbox.fm/fc/40/70/83907b46ddb6e5bf50a06b5e55.mp3",
+    "last_title": "تداوم در زمانه گسست",
     "max_length": 121,
     "median_length": 54,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/fc/40/70/83907b46ddb6e5bf50a06b5e55.mp3",
+        "at": "2026-12-17T08:01:00Z",
+        "i": "https://s3.castbox.fm/ee/11/f4/799f8145a1b0a7bd06695bb727.jpg",
+        "t": "تداوم در زمانه گسست"
+      },
       {
         "a": "https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3",
         "at": "2026-12-10T10:44:25Z",
@@ -29160,15 +29166,15 @@
         "at": "2026-10-24T07:39:04Z",
         "i": "https://s3.castbox.fm/9a/b8/de/061a34481db54ecb789fb43f90.jpg",
         "t": "چند توصیه به پزشکان جوان"
-      },
-      {
-        "a": "https://s3.castbox.fm/64/85/63/2c7c124783938b052eea2e49ac.mp3",
-        "at": "2026-09-17T06:45:42Z",
-        "i": "https://s3.castbox.fm/aa/82/8e/46b12b4146bb2da3da2bc70e94.jpg",
-        "t": "در جهان، هر کسی عزیز کسی‌ست"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T08:01:00Z",
+        "i": "https://s3.castbox.fm/ee/11/f4/799f8145a1b0a7bd06695bb727.jpg",
+        "link": "https://s3.castbox.fm/fc/40/70/83907b46ddb6e5bf50a06b5e55.mp3",
+        "title": "تداوم در زمانه گسست"
+      },
       {
         "at": "2026-12-10T10:44:25Z",
         "i": "https://s3.castbox.fm/3d/35/e2/e5b8c34ef4bc41dfb004be516e.jpg",
@@ -29180,12 +29186,6 @@
         "i": "https://s3.castbox.fm/08/24/d4/0bca8a4872991d84c334e12f9b.jpg",
         "link": "https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3",
         "title": "ازدواج چیست؟"
-      },
-      {
-        "at": "2026-12-02T10:06:55Z",
-        "i": "https://s3.castbox.fm/ab/1e/75/9383eb479890eb88dada54c64b.jpg",
-        "link": "https://s3.castbox.fm/38/df/a7/c531b9433eaa734c3383e2d0cc.mp3",
-        "title": "پناهی برای اندیشیدن"
       }
     ],
     "recent_30d": [
@@ -29200,7 +29200,7 @@
       5,
       0,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -70813,8 +70813,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0
@@ -127661,8 +127661,8 @@
       6,
       7,
       4,
-      0,
-      9,
+      1,
+      8,
       13,
       16,
       15,
@@ -133646,8 +133646,8 @@
       0,
       0,
       0,
-      31,
-      17,
+      32,
+      16,
       20,
       21,
       26,
