@@ -43091,8 +43091,8 @@
       1,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       1,
       2,
       0,
@@ -134044,7 +134044,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -146972,19 +146972,25 @@
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
     "avg_length": 20,
-    "episodes": 459,
-    "eps_365": 258,
-    "eps_90": 94,
+    "episodes": 460,
+    "eps_365": 259,
+    "eps_90": 95,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T08:48:33Z",
-    "last_link": "https://youtu.be/vMRJ9MWNldk",
-    "last_title": "جملات تاکیدی صبحگاهی میانه آذر ❄️🤍 | استقبال از زمستان با عشق، آرامش و فراوانی",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T00:30:00Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b14161b74e9ebcc86078fe3",
+    "last_title": "جملات تاکیدی شروع روز و دریافت انرژی",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b14161b74e9ebcc86078fe3/media.mp3",
+        "at": "2026-12-17T00:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796478460357-aac1aa6f-33b4-4bff-9f20-d653fcd64afe.jpeg",
+        "t": "جملات تاکیدی شروع روز و دریافت انرژی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ac7ccdd5caa0f5c97b9cd/media.mp3",
         "at": "2026-12-15T08:48:33Z",
@@ -147026,15 +147032,15 @@
         "at": "2026-12-12T16:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797228909715-795b2bb0-a459-48f8-8bec-3e9112a4ab17.jpeg",
         "t": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1a80e1f97b6287dce7395a/media.mp3",
-        "at": "2026-12-12T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796898682188-1e97b87b-2fe8-49c5-8c18-0e634729d525.jpeg",
-        "t": "مدیتیشن عشق و پذیرش 🤍 |مدیتیشن قدردانی و صلح درون"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T00:30:00Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796478460357-aac1aa6f-33b4-4bff-9f20-d653fcd64afe.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b14161b74e9ebcc86078fe3",
+        "title": "جملات تاکیدی شروع روز و دریافت انرژی"
+      },
       {
         "at": "2026-12-15T08:48:33Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796917186305-595adeef-534b-4f9f-be00-7e3e96f8c211.jpeg",
@@ -147046,12 +147052,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797261026180-0079fa8b-831a-4fd6-b6ba-f4aa93d0913e.jpeg",
         "link": "https://youtu.be/6ii3pKeATUk",
         "title": "جادوگر سفید | اپیزود 14"
-      },
-      {
-        "at": "2026-12-14T14:33:27Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797258093836-457bf237-c34c-4b85-84fe-87f2ad7f4f1b.jpeg",
-        "link": "https://youtu.be/fyoW0jaaAao",
-        "title": "مدیتیشن | مدیتیشن فرکانس عشق را دریافت کن ❤️"
       }
     ],
     "recent_30d": [
@@ -147066,7 +147066,7 @@
       42,
       35,
       22,
-      37
+      38
     ],
     "status": "active"
   },
