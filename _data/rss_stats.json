@@ -44789,8 +44789,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       2,
       1,
       2,
@@ -66920,21 +66920,27 @@
     "status": "active"
   },
   "ktabkhanh-soti": {
-    "avg_gap_days": 5.0,
-    "avg_length": 31,
-    "episodes": 53,
-    "eps_365": 50,
-    "eps_90": 16,
+    "avg_gap_days": 4.9,
+    "avg_length": 30,
+    "episodes": 54,
+    "eps_365": 51,
+    "eps_90": 17,
     "first_at": "2025-11-17",
     "first_year": 1404,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T15:36:01Z",
-    "last_link": "https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-hftm--76281008",
-    "last_title": "آنجا که تمام می‌شود، پیدایم کن (بخش هفتم)",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T15:37:01Z",
+    "last_link": "https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-hshtm--76281064",
+    "last_title": "آنجا که تمام می‌شود، پیدایم کن (بخش هشتم)",
     "max_length": 73,
     "median_length": 25,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76281064/episode.mp3",
+        "at": "2026-12-17T15:37:01Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eb762a9020697eb3bb797a34da68b06a.jpg",
+        "t": "آنجا که تمام می‌شود، پیدایم کن (بخش هشتم)"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76281008/episode.mp3",
         "at": "2026-12-14T15:36:01Z",
@@ -66976,15 +66982,15 @@
         "at": "2026-11-23T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eb762a9020697eb3bb797a34da68b06a.jpg",
         "t": "آنجا که تمام می‌شود، پیدایم کن (بخش اول)"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76056106/episode.mp3",
-        "at": "2026-11-19T15:29:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/61a6acf171f6c6a6b42a205ba1035881.jpg",
-        "t": "قصه‌ها و افسانه‌ها - بخش ۶ (پایان)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T15:37:01Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eb762a9020697eb3bb797a34da68b06a.jpg",
+        "link": "https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-hshtm--76281064",
+        "title": "آنجا که تمام می‌شود، پیدایم کن (بخش هشتم)"
+      },
       {
         "at": "2026-12-14T15:36:01Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eb762a9020697eb3bb797a34da68b06a.jpg",
@@ -66996,12 +67002,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/417b71fad76dc0557cf0a568a562df7a.jpg",
         "link": "https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-shshm--76262679",
         "title": "آنجا که تمام می‌شود، پیدایم کن (بخش ششم)"
-      },
-      {
-        "at": "2026-12-07T15:34:01Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/eb762a9020697eb3bb797a34da68b06a.jpg",
-        "link": "https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-pnjm--76280921",
-        "title": "آنجا که تمام می‌شود، پیدایم کن (بخش پنجم)"
       }
     ],
     "recent_30d": [
@@ -67016,7 +67016,7 @@
       2,
       3,
       5,
-      8
+      9
     ],
     "status": "active"
   },
