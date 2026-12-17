@@ -55007,7 +55007,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -136438,7 +136438,7 @@
   },
   "shaaa-kst": {
     "avg_gap_days": 197.0,
-    "avg_length": 90,
+    "avg_length": 88,
     "episodes": 70,
     "eps_365": 2,
     "eps_90": 1,
@@ -152534,21 +152534,27 @@
     "status": "inactive"
   },
   "zangetarikh": {
-    "avg_gap_days": 35.8,
-    "avg_length": 44,
-    "episodes": 96,
-    "eps_365": 11,
-    "eps_90": 7,
+    "avg_gap_days": 32.7,
+    "avg_length": 42,
+    "episodes": 97,
+    "eps_365": 12,
+    "eps_90": 8,
     "first_at": "2021-01-08",
     "first_year": 1399,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T12:47:00Z",
-    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/es",
-    "last_title": "اپیزود ویژه چهره اسکندر در ادبیات فارسی",
+    "last": "1405/09/26",
+    "last_at": "2026-12-17T12:38:57Z",
+    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/54",
+    "last_title": "اپیزود 54 تاریخ سلوکیان, اسکندر پس از سقوط هخامنشیان",
     "max_length": 95,
     "median_length": 40,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b23d7e186b5de2ef99d0938/media.mp3",
+        "at": "2026-12-17T12:38:57Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1797510869943-e4079b3b-46a8-4e93-a164-ac047dedbfb8.jpeg",
+        "t": "اپیزود 54 تاریخ سلوکیان, اسکندر پس از سقوط هخامنشیان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b2136ad4c6a68c8d7411943/media.mp3",
         "at": "2026-12-15T12:47:00Z",
@@ -152588,15 +152594,15 @@
         "at": "2026-10-22T07:54:58Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1792655632966-e5eb738a-0943-4eba-91be-a41685933930.jpeg",
         "t": "فصل 5 سلوکیان و اشکانیان"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6a8880d0e96a6b6c1912d4a5/media.mp3",
-        "at": "2026-08-21T16:56:09Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1787331357501-8a88825a-ea8a-4259-8db6-bca422077ccc.jpeg",
-        "t": "لایو 30 مرداد 1405: چرا انسانها مجبور شدند حکومت تشکیل بدند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-17T12:38:57Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1797510869943-e4079b3b-46a8-4e93-a164-ac047dedbfb8.jpeg",
+        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/54",
+        "title": "اپیزود 54 تاریخ سلوکیان, اسکندر پس از سقوط هخامنشیان"
+      },
       {
         "at": "2026-12-15T12:47:00Z",
         "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/es",
@@ -152607,12 +152613,6 @@
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796827870468-0d364134-362f-4a51-8dd8-3eb207b3e134.jpeg",
         "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/53",
         "title": "اپیزود 53 تاریخ اساطیری ایران (سر انجام اسکندر)"
-      },
-      {
-        "at": "2026-12-03T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796221954161-75e34431-6eab-47d4-92c0-0a5c643badd7.jpeg",
-        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/52",
-        "title": "اپیزود 52 تاریخ اساطیری ایران (حکومت اسکندر)"
       }
     ],
     "recent_30d": [
@@ -152627,7 +152627,7 @@
       1,
       0,
       1,
-      6
+      7
     ],
     "status": "active"
   },
