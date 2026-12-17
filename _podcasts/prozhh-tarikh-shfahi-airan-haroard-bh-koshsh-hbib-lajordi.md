@@ -26,9 +26,9 @@ published: true
 The Iranian Oral History Project is a unique resource for the study of modern Iranian history. The collection consists of the personal accounts of 134 individuals who played major roles in or were eyewitnesses to important political events in Iran from the 1920s to the 1980s. Of these, 118 narratives have been digitized and are available to researchers through this database.
 
 ## تازه‌ترین قسمت‌ها
+- [Moghaddam-Maraghehie, Rahmatollah Part 1](https://podcasters.spotify.com/pod/show/sayena5/episodes/Moghaddam-Maraghehie--Rahmatollah-Part-1-e3uds3h){:target="_blank" rel="noopener"}
 - [Banisadr, Abolhassan Part 3](https://podcasters.spotify.com/pod/show/sayena5/episodes/Banisadr--Abolhassan-Part-3-e3ucrbn){:target="_blank" rel="noopener"}
 - [Banisadr, Abolhassan Part 2](https://podcasters.spotify.com/pod/show/sayena5/episodes/Banisadr--Abolhassan-Part-2-e3ucr7b){:target="_blank" rel="noopener"}
-- [Banisadr, Abolhassan Part 1](https://podcasters.spotify.com/pod/show/sayena5/episodes/Banisadr--Abolhassan-Part-1-e3ucr39){:target="_blank" rel="noopener"}
 
 ---
 
