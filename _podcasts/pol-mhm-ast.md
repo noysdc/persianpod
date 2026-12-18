@@ -27,9 +27,9 @@ published: true
 "پول مهم است" مجموعه پادکست هایی است که در آن سعی می کنیم موضوعات مالی مانند وام، کارت های اعتباری، بازنشستگی و غیره را بررسی کنیم. در هر قسمت، ما در مورد اصول مالی شخصی و ایجاد یک پایگاه مالی قوی، نکات و ترفندهایی برای بودجه بندی موثر و مدیریت هزینه ها یا دستیابی به اهداف مالی در آینده با یک کارشناس صحبت می کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [کاهش نرخ بیکاری در استرالیا بر خلاف پیشبینی‌ها](https://www.sbs.com.au/language/persian/fa/podcast-episode/unemployment-falls-unexpectedly-as-australia-adds-17-900-jobs/ndc3teefc){:target="_blank" rel="noopener"}
 - [خریدهای بزرگ برای کریسمس، جیب‌های تحت فشار؛ هشدار اقتصاددانان درباره سال پیش رو](https://www.sbs.com.au/language/persian/fa/podcast-episode/christmas-cheer-meets-economic-reality-as-australian-households-feel-the-squeeze/153lar1wu){:target="_blank" rel="noopener"}
 - [از مدیریت بودجه تا امنیت مالی؛ توصیه‌های عملی برای خانواده‌ ها در آستانه سال جدید](https://www.sbs.com.au/language/persian/fa/podcast-episode/from-budget-management-to-financial-security-practical-advice-for-australian-families-as-the-new-year-approaches/vz2crouxe){:target="_blank" rel="noopener"}
-- [بحران تورم در استرالیا دوباره شدت گرفته است؛ چه زمانی می‌توان انتظار کاهش فشارها را داشت؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-inflation-problem-is-growing-again-when-can-we-expect-relief/8mixaesiw){:target="_blank" rel="noopener"}
 
 ---
 

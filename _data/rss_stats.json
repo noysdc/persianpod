@@ -108942,8 +108942,8 @@
       8,
       12,
       3,
-      5,
       6,
+      5,
       4
     ],
     "status": "active"
@@ -112801,21 +112801,27 @@
     "status": "active"
   },
   "pol-mhm-ast": {
-    "avg_gap_days": 8.0,
+    "avg_gap_days": 8.1,
     "avg_length": 13,
-    "episodes": 123,
-    "eps_365": 43,
-    "eps_90": 14,
+    "episodes": 124,
+    "eps_365": 44,
+    "eps_90": 15,
     "first_at": "2022-08-20",
     "first_year": 1401,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T02:15:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/christmas-cheer-meets-economic-reality-as-australian-households-feel-the-squeeze/153lar1wu",
-    "last_title": "خریدهای بزرگ برای کریسمس، جیب‌های تحت فشار؛ هشدار اقتصاددانان درباره سال پیش رو",
+    "last": "1405/09/27",
+    "last_at": "2026-12-18T03:24:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/unemployment-falls-unexpectedly-as-australia-adds-17-900-jobs/ndc3teefc",
+    "last_title": "کاهش نرخ بیکاری در استرالیا بر خلاف پیشبینی‌ها",
     "max_length": 33,
     "median_length": 10,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/money-matters/20261218142441_614084-persian-7241671a-b28c-4b73-a2d8-a1c4c736fadd.mp3?awCollectionId=money-matters&awGenre=Society+and+Culture&awEpisodeId=000001a2-8703-d8c8-adb3-bf3780d10000&dur_cat=2",
+        "at": "2026-12-18T03:24:00Z",
+        "i": "https://sbs-rss.streamguys1.com/money-matters/20261218142550_900437-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
+        "t": "کاهش نرخ بیکاری در استرالیا بر خلاف پیشبینی‌ها"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/money-matters/20261203131532_172147-persian-3f5ce27f-2689-4b13-ae4c-befd31789cc6.mp3?awCollectionId=money-matters&awGenre=Society+and+Culture&awEpisodeId=000001a2-39a6-d1fc-adb6-3baec5690000&dur_cat=3",
         "at": "2026-12-03T02:15:00Z",
@@ -112857,15 +112863,15 @@
         "at": "2026-11-09T03:04:00Z",
         "i": "https://sbs-rss.streamguys1.com/money-matters/20261109140617_528216-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
         "t": "بخریم یا نه؛ آیا خانه‌دارشدن در استرالیا یک سرمایه‌گذاری موثر است؟"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/money-matters/20261102155604_863543-persian-f0ae5b4e-f570-44e2-9a5f-78bcaa6041b5.mp3?awCollectionId=money-matters&awGenre=Society+and+Culture&awEpisodeId=000001a1-9a65-d1d6-a5bd-fff757920000&dur_cat=2",
-        "at": "2026-11-02T04:55:00Z",
-        "i": "https://sbs-rss.streamguys1.com/money-matters/20261102155638_948848-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
-        "t": "بازار مسکن سیدنی به پایین‌ترین سطح جدیدی رسیده است؛ اما آیا خرید خانه آسان شده‌ است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-18T03:24:00Z",
+        "i": "https://sbs-rss.streamguys1.com/money-matters/20261218142550_900437-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/unemployment-falls-unexpectedly-as-australia-adds-17-900-jobs/ndc3teefc",
+        "title": "کاهش نرخ بیکاری در استرالیا بر خلاف پیشبینی‌ها"
+      },
       {
         "at": "2026-12-03T02:15:00Z",
         "i": "https://sbs-rss.streamguys1.com/money-matters/20261203131614_245931-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
@@ -112877,12 +112883,6 @@
         "i": "https://sbs-rss.streamguys1.com/money-matters/20261203193412_390035-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/from-budget-management-to-financial-security-practical-advice-for-australian-families-as-the-new-year-approaches/vz2crouxe",
         "title": "از مدیریت بودجه تا امنیت مالی؛ توصیه‌های عملی برای خانواده‌ ها در آستانه سال جدید"
-      },
-      {
-        "at": "2026-11-27T03:40:00Z",
-        "i": "https://sbs-rss.streamguys1.com/money-matters/20261127154738_517109-sbs-podcasts-persian-money-matters-3000x3000px.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/australias-inflation-problem-is-growing-again-when-can-we-expect-relief/8mixaesiw",
-        "title": "بحران تورم در استرالیا دوباره شدت گرفته است؛ چه زمانی می‌توان انتظار کاهش فشارها را داشت؟"
       }
     ],
     "recent_30d": [
@@ -112897,7 +112897,7 @@
       4,
       4,
       5,
-      5
+      6
     ],
     "status": "active"
   },
@@ -129805,10 +129805,10 @@
     "status": "active"
   },
   "roankao": {
-    "avg_gap_days": 9.2,
+    "avg_gap_days": 9.5,
     "avg_length": 40,
     "episodes": 90,
-    "eps_365": 15,
+    "eps_365": 14,
     "eps_90": 0,
     "first_at": "2024-01-27",
     "first_year": 1402,
@@ -129982,7 +129982,7 @@
     "avg_length": 34,
     "episodes": 295,
     "eps_365": 132,
-    "eps_90": 46,
+    "eps_90": 45,
     "first_at": "2021-12-30",
     "first_year": 1400,
     "last": "1405/09/25",
@@ -130058,12 +130058,12 @@
       1,
       8,
       14,
-      15,
+      16,
       15,
       15,
       14,
       16,
-      16
+      15
     ],
     "status": "active"
   },
