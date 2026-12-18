@@ -256,7 +256,7 @@
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
   "ktab-asr-mrkb": {
-    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
     "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
   },
   "ktab-soti-7954218": {
