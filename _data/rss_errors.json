@@ -500,7 +500,7 @@
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
   },
   "rikaori": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "ro-bh-rah": {

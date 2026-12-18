@@ -3062,8 +3062,8 @@
     ],
     "recent_30d": [
       0,
-      1,
       2,
+      1,
       0,
       1,
       1,
@@ -20415,8 +20415,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -71116,8 +71116,8 @@
       30,
       27,
       25,
-      25,
-      29,
+      26,
+      28,
       25,
       28,
       29,
@@ -95602,8 +95602,8 @@
       0,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       1,
       0,
       0,
@@ -115745,21 +115745,26 @@
     "status": "stopped"
   },
   "radio-astartap-360": {
-    "avg_gap_days": 13.2,
+    "avg_gap_days": 13.0,
     "avg_length": 6,
-    "episodes": 346,
-    "eps_365": 28,
-    "eps_90": 11,
+    "episodes": 347,
+    "eps_365": 29,
+    "eps_90": 12,
     "first_at": "2019-04-19",
     "first_year": 1398,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T05:30:00Z",
-    "last_link": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
-    "last_title": "Startup360-Weekly-1405-09-20",
+    "last": "1405/09/27",
+    "last_at": "2026-12-18T05:30:56Z",
+    "last_link": "https://s3.castbox.fm/94/0b/2d/bed88545f9a90ca1049fb367af.mp3",
+    "last_title": "Startup360-Weekly-1405-09-27",
     "max_length": 90,
     "median_length": 5,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/94/0b/2d/bed88545f9a90ca1049fb367af.mp3",
+        "at": "2026-12-18T05:30:56Z",
+        "t": "Startup360-Weekly-1405-09-27"
+      },
       {
         "a": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
         "at": "2026-12-11T05:30:00Z",
@@ -115794,14 +115799,14 @@
         "a": "https://s3.castbox.fm/8c/e4/b1/9144494529a9f8e89f54322a04.mp3",
         "at": "2026-10-30T05:30:24Z",
         "t": "05-08-08 خلاصه اخبار هفته"
-      },
-      {
-        "a": "https://s3.castbox.fm/00/31/3f/3698b942058c1aa3f9b3238ac6.mp3",
-        "at": "2026-10-23T05:30:01Z",
-        "t": "05-08-01 خلاصه اخبار هفته"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-18T05:30:56Z",
+        "link": "https://s3.castbox.fm/94/0b/2d/bed88545f9a90ca1049fb367af.mp3",
+        "title": "Startup360-Weekly-1405-09-27"
+      },
       {
         "at": "2026-12-11T05:30:00Z",
         "link": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
@@ -115811,11 +115816,6 @@
         "at": "2026-12-04T05:30:41Z",
         "link": "https://s3.castbox.fm/ac/cc/f0/3fec004f6f949004377b5421af.mp3",
         "title": "05-09-13 خلاصه اخبار هفته"
-      },
-      {
-        "at": "2026-11-27T05:30:28Z",
-        "link": "https://s3.castbox.fm/70/48/57/e354014d1398df348342c924c7.mp3",
-        "title": "05-09-06 خلاصه اخبار هفته"
       }
     ],
     "recent_30d": [
@@ -115830,7 +115830,7 @@
       3,
       3,
       4,
-      4
+      5
     ],
     "status": "active"
   },
