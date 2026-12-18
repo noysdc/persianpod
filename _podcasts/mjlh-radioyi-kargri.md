@@ -25,10 +25,9 @@ published: true
 راه کارگر،Rahekargar ، اخبار ایران ،گزارشات ، ایران، مقالات، وبلاگ سیاسی و اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
+- [تاخیر یازده ماهه در پرداخت حقوق کارگران ماشین لنت](https://rahekargar.wordpress.com/2013/08/17/mazi-73/){:target="_blank" rel="noopener"}
+- [مسیر راهگشا درجنبش کارگری کدام است؟ مریم محسنی](https://rahekargar.wordpress.com/2013/07/19/mary-10821/){:target="_blank" rel="noopener"}
 - [مجله کارگری هفتگی رادیو راه کارگر؛ جمعه هفدهم خردادماه 1392](https://rahekargar.wordpress.com/2013/06/07/mazi-55/){:target="_blank" rel="noopener"}
-- [مجله کارگری رادیو راه کارگر، جمعه دهم خردادماه 1392](https://rahekargar.wordpress.com/2013/06/01/mazi-49/){:target="_blank" rel="noopener"}
-- [بولتن خبری سیاسی روزانه رادیو راه کارگر؛ جمعه دهم خردادماه 1392](https://rahekargar.wordpress.com/2013/06/01/mazi-46/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 پادکست روزانه‌ی «در قرنطینه»، شعرخوانی، رُمان و گفتارهایی از «محسن نامجو» in the Quarantine with Mohsen Namjoo
 
 ## تازه‌ترین قسمت‌ها
-
-- «در قرنطینه» با محسن نامجو [نشست بیست‌و‌پنجم]
-- «در قرنطینه» با محسن نامجو [نشست بیست‌وچهارم]
-- درختِ ارغوان
+- [«در قرنطینه» با محسن نامجو \[نشست بیست‌و‌پنجم\]](https://s3.castbox.fm/93/e1/4f/8b485d462f8bab756ebbc1a04e.mp3){:target="_blank" rel="noopener"}
+- [«در قرنطینه» با محسن نامجو \[نشست بیست‌وچهارم\]](https://s3.castbox.fm/66/59/76/e614f145dabfe8a58a3392083a.mp3){:target="_blank" rel="noopener"}
+- [درختِ ارغوان](https://s3.castbox.fm/8c/84/b2/8aadec41e09422d5f24d02e03e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

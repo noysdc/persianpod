@@ -26,7 +26,6 @@ published: true
 !مثنوی را چابک و دلخواه کن/ ماجَرا را موجز و کوتاه کنمولاناخوانی آمده‌ تا دعوتمان کند به نشستن بر خوانِ شعر و فکر مولانا
 
 ## تازه‌ترین قسمت‌ها
-
 - [مولانا خوانی بیست‌وسوم: نهال تجدد](https://shows.acast.com/molanakhani/episodes/68bbac80b177a2f4840169b0){:target="_blank" rel="noopener"}
 - [مولانا خوانی بیست‌ودوم: مسجد مهمان‌کُش](https://shows.acast.com/molanakhani/episodes/66f43331c7d3a08180c10639){:target="_blank" rel="noopener"}
 - [مولاناخوانی بیست‌ویکم: اختلاف انگوری](https://shows.acast.com/molanakhani/episodes/66f43258c7d3a08180c0d658){:target="_blank" rel="noopener"}

@@ -25,8 +25,9 @@ published: true
 مجله بهار پورتال جامع شامل اخبار،سرگرمی،روانشناسی،زناشویی،فال و طالع بینی،دکوراسیون،آشپزی،گردشگری،داستان،ورزش،کودکان،مدل لباس،آگهی،احکام،گالری عکس،قیمت ارز،روابط زناشویی،مدل آرایش،داروهای گیاهی،دانستنی‌ها،بیوگرافی بازیگران،دانستنی‌های جنسی،دین و مذهب،سلامت و بهداشت،آرایش و زیبایی
 
 ## تازه‌ترین قسمت‌ها
-
-- [آهنگ جدید محسن یگانه به نام بازم بخند …](http://feedproxy.google.com/~r/bahar-mag/vZzG/~3/lya2QtUfxFo/){:target="_blank" rel="noopener"}
+- [کلاه قرمزی امسال هم مهمان خانه شماست!](http://feedproxy.google.com/~r/bahar-mag/vZzG/~3/0ECgaxrq0VU/){:target="_blank" rel="noopener"}
+- [چگونه درباره حقوق مذاکره کنیم؟](http://feedproxy.google.com/~r/bahar-mag/vZzG/~3/Jwe5Aass0zw/){:target="_blank" rel="noopener"}
+- [۹ نکته جالب در مورد خواب دیدن](http://feedproxy.google.com/~r/bahar-mag/vZzG/~3/OkGC3c0lxMI/){:target="_blank" rel="noopener"}
 
 ---
 

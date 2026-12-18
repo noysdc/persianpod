@@ -26,10 +26,9 @@ published: true
 کهن کوی ، روایت داستان هایی است که همواره دوست داشتید بخوانید
 
 ## تازه‌ترین قسمت‌ها
-
-- 29- هفت خوان رستم قسمت دوم و پایانی
-- 28- هفت خوان رستم قسمت اول
-- 27-ویس و رامین قسمت آخر
+- [29- هفت خوان رستم قسمت دوم و پایانی](https://s3.castbox.fm/bd/92/18/c354344a0c8979d37d055f1df2.mp3){:target="_blank" rel="noopener"}
+- [28- هفت خوان رستم قسمت اول](https://s3.castbox.fm/b6/34/26/fc4c1546ac9bf8a405bf5efc81.mp3){:target="_blank" rel="noopener"}
+- [27-ویس و رامین قسمت آخر](https://s3.castbox.fm/00/ac/7b/cf344342ef90db96902f59dada.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 Aasi Podcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود هفت - کتاب قلب افشاگر اثر ادگار الن پو](https://podcasters.spotify.com/pod/show/asikord/episodes/--e3nj2t7){:target="_blank" rel="noopener"}
 - [اپیزود شش - کتاب هنرمند گرسنگی اثر فرانتس کافکا](https://podcasters.spotify.com/pod/show/asikord/episodes/--e3lo5tu){:target="_blank" rel="noopener"}
 - [اپیزود پنج - کتاب شرط بندی اثر آنتوان چخوف](https://podcasters.spotify.com/pod/show/asikord/episodes/--e3jlbch){:target="_blank" rel="noopener"}

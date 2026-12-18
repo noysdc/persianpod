@@ -27,7 +27,6 @@ published: true
 لوبت خفاش جهانگرد به دنبال عبور از چالش‌ها و چیستان‌ها سراسر جهان رو جستجو می‌کنه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [لوچیستان - جشن پادشاه قصه‌ها](https://shows.acast.com/loochistan/episodes/6956cb6a56c11ef4091ae768){:target="_blank" rel="noopener"}
 - [لوچیستان - قول غوغولی لولو و ناداوان](https://shows.acast.com/loochistan/episodes/693e2e1641eacf5e81ac4d24){:target="_blank" rel="noopener"}
 - [لوچیستان - ناداوان در قلعه‌ی الموت](https://shows.acast.com/loochistan/episodes/69265ad0064897cd5fa8426a){:target="_blank" rel="noopener"}

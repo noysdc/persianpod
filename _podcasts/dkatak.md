@@ -26,7 +26,6 @@ published: true
 پادکست دکاتاک کاری از محجموعه مدیریت کاربردی ایرانپادکست آموزشی مدیریت کاربردی
 
 ## تازه‌ترین قسمت‌ها
-
 - [قمار رشد](https://shenoto.com/album/podcast/603414/%D9%82%D9%85%D8%A7%D8%B1%20%D8%B1%D8%B4%D8%AF){:target="_blank" rel="noopener"}
 - [سفر به سرزمین کاتانا](https://shenoto.com/album/podcast/457937/%D8%B3%D9%81%D8%B1%20%D8%A8%D9%87%20%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86%20%DA%A9%D8%A7%D8%AA%D8%A7%D9%86%D8%A7){:target="_blank" rel="noopener"}
 - [تله وفاداری](https://shenoto.com/album/podcast/361711/%D8%AA%D9%84%D9%87%20%D9%88%D9%81%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C){:target="_blank" rel="noopener"}
