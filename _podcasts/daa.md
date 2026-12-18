@@ -25,10 +25,9 @@ published: true
 پایگاه دانلود مذهبی و فرهنگی زهرامدیا
 
 ## تازه‌ترین قسمت‌ها
-
+- [مجموعه ی ارزشمند دعاهای منسوب به امام زمان (عج)](https://www.zahra-media.ir/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d9%87-%db%8c-%d8%a7%d8%b1%d8%b2%d8%b4%d9%85%d9%86%d8%af-%d8%af%d8%b9%d8%a7%d9%87%d8%a7%db%8c-%d9%85%d9%86%d8%b3%d9%88%d8%a8-%d8%a8%d9%87-%d8%a7%d9%85%d8%a7%d9%85-%d8%b2/){:target="_blank" rel="noopener"}
+- [دعای عرفه با صدای مداحان مختلف](https://www.zahra-media.ir/%d8%af%d8%b9%d8%a7%db%8c-%d8%b9%d8%b1%d9%81%d9%87-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d9%85%d8%af%d8%a7%d8%ad%d8%a7%d9%86-%d9%85%d8%ae%d8%aa%d9%84%d9%81/){:target="_blank" rel="noopener"}
 - [دعای ندبه با صدای مداحان مختلف](https://www.zahra-media.ir/%d8%af%d8%b9%d8%a7%db%8c-%d9%86%d8%af%d8%a8%d9%87-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d9%85%d8%af%d8%a7%d8%ad%d8%a7%d9%86-%d9%85%d8%ae%d8%aa%d9%84%d9%81/){:target="_blank" rel="noopener"}
-- [دعای استغاثه به امام زمان (عج)](https://www.zahra-media.ir/%d8%af%d8%b9%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%ba%d8%a7%d8%ab%d9%87-%d8%a8%d9%87-%d8%a7%d9%85%d8%a7%d9%85-%d8%b2%d9%85%d8%a7%d9%86-%d8%b9%d8%ac/){:target="_blank" rel="noopener"}
-- [ادعیه و اعمال ماه رجب و شعبان](https://www.zahra-media.ir/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d9%84-%d9%85%d8%a7%d9%87-%d8%b1%d8%ac%d8%a8-%d9%88-%d8%b4%d8%b9%d8%a8%d8%a7%d9%86/){:target="_blank" rel="noopener"}
 
 ---
 
