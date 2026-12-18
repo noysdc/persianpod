@@ -225,6 +225,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "adish-ansan": {
+   "attempts": 0,
+   "block_hash": "f193984777da5fcb",
+   "error": "",
+   "fp": "62f2cce3d44312e1",
+   "last_result": "fixed",
+   "last_run": "2026-12-18T10:05:08Z",
+   "last_why": "2 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: رد شد (عدد بدون پشتوانه (70) در «نقشه موضوعی",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "adl-joian": {
    "attempts": 0,
    "block_hash": "12e6c1809c8b0efe",
@@ -314,6 +325,17 @@
    "last_run": "2026-12-10T17:17:00Z",
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-f",
    "result": "held"
+  },
+  "aionia": {
+   "attempts": 0,
+   "block_hash": "5a6650eabdc4eeb8",
+   "error": "",
+   "fp": "993f88964819efd2",
+   "last_result": "fixed",
+   "last_run": "2026-12-18T10:05:08Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (طول نامناسب (2047) در «نقشه‌ی موضوعی گفتگوها و واکاوی نظریه‌های فلسفی»)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: سانسورهای، مستمری، مر",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "airan-dr-gzr-zman-nmaish-tarikh-airan": {
    "attempts": 0,
@@ -638,6 +660,13 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "bin-mdia": {
+   "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (TimeoutError: The read operation timed out)",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-18T10:05:08Z",
+   "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (TimeoutError: The read operation timed out)",
+   "result": "fetch_error"
+  },
   "bist-o-ik": {
    "attempts": 0,
    "error": "",
@@ -797,6 +826,25 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 4 ← 1)؛ بازبینی 2: اعمال شد (موارد مشکوک 1 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "dako": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-18T10:05:08Z",
+   "last_why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "result": "fetch_error"
+  },
+  "danshjoi": {
+   "attempts": 0,
+   "block_hash": "a7528016641edf85",
+   "error": "",
+   "fp": "e5c13714b7df69b6",
+   "last_result": "fixed",
+   "last_run": "2026-12-18T10:05:08Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: گنجانده، منعکس",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "danshkd-kochk-ktab-mghds-farsi": {
    "attempts": 0,
@@ -4482,6 +4530,16 @@
   }
  },
  "queue": [
+  "hrf-mn",
+  "jaavoone-joanh",
+  "jmhori-bikhdaian",
+  "khoana",
+  "klisai-farsi-zbanan-klam-mhbt",
+  "ms-ihan-msiha-nf-s",
+  "podcast-aanalog",
+  "radio-nghth",
+  "sodai-aashghi",
+  "thran360",
   "mjlh-srgrmi-bhar",
   "molanakhani-samaak-padkst-molanakhoani",
   "podcast-atagh-trapi",
@@ -5857,6 +5915,8 @@
   "radio-msls",
   "rah-aahng",
   "skhnrani-astad-rayfi-por",
-  "daa"
+  "daa",
+  "bin-mdia",
+  "dako"
  ]
 }
