@@ -26,9 +26,9 @@ published: true
 کتاب های صوتی و خلاصه های کاربردی محتوای منتخب برای شنیدن و یادگیری گوینده : پریا صابری
 
 ## تازه‌ترین قسمت‌ها
+- [کتاب صوتی چرا انقدر خسته ام؟ (خلاصه)](https://castbox.fm/ch/4762837){:target="_blank" rel="noopener"}
 - [یه قدم جلوتر: چرا از درون خسته‌ای؟ | راه خروج از فرسودگی عاطفی و بازگشت به خودت»](https://castbox.fm/ch/4762837){:target="_blank" rel="noopener"}
 - [کتاب صوتی شغل مناسب شما (خلاصه)](https://castbox.fm/ch/4762837){:target="_blank" rel="noopener"}
-- [کتاب درست و حسابی دعوا کن (خلاصه)](https://castbox.fm/ch/4762837){:target="_blank" rel="noopener"}
 
 ---
 

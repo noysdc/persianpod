@@ -26,9 +26,9 @@ published: true
 از سینمای مستند ایران
 
 ## تازه‌ترین قسمت‌ها
+- [شماره‌ی بیست‌ونهم: جنگ شد - روایت نهم](https://s3.castbox.fm/62/7c/45/0a044540baa7f0e67d10c21055.mp3){:target="_blank" rel="noopener"}
 - [ٍشماره‌ی بیست‌وهشتم: جنگ شد - روایت هشتم](https://s3.castbox.fm/fb/fb/e8/6112fb4e5e9e616b5dfefa2935.mp3){:target="_blank" rel="noopener"}
 - [شماره‌ی بیست‌وهفتم: جنگ شد - روایت هفتم](https://s3.castbox.fm/bd/b0/b0/ced39c410c942b172c6bee61a1.mp3){:target="_blank" rel="noopener"}
-- [شماره‌ی بیست‌وششم: جنگ شد - روایت ششم](https://s3.castbox.fm/8c/4c/80/c9fb3142a2a26cb6099ee68af1.mp3){:target="_blank" rel="noopener"}
 
 ---
 

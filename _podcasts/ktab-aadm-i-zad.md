@@ -26,8 +26,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [معرفی پادکست خارش ذهنی - برنج با موتور قرمز](https://shows.acast.com/statusmarried/episodes/6b22c3f798415c8790551e18){:target="_blank" rel="noopener"}
-- [آخرین هدیه -2026 - بخش دوازدهم](https://shows.acast.com/statusmarried/episodes/6b2299196dcc7c0cc1c44461){:target="_blank" rel="noopener"}
-- [آخرین هدیه -2026 - بخش یازدهم](https://shows.acast.com/statusmarried/episodes/6b22976bccaa85c547ea783c){:target="_blank" rel="noopener"}
+- [جان انتونی واکر - جاسوس خطرناک - بخش دوم](https://shows.acast.com/statusmarried/episodes/6b242992fc957d9d5eb2e428){:target="_blank" rel="noopener"}
+- [جان انتونی واکر - جاسوس خطرناک - بخش اول](https://shows.acast.com/statusmarried/episodes/6b2428b59b45208f94ba1eb3){:target="_blank" rel="noopener"}
 
 ---
 
