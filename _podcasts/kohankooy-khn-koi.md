@@ -1,0 +1,41 @@
+---
+title: "kohankooy / کهن کوی"
+title_en: "kohankooy"
+slug: "kohankooy-khn-koi"
+description: "کهن کوی ، روایت داستان هایی است که همواره دوست داشتید بخوانید"
+category: "مستند و روایت"
+subcategories: ["روایت و قصه‌گویی"]
+tags: ["مستند و روایت","روایت و قصه‌گویی"]
+status: "فعال"
+language: "فارسی"
+creator: "SinJim"
+episode_count: 29
+logo: "/assets/img/podcasts/kohankooy-khn-koi.webp"
+rss: "https://rss.castbox.fm/everest/a6d05a9096be49d2b5996128c1179702.xml"
+apple_podcasts: "https://podcasts.apple.com/podcast/id1505777910"
+pi_id: 1819054
+source: "podcastindex"
+ai_category: true
+auto_imported: true
+reviewed: true
+published: true
+---
+
+# kohankooy / کهن کوی
+
+کهن کوی ، روایت داستان هایی است که همواره دوست داشتید بخوانید
+
+## تازه‌ترین قسمت‌ها
+
+- 29- هفت خوان رستم قسمت دوم و پایانی
+- 28- هفت خوان رستم قسمت اول
+- 27-ویس و رامین قسمت آخر
+
+---
+
+## لینک‌های مرتبط و ارتباطات
+
+- [شنیدن در اپل پادکست](https://podcasts.apple.com/podcast/id1505777910){:target="_blank" rel="noopener"}
+- [فید RSS](https://rss.castbox.fm/everest/a6d05a9096be49d2b5996128c1179702.xml){:target="_blank" rel="noopener"}
+
+> این صفحه بر اساس اطلاعات عمومی منتشرشده‌ی پادکست شما (فید RSS) تهیه شده است. اگر صاحب یا نماینده‌ی این پادکست هستید، خوشحال می‌شویم با تکمیل [فرم معرفی پادکست](https://persianpod.ir/form/) به کامل‌تر و دقیق‌تر شدن این صفحه کمک کنید. برای هرگونه اصلاح، تکمیل یا حذف صفحه هم می‌توانید به contact@persianpod.ir پیام بدهید.
