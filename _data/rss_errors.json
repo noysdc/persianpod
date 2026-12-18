@@ -220,7 +220,7 @@
     "rss": "https://tehranpodcast.ir/category/jung-khaani/feed/"
   },
   "kaktos": {
-    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://hmpc.ir/feed/podcast/cactus/"
   },
   "khaharaneh-khoahranh": {
@@ -256,7 +256,7 @@
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
   "ktab-asr-mrkb": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
   },
   "ktab-soti-7954218": {
