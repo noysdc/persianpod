@@ -25,10 +25,9 @@ published: true
 سلام به روی ماهتون 😇 این کتاب کتابی در حوزه روانشناسی پس اگه به موضوعات روانشناسی علاقه مندید ودوست دارید در کنارش بهبود فردی ام پیدا کنید وبه صورت منطقی روی خودتون کار کنید این پادکست میتونه براتون مفید باشه 😊 در این کتاب موضوعات مختلفی مثل :اراده وراهکارهایی برای تقویت اراده وتمرکز ومقابله با حواس پرتی و... گفته شده امیدوارم براتون مفید باشه 😎💫✌🏻
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب قدرت اراده ، چاره کمروئی و دقت](https://anchor.fm/shima-tafahomi/episodes/ep-e1d9bs7){:target="_blank" rel="noopener"}
-- [کتاب قدرت اراده ، چاره کمروئی،دقت](https://anchor.fm/shima-tafahomi/episodes/ep-e1d1nse){:target="_blank" rel="noopener"}
-- [نتیجه گیری _آخرین قسمت _#E27](https://anchor.fm/shima-tafahomi/episodes/_--_E27-e16gl6c){:target="_blank" rel="noopener"}
+- [کتاب قدرت اراده ، چاره کمروئی و دقت](https://podcasters.spotify.com/pod/show/shima-tafahomi/episodes/ep-e1d9bs7){:target="_blank" rel="noopener"}
+- [کتاب قدرت اراده ، چاره کمروئی،دقت](https://podcasters.spotify.com/pod/show/shima-tafahomi/episodes/ep-e1d1nse){:target="_blank" rel="noopener"}
+- [نتیجه گیری _آخرین قسمت _#E27](https://podcasters.spotify.com/pod/show/shima-tafahomi/episodes/_--_E27-e16gl6c){:target="_blank" rel="noopener"}
 
 ---
 

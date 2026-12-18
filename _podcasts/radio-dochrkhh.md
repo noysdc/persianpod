@@ -26,10 +26,9 @@ published: true
 راديودوچرخه صدايى است كه از هفته‌نامه‌ى دوچرخه به گوش مى‌رسد. صدايى مخصوص نوجوان‌ها، نوجوان‌هاى 12 تا 100ساله!
 
 ## تازه‌ترین قسمت‌ها
-
-- [لطفاً نشه فراموش، عیدی بنده!](https://anchor.fm/radio-docharkheh/episodes/ep-e1gamtt){:target="_blank" rel="noopener"}
-- [چیه این فوتبال؟!](https://anchor.fm/radio-docharkheh/episodes/ep-e1eoq2f){:target="_blank" rel="noopener"}
-- [شجاعتی که تو یادم دادی](https://anchor.fm/radio-docharkheh/episodes/ep-e1dqv7a){:target="_blank" rel="noopener"}
+- [لطفاً نشه فراموش، عیدی بنده!](https://podcasters.spotify.com/pod/show/radio-docharkheh/episodes/ep-e1gamtt){:target="_blank" rel="noopener"}
+- [چیه این فوتبال؟!](https://podcasters.spotify.com/pod/show/radio-docharkheh/episodes/ep-e1eoq2f){:target="_blank" rel="noopener"}
+- [شجاعتی که تو یادم دادی](https://podcasters.spotify.com/pod/show/radio-docharkheh/episodes/ep-e1dqv7a){:target="_blank" rel="noopener"}
 
 ---
 

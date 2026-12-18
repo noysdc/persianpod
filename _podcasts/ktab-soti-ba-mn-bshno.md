@@ -25,10 +25,9 @@ published: true
 كتاب يا هرچيز خواندني ميخوانم. شايد خيلي فرصت كتاب خوندن نداشته باشيد ولي حتما شنيدنش راحت تره 📚🎧 راوي : ندا رستم پور
 
 ## تازه‌ترین قسمت‌ها
-
-- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و سه(پایان)](https://anchor.fm/neda239/episodes/--e1h4dpu){:target="_blank" rel="noopener"}
-- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و دو](https://anchor.fm/neda239/episodes/--e1h4d3h){:target="_blank" rel="noopener"}
-- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و يك](https://anchor.fm/neda239/episodes/--e1gq6kq){:target="_blank" rel="noopener"}
+- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و سه(پایان)](https://podcasters.spotify.com/pod/show/neda239/episodes/--e1h4dpu){:target="_blank" rel="noopener"}
+- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و دو](https://podcasters.spotify.com/pod/show/neda239/episodes/--e1h4d3h){:target="_blank" rel="noopener"}
+- [چراغها را من خاموش ميكنم با خوانش ندارستم پور-قسمت بيست و يك](https://podcasters.spotify.com/pod/show/neda239/episodes/--e1gq6kq){:target="_blank" rel="noopener"}
 
 ---
 

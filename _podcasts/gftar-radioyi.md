@@ -25,10 +25,9 @@ published: true
 راه کارگر،Rahekargar ، اخبار ایران ،گزارشات ، ایران، مقالات، وبلاگ سیاسی و اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بولتن خبری سیاسی روزانه رادیو راه کارگر: دوشنبه 6 شهریور 1391 برابر با 27 اوت 2012](https://rahekargar.wordpress.com/2012/08/27/dena-4781/){:target="_blank" rel="noopener"}
-- [بولتن خبری سیاسی روزانه رادیو راه کارگر: جمعه سوم شهریور 1391 برابر با 24 اوت 2012](https://rahekargar.wordpress.com/2012/08/24/dena-4694/){:target="_blank" rel="noopener"}
-- [گفتار سیاسی رادیو !](https://rahekargar.wordpress.com/2012/08/22/dena-4772/){:target="_blank" rel="noopener"}
+- [به مناسبت پنج اکتبر روز جهانی معلم     معلمان، یکی از ستون های اصلی جنبش مطالباتی مزد و حقوق بگیران رضا سپیدرودی](https://rahekargar.wordpress.com/2012/10/05/dena-4925/){:target="_blank" rel="noopener"}
+- [غلبه بر موانع سامان یابی مستقل، شرط گسترش جنبش مطالباتی در میان معلمان رضا سپیدرودی](https://rahekargar.wordpress.com/2012/09/22/dena-4894/){:target="_blank" rel="noopener"}
+- [بولتن خبری سیاسی روزانه رادیو راه کارگر: یکشنبه 19 شهریور 1391 برابر با 9 سپتامبر 2012](https://rahekargar.wordpress.com/2012/09/09/dena-4829/){:target="_blank" rel="noopener"}
 
 ---
 

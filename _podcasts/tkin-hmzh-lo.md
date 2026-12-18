@@ -25,7 +25,6 @@ published: true
 اینجا قراره با هم داستان بخوانیم و معاشرت کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [شبی که برف می‌بارید فصل آخر](https://shows.acast.com/takbook/episodes/67fe8d0a458cce1398986a2d){:target="_blank" rel="noopener"}
 - [شبی که برف می‌بارید فصل۲۶](https://shows.acast.com/takbook/episodes/67fe8cb5458cce1398983f9b){:target="_blank" rel="noopener"}
 - [شبی که برف می‌بارید فصل۲۵](https://shows.acast.com/takbook/episodes/67fe8c6db6f48aa709778ad4){:target="_blank" rel="noopener"}

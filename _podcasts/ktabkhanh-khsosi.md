@@ -25,10 +25,9 @@ published: true
 جای برای شنیدن کتابهای صوتی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بخش پایانی: 1984، جورج اورول](https://anchor.fm/azad-bandeh/episodes/1984-e1ccmf4){:target="_blank" rel="noopener"}
-- [بخش ششم: 1984، جورج اورول](https://anchor.fm/azad-bandeh/episodes/1984-e1ccmdj){:target="_blank" rel="noopener"}
-- [بخش پنجم: 1984، جورج اورول](https://anchor.fm/azad-bandeh/episodes/1984-e1ccm9t){:target="_blank" rel="noopener"}
+- [بخش پایانی: 1984، جورج اورول](https://podcasters.spotify.com/pod/show/azad-bandeh/episodes/1984-e1ccmf4){:target="_blank" rel="noopener"}
+- [بخش ششم: 1984، جورج اورول](https://podcasters.spotify.com/pod/show/azad-bandeh/episodes/1984-e1ccmdj){:target="_blank" rel="noopener"}
+- [بخش پنجم: 1984، جورج اورول](https://podcasters.spotify.com/pod/show/azad-bandeh/episodes/1984-e1ccm9t){:target="_blank" rel="noopener"}
 
 ---
 

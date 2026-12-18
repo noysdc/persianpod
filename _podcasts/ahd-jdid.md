@@ -26,10 +26,9 @@ published: true
 بیست و هفت کتابِ عهد جدید از کتاب مقدس به صورت صوتی در اینجا ارائه شده است. عهد جدید را می توانید به صورت قرائت معمولی و همچنین در قالب نمایشی در این پادکست بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [UPDATED PODCAST LIST](https://podcasters.spotify.com/pod/show/new-testament-persian/episodes/UPDATED-PODCAST-LIST-e2knnpk){:target="_blank" rel="noopener"}
-- [دعای قبل از مطالعه کتاب مقدس](https://podcasters.spotify.com/pod/show/new-testament-persian/episodes/ep-e2fohmu){:target="_blank" rel="noopener"}
-- [خداوند، عیسی مسیح، پسر خدا، بر من گنهکار رحم فرما.](https://podcasters.spotify.com/pod/show/new-testament-persian/episodes/ep-e2fo7b3){:target="_blank" rel="noopener"}
+- [دعای قبل از مطالعه کتاب مقدس](https://podcasters.spotify.com/pod/show/new-testament-persian0/episodes/ep-e2fohmu){:target="_blank" rel="noopener"}
+- [خداوند، عیسی مسیح، پسر خدا، بر من گنهکار رحم فرما.](https://podcasters.spotify.com/pod/show/new-testament-persian0/episodes/ep-e2fo7b3){:target="_blank" rel="noopener"}
+- [1. انجیل متی](https://podcasters.spotify.com/pod/show/new-testament-persian0/episodes/1-e2enuaf){:target="_blank" rel="noopener"}
 
 ---
 
