@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [فروغ فرخزاد | من سردم است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4bfa8da6-08e4-4f5c-9902-9b36e8851042/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [شهریار | پیرم و گاهی دلم یاد جوانی می‌کند (سپهر بایگان)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6beac410-562d-466d-960e-9ef416a5b160/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [رضا براهنی | شُرّا (دیروز من چقدر عاشق بودم)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/48249710-2d24-4b03-913f-9fe3990c09bb/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مهدی اخوان ثالث | دریچه‌ها](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/44730af4-fd47-474f-aafc-63385ea6385d/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
