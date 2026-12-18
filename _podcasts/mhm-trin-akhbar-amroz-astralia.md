@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [حمایت از کاهش مهاجرت در استرالیا با آشکار شدن هزینه‌هایش سست می‌شود](https://www.sbs.com.au/language/persian/fa/podcast-episode/support-for-cutting-migration-softens-once-australians-see-the-cost/qb8w5ypsj){:target="_blank" rel="noopener"}
 - [انتشار گزارش نهایی کمیسیون سلطنتی یهودستیزی و انسجام اجتماعی](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-final-report-of-the-royal-commission-into-antisemitism-and-social-cohesion-released/tuncwnb26){:target="_blank" rel="noopener"}
 - [توافق تجاری تاریخی میان استرالیا و اتحادیه اروپا](https://www.sbs.com.au/language/persian/fa/podcast-episode/a-historic-trade-deal-between-australia-and-the-european-union/vqwvb02yj){:target="_blank" rel="noopener"}
-- [چالش وولورس برای پر کردن قفسه‌هایش با با نزدیک شدن به کریسمس](https://www.sbs.com.au/language/persian/fa/podcast-episode/woolworths-struggles-to-keep-shelves-stocked-as-christmas-approaches/v99mxv6pf){:target="_blank" rel="noopener"}
 
 ---
 
