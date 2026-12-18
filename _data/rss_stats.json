@@ -7638,8 +7638,8 @@
       4,
       4,
       2,
-      2,
-      4,
+      3,
+      3,
       3,
       3,
       4,
@@ -62296,8 +62296,8 @@
       0,
       0,
       0,
-      11,
-      23,
+      12,
+      22,
       0,
       0,
       0,
@@ -113475,38 +113475,20 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 197,
-    "episodes": 214,
-    "eps_365": 214,
-    "eps_90": 214,
+    "avg_length": 200,
+    "episodes": 211,
+    "eps_365": 211,
+    "eps_90": 211,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/27",
-    "last_at": "2026-12-18T00:25:49Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Eghbal--Khosro-Part-2-e3ug648",
-    "last_title": "Eghbal, Khosro Part 2",
+    "last_at": "2026-12-18T00:13:22Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Modjtahedi--Mohammad-Ali-Part-2-e3ug5ft",
+    "last_title": "Modjtahedi, Mohammad-Ali Part 2",
     "max_length": 291,
     "median_length": 122,
     "min_length": 20,
     "play": [
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131651144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fccd7c70a-863d-ddfb-08e4-ae5f9aa0b1bc.mp3",
-        "at": "2026-12-18T00:25:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553457199-49e396d057bb68.jpg",
-        "t": "Eghbal, Khosro Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131651088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F5ca83637-0562-ff29-7fb8-35fc21146902.mp3",
-        "at": "2026-12-18T00:24:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553373949-697c65dcf60e18.jpg",
-        "t": "Eghbal, Khosro Part 1"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131650998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F0633ae70-731d-f451-a55a-605b01a5f0e3.mp3",
-        "at": "2026-12-18T00:22:36Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553241484-81b6ab3a6d32e8.jpg",
-        "t": "Alamouti, Mostafa"
-      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131650493/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F9b5ebaea-56d5-284f-bc84-98c4d5e40ca7.mp3",
         "at": "2026-12-18T00:13:22Z",
@@ -113536,26 +113518,44 @@
         "at": "2026-12-17T18:12:40Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797531055377-8defbff3f4cfe.jpg",
         "t": "Lahidji, Abdolkarim Part 2"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131631969/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fbc346592-e91c-3de8-9309-9f9b2787802f.mp3",
+        "at": "2026-12-17T18:10:33Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797530864353-5576a41df1adb8.jpg",
+        "t": "Lahidji, Abdolkarim Part 1"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131631286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fdc30ea70-d670-9cd9-e622-405822335be7.mp3",
+        "at": "2026-12-17T17:57:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797530213968-04e4013dc5713.jpg",
+        "t": "Khosrovani, Parviz"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131580892/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F98806bec-2ba8-6965-39d7-8b3163a76c13.mp3",
+        "at": "2026-12-17T02:05:34Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797473030301-1e9f501e6e6de.jpg",
+        "t": "Madjidi, Abdolmadjid Part 2"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-18T00:25:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553457199-49e396d057bb68.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Eghbal--Khosro-Part-2-e3ug648",
-        "title": "Eghbal, Khosro Part 2"
+        "at": "2026-12-18T00:13:22Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797552655674-13239fa33a6f28.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Modjtahedi--Mohammad-Ali-Part-2-e3ug5ft",
+        "title": "Modjtahedi, Mohammad-Ali Part 2"
       },
       {
-        "at": "2026-12-18T00:24:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553373949-697c65dcf60e18.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Eghbal--Khosro-Part-1-e3ug62g",
-        "title": "Eghbal, Khosro Part 1"
+        "at": "2026-12-18T00:10:36Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797552515544-73190d8c6947c.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Modjtahedi--Mohammad-Ali-Part-1-e3ug5d2",
+        "title": "Modjtahedi, Mohammad-Ali Part 1"
       },
       {
-        "at": "2026-12-18T00:22:36Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797553241484-81b6ab3a6d32e8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Alamouti--Mostafa-e3ug5vm",
-        "title": "Alamouti, Mostafa"
+        "at": "2026-12-17T20:24:17Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797538932831-d1b08e461cc44.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Derakhshesh--Mohammad-Part-2-e3ufqeh",
+        "title": "Derakhshesh, Mohammad Part 2"
       }
     ],
     "recent_30d": [
@@ -113570,7 +113570,7 @@
       0,
       0,
       137,
-      77
+      74
     ],
     "status": "active"
   },
@@ -149457,7 +149457,7 @@
     "avg_length": 20,
     "episodes": 460,
     "eps_365": 258,
-    "eps_90": 95,
+    "eps_90": 94,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/09/26",
@@ -149546,8 +149546,8 @@
       10,
       10,
       30,
-      42,
-      36,
+      43,
+      35,
       22,
       37
     ],
