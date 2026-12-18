@@ -26,10 +26,9 @@ published: true
 بین مدیا مجموعه ای است درباره قهوه!
 
 ## تازه‌ترین قسمت‌ها
-
-- [واردات دانه ی سبز چقدر اهمیت دارد؟](https://anchor.fm/bean-media/episodes/ep-e1frgc5){:target="_blank" rel="noopener"}
-- [توزیع قهوه آسیاب شده در روش های دمی](https://anchor.fm/bean-media/episodes/ep-e1frfja){:target="_blank" rel="noopener"}
-- [برنامه 25 - قسمت اول: گفت و گو با جناب آقای مهدی مهرپور](https://anchor.fm/bean-media/episodes/25---e1fl66e){:target="_blank" rel="noopener"}
+- [واردات دانه ی سبز چقدر اهمیت دارد؟](https://podcasters.spotify.com/pod/show/bean-media/episodes/ep-e1frgc5){:target="_blank" rel="noopener"}
+- [توزیع قهوه آسیاب شده در روش های دمی](https://podcasters.spotify.com/pod/show/bean-media/episodes/ep-e1frfja){:target="_blank" rel="noopener"}
+- [برنامه 25 - قسمت اول: گفت و گو با جناب آقای مهدی مهرپور](https://podcasters.spotify.com/pod/show/bean-media/episodes/25---e1fl66e){:target="_blank" rel="noopener"}
 
 ---
 

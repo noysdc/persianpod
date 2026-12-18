@@ -26,10 +26,9 @@ published: true
 «خوانا» پادکست خوانش «خلاصه کتاب» در زمینه‌های گوناگون فلسفه، علوم انسانی و هنر است. در این پادکست، معمولاً خلاصه کتاب را با روایت خود نویسنده (یعنی با خواندن گزیده‌ای از کتاب) می‌شنویم. کتاب‌ها در موضوعات و سطوح مختلف هستند و ممکن است بعضی از آنها نیاز به پیش‌زمینه داشته باشند. مشخصات کتابشناختی هر کتاب را در توضیحات هر اپیزود ببینید و در صورت تمایل نسخه چاپی و کامل کتاب را تهیه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [تاریخ فلسفه سیاسی: آکوئیناس و قرون وسطای متاخر](https://anchor.fm/khaanapodcast/episodes/ep-e1bo6na){:target="_blank" rel="noopener"}
-- [تاریخ فلسفه سیاسی: قدیس آگوستینوس](https://anchor.fm/khaanapodcast/episodes/ep-e1a6jhf){:target="_blank" rel="noopener"}
-- [تاریخ فلسفه سیاسی: پس‌زمینه عهد جدیدی](https://anchor.fm/khaanapodcast/episodes/ep-e19723s){:target="_blank" rel="noopener"}
+- [تاریخ فلسفه سیاسی: آکوئیناس و قرون وسطای متاخر](https://podcasters.spotify.com/pod/show/khaanapodcast/episodes/ep-e1bo6na){:target="_blank" rel="noopener"}
+- [تاریخ فلسفه سیاسی: قدیس آگوستینوس](https://podcasters.spotify.com/pod/show/khaanapodcast/episodes/ep-e1a6jhf){:target="_blank" rel="noopener"}
+- [تاریخ فلسفه سیاسی: پس‌زمینه عهد جدیدی](https://podcasters.spotify.com/pod/show/khaanapodcast/episodes/ep-e19723s){:target="_blank" rel="noopener"}
 
 ---
 

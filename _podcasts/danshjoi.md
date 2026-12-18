@@ -25,10 +25,9 @@ published: true
 راه کارگر،Rahekargar ، اخبار ایران ،گزارشات ، ایران، مقالات، وبلاگ سیاسی و اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بولتن خبری سیاسی روزانه رادیو راه کارگر: دوشنبه 23 مرداد 1391 برابر با 13 اوت 2012](https://rahekargar.wordpress.com/2012/08/13/dena-4636/){:target="_blank" rel="noopener"}
-- [ضرورت هم گرائی نسل ها در دفاع از دستآوردهای جنبش چپ](https://rahekargar.wordpress.com/2012/07/09/dena-4619/){:target="_blank" rel="noopener"}
-- [بولتن خبری سیاسی روزانه رادیو راه کارگر: دوشنبه نوزدهم تیرماه 1391 برابر با نهم ژوئیه 2012](https://rahekargar.wordpress.com/2012/07/09/dena-4618/){:target="_blank" rel="noopener"}
+- [تجمع دانشجویان امیرکبیر در اعتراض به مرگ کارگر نوجوان](https://rahekargar.wordpress.com/2013/11/25/mary-11524/){:target="_blank" rel="noopener"}
+- [در  آستانه دور جدید مذاکرات هسته‌ای  تشکیل زنجیره انسانی بسیجیان دانشجوی دانشگاه شریف در اطراف سایت فردو](https://rahekargar.wordpress.com/2013/11/16/mary-11474/){:target="_blank" rel="noopener"}
+- [تحصن دانشجویان دامغان در اعتراض به سوء مدیریت دانشگاه](https://rahekargar.wordpress.com/2013/10/03/mary-11280/){:target="_blank" rel="noopener"}
 
 ---
 

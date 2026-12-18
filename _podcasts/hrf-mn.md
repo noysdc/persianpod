@@ -26,7 +26,6 @@ published: true
 Just some guys being dudes
 
 ## تازه‌ترین قسمت‌ها
-
 - [پشت صحنه](https://podcasters.spotify.com/pod/show/harfeman/episodes/ep-e25st0v){:target="_blank" rel="noopener"}
 - [قراره چیکار کنیم؟](https://podcasters.spotify.com/pod/show/harfeman/episodes/ep-e1tfmvb){:target="_blank" rel="noopener"}
 - [Love Death + Robots | لاو دف روبات](https://podcasters.spotify.com/pod/show/harfeman/episodes/Love-Death--Robots-e1m4g23){:target="_blank" rel="noopener"}

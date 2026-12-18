@@ -26,7 +26,6 @@ published: true
 phone: +31 (06) 54 23 45 86 برادر محسن شکاری پور شبان کلیسای کلام محبت هلند
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهاردهم دروس شفا و آزادی](https://podcasters.spotify.com/pod/show/kalam-mohabat/episodes/ep-e15hm2f){:target="_blank" rel="noopener"}
 - [قسمت سیزدهم دروس شفا و آزادی](https://podcasters.spotify.com/pod/show/kalam-mohabat/episodes/ep-e15da83){:target="_blank" rel="noopener"}
 - [قسمت دوازدهم دروس شفا و آزادی](https://podcasters.spotify.com/pod/show/kalam-mohabat/episodes/ep-e140kc8){:target="_blank" rel="noopener"}

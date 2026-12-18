@@ -27,10 +27,9 @@ published: true
 پادکست گفتاورد های جمهوری بیخدایان ما هر هفته شنبه ها ساعت 13:30 به وقت ایران، برنامه ی زنده در یوتیوب و فیس بوک، با هدف تمرکز بر اخبار و رویدادهای آتئیست های فارس زبان در ایران، افغانستان و تاجیکستان داریم. مهمانان ما از دانشمندان و گرایش های مختلف سیاسی و اعتقادی هستند، هدف ما انعکاس همه ی نظرات است و خود را محدود به جریان و گرایش خاصی نمی کنیم. مهمان برنامه ی ما باشید و به ما مهمانان ارزنده معرفی کنید. Apple Podcast : https://tinyurl.com/Atheistrepublic
 
 ## تازه‌ترین قسمت‌ها
-
-- [بهترین دفاع از باور به خدا چیست؟](https://anchor.fm/atheist-republic/episodes/ep-e1o12n6){:target="_blank" rel="noopener"}
-- [نقد سوال وریا درباره آزادی بیان و نقد پنل اخلاق آرمین](https://anchor.fm/atheist-republic/episodes/ep-e1o0o1g){:target="_blank" rel="noopener"}
-- [توهین به حضرت فاطمه چه اشکالی دارد؟](https://anchor.fm/atheist-republic/episodes/ep-e1o0nmk){:target="_blank" rel="noopener"}
+- [بهترین دفاع از باور به خدا چیست؟](https://podcasters.spotify.com/pod/show/atheist-republic/episodes/ep-e1o12n6){:target="_blank" rel="noopener"}
+- [نقد سوال وریا درباره آزادی بیان و نقد پنل اخلاق آرمین](https://podcasters.spotify.com/pod/show/atheist-republic/episodes/ep-e1o0o1g){:target="_blank" rel="noopener"}
+- [توهین به حضرت فاطمه چه اشکالی دارد؟](https://podcasters.spotify.com/pod/show/atheist-republic/episodes/ep-e1o0nmk){:target="_blank" rel="noopener"}
 
 ---
 

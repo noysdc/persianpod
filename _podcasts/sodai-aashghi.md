@@ -25,10 +25,9 @@ published: true
 خوانش مثنوی معنوی به روایت محمد حسن قائم پناه
 
 ## تازه‌ترین قسمت‌ها
-
-- سوال کردن رسول 28
-- یافتن رسول روم، عمر را 27
-- تفسیر رجعنا ۲۶
+- [تعظیم ساحران مر موسی  31](https://s3.castbox.fm/44/21/dc/267c2e4273946c2cc4f234f511.mp3){:target="_blank" rel="noopener"}
+- [تعظیم ساحران مر موسی  31](https://s3.castbox.fm/44/21/dc/267c2e4273946c2cc4f234f511.mp3){:target="_blank" rel="noopener"}
+- [تعظیم ساحران مر موسی  31](https://s3.castbox.fm/44/21/dc/267c2e4273946c2cc4f234f511.mp3){:target="_blank" rel="noopener"}
 
 ---
 
