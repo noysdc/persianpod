@@ -5,14 +5,14 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **243**
 
 ### منتقل‌شده
-- `bodkast-alkhmis-aliomi.md`
-- `chrtkh-chortkey.md`
-- `frshth-aazadnia.md`
-- `goosheno-padkst-adbi-goshno.md`
-- `ktb-soti.md`
-- `mjid-shjaai.md`
-- `papkst.md`
-- `podcast-radio-traolkst.md`
-- `roanshno.md`
-- `sid-msih-rodki.md`
+- `asma-aashghi.md`
+- `dastan-hai-mll.md`
+- `fit-kst.md`
+- `khanh-padkst-airan.md`
+- `khtbh-hai-farsi.md`
+- `ktab-shnbh.md`
+- `nsim-ghsh-ha.md`
+- `oza-bshr-hana-aarnt.md`
+- `podcast-almi-askrid.md`
+- `podcast-pnjah-o-do-hrtz-tnhaii.md`
 

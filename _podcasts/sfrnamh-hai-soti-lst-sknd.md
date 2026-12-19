@@ -25,9 +25,9 @@ published: true
 لست سکند از سال 1390 و برای اولین در شبکه جهانی اینترنت فارسی زبانها بستر سفرنامه نویسی را برای کاربران فراهم کرد. از آن سال تاکنون بیش از 1300 سفرنامه در سایت منتشر شده و لست کسند به عنوان مهمترین و قدیمی ترین مرجع و بستر سفرنامه نویسی برای کاربران مبدل شده است. در این صفحه قصد داریم که سفرنامه هایی که توسط خود کاربر به صورت صوتی برای ما ارسال بشوند را در این صفحه منشتر نماییم
 
 ## تازه‌ترین قسمت‌ها
+- [Ferovaal X Luna Casa - Midnight Luna Casa Ep.01](https://bavexa.com/e/60147-ferovaal-lunacasa-midnight-luna-casa-01){:target="_blank" rel="noopener"}
 - [Farzad Joveiny - Persian Happy Mix Ep.02](https://bavexa.com/e/60028-farzad-joveiny-persian-happy-mix-02){:target="_blank" rel="noopener"}
 - [DJ Kourosh - Level Up Ep.20 (Amir Tataloo Collection)](https://bavexa.com/e/59982-dj-kourosh-level-up-20){:target="_blank" rel="noopener"}
-- [Dj Darbuka - Darbcast Ep.02](https://bavexa.com/e/59727-dj-darbuka-darbcast-02){:target="_blank" rel="noopener"}
 
 ---
 

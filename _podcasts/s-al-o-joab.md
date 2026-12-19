@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [ستایش کردن خدا یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0082-mKOWIAeu){:target="_blank" rel="noopener"}
 - [آیا خدا یک شخص است؟](https://swl-w-jwb.simplecast.com/episodes/gq-0081-_YgfwXWK){:target="_blank" rel="noopener"}
 - [احترام به خدا یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0080-q0HzOv1_){:target="_blank" rel="noopener"}
-- [لطف خدا چیست؟](https://swl-w-jwb.simplecast.com/episodes/gq-0079-JH9g4OK3){:target="_blank" rel="noopener"}
 
 ---
 

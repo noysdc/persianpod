@@ -27,7 +27,6 @@ published: true
 چرتکه با محمد ماشین‌چیان برنامه‌ای است برای تحلیل شرایط ایران و جهان با منطق بازار و ابزارهای اقتصادی
 
 ## تازه‌ترین قسمت‌ها
-
 - [چرتکه: اتلاف گاز دولت پزشکیان، ۳ برابر کسری زمستان](https://www.spreaker.com/episode/chrtkh-atlaf-gaz-dwlt-pzshkyan-3-brabr-ksry-zmstan--77010507){:target="_blank" rel="noopener"}
 - [چرتکه: شمارش معکوس دلار ۳۰۰ هزار تومانی](https://www.spreaker.com/episode/chrtkh-shmarsh-m-kws-dlar-300-hzar-twmany--76665877){:target="_blank" rel="noopener"}
 - [چرتکه: گرانی به اسم صرفه‌جویی | نتایج کمپین بنزین](https://www.spreaker.com/episode/chrtkh-grany-bh-asm-srfh-jwyy-ntayj-kmpyn-bnzyn--76524477){:target="_blank" rel="noopener"}

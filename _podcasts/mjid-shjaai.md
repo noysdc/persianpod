@@ -26,7 +26,6 @@ published: true
 سبحان الله نوشتن دلنوشته هاي خودم با صدا دكلمه وار خودم و دكلمه كردن اشعار زيبا كه به دلم ميشينه خواستم شما عزيزان همراه خود كنم ممنون و سپاس 💙
 
 ## تازه‌ترین قسمت‌ها
-
 - [چون ياد تو ميفتم](https://podcasters.spotify.com/pod/show/majid-shojaei/episodes/ep-e29gf6t){:target="_blank" rel="noopener"}
 - [چون ياد تو ميفتم](https://podcasters.spotify.com/pod/show/majid-shojaei/episodes/ep-e282or7){:target="_blank" rel="noopener"}
 - [ارديبهشت](https://podcasters.spotify.com/pod/show/majid-shojaei/episodes/ep-e21d405){:target="_blank" rel="noopener"}
