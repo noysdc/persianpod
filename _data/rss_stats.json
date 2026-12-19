@@ -119002,20 +119002,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 204,
-    "episodes": 225,
-    "eps_365": 225,
-    "eps_90": 225,
+    "avg_length": 202,
+    "episodes": 226,
+    "eps_365": 226,
+    "eps_90": 226,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/28",
-    "last_at": "2026-12-19T21:40:55Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shanehchi--Mohammad-e3uk8s4",
-    "last_title": "Shanehchi, Mohammad",
+    "last_at": "2026-12-19T21:45:13Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Boroumand--Abdorrahman-e3uk93f",
+    "last_title": "Boroumand, Abdorrahman",
     "max_length": 291,
     "median_length": 123,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131785263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F426ddc53-5acb-aa3d-ae93-b76db271a2da.mp3",
+        "at": "2026-12-19T21:45:13Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716647808-6fa97b15dcae18.jpg",
+        "t": "Boroumand, Abdorrahman"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131785028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F31dc52cf-88ec-e7ed-37e7-38a1ba5c9914.mp3",
         "at": "2026-12-19T21:40:55Z",
@@ -119057,15 +119063,15 @@
         "at": "2026-12-18T16:13:45Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797610361640-1d45800b870d1.jpg",
         "t": "Pejman, Issa"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131691035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F0b9f70bd-830a-06e7-c434-39eddac31247.mp3",
-        "at": "2026-12-18T14:31:43Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797604206020-0c7471a11f3c.jpg",
-        "t": "Hezarkhani, Manouchehr"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T21:45:13Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716647808-6fa97b15dcae18.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Boroumand--Abdorrahman-e3uk93f",
+        "title": "Boroumand, Abdorrahman"
+      },
       {
         "at": "2026-12-19T21:40:55Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716325839-61e50dfda5ea3.jpg",
@@ -119077,12 +119083,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797694487472-80950a09400738.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shakeri--Khosrow-e3ujoun",
         "title": "Shakeri, Khosrow"
-      },
-      {
-        "at": "2026-12-18T23:23:42Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797636117623-8d927e65c4197.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Baniahmad--Ahmad-Part-2-e3uib6d",
-        "title": "Baniahmad, Ahmad Part 2"
       }
     ],
     "recent_30d": [
@@ -119097,7 +119097,7 @@
       0,
       0,
       137,
-      88
+      89
     ],
     "status": "active"
   },
