@@ -62038,24 +62038,30 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 750,
-    "eps_365": 624,
-    "eps_90": 209,
+    "episodes": 751,
+    "eps_365": 625,
+    "eps_90": 210,
     "first_at": "2025-10-22",
     "first_year": 1404,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T18:10:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2549fef96cf174f65749a6",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T17:12:21Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b26baf5c12752d94a4aa790",
     "last_title": "آخرین هدیه -2026 - بخش بیست و دوم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
       {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b26baf5c12752d94a4aa790/media.mp3",
+        "at": "2026-12-19T17:12:21Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700262523-5bd752ee-820b-4086-bce9-e585c573625a.jpeg",
+        "t": "آخرین هدیه -2026 - بخش بیست و دوم"
+      },
+      {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2549fef96cf174f65749a6/media.mp3",
         "at": "2026-12-18T18:10:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605795528-c75cf4fe-276d-42f1-addb-6429cf3d91c3.jpeg",
-        "t": "آخرین هدیه -2026 - بخش بیست و دوم"
+        "t": "آخرین هدیه -2026 - بخش بیست و یکم"
       },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2549b51c379582cc243768/media.mp3",
@@ -62092,32 +62098,26 @@
         "at": "2026-12-17T19:10:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797531862572-4c0eced0-966c-4b7f-9fd7-0eb7030db066.jpeg",
         "t": "جان انتونی واکر - جاسوس خطرناک - بخش دوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2428b59b45208f94ba1eb3/media.mp3",
-        "at": "2026-12-17T18:47:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797531769807-57a93ee8-57cd-4b25-94e2-a08eaa5e2742.jpeg",
-        "t": "جان انتونی واکر - جاسوس خطرناک - بخش اول"
       }
     ],
     "recent": [
       {
+        "at": "2026-12-19T17:12:21Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700262523-5bd752ee-820b-4086-bce9-e585c573625a.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b26baf5c12752d94a4aa790",
+        "title": "آخرین هدیه -2026 - بخش بیست و دوم"
+      },
+      {
         "at": "2026-12-18T18:10:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605795528-c75cf4fe-276d-42f1-addb-6429cf3d91c3.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b2549fef96cf174f65749a6",
-        "title": "آخرین هدیه -2026 - بخش بیست و دوم"
+        "title": "آخرین هدیه -2026 - بخش بیست و یکم"
       },
       {
         "at": "2026-12-18T17:45:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605728005-080ea65b-6ca4-4206-bc00-dddd76e56a66.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b2549b51c379582cc243768",
         "title": "آخرین هدیه -2026 - بخش بیستم"
-      },
-      {
-        "at": "2026-12-18T17:17:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605667770-60ff16e7-d2ad-4b6e-a7a0-5e8f057ab541.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b254970fc957d9d5e4363ac",
-        "title": "آخرین هدیه -2026 - بخش نوزدهم"
       }
     ],
     "recent_30d": [
@@ -62132,7 +62132,7 @@
       58,
       57,
       68,
-      84
+      85
     ],
     "status": "active"
   },
@@ -86922,8 +86922,8 @@
       0,
       0,
       0,
-      5,
-      3,
+      6,
+      2,
       1,
       0,
       0,
