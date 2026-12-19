@@ -5,7 +5,7 @@
 .cp-box{position:relative}
 .cp-box input{width:100%;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
 .cp-box input:focus-visible{outline:3px solid #08cb00;outline-offset:2px}
-.cp-list{position:absolute;inset-inline:0;top:calc(100% + 6px);z-index:30;margin:0;padding:6px;list-style:none;max-height:300px;overflow:auto;
+.cp-list{position:absolute;inset-inline:0;top:calc(100% + 6px);z-index:30;margin:0;padding:6px;list-style:none;max-height:300px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;
   border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:0 12px 30px var(--glow-soft)}
 .cp-list li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;cursor:pointer}
 .cp-list li small{color:var(--mut)}
