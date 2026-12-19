@@ -5753,8 +5753,8 @@
       0,
       0,
       0,
-      0,
-      18,
+      1,
+      17,
       7,
       9,
       7
@@ -124042,21 +124042,27 @@
     "status": "active"
   },
   "radio-ghsh-kodk": {
-    "avg_gap_days": 35.2,
+    "avg_gap_days": 29.7,
     "avg_length": 8,
     "episodes": 259,
-    "eps_365": 6,
-    "eps_90": 4,
+    "eps_365": 7,
+    "eps_90": 5,
     "first_at": "2018-07-17",
     "first_year": 1397,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T20:46:05Z",
-    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/bfd4225d-eb5e-4a33-be3c-7e2104024770/play.mp3?v=1",
-    "last_title": "بادبادک قرمز",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T15:09:55Z",
+    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/49293b9a-7948-470c-86ba-429c45d05fbc/play.mp3?v=1",
+    "last_title": "لاکی حرف گوش نکن",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/49293b9a-7948-470c-86ba-429c45d05fbc/play.mp3?v=1",
+        "at": "2026-12-19T15:09:55Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/49293b9a-7948-470c-86ba-429c45d05fbc/artwork.jpg?v=1",
+        "t": "لاکی حرف گوش نکن"
+      },
       {
         "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/bfd4225d-eb5e-4a33-be3c-7e2104024770/play.mp3?v=1",
         "at": "2026-12-17T20:46:05Z",
@@ -124098,15 +124104,15 @@
         "at": "2025-05-14T20:31:50Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/37dd59bd-1a6d-4e9e-8862-854087c3ba05/artwork.jpg?v=1",
         "t": "فری فرزه"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/bc9086cc-813d-4b44-9877-ec3752fbd428/play.mp3?v=1",
-        "at": "2025-05-14T20:09:58Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/bc9086cc-813d-4b44-9877-ec3752fbd428/artwork.jpg?v=1",
-        "t": "قل قلو دوقلوها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T15:09:55Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/49293b9a-7948-470c-86ba-429c45d05fbc/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/49293b9a-7948-470c-86ba-429c45d05fbc/play.mp3?v=1",
+        "title": "لاکی حرف گوش نکن"
+      },
       {
         "at": "2026-12-17T20:46:05Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/bfd4225d-eb5e-4a33-be3c-7e2104024770/artwork.jpg?v=1",
@@ -124118,12 +124124,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/e070b56c-1874-4573-82fe-4a82f05aaaa3/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/e070b56c-1874-4573-82fe-4a82f05aaaa3/play.mp3?v=1",
         "title": "گالری عمه لیلا"
-      },
-      {
-        "at": "2026-12-16T20:07:52Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/b1d0ab2d-420a-4d6c-995d-872d2999a13e/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/b1d0ab2d-420a-4d6c-995d-872d2999a13e/play.mp3?v=1",
-        "title": "پلیس افتخاری"
       }
     ],
     "recent_30d": [
@@ -124138,7 +124138,7 @@
       0,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
