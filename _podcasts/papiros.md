@@ -27,7 +27,6 @@ published: true
 پادکست پاپیروس: خلاصه ساده کتابهای کسب و کارفصل اول: استراتژی | فصل دوم: استارتاپ | فصل سوم: رهبریپادکست دوم ما: پاپیروس توسعه
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت بیست و هفتم - از بازخوردت متشکرم](https://papyruspodcast.ir/?p=594){:target="_blank" rel="noopener"}
 - [قسمت بیست و ششم - گفتگوهای سرنوشت ساز](https://papyruspodcast.ir/?p=570){:target="_blank" rel="noopener"}
 - [قسمت بیست و پنجم - عادت مربی‌گری](https://papyruspodcast.ir/){:target="_blank" rel="noopener"}

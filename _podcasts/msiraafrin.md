@@ -27,7 +27,6 @@ published: true
 اینجا در مسیرآفرین بهترین کارآفرین ها و افراد موفق از تجربه های کلیدی و داستانشون خواهند گفت که این تجربه ها کمک می کنه مسیر موفقیت شما هموارتر بشه. لطفا همراه ما باشید
 
 ## تازه‌ترین قسمت‌ها
-
 - [فرمول سرنوشت ساز برای جلب اعتماد دیگران در مسیر موفقیت چیست؟](https://hearthis.at/farshad.akhtarian/eeeee-eeeeee-eee-eeee-eee-eeeeee-eeeeee/){:target="_blank" rel="noopener"}
 - [چگونه به استقلال مالی برسیم](https://hearthis.at/farshad.akhtarian/ee-eeeeeee-eeee-eeeee/){:target="_blank" rel="noopener"}
 - [سه کاری که قبل از شروع کسب و کار باید انجام داد](https://hearthis.at/farshad.akhtarian/eeee-ee-eee-ee-eeee-eee-e-eee-eeee-eeeee-eee/){:target="_blank" rel="noopener"}

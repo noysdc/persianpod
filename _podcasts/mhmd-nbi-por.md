@@ -25,10 +25,9 @@ published: true
 مربی ومشاور بازاریابی
 
 ## تازه‌ترین قسمت‌ها
-
-- خروج از شرایط با فعلی2
-- ترس از انتقاد
-- ترس از فقر
+- [خروج از شرایط با فعلی2](https://s3.castbox.fm/1f/8d/35/c5ee7a4e9e93042865efc57fd3.mp3){:target="_blank" rel="noopener"}
+- [ترس از انتقاد](https://s3.castbox.fm/11/98/43/31c49e4cbbb86e47e07fe9e7ef.mp3){:target="_blank" rel="noopener"}
+- [ترس از فقر](https://s3.castbox.fm/ed/49/5a/d4ee1a4cfd9b4cf6355113ad78.mp3){:target="_blank" rel="noopener"}
 
 ---
 

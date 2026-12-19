@@ -1670,8 +1670,8 @@
       0,
       0,
       0,
-      0,
-      31,
+      1,
+      30,
       0,
       5,
       2,
@@ -4604,21 +4604,27 @@
     "status": "inactive"
   },
   "abdit-o-ik-roz": {
-    "avg_gap_days": 32.2,
-    "avg_length": 143,
-    "episodes": 415,
-    "eps_365": 12,
-    "eps_90": 9,
+    "avg_gap_days": 30.2,
+    "avg_length": 144,
+    "episodes": 416,
+    "eps_365": 13,
+    "eps_90": 10,
     "first_at": "2019-01-27",
     "first_year": 1397,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T08:20:03Z",
-    "last_link": "https://s3.castbox.fm/a9/e2/f1/5c47484f8b8fdb95e8894c26b5.mp3",
-    "last_title": "ابدیت و یک روز - شماره دویست و هفتاد و هفت - مجموعه مستند «نصرت کریمی؛ هنرمند بودن در ایران» به روایت سازندگان‌اش - روح‌الله انصاری",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T09:07:15Z",
+    "last_link": "https://s3.castbox.fm/b0/70/23/bdaee94c158a15b94648d70594.mp3",
+    "last_title": "ابدیت و یک روز - شماره دویست و هفتاد و هشت - تصنیف موسیقی فیلم «مادر» به روایت ارسلان کامکار",
     "max_length": 288,
     "median_length": 108,
     "min_length": 19,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/b0/70/23/bdaee94c158a15b94648d70594.mp3",
+        "at": "2026-12-19T09:07:15Z",
+        "i": "https://s3.castbox.fm/ea/32/8d/b335fe4b71929e3e8ecf6cc066.jpg",
+        "t": "ابدیت و یک روز - شماره دویست و هفتاد و هشت - تصنیف موسیقی فیلم «مادر» به روایت ارسلان کامکار"
+      },
       {
         "a": "https://s3.castbox.fm/a9/e2/f1/5c47484f8b8fdb95e8894c26b5.mp3",
         "at": "2026-12-10T08:20:03Z",
@@ -4660,15 +4666,15 @@
         "at": "2026-09-30T20:25:35Z",
         "i": "https://s3.castbox.fm/98/0c/a1/9b361641da986c894912f19f25.jpg",
         "t": "ابدیت و یک روز - شماره دویست و هفتاد و یک - مروری گذرا بر تصویر رستوران و غذا در فیلم‌های سینمای ایران با جضور سوشیانس شجاعی‌فرد و سعید نوری - بخش پایانی"
-      },
-      {
-        "a": "https://s3.castbox.fm/be/1c/a2/410f094a40bd5b2773418e6e50.mp3",
-        "at": "2026-09-26T15:21:45Z",
-        "i": "https://s3.castbox.fm/3a/31/18/46a8e0406ead952ef8de2af220.jpg",
-        "t": "ابدیت و یک روز - شماره دویست و هفتاد - مروری گذرا بر تصویر رستوران و غذا در فیلم‌های سینمای ایران با جضور سوشیانس شجاعی‌فرد و سعید نوری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T09:07:15Z",
+        "i": "https://s3.castbox.fm/ea/32/8d/b335fe4b71929e3e8ecf6cc066.jpg",
+        "link": "https://s3.castbox.fm/b0/70/23/bdaee94c158a15b94648d70594.mp3",
+        "title": "ابدیت و یک روز - شماره دویست و هفتاد و هشت - تصنیف موسیقی فیلم «مادر» به روایت ارسلان کامکار"
+      },
       {
         "at": "2026-12-10T08:20:03Z",
         "i": "https://s3.castbox.fm/90/13/9b/bac46746c695644f349c65935c.jpg",
@@ -4680,12 +4686,6 @@
         "i": "https://s3.castbox.fm/ed/a1/e1/f79d3945c9ae84afb9672c32e3.jpg",
         "link": "https://s3.castbox.fm/d7/76/19/c96894494b96dc904826d0d976.mp3",
         "title": "ابدیت و یک روز - شماره دویست و هفتاد و شش - مروری بر «کارگاه نمایش» با یاد و خاطره «فردوس کاویانی» و «آتیلا پسیانی» در گفت‌وگو با علیرضا مجلل - بخش پایانی"
-      },
-      {
-        "at": "2026-11-30T09:49:09Z",
-        "i": "https://s3.castbox.fm/2d/3d/03/e645a141baa9cf6b7b24e7e6e0.jpg",
-        "link": "https://s3.castbox.fm/01/55/0a/b71e6b44a3bf3648b7cddaec96.mp3",
-        "title": "ابدیت و یک روز - شماره دویست و هفتاد و پنج - مروری بر «کارگاه نمایش» با یاد و خاطره «فردوس کاویانی» و «آتیلا پسیانی» در گفت‌وگو با علیرضا مجلل - بخش اول"
       }
     ],
     "recent_30d": [
@@ -4700,7 +4700,7 @@
       1,
       3,
       3,
-      3
+      4
     ],
     "status": "active"
   },
@@ -5459,6 +5459,106 @@
       0
     ],
     "status": "active"
+  },
+  "afra": {
+    "avg_length": 17,
+    "episodes": 28,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2019-02-16",
+    "first_year": 1397,
+    "last": "1399/11/06",
+    "last_at": "2021-01-25T12:03:06Z",
+    "last_link": "https://shenoto.com/album/podcast/102419/شکسپیر و شرکا - شکسپیر و شرکا 28",
+    "last_title": "شکسپیر و شرکا - شکسپیر و شرکا 28",
+    "max_length": 26,
+    "median_length": 17,
+    "min_length": 8,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c1c1c72a-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2021-01-25T12:03:06Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 28"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c0b0dd31-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-11-17T07:51:35Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 27"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c0a69f45-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-11-17T05:26:33Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 26"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c09fc4ee-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-11-16T08:46:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 25"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/be290bc9-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-08-22T06:59:31Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 24"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/be2908ab-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-08-22T06:38:39Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 23"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bbd4e862-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-04-08T09:20:44Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 22"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bbc6b420-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-04-04T04:36:39Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "t": "شکسپیر و شرکا - شکسپیر و شرکا 21"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2021-01-25T12:03:06Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/102419/شکسپیر و شرکا - شکسپیر و شرکا 28",
+        "title": "شکسپیر و شرکا - شکسپیر و شرکا 28"
+      },
+      {
+        "at": "2020-11-17T07:51:35Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/136179/شکسپیر و شرکا - شکسپیر و شرکا 27",
+        "title": "شکسپیر و شرکا - شکسپیر و شرکا 27"
+      },
+      {
+        "at": "2020-11-17T05:26:33Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/9b1cfbc6-d17e-412d-b209-a36631185936/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/101810/شکسپیر و شرکا - شکسپیر و شرکا 26",
+        "title": "شکسپیر و شرکا - شکسپیر و شرکا 26"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "afsanh-hai-bidl": {
     "avg_length": 26,
@@ -6874,8 +6974,8 @@
       0,
       2,
       1,
-      7,
-      4,
+      8,
+      3,
       0,
       0,
       0,
@@ -33840,6 +33940,106 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/17766038/17766038-1702133299079-7bfaaf91e0eca.jpg",
         "link": "https://podcasters.spotify.com/pod/show/excoino/episodes/18--1402-e2d1hjg",
         "title": "کوین کست | 18 آذر 1402 | خون تازه در رگ‌های دیفای"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "active"
+  },
+  "fakhth": {
+    "avg_length": 33,
+    "episodes": 29,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-11-26",
+    "first_year": 1399,
+    "last": "1404/06/30",
+    "last_at": "2025-09-21T14:00:05Z",
+    "last_link": "https://shenoto.com/album/podcast/459473/آلبوم چهارگاه (یادواره رضاقلی میرزا ظلی)",
+    "last_title": "آلبوم چهارگاه (یادواره رضاقلی میرزا ظلی)",
+    "max_length": 51,
+    "median_length": 34,
+    "min_length": 11,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/467711e3-96f3-11f0-b314-0242ac120014.mp3",
+        "at": "2025-09-21T14:00:05Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/566784ec-6a08-4e4e-8448-98c9b4744c6b/cover/3000.jpg",
+        "t": "آلبوم چهارگاه (یادواره رضاقلی میرزا ظلی)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/947fd678-2850-11f0-b314-0242ac120014.mp3",
+        "at": "2025-05-03T18:58:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/343955d2-91ef-49b7-8242-8212a8064dea/cover/3000.jpg",
+        "t": "دستگاه چهارگاه"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/e3e4ecec-4e81-11ee-9dda-0242ac170010.mp3",
+        "at": "2023-09-08T20:57:07Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/6e2be39b-d4aa-4194-9cdc-c21fb6621968/cover/3000.jpg",
+        "t": "آلبوم اصفهان (جان عشاق)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c722a029-e329-11ed-9efa-0242ac170003.mp3",
+        "at": "2023-04-25T06:26:49Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/87033da1-71ad-4b8e-9cbe-eeaa019899d9/cover/3000.jpg",
+        "t": "دستگاه اصفهان"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/0ab01bc7-c7be-11ed-9efa-0242ac170003.mp3",
+        "at": "2023-03-21T07:57:35Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/a2661785-b97b-40cd-8313-2b7baa234121/cover/3000.jpg",
+        "t": "آلبوم همایون"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/eac247cd-624d-11ed-ba1d-0242ac130003.mp3",
+        "at": "2022-11-12T05:50:30Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/d4676a78-1879-427e-8674-3528c17063dd/cover/3000.jpg",
+        "t": "دستگاه همایون"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/f5954439-2263-11ed-8dc8-0242ac130003.mp3",
+        "at": "2022-08-22T21:47:03Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/87d0aee2-48d3-4dcf-a507-715b74803b3c/cover/3000.jpg",
+        "t": "آلبوم سه گاه (ابرو کمان)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/3c04e09b-09ce-11ed-92c2-0242ac130005.mp3",
+        "at": "2022-07-22T14:54:49Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/1d909f6a-15e2-49c1-81be-8ca154d4957f/cover/3000.jpg",
+        "t": "دستگاه سه گاه"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2025-09-21T14:00:05Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/566784ec-6a08-4e4e-8448-98c9b4744c6b/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/459473/آلبوم چهارگاه (یادواره رضاقلی میرزا ظلی)",
+        "title": "آلبوم چهارگاه (یادواره رضاقلی میرزا ظلی)"
+      },
+      {
+        "at": "2025-05-03T18:58:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/343955d2-91ef-49b7-8242-8212a8064dea/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/319667/دستگاه چهارگاه",
+        "title": "دستگاه چهارگاه"
+      },
+      {
+        "at": "2023-09-08T20:57:07Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/6e2be39b-d4aa-4194-9cdc-c21fb6621968/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/209102/آلبوم اصفهان (جان عشاق)",
+        "title": "آلبوم اصفهان (جان عشاق)"
       }
     ],
     "recent_30d": [
@@ -68744,6 +68944,206 @@
     ],
     "status": "stopped"
   },
+  "ktab-soti-trh-kli-andishh-aslami-dr-ghraan": {
+    "avg_length": 58,
+    "episodes": 28,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-05-13",
+    "first_year": 1399,
+    "last": "1399/03/01",
+    "last_at": "2020-05-21T19:59:17Z",
+    "last_link": "https://s3.castbox.fm/01/80/d5/9031644683971ada246135b4ca.mp3",
+    "last_title": "28 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 3",
+    "max_length": 86,
+    "median_length": 57,
+    "min_length": 41,
+    "play": [
+      {
+        "a": "https://s3.castbox.fm/01/80/d5/9031644683971ada246135b4ca.mp3",
+        "at": "2020-05-21T19:59:17Z",
+        "i": "https://s3.castbox.fm/52/a9/ba/ae81924661b4cdce2759ffc89f.jpg",
+        "t": "28 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 3"
+      },
+      {
+        "a": "https://s3.castbox.fm/a9/76/38/3b58354b34908d960714f6c2d1.mp3",
+        "at": "2020-05-21T16:29:42Z",
+        "i": "https://s3.castbox.fm/81/7c/d4/c514e046d2b2baa5e9f85c117b.jpg",
+        "t": "27 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 2"
+      },
+      {
+        "a": "https://s3.castbox.fm/c2/a0/b7/ddb3eb4c649177170feb5fdebd.mp3",
+        "at": "2020-05-20T15:19:05Z",
+        "i": "https://s3.castbox.fm/94/17/fd/aef79048098df35b9fd6e5676e.jpg",
+        "t": "26 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 1"
+      },
+      {
+        "a": "https://s3.castbox.fm/89/77/7f/0bb98141feaf23fd4c53912964.mp3",
+        "at": "2020-05-18T18:03:41Z",
+        "i": "https://s3.castbox.fm/a4/c6/df/b011fd4ab29b04410931be776e.jpg",
+        "t": "25 - طرح کلی اندیشۀ اسلامی در قرآن - بهشت ولایت"
+      },
+      {
+        "a": "https://s3.castbox.fm/ab/0c/06/a76ec04a1fbb59c8e6df6799b5.mp3",
+        "at": "2020-05-18T09:49:53Z",
+        "i": "https://s3.castbox.fm/2b/5a/a1/7aaefb4acd8d06f42bebaaf6a5.jpg",
+        "t": "24 - طرح کلی اندیشۀ اسلامی در قرآن - پیوندهای امت اسلامی"
+      },
+      {
+        "a": "https://s3.castbox.fm/cd/23/8b/5b6a34464980ec59dc301cdcb1.mp3",
+        "at": "2020-05-16T21:07:36Z",
+        "i": "https://s3.castbox.fm/5b/46/38/c9d67e4666a8b955a16932c3af.jpg",
+        "t": "23 - طرح کلی اندیشۀ اسلامی در قرآن - ولایت"
+      },
+      {
+        "a": "https://s3.castbox.fm/f9/3a/0e/f285cb4e458f59910c44abcd3d.mp3",
+        "at": "2020-05-15T16:59:43Z",
+        "i": "https://s3.castbox.fm/38/b5/94/ab12294a7d9c37a50589d66c0c.jpg",
+        "t": "22 - طرح کلی اندیشۀ اسلامی در قرآن - تعهد ایمان به نبوت"
+      },
+      {
+        "a": "https://s3.castbox.fm/ea/d2/a3/8d15a34016915853ad15f51799.mp3",
+        "at": "2020-05-14T19:41:05Z",
+        "i": "https://s3.castbox.fm/96/24/0b/9501cf4fa1b4ac699c65c9d073.jpg",
+        "t": "21 - طرح کلی اندیشۀ اسلامی در قرآن - فرجام نبوت 2"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-05-21T19:59:17Z",
+        "i": "https://s3.castbox.fm/52/a9/ba/ae81924661b4cdce2759ffc89f.jpg",
+        "link": "https://s3.castbox.fm/01/80/d5/9031644683971ada246135b4ca.mp3",
+        "title": "28 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 3"
+      },
+      {
+        "at": "2020-05-21T16:29:42Z",
+        "i": "https://s3.castbox.fm/81/7c/d4/c514e046d2b2baa5e9f85c117b.jpg",
+        "link": "https://s3.castbox.fm/a9/76/38/3b58354b34908d960714f6c2d1.mp3",
+        "title": "27 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 2"
+      },
+      {
+        "at": "2020-05-20T15:19:05Z",
+        "i": "https://s3.castbox.fm/94/17/fd/aef79048098df35b9fd6e5676e.jpg",
+        "link": "https://s3.castbox.fm/c2/a0/b7/ddb3eb4c649177170feb5fdebd.mp3",
+        "title": "26 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 1"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
+  },
+  "ktab-soti-zorbai-ionani": {
+    "avg_length": 17,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2022-01-28",
+    "first_year": 1400,
+    "last": "1400/11/27",
+    "last_at": "2022-02-16T17:33:42Z",
+    "last_link": "https://s3.castbox.fm/60/b4/54/e4243a4f31870cd4d1251d69a1.mp4",
+    "last_title": "اپیزود بیست و هفتم / دست درازی به قوانین طبیعت توسط ارباب",
+    "max_length": 33,
+    "median_length": 15,
+    "min_length": 14,
+    "play": [
+      {
+        "a": "https://s3.castbox.fm/60/b4/54/e4243a4f31870cd4d1251d69a1.mp4",
+        "at": "2022-02-16T17:33:42Z",
+        "i": "https://s3.castbox.fm/c6/a8/51/670e3c49ff9605e0c100b5c59a.jpg",
+        "t": "اپیزود بیست و هفتم / دست درازی به قوانین طبیعت توسط ارباب"
+      },
+      {
+        "a": "https://s3.castbox.fm/19/e8/2c/9679f84f3183c3c0dd5d8f0c77.m4a",
+        "at": "2022-01-28T21:42:41Z",
+        "i": "https://s3.castbox.fm/19/b9/e8/406d32431787fd17be2cc5decc.jpg",
+        "t": "تولد مسیح / اپیزود بیست و ششم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/dd/e2/20/303f554c7991a9a80df5e3a6dd.m4a",
+        "at": "2022-01-28T21:41:38Z",
+        "i": "https://s3.castbox.fm/56/eb/df/85ca774c6a8b27e1c497213219.jpg",
+        "t": "بودا و شیطان / اپیزود بیست و پنجم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/6f/3b/af/159cfb45648383ece5886e0ec2.m4a",
+        "at": "2022-01-28T21:41:20Z",
+        "i": "https://s3.castbox.fm/61/41/58/a5577642c28dae6e81c68de4e8.jpg",
+        "t": "حادثه وحشتناک در معدن / اپیزود بیست و چهارم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/b5/54/99/c70194488089eb8cec4d72647b.m4a",
+        "at": "2022-01-28T21:41:04Z",
+        "i": "https://s3.castbox.fm/a0/9f/29/60f3234669b0ff30a1c889eba9.jpg",
+        "t": "عذاب وجدان زوربا / اپیزود بیست و سوم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/4c/f7/ca/5e4d444598a4355ae865acf8d1.m4a",
+        "at": "2022-01-28T21:40:47Z",
+        "i": "https://s3.castbox.fm/7c/96/f6/61a0b842aaa23f229dfde44739.jpg",
+        "t": "ارباب هم دلش با بیوه زن / اپیزود بیست و دوم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/a0/ef/e7/0f195b481ca1a4565830390b7c.m4a",
+        "at": "2022-01-28T21:40:27Z",
+        "i": "https://s3.castbox.fm/00/c5/f5/09dfa6493794dad6caa7518424.jpg",
+        "t": "بیوه زن هوس انگیز / اپیزود بیست و یکم زوربای یونانی"
+      },
+      {
+        "a": "https://s3.castbox.fm/18/84/1e/0f3dda49418ab04c8c2736789f.m4a",
+        "at": "2022-01-28T21:40:06Z",
+        "i": "https://s3.castbox.fm/bf/47/4f/45b1ab49978a25ce34755d3f38.jpg",
+        "t": "ادامه نامه ارباب به دوستش در قفقاز / اپیزود بیستم زوربای یونانی"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2022-02-16T17:33:42Z",
+        "i": "https://s3.castbox.fm/c6/a8/51/670e3c49ff9605e0c100b5c59a.jpg",
+        "link": "https://s3.castbox.fm/60/b4/54/e4243a4f31870cd4d1251d69a1.mp4",
+        "title": "اپیزود بیست و هفتم / دست درازی به قوانین طبیعت توسط ارباب"
+      },
+      {
+        "at": "2022-01-28T21:42:41Z",
+        "i": "https://s3.castbox.fm/19/b9/e8/406d32431787fd17be2cc5decc.jpg",
+        "link": "https://s3.castbox.fm/19/e8/2c/9679f84f3183c3c0dd5d8f0c77.m4a",
+        "title": "تولد مسیح / اپیزود بیست و ششم زوربای یونانی"
+      },
+      {
+        "at": "2022-01-28T21:41:38Z",
+        "i": "https://s3.castbox.fm/56/eb/df/85ca774c6a8b27e1c497213219.jpg",
+        "link": "https://s3.castbox.fm/dd/e2/20/303f554c7991a9a80df5e3a6dd.m4a",
+        "title": "بودا و شیطان / اپیزود بیست و پنجم زوربای یونانی"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
+  },
   "ktab-told-asrayil-noshth-sadgh-zibaklam": {
     "avg_length": 36,
     "episodes": 42,
@@ -73812,6 +74212,95 @@
       0
     ],
     "status": "inactive"
+  },
+  "mhmd-nbi-por": {
+    "avg_length": 2,
+    "episodes": 28,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-01-13",
+    "first_year": 1398,
+    "last": "1398/12/01",
+    "last_at": "2020-02-20T05:35:23Z",
+    "last_link": "https://s3.castbox.fm/1f/8d/35/c5ee7a4e9e93042865efc57fd3.mp3",
+    "last_title": "خروج از شرایط با فعلی2",
+    "max_length": 10,
+    "median_length": 1,
+    "min_length": 1,
+    "play": [
+      {
+        "a": "https://s3.castbox.fm/1f/8d/35/c5ee7a4e9e93042865efc57fd3.mp3",
+        "at": "2020-02-20T05:35:23Z",
+        "t": "خروج از شرایط با فعلی2"
+      },
+      {
+        "a": "https://s3.castbox.fm/11/98/43/31c49e4cbbb86e47e07fe9e7ef.mp3",
+        "at": "2020-02-20T05:18:18Z",
+        "t": "ترس از انتقاد"
+      },
+      {
+        "a": "https://s3.castbox.fm/ed/49/5a/d4ee1a4cfd9b4cf6355113ad78.mp3",
+        "at": "2020-02-20T05:10:26Z",
+        "t": "ترس از فقر"
+      },
+      {
+        "a": "https://s3.castbox.fm/2c/90/b4/2760324b02bc06f291e0c9582f.mp3",
+        "at": "2020-02-20T05:08:37Z",
+        "t": "کاریزما"
+      },
+      {
+        "a": "https://s3.castbox.fm/69/0a/39/0cfe1f4c72a0c79e06edf52caf.mp3",
+        "at": "2020-02-20T05:06:17Z",
+        "t": "مار"
+      },
+      {
+        "a": "https://s3.castbox.fm/32/8d/70/21b8914264856eb24784afb56f.mp3",
+        "at": "2020-02-20T05:02:59Z",
+        "t": "حامی باشید"
+      },
+      {
+        "a": "https://s3.castbox.fm/30/d4/84/84aef44a92bd808186774488d3.mp3",
+        "at": "2020-02-20T05:00:52Z",
+        "t": "رقیب داری؟"
+      },
+      {
+        "a": "https://s3.castbox.fm/30/ce/ad/b262344f739e40ead81563766d.mp3",
+        "at": "2020-02-20T04:57:59Z",
+        "t": "تکنیک اثر نظاره گر"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-02-20T05:35:23Z",
+        "link": "https://s3.castbox.fm/1f/8d/35/c5ee7a4e9e93042865efc57fd3.mp3",
+        "title": "خروج از شرایط با فعلی2"
+      },
+      {
+        "at": "2020-02-20T05:18:18Z",
+        "link": "https://s3.castbox.fm/11/98/43/31c49e4cbbb86e47e07fe9e7ef.mp3",
+        "title": "ترس از انتقاد"
+      },
+      {
+        "at": "2020-02-20T05:10:26Z",
+        "link": "https://s3.castbox.fm/ed/49/5a/d4ee1a4cfd9b4cf6355113ad78.mp3",
+        "title": "ترس از فقر"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "mhmdhsin-tbatbayian-mhmdmhdi-mnsori": {
     "avg_length": 10,
@@ -79937,6 +80426,102 @@
     ],
     "status": "stopped"
   },
+  "msiraafrin": {
+    "avg_length": 36,
+    "episodes": 10,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2019-08-01",
+    "first_year": 1398,
+    "last": "1399/03/29",
+    "last_at": "2020-06-18T14:37:35Z",
+    "last_link": "https://hearthis.at/farshad.akhtarian/eeeee-eeeeee-eee-eeee-eee-eeeeee-eeeeee/",
+    "last_title": "فرمول سرنوشت ساز برای جلب اعتماد دیگران در مسیر موفقیت چیست؟",
+    "max_length": 48,
+    "median_length": 36,
+    "min_length": 22,
+    "play": [
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeeee-eeeeee-eee-eeee-eee-eeeeee-eeeeee/listen.mp3?s=mlT",
+        "at": "2020-06-18T14:37:35Z",
+        "i": "https://img.hearthis.at/3/2/8/_/uploads/9234557/image_track/4870405/w1400_h1400_q70_ptrue_v2_----cropped_1592491055823.jpg",
+        "t": "فرمول سرنوشت ساز برای جلب اعتماد دیگران در مسیر موفقیت چیست؟"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/ee-eeeeeee-eeee-eeeee/listen.mp3?s=SPo",
+        "at": "2020-05-31T14:54:09Z",
+        "i": "https://img.hearthis.at/8/3/2/_/uploads/9234557/image_track/4810568/w1400_h1400_q70_ptrue_v2_----cropped_1590936849238.jpg",
+        "t": "چگونه به استقلال مالی برسیم"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeee-ee-eee-ee-eeee-eee-e-eee-eeee-eeeee-eee/listen.mp3?s=jcy",
+        "at": "2020-05-03T16:32:39Z",
+        "t": "سه کاری که قبل از شروع کسب و کار باید انجام داد"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeeee-eeee-eeeeee-ee-eeeeeeeeeeeee/listen.mp3?s=kVQ",
+        "at": "2020-04-16T13:15:21Z",
+        "t": "تغییر عادات برای موفقیت در مسیرکارآفرینی"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeeee-eeeeeee-eeeee/listen.mp3?s=7Xx",
+        "at": "2019-12-10T18:45:46Z",
+        "i": "https://img.hearthis.at/2/9/3/_/uploads/9234557/image_track/4148235/w1400_h1400_q70_ptrue_v2_----cropped_1576005634392.jpg",
+        "t": "چگونه فریلنسر شویم؟ کسب درآمد از فریلنسینگ"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeeee-eeee-eeee-eeeeeeeee-eeeeee-eee-eeeeeeee/listen.mp3?s=Lyo",
+        "at": "2019-10-31T14:59:48Z",
+        "i": "https://img.hearthis.at/3/3/9/_/uploads/9234557/image_track/3951520/w1400_h1400_q70_ptrue_v2_----cropped_1572533988933.jpg",
+        "t": "چگونه برای شروع کارآفرینی آنلاین قدم برداریم؟ به همراه پریسا حاجی رحیمی بنیانگذار عمدکس"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/eeeeee-eeeee-eeee-eeee-eeeeeeee/listen.mp3?s=JRP",
+        "at": "2019-10-19T14:37:35Z",
+        "i": "https://img.hearthis.at/0/1/8/_/uploads/9234557/image_track/3888213/w1400_h1400_q70_ptrue_v2_----cropped_1571495855810.jpg",
+        "t": "مدیریت کلیدی ترین منبع استارتاپ"
+      },
+      {
+        "a": "https://hearthis.at/farshad.akhtarian/gx7j2dg8/listen.mp3?s=efw",
+        "at": "2019-08-29T17:02:09Z",
+        "t": "در هر شرایطی برای اهدافت بجنگ؛ به همراه وحید رجبلو"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-06-18T14:37:35Z",
+        "i": "https://img.hearthis.at/3/2/8/_/uploads/9234557/image_track/4870405/w1400_h1400_q70_ptrue_v2_----cropped_1592491055823.jpg",
+        "link": "https://hearthis.at/farshad.akhtarian/eeeee-eeeeee-eee-eeee-eee-eeeeee-eeeeee/",
+        "title": "فرمول سرنوشت ساز برای جلب اعتماد دیگران در مسیر موفقیت چیست؟"
+      },
+      {
+        "at": "2020-05-31T14:54:09Z",
+        "i": "https://img.hearthis.at/8/3/2/_/uploads/9234557/image_track/4810568/w1400_h1400_q70_ptrue_v2_----cropped_1590936849238.jpg",
+        "link": "https://hearthis.at/farshad.akhtarian/ee-eeeeeee-eeee-eeeee/",
+        "title": "چگونه به استقلال مالی برسیم"
+      },
+      {
+        "at": "2020-05-03T16:32:39Z",
+        "link": "https://hearthis.at/farshad.akhtarian/eeee-ee-eee-ee-eeee-eee-e-eee-eeee-eeeee-eee/",
+        "title": "سه کاری که قبل از شروع کسب و کار باید انجام داد"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
+  },
   "msnoi-khoani": {
     "avg_gap_days": 13.4,
     "avg_length": 66,
@@ -80315,6 +80900,106 @@
       0
     ],
     "status": "active"
+  },
+  "mtro-bang": {
+    "avg_length": 4,
+    "episodes": 28,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-01-22",
+    "first_year": 1398,
+    "last": "1399/05/19",
+    "last_at": "2020-08-09T00:50:09Z",
+    "last_link": "https://shenoto.com/album/podcast/130370/پادكست مترو بانگ - ✔انعقاد تفاهم نامه تامين بخشي از منابع مالي خط 10 مترو با منطقه 22 ✔تلاتش براي تكميل هر چه سريع تر پايانه اكباتان",
+    "last_title": "پادكست مترو بانگ - ✔انعقاد تفاهم نامه تامين بخشي از منابع مالي خط 10 مترو با منطقه 22 ✔تلاتش براي تكميل هر چه سريع تر پايانه اكباتان",
+    "max_length": 6,
+    "median_length": 3,
+    "min_length": 1,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bd685b4a-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-08-09T00:50:09Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔انعقاد تفاهم نامه تامين بخشي از منابع مالي خط 10 مترو با منطقه 22 ✔تلاتش براي تكميل هر چه سريع تر پايانه اكباتان"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bd319377-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-07-31T23:34:27Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔رونمايي از سامانه آنلاين تامين كنندگان تائيد شده مترو ✔اوراق مشاركت سال 98 مترو منتشر شد ✔انتصاب سرپرست جديد شركت توسعه مجتمع هاي ايستگاهي م"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bd0ccc76-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-07-25T00:11:28Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔شهردار تهران در مراسم بهره برداري از 2 رام قطار : كاهش وابستگي به خارج براي تامين واگن يك مسير راهبردي است✔برگزاري نشست فصلي اتحاديه شركت ها"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bcfcb280-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-07-18T01:42:07Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔برگزاري مجمع سالانه شركت راه آهن شهري تهران وحومه ( مترو ) به رياست شهردار تهران ✔بهره برداري از دو رام قطار جديد با حضور شهردار تهران"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bcdba238-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-07-12T02:56:52Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔آغاز ساخت خط 10 مترو در نيمه دوم سال جاري ✔بهره برداري از 12 ايستگاه و 3 پست برق /ورود 2 رام قطار به ناوگان مترو"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bcaaac95-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-07-04T06:07:36Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ?مترو در هفته ای که گذشت .. ✔آغاز ساخت خط ۱۰ مترو تهران به زودی ✔ توسعه مجتمع های ایستگاهی بهترین روش تامین مالی برای توسعه خطوط مترو"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc8764cc-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-06-27T00:35:23Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔توسعه شرقى خط 4 در 3 فاز ✔اتمام مطالعات تحليل ريسک ورود سيلاب به كارگاه‌ها و ايستگاه‌هاى مترو"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc5bd255-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-06-20T05:37:10Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "t": "پادكست مترو بانگ - ✔ تكميل و تجهيز پايانه كلاهدوز ✔ مترو نيازمند استفاده از ابزارهاي حاكميتي تامين مالي است ✔ برنامه‌ريزى براي نصب و راه‌اندازى 158 دستگاه پله‌ب"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-08-09T00:50:09Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/130370/پادكست مترو بانگ - ✔انعقاد تفاهم نامه تامين بخشي از منابع مالي خط 10 مترو با منطقه 22 ✔تلاتش براي تكميل هر چه سريع تر پايانه اكباتان",
+        "title": "پادكست مترو بانگ - ✔انعقاد تفاهم نامه تامين بخشي از منابع مالي خط 10 مترو با منطقه 22 ✔تلاتش براي تكميل هر چه سريع تر پايانه اكباتان"
+      },
+      {
+        "at": "2020-07-31T23:34:27Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/100491/پادكست مترو بانگ - ✔رونمايي از سامانه آنلاين تامين كنندگان تائيد شده مترو ✔اوراق مشاركت سال 98 مترو منتشر شد ✔انتصاب سرپرست جديد شركت توسعه مجتمع هاي ايستگاهي متروي تهران",
+        "title": "پادكست مترو بانگ - ✔رونمايي از سامانه آنلاين تامين كنندگان تائيد شده مترو ✔اوراق مشاركت سال 98 مترو منتشر شد ✔انتصاب سرپرست جديد شركت توسعه مجتمع هاي ايستگاهي م"
+      },
+      {
+        "at": "2020-07-25T00:11:28Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/84fe15be-4459-4e6d-94ed-9f4d6ee02e2a/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/129734/پادكست مترو بانگ - ✔شهردار تهران در مراسم بهره برداري از 2 رام قطار : كاهش وابستگي به خارج براي تامين واگن يك مسير راهبردي است✔برگزاري نشست فصلي اتحاديه شركت هاي قطار شهري كشور و تشريح &quot; پروژه قطار ملي مترو &quot;",
+        "title": "پادكست مترو بانگ - ✔شهردار تهران در مراسم بهره برداري از 2 رام قطار : كاهش وابستگي به خارج براي تامين واگن يك مسير راهبردي است✔برگزاري نشست فصلي اتحاديه شركت ها"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "mzamir": {
     "avg_length": 5,
@@ -83233,6 +83918,195 @@
       0
     ],
     "status": "stopped"
+  },
+  "nmaish-soti-shano": {
+    "avg_length": 29,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2021-10-29",
+    "first_year": 1400,
+    "last": "1401/01/11",
+    "last_at": "2022-03-31T06:30:00Z",
+    "last_link": "https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-30T23_30_00-07_00",
+    "last_title": "Episode 9: دور دنیا در هشتاد روز",
+    "max_length": 121,
+    "median_length": 25,
+    "min_length": 19,
+    "play": [
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-30T23_30_00-07_00.mp3?_=1648710093.16035130",
+        "at": "2022-03-31T06:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_16033319.jpg",
+        "t": "Episode 9: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-29T23_24_49-07_00.mp3?_=1648621539.16033320",
+        "at": "2022-03-30T06:24:49Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_16033313.jpg",
+        "t": "Episode 8: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-08T15_30_00-08_00.mp3?_=1646755259.15996498",
+        "at": "2022-03-08T23:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15992108.jpg",
+        "t": "Episode 7: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-07T09_30_00-08_00.mp3?_=1646647258.15994151",
+        "at": "2022-03-07T17:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15992103.jpg",
+        "t": "Episode 6: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-05T15_38_36-08_00.mp3?_=1646523551.15992100",
+        "at": "2022-03-05T23:38:36Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15992099.jpg",
+        "t": "Episode 5: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-03T14_30_00-08_00.mp3?_=1646319687.15988743",
+        "at": "2022-03-03T22:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15986230.jpg",
+        "t": "Episode 4: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-03-01T21_33_00-08_00.mp3?_=1646199262.15986227",
+        "at": "2022-03-02T05:33:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15986220.jpg",
+        "t": "Episode 3: دور دنیا در هشتاد روز"
+      },
+      {
+        "a": "https://baqiatolah.podomatic.com/enclosure/2022-02-28T14_56_32-08_00.mp3?_=1646089032.15984082",
+        "at": "2022-02-28T22:56:32Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15984079.jpg",
+        "t": "Episode 2: دور دنیا در هشتاد روز"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2022-03-31T06:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_16033319.jpg",
+        "link": "https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-30T23_30_00-07_00",
+        "title": "Episode 9: دور دنیا در هشتاد روز"
+      },
+      {
+        "at": "2022-03-30T06:24:49Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_16033313.jpg",
+        "link": "https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-29T23_24_49-07_00",
+        "title": "Episode 8: دور دنیا در هشتاد روز"
+      },
+      {
+        "at": "2022-03-08T23:30:00Z",
+        "i": "https://assets.podomatic.net/ts/9e/7c/f9/baqiatolah/1400x1400_15992108.jpg",
+        "link": "https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-08T15_30_00-08_00",
+        "title": "Episode 7: دور دنیا در هشتاد روز"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
+  },
+  "nmigzarm-ksi-aasabm-ra-bh-hm-brizd": {
+    "avg_length": 21,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2023-05-14",
+    "first_year": 1402,
+    "last": "1402/02/25",
+    "last_at": "2023-05-15T14:05:46Z",
+    "last_link": "https://s3.castbox.fm/21/d7/34/99a6754c8ca4003dbf6fec1f6e.mp3",
+    "last_title": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۱۰ (آخر)",
+    "max_length": 39,
+    "median_length": 23,
+    "min_length": 9,
+    "play": [
+      {
+        "a": "https://s3.castbox.fm/21/d7/34/99a6754c8ca4003dbf6fec1f6e.mp3",
+        "at": "2023-05-15T14:05:46Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۱۰ (آخر)"
+      },
+      {
+        "a": "https://s3.castbox.fm/c8/db/88/3030494bddacb6f6812e5cf4ee.mp3",
+        "at": "2023-05-15T13:58:42Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۹ بخش ۲"
+      },
+      {
+        "a": "https://s3.castbox.fm/d6/6d/61/e29eec46c7aaacfbc1c754e214.mp3",
+        "at": "2023-05-15T13:57:37Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۹ بخش ۱"
+      },
+      {
+        "a": "https://s3.castbox.fm/cb/bd/72/956df445f8a2e3e0952ae0f734.mp3",
+        "at": "2023-05-15T13:56:43Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۸ بخش ۲"
+      },
+      {
+        "a": "https://s3.castbox.fm/90/5c/83/ca68ea4c71a7293c94cd7601a9.mp3",
+        "at": "2023-05-15T13:55:47Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۸"
+      },
+      {
+        "a": "https://s3.castbox.fm/4b/2d/f1/25c62a4396ba60e05e59855aba.mp3",
+        "at": "2023-05-15T13:55:09Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۷ بخش ۳"
+      },
+      {
+        "a": "https://s3.castbox.fm/87/eb/24/82f74b4d3ab66efcd077cc7682.mp3",
+        "at": "2023-05-15T13:54:15Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۷ بخش ۲"
+      },
+      {
+        "a": "https://s3.castbox.fm/46/f3/57/639cc94dfd961f49846a9c5003.mp3",
+        "at": "2023-05-15T13:53:16Z",
+        "t": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۷ بخش ۱"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2023-05-15T14:05:46Z",
+        "link": "https://s3.castbox.fm/21/d7/34/99a6754c8ca4003dbf6fec1f6e.mp3",
+        "title": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۱۰ (آخر)"
+      },
+      {
+        "at": "2023-05-15T13:58:42Z",
+        "link": "https://s3.castbox.fm/c8/db/88/3030494bddacb6f6812e5cf4ee.mp3",
+        "title": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۹ بخش ۲"
+      },
+      {
+        "at": "2023-05-15T13:57:37Z",
+        "link": "https://s3.castbox.fm/d6/6d/61/e29eec46c7aaacfbc1c754e214.mp3",
+        "title": "نمیگذارم کسی اعصابم را بهم بریزد - فصل ۹ بخش ۱"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "inactive"
   },
   "noaans": {
     "avg_length": 26,
@@ -86622,6 +87496,106 @@
     ],
     "status": "stopped"
   },
+  "papiros": {
+    "avg_length": 76,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-04-18",
+    "first_year": 1399,
+    "last": "1404/05/25",
+    "last_at": "2025-08-16T00:41:15Z",
+    "last_link": "https://papyruspodcast.ir/?p=594",
+    "last_title": "قسمت بیست و هفتم - از بازخوردت متشکرم",
+    "max_length": 126,
+    "median_length": 77,
+    "min_length": 40,
+    "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/689fd3aa66f126ae3f3150f2/media.mp3",
+        "at": "2025-08-16T00:41:15Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1755302754530-cc238e5f-45a9-44eb-ab35-7882d279924b.jpeg",
+        "t": "قسمت بیست و هفتم - از بازخوردت متشکرم"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/67d5c3904fe212e561bce293/media.mp3",
+        "at": "2025-03-15T18:14:37Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1742061627728-356e560c-bda1-490f-b835-dee87d2f94f9.jpeg",
+        "t": "قسمت بیست و ششم - گفتگوهای سرنوشت ساز"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/67b8df1219249d0c1abe0c07/media.mp3",
+        "at": "2025-02-22T09:26:14Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1740168345318-4c6fd88b-021e-4828-9489-65a0c76f0c56.jpeg",
+        "t": "قسمت بیست و پنجم - عادت مربی‌گری"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/674b618ba12aa442323f4309/media.mp3",
+        "at": "2024-11-30T19:03:36Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1732992706807-b971c6ed-98c6-4a66-838b-527e0c63e0eb.jpeg",
+        "t": "قسمت بیست و چهارم - بازیکن تیمی ایده‌آل"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/papyruspodcast.podbean.com%2F393d39e0-1041-3ed8-9685-849f3957607a/media.mp3",
+        "at": "2024-10-10T06:32:03Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/673fa354998cf05ebe1e1c90.png",
+        "t": "قسمت بیست و سوم - از خوب به عالی"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/papyruspodcast.podbean.com%2F7193d3c6-189b-3416-9721-fba39e279402/media.mp3",
+        "at": "2024-03-27T22:17:14Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/673fa354998cf05ebe1e1c91.png",
+        "t": "قسمت بیست و دوم - رهبر 360 درجه"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/papyruspodcast.podbean.com%2F8087aff0-7a7f-3ecd-a8ab-a05b092fa7b9/media.mp3",
+        "at": "2024-01-13T00:29:07Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/673fa354998cf05ebe1e1c92.png",
+        "t": "قسمت بیست و یکم - ده مقاله ای که از هاروارد باید بخوانید: رهبری"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/673fa351d17a686dfe186fb7/e/papyruspodcast.podbean.com%2Fc3f060fd-723a-3bd7-b3fa-32ec9d5d8b4f/media.mp3",
+        "at": "2023-09-20T21:44:54Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/673fa354998cf05ebe1e1c93.png",
+        "t": "قسمت بیستم - نوپای ناب"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2025-08-16T00:41:15Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1755302754530-cc238e5f-45a9-44eb-ab35-7882d279924b.jpeg",
+        "link": "https://papyruspodcast.ir/?p=594",
+        "title": "قسمت بیست و هفتم - از بازخوردت متشکرم"
+      },
+      {
+        "at": "2025-03-15T18:14:37Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1742061627728-356e560c-bda1-490f-b835-dee87d2f94f9.jpeg",
+        "link": "https://papyruspodcast.ir/?p=570",
+        "title": "قسمت بیست و ششم - گفتگوهای سرنوشت ساز"
+      },
+      {
+        "at": "2025-02-22T09:26:14Z",
+        "i": "https://assets.pippa.io/shows/673fa351d17a686dfe186fb7/1740168345318-4c6fd88b-021e-4828-9489-65a0c76f0c56.jpeg",
+        "link": "https://papyruspodcast.ir/",
+        "title": "قسمت بیست و پنجم - عادت مربی‌گری"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "active"
+  },
   "papkst": {
     "avg_length": 36,
     "episodes": 28,
@@ -89932,6 +90906,95 @@
       1
     ],
     "status": "active"
+  },
+  "podcast-aan-hjdh-nfr": {
+    "avg_length": 21,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2018-12-01",
+    "first_year": 1397,
+    "last": "1398/03/17",
+    "last_at": "2019-06-07T21:30:00Z",
+    "last_link": "https://share.transistor.fm/s/5689a183",
+    "last_title": "قسمت 27 – جناب قدّوس، آخرین عضو حروف حی (بخش ۴)",
+    "max_length": 24,
+    "median_length": 21,
+    "min_length": 18,
+    "play": [
+      {
+        "a": "https://media.transistor.fm/5689a183/1562250b.mp3",
+        "at": "2019-06-07T21:30:00Z",
+        "t": "قسمت 27 – جناب قدّوس، آخرین عضو حروف حی (بخش ۴)"
+      },
+      {
+        "a": "https://media.transistor.fm/71d08698/4305c356.mp3",
+        "at": "2019-05-31T21:30:00Z",
+        "t": "قسمت 26 – جناب قدّوس، آخرین عضو حروف حی (بخش ۳)"
+      },
+      {
+        "a": "https://media.transistor.fm/ced016a8/0539b54a.mp3",
+        "at": "2019-05-24T21:30:00Z",
+        "t": "قسمت ۲۵ - جناب قدّوس، آخرین عضو حروف حی (بخش ۲)"
+      },
+      {
+        "a": "https://media.transistor.fm/b61bbf73/da3024d2.mp3",
+        "at": "2019-05-17T21:30:00Z",
+        "t": "قسمت ۲۴ – جناب قدّوس، آخرین عضو حروف حی (بخش ۱)"
+      },
+      {
+        "a": "https://media.transistor.fm/8bd8f857/377204a6.mp3",
+        "at": "2019-05-10T21:30:00Z",
+        "t": "قسمت ۲۳ – کاتب وحی"
+      },
+      {
+        "a": "https://media.transistor.fm/06c06845/523d1f26.mp3",
+        "at": "2019-05-03T21:30:00Z",
+        "t": "قسمت ۲۲ – پسر دایی ملاحسین"
+      },
+      {
+        "a": "https://media.transistor.fm/b4d6efe1/afc1d92a.mp3",
+        "at": "2019-04-26T21:30:00Z",
+        "t": "قسمت ۲۱ – ملا محمّد حسن بشرویه‌ای"
+      },
+      {
+        "a": "https://media.transistor.fm/ed97c8f6/12a8e6b3.mp3",
+        "at": "2019-04-19T21:30:00Z",
+        "t": "قسمت ۲۰ – نیمه‌ی تاریک ماه"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2019-06-07T21:30:00Z",
+        "link": "https://share.transistor.fm/s/5689a183",
+        "title": "قسمت 27 – جناب قدّوس، آخرین عضو حروف حی (بخش ۴)"
+      },
+      {
+        "at": "2019-05-31T21:30:00Z",
+        "link": "https://share.transistor.fm/s/71d08698",
+        "title": "قسمت 26 – جناب قدّوس، آخرین عضو حروف حی (بخش ۳)"
+      },
+      {
+        "at": "2019-05-24T21:30:00Z",
+        "link": "https://share.transistor.fm/s/ced016a8",
+        "title": "قسمت ۲۵ - جناب قدّوس، آخرین عضو حروف حی (بخش ۲)"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "podcast-aanalog": {
     "avg_length": 14,
@@ -93806,8 +94869,8 @@
       0,
       0,
       0,
-      4,
-      41,
+      6,
+      39,
       37
     ],
     "status": "active"
@@ -99226,6 +100289,106 @@
     ],
     "status": "active"
   },
+  "podcast-farsi-paddaro-poddarou": {
+    "avg_length": 42,
+    "episodes": 26,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-07-07",
+    "first_year": 1399,
+    "last": "1402/03/21",
+    "last_at": "2023-06-11T13:51:47Z",
+    "last_link": "https://shenoto.com/album/podcast/199474/S03E08 - Supplement (مکمل)",
+    "last_title": "S03E08 - Supplement (مکمل)",
+    "max_length": 69,
+    "median_length": 42,
+    "min_length": 18,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/b9f3f5a3-0856-11ee-9efa-0242ac170003.mp3",
+        "at": "2023-06-11T13:51:47Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/5eb63b9d-6ea7-4e95-b168-59d202b0c502/cover/3000.jpg",
+        "t": "S03E08 - Supplement (مکمل)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/685e96c2-f4bb-11ed-9efa-0242ac170003.mp3",
+        "at": "2023-05-17T15:02:06Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/de523b1f-00ae-4b64-a73e-96e25f6b2eb3/cover/3000.jpg",
+        "t": "S03E07 - Maturity (بلوغ)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/23e010d4-d86a-11ed-9efa-0242ac170003.mp3",
+        "at": "2023-04-11T14:09:49Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/1b13c170-0e3c-4637-9c92-ed0cb7c2ad8a/cover/3000.jpg",
+        "t": "S03E06 - Delicious Disease (بیماری خوشمزگی)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/25c6b246-a2b4-11ed-b216-0242ac160003.mp3",
+        "at": "2023-02-02T04:43:32Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bb76bf49-ccd2-4113-a983-3148346ab2e8/cover/3000.jpg",
+        "t": "S03E05 - A Miracle Named Color  (معجزه ای به نام رنگ)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c17c6cc4-851d-11ed-a159-0242ac130003.mp3",
+        "at": "2022-12-26T13:03:56Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/1ca0aacd-0ffe-467b-b7e7-19e3525ccc12/cover/3000.jpg",
+        "t": "S03E04 - Big Taboo (تابوی بزرگ)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/451c97cc-6b2f-11ed-ba1d-0242ac130003.mp3",
+        "at": "2022-11-23T13:03:48Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/d6e8caf6-665e-4fb0-b098-fa300144b7cc/cover/3000.jpg",
+        "t": "S03E03-Gharib’s Life(زندگی قریب)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bd3fb2a4-e7b1-11ec-92c2-0242ac130005.mp3",
+        "at": "2022-06-09T05:05:11Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/0009de7c-9ed5-4034-8ecc-26fe68768892/cover/3000.jpg",
+        "t": "S03E02 -Misophonia (میسوفونیا)"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/09ccba6f-c15f-11ec-92c2-0242ac130005.mp3",
+        "at": "2022-04-21T10:37:27Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/147275fa-f134-4943-bd00-57ded96b3c43/cover/3000.jpg",
+        "t": "S03E01 -The Halo of Light  (هاله نور)"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2023-06-11T13:51:47Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/5eb63b9d-6ea7-4e95-b168-59d202b0c502/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/199474/S03E08 - Supplement (مکمل)",
+        "title": "S03E08 - Supplement (مکمل)"
+      },
+      {
+        "at": "2023-05-17T15:02:06Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/de523b1f-00ae-4b64-a73e-96e25f6b2eb3/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/195923/S03E07 - Maturity (بلوغ)",
+        "title": "S03E07 - Maturity (بلوغ)"
+      },
+      {
+        "at": "2023-04-11T14:09:49Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/1b13c170-0e3c-4637-9c92-ed0cb7c2ad8a/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/191059/S03E06 - Delicious Disease (بیماری خوشمزگی)",
+        "title": "S03E06 - Delicious Disease (بیماری خوشمزگی)"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "inactive"
+  },
   "podcast-farsi-padok": {
     "avg_length": 24,
     "episodes": 13,
@@ -102810,6 +103973,106 @@
       0
     ],
     "status": "active"
+  },
+  "podcast-hioa": {
+    "avg_length": 16,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2021-10-28",
+    "first_year": 1400,
+    "last": "1400/10/14",
+    "last_at": "2022-01-04T19:01:05Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1cgvdv",
+    "last_title": "سه شنبه ها با موری قسمت آخر",
+    "max_length": 28,
+    "median_length": 15,
+    "min_length": 3,
+    "play": [
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45693823/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2022-0-4%2F240727385-44100-2-d691c359c2465.mp3",
+        "at": "2022-01-04T19:01:05Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1641322839076-bdfffd9b4f93b.jpg",
+        "t": "سه شنبه ها با موری قسمت آخر"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45605110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2022-0-2%2F240428708-44100-2-15e9633724a38.mp3",
+        "at": "2022-01-02T20:59:27Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1641157134996-22869e02ad205.jpg",
+        "t": "چهاردهمین سه شنبه :                                خداحافظی👋🏽😓"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45491832/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-11-30%2F240031441-44100-2-948add527893d.mp3",
+        "at": "2021-12-30T17:16:24Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640884541198-7d5523fca8228.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۵"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45409025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-11-28%2F239741283-44100-2-ac5da682b64fa.mp3",
+        "at": "2021-12-28T15:34:12Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640705633593-24e8ad868d50e.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۴"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45342333/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-11-26%2F239508011-44100-2-00f6aaa9ec478.mp3",
+        "at": "2021-12-26T19:03:25Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640545400779-b09f6cfaf50f6.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۳"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45252085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-11-23%2F239211546-44100-2-a0b10367326a5.mp3",
+        "at": "2021-12-23T16:46:56Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640278011991-39e39df8ee991.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۲"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45169316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-21%2F238917917-44100-2-46f59ac211ae8.m4a",
+        "at": "2021-12-21T18:19:05Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640110737451-c68d06e3041d6.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۱"
+      },
+      {
+        "a": "https://anchor.fm/s/718cd324/podcast/play/45077837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2021-11-19%2F238578032-44100-2-832b3b9da6ee6.mp3",
+        "at": "2021-12-19T18:00:45Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1639936837720-423bb51c50149.jpg",
+        "t": "سه شنبه ها با موری قسمت ۲۰"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2022-01-04T19:01:05Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1641322839076-bdfffd9b4f93b.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1cgvdv",
+        "title": "سه شنبه ها با موری قسمت آخر"
+      },
+      {
+        "at": "2022-01-02T20:59:27Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1641157134996-22869e02ad205.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1ce8pm",
+        "title": "چهاردهمین سه شنبه :                                خداحافظی👋🏽😓"
+      },
+      {
+        "at": "2021-12-30T17:16:24Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/18950545/18950545-1640884541198-7d5523fca8228.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1caq5o",
+        "title": "سه شنبه ها با موری قسمت ۲۵"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "podcast-hirbd-o-hrms": {
     "avg_length": 31,
@@ -118090,6 +119353,106 @@
     ],
     "status": "active"
   },
+  "radio-aaghosh": {
+    "avg_length": 7,
+    "episodes": 37,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2021-02-09",
+    "first_year": 1399,
+    "last": "1404/06/07",
+    "last_at": "2025-08-29T19:08:20Z",
+    "last_link": "https://shenoto.com/album/podcast/409604/کتاب صوتی جستارهایی در باب عشق اپیزود نهم: زیبایی",
+    "last_title": "کتاب صوتی جستارهایی در باب عشق اپیزود نهم: زیبایی",
+    "max_length": 19,
+    "median_length": 6,
+    "min_length": 2,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/87032317-850b-11f0-b314-0242ac120014.mp3",
+        "at": "2025-08-29T19:08:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/f741dd99-051c-4ccf-afa7-1df986451af7/cover/3000.jpg",
+        "t": "کتاب صوتی جستارهایی در باب عشق اپیزود نهم: زیبایی"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/67a768b1-7d2c-11f0-b314-0242ac120014.mp3",
+        "at": "2025-08-19T18:43:31Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/ce6f5f43-6aa0-4de2-8f93-24a3d1a7de02/cover/3000.jpg",
+        "t": "کتاب صوتی جستارهایی در باب عشق اپیزود هشتم: عشق و لیبرالیسم"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/72c05f98-7857-11f0-b314-0242ac120014.mp3",
+        "at": "2025-08-13T15:09:03Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/c754afd6-f7a9-4131-8044-f770dad562b9/cover/3000.jpg",
+        "t": "کتاب صوتی جستارهایی در باب عشق اپیزود هفتم: نکته های اشتباه"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/75288bb3-1a0a-11f0-b314-0242ac120014.mp3",
+        "at": "2025-04-15T15:01:06Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/d004fac3-fe71-458c-a507-a4e2ff5f3fd3/cover/3000.jpg",
+        "t": "کتاب صوتی جستارهایی در باب عشق اپیزود ششم: مارکسیسم"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/696eb1aa-124c-11f0-b314-0242ac120014.mp3",
+        "at": "2025-04-05T18:33:04Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/1464f799-5920-4881-8553-34254c159e7a/cover/3000.jpg",
+        "t": "کتاب صوتی جستارهایی در باب عشق اپیزود پنجم: ذهن و جسم"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/180c67b1-e489-11ef-a5a2-0242ac120014.mp3",
+        "at": "2025-02-06T12:51:33Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/8301ce5e-3bc2-4899-99eb-2a1e6c62faf4/cover/3000.jpg",
+        "t": "کتاب صوتی جستار هایی درباب عشق اپیزودم چهارم: اصالت:"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/ef9ff0bc-5282-11ef-bba9-0242ac120015.mp3",
+        "at": "2024-08-04T16:59:39Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/94ea02e7-9dcd-4587-95ce-a9a79e5392aa/cover/3000.jpg",
+        "t": "کتاب صوتی جستار هایی درباب عشق اپیزودم سوم:مفهوم نهفته اغواگری"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/846b4831-50f4-11ef-bba9-0242ac120015.mp3",
+        "at": "2024-08-02T17:27:39Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/e412c08a-c18f-4b89-bd26-4f28af613d2e/cover/3000.jpg",
+        "t": "کتاب جستارهایی درباب عشق اپیزود دوم"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2025-08-29T19:08:20Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/f741dd99-051c-4ccf-afa7-1df986451af7/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/409604/کتاب صوتی جستارهایی در باب عشق اپیزود نهم: زیبایی",
+        "title": "کتاب صوتی جستارهایی در باب عشق اپیزود نهم: زیبایی"
+      },
+      {
+        "at": "2025-08-19T18:43:31Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/ce6f5f43-6aa0-4de2-8f93-24a3d1a7de02/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/382481/کتاب صوتی جستارهایی در باب عشق اپیزود هشتم: عشق و لیبرالیسم",
+        "title": "کتاب صوتی جستارهایی در باب عشق اپیزود هشتم: عشق و لیبرالیسم"
+      },
+      {
+        "at": "2025-08-13T15:09:03Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/c754afd6-f7a9-4131-8044-f770dad562b9/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/364410/کتاب صوتی جستارهایی در باب عشق اپیزود هفتم: نکته های اشتباه",
+        "title": "کتاب صوتی جستارهایی در باب عشق اپیزود هفتم: نکته های اشتباه"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "active"
+  },
   "radio-aahng-sfr": {
     "avg_length": 36,
     "episodes": 69,
@@ -119830,6 +121193,106 @@
       0
     ],
     "status": "active"
+  },
+  "radio-dad": {
+    "avg_length": 25,
+    "episodes": 28,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2019-08-11",
+    "first_year": 1398,
+    "last": "1399/07/29",
+    "last_at": "2020-10-20T08:24:38Z",
+    "last_link": "https://shenoto.com/album/podcast/135252/رادیو داد، دایره - dayereE05",
+    "last_title": "رادیو داد، دایره - dayereE05",
+    "max_length": 108,
+    "median_length": 12,
+    "min_length": 6,
+    "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/c01b4128-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-10-20T08:24:38Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/c8fc80a9-d0d1-463c-9fa9-bead136c8138/cover/3000.jpg",
+        "t": "رادیو داد، دایره - dayereE05"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc23330d-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-25T04:17:12Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - امنیت زیست محیطی"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc20375c-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-19T14:25:22Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - مصاحبه"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc1fbd82-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-19T07:30:28Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - فراز و فرود یک قانون"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc1c6448-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-15T08:39:48Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - کارگران زن، یک کار و چندین مصیبت"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc1c6321-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-15T08:33:15Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - در جست جوی عدالت"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc1a5db3-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-12T02:34:47Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا"
+      },
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/bc1a5a37-2127-11ec-9090-0242ac120005.mp3",
+        "at": "2020-05-12T02:13:03Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "t": "بدون تاریخ ، بدون امضا - زنجیرهای خود را حس کنید."
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-10-20T08:24:38Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/c8fc80a9-d0d1-463c-9fa9-bead136c8138/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/135252/رادیو داد، دایره - dayereE05",
+        "title": "رادیو داد، دایره - dayereE05"
+      },
+      {
+        "at": "2020-05-25T04:17:12Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/128043/بدون تاریخ ، بدون امضا - امنیت زیست محیطی",
+        "title": "بدون تاریخ ، بدون امضا - امنیت زیست محیطی"
+      },
+      {
+        "at": "2020-05-19T14:25:22Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/bd9970c2-6d46-44c7-9025-f41634aec19e/cover/3000.jpg",
+        "link": "https://shenoto.com/album/podcast/127855/بدون تاریخ ، بدون امضا - مصاحبه",
+        "title": "بدون تاریخ ، بدون امضا - مصاحبه"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "radio-dastan": {
     "avg_gap_days": 78.0,
@@ -139034,6 +140497,95 @@
       0
     ],
     "status": "active"
+  },
+  "sdai-shhrond": {
+    "avg_length": 15,
+    "episodes": 27,
+    "eps_365": 0,
+    "eps_90": 0,
+    "first_at": "2020-03-15",
+    "first_year": 1398,
+    "last": "1399/01/27",
+    "last_at": "2020-04-15T18:14:52Z",
+    "last_link": "https://s3.castbox.fm/47/da/c3/ec07c24781993af37cc419e5ce.mp3",
+    "last_title": "صدای شهروند -چهارشنبه 27 فروردین 1399",
+    "max_length": 21,
+    "median_length": 15,
+    "min_length": 8,
+    "play": [
+      {
+        "a": "https://s3.castbox.fm/47/da/c3/ec07c24781993af37cc419e5ce.mp3",
+        "at": "2020-04-15T18:14:52Z",
+        "t": "صدای شهروند -چهارشنبه 27 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/90/e7/a3/ddb7214ae5adf56f5b8c06fdf0.mp3",
+        "at": "2020-04-13T19:12:06Z",
+        "t": "صدای شهروند -دوشنبه 25 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/7c/c3/5a/8da961414b86ea8eac68fe1b2d.mp3",
+        "at": "2020-04-12T19:10:07Z",
+        "t": "صدای شهروند -یکشنبه 24 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/cd/44/62/be6c61432d853350b4a994bf4e.mp3",
+        "at": "2020-04-11T18:42:02Z",
+        "t": "صدای شهروند -شنبه 23 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/28/9e/51/ad43be47d1942862b6012d0904.mp3",
+        "at": "2020-04-10T18:34:33Z",
+        "t": "صدای شهروند -جمعه 22 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/cf/15/2f/6aa42e41e2b990524aa187a190.mp3",
+        "at": "2020-04-08T19:26:27Z",
+        "t": "صدای شهروند -چهارشنبه 20 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/3f/ba/7b/8368ea49a681ce9ff49a0aed7b.mp3",
+        "at": "2020-04-07T18:59:03Z",
+        "t": "صدای شهروند -سه شنبه 19 فروردین 1399"
+      },
+      {
+        "a": "https://s3.castbox.fm/84/8e/7a/cac1e3442b840abd00f2ec30b8.mp3",
+        "at": "2020-04-05T19:49:01Z",
+        "t": "صدای شهروند - یکشنبه 17 فروردین 1399"
+      }
+    ],
+    "recent": [
+      {
+        "at": "2020-04-15T18:14:52Z",
+        "link": "https://s3.castbox.fm/47/da/c3/ec07c24781993af37cc419e5ce.mp3",
+        "title": "صدای شهروند -چهارشنبه 27 فروردین 1399"
+      },
+      {
+        "at": "2020-04-13T19:12:06Z",
+        "link": "https://s3.castbox.fm/90/e7/a3/ddb7214ae5adf56f5b8c06fdf0.mp3",
+        "title": "صدای شهروند -دوشنبه 25 فروردین 1399"
+      },
+      {
+        "at": "2020-04-12T19:10:07Z",
+        "link": "https://s3.castbox.fm/7c/c3/5a/8da961414b86ea8eac68fe1b2d.mp3",
+        "title": "صدای شهروند -یکشنبه 24 فروردین 1399"
+      }
+    ],
+    "recent_30d": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "stopped"
   },
   "sdai-slamt": {
     "avg_gap_days": 12.1,
