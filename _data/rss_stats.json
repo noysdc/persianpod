@@ -13668,21 +13668,27 @@
     "status": "stopped"
   },
   "atima": {
-    "avg_gap_days": 20.9,
+    "avg_gap_days": 20.2,
     "avg_length": 19,
-    "episodes": 28,
-    "eps_365": 18,
-    "eps_90": 4,
+    "episodes": 29,
+    "eps_365": 19,
+    "eps_90": 5,
     "first_at": "2022-11-03",
     "first_year": 1401,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T16:36:59Z",
-    "last_link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/b29f9f05-0e92-4d04-ac85-2319aeeb52a5/play.mp3?v=1",
-    "last_title": "خراسان| از پاریس کوچولو تا شهر کاج ها",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T16:38:19Z",
+    "last_link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/dc866b78-9570-4dde-88a9-1863e9db493a/play.mp3?v=1",
+    "last_title": "برای قدردرانی",
     "max_length": 48,
-    "median_length": 17,
-    "min_length": 5,
+    "median_length": 16,
+    "min_length": 4,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/dc866b78-9570-4dde-88a9-1863e9db493a/play.mp3?v=1",
+        "at": "2026-12-19T16:38:19Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/dc866b78-9570-4dde-88a9-1863e9db493a/artwork.jpg?v=1",
+        "t": "برای قدردرانی"
+      },
       {
         "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/b29f9f05-0e92-4d04-ac85-2319aeeb52a5/play.mp3?v=1",
         "at": "2026-12-12T16:36:59Z",
@@ -13724,15 +13730,15 @@
         "at": "2026-08-22T17:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/385e8c08-8423-4e30-8d7a-d22276b1794e/artwork.jpg?v=1",
         "t": "خراسان شمالی و طبیعت و مردمش"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/b8b089b8-ee02-4aae-8cb1-ac6f8b2dfa2c/play.mp3?v=1",
-        "at": "2026-08-15T17:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/b8b089b8-ee02-4aae-8cb1-ac6f8b2dfa2c/artwork.jpg?v=1",
-        "t": "مازندران - گلستان |همسایگان خزر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T16:38:19Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/dc866b78-9570-4dde-88a9-1863e9db493a/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/dc866b78-9570-4dde-88a9-1863e9db493a/play.mp3?v=1",
+        "title": "برای قدردرانی"
+      },
       {
         "at": "2026-12-12T16:36:59Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/b29f9f05-0e92-4d04-ac85-2319aeeb52a5/artwork.jpg?v=1",
@@ -13744,12 +13750,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/7fab7d97-2724-4f7e-b02c-836cbe1f746b/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/7fab7d97-2724-4f7e-b02c-836cbe1f746b/play.mp3?v=1",
         "title": "خراسان جنوبی و شهرهاش"
-      },
-      {
-        "at": "2026-11-28T17:41:36Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/4ba72c29-7f73-4143-9687-64cd923601c8/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/4ba72c29-7f73-4143-9687-64cd923601c8/play.mp3?v=1",
-        "title": "خراسان جنوبی و طبیعت و مردمش"
       }
     ],
     "recent_30d": [
@@ -13764,7 +13764,7 @@
       3,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
@@ -62131,8 +62131,8 @@
       62,
       57,
       58,
-      67,
-      85
+      68,
+      84
     ],
     "status": "active"
   },
