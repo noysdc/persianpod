@@ -53308,19 +53308,25 @@
   "junoonpodcast": {
     "avg_gap_days": 7.0,
     "avg_length": 80,
-    "episodes": 97,
-    "eps_365": 22,
-    "eps_90": 8,
+    "episodes": 98,
+    "eps_365": 23,
+    "eps_90": 9,
     "first_at": "2020-05-20",
     "first_year": 1399,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T18:26:12Z",
-    "last_link": "https://junoonpodcast.com/episode97/",
-    "last_title": "97- جنون ادواری | حسین یاسی‌پور؛ دخترکشی در قلب پنسیلوانیا",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T18:35:01Z",
+    "last_link": "https://junoonpodcast.com/episode98/",
+    "last_title": "98- جنون ادواری | الی سخایی؛ امپراتور ایرانی تابلوهای تقلبی",
     "max_length": 135,
     "median_length": 65,
     "min_length": 38,
     "play": [
+      {
+        "a": "https://media.blubrry.com/_17/dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77150912/episode.mp3",
+        "at": "2026-12-19T18:35:01Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bdf966c125a35365a2a73036de6fd231.jpg",
+        "t": "98- جنون ادواری | الی سخایی؛ امپراتور ایرانی تابلوهای تقلبی"
+      },
       {
         "a": "https://media.blubrry.com/_17/dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76994360/ye08_podcast.mp3",
         "at": "2026-12-11T18:26:12Z",
@@ -53362,15 +53368,15 @@
         "at": "2026-10-02T17:00:03Z",
         "i": "https://junoonpodcast.com/wp-content/uploads/2026/10/junoon-e91-feed-artwork-4558c2b32b.jpg",
         "t": "۹۱- شـبــکه تـاریـک (پـایـان؛ عملیـات تـروجـان شیـلــد)"
-      },
-      {
-        "a": "https://media.blubrry.com/_17/dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76366172/e90_nc_128kb.mp3",
-        "at": "2026-09-25T17:45:48Z",
-        "i": "https://junoonpodcast.com/wp-content/uploads/2026/09/junoon-e90-feed-artwork-42d2401ec3.jpg",
-        "t": "۹۰- شـبــکه تـاریـک (سوم؛ مـایکــروسافـت)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T18:35:01Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bdf966c125a35365a2a73036de6fd231.jpg",
+        "link": "https://junoonpodcast.com/episode98/",
+        "title": "98- جنون ادواری | الی سخایی؛ امپراتور ایرانی تابلوهای تقلبی"
+      },
       {
         "at": "2026-12-11T18:26:12Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3218d96b2588ceb116d7fa37cc45133c.jpg",
@@ -53382,12 +53388,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5fa07c8ae993619531b07536c08a6fa4.jpg",
         "link": "https://junoonpodcast.com/episode96/",
         "title": "۹۶- خون تلخ (پایان؛ جان و جیم لینچ)"
-      },
-      {
-        "at": "2026-11-26T17:17:00Z",
-        "i": "https://junoonpodcast.com/wp-content/uploads/2026/11/episode95-cover.jpg",
-        "link": "https://junoonpodcast.com/episode95/",
-        "title": "۹۵- خون تلخ (چهارم؛ یان پرکینز)"
       }
     ],
     "recent_30d": [
@@ -53402,7 +53402,7 @@
       2,
       2,
       2,
-      4
+      5
     ],
     "status": "active"
   },
