@@ -108277,7 +108277,7 @@
     "avg_length": 64,
     "episodes": 144,
     "eps_365": 20,
-    "eps_90": 5,
+    "eps_90": 4,
     "first_at": "2020-11-13",
     "first_year": 1399,
     "last": "1405/09/28",
@@ -108366,8 +108366,8 @@
       3,
       4,
       2,
-      2,
-      2,
+      3,
+      1,
       2,
       1
     ],
@@ -124043,21 +124043,27 @@
     "status": "active"
   },
   "radio-ghsh-kodk": {
-    "avg_gap_days": 11.9,
+    "avg_gap_days": 11.1,
     "avg_length": 8,
     "episodes": 259,
-    "eps_365": 16,
-    "eps_90": 14,
+    "eps_365": 17,
+    "eps_90": 15,
     "first_at": "2018-07-17",
     "first_year": 1397,
     "last": "1405/09/28",
-    "last_at": "2026-12-19T15:46:08Z",
-    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/19b87d7d-7983-46c0-ba35-d5394708c6f6/play.mp3?v=1",
-    "last_title": "زاغی باهوشه",
+    "last_at": "2026-12-19T17:00:09Z",
+    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1",
+    "last_title": "دکتر که ترس نداره",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1",
+        "at": "2026-12-19T17:00:09Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/4283c78b-8a28-4848-a0bd-99dd63ea22b3/artwork.jpg?v=1",
+        "t": "دکتر که ترس نداره"
+      },
       {
         "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/19b87d7d-7983-46c0-ba35-d5394708c6f6/play.mp3?v=1",
         "at": "2026-12-19T15:46:08Z",
@@ -124099,15 +124105,15 @@
         "at": "2026-12-19T15:33:58Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/90126659-9eae-41c7-86f6-9489df569805/artwork.jpg?v=1",
         "t": "توپ قرمز قورقوری"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2c8d6811-364d-4b2d-ab19-a3ee891bffa3/play.mp3?v=1",
-        "at": "2026-12-19T15:33:08Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/2c8d6811-364d-4b2d-ab19-a3ee891bffa3/artwork.jpg?v=1",
-        "t": "عزاداری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T17:00:09Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/4283c78b-8a28-4848-a0bd-99dd63ea22b3/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1",
+        "title": "دکتر که ترس نداره"
+      },
       {
         "at": "2026-12-19T15:46:08Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/19b87d7d-7983-46c0-ba35-d5394708c6f6/artwork.jpg?v=1",
@@ -124119,12 +124125,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/play.mp3?v=1",
         "title": "لوبیای من"
-      },
-      {
-        "at": "2026-12-19T15:44:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/9edfab6d-c18f-41dc-ae3f-46be967274dc/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/9edfab6d-c18f-41dc-ae3f-46be967274dc/play.mp3?v=1",
-        "title": "گلفروشی اکبر آقا"
       }
     ],
     "recent_30d": [
@@ -124139,7 +124139,7 @@
       0,
       0,
       0,
-      14
+      15
     ],
     "status": "active"
   },
@@ -131929,8 +131929,8 @@
       3,
       4,
       6,
-      8,
-      10
+      9,
+      9
     ],
     "status": "active"
   },
@@ -141846,7 +141846,7 @@
       {
         "a": "https://anchor.fm/s/101e050f4/podcast/play/131770491/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F812fa7c0-61c5-6d2a-d615-0f3db70e0e82.mp3",
         "at": "2026-12-19T16:06:33Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1797696351407-a89b511aff051.jpg",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1797698136430-f32798b6307c9.jpg",
         "t": "پادکست : یلدا ، امشب سماور روشن است،"
       },
       {
@@ -141895,7 +141895,7 @@
     "recent": [
       {
         "at": "2026-12-19T16:06:33Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1797696351407-a89b511aff051.jpg",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/43164453/43164453-1797698136430-f32798b6307c9.jpg",
         "link": "https://podcasters.spotify.com/pod/show/safir-seda/episodes/ep-e3ujqlr",
         "title": "پادکست : یلدا ، امشب سماور روشن است،"
       },
@@ -156425,7 +156425,7 @@
     "avg_length": 20,
     "episodes": 461,
     "eps_365": 258,
-    "eps_90": 92,
+    "eps_90": 91,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/09/28",
@@ -156514,8 +156514,8 @@
       8,
       11,
       31,
-      44,
-      34,
+      45,
+      33,
       23,
       35
     ],
