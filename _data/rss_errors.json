@@ -16,11 +16,11 @@
     "rss": "https://feeds.libsyn.com/419687/rss"
   },
   "aamozsh-aalmani-ba-doich-kst": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/deutschcast/feed/"
   },
   "aamozsh-blak-chin-o-kripto-ha": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/blockchain/feed/"
   },
   "aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla": {
@@ -32,7 +32,7 @@
     "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
   },
   "aamozsh-zban-anglisi-talk-stop": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
   },
   "aaoishn": {
@@ -47,16 +47,8 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa%d8%b9/feed/"
   },
-  "adaih-o-ziarat": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/feed/"
-  },
-  "ahl-bit-a": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa%d8%b9/feed/"
-  },
   "aistgah-mosighi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
   },
   "ajail-gp": {
@@ -72,7 +64,7 @@
     "rss": "https://mojtahedshabestari.ir/category/d2/maroof/feed/"
   },
   "archgap-padkst-mamari-aark-gp": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://rss.castbox.fm/everest/32bdd1efddbd44508c1889984d07120b.xml"
   },
   "ashgh-ziba": {
@@ -88,7 +80,7 @@
     "rss": "https://www.zahra-media.ir/category/%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C/%D8%B3%DB%8C%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D9%85%D9%88%D9%85%D9%86%DB%8C/feed/"
   },
   "atagh-ahia": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/otaghehya/feed/"
   },
   "az-no": {
@@ -232,7 +224,7 @@
     "rss": "https://www.alibehzadnia.com/audio/podcast.rss"
   },
   "iong-khoani": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/jung-khaani/feed/"
   },
   "khaharaneh-khoahranh": {
@@ -292,7 +284,7 @@
     "rss": "https://feeds.sounder.fm/16420/rss.xml"
   },
   "mami-ban": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/momyban/feed/"
   },
   "marktplatz-zban-aalmani-dr-aghtsad": {
@@ -312,7 +304,7 @@
     "rss": "http://podcaster.namlik.me/rss/42"
   },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
@@ -340,7 +332,7 @@
     "rss": "https://shenoto.net/service/api/feed/rezaeirad-rg"
   },
   "okaliom": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/planetarium/feed/"
   },
   "osl-nioz-soti": {
@@ -348,7 +340,7 @@
     "rss": "https://vaslnews.ir/archive/audio/feed"
   },
   "padkst-hkmt-khn-jhan-no": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
   },
   "piadh-ro": {
@@ -356,7 +348,7 @@
     "rss": "https://shenoto.net/service/api/feed/piadero"
   },
   "podcast-ailka": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
   },
   "podcast-farsi": {
@@ -400,7 +392,7 @@
     "rss": "https://ardeshirtayebi.com/feed/mvm/"
   },
   "podcast-mshorp": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/mashverpp/feed/"
   },
   "podcast-obmstr-plas": {
@@ -416,11 +408,11 @@
     "rss": "https://raahcast.ir/feed/podcast/"
   },
   "podcast-satori": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
   },
   "podcast-zist-ngah": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/zistnegah/feed/"
   },
   "podcast-zng-ansha": {
@@ -428,7 +420,7 @@
     "rss": "https://feeds.acast.com/public/shows/687c8b9cfd9acfeba4c91500"
   },
   "pzhoak-mahor": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/pejvakemahoor/feed/"
   },
   "radio-ainlait": {
@@ -464,7 +456,7 @@
     "rss": "https://feeds.libsyn.com/412298/rss"
   },
   "radio-oaj": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
@@ -472,11 +464,11 @@
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/tune/feed/"
   },
   "radio-tjrbh": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/tajrobeh/feed/"
   },
   "radioni": {
