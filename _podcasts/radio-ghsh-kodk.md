@@ -25,9 +25,9 @@ published: true
 امیدواریم از قصه‌ها لذت ببرید. قبل اینکه قصه‌ای رو برای کودکتون پخش کنید به گروه سنی قصه دقت کنید. رادیو قصه کودک خاله سمینا قصه شب قصه کودک کانال اصلی رادیو قصه قصه‌های کودکانه صوتی شب لالایی شب
 
 ## تازه‌ترین قسمت‌ها
-- [تیغ تیغو + قصه صوتی کودکانه](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/74bc1890-f21e-49c1-8540-887a8f022eae/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [لاکی حرف گوش نکن](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/49293b9a-7948-470c-86ba-429c45d05fbc/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [بادبادک قرمز](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/bfd4225d-eb5e-4a33-be3c-7e2104024770/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [زاغی باهوشه](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/19b87d7d-7983-46c0-ba35-d5394708c6f6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [لوبیای من](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [گلفروشی اکبر آقا](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/9edfab6d-c18f-41dc-ae3f-46be967274dc/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
