@@ -27,7 +27,6 @@ published: true
 كتب صوتية متنوعة هذا البودكاست بمجهود شخصي للتواصل Tur100@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [الإبداع الجاد](https://podeo.co){:target="_blank" rel="noopener"}
 - [كتاب النباهة والاستحمار |علي شريعتي](https://podeo.co){:target="_blank" rel="noopener"}
 - [كتاب الرمل- خورخي لويس بورخيس/ كتاب صوتي](https://podeo.co){:target="_blank" rel="noopener"}

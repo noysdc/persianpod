@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
-- [معرفی پادکست خارش ذهنی - برنج با موتور قرمز](https://shows.acast.com/statusmarried/episodes/6b22c3f798415c8790551e18){:target="_blank" rel="noopener"}
-- [جان انتونی واکر - جاسوس خطرناک - بخش دوم](https://shows.acast.com/statusmarried/episodes/6b242992fc957d9d5eb2e428){:target="_blank" rel="noopener"}
-- [جان انتونی واکر - جاسوس خطرناک - بخش اول](https://shows.acast.com/statusmarried/episodes/6b2428b59b45208f94ba1eb3){:target="_blank" rel="noopener"}
+- [آخرین هدیه -2026 - بخش بیست و دوم](https://shows.acast.com/statusmarried/episodes/6b2549fef96cf174f65749a6){:target="_blank" rel="noopener"}
+- [آخرین هدیه -2026 - بخش بیستم](https://shows.acast.com/statusmarried/episodes/6b2549b51c379582cc243768){:target="_blank" rel="noopener"}
+- [آخرین هدیه -2026 - بخش نوزدهم](https://shows.acast.com/statusmarried/episodes/6b254970fc957d9d5e4363ac){:target="_blank" rel="noopener"}
 
 ---
 
