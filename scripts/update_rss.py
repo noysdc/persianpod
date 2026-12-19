@@ -25,6 +25,7 @@ ERRORS = ROOT / "_data" / "rss_errors.json"
 WORKERS = 12                  # فیدها هم‌زمان گرفته می‌شوند (قبلاً پشت‌سرهم؛ اجرا ۸ تا ۱۱ دقیقه طول می‌کشید)
 PER_HOST = 3                  # حداکثر درخواست هم‌زمان به یک میزبان (acast، castbox و anchor دهها فید دارند)
 RETRY_EVERY_H = 6             # فید خراب فقط هر چند ساعت یک‌بار دوباره امتحان می‌شود (اجرای دستی همه را امتحان می‌کند)
+FEED_TIMEOUT_SECONDS = 180   # سقف زمان مستقل هر فید، شامل صفحه‌بندی و retryها
 # بعضی میزبان‌ها (Anchor، Audiya و…) به User-Agent ربات یا IP سرورهای ابری جواب ۴۰۳ می‌دهند؛
 # پس چند هویت را به‌ترتیب امتحان می‌کنیم.
 UAS = [
@@ -118,7 +119,7 @@ def item_desc(it):
     return ""
 
 
-def fetch(feed_url):
+def fetch(feed_url, deadline=None):
     """دریافت فید با چند User-Agent؛ خطای آخر با جزئیات برمی‌گردد.
     خطای دائمی (دامنه‌ی ناموجود، اتصال ردشده) فوراً قطع می‌شود؛ ۴۰۳/۴۰۴/۴۲۹/۵۰۳ فقط با User-Agent بعدی امتحان می‌شود،
     و تلاش دوباره با همان User-Agent فقط برای خطای موقت (تایم‌اوت، قطع اتصال، ۵۰۰) است."""
@@ -129,7 +130,10 @@ def fetch(feed_url):
                 "User-Agent": ua, "Accept": ACCEPT, "Accept-Encoding": "gzip",
                 "Accept-Language": "fa,en;q=0.8"})
             try:
-                with urllib.request.urlopen(req, timeout=30) as r:
+                remaining = deadline - time.monotonic() if deadline is not None else 30
+                if remaining <= 0:
+                    raise TimeoutError(f"feed exceeded {FEED_TIMEOUT_SECONDS}s time limit")
+                with urllib.request.urlopen(req, timeout=min(30, remaining)) as r:
                     data = r.read(20_000_000)
                     if (r.headers.get("Content-Encoding") or "").lower() == "gzip" or data[:2] == b"\x1f\x8b":
                         data = gzip.decompress(data)
@@ -145,7 +149,10 @@ def fetch(feed_url):
             except Exception as e:
                 last_err = f"{type(e).__name__}: {e}"
             if attempt == 0:
-                time.sleep(2)
+                remaining = deadline - time.monotonic() if deadline is not None else 2
+                if remaining <= 0:
+                    raise TimeoutError(f"feed exceeded {FEED_TIMEOUT_SECONDS}s time limit")
+                time.sleep(min(2, remaining))
     raise RuntimeError(last_err or "unknown fetch error")
 
 
@@ -198,7 +205,7 @@ def item_key(it):
     return ((enc.get("url") if enc is not None else "") or it.findtext("link") or it.findtext("title") or "").strip()
 
 
-def collect_pages(first_items, feed_url, paged):
+def collect_pages(first_items, feed_url, paged, deadline=None):
     """بعضی فیدها (فیدبرنر، وردپرس) فقط ۱۰ تا ۲۰ قسمت آخر را می‌دهند، پس تعداد قسمت‌ها کمتر از واقعیت می‌ماند (مثل «جادی»: ۲۰ به‌جای ۲۶۵).
     در front matter بنویس:
       rss_paged: true                                  ← همان rss با ?paged=2 و ۳ و …
@@ -212,7 +219,7 @@ def collect_pages(first_items, feed_url, paged):
         template, start = feed_url + sep + "paged={n}", 2
     for n in range(start, start + MAX_EXTRA_PAGES):
         try:
-            more = list(parse_xml(fetch(template.replace("{n}", str(n)))).iter("item"))
+            more = list(parse_xml(fetch(template.replace("{n}", str(n)), deadline=deadline)).iter("item"))
         except Exception:
             break
         if not more:
@@ -276,12 +283,13 @@ def _same_img(a, b):
 
 
 def analyse(feed_url, paged=None):
-    root = parse_xml(fetch(feed_url))
+    deadline = time.monotonic() + FEED_TIMEOUT_SECONDS
+    root = parse_xml(fetch(feed_url, deadline=deadline))
     all_items = list(root.iter("item"))
     channel = root.find("channel")
     show_img = item_image(channel) if channel is not None else ""   # کاور خود پادکست؛ اگر کاور قسمت همین بود ذخیره نمی‌شود
     if paged:
-        all_items = collect_pages(all_items, feed_url, paged)
+        all_items = collect_pages(all_items, feed_url, paged, deadline=deadline)
     # بعضی RSSها یک قسمت را چند بار با GUID یا enclosure یکسان برمی‌گردانند.
     # حذف تکراری‌ها برای همه‌ی فیدها انجام می‌شود، نه فقط فیدهای صفحه‌بندی‌شده.
     unique_items, seen_items = [], set()
@@ -506,35 +514,36 @@ def main():
             return slug, feed, None, f"{type(e).__name__}: {e}"[:300]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        results = list(pool.map(work, jobs))          # ترتیب نتیجه‌ها همان ترتیب jobs است (خروجی ثابت)
-    for slug, feed, res, err in results:
-        if err:
-            errors[slug] = {"rss": feed, "error": err}
-            print(f"FAIL {slug}: {err}", file=sys.stderr)
-            continue
-        # بعضی میزبان‌ها گاهی snapshot قدیمی‌تر RSS را برمی‌گردانند.
-        # چنین پاسخی نباید آخرین قسمت ثبت‌شده را عقب ببرد یا فایل‌های قسمت‌ها را به عقب برگرداند.
-        old = stats.get(slug) or {}
-        old_at = parse_date(old.get("last_at"))
-        new_at = parse_date(res.get("last_at"))
-        if old_at:
-            old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
-            new_utc = (new_at.replace(tzinfo=dt.timezone.utc) if new_at and new_at.tzinfo is None
-                       else new_at.astimezone(dt.timezone.utc) if new_at else None)
-            if new_utc is None or new_utc < old_utc:
-                incoming = new_utc.isoformat() if new_utc else "no valid publication date"
-                print(f"STALE {slug}: RSS snapshot {incoming} older/incomplete than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
+        futures = {pool.submit(work, job): job for job in jobs}
+        for future in concurrent.futures.as_completed(futures):
+            slug, feed, res, err = future.result()
+            if err:
+                errors[slug] = {"rss": feed, "error": err}
+                print(f"FAIL {slug}: {err}", file=sys.stderr)
                 continue
-        stats[slug] = res
-        sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
-        all_eps = stats[slug].pop("_all", None)
-        if all_eps:
-            EPS_DIR.mkdir(parents=True, exist_ok=True)
-            fp = EPS_DIR / (slug.replace("/", "_") + ".json")
-            txt = json.dumps(all_eps, ensure_ascii=False, separators=(",", ":")) + "\n"
-            if not fp.exists() or fp.read_text(encoding="utf-8") != txt:
-                fp.write_text(txt, encoding="utf-8")
-        print(f"ok   {slug}: {stats[slug]}")
+            # بعضی میزبان‌ها گاهی snapshot قدیمی‌تر RSS را برمی‌گردانند.
+            # چنین پاسخی نباید آخرین قسمت ثبت‌شده را عقب ببرد یا فایل‌های قسمت‌ها را به عقب برگرداند.
+            old = stats.get(slug) or {}
+            old_at = parse_date(old.get("last_at"))
+            new_at = parse_date(res.get("last_at"))
+            if old_at:
+                old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
+                new_utc = (new_at.replace(tzinfo=dt.timezone.utc) if new_at and new_at.tzinfo is None
+                           else new_at.astimezone(dt.timezone.utc) if new_at else None)
+                if new_utc is None or new_utc < old_utc:
+                    incoming = new_utc.isoformat() if new_utc else "no valid publication date"
+                    print(f"STALE {slug}: RSS snapshot {incoming} older/incomplete than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
+                    continue
+            stats[slug] = res
+            sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
+            all_eps = stats[slug].pop("_all", None)
+            if all_eps:
+                EPS_DIR.mkdir(parents=True, exist_ok=True)
+                fp = EPS_DIR / (slug.replace("/", "_") + ".json")
+                txt = json.dumps(all_eps, ensure_ascii=False, separators=(",", ":")) + "\n"
+                if not fp.exists() or fp.read_text(encoding="utf-8") != txt:
+                    fp.write_text(txt, encoding="utf-8")
+            print(f"ok   {slug}: {stats[slug]}")
     # دلیل خطای هر فید در فایل جدا ثبت می‌شود تا بدون لاگ Actions هم دیده شود
     err_text = json.dumps(errors, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     if not ERRORS.exists() or ERRORS.read_text(encoding="utf-8") != err_text:
