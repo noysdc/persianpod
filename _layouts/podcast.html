@@ -4,7 +4,7 @@ layout: default
 {% assign logo = page.logo %}
 {% if logo and logo contains '://' %}{% assign logo_url = logo %}{% elsif logo %}{% assign logo_url = logo | relative_url %}{% endif %}
 {% assign logo_src = logo_url %}
-{% if logo and logo contains '://' == false %}{% assign logo_src = logo_url | append: '?v=' | append: site.asset_v %}{% endif %}
+{% if logo %}{% unless logo contains '://' %}{% assign logo_src = logo_url | append: '?v=' | append: site.asset_v %}{% endunless %}{% endif %}
 {% assign creator = page.creator | default: page.host | default: page.hosts %}
 {% assign start = page.start_year | default: page.started %}
 {% assign eps = page.episode_count | default: page.episodes %}
