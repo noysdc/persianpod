@@ -25738,8 +25738,8 @@
     "recent_30d": [
       1,
       3,
-      2,
-      6,
+      3,
+      5,
       4,
       3,
       2,
@@ -108273,21 +108273,27 @@
     "status": "active"
   },
   "podcast-ktab-jibi": {
-    "avg_gap_days": 17.6,
+    "avg_gap_days": 18.4,
     "avg_length": 64,
-    "episodes": 143,
-    "eps_365": 19,
-    "eps_90": 4,
+    "episodes": 144,
+    "eps_365": 20,
+    "eps_90": 5,
     "first_at": "2020-11-13",
     "first_year": 1399,
-    "last": "1405/08/25",
-    "last_at": "2026-11-16T10:18:00Z",
-    "last_link": "https://shows.acast.com/ketabjibi/episodes/143",
-    "last_title": "اپیزود ۱۴۳: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت سوم)",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T11:40:48Z",
+    "last_link": "https://shows.acast.com/ketabjibi/episodes/144",
+    "last_title": "اپیزود ۱۴۴: خلاصه کتاب حالا خوب می‌فهمم (قسمت اول)",
     "max_length": 120,
     "median_length": 44,
     "min_length": 15,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/660c391837d90000161ffc26/e/6b266d435407415f739c1c49/media.mp3",
+        "at": "2026-12-19T11:40:48Z",
+        "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1797679537201-a6bb972e-2a56-4e24-8ecc-be7c74c78e58.jpeg",
+        "t": "اپیزود ۱۴۴: خلاصه کتاب حالا خوب می‌فهمم (قسمت اول)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/660c391837d90000161ffc26/e/6afad85a21921e26024c0247/media.mp3",
         "at": "2026-11-16T10:18:00Z",
@@ -108329,15 +108335,15 @@
         "at": "2026-08-06T20:05:31Z",
         "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1786035360982-769207ba-3b5c-4995-9619-b974de7b1eae.jpeg",
         "t": "اپیزود ۱۳۷: خلاصه کتاب مایکل فلپس (قسمت دوم)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/660c391837d90000161ffc26/e/6a6b546b8effb6fbbee1190d/media.mp3",
-        "at": "2026-07-31T11:55:30Z",
-        "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1785417621451-941a5d4b-d36d-462a-bdbb-1fd1658deb1b.jpeg",
-        "t": "اپیزود ۱۳۶: خلاصه کتاب مایکل فلپس (قسمت اول)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T11:40:48Z",
+        "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1797679537201-a6bb972e-2a56-4e24-8ecc-be7c74c78e58.jpeg",
+        "link": "https://shows.acast.com/ketabjibi/episodes/144",
+        "title": "اپیزود ۱۴۴: خلاصه کتاب حالا خوب می‌فهمم (قسمت اول)"
+      },
       {
         "at": "2026-11-16T10:18:00Z",
         "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1794821292091-284ba646-4ed7-4117-b525-25ef3908e55a.jpeg",
@@ -108349,12 +108355,6 @@
         "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1793715011197-33dbc682-ce03-494e-8086-1dde128e6b57.jpeg",
         "link": "https://shows.acast.com/ketabjibi/episodes/142",
         "title": "اپیزود ۱۴۲: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت دوم)"
-      },
-      {
-        "at": "2026-10-18T10:25:39Z",
-        "i": "https://assets.pippa.io/shows/660c391837d90000161ffc26/1792317318480-b2efe38a-309a-41f0-a4f3-ecdc8795168b.jpeg",
-        "link": "https://shows.acast.com/ketabjibi/episodes/141",
-        "title": "اپیزود ۱۴۱: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت اول)"
       }
     ],
     "recent_30d": [
@@ -108369,7 +108369,7 @@
       2,
       2,
       2,
-      0
+      1
     ],
     "status": "active"
   },
@@ -113393,10 +113393,10 @@
     "status": "active"
   },
   "podcast-roanshnasi-nshanh-hai-akhtlalat-roani": {
-    "avg_gap_days": 5.9,
+    "avg_gap_days": 6.0,
     "avg_length": 13,
     "episodes": 92,
-    "eps_365": 58,
+    "eps_365": 57,
     "eps_90": 5,
     "first_at": "2025-06-20",
     "first_year": 1404,
