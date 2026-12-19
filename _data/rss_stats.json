@@ -69034,21 +69034,26 @@
     "status": "stopped"
   },
   "ktab-soti-sh-tfngdar": {
-    "avg_gap_days": 10.7,
+    "avg_gap_days": 10.6,
     "avg_length": 29,
-    "episodes": 141,
-    "eps_365": 34,
-    "eps_90": 10,
+    "episodes": 142,
+    "eps_365": 35,
+    "eps_90": 11,
     "first_at": "2024-05-18",
     "first_year": 1403,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T20:30:11Z",
-    "last_link": "https://shows.acast.com/threemusketeers/episodes/6b1f00546e3c4d5ef9107885",
-    "last_title": "قسمت صد و بیست و پنجم",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T21:04:20Z",
+    "last_link": "https://shows.acast.com/threemusketeers/episodes/6b26f154c12752d94a627dfb",
+    "last_title": "قسمت صد و بیست و ششم",
     "max_length": 42,
     "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6b26f154c12752d94a627dfb/media.mp3",
+        "at": "2026-12-19T21:04:20Z",
+        "t": "قسمت صد و بیست و ششم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6b1f00546e3c4d5ef9107885/media.mp3",
         "at": "2026-12-13T20:30:11Z",
@@ -69083,14 +69088,14 @@
         "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6ae2445b7aa7eb2c8a411657/media.mp3",
         "at": "2026-10-28T18:52:11Z",
         "t": "مقدمه قسمت صد و بیستم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/69380e684a9751f83d7cc1a6/e/6adc9fc3296f30f8e31f0cc0/media.mp3",
-        "at": "2026-10-24T12:08:35Z",
-        "t": "قسمت صد و نوزدهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T21:04:20Z",
+        "link": "https://shows.acast.com/threemusketeers/episodes/6b26f154c12752d94a627dfb",
+        "title": "قسمت صد و بیست و ششم"
+      },
       {
         "at": "2026-12-13T20:30:11Z",
         "link": "https://shows.acast.com/threemusketeers/episodes/6b1f00546e3c4d5ef9107885",
@@ -69100,11 +69105,6 @@
         "at": "2026-12-05T20:35:02Z",
         "link": "https://shows.acast.com/threemusketeers/episodes/6b1475778bb2c8f3b06de82f",
         "title": "قسمت صد و بیست و چهار"
-      },
-      {
-        "at": "2026-11-27T17:21:10Z",
-        "link": "https://shows.acast.com/threemusketeers/episodes/6b09bc077055afc83865cf06",
-        "title": "قسمت صد و بیست و سوم"
       }
     ],
     "recent_30d": [
@@ -69119,7 +69119,7 @@
       3,
       2,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -76622,19 +76622,25 @@
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.6,
     "avg_length": 28,
-    "episodes": 179,
-    "eps_365": 142,
-    "eps_90": 67,
+    "episodes": 180,
+    "eps_365": 143,
+    "eps_90": 68,
     "first_at": "2025-08-07",
     "first_year": 1404,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T14:58:24Z",
-    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-hftm--77133735",
-    "last_title": "خورشید نیمه شب-بخش هفتم",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T21:05:15Z",
+    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-hshtm--77151821",
+    "last_title": "خورشید نیمه شب-بخش هشتم",
     "max_length": 59,
     "median_length": 37,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77151821/utf_8_b_2k7zinix2ltbjnivinu4lm1wmw.mp3",
+        "at": "2026-12-19T21:05:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "t": "خورشید نیمه شب-بخش هشتم"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77133735/utf_8_b_2k7zinix2ltbjnivinu3lm1wmw.mp3",
         "at": "2026-12-18T14:58:24Z",
@@ -76676,15 +76682,15 @@
         "at": "2026-12-12T09:00:56Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "t": "خورشید نیمه شب-بخش اول"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76920278/utf_8_b_2k7zinmginux27aubxaz.mp3",
-        "at": "2026-12-08T11:12:53Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/fc9d1a0dd071e46b955ccd9049263593.jpg",
-        "t": "رمان خون بر برف-بخش دهم-پایان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T21:05:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
+        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-hshtm--77151821",
+        "title": "خورشید نیمه شب-بخش هشتم"
+      },
       {
         "at": "2026-12-18T14:58:24Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
@@ -76696,12 +76702,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-shshm--77111163",
         "title": "خورشید نیمه شب-بخش ششم"
-      },
-      {
-        "at": "2026-12-16T11:26:12Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
-        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-pnjm--77092428",
-        "title": "خورشید نیمه شب-بخش پنجم"
       }
     ],
     "recent_30d": [
@@ -76716,7 +76716,7 @@
       2,
       26,
       24,
-      17
+      18
     ],
     "status": "active"
   },
@@ -119914,20 +119914,25 @@
   },
   "rabth-ma": {
     "avg_gap_days": 4.0,
-    "avg_length": 9,
-    "episodes": 21,
-    "eps_365": 21,
-    "eps_90": 21,
+    "avg_length": 8,
+    "episodes": 22,
+    "eps_365": 22,
+    "eps_90": 22,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T14:53:25Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3t50ag",
-    "last_title": "یک اتفاق، دو واکنش | نظریه دلبستگی جان بالبی",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T20:49:20Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3uk6mr",
+    "last_title": "رابطه سمّي | هر اختلافی که اسمش سمی نیست",
     "max_length": 21,
-    "median_length": 8,
+    "median_length": 7,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/117bc39b0/podcast/play/131782811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439935274-44100-2-fd198c9507c56.m4a",
+        "at": "2026-12-19T20:49:20Z",
+        "t": "رابطه سمّي | هر اختلافی که اسمش سمی نیست"
+      },
       {
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/130236176/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437803161-44100-2-ae814c1b7f9c1.m4a",
         "at": "2026-12-14T14:53:25Z",
@@ -119962,14 +119967,14 @@
         "a": "https://anchor.fm/s/117bc39b0/podcast/play/129423912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F436712616-44100-2-fd74d9dfbc2c8.m4a",
         "at": "2026-11-14T11:18:49Z",
         "t": "گله می‌کنی طلبکار می‌شه؟ | دعوا می‌کنی و اونم دفاعی میشه"
-      },
-      {
-        "a": "https://anchor.fm/s/117bc39b0/podcast/play/129229530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436449973-44100-2-f517fa828c896.m4a",
-        "at": "2026-11-11T00:59:16Z",
-        "t": "با یه اتفاق ساده، یا غیب می‌شی یا دیوونه؟ | سبک دلبستگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T20:49:20Z",
+        "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3uk6mr",
+        "title": "رابطه سمّي | هر اختلافی که اسمش سمی نیست"
+      },
       {
         "at": "2026-12-14T14:53:25Z",
         "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3t50ag",
@@ -119979,11 +119984,6 @@
         "at": "2026-12-09T12:43:49Z",
         "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tsjqf",
         "title": "بمونم یا برم؟ | چرا در رابطمون به این نقطه می‌رسیم"
-      },
-      {
-        "at": "2026-12-03T08:34:06Z",
-        "link": "https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tffn4",
-        "title": "خیانت | فاجعه در رابطه"
       }
     ],
     "recent_30d": [
@@ -119998,7 +119998,7 @@
       0,
       11,
       4,
-      6
+      7
     ],
     "status": "active"
   },
