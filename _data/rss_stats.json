@@ -1670,8 +1670,8 @@
       0,
       0,
       0,
-      27,
-      4,
+      29,
+      2,
       0,
       5,
       2,
@@ -10182,106 +10182,6 @@
       0
     ],
     "status": "stopped"
-  },
-  "ali-hmdani": {
-    "avg_length": 20,
-    "episodes": 154,
-    "eps_365": 0,
-    "eps_90": 0,
-    "first_at": "2010-08-30",
-    "first_year": 1389,
-    "last": "1403/05/20",
-    "last_at": "2024-08-10T02:26:19Z",
-    "last_link": "https://shows.acast.com/ali_hamedani/episodes/66b6cfcb6b3febd270622110",
-    "last_title": "آیا تنش‌ها در منطقه این هفته اوج می‌گیرد؟",
-    "max_length": 98,
-    "median_length": 17,
-    "min_length": 1,
-    "play": [
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66b6cfcb6b3febd270622110/media.mp3",
-        "at": "2024-08-10T02:26:19Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723256581299-29db86cf-ea90-4416-98db-ae8a64891e18.jpeg",
-        "t": "آیا تنش‌ها در منطقه این هفته اوج می‌گیرد؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66b5948303642c2338be22b3/media.mp3",
-        "at": "2024-08-09T04:01:06Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723175942508-6755c52d-a106-4898-ba6a-9123dc5832d4.jpeg",
-        "t": "رسانه‌های اسرائیلی: احتمال حمله پیشگیرانه اسرائیل به ایران وجود دارد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66b46173ec20c36e8e404f3b/media.mp3",
-        "at": "2024-08-08T06:10:58Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723097294441-32d311c6-5026-4c06-8070-76d66610d8a5.jpeg",
-        "t": "تنش میان جمهوری اسلامی و اسرائیل؛ آیا خامنه‌ای و فرماندهان سپاه جا زده‌اند؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66b2f34b5063c053df85cae1/media.mp3",
-        "at": "2024-08-07T04:08:42Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723003613186-d31d00f4-cd6b-4e46-a69d-4eb3a9d26613.jpeg",
-        "t": "رهبر حزب‌الله لبنان: قرار است ایران و حزب‌الله با پنبه اسرائیل را سلاخی کنند"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66b0b8adaf99592b533ad8ca/media.mp3",
-        "at": "2024-08-05T11:34:05Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1722857527578-b0091df9-e24b-493c-9505-865b43128b49.jpeg",
-        "t": "احتمال حمله قریب‌الوقوع جمهوری اسلامی به اسرائیل: تلاویو در آماده‌باش کامل است"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66ae89391f6556b4b640ba5a/media.mp3",
-        "at": "2024-08-03T23:00:50Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1722713672340-4c360dfb-9e1c-40e5-afe9-e9a9dd2eb86d.jpeg",
-        "t": "پاسخ جمهوری اسلامی به ترور اسماعیل هنیه چه خواهد بود؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66ac740c5019f4489146a25e/media.mp3",
-        "at": "2024-08-02T05:52:11Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1722577617343-cedb6e9c-0faa-4f97-b1d1-b05a8d8d599b.jpeg",
-        "t": "نیمه مرداد: هفته‌ای که قمر وزیری درگذشت و فریدون فرخزاد سلاخی شد"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66124a6162e1bc00163be5c0/e/66ab62590913aff5a45ffe9d/media.mp3",
-        "at": "2024-08-01T10:24:24Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1722507755462-7710d706-c6bb-4a7c-8d50-4e959edaba31.jpeg",
-        "t": "جزئیات ترور اسماعیل هنیه در تهران؛ اسرائیل چطور جمهوری اسلامی را تحقیر کرد؟"
-      }
-    ],
-    "recent": [
-      {
-        "at": "2024-08-10T02:26:19Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723256581299-29db86cf-ea90-4416-98db-ae8a64891e18.jpeg",
-        "link": "https://shows.acast.com/ali_hamedani/episodes/66b6cfcb6b3febd270622110",
-        "title": "آیا تنش‌ها در منطقه این هفته اوج می‌گیرد؟"
-      },
-      {
-        "at": "2024-08-09T04:01:06Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723175942508-6755c52d-a106-4898-ba6a-9123dc5832d4.jpeg",
-        "link": "https://shows.acast.com/ali_hamedani/episodes/66b5948303642c2338be22b3",
-        "title": "رسانه‌های اسرائیلی: احتمال حمله پیشگیرانه اسرائیل به ایران وجود دارد"
-      },
-      {
-        "at": "2024-08-08T06:10:58Z",
-        "i": "https://assets.pippa.io/shows/66124a6162e1bc00163be5c0/1723097294441-32d311c6-5026-4c06-8070-76d66610d8a5.jpeg",
-        "link": "https://alihamedani.live",
-        "title": "تنش میان جمهوری اسلامی و اسرائیل؛ آیا خامنه‌ای و فرماندهان سپاه جا زده‌اند؟"
-      }
-    ],
-    "recent_30d": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status": "active"
   },
   "ali-sdart": {
     "avg_gap_days": 4.8,
@@ -19800,8 +19700,8 @@
       0,
       0,
       0,
-      21,
-      31,
+      22,
+      30,
       30
     ],
     "status": "active"
@@ -58133,9 +58033,9 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 200,
-    "eps_365": 199,
-    "eps_90": 199,
+    "episodes": 198,
+    "eps_365": 198,
+    "eps_90": 198,
     "first_at": "2026-11-04",
     "first_year": 1405,
     "last": "1405/09/28",
@@ -58212,8 +58112,8 @@
       0,
       0,
       0,
-      85,
-      114
+      83,
+      115
     ],
     "status": "active"
   },
@@ -96984,8 +96884,8 @@
       0,
       18,
       8,
-      7,
-      5,
+      8,
+      4,
       1
     ],
     "status": "active"
@@ -155197,8 +155097,8 @@
       0,
       0,
       23,
-      158,
-      198,
+      159,
+      197,
       12
     ],
     "status": "active"
