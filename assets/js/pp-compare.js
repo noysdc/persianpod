@@ -69,7 +69,7 @@
     function query() {
       var q = norm(input.value), other = sel[key === "a" ? "b" : "a"];
       var items = data.filter(function (p) { return !other || p.slug !== other.slug; }).filter(function (p) { return !q || norm(p.title + " " + p.category).indexOf(q) !== -1; });
-      open(items.slice(0, 8));
+      open(items);
     }
     function pick(slug) {
       var p = bySlug(slug); if (!p) return;
