@@ -25,10 +25,9 @@ published: true
 پادکست خبری تحلیلی روزنامه شهروند
 
 ## تازه‌ترین قسمت‌ها
-
-- صدای شهروند -چهارشنبه 27 فروردین 1399
-- صدای شهروند -دوشنبه 25 فروردین 1399
-- صدای شهروند -یکشنبه 24 فروردین 1399
+- [صدای شهروند -چهارشنبه 27 فروردین 1399](https://s3.castbox.fm/47/da/c3/ec07c24781993af37cc419e5ce.mp3){:target="_blank" rel="noopener"}
+- [صدای شهروند -دوشنبه 25 فروردین 1399](https://s3.castbox.fm/90/e7/a3/ddb7214ae5adf56f5b8c06fdf0.mp3){:target="_blank" rel="noopener"}
+- [صدای شهروند -یکشنبه 24 فروردین 1399](https://s3.castbox.fm/7c/c3/5a/8da961414b86ea8eac68fe1b2d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

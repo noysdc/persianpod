@@ -27,10 +27,9 @@ published: true
 شما شنونده پادکست افرا هستید
 
 ## تازه‌ترین قسمت‌ها
-
-- شکسپیر و شرکا 28
-- شکسپیر و شرکا 27
-- شکسپیر و شرکا 26
+- [شکسپیر و شرکا - شکسپیر و شرکا 28](https://shenoto.com/album/podcast/102419/%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%20-%20%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%2028){:target="_blank" rel="noopener"}
+- [شکسپیر و شرکا - شکسپیر و شرکا 27](https://shenoto.com/album/podcast/136179/%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%20-%20%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%2027){:target="_blank" rel="noopener"}
+- [شکسپیر و شرکا - شکسپیر و شرکا 26](https://shenoto.com/album/podcast/101810/%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%20-%20%D8%B4%DA%A9%D8%B3%D9%BE%DB%8C%D8%B1%20%D9%88%20%D8%B4%D8%B1%DA%A9%D8%A7%2026){:target="_blank" rel="noopener"}
 
 ---
 

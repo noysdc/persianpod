@@ -27,9 +27,9 @@ published: true
 ما در بیست‌تاسی می‌کوشیم به این سؤال بپردازیم که «چرا بیست‌تاسی‌سالگی مهم است؟» و چه می‌توان کرد تا این دوره‌ی مهم و کلیدی زندگی افراد، پربارتر و غنی‌تر از آن چیزی شود که می‌توان تصور کرد. بخش اصلی پادکست کافه بیست‌تاسی، در بر گیرنده‌ی گفت‌وگوهای لایو با حضور میهمان‌های گوناگون و مخاطبان بیست‌تاسی است درباره‌ی موضوعات کاربردی و مفیدی که به کار مخاطبان بیست‌تاسی می‌آید همراه با به اشتراک گذاشتن تجربه‌های زیسته‌ی میهمان‌های کافه بیست‌تاسی. 20TA30.com t.me/i20TA30 instagram.com/20TA30 twitter.com/20TA30 aparat.com/20TA30 webyad.com/20TA30
 
 ## تازه‌ترین قسمت‌ها
+- [اتفاق است، پیش می‌آید: در ستایش چکش‌خواری](https://shows.acast.com/20ta30/episodes/s4e4-malleability){:target="_blank" rel="noopener"}
 - [حاشیه امن برای شکست](https://shows.acast.com/20ta30/episodes/s4e3-a-safety-margin-for-failure){:target="_blank" rel="noopener"}
 - [چرا تلاش همیشه کافی نیست؟](https://shows.acast.com/20ta30/episodes/s4e2-why-effort-is-not-always-enough){:target="_blank" rel="noopener"}
-- [چرا برای گفت‌وگو منتظر دیگری بمانیم؟](https://shows.acast.com/20ta30/episodes/s4e1-why-wait-for-dialogue){:target="_blank" rel="noopener"}
 
 ---
 

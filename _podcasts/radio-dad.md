@@ -27,10 +27,9 @@ published: true
 رادیو داد وابسته به دوهفته‌نامه دانشجوی داد دانشگاه صنعتی شریف
 
 ## تازه‌ترین قسمت‌ها
-
-- dayereE05
-- امنیت زیست محیطی
-- فراز و فرود یک قانون
+- [رادیو داد، دایره - dayereE05](https://shenoto.com/album/podcast/135252/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D8%AF%D8%A7%D8%AF%D8%8C%20%D8%AF%D8%A7%DB%8C%D8%B1%D9%87%20-%20dayereE05){:target="_blank" rel="noopener"}
+- [بدون تاریخ ، بدون امضا - امنیت زیست محیطی](https://shenoto.com/album/podcast/128043/%D8%A8%D8%AF%D9%88%D9%86%20%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%20%D8%8C%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D9%85%D8%B6%D8%A7%20-%20%D8%A7%D9%85%D9%86%DB%8C%D8%AA%20%D8%B2%DB%8C%D8%B3%D8%AA%20%D9%85%D8%AD%DB%8C%D8%B7%DB%8C){:target="_blank" rel="noopener"}
+- [بدون تاریخ ، بدون امضا - مصاحبه](https://shenoto.com/album/podcast/127855/%D8%A8%D8%AF%D9%88%D9%86%20%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%20%D8%8C%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D9%85%D8%B6%D8%A7%20-%20%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87){:target="_blank" rel="noopener"}
 
 ---
 

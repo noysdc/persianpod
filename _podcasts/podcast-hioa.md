@@ -25,10 +25,9 @@ published: true
 🌻💮اینجا قراره دور هم کتاب گوش بدیم 🎧🎙📚 من ، هیوا تو این پادکست کتاب های رمان و بهبود فردی رو برای شما میخونم تا هم لذت ببرید و هم بتونید همزمان با کار های دیگه به کتاب مورد علاقتون گوش بدین 🥳🎧 ⏳🎶 هر اپیزود تو روزای فرد گذاشته میشه 🟥تعطیل های رسمی ایپزود نداریم📛 🤩امیدوارم لذت ببرید و نوش جانتون💫
 
 ## تازه‌ترین قسمت‌ها
-
-- [سه شنبه ها با موری قسمت آخر](https://anchor.fm/hivacast/episodes/ep-e1cgvdv){:target="_blank" rel="noopener"}
-- [چهاردهمین سه شنبه : خداحافظی👋🏽😓](https://anchor.fm/hivacast/episodes/ep-e1ce8pm){:target="_blank" rel="noopener"}
-- [سه شنبه ها با موری قسمت ۲۵](https://anchor.fm/hivacast/episodes/ep-e1caq5o){:target="_blank" rel="noopener"}
+- [سه شنبه ها با موری قسمت آخر](https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1cgvdv){:target="_blank" rel="noopener"}
+- [چهاردهمین سه شنبه :                                خداحافظی👋🏽😓](https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1ce8pm){:target="_blank" rel="noopener"}
+- [سه شنبه ها با موری قسمت ۲۵](https://podcasters.spotify.com/pod/show/hivacast/episodes/ep-e1caq5o){:target="_blank" rel="noopener"}
 
 ---
 

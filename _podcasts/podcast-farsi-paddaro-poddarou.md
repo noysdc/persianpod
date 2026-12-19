@@ -27,10 +27,9 @@ published: true
 باید چیزهایی بدونیم تا سالم تر، درست تر و بهتر زندگی کنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [S03E08 - Supplement (مکمل)](https://shenoto.com/album/podcast/199474/S03E08%20-%20Supplement%20(%D9%85%DA%A9%D9%85%D9%84)){:target="_blank" rel="noopener"}
-- [S03E07 - Maturity (بلوغ)](https://shenoto.com/album/podcast/195923/S03E07%20-%20Maturity%20(%D8%A8%D9%84%D9%88%D8%BA)){:target="_blank" rel="noopener"}
-- [S03E06 - Delicious Disease (بیماری خوشمزگی)](https://shenoto.com/album/podcast/191059/S03E06%20-%20Delicious%20Disease%20(%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C%20%D8%AE%D9%88%D8%B4%D9%85%D8%B2%DA%AF%DB%8C)){:target="_blank" rel="noopener"}
+- [S03E08 - Supplement (مکمل)](https://shenoto.com/album/podcast/199474/S03E08%20-%20Supplement%20%28%D9%85%DA%A9%D9%85%D9%84%29){:target="_blank" rel="noopener"}
+- [S03E07 - Maturity (بلوغ)](https://shenoto.com/album/podcast/195923/S03E07%20-%20Maturity%20%28%D8%A8%D9%84%D9%88%D8%BA%29){:target="_blank" rel="noopener"}
+- [S03E06 - Delicious Disease (بیماری خوشمزگی)](https://shenoto.com/album/podcast/191059/S03E06%20-%20Delicious%20Disease%20%28%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C%20%D8%AE%D9%88%D8%B4%D9%85%D8%B2%DA%AF%DB%8C%29){:target="_blank" rel="noopener"}
 
 ---
 

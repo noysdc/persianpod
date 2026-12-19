@@ -26,7 +26,6 @@ published: true
 نظام روانشناسی| 46253من اینجام تا با هم رابطتو ترمیم کنیم🪽😇جمعه هرهفته ساعت 12 ظهربا فرشته آزادنیا
 
 ## تازه‌ترین قسمت‌ها
-
 - [باید تغییرات رو اندازه گیری بکنید تا رابطه درست پیش بره](https://www.spreaker.com/episode/bayd-tghyyrat-rw-andazh-gyry-bknyd-ta-rabth-drst-pysh-brh--64030232){:target="_blank" rel="noopener"}
 - [آیا ما با همدیگه مشکل داریم یا نظراتمون متفاوته؟](https://www.spreaker.com/episode/aya-ma-ba-hmdygh-mshkl-darym-ya-nzratmwn-mtfawth--63895581){:target="_blank" rel="noopener"}
 - [آرزوی ذهنت، مال توست](https://www.spreaker.com/episode/arzwy-dhhnt-mal-twst--63781626){:target="_blank" rel="noopener"}

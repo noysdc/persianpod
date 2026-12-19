@@ -26,9 +26,9 @@ published: true
 قصه تولد، ایده، مشکلات و راه حل های رشد کسب و کارها، از نگاهی متفاوت و کمی چالشی
 
 ## تازه‌ترین قسمت‌ها
+- [E58 - از بنیان‌گذاری تخفیفان تا سرمایه‌گذاری روی استارتاپ‌ها در اروپا – با نازنین دانشور](https://shows.acast.com/manganehpodcast/episodes/6b2534aa2eae59a89d15a76e){:target="_blank" rel="noopener"}
 - [E57 - از تجربه سیلیکون‌ولی تا آینده استارتاپ‌ها در عصر هوش مصنوعی – با سهیل علوی](https://shows.acast.com/manganehpodcast/episodes/6b1d49ffdd5caa0f5ca1d5d4){:target="_blank" rel="noopener"}
 - [E56 - سفر به ۱۰۶ کشور؛ خطرات، ماجراجویی‌ها و درآمد یک جهانگرد – با بنیامین رضایی](https://shows.acast.com/manganehpodcast/episodes/6b1293ba943b3cc612b199b0){:target="_blank" rel="noopener"}
-- [E55 - چطور کاری رو پیدا کنیم که ازش لذت ببریم؟ | کامبیز اخباری](https://shows.acast.com/manganehpodcast/episodes/6b09c4757055afc8386b0973){:target="_blank" rel="noopener"}
 
 ---
 

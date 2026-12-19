@@ -26,8 +26,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [شب سی و هشتم _ افسانه هزار و یک شب](https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شب سی و هفتم _ افسانه هزار و یک شب](https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/72544d4c-aa39-4407-a0dc-6b54c002799f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شب سی و ششم _ افسانه هزار و یک شب](https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/aa00c805-dd75-4a84-a4a4-35022d905b70/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [شب سی و هفتم _ افسانه هزار و یک شب](https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/72544d4c-aa39-4407-a0dc-6b54c002799f/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [شب سی و ششم _ افسانه هزار و یک شب](https://play.rabt.host/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/aa00c805-dd75-4a84-a4a4-35022d905b70/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
 

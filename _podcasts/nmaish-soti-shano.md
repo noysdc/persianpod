@@ -26,10 +26,9 @@ published: true
 تئاتر یکی از هنرهای هفتگانه است. کسانی که دربارهٔ به وجود آمدن تئاتر جستجو کرده‌اند می‌گویند سر چشمه آن از آیین هاست. آیین به مراسم مذهبی و اجتماعی می‌گویند. مثل مراسم عروسی در ایران و مراسم رقص‌های مخصوص در کشورهای دیگر انسان همیشه دوست داشته‌است به اتفاقاتی که خارج از اراده و میل اوست تسلط داشته باشد و این ویژگی اصلی تئاتر است. تئاتر در مقایسه با هنرهای دیگر امکانات زیادی دارد برای اینکه از هنرهای دیگر مثل نقاشی، ادبیات، معماری، موسیقی و … در آن استفاده می‌شود کلمه تئاتر (theater) در اصل از کلمه تآترون (theater on) است که قسمت اول آن تیه (thea) تماشاگران یا محله تماشا است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-30T23_30_00-07_00){:target="_blank" rel="noopener"}
-- [دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-29T23_24_49-07_00){:target="_blank" rel="noopener"}
-- [دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-08T15_30_00-08_00){:target="_blank" rel="noopener"}
+- [Episode 9: دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-30T23_30_00-07_00){:target="_blank" rel="noopener"}
+- [Episode 8: دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-29T23_24_49-07_00){:target="_blank" rel="noopener"}
+- [Episode 7: دور دنیا در هشتاد روز](https://www.podomatic.com/podcasts/baqiatolah/episodes/2022-03-08T15_30_00-08_00){:target="_blank" rel="noopener"}
 
 ---
 

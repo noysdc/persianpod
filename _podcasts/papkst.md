@@ -26,10 +26,9 @@ published: true
 توی پاپکست مهمونایی از جنس مردم رو دعوت و باهاشون گفتگو می‌کنیم؛ با این امید که شاید تجربه‌های اونا باعث تلنگرهایی در ما بشه. لینکهای ارتباطی پاپکست: https://zil.ink/popcast شما هم میتونین مهمون پاپکست باشین و از دغدغه‌ها و تجربه‌هاتون بگین؛ کافیه یه پیام بدین تا برنامشو هماهنگ کنیم. بدلیل هاست و سرور پاپکست، برای دانلود اپیزودها باید از فیلترشکن استفاده کنید
 
 ## تازه‌ترین قسمت‌ها
-
+- [پاپکست#26 - زندگی‌نورد شوق‌مند - روزان](https://podcasters.spotify.com/pod/show/popcast2025/episodes/26-------e3mqv46){:target="_blank" rel="noopener"}
 - [پاپکست#25 - رنج اقلیت - مهسا](https://podcasters.spotify.com/pod/show/popcast2025/episodes/25-------e33u86j){:target="_blank" rel="noopener"}
 - [پاپکست#24 - بهترین میوه خداوند؛ فرزند - سعیده](https://podcasters.spotify.com/pod/show/popcast2025/episodes/24---------e33llpa){:target="_blank" rel="noopener"}
-- [پاپکست#23 - زن‌و‌هنر؛‌تجلی‌عشق‌خدا - سپیده](https://podcasters.spotify.com/pod/show/popcast2025/episodes/23------e33bnlh){:target="_blank" rel="noopener"}
 
 ---
 

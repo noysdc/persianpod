@@ -27,7 +27,6 @@ published: true
 🎙 چهارچراغ | هر چراغی به خانه روا نیست "چهارچراغ" پادکستی برای روشن کردن چهار بُعد درونی انسان است: روح، روان، ذهن و جسم. در اینجا یاد می‌گیری چطور زندگی متعادل‌تری بسازی، رسالت فردی‌ات را پیدا کنی و به بهترین نسخه خودت تبدیل شوی. من، سید مسیح رودکی، در این پادکست با شما از تجربیات شخصی‌ام، تغییراتی که در زندگی‌ام رخ داد، و روش‌هایی که باعث رشد و پیشرفتم شد، صحبت می‌کنم. 🎧 آماده‌ای چراغ‌های درونت را روشن کنی؟ 🔗 وب‌سایت: masihrudaki.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست ۲۶: ناآگاهی – اولین قدم در مسیر روح آگاهی](https://podcasters.spotify.com/pod/show/masih-rudaki/episodes/ep-e2stkv6){:target="_blank" rel="noopener"}
 - [پادکست شماره 25 - چهل سالگی](https://podcasters.spotify.com/pod/show/masih-rudaki/episodes/25---e2skl8a){:target="_blank" rel="noopener"}
 - [پادکست شماره 24 - تعادل](https://podcasters.spotify.com/pod/show/masih-rudaki/episodes/24---e2skkr7){:target="_blank" rel="noopener"}
