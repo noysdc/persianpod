@@ -592,10 +592,10 @@
     "status": "stopped"
   },
   "aadmizad": {
-    "avg_gap_days": 48.0,
+    "avg_gap_days": 27.0,
     "avg_length": 80,
     "episodes": 22,
-    "eps_365": 8,
+    "eps_365": 7,
     "eps_90": 3,
     "first_at": "2025-04-25",
     "first_year": 1404,
@@ -119002,20 +119002,26 @@
   },
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
-    "avg_length": 202,
-    "episodes": 224,
-    "eps_365": 224,
-    "eps_90": 224,
+    "avg_length": 204,
+    "episodes": 225,
+    "eps_365": 225,
+    "eps_90": 225,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/28",
-    "last_at": "2026-12-19T15:37:12Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shakeri--Khosrow-e3ujoun",
-    "last_title": "Shakeri, Khosrow",
+    "last_at": "2026-12-19T21:40:55Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shanehchi--Mohammad-e3uk8s4",
+    "last_title": "Shanehchi, Mohammad",
     "max_length": 291,
     "median_length": 123,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131785028/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F31dc52cf-88ec-e7ed-37e7-38a1ba5c9914.mp3",
+        "at": "2026-12-19T21:40:55Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716325839-61e50dfda5ea3.jpg",
+        "t": "Shanehchi, Mohammad"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131768727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F6c753705-542c-c2d5-dbca-855c7d980035.mp3",
         "at": "2026-12-19T15:37:12Z",
@@ -119057,15 +119063,15 @@
         "at": "2026-12-18T14:31:43Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797604206020-0c7471a11f3c.jpg",
         "t": "Hezarkhani, Manouchehr"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131689661/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F2831f78d-78e7-ff45-a46a-2807db78309a.mp3",
-        "at": "2026-12-18T14:06:28Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797602635025-1337cda0ea58c.jpg",
-        "t": "Madani, Ahmad"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T21:40:55Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716325839-61e50dfda5ea3.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shanehchi--Mohammad-e3uk8s4",
+        "title": "Shanehchi, Mohammad"
+      },
       {
         "at": "2026-12-19T15:37:12Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797694487472-80950a09400738.jpg",
@@ -119077,12 +119083,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797636117623-8d927e65c4197.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Baniahmad--Ahmad-Part-2-e3uib6d",
         "title": "Baniahmad, Ahmad Part 2"
-      },
-      {
-        "at": "2026-12-18T23:21:38Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797635972075-8f51aa01c1d0e8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Baniahmad--Ahmad-Part-1-e3uib2t",
-        "title": "Baniahmad, Ahmad Part 1"
       }
     ],
     "recent_30d": [
@@ -119097,7 +119097,7 @@
       0,
       0,
       137,
-      87
+      88
     ],
     "status": "active"
   },
