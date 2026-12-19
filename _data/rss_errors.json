@@ -487,6 +487,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
   },
+  "roanshnasi-jamah": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://shenoto.net/feed/dr-alishamisa"
+  },
   "roanshnasi-piman": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://paymanpsychology.com/feed/"
@@ -510,6 +514,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "sofilm-sufilm": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://shenoto.net/feed/sufilm"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",

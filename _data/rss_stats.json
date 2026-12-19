@@ -3266,10 +3266,10 @@
     "status": "stopped"
   },
   "aankat-farsi": {
-    "avg_gap_days": 46.6,
+    "avg_gap_days": 56.5,
     "avg_length": 81,
     "episodes": 31,
-    "eps_365": 6,
+    "eps_365": 5,
     "eps_90": 0,
     "first_at": "2021-05-12",
     "first_year": 1400,
@@ -15428,8 +15428,8 @@
       0,
       1,
       2,
-      2,
       3,
+      2,
       2,
       1,
       4
@@ -52517,8 +52517,8 @@
       2,
       0,
       0,
-      1,
-      5,
+      2,
+      4,
       4,
       20,
       0,
@@ -70289,8 +70289,8 @@
       3,
       2,
       3,
-      5,
-      9
+      6,
+      8
     ],
     "status": "active"
   },
@@ -79312,8 +79312,8 @@
       5,
       4,
       4,
-      0,
-      7,
+      1,
+      6,
       0
     ],
     "status": "active"
@@ -88543,8 +88543,8 @@
       3,
       1,
       1,
-      2,
-      3
+      3,
+      2
     ],
     "status": "active"
   },
@@ -93410,19 +93410,25 @@
   "podcast-almi-nksos": {
     "avg_gap_days": 1.0,
     "avg_length": 14,
-    "episodes": 60,
-    "eps_365": 24,
-    "eps_90": 24,
+    "episodes": 61,
+    "eps_365": 25,
+    "eps_90": 25,
     "first_at": "2025-05-04",
     "first_year": 1404,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T15:30:02Z",
-    "last_link": "https://www.spreaker.com/episode/60-drman-afsrdgy-w-adtrab-ba-darwhay-rwan-grdan-saykdlyk-ha-shwahd-lmy-chyst--77009964",
-    "last_title": "۶۰— درمان افسردگی و اضطراب با داروهای روان‌گردان (سایکدلیک‌ها): شواهد علمی چیست؟",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T15:30:02Z",
+    "last_link": "https://www.spreaker.com/episode/61-aya-cht-bat-hay-mwmy-waq-aa-zyst-shnasy-prwtyyn-ra-my-fhmnd--77011999",
+    "last_title": "۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟",
     "max_length": 28,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77011999/61_alphafold_claude_chatgpt_biology_skills.mp3",
+        "at": "2026-12-19T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f280b2bd2939e11c3887d35dce9e5180.jpg",
+        "t": "۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77009964/60_pharma_betting_psychedelics.mp3",
         "at": "2026-12-18T15:30:02Z",
@@ -93464,15 +93470,15 @@
         "at": "2026-12-12T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bbaf19843f593de16ebf2084a8169561.jpg",
         "t": "۵۴— کاهش توهم هوش مصنوعی و منابع جعلی؛ اما کدام عادت‌های بد می‌مانند؟"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76875495/53_baffling_science_of_ssris.mp3",
-        "at": "2026-12-11T15:30:01Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b6893a3d2170c8d0575acd1066f06a94.jpg",
-        "t": "۵۳— عملکرد داروهای ضدافسردگی SSRI در مغز و روش اصولی قطع آن‌ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f280b2bd2939e11c3887d35dce9e5180.jpg",
+        "link": "https://www.spreaker.com/episode/61-aya-cht-bat-hay-mwmy-waq-aa-zyst-shnasy-prwtyyn-ra-my-fhmnd--77011999",
+        "title": "۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟"
+      },
       {
         "at": "2026-12-18T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3e19b1edb330a933aa6c7da8287fa093.jpg",
@@ -93484,12 +93490,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ab10d68520f2b8d8146ac844b90ccf47.jpg",
         "link": "https://www.spreaker.com/episode/59-tghyyrat-mghz-dr-bardary-w-artbat-an-ba-afsrdgy-ps-az-zayman--77009520",
         "title": "۵۹— تغییرات مغز در بارداری و ارتباط آن با افسردگی پس از زایمان"
-      },
-      {
-        "at": "2026-12-16T15:30:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4eb8790e5b6ec68eee9d89eea782acfb.jpg",
-        "link": "https://www.spreaker.com/episode/58-karkhanh-hay-mqalat-lmy-w-chalsh-nzart-br-knfrans-hay-lmy--77008917",
-        "title": "۵۸— کارخانه‌های مقالات علمی و چالش نظارت بر کنفرانس‌های علمی"
       }
     ],
     "recent_30d": [
@@ -93504,7 +93504,7 @@
       0,
       0,
       0,
-      24
+      25
     ],
     "status": "active"
   },
@@ -124035,9 +124035,9 @@
       0,
       3,
       10,
-      13,
+      14,
       12,
-      10
+      9
     ],
     "status": "active"
   },
@@ -156509,8 +156509,8 @@
       39,
       5,
       1,
-      14,
-      9,
+      15,
+      8,
       11,
       31,
       44,
@@ -160750,8 +160750,8 @@
       2,
       0,
       0,
-      1,
-      5,
+      2,
+      4,
       4,
       1,
       0,
