@@ -39816,8 +39816,8 @@
       0,
       0,
       0,
-      2,
-      11,
+      3,
+      10,
       1,
       1,
       1,
@@ -53746,21 +53746,27 @@
     "status": "active"
   },
   "kadi": {
-    "avg_gap_days": 6.7,
+    "avg_gap_days": 6.8,
     "avg_length": 14,
-    "episodes": 8,
-    "eps_365": 8,
-    "eps_90": 8,
+    "episodes": 9,
+    "eps_365": 9,
+    "eps_90": 9,
     "first_at": "2026-10-26",
     "first_year": 1405,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T20:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
-    "last_title": "اپیزود هشتم - The Story Of An Hour",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T20:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/481ceb75-b278-40d2-b8c1-bc2525b9d38b/play.mp3?v=1",
+    "last_title": "اپیزود نهم - خانه ارواح",
     "max_length": 22,
     "median_length": 13,
     "min_length": 10,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/481ceb75-b278-40d2-b8c1-bc2525b9d38b/play.mp3?v=1",
+        "at": "2026-12-19T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/481ceb75-b278-40d2-b8c1-bc2525b9d38b/artwork.jpg?v=1",
+        "t": "اپیزود نهم - خانه ارواح"
+      },
       {
         "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
         "at": "2026-12-12T20:30:00Z",
@@ -53802,15 +53808,15 @@
         "at": "2026-11-01T14:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/7201e98d-5519-441f-ba09-9dad1a89684f/artwork.jpg?v=1",
         "t": "اپیزود دوم - کفش های قرمز (پارت 1)"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/1e9dae3f-b33c-41c3-a49d-054844b4c99e/play.mp3?v=1",
-        "at": "2026-10-26T14:37:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/1e9dae3f-b33c-41c3-a49d-054844b4c99e/artwork.jpg?v=1",
-        "t": "اپیزود اول - گربه زیر باران"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/481ceb75-b278-40d2-b8c1-bc2525b9d38b/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/481ceb75-b278-40d2-b8c1-bc2525b9d38b/play.mp3?v=1",
+        "title": "اپیزود نهم - خانه ارواح"
+      },
       {
         "at": "2026-12-12T20:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/81b353cc-f5b0-41b0-9b77-123cdd328e2b/artwork.jpg?v=1",
@@ -53822,12 +53828,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/fe53bdbf-541b-4cf1-9d13-e438700d160d/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
         "title": "اپیزود هفتم - بانو"
-      },
-      {
-        "at": "2026-11-29T14:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/8b238a01-eb0b-41d1-9a09-2d771012790a/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/8b238a01-eb0b-41d1-9a09-2d771012790a/play.mp3?v=1",
-        "title": "اپیزود ششم - دراز کشیدن بر تخت"
       }
     ],
     "recent_30d": [
@@ -53842,7 +53842,7 @@
       0,
       0,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -62121,7 +62121,7 @@
       }
     ],
     "recent_30d": [
-      77,
+      76,
       64,
       4,
       0,
@@ -124035,8 +124035,8 @@
       0,
       0,
       0,
-      3,
-      11,
+      4,
+      10,
       13,
       12,
       9
@@ -138538,19 +138538,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.0,
     "avg_length": 7,
-    "episodes": 82,
-    "eps_365": 82,
-    "eps_90": 82,
+    "episodes": 83,
+    "eps_365": 83,
+    "eps_90": 83,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0082-mKOWIAeu",
-    "last_title": "ستایش کردن خدا یعنی چه؟",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0083-et29bLXm",
+    "last_title": "در حضور خدا بودن یعنی چه؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/dc9e36bf-db23-4b7e-85b3-5fad19952cbb/group-item/510c3e43-1cc9-436e-bb69-aa9ee36ce39d/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-19T20:30:00Z",
+        "t": "در حضور خدا بودن یعنی چه؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/b0db183b-69ff-4666-992a-45e8de6a7bef/group-item/c23f932e-48cf-45a0-a181-de41896927f4/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-18T20:30:00Z",
@@ -138585,14 +138590,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/5c1f6234-54cc-451b-b3c0-b6ef8d7d5771/group-item/3769c3f5-2018-4f2c-80d6-4f4d236d4b9e/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-08T20:30:00Z",
         "t": "خداوند روزی‌رسان (فراهم‌کننده ) است یعنی چه؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/9e8535b1-bdcd-4c56-923b-4433a9ee573a/group-item/8e9ab5bf-3881-4249-9a10-b6dfc8ad8870/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-07T20:30:00Z",
-        "t": "آیا خداوند با لذت و خوشی مخالف است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0083-et29bLXm",
+        "title": "در حضور خدا بودن یعنی چه؟"
+      },
       {
         "at": "2026-12-18T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0082-mKOWIAeu",
@@ -138602,11 +138607,6 @@
         "at": "2026-12-15T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0081-_YgfwXWK",
         "title": "آیا خدا یک شخص است؟"
-      },
-      {
-        "at": "2026-12-14T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0080-q0HzOv1_",
-        "title": "احترام به خدا یعنی چه؟"
       }
     ],
     "recent_30d": [
@@ -138619,7 +138619,7 @@
       0,
       0,
       0,
-      26,
+      27,
       30,
       26
     ],
@@ -156235,7 +156235,7 @@
     "avg_length": 33,
     "episodes": 600,
     "eps_365": 260,
-    "eps_90": 65,
+    "eps_90": 64,
     "first_at": "2024-09-01",
     "first_year": 1403,
     "last": "1405/09/26",
@@ -156305,6 +156305,9 @@
       }
     ],
     "recent_30d": [
+      21,
+      21,
+      22,
       22,
       20,
       22,
@@ -156313,10 +156316,7 @@
       21,
       22,
       22,
-      20,
-      22,
-      22,
-      21
+      20
     ],
     "status": "active"
   },
@@ -158657,15 +158657,15 @@
         "t": "کروموزوم ایکس ۷ | رویا جاوید‌نیا"
       },
       {
-        "a": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/audio/cmu6izm6900e9jq046ei1rw31/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "a": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/audio/cmu6j0mio0007q15vgj9ushkf/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-08-10T12:15:03Z",
-        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6izm6900e9jq046ei1rw31/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6j0mio0007q15vgj9ushkf/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "کروموزوم ایکس ۶ | نازنین دانشور"
       },
       {
-        "a": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/audio/cmu6izhqx00e3jq04jlw3rhrl/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "a": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/audio/cmu6j0hbs0003q15vpsirnxzo/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2025-12-12T09:20:29Z",
-        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6izhqx00e3jq04jlw3rhrl/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6j0hbs0003q15vpsirnxzo/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "کروموزوم ایکس ۵ | پریسا پورمشکی"
       },
       {
@@ -158708,7 +158708,7 @@
       },
       {
         "at": "2026-08-10T12:15:03Z",
-        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6izm6900e9jq046ei1rw31/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmirv571zf1gdn4wz2ac9/cover/cmu6j0mio0007q15vgj9ushkf/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmirv571zf1gdn4wz2ac9",
         "title": "کروموزوم ایکس ۶ | نازنین دانشور"
       }

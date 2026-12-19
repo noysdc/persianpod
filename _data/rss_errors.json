@@ -328,7 +328,7 @@
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
   },
   "o-ain-tnha-bazi-jhan-bod": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://shenoto.net/service/api/feed/rezaeirad-rg"
   },
   "okaliom": {
@@ -347,6 +347,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
   },
+  "pnah-br-sda": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://shenoto.net/service/api/feed/Refuge-in-sound"
+  },
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
@@ -358,10 +362,6 @@
   "podcast-farsi-2435299": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
-  },
-  "podcast-farsi-hlghh-hai-mfghodh": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://missedlinkspodcast.com/?feed=podcast"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
@@ -459,6 +459,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feeds.libsyn.com/412298/rss"
   },
+  "radio-nosan": {
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://shenoto.net/feed/navasan-radio"
+  },
   "radio-oaj": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
@@ -515,9 +519,9 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
   },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
+  "shb-aaoa": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://shenoto.net/feed/Shabava"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
