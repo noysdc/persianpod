@@ -1,0 +1,39 @@
+---
+title: "کتاب صوتی طرح کلی اندیشه اسلامی در قرآن"
+title_en: ""
+slug: "ktab-soti-trh-kli-andishh-aslami-dr-ghraan"
+description: "این کتاب مجموعه سخنرانیهای آیت‌الله خامنه‌ای در ماه رمضان سال 1353 هجری شمسی است."
+category: "فلسفه و دین"
+subcategories: ["دین‌پژوهی"]
+tags: ["فلسفه و دین","دین‌پژوهی"]
+status: "متوقف شده"
+language: "فارسی"
+creator: "حسین حسینی مقدم"
+episode_count: 28
+logo: "/assets/img/podcasts/ktab-soti-trh-kli-andishh-aslami-dr-ghraan.webp"
+rss: "https://rss.castbox.fm/everest/c615503aaee94d54b71398928db0ecd0.xml"
+pi_id: 1885057
+source: "podcastindex"
+ai_category: true
+auto_imported: true
+reviewed: true
+published: true
+---
+
+# کتاب صوتی طرح کلی اندیشه اسلامی در قرآن
+
+این کتاب مجموعه سخنرانیهای آیت‌الله خامنه‌ای در ماه رمضان سال 1353 هجری شمسی است.
+
+## تازه‌ترین قسمت‌ها
+
+- 28 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 3
+- 27 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 2
+- 26 - طرح کلی اندیشۀ اسلامی در قرآن - در پیرامون ولایت 1
+
+---
+
+## لینک‌های مرتبط و ارتباطات
+
+- [فید RSS](https://rss.castbox.fm/everest/c615503aaee94d54b71398928db0ecd0.xml){:target="_blank" rel="noopener"}
+
+> این صفحه بر اساس اطلاعات عمومی منتشرشده‌ی پادکست شما (فید RSS) تهیه شده است. اگر صاحب یا نماینده‌ی این پادکست هستید، خوشحال می‌شویم با تکمیل [فرم معرفی پادکست](https://persianpod.ir/form/) به کامل‌تر و دقیق‌تر شدن این صفحه کمک کنید. برای هرگونه اصلاح، تکمیل یا حذف صفحه هم می‌توانید به contact@persianpod.ir پیام بدهید.

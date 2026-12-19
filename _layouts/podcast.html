@@ -3,6 +3,8 @@ layout: default
 ---
 {% assign logo = page.logo %}
 {% if logo and logo contains '://' %}{% assign logo_url = logo %}{% elsif logo %}{% assign logo_url = logo | relative_url %}{% endif %}
+{% assign logo_src = logo_url %}
+{% if logo %}{% unless logo contains '://' %}{% assign logo_src = logo_url | append: '?v=' | append: site.asset_v %}{% endunless %}{% endif %}
 {% assign creator = page.creator | default: page.host | default: page.hosts %}
 {% assign start = page.start_year | default: page.started %}
 {% assign eps = page.episode_count | default: page.episodes %}
@@ -56,7 +58,7 @@ layout: default
 <article class="pod wrap pod-status-{{ stv }}">
   <nav class="crumb"><a href="{{ '/' | relative_url }}">پادکست‌ها</a> / <a href="{{ '/?category=' | append: page.category | uri_escape | relative_url }}">{{ page.category }}</a></nav>
   <header class="pod-hero">
-    <div class="pod-cover"><span class="pod-cover-in">{% if logo_url %}<img src="{{ logo_url }}" alt="لوگوی {{ page.title }}" width="200" height="200">{% else %}<i class="ph">{{ page.title | slice: 0 }}</i>{% endif %}</span></div>
+    <div class="pod-cover"><span class="pod-cover-in">{% if logo_url %}<img src="{{ logo_src }}" alt="لوگوی {{ page.title }}" width="200" height="200">{% else %}<i class="ph">{{ page.title | slice: 0 }}</i>{% endif %}</span></div>
     <div class="pod-main">
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
