@@ -258,6 +258,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "afra": {
+   "attempts": 0,
+   "block_hash": "f8113392bf4000fe",
+   "error": "",
+   "fp": "c197af9aaa447a5c",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "2 بخش | مدل: gemini-3.8-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ بازبینی 1: اعمال شد (موارد مشکوک 3 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 1)؛ 🧹 حذف خودک",
+   "model": "gemini-3.8-flash",
+   "result": "fixed"
+  },
   "afsanh-hzar-o-ik-shb": {
    "attempts": 0,
    "block_hash": "27cbb0cc67ed8366",
@@ -1102,6 +1113,17 @@
    "last_run": "2026-12-11T20:09:01Z",
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. بازبینی 1: اعمال شد (موارد مشکوک 2 ← 0)",
    "result": "held"
+  },
+  "fakhth": {
+   "attempts": 0,
+   "block_hash": "151bf99df37ab10f",
+   "error": "",
+   "fp": "9935550602ea5d21",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: اجزای، کندریشه، نوازندگی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "fikakst": {
    "attempts": 0,
@@ -2134,6 +2156,28 @@
    "last_why": "5 بخش",
    "model": ""
   },
+  "ktab-soti-trh-kli-andishh-aslami-dr-ghraan": {
+   "attempts": 0,
+   "block_hash": "19628e95379fdfde",
+   "error": "",
+   "fp": "4331010d3c16921f",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (عنوان نامناسب: روایت گفتارهای ماه رمضان سال 1353 شمسی)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: بخشکاند، مؤمنان، پرسشند، منظرهای",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "ktab-soti-zorbai-ionani": {
+   "attempts": 0,
+   "block_hash": "f99491793e15c6fa",
+   "error": "",
+   "fp": "bbf87846b73f07fc",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: رد شد (ساختار غیرمجاز در «نقشه موضوعی و سیر ",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "ktabkhanh-khsosi": {
    "attempts": 0,
    "block_hash": "06716fa4399b83a0",
@@ -2348,6 +2392,17 @@
    "last_run": "2026-12-12T18:58:04Z",
    "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
    "result": "fetch_error"
+  },
+  "mhmd-nbi-por": {
+   "attempts": 0,
+   "block_hash": "ccc057424b8fe15f",
+   "error": "",
+   "fp": "a281c659791c7f6a",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: نوآورانه، خریداران، زیربنایی، م",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
   },
   "mhrm-alhram": {
    "attempts": 0,
@@ -2580,6 +2635,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "msiraafrin": {
+   "attempts": 0,
+   "block_hash": "8bed39f72786ee7b",
+   "error": "",
+   "fp": "6a552163823c76aa",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: رد شد (عدد بدون پشتوانه (1393) در «نقشه موضوعی و محورهای گفت‌وگو با کارآفرینان»)؛ پیش‌نویس ماند؛ 🧹 حذف خو",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "mstfi-nik-aghbal": {
    "attempts": 0,
    "block_hash": "84a357f3ecf004fa",
@@ -2589,6 +2655,17 @@
    "last_run": "2026-12-12T18:58:04Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: و تولید",
    "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "mtro-bang": {
+   "attempts": 0,
+   "block_hash": "aed51ee02de20dbe",
+   "error": "",
+   "fp": "d1db7ae335508195",
+   "last_result": "fixed",
+   "last_run": "2026-12-19T09:04:15Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: بازدیدها، مناقصات، انتصابات، ونقلی، اعتبارات",
+   "model": "gemini-3.6-flash",
    "result": "fixed"
   },
   "nan-rozanh": {
@@ -4629,6 +4706,15 @@
   }
  },
  "queue": [
+  "nmaish-soti-shano",
+  "nmigzarm-ksi-aasabm-ra-bh-hm-brizd",
+  "papiros",
+  "podcast-aan-hjdh-nfr",
+  "podcast-farsi-paddaro-poddarou",
+  "podcast-hioa",
+  "radio-aaghosh",
+  "radio-dad",
+  "sdai-shhrond",
   "sid-msih-rodki",
   "hrf-mn",
   "jaavoone-joanh",
