@@ -11256,8 +11256,8 @@
       4,
       2,
       0,
-      4,
-      4,
+      5,
+      3,
       8,
       0,
       0,
@@ -77773,8 +77773,8 @@
       0,
       0,
       3,
-      3,
-      5,
+      4,
+      4,
       1,
       7,
       5
@@ -102440,21 +102440,27 @@
     "status": "active"
   },
   "podcast-fotbali-fotbal-trapi": {
-    "avg_gap_days": 22.4,
-    "avg_length": 68,
-    "episodes": 119,
-    "eps_365": 17,
-    "eps_90": 13,
+    "avg_gap_days": 21.2,
+    "avg_length": 64,
+    "episodes": 120,
+    "eps_365": 18,
+    "eps_90": 14,
     "first_at": "2024-04-05",
     "first_year": 1403,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T04:30:00Z",
-    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/63ea2f13-e8d4-48f2-abf3-8f7a5d5f15a0/play.mp3?v=1",
-    "last_title": "فصل7| قسمت10: شیخ و شهردار!",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T11:30:00Z",
+    "last_link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/f7785ca6-804a-4048-9311-b5e77e81ecb7/play.mp3?v=1",
+    "last_title": "اپیزود ویژه:  راز نام ممنوعه و نپوشیدن شماره 88",
     "max_length": 136,
     "median_length": 84,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/f7785ca6-804a-4048-9311-b5e77e81ecb7/play.mp3?v=1",
+        "at": "2026-12-19T11:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/f7785ca6-804a-4048-9311-b5e77e81ecb7/artwork.jpg?v=1",
+        "t": "اپیزود ویژه:  راز نام ممنوعه و نپوشیدن شماره 88"
+      },
       {
         "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/63ea2f13-e8d4-48f2-abf3-8f7a5d5f15a0/play.mp3?v=1",
         "at": "2026-12-18T04:30:00Z",
@@ -102496,15 +102502,15 @@
         "at": "2026-11-14T05:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/ba0c97ae-1932-4593-9d12-926fe95cbb26/artwork.jpg?v=1",
         "t": "فصل7| قسمت5| بخش آخر: شخم زدن منچستر توسط مدیرورزشی ۸ ساله!"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/44918424-bb65-4d32-9ca2-456c55352a3f/play.mp3?v=1",
-        "at": "2026-11-13T08:46:10Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/44918424-bb65-4d32-9ca2-456c55352a3f/artwork.jpg?v=1",
-        "t": "فصل7| قسمت5| بخش دوم: رافائل نادال رییس رئال می‌شود؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T11:30:00Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/f7785ca6-804a-4048-9311-b5e77e81ecb7/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/f7785ca6-804a-4048-9311-b5e77e81ecb7/play.mp3?v=1",
+        "title": "اپیزود ویژه:  راز نام ممنوعه و نپوشیدن شماره 88"
+      },
       {
         "at": "2026-12-18T04:30:00Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/63ea2f13-e8d4-48f2-abf3-8f7a5d5f15a0/artwork.jpg?v=1",
@@ -102516,12 +102522,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/436d6321-0b2f-4ce2-9c87-66a64e2e1de9/play.mp3?v=1",
         "title": "فصل7| قسمت9:هفته عجیب اروپا! از کامبک‌های باورنکردنی تا اشک‌های افشین امپراتور"
-      },
-      {
-        "at": "2026-12-06T08:45:45Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f79bafc8-8daf-4968-981b-594a3f0290fd/episodes/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f79bafc8-8daf-4968-981b-594a3f0290fd/episode/9cb8978d-aa31-4c0c-8270-35c8eb4c2146/play.mp3?v=1",
-        "title": "فصل7| قسمت8-2|رسوایی مانوئل نویر و خشم کور روی سکوها"
       }
     ],
     "recent_30d": [
@@ -102536,7 +102536,7 @@
       0,
       1,
       7,
-      5
+      6
     ],
     "status": "active"
   },
@@ -136143,7 +136143,7 @@
       }
     ],
     "recent_30d": [
-      6,
+      5,
       7,
       4,
       1,
@@ -140739,8 +140739,8 @@
       0,
       0,
       17,
-      22,
-      22
+      23,
+      21
     ],
     "status": "active"
   },
@@ -142425,8 +142425,8 @@
       17,
       20,
       21,
-      26,
-      26
+      27,
+      25
     ],
     "status": "active"
   },
