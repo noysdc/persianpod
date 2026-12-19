@@ -83,4 +83,4 @@ collab_types: "اسپانسرینگ قسمت"
 - [وب‌سایت رادیو عجایب](http://wonderpod.pro)
 - [اینستاگرام رادیو عجایب](https://instagram.com/radiowonder)
 - [تلگرام رادیو عجایب](https://t.me/Wonderradio)
-- [ایمیل رادیو عجایب](mailto:wonderradio1@gmail.com
+- [ایمیل رادیو عجایب](mailto:wonderradio1@gmail.com)
