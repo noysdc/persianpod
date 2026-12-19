@@ -134,7 +134,16 @@ def fetch(feed_url, deadline=None):
                 if remaining <= 0:
                     raise TimeoutError(f"feed exceeded {FEED_TIMEOUT_SECONDS}s time limit")
                 with urllib.request.urlopen(req, timeout=min(30, remaining)) as r:
-                    data = r.read(20_000_000)
+                    chunks = bytearray()
+                    while len(chunks) < 20_000_000:
+                        remaining = deadline - time.monotonic() if deadline is not None else 30
+                        if remaining <= 0:
+                            raise TimeoutError(f"feed exceeded {FEED_TIMEOUT_SECONDS}s time limit")
+                        chunk = r.read(min(65_536, 20_000_000 - len(chunks)))
+                        if not chunk:
+                            break
+                        chunks.extend(chunk)
+                    data = bytes(chunks)
                     if (r.headers.get("Content-Encoding") or "").lower() == "gzip" or data[:2] == b"\x1f\x8b":
                         data = gzip.decompress(data)
                     return data
