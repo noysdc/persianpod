@@ -4306,8 +4306,8 @@
       0,
       0,
       0,
-      3,
-      5,
+      4,
+      4,
       4,
       0,
       0
@@ -4887,8 +4887,8 @@
       0,
       3,
       4,
-      4,
       5,
+      4,
       4,
       4,
       5
@@ -10270,8 +10270,8 @@
     "recent_30d": [
       9,
       9,
-      5,
       6,
+      5,
       6,
       7,
       5,
@@ -62038,19 +62038,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 751,
-    "eps_365": 625,
+    "episodes": 752,
+    "eps_365": 626,
     "eps_90": 210,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/28",
-    "last_at": "2026-12-19T17:12:21Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b26baf5c12752d94a4aa790",
-    "last_title": "آخرین هدیه -2026 - بخش بیست و دوم",
+    "last_at": "2026-12-19T17:32:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b26bb8118da88b9f5a48b7d",
+    "last_title": "آخرین هدیه -2026 - بخش بیست وسوم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b26bb8118da88b9f5a48b7d/media.mp3",
+        "at": "2026-12-19T17:32:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700415433-fe344edf-4ee9-4bcd-a0f0-7909502f0378.jpeg",
+        "t": "آخرین هدیه -2026 - بخش بیست وسوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b26baf5c12752d94a4aa790/media.mp3",
         "at": "2026-12-19T17:12:21Z",
@@ -62092,15 +62098,15 @@
         "at": "2026-12-17T19:30:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797440427718-cddae5c8-a821-434e-be46-827ceab31bfd.jpeg",
         "t": "معرفی پادکست خارش ذهنی - برنج با موتور قرمز"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b242992fc957d9d5eb2e428/media.mp3",
-        "at": "2026-12-17T19:10:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797531862572-4c0eced0-966c-4b7f-9fd7-0eb7030db066.jpeg",
-        "t": "جان انتونی واکر - جاسوس خطرناک - بخش دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T17:32:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700415433-fe344edf-4ee9-4bcd-a0f0-7909502f0378.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b26bb8118da88b9f5a48b7d",
+        "title": "آخرین هدیه -2026 - بخش بیست وسوم"
+      },
       {
         "at": "2026-12-19T17:12:21Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700262523-5bd752ee-820b-4086-bce9-e585c573625a.jpeg",
@@ -62112,16 +62118,10 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605795528-c75cf4fe-276d-42f1-addb-6429cf3d91c3.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b2549fef96cf174f65749a6",
         "title": "آخرین هدیه -2026 - بخش بیست و یکم"
-      },
-      {
-        "at": "2026-12-18T17:45:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605728005-080ea65b-6ca4-4206-bc00-dddd76e56a66.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2549b51c379582cc243768",
-        "title": "آخرین هدیه -2026 - بخش بیستم"
       }
     ],
     "recent_30d": [
-      81,
+      80,
       64,
       4,
       0,
@@ -62129,10 +62129,10 @@
       34,
       64,
       61,
-      58,
-      57,
+      59,
+      56,
       69,
-      84
+      85
     ],
     "status": "active"
   },
