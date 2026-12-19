@@ -15,8 +15,8 @@ start_year: 1397
 episode_count: ""
 frequency: "نامنظم"
 logo: "/assets/img/podcasts/radio-wonder.webp"
-castbox_id: ""
-castbox_channel: ""
+castbox_id: "7412031"
+castbox_channel: "https://castbox.fm/ch/7412031"
 apple_podcasts: ""
 rss: "https://api.rabt.host/podcasts/0d23933a-b38c-402b-b058-f962d39fa8a9/rss"
 instagram: "https://instagram.com/radiowonder"
@@ -67,6 +67,7 @@ collab_types: "اسپانسرینگ قسمت"
 
 سخت‌ترین بخش پادکست‌سازی برای او **بخش تحقیق** است؛ جایی که باید ساعت‌ها وقت بگذاری و منابع مختلف را بررسی کنی. بعد از آن، **تعلیق‌سازی** هنگام داستان‌گویی است؛ هنر نگه داشتن شنونده پای گوشی و ساختن لحظه‌هایی که نفس را در سینه حبس می‌کند.
 
+توصیه‌اش به کسی که می‌خواهد پادکست بسازد یک جمله است: **همه تلاشت را بکن و 100٪ خودت را بذار و کم‌کم رشد کن.** به قول ژاپنی‌ها: **کایزن** — بهبود ذره‌ذره و مداوم یک چیز. او معتقد است که پادکست‌سازی مسابقه‌ی سرعت نیست؛ یک سفر طولانی است که در آن هر قدم، تو را به نسخه‌ی بهتری از خودت تبدیل می‌کند.
 
 ---
 
@@ -78,7 +79,8 @@ collab_types: "اسپانسرینگ قسمت"
 
 اگر می‌خواهید چیزهایی که پشت پرده‌ی واقعیت پنهان می‌مانند را از نزدیک دنبال کنید، از راه‌های زیر با رادیو عجایب همراه شوید:
 
+- [شنیدن رادیو عجایب در کست‌باکس](https://castbox.fm/ch/7412031){:target="_blank" rel="noopener"}
 - [وب‌سایت رادیو عجایب](http://wonderpod.pro){:target="_blank" rel="noopener"}
 - [اینستاگرام رادیو عجایب](https://instagram.com/radiowonder){:target="_blank" rel="noopener"}
 - [تلگرام رادیو عجایب](https://t.me/Wonderradio){:target="_blank" rel="noopener"}
-- [ایمیل رادیو عجایب](mailto:wonderradio1@gmail.com)
+- [ایمیل رادیو عجایب](mailto:wonderradio1@gmail.com
