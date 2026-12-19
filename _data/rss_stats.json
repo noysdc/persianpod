@@ -62038,19 +62038,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 754,
+    "episodes": 755,
     "eps_365": 626,
-    "eps_90": 211,
+    "eps_90": 212,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/28",
-    "last_at": "2026-12-19T18:33:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b26bc83baf5fbc0561cdc49",
-    "last_title": "آخرین هدیه -2026 - بخش بیست و پنجم",
+    "last_at": "2026-12-19T19:00:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b26bcaebaf5fbc0561d08ae",
+    "last_title": "آخرین هدیه -2026 - بخش بیست وششم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b26bcaebaf5fbc0561d08ae/media.mp3",
+        "at": "2026-12-19T19:00:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700706629-72eaac96-6288-400b-8a11-4619271de42a.jpeg",
+        "t": "آخرین هدیه -2026 - بخش بیست وششم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b26bc83baf5fbc0561cdc49/media.mp3",
         "at": "2026-12-19T18:33:00Z",
@@ -62092,15 +62098,15 @@
         "at": "2026-12-18T17:17:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605667770-60ff16e7-d2ad-4b6e-a7a0-5e8f057ab541.jpeg",
         "t": "آخرین هدیه -2026 - بخش نوزدهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2549312eae59a89d2402de/media.mp3",
-        "at": "2026-12-18T16:49:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797605625553-a6167ee5-739e-41d2-a363-19006241309b.jpeg",
-        "t": "آخرین هدیه -2026 - بخش هجدهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T19:00:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700706629-72eaac96-6288-400b-8a11-4619271de42a.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b26bcaebaf5fbc0561d08ae",
+        "title": "آخرین هدیه -2026 - بخش بیست وششم"
+      },
       {
         "at": "2026-12-19T18:33:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700754224-f6a503e2-54ca-41be-89db-1aeabbfa8806.jpeg",
@@ -62112,12 +62118,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700461604-82f60d12-2738-46a3-87b9-38bf6c3b7b31.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b26bbcac12752d94a4b1778",
         "title": "آخرین هدیه -2026 - بخش بیست و چهارم"
-      },
-      {
-        "at": "2026-12-19T17:32:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797700415433-fe344edf-4ee9-4bcd-a0f0-7909502f0378.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b26bb8118da88b9f5a48b7d",
-        "title": "آخرین هدیه -2026 - بخش بیست وسوم"
       }
     ],
     "recent_30d": [
@@ -62132,7 +62132,7 @@
       60,
       58,
       68,
-      85
+      86
     ],
     "status": "active"
   },
