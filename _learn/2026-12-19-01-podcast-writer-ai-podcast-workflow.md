@@ -5,7 +5,7 @@ description: "آشنایی با Podcast Writer؛ ابزار متن‌باز پو
 date: 2026-12-19 00:00:00 +0330
 permalink: /learn/podcast-writer/
 tags: ["آموزش", "ابزارهای پادکست", "هوش مصنوعی", "نویسندگی", "تحقیق", "پادکست"]
-image: "/assets/img/learn/podcast-writer.webp"
+image: "/assets/img/learn/podcast-writer.jpg"
 image_alt: "معرفی Podcast Writer، ابزار هوش مصنوعی برای کمک به پادکست‌سازها"
 source: "وب‌سایت رسمی Podcast Writer و رادیو عجایب"
 source_url: "https://wonderpod.pro/podcast-writer/"
