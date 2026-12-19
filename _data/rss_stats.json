@@ -82414,8 +82414,8 @@
       20,
       22,
       27,
-      30,
       31,
+      30,
       29
     ],
     "status": "active"
@@ -97884,8 +97884,8 @@
       0,
       2,
       4,
-      5,
-      3,
+      6,
+      2,
       3,
       3,
       6,
@@ -111906,8 +111906,8 @@
     "recent_30d": [
       2,
       1,
-      1,
-      10,
+      2,
+      9,
       4,
       5,
       7,
@@ -124633,21 +124633,26 @@
     "status": "active"
   },
   "radio-hosh": {
-    "avg_gap_days": 0.9,
+    "avg_gap_days": 1.0,
     "avg_length": 15,
-    "episodes": 57,
-    "eps_365": 57,
-    "eps_90": 57,
+    "episodes": 58,
+    "eps_365": 58,
+    "eps_90": 58,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T12:17:11Z",
-    "last_link": "https://share.transistor.fm/s/8825e731",
-    "last_title": "‏‫OpenAI Skydive: ChatGPT حالا با سرعت بالا مک شما را کنترل می‌کند‬",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T11:16:22Z",
+    "last_link": "https://share.transistor.fm/s/f1681fd9",
+    "last_title": "‏‫GPT-Live-1.2؛ هوش مصنوعی OpenAI که ویدیو می‌بیند و همزمان حرف می‌زند‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/f1681fd9/11d7ed06.mp3",
+        "at": "2026-12-19T11:16:22Z",
+        "t": "‏‫GPT-Live-1.2؛ هوش مصنوعی OpenAI که ویدیو می‌بیند و همزمان حرف می‌زند‬"
+      },
       {
         "a": "https://media.transistor.fm/8825e731/b80b7196.mp3",
         "at": "2026-12-15T12:17:11Z",
@@ -124682,14 +124687,14 @@
         "a": "https://media.transistor.fm/ec4b3acc/2f2824d4.mp3",
         "at": "2026-12-04T09:23:09Z",
         "t": "‏‫OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد‬"
-      },
-      {
-        "a": "https://media.transistor.fm/f123c9d1/83a3b93a.mp3",
-        "at": "2026-12-03T10:07:33Z",
-        "t": "‏‫رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T11:16:22Z",
+        "link": "https://share.transistor.fm/s/f1681fd9",
+        "title": "‏‫GPT-Live-1.2؛ هوش مصنوعی OpenAI که ویدیو می‌بیند و همزمان حرف می‌زند‬"
+      },
       {
         "at": "2026-12-15T12:17:11Z",
         "link": "https://share.transistor.fm/s/8825e731",
@@ -124699,11 +124704,6 @@
         "at": "2026-12-14T14:29:22Z",
         "link": "https://share.transistor.fm/s/2cba8d1c",
         "title": "‏‫LingSante-3.1-flash: هوش مصنوعی پزشکی Ant Group متن‌باز شد‬"
-      },
-      {
-        "at": "2026-12-10T09:18:35Z",
-        "link": "https://share.transistor.fm/s/d685f132",
-        "title": "‏‫ICEBERG: هوش مصنوعی MIT برای شناسایی مولکول‌های ناشناخته‬"
       }
     ],
     "recent_30d": [
@@ -124718,7 +124718,7 @@
       0,
       0,
       41,
-      16
+      17
     ],
     "status": "active"
   },
@@ -152902,7 +152902,7 @@
     "avg_length": 10,
     "episodes": 4351,
     "eps_365": 744,
-    "eps_90": 226,
+    "eps_90": 225,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/27",
@@ -152973,15 +152973,15 @@
     ],
     "recent_30d": [
       63,
-      84,
-      24,
+      85,
+      23,
       0,
       7,
       37,
       104,
       85,
-      98,
-      80,
+      99,
+      79,
       73,
       73
     ],
@@ -157334,8 +157334,8 @@
       0,
       0,
       0,
-      1,
-      5,
+      2,
+      4,
       3,
       1,
       0,
