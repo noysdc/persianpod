@@ -26,10 +26,9 @@ published: true
 قسمت جدید هر چهارشنبه ساعت 20:00 ماجرای آشنایی من و وال52 هرتز از جایی شروع شد که از آواز تنهایی قلبم پادکست می سازم حال رهگذر خود دانی که چندی مهمان صدای تنها من باشی یا نباشی
 
 ## تازه‌ترین قسمت‌ها
-
+- [داستان تا نهایت مرگم‌ برقص](https://podcasters.spotify.com/pod/show/the52hertzlonely/episodes/ep-e3uic9c){:target="_blank" rel="noopener"}
 - [به خاطر چهار برگ لعنتی](https://podcasters.spotify.com/pod/show/the52hertzlonely/episodes/ep-e2el3bn){:target="_blank" rel="noopener"}
 - [چهارمین سالگرد پنجاه و دو هرتز تنهایی](https://podcasters.spotify.com/pod/show/the52hertzlonely/episodes/ep-e2940m9){:target="_blank" rel="noopener"}
-- [به نیمه ی دیگرم](https://podcasters.spotify.com/pod/show/the52hertzlonely/episodes/ep-e1s99n9){:target="_blank" rel="noopener"}
 
 ---
 

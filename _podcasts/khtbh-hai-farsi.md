@@ -27,10 +27,9 @@ published: true
 From Benwell & Scotswood Team Parish. Church of England. در هنگام خطبه روز یکشنبه هدفون های خود را بگذارید و به این ترجمه گوش دهید. یا در خانه گوش دهید
 
 ## تازه‌ترین قسمت‌ها
-
-- [Trinity 15 - خطبه](https://anchor.fm/benwell-scotswood-farsi/episodes/Trinity-15---e17hjr5){:target="_blank" rel="noopener"}
-- [Trinity 14 - خطبه](https://anchor.fm/benwell-scotswood-farsi/episodes/Trinity-14---e16u85p){:target="_blank" rel="noopener"}
-- [Trinity 13 - خطبه](https://anchor.fm/benwell-scotswood-farsi/episodes/Trinity-13---e16it0q){:target="_blank" rel="noopener"}
+- [Trinity 15 - خطبه](https://podcasters.spotify.com/pod/show/benwell-scotswood-farsi/episodes/Trinity-15---e17hjr5){:target="_blank" rel="noopener"}
+- [Trinity 14 - خطبه](https://podcasters.spotify.com/pod/show/benwell-scotswood-farsi/episodes/Trinity-14---e16u85p){:target="_blank" rel="noopener"}
+- [Trinity 13 - خطبه](https://podcasters.spotify.com/pod/show/benwell-scotswood-farsi/episodes/Trinity-13---e16it0q){:target="_blank" rel="noopener"}
 
 ---
 

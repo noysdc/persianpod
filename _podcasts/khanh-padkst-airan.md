@@ -25,10 +25,9 @@ published: true
 خانه پادکست ایران به منظور آموزش و ارتقا پادکست و کشف استعداد های جدید در مهر ماه 1397 تاسیس شد
 
 ## تازه‌ترین قسمت‌ها
-
-- Negah Man
-- Asre Sher
-- Marg E Man
+- [Negah Man](https://s3.castbox.fm/ea/d8/cd/79cce34aaaa0fec9eb16bd0032.mp3){:target="_blank" rel="noopener"}
+- [Asre Sher](https://s3.castbox.fm/51/22/d8/c21a4b4a078427bdff16575fdd.mp3){:target="_blank" rel="noopener"}
+- [Marg E Man](https://s3.castbox.fm/63/f2/c7/8ca56947768655b60e4f2a4435.mp3){:target="_blank" rel="noopener"}
 
 ---
 

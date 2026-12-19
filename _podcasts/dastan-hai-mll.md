@@ -27,10 +27,9 @@ published: true
 در این پادکست داستان‌هایی از نویسندگان سایر کشورها انتخاب و خوانده می‌شود. این پادکست توسط کتابخانه مهر تهیه و تولید می‌شود.
 
 ## تازه‌ترین قسمت‌ها
-
-- [شب آرام](https://shenoto.com/album/podcast/65009/%D8%B4%D8%A8%20%D8%A2%D8%B1%D8%A7%D9%85){:target="_blank" rel="noopener"}
-- [چرا کفار خشمگین می‌شوند؟](https://shenoto.com/album/podcast/64985/%DA%86%D8%B1%D8%A7%20%DA%A9%D9%81%D8%A7%D8%B1%20%D8%AE%D8%B4%D9%85%DA%AF%DB%8C%D9%86%20%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D9%86%D8%AF%D8%9F){:target="_blank" rel="noopener"}
-- [سوء قصد](https://shenoto.com/album/podcast/64471/%D8%B3%D9%88%D8%A1%20%D9%82%D8%B5%D8%AF){:target="_blank" rel="noopener"}
+- [ارداویراف‌نامه؛ چهارم](https://play.rabt.host/podcast/fb683f68-cade-41ea-a784-1312af718ae4/episode/743c81d6-b761-47e9-bdde-77b7d7031bd2/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [ارداویراف‌نامه؛ سوم](https://play.rabt.host/podcast/fb683f68-cade-41ea-a784-1312af718ae4/episode/da2bcc85-8c91-40d9-93c2-c0c7227534e9/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [ارداویراف‌نامه؛ دوم](https://play.rabt.host/podcast/fb683f68-cade-41ea-a784-1312af718ae4/episode/0a6ec6d0-d97b-4f02-a40e-fe78a35d96f3/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

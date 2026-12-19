@@ -26,7 +26,6 @@ published: true
 پادکست اسکرید در هر اپیزود به سراغ یکی از باورهای رایج بین مردم میره و این باور رو از منظر تحقیقات و آزمایش‌های علمی بررسی میکنه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [خط هجدهم (تريد)](https://shows.acast.com/screed/episodes/6922a9229274ead23c8503cb){:target="_blank" rel="noopener"}
 - [پاره خط اول (تجربه نزديک مرگ_واکسن کرونا-موسيقي)](https://shows.acast.com/screed/episodes/seg1){:target="_blank" rel="noopener"}
 - [خط هفدهم (زبان ۲)](https://shows.acast.com/screed/episodes/68c4507c86eb67a6f62034ad){:target="_blank" rel="noopener"}

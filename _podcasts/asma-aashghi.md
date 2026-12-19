@@ -26,7 +26,6 @@ published: true
 پادکست اسما عاشقی به قلم و صدای شارمین میمندی‌نژاد، موسس جمعیت امام علی(ع)، درباره حضرت محمد(ص)
 
 ## تازه‌ترین قسمت‌ها
-
 - [اسما عاشقی پرده بیست و هفتم](https://podcasters.spotify.com/pod/show/sharmin-meymandinezhad8/episodes/ep-e10i2h8){:target="_blank" rel="noopener"}
 - [اسما عاشقی پرده بیست و ششم](https://podcasters.spotify.com/pod/show/sharmin-meymandinezhad8/episodes/ep-e10g12m){:target="_blank" rel="noopener"}
 - [اسما عاشقی پرده بیست و پنجم](https://podcasters.spotify.com/pod/show/sharmin-meymandinezhad8/episodes/ep-e10bkph){:target="_blank" rel="noopener"}

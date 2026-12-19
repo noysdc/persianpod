@@ -27,10 +27,9 @@ published: true
 گپ و گفت درباره درباره ورزش، سلامتی و زندگی بهترو هر چیزی که کمک کنه حس و حال بهتری داشته باشیم
 
 ## تازه‌ترین قسمت‌ها
-
+- [ورزش با مغز ما چه می‌کند؟ راز آرامش، تاب‌آوری و سلامت روان با مهسا نوتاش](https://shows.acast.com/zitmeh/episodes/6a2435cd6263fbced63a0c7a){:target="_blank" rel="noopener"}
 - [پیلاتس؛ فقط ریفورمر یا یک سیستم تمرینی کامل؟ با هدی نوروزی](https://shows.acast.com/zitmeh/episodes/692bf793f3d8e925c6b1a8a5){:target="_blank" rel="noopener"}
 - [از مربیگری تا کارآفرینی؛ سفری به دنیای پویای ورزش کودکان با سهیل اکبری](https://shows.acast.com/zitmeh/episodes/6821e93c986466935db9df62){:target="_blank" rel="noopener"}
-- [آشتانگا یوگا؛ آرامش و رهایی در عصر انزوا با صادق موسوی](https://shows.acast.com/zitmeh/episodes/67e3ba84881b5fd2eb7f5e1d){:target="_blank" rel="noopener"}
 
 ---
 
