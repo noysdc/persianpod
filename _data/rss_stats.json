@@ -62127,12 +62127,12 @@
       0,
       0,
       34,
-      63,
-      62,
+      64,
+      61,
       58,
       57,
-      68,
-      85
+      69,
+      84
     ],
     "status": "active"
   },
@@ -90905,20 +90905,27 @@
     "status": "stopped"
   },
   "podcast-aadmhai-mamoli": {
-    "avg_length": 139,
-    "episodes": 115,
-    "eps_365": 1,
-    "eps_90": 1,
+    "avg_gap_days": 3.0,
+    "avg_length": 140,
+    "episodes": 116,
+    "eps_365": 2,
+    "eps_90": 2,
     "first_at": "2022-06-24",
     "first_year": 1401,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T14:38:02Z",
-    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b22a24b0cfc0e8ec358bcca",
-    "last_title": "اپیزود صدوسیزدهم | علی میرفردوس، تک لید، مهندس نرم‌افزار و ماشین لرنینگ | هوش مصنوعی مولد و تحولات شغلی",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T17:18:23Z",
+    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b26bc6018da88b9f5a4f1dc",
+    "last_title": "اپیزود صدوچهاردهم | امیر هاشمی، افسر امنیت اطلاعات | مسیر شغلی امنیت اطلاعات و حریم خصوصی",
     "max_length": 236,
     "median_length": 129,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b26bc6018da88b9f5a4f1dc/media.mp3",
+        "at": "2026-12-19T17:18:23Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797700261790-f556d54a-69b5-4d76-a1ee-607a26389096.jpeg",
+        "t": "اپیزود صدوچهاردهم | امیر هاشمی، افسر امنیت اطلاعات | مسیر شغلی امنیت اطلاعات و حریم خصوصی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b22a24b0cfc0e8ec358bcca/media.mp3",
         "at": "2026-12-16T14:38:02Z",
@@ -90960,15 +90967,15 @@
         "at": "2025-01-12T09:44:05Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/a16b406ddf1a1712facc8910af4e7bb9.jpg",
         "t": "اپیزود صدونهم | کارشناس‌ارشد بیوشیمی و مهندس تضمین کیفیت در نروژ | چالش‌های‌ شغلی قبل و بعد از مهاجرت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-e297cae31f314e3dbf9e6638b5ce5c81/media.mp3",
-        "at": "2025-01-05T09:43:49Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/86b68aee5c4ec177ab3fca9c58d43307.jpg",
-        "t": "اپیزود صدوهشتم | منا خاکزادان، رشد کسب‌وکار با نگاه کارآفرینانه | ساختن مسیر شغلی موفق با وجود تمام چالش‌ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T17:18:23Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797700261790-f556d54a-69b5-4d76-a1ee-607a26389096.jpeg",
+        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b26bc6018da88b9f5a4f1dc",
+        "title": "اپیزود صدوچهاردهم | امیر هاشمی، افسر امنیت اطلاعات | مسیر شغلی امنیت اطلاعات و حریم خصوصی"
+      },
       {
         "at": "2026-12-16T14:38:02Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797431162567-b4f44fa4-8545-465a-9472-9f1ec776f6d6.jpeg",
@@ -90980,12 +90987,6 @@
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/cdb23882992dee8fb51a88cb2f6d0a51.jpg",
         "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2274e93453b83326e8d2a3",
         "title": "عضویت در آموک - دسترسی به اپیزودهای صوتی، وبینارها، کتاب‌ها، ابزارها و کامیونیتی"
-      },
-      {
-        "at": "2025-08-13T14:11:16Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/56e576ecab04c3cc521298473cc1dd0c.jpg",
-        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b22755f3453b83326e90f36",
-        "title": "توقف کست‌باکس و تغییر پلتفرم اپیزودهای صوتی"
       }
     ],
     "recent_30d": [
@@ -91000,7 +91001,7 @@
       0,
       0,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -109372,21 +109373,27 @@
     "status": "stopped"
   },
   "podcast-mdrsh-rabth": {
-    "avg_gap_days": 29.1,
+    "avg_gap_days": 27.4,
     "avg_length": 41,
-    "episodes": 124,
-    "eps_365": 13,
-    "eps_90": 8,
+    "episodes": 125,
+    "eps_365": 14,
+    "eps_90": 9,
     "first_at": "2019-08-15",
     "first_year": 1398,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T18:55:04Z",
-    "last_link": "https://s3.castbox.fm/18/64/02/3ce5aa4a85b9bfd41f7538513f.mp3",
-    "last_title": "فراموش نکردن خود در رابطه",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T17:27:06Z",
+    "last_link": "https://s3.castbox.fm/59/1b/09/28524746bca846885fe6f543ca.mp3",
+    "last_title": "تربیت جنسی فرزندان",
     "max_length": 98,
     "median_length": 49,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/59/1b/09/28524746bca846885fe6f543ca.mp3",
+        "at": "2026-12-19T17:27:06Z",
+        "i": "https://s3.castbox.fm/22/63/05/aa42d84f379f78266c686519b3.jpg",
+        "t": "تربیت جنسی فرزندان"
+      },
       {
         "a": "https://s3.castbox.fm/18/64/02/3ce5aa4a85b9bfd41f7538513f.mp3",
         "at": "2026-12-12T18:55:04Z",
@@ -109428,15 +109435,15 @@
         "at": "2026-10-24T13:57:55Z",
         "i": "https://s3.castbox.fm/24/18/ca/566ca2465cac40a7de06fc89bc.jpg",
         "t": "در رابطه با حیوانات همراه با فرح طاهری"
-      },
-      {
-        "a": "https://s3.castbox.fm/20/7e/59/7f16cf4a6aa7e37d743ae357cd.mp3",
-        "at": "2026-10-10T17:44:44Z",
-        "i": "https://s3.castbox.fm/00/f4/7f/81ca2b4b8cb20f9d6c812cca46.jpg",
-        "t": "اپیزود ۱۱۸ | تست شخصیت‌شناسی NEO"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T17:27:06Z",
+        "i": "https://s3.castbox.fm/22/63/05/aa42d84f379f78266c686519b3.jpg",
+        "link": "https://s3.castbox.fm/59/1b/09/28524746bca846885fe6f543ca.mp3",
+        "title": "تربیت جنسی فرزندان"
+      },
       {
         "at": "2026-12-12T18:55:04Z",
         "i": "https://s3.castbox.fm/9e/71/5e/a3bf5641bebb138e3dff8459d0.jpg",
@@ -109448,12 +109455,6 @@
         "i": "https://s3.castbox.fm/63/17/2e/32d3a94884ba0921e1452e0dc4.jpg",
         "link": "https://s3.castbox.fm/c9/22/1c/ddb94a457280ec65d39c349b9e.mp3",
         "title": "جانِ کتاب | چطور رابطه‌هایمان را خراب می‌کنیم"
-      },
-      {
-        "at": "2026-11-28T21:00:36Z",
-        "i": "https://s3.castbox.fm/f9/fd/9f/dd1c9c4484ba05e3543e577e2e.jpg",
-        "link": "https://s3.castbox.fm/37/7f/60/a41ff742f7844f948088b13ebb.mp3",
-        "title": "پورن استاپ (پورنوگرافی و تأثیر آن بر روابط عاطفی) | همراه با دکتر عرفانه عرفان‌منش"
       }
     ],
     "recent_30d": [
@@ -109468,7 +109469,7 @@
       0,
       1,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -139875,8 +139876,8 @@
       5,
       4,
       2,
-      4,
-      4
+      5,
+      3
     ],
     "status": "active"
   },
@@ -152973,8 +152974,8 @@
     ],
     "recent_30d": [
       63,
-      86,
-      22,
+      87,
+      21,
       0,
       7,
       37,
