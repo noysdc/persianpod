@@ -42247,21 +42247,27 @@
     "status": "inactive"
   },
   "ghsh-hai-paoion": {
-    "avg_gap_days": 19.2,
+    "avg_gap_days": 18.7,
     "avg_length": 51,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 3,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 4,
     "first_at": "2026-05-26",
     "first_year": 1405,
-    "last": "1405/09/14",
-    "last_at": "2026-12-05T19:38:45Z",
-    "last_link": "https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/82239e98-0ab7-4c2d-a661-0a51316dfb94",
-    "last_title": "وفاداری به خود و پایبندی به ارزش‌ها؛در گفت‌و‌گو با دکتر مسعود کاظمی متخصص بیهوشی و مراقبت‌های ویژه",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T15:52:57Z",
+    "last_link": "https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/284c89ca-7bbe-4ef9-9dbb-0547baf7ded1",
+    "last_title": "دنیای شگفت‌انگیز کودکان - در گفتگو با دکتر آتوسا فولادگر، متخصص اطفال",
     "max_length": 70,
-    "median_length": 52,
+    "median_length": 53,
     "min_length": 13,
     "play": [
+      {
+        "a": "https://audio2.redcircle.com/episodes/284c89ca-7bbe-4ef9-9dbb-0547baf7ded1/stream.mp3",
+        "at": "2026-12-19T15:52:57Z",
+        "i": "https://media.redcircle.com/images/2026/12/19/15/d3cf2dcd-5673-4f06-b7e9-f01484162e89_cover_2.jpg",
+        "t": "دنیای شگفت‌انگیز کودکان - در گفتگو با دکتر آتوسا فولادگر، متخصص اطفال"
+      },
       {
         "a": "https://audio2.redcircle.com/episodes/82239e98-0ab7-4c2d-a661-0a51316dfb94/stream.mp3",
         "at": "2026-12-05T19:38:45Z",
@@ -42303,15 +42309,15 @@
         "at": "2026-07-18T10:18:46Z",
         "i": "https://media.redcircle.com/images/2026/7/18/10/0fff3269-9165-4ad7-8e12-3ff1e5b0bd5e_________________1_.jpg",
         "t": "چهارم | ادامه دادن... با مهدی همتی نژاد - پرستار بخش مراقبت‌های ویژه"
-      },
-      {
-        "a": "https://audio2.redcircle.com/episodes/ec6cb71a-2ff9-4c15-9d5c-418cdb88b947/stream.mp3",
-        "at": "2026-07-04T07:54:16Z",
-        "i": "https://media.redcircle.com/images/2026/7/4/7/f762817d-3f44-4382-9de2-14bec974eaab_________.jpg",
-        "t": "سوم | همدلی و درمان سرطان با دکتر سارا راستا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T15:52:57Z",
+        "i": "https://media.redcircle.com/images/2026/12/19/15/d3cf2dcd-5673-4f06-b7e9-f01484162e89_cover_2.jpg",
+        "link": "https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/284c89ca-7bbe-4ef9-9dbb-0547baf7ded1",
+        "title": "دنیای شگفت‌انگیز کودکان - در گفتگو با دکتر آتوسا فولادگر، متخصص اطفال"
+      },
       {
         "at": "2026-12-05T19:38:45Z",
         "i": "https://media.redcircle.com/images/2026/12/5/19/b3530d5d-d640-4ec7-9c18-f15d3d5f0104_02.jpg",
@@ -42323,12 +42329,6 @@
         "i": "https://media.redcircle.com/images/2026/11/28/9/52699d13-b6a3-4e76-aec0-bc6645d001f0_1400_-_cover.jpg",
         "link": "https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/abe24213-0177-4b48-b358-eaa91d29636a",
         "title": "عدالت؛ گمشده‌ی حوزه‌ی سلامت در گفت‌و‌گو با دکتر محمد بینازاده"
-      },
-      {
-        "at": "2026-10-17T04:57:57Z",
-        "i": "https://media.redcircle.com/images/2026/10/17/5/a3d0d3dc-c7db-4ab1-b325-e3b0b9531e33_mini_generated_image_l7m964l7m964l7m9_upscaled.jpg",
-        "link": "https://redcircle.com/shows/3b348cb8-2e43-4a6e-beab-c56376f05d9a/episodes/4d20a93a-ec80-4e9e-bfc7-b97cb50c8767",
-        "title": "اپیزود ویژه | قصه‌های پاویون چه می‌خواهد بکند؟ با دکتر آرش میرزایی و دکتر ابوالفضل وطن پرست"
       }
     ],
     "recent_30d": [
@@ -42343,7 +42343,7 @@
       1,
       1,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -81077,8 +81077,8 @@
       6,
       4,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
@@ -153660,8 +153660,8 @@
       3,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -154993,8 +154993,8 @@
       0,
       2,
       4,
-      6,
-      8,
+      7,
+      7,
       2,
       1,
       1
@@ -156422,19 +156422,25 @@
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
     "avg_length": 20,
-    "episodes": 460,
-    "eps_365": 257,
-    "eps_90": 91,
+    "episodes": 461,
+    "eps_365": 258,
+    "eps_90": 92,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T00:30:00Z",
-    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b14161b74e9ebcc86078fe3",
-    "last_title": "جملات تاکیدی شروع روز و دریافت انرژی",
+    "last": "1405/09/28",
+    "last_at": "2026-12-19T15:58:08Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6b26a993854d3b9f34fd6a07",
+    "last_title": "مدیتیشن پاسخ‌ها درون تو هستند 🤍 | مدیتیشن عمیق",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b26a993854d3b9f34fd6a07/media.mp3",
+        "at": "2026-12-19T15:58:08Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797695467994-387a3c6b-a20e-4aed-a31b-a55dd431e3aa.jpeg",
+        "t": "مدیتیشن پاسخ‌ها درون تو هستند 🤍 | مدیتیشن عمیق"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b14161b74e9ebcc86078fe3/media.mp3",
         "at": "2026-12-17T00:30:00Z",
@@ -156476,15 +156482,15 @@
         "at": "2026-12-13T08:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796916648569-35716f8a-e99b-44a9-82d8-bd3c2e6019dc.jpeg",
         "t": "جادوی روزهای دسامبر با یک فنجان قهوه ☕❄️آرامش، تمرکز و حال خوب"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ad264c291d40ae0a561e8/media.mp3",
-        "at": "2026-12-12T16:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797228909715-795b2bb0-a459-48f8-8bec-3e9112a4ab17.jpeg",
-        "t": "مدیتیشن خواب آرام و عمیق 🌙🤍 | مدیتیشن خواب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-19T15:58:08Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797695467994-387a3c6b-a20e-4aed-a31b-a55dd431e3aa.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6b26a993854d3b9f34fd6a07",
+        "title": "مدیتیشن پاسخ‌ها درون تو هستند 🤍 | مدیتیشن عمیق"
+      },
       {
         "at": "2026-12-17T00:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796478460357-aac1aa6f-33b4-4bff-9f20-d653fcd64afe.jpeg",
@@ -156496,12 +156502,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796917186305-595adeef-534b-4f9f-be00-7e3e96f8c211.jpeg",
         "link": "https://youtu.be/vMRJ9MWNldk",
         "title": "جملات تاکیدی صبحگاهی میانه آذر ❄️🤍 | استقبال از زمستان با عشق، آرامش و فراوانی"
-      },
-      {
-        "at": "2026-12-14T16:24:35Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797261026180-0079fa8b-831a-4fd6-b6ba-f4aa93d0913e.jpeg",
-        "link": "https://youtu.be/6ii3pKeATUk",
-        "title": "جادوگر سفید | اپیزود 14"
       }
     ],
     "recent_30d": [
@@ -156516,7 +156516,7 @@
       44,
       34,
       23,
-      34
+      35
     ],
     "status": "active"
   },
