@@ -6,6 +6,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var out = $("#cp-out");
   if (!out) return;
+  var countEl = $("#cp-count");
 
   var FA = "۰۱۲۳۴۵۶۷۸۹", AR = "٠١٢٣٤٥٦٧٨٩";
   function toFa(n) { return String(n).replace(/\d/g, function (d) { return FA[d]; }); }
@@ -68,7 +69,7 @@
     function query() {
       var q = norm(input.value), other = sel[key === "a" ? "b" : "a"];
       var items = data.filter(function (p) { return !other || p.slug !== other.slug; }).filter(function (p) { return !q || norm(p.title + " " + p.category).indexOf(q) !== -1; });
-      open(items.slice(0, 8));
+      open(items);
     }
     function pick(slug) {
       var p = bySlug(slug); if (!p) return;
@@ -234,11 +235,21 @@
   });
   $("#cp-swap").addEventListener("click", function () { var t = sel.a; sel.a = sel.b; sel.b = t; drawChosen("a"); drawChosen("b"); update(); });
 
+  $("#cp-msg").textContent = "در حال بارگذاری فهرست پادکست‌ها…";
   fetch(window.PP_COMPARE_URL).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
-    data = d; setupSlot("a"); setupSlot("b");
+    if (!Array.isArray(d)) throw new Error("Invalid comparison data");
+    data = d.slice().sort(function (a, b) {
+      var byTitle = String(a.title || "").localeCompare(String(b.title || ""), "fa");
+      return byTitle || String(a.slug || "").localeCompare(String(b.slug || ""));
+    });
+    if (countEl) countEl.textContent = "در حال حاضر " + toFa(data.length) + " پادکست در فهرست مقایسه قرار دارد. برای پیدا کردن هر پادکست، نام یا دسته‌بندی آن را جست‌وجو کن.";
+    setupSlot("a"); setupSlot("b");
     var u = new URLSearchParams(location.search);
     sel.a = bySlug(u.get("a")); sel.b = bySlug(u.get("b"));
     if (sel.a && sel.b && sel.a.slug === sel.b.slug) sel.b = null;
     drawChosen("a"); drawChosen("b"); update();
-  }).catch(function () { $("#cp-msg").textContent = "بارگذاری فهرست انجام نشد. صفحه را دوباره باز کنید."; });
+  }).catch(function () {
+    if (countEl) countEl.textContent = "";
+    $("#cp-msg").textContent = "بارگذاری فهرست انجام نشد. صفحه را دوباره باز کنید.";
+  });
 })();

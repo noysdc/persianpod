@@ -27,9 +27,9 @@ published: true
 خلاصه کتاب با مهدی بهمنیاسپانسر کتاب جیبی شوید: KetabJibiPodcast.com/Sponsorshipحمایت مالی: KetabJibiPodcast.com/Donateارتباط با ما: KetabJibiPodcast.com/Contact-usاینستاگرام: Instagram.com/KetabJibiPodcastتلگرام: T.me/KetabJibiPodcastکانال یوتیوب: YouTube.com/@KetabJibi
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود ۱۴۴: خلاصه کتاب حالا خوب می‌فهمم (قسمت اول)](https://shows.acast.com/ketabjibi/episodes/144){:target="_blank" rel="noopener"}
 - [اپیزود ۱۴۳: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت سوم)](https://shows.acast.com/ketabjibi/episodes/143){:target="_blank" rel="noopener"}
 - [اپیزود ۱۴۲: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت دوم)](https://shows.acast.com/ketabjibi/episodes/142){:target="_blank" rel="noopener"}
-- [اپیزود ۱۴۱: خلاصه کتاب ۱۰۰+۱۰ راه برای انگیزه دادن به خود (قسمت اول)](https://shows.acast.com/ketabjibi/episodes/141){:target="_blank" rel="noopener"}
 
 ---
 

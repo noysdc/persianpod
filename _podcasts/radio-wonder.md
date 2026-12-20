@@ -15,7 +15,7 @@ start_year: 1397
 episode_count: ""
 frequency: "نامنظم"
 logo: "/assets/img/podcasts/radio-wonder.webp"
-castbox_id: "7412031"
+castbox_id: ""
 castbox_channel: "https://castbox.fm/ch/7412031"
 apple_podcasts: ""
 rss: "https://api.rabt.host/podcasts/0d23933a-b38c-402b-b058-f962d39fa8a9/rss"

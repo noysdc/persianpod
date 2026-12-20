@@ -26,9 +26,9 @@ published: true
 💎 « تحلیل جامع عقلانی عاشورا »بکاپ و زاپاس کلاس «شناخت عمیق عاشورا»؛ تمام محتوا یکسانه...®️ شناخت مدرس و صاحب امتیاز + پشتیبانی ©️[ zaya.io/ashura_history_credit ] 🫶 با معرفی کلاس؛هزینه یک تبلیغ در راه امام حسین (علیه‌السلام) رو دادید:🆔 آیدی کلاس در تمام پلتفرم‌ها: [Ashura_History@]🌐 همه چیز کلاس (شبکه‌های اجتماعی، پشتیبانی و...) در یک صفحه: [ zaya.io/Ashura_History ]🔍 در تمام پلتفرم‌ها و پیام‌رسان‌های معروف خارجی و ایرانی، می‌تونید همین آیدی‌ها رو سرچ کنید؛ همه‌جا یکسانه...🧐💎
 
 ## تازه‌ترین قسمت‌ها
+- [مفهوم رسالت و امامت در هرم معرفتی هدایت {1}](https://rss.com/podcasts/ashura-history/3448476){:target="_blank" rel="noopener"}
 - [مرجعیت اعتقادی زیارت جامعه کبیره](https://rss.com/podcasts/ashura-history/3435859){:target="_blank" rel="noopener"}
 - [بررسی سند زیارت جامعه کبیره {4}](https://rss.com/podcasts/ashura-history/3422508){:target="_blank" rel="noopener"}
-- [بررسی سند زیارت جامعه کبیره {3}](https://rss.com/podcasts/ashura-history/3412566){:target="_blank" rel="noopener"}
 
 ---
 
