@@ -14145,10 +14145,10 @@
     "status": "stopped"
   },
   "atima": {
-    "avg_gap_days": 20.2,
+    "avg_gap_days": 20.9,
     "avg_length": 19,
     "episodes": 29,
-    "eps_365": 19,
+    "eps_365": 18,
     "eps_90": 5,
     "first_at": "2022-11-03",
     "first_year": 1401,
@@ -14237,8 +14237,8 @@
       0,
       0,
       4,
-      4,
-      3,
+      5,
+      2,
       0,
       0,
       5
@@ -54106,8 +54106,8 @@
       6,
       2,
       2,
-      2,
-      5
+      3,
+      4
     ],
     "status": "active"
   },
@@ -61758,8 +61758,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       1,
       0,
       1,
@@ -62844,8 +62844,8 @@
     "avg_gap_days": 0.6,
     "avg_length": 21,
     "episodes": 757,
-    "eps_365": 625,
-    "eps_90": 213,
+    "eps_365": 624,
+    "eps_90": 212,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/09/29",
@@ -62926,7 +62926,7 @@
       }
     ],
     "recent_30d": [
-      71,
+      70,
       64,
       4,
       0,
@@ -62934,8 +62934,8 @@
       37,
       64,
       58,
-      61,
-      57,
+      62,
+      56,
       70,
       86
     ],
@@ -80312,8 +80312,8 @@
       0,
       0,
       0,
-      4,
       5,
+      4,
       4,
       4,
       1,
@@ -98349,10 +98349,10 @@
     "status": "active"
   },
   "podcast-dastani-mhrad-bzrgr": {
-    "avg_gap_days": 65.2,
+    "avg_gap_days": 40.0,
     "avg_length": 22,
     "episodes": 54,
-    "eps_365": 6,
+    "eps_365": 5,
     "eps_90": 2,
     "first_at": "2025-04-02",
     "first_year": 1404,
@@ -112792,8 +112792,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0
@@ -142409,8 +142409,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       4,
       2,
       5,
@@ -153802,8 +153802,8 @@
       0,
       0,
       1,
-      4,
-      3,
+      5,
+      2,
       2,
       4,
       7
@@ -155544,19 +155544,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4355,
-    "eps_365": 747,
-    "eps_90": 222,
+    "episodes": 4356,
+    "eps_365": 748,
+    "eps_90": 223,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/29",
-    "last_at": "2026-12-20T16:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7a7c12752d94ac70e11",
-    "last_title": "قسمت چهارهزار و سیصد و سی و هفت",
+    "last_at": "2026-12-20T17:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7ed849f262ec1ee93af",
+    "last_title": "قسمت چهارهزار و سیصد و سی و هشت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b27d7ed849f262ec1ee93af/media.mp3",
+        "at": "2026-12-20T17:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و سی و هشت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b27d7a7c12752d94ac70e11/media.mp3",
         "at": "2026-12-20T16:30:00Z",
@@ -155591,14 +155596,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2450f52eae59a89da617b3/media.mp3",
         "at": "2026-12-18T07:30:00Z",
         "t": "قسمت چهارهزار و سیصد و سی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b24515c2eae59a89da64f03/media.mp3",
-        "at": "2026-12-18T07:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و سی و یک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T17:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7ed849f262ec1ee93af",
+        "title": "قسمت چهارهزار و سیصد و سی و هشت"
+      },
       {
         "at": "2026-12-20T16:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7a7c12752d94ac70e11",
@@ -155608,11 +155613,6 @@
         "at": "2026-12-20T13:51:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7424dfb12bd957d65fb",
         "title": "قسمت چهارهزار و سیصد و سی و شش"
-      },
-      {
-        "at": "2026-12-20T13:24:07Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d6f5baf5fbc05697908c",
-        "title": "قسمت چهارهزار و سیصد و سی و پنج"
       }
     ],
     "recent_30d": [
@@ -155627,7 +155627,7 @@
       102,
       74,
       75,
-      73
+      74
     ],
     "status": "active"
   },
@@ -159166,21 +159166,27 @@
     "status": "active"
   },
   "tmrino": {
-    "avg_gap_days": 1.2,
+    "avg_gap_days": 1.3,
     "avg_length": 22,
-    "episodes": 713,
-    "eps_365": 285,
-    "eps_90": 22,
+    "episodes": 714,
+    "eps_365": 286,
+    "eps_90": 23,
     "first_at": "2019-09-13",
     "first_year": 1398,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T19:03:19Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3uhrrp",
-    "last_title": "مقایسه پروتئین وی بز و پروتئین وی گاو (نسخه هوش مصنوعی)",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T17:22:53Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ulkue",
+    "last_title": "بین مکمل وی و کازئین کدامیک بهتر هستند؟ (نسخه هوش مصنوعی)",
     "max_length": 63,
     "median_length": 17,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/131830158/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F5842533e-d67a-75e5-ca09-8a861e4e4ae8.mp3",
+        "at": "2026-12-20T17:22:53Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1797787335348-4192c6388f9ad8.jpg",
+        "t": "بین مکمل وی و کازئین کدامیک بهتر هستند؟ (نسخه هوش مصنوعی)"
+      },
       {
         "a": "https://anchor.fm/s/e3e4eb0/podcast/play/131706169/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F477bc595-1f62-43b3-e8e5-fc90e8d4f191.mp3",
         "at": "2026-12-18T19:03:19Z",
@@ -159222,15 +159228,15 @@
         "at": "2026-12-03T13:41:17Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796305203325-f7c9e1d0d48f1.jpg",
         "t": "نحوه بهبود ظرفیت اکسیژن مصرفی بیشینه (VO2 Max) (نسخه هوش مصنوعی)"
-      },
-      {
-        "a": "https://anchor.fm/s/e3e4eb0/podcast/play/130391645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fcff82796-689d-814b-ced7-8e8bb9e62b50.mp3",
-        "at": "2026-11-30T18:30:13Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796063341583-4d4ee785e2323.jpg",
-        "t": "راهنمای جامع تمرینات ایزوتونیک (نسخه هوش مصنوعی)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T17:22:53Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1797787335348-4192c6388f9ad8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ulkue",
+        "title": "بین مکمل وی و کازئین کدامیک بهتر هستند؟ (نسخه هوش مصنوعی)"
+      },
       {
         "at": "2026-12-18T19:03:19Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1797620458513-4409bdba495c48.jpg",
@@ -159242,12 +159248,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1797411498502-5cb6569a4287c.jpg",
         "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ubrnu",
         "title": "دناتوره شدن پروتئین چیست؟ (نسخه هوش مصنوعی)"
-      },
-      {
-        "at": "2026-12-10T13:44:56Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/2289644/2289644-1796910281347-2e2d2bc56dd288.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3tut38",
-        "title": "پاستیل کراتین را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)"
       }
     ],
     "recent_30d": [
@@ -159262,7 +159262,7 @@
       8,
       8,
       4,
-      10
+      11
     ],
     "status": "active"
   },
