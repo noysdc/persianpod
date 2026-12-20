@@ -125992,21 +125992,27 @@
     "status": "active"
   },
   "radio-ghsh-kodk": {
-    "avg_gap_days": 11.1,
+    "avg_gap_days": 10.5,
     "avg_length": 8,
     "episodes": 259,
-    "eps_365": 17,
-    "eps_90": 15,
+    "eps_365": 18,
+    "eps_90": 16,
     "first_at": "2018-07-17",
     "first_year": 1397,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T17:00:09Z",
-    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1",
-    "last_title": "دکتر که ترس نداره",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T17:00:08Z",
+    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2addea92-79cd-4a16-afb9-99899147dbab/play.mp3?v=1",
+    "last_title": "سنجاب کوچولوی بازیگوش",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2addea92-79cd-4a16-afb9-99899147dbab/play.mp3?v=1",
+        "at": "2026-12-20T17:00:08Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/2addea92-79cd-4a16-afb9-99899147dbab/artwork.jpg?v=1",
+        "t": "سنجاب کوچولوی بازیگوش"
+      },
       {
         "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1",
         "at": "2026-12-19T17:00:09Z",
@@ -126048,15 +126054,15 @@
         "at": "2026-12-19T15:34:39Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/aab0aa86-819a-43e6-9f59-5dbdda55fbba/artwork.jpg?v=1",
         "t": "قورقوری بد دهن"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/90126659-9eae-41c7-86f6-9489df569805/play.mp3?v=1",
-        "at": "2026-12-19T15:33:58Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/90126659-9eae-41c7-86f6-9489df569805/artwork.jpg?v=1",
-        "t": "توپ قرمز قورقوری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T17:00:08Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/2addea92-79cd-4a16-afb9-99899147dbab/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2addea92-79cd-4a16-afb9-99899147dbab/play.mp3?v=1",
+        "title": "سنجاب کوچولوی بازیگوش"
+      },
       {
         "at": "2026-12-19T17:00:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/4283c78b-8a28-4848-a0bd-99dd63ea22b3/artwork.jpg?v=1",
@@ -126068,12 +126074,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/19b87d7d-7983-46c0-ba35-d5394708c6f6/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/19b87d7d-7983-46c0-ba35-d5394708c6f6/play.mp3?v=1",
         "title": "زاغی باهوشه"
-      },
-      {
-        "at": "2026-12-19T15:45:09Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/play.mp3?v=1",
-        "title": "لوبیای من"
       }
     ],
     "recent_30d": [
@@ -126088,7 +126088,7 @@
       0,
       0,
       0,
-      15
+      16
     ],
     "status": "active"
   },
