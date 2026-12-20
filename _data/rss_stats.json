@@ -77045,8 +77045,8 @@
       4,
       11,
       17,
-      22,
-      2,
+      23,
+      1,
       26,
       24,
       18
@@ -107436,8 +107436,8 @@
       0,
       6,
       0,
-      4,
-      8,
+      5,
+      7,
       0,
       0,
       0,
@@ -123669,19 +123669,25 @@
   "radio-dordane": {
     "avg_gap_days": 2.3,
     "avg_length": 17,
-    "episodes": 23,
-    "eps_365": 23,
-    "eps_90": 23,
+    "episodes": 24,
+    "eps_365": 24,
+    "eps_90": 24,
     "first_at": "2026-10-27",
     "first_year": 1405,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T09:14:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/mahdi-today/episodes/ep-e3tpl16",
-    "last_title": "کالری برنج کته و آبکش؛ یک کفگیر برنج پخته واقعاً چند کالری دارد؟ | رادیو دردانه",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T09:14:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/mahdi-today/episodes/ep-e3tpl3d",
+    "last_title": "برنج نیم‌دانه، لاشه و سرلاشه چیست؟ فرق، کاربرد و راهنمای خرید | رادیو دردانه",
     "max_length": 26,
     "median_length": 21,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://anchor.fm/s/1193981e4/podcast/play/130912813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438733685-44100-2-a50f1ab1bb2bf8.m4a",
+        "at": "2026-12-20T09:14:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1796710345647-3fe7362770419.jpg",
+        "t": "برنج نیم‌دانه، لاشه و سرلاشه چیست؟ فرق، کاربرد و راهنمای خرید | رادیو دردانه"
+      },
       {
         "a": "https://anchor.fm/s/1193981e4/podcast/play/130912742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438733570-44100-2-e1e16e12bae7c8.m4a",
         "at": "2026-12-17T09:14:00Z",
@@ -123723,15 +123729,15 @@
         "at": "2026-11-10T09:49:27Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1793438212487-307f129a5b2b3.jpg",
         "t": "شپشک برنج از چی بدش میاد؟ ۷ روش جلوگیری از شپشک زدن برنج | رادیو دردانه"
-      },
-      {
-        "a": "https://anchor.fm/s/1193981e4/podcast/play/128483912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F435498192-44100-2-2845e31b885b.m4a",
-        "at": "2026-11-08T13:41:16Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1793437578288-32e3cbd83961f.jpg",
-        "t": "چرا برنج ایرانی بعد از پخت قد می‌کشد؟ راز دانه‌های کشیده و خوش‌پخت | رادیو دردانه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T09:14:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1796710345647-3fe7362770419.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/mahdi-today/episodes/ep-e3tpl3d",
+        "title": "برنج نیم‌دانه، لاشه و سرلاشه چیست؟ فرق، کاربرد و راهنمای خرید | رادیو دردانه"
+      },
       {
         "at": "2026-12-17T09:14:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1796710288770-5bad3e727ca98.jpg",
@@ -123743,12 +123749,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1796710028069-4d7b497c811ea8.jpg",
         "link": "https://podcasters.spotify.com/pod/show/mahdi-today/episodes/ep-e3tpksq",
         "title": "پخت برنج ایرانی در پلوپز؛ مقدار دقیق آب، نمک و ترفندهای ته‌دیگ"
-      },
-      {
-        "at": "2026-12-11T09:13:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47081665/47081665-1796710203401-7c7ed6f8c621d8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/mahdi-today/episodes/ep-e3tpkrs",
-        "title": "چرا قیمت برنج عنبربو اقتصادی‌تر است؟ بررسی عوامل قیمت و کیفیت | رادیو دردانه"
       }
     ],
     "recent_30d": [
@@ -123763,7 +123763,7 @@
       0,
       0,
       19,
-      4
+      5
     ],
     "status": "active"
   },
