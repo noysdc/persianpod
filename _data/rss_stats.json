@@ -30248,19 +30248,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 19,
-    "episodes": 79,
-    "eps_365": 79,
-    "eps_90": 79,
+    "episodes": 80,
+    "eps_365": 80,
+    "eps_90": 80,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep76",
-    "last_title": "اپیزود ۷۶: شادی‌هایی که با عذاب وجدان می‌آیند",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep77",
+    "last_title": "اپیزود ۷۷: مهاجرت، آزمون رابطه",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b32d48bf441c380eb96/media.mp3",
+        "at": "2026-12-20T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
+        "t": "اپیزود ۷۷: مهاجرت، آزمون رابطه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b14d48bf441c380eb95/media.mp3",
         "at": "2026-12-19T02:30:00Z",
@@ -30302,15 +30308,15 @@
         "at": "2026-12-13T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791959106-f88b65e2-6a2f-4da7-a9a5-a7fc6811e37d.jpeg",
         "t": "اپیزود ۷۰: از دست دادن چطور بزرگ‌مان می‌کند؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0ca9ec25cd570fa877b0ec/media.mp3",
-        "at": "2026-12-12T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791941462-02c69c0a-b002-4e4d-89ce-2b3fcd9b9a52.jpeg",
-        "t": "اپیزود ۶۹: رها کردن کجا به فرار تبدیل می‌شود؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep77",
+        "title": "اپیزود ۷۷: مهاجرت، آزمون رابطه"
+      },
       {
         "at": "2026-12-19T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792076141-ed4bfdc8-b7c0-4dda-8b5b-6adc7c19e4e3.jpeg",
@@ -30322,12 +30328,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792090132-e130477f-f9be-47e0-9ed3-7a743485dcd2.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep",
         "title": "اپیزود ۷۵: دیگر آن آدم سابق نیستم؛ پس کی‌ام؟"
-      },
-      {
-        "at": "2026-12-17T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792019000-db7e5db3-701f-4004-9908-8e6cb7543786.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep74",
-        "title": "اپیزود ۷۴: مهاجرت و گم کردن خود قبلی"
       }
     ],
     "recent_30d": [
@@ -67590,7 +67590,7 @@
     "avg_length": 13,
     "episodes": 58,
     "eps_365": 58,
-    "eps_90": 27,
+    "eps_90": 26,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/09/28",
@@ -67679,8 +67679,8 @@
       0,
       0,
       9,
-      22,
-      17,
+      23,
+      16,
       7,
       3
     ],
@@ -97383,8 +97383,8 @@
       0,
       0,
       0,
-      8,
-      3,
+      9,
+      2,
       0,
       2,
       0,
