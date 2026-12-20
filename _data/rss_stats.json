@@ -74581,8 +74581,8 @@
     "recent_30d": [
       27,
       25,
-      29,
       30,
+      29,
       26,
       26,
       26,
@@ -83009,21 +83009,27 @@
     "status": "inactive"
   },
   "nghashi-khial-ba-shar": {
-    "avg_gap_days": 20.8,
+    "avg_gap_days": 20.7,
     "avg_length": 3,
-    "episodes": 109,
-    "eps_365": 13,
-    "eps_90": 7,
+    "episodes": 110,
+    "eps_365": 14,
+    "eps_90": 8,
     "first_at": "2020-08-14",
     "first_year": 1399,
-    "last": "1405/09/10",
-    "last_at": "2026-12-01T12:18:24Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3tbd75",
-    "last_title": "کبودر",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T02:03:47Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3ukikp",
+    "last_title": "روایت عاشقی",
     "max_length": 13,
     "median_length": 3,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/2ec157f4/podcast/play/131795033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc6a77c48-74a0-3f2d-66ab-5d2770c79e58.mp3",
+        "at": "2026-12-20T02:03:47Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1797732198737-7a3d415afc8e3.jpg",
+        "t": "روایت عاشقی"
+      },
       {
         "a": "https://anchor.fm/s/2ec157f4/podcast/play/130445989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2Fa4519ef4-9b73-dfc2-0c97-a6557d9d1193.mp3",
         "at": "2026-12-01T12:18:24Z",
@@ -83065,15 +83071,15 @@
         "at": "2026-09-23T07:38:37Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1790148941861-765ea3f1ee561.jpg",
         "t": "تنگه"
-      },
-      {
-        "a": "https://anchor.fm/s/2ec157f4/podcast/play/126017580/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-20%2F7db81025-4fe4-de58-18a2-23f5320e170a.mp3",
-        "at": "2026-09-20T05:47:23Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1789882996545-d8a932b12fb6e.jpg",
-        "t": "جعبه مداد رنگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T02:03:47Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1797732198737-7a3d415afc8e3.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3ukikp",
+        "title": "روایت عاشقی"
+      },
       {
         "at": "2026-12-01T12:18:24Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1796127340189-489e3fe469966.jpg",
@@ -83085,12 +83091,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1794645056918-b6b5f4949b772.jpg",
         "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3sc33p",
         "title": "نیم‌دایره"
-      },
-      {
-        "at": "2026-11-10T08:26:06Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1794299100488-3c1227156730f.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3s4keb",
-        "title": "خاموش!"
       }
     ],
     "recent_30d": [
@@ -83105,7 +83105,7 @@
       2,
       4,
       2,
-      1
+      2
     ],
     "status": "active"
   },
