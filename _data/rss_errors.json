@@ -272,7 +272,7 @@
     "rss": "https://bonyantakvin.ir/feed/podcast/sazandegi/"
   },
   "laghri": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
   },
   "lzt-dniai-ktab": {
