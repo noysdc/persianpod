@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [سعدی | غم زمانه خورم یا فراق یار کشم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ca779f0-e6c4-4513-8706-687b020cbec3/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [حسین منزوی |‌ نام من عشق است آیا می‌شناسیدم؟](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ccbab1ea-23b9-480b-bd09-1df91349f3a0/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [هوشنگ ابتهاج | زمان میان من و او جدایی افکنده‌ست](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/dc8aecc4-8456-4ab0-9764-79ffd11ed38c/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | که مرا لمس نمی‌کنند](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/30381c03-3109-42c9-b7e6-ed385a37c76f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [نجیب بارور | هر کجا مرز کشیدند، شما پل بزنید](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/926dfb8a-bfcd-4bca-9f51-5cfd1a460bd2/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
