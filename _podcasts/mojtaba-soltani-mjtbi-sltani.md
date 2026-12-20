@@ -25,10 +25,9 @@ published: true
 به خلوت من بیا اینجا حتی صدای سکوت راهم بخوبی میشنوی
 
 ## تازه‌ترین قسمت‌ها
-
-- Bi Man
-- Blue Bird
-- Roya
+- [Bi Man](https://s3.castbox.fm/42/24/6b/3af5a446499e94c4c026320bb7.mp3){:target="_blank" rel="noopener"}
+- [Blue Bird](https://s3.castbox.fm/4f/4b/11/8907fa4ce494fcd70f7d3ec107.mp3){:target="_blank" rel="noopener"}
+- [Barg](https://s3.castbox.fm/ac/19/80/6bab6b4da484451ed27997668d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

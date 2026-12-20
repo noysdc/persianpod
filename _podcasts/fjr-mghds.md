@@ -27,7 +27,6 @@ published: true
 روایت به روایت شش ماه پایانی منتهی به ظهور. این پادکست، یک سفر روایی و تحلیلی بر اساس کتاب «شش ماه پایانی، فجر مقدس» نوشتۀ آقای مجتبی الساده است. در این مجموعۀ 25 قسمتی، با هم قدم به قدم، نشانه‌ها و وقایع سال ظهور را بر اساس آیات و روایات اهل بیت (علیهم السلام) دنبال می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [فجر مقدس - 25: دعای فرج؛ کلام آخر](https://fajr-moqaddas.github.io/podcast/#episode-25){:target="_blank" rel="noopener"}
 - [فجر مقدس - 24: رازِ وقتِ پنهان](https://fajr-moqaddas.github.io/podcast/#episode-24){:target="_blank" rel="noopener"}
 - [فجر مقدس - 23: تقدیر و مشیت](https://fajr-moqaddas.github.io/podcast/#episode-23){:target="_blank" rel="noopener"}

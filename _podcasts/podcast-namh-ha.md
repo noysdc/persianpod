@@ -25,10 +25,9 @@ published: true
 ‏‏‏جایی برای خواندن نامه‌ها و تعریف کردن ماجراهای آن‌ها 📮✉📜🎙🎧
 
 ## تازه‌ترین قسمت‌ها
-
-- [میان‌برنامه: مساله‌ی سیراکوس](https://anchor.fm/namehaap/episodes/ep-e1f6gsu){:target="_blank" rel="noopener"}
-- [قسمت سیزدهم: نامه‌های صادق هدایت(7)](https://anchor.fm/namehaap/episodes/7-e1efdgg){:target="_blank" rel="noopener"}
-- [قسمت دوازدهم: در برابر سانسور](https://anchor.fm/namehaap/episodes/ep-e1dqtja){:target="_blank" rel="noopener"}
+- [میان‌برنامه: مساله‌ی سیراکوس](https://podcasters.spotify.com/pod/show/namehaap/episodes/ep-e1f6gsu){:target="_blank" rel="noopener"}
+- [قسمت دوازدهم: در برابر سانسور](https://podcasters.spotify.com/pod/show/namehaap/episodes/ep-e1dqtja){:target="_blank" rel="noopener"}
+- [قسمت دهم: به احترام قربانیان پرواز 752](https://podcasters.spotify.com/pod/show/namehaap/episodes/752-e1cao3e){:target="_blank" rel="noopener"}
 
 ---
 

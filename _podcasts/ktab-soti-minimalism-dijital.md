@@ -26,10 +26,9 @@ published: true
 کتابی بی نظیر برای مدیریت استفاده از شبکه های اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت بیست و چهارم کتاب مینیمالیسم دیجیتال](https://anchor.fm/adib-tavakolizade/episodes/ep-esbtca){:target="_blank" rel="noopener"}
-- [قسمت بیست و سوم کتاب مینیمالیسم دیجیتال](https://anchor.fm/adib-tavakolizade/episodes/ep-es5ofr){:target="_blank" rel="noopener"}
-- [قسمت بیستم و دوم کتاب مینیمالیسم دیجیتال](https://anchor.fm/adib-tavakolizade/episodes/ep-erfj24){:target="_blank" rel="noopener"}
+- [قسمت بیست و چهارم کتاب مینیمالیسم دیجیتال](https://podcasters.spotify.com/pod/show/adib-tavakolizade/episodes/ep-esbtca){:target="_blank" rel="noopener"}
+- [قسمت بیست و سوم کتاب مینیمالیسم دیجیتال](https://podcasters.spotify.com/pod/show/adib-tavakolizade/episodes/ep-es5ofr){:target="_blank" rel="noopener"}
+- [قسمت بیستم و دوم کتاب مینیمالیسم دیجیتال](https://podcasters.spotify.com/pod/show/adib-tavakolizade/episodes/ep-erfj24){:target="_blank" rel="noopener"}
 
 ---
 

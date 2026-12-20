@@ -25,7 +25,6 @@ published: true
 فرصتی برای گوش فرا دادن به تفسیر ارزشمند المیزان علامه طباطبایی
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۲-سوره بقره آیات ۲۶-۲۷ بخش چهارم](https://podcasters.spotify.com/pod/show/Salmaan/episodes/------e2nokr){:target="_blank" rel="noopener"}
 - [۲۱-سوره بقره آیات ۲۶-۲۷ بخش سوم](https://podcasters.spotify.com/pod/show/Salmaan/episodes/------e2nokq){:target="_blank" rel="noopener"}
 - [۲۰-سوره بقره آیات ۲۶-۲۷ بخش دوم](https://podcasters.spotify.com/pod/show/Salmaan/episodes/------e2nokn){:target="_blank" rel="noopener"}
