@@ -26,9 +26,9 @@ published: true
 تمام کتاب، عنوان مجموعه برنامه‌های آموزنده‌ای است که تمام کتاب‌مقدس، از پيدايش تا مکاشفه را مورد بررسی قرار می‌دهد. کلام خدا در انجيل مقدس می‌فرمايد: "تمام کتاب‌مقدس از الهام خداست و برای تعليم حقيقت، سرزنش خطا، اصلاح معايب و پرورش ما در نيکی مطلق مفيد است،" (رسالۀ دوم به تيموتاؤس 3: 16)
 
 ## تازه‌ترین قسمت‌ها
+- [پیدایش ۱۲: ۹ تا ۲۰](https://tmm-khtb.simplecast.com/episodes/tk-0031-cyAv_JLM){:target="_blank" rel="noopener"}
 - [پیدایش ۱۲: ۱ تا ۸](https://tmm-khtb.simplecast.com/episodes/tk-0030-1bSXnYUs){:target="_blank" rel="noopener"}
 - [پیدایش ۱۱: ۱ تا ۳۲](https://tmm-khtb.simplecast.com/episodes/tk-0029-7hbfhHE0){:target="_blank" rel="noopener"}
-- [پیدایش ۹: ۱۸ تا ۲۹ و ۱۰: ۱ تا ۳۲](https://tmm-khtb.simplecast.com/episodes/tk-0028-UA5lkzEj){:target="_blank" rel="noopener"}
 
 ---
 
