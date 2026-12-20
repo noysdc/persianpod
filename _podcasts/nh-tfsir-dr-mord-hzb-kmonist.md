@@ -27,10 +27,9 @@ published: true
 نه تفسیر در مورد حزب کمونیست
 
 ## تازه‌ترین قسمت‌ها
-
-- Day in Photos: Georgian Protests, Marine Le Pen Trial, and Cherry Blossom Season
-- Day in Photos: Earthquake in Burma, Farmers’ Protest, and a Mud Bath Tradition
-- Day in Photos: Samurai Fire Festival, Protest Against Tesla, and Partial Solar Eclipse
+- [Day in Photos: Georgian Protests, Marine Le Pen Trial, and Cherry Blossom Season](https://drive.google.com/file/d/1KfltBiLTBPHC46aJM0yWjbIryEX2ci-Q/view?usp=sharing){:target="_blank" rel="noopener"}
+- [Day in Photos: Earthquake in Burma, Farmers’ Protest, and a Mud Bath Tradition](https://drive.google.com/file/d/1Vb-5GC0YEaSrbStKWli53QvSvBdR8pks/view?usp=sharing){:target="_blank" rel="noopener"}
+- [Day in Photos: Samurai Fire Festival, Protest Against Tesla, and Partial Solar Eclipse](https://drive.google.com/file/d/1c1Z-wAJsv52sEXiJy7UWg8f2u0WTWNB9/view?usp=sharing){:target="_blank" rel="noopener"}
 
 ---
 

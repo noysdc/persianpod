@@ -26,10 +26,9 @@ published: true
 Life story of the most influential artists of all times. The people who have made a difference, and changed the world in a good way. در این پادکست، قصه زندگی شخصی و حرفه ای آرتیستهای مهم جهان رو روایت میکنم. هنرمندانی که با آثارشون، خط و اثری جاودانه از خود بجا گذاشتند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [Kate Winslet | کیت وینسلت](https://artistpodcast.podbean.com/e/kate-winslet-%da%a9%db%8c%d8%aa-%d9%88%db%8c%d9%86%d8%b3%d9%84%d8%aa/){:target="_blank" rel="noopener"}
-- [Clint Eastwood | کلینت ایستوود](https://artistpodcast.podbean.com/e/clint-eastwood-%da%a9%d9%84%db%8c%d9%86%d8%aa-%d8%a7%db%8c%d8%b3%d8%aa%d9%88%d9%88%d8%af/){:target="_blank" rel="noopener"}
-- [Charlize Theron | شارلیز ترون](https://artistpodcast.podbean.com/e/charlize-theron-%d8%b4%d8%a7%d8%b1%d9%84%db%8c%d8%b2-%d8%aa%d8%b1%d9%88%d9%86/){:target="_blank" rel="noopener"}
+- [Frank Sinatra | فرانک سیناترا](https://artistpodcast.podbean.com/e/frank-sinatra-%d9%81%d8%b1%d8%a7%d9%86%da%a9-%d8%b3%db%8c%d9%86%d8%a7%d8%aa%d8%b1%d8%a7/){:target="_blank" rel="noopener"}
+- [Cate Blanchett | کیت بلانشت](https://artistpodcast.podbean.com/e/cate-blanchett-%da%a9%db%8c%d8%aa-%d8%a8%d9%84%d8%a7%d9%86%d8%b4%d8%aa/){:target="_blank" rel="noopener"}
+- [Anthony Hopkins | آنتونی هاپکینز](https://artistpodcast.podbean.com/e/anthony-hopkins-%d8%a2%d9%86%d8%aa%d9%88%d9%86%db%8c-%d9%87%d8%a7%d9%be%da%a9%db%8c%d9%86%d8%b2/){:target="_blank" rel="noopener"}
 
 ---
 

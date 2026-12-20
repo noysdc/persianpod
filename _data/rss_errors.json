@@ -419,6 +419,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
   },
+  "podcast-srkhabi": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://host.podkadeh.com/XML/sorkhabi.xml"
+  },
   "podcast-zist-ngah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/zistnegah/feed/"

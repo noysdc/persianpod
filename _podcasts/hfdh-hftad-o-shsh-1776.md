@@ -27,7 +27,6 @@ published: true
 تاریخ ، سیاست و جستجوی خوشبختی به روایت رضا
 
 ## تازه‌ترین قسمت‌ها
-
 - [محافظه‌کاری آمریکایی چیست؟ - گفتگو با اسماعیل غروی](https://redcircle.com/shows/8ade66fa-6973-4e8b-b6d7-a637bc2edc85/episodes/e04aad46-dba1-4608-b92f-f6a3524f04f1){:target="_blank" rel="noopener"}
 - [اپیزود بیست و دو : جورج واشینگتن](https://redcircle.com/shows/8ade66fa-6973-4e8b-b6d7-a637bc2edc85/episodes/50b2e020-b446-483f-ae0b-d8b46a1a5665){:target="_blank" rel="noopener"}
 - [اپیزود بیست و یک : 9 + 1 رئیس جمهور و داستان افول آمریکا](https://anchor.fm/1776pod/episodes/9--1-e1ljl0f){:target="_blank" rel="noopener"}
