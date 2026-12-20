@@ -16,8 +16,8 @@ pi_id: 4580724
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # گفتار رادیوئی

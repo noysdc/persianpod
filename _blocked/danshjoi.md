@@ -16,8 +16,8 @@ pi_id: 4561328
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # دانشجويى
