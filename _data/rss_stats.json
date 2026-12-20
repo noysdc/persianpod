@@ -8599,8 +8599,8 @@
       6,
       10,
       18,
-      30,
-      12,
+      32,
+      10,
       0,
       0,
       6
@@ -62844,7 +62844,7 @@
       }
     ],
     "recent_30d": [
-      75,
+      74,
       64,
       4,
       0,
@@ -94991,7 +94991,7 @@
     "avg_gap_days": 3.2,
     "episodes": 20,
     "eps_365": 20,
-    "eps_90": 17,
+    "eps_90": 14,
     "first_at": "2026-09-21",
     "first_year": 1405,
     "last": "1405/08/29",
@@ -95066,8 +95066,8 @@
       0,
       0,
       0,
-      3,
-      15,
+      6,
+      12,
       1,
       1
     ],
@@ -96612,31 +96612,37 @@
   },
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.8,
-    "avg_length": 24,
-    "episodes": 84,
-    "eps_365": 84,
-    "eps_90": 84,
+    "avg_length": 26,
+    "episodes": 85,
+    "eps_365": 85,
+    "eps_90": 85,
     "first_at": "2026-10-10",
     "first_year": 1405,
     "last": "1405/09/29",
-    "last_at": "2026-12-20T08:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b26044f5407415f7371ecbd",
-    "last_title": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری",
+    "last_at": "2026-12-20T16:04:06Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2604e318da88b9f5571adf",
+    "last_title": "AIRBNB | داستان کامل ایر‌بی‌ان بی؛ خاطرات تشک بادی",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
       {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2604e318da88b9f5571adf/media.mp3",
+        "at": "2026-12-20T16:04:06Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653679694-94601b4a-2622-4b0c-9cc4-6b0a0e32d9ca.jpeg",
+        "t": "AIRBNB | داستان کامل ایر‌بی‌ان بی؛ خاطرات تشک بادی"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b27fc5a4dfb12bd958d34ce/media.mp3",
+        "at": "2026-12-20T16:03:38Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797782472805-5754b767-bcbd-4541-bc9f-aee954e45384.jpeg",
+        "t": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
+      },
+      {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b26044f5407415f7371ecbd/media.mp3",
         "at": "2026-12-20T08:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653368276-f6f0c076-225c-4268-b69f-55de66244fb3.jpeg",
         "t": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b26032318da88b9f5562f7b/media.mp3",
-        "at": "2026-12-20T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653118914-f2395d05-a7ac-4c5c-b830-92e4f75802db.jpeg",
-        "t": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
       },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2601bec9a631d5653ea82d/media.mp3",
@@ -96667,32 +96673,26 @@
         "at": "2026-12-16T17:00:22Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797440355214-d7552519-295e-40a5-a61c-e010e7284873.jpeg",
         "t": "از «استودیو» بشنوید؛ چطور از تولید محتوا، رسانه محتوایی بسازیم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b22c34e4164413c5039047e/media.mp3",
-        "at": "2026-12-16T16:58:54Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797440188120-048d6d97-6a81-428a-8af3-37db3ecda2d6.jpeg",
-        "t": "از «استودیو» بشنوید؛ پنج قدم اول برای شروع تولید محتوا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T16:04:06Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653679694-94601b4a-2622-4b0c-9cc4-6b0a0e32d9ca.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2604e318da88b9f5571adf",
+        "title": "AIRBNB | داستان کامل ایر‌بی‌ان بی؛ خاطرات تشک بادی"
+      },
+      {
+        "at": "2026-12-20T16:03:38Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797782472805-5754b767-bcbd-4541-bc9f-aee954e45384.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b27fc5a4dfb12bd958d34ce",
+        "title": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
+      },
       {
         "at": "2026-12-20T08:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653368276-f6f0c076-225c-4268-b69f-55de66244fb3.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b26044f5407415f7371ecbd",
         "title": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری"
-      },
-      {
-        "at": "2026-12-20T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653118914-f2395d05-a7ac-4c5c-b830-92e4f75802db.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b26032318da88b9f5562f7b",
-        "title": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
-      },
-      {
-        "at": "2026-12-19T04:31:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797652730935-a3d09294-754b-4714-8f72-10f8efa94fda.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2601bec9a631d5653ea82d",
-        "title": "DISNEY | داستان کامل دیزنی؛ صد سال سرگرمی"
       }
     ],
     "recent_30d": [
@@ -96707,7 +96707,7 @@
       0,
       9,
       37,
-      38
+      39
     ],
     "status": "active"
   },
@@ -134497,7 +134497,7 @@
     "avg_length": 23,
     "episodes": 231,
     "eps_365": 66,
-    "eps_90": 17,
+    "eps_90": 14,
     "first_at": "2012-03-21",
     "first_year": 1391,
     "last": "1405/08/29",
@@ -134575,8 +134575,8 @@
       8,
       11,
       1,
-      5,
-      15,
+      8,
+      12,
       1,
       1
     ],
@@ -142522,7 +142522,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       2,
       1,
       0,
