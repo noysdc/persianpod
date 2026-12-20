@@ -6793,16 +6793,16 @@
     ],
     "recent_30d": [
       6,
-      18,
-      4,
+      19,
+      3,
       0,
       0,
       0,
       6,
       7,
       6,
-      6,
-      8,
+      7,
+      7,
       8
     ],
     "status": "active"
@@ -101134,8 +101134,8 @@
       0,
       0,
       0,
-      6,
-      4,
+      8,
+      2,
       0
     ],
     "status": "active"
@@ -125811,19 +125811,25 @@
   "radio-ghsh": {
     "avg_gap_days": 2.8,
     "avg_length": 15,
-    "episodes": 48,
-    "eps_365": 48,
-    "eps_90": 34,
+    "episodes": 49,
+    "eps_365": 49,
+    "eps_90": 35,
     "first_at": "2026-08-07",
     "first_year": 1405,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T16:15:00Z",
-    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-hfdhm-rftn-bh-jnwb-hmlh-drkhtan-jngjw--77116517",
-    "last_title": "جادوگر شهر اوز | قسمت هفدهم | رفتن به جنوب-حملهٔ درختان جنگجو |",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T15:30:00Z",
+    "last_link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-hjdhm-sakhtman-sakhth-shdh-az-chyny-zryf--77161394",
+    "last_title": "جادوگر شهر اوز | قسمت هجدهم | ساختمان ساخته شده از چینی ظریف",
     "max_length": 44,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77161394/media.mp3",
+        "at": "2026-12-20T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
+        "t": "جادوگر شهر اوز | قسمت هجدهم | ساختمان ساخته شده از چینی ظریف"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77116517/media.mp3",
         "at": "2026-12-17T16:15:00Z",
@@ -125865,15 +125871,15 @@
         "at": "2026-11-26T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "t": "جادوگر شهر اوز | قسمت یازدهم | شهر شگفت انگیز زمرد"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76561805/media.mp3",
-        "at": "2026-11-24T15:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
-        "t": "جادوگر شهر اُز | قسمت دهم | نگهبان دروازه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
+        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-hjdhm-sakhtman-sakhth-shdh-az-chyny-zryf--77161394",
+        "title": "جادوگر شهر اوز | قسمت هجدهم | ساختمان ساخته شده از چینی ظریف"
+      },
       {
         "at": "2026-12-17T16:15:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
@@ -125885,12 +125891,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-shanzdhm-hnr-jadwgry-hqh-baz-bzrg-chtwr-baln-prwaz-krd--77077756",
         "title": "جادوگر شهر اوز | قسمت شانزدهم | هنر جادوگری حقه باز بزرگ - چطور بالن پرواز کرد"
-      },
-      {
-        "at": "2026-12-07T16:40:31Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
-        "link": "https://www.spreaker.com/episode/qsmt-panzdhm-py-brdn-bh-raz-awz-trsnak--76900398",
-        "title": "قسمت پانزدهم پی بردن به راز اوز ترسناک"
       }
     ],
     "recent_30d": [
@@ -125905,7 +125905,7 @@
       10,
       13,
       12,
-      9
+      10
     ],
     "status": "active"
   },
@@ -129989,8 +129989,8 @@
       0,
       0,
       2,
-      13,
-      9,
+      14,
+      8,
       4,
       0,
       0
@@ -143095,7 +143095,7 @@
       }
     ],
     "recent_30d": [
-      9,
+      8,
       0,
       0,
       0,
@@ -146917,8 +146917,8 @@
       0,
       3,
       0,
-      12,
-      24,
+      15,
+      21,
       5
     ],
     "status": "active"
@@ -155462,19 +155462,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4354,
-    "eps_365": 747,
-    "eps_90": 221,
+    "episodes": 4355,
+    "eps_365": 748,
+    "eps_90": 222,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/09/29",
-    "last_at": "2026-12-20T13:51:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7424dfb12bd957d65fb",
-    "last_title": "قسمت چهارهزار و سیصد و سی و شش",
+    "last_at": "2026-12-20T16:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7a7c12752d94ac70e11",
+    "last_title": "قسمت چهارهزار و سیصد و سی و هفت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b27d7a7c12752d94ac70e11/media.mp3",
+        "at": "2026-12-20T16:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و سی و هفت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b27d7424dfb12bd957d65fb/media.mp3",
         "at": "2026-12-20T13:51:00Z",
@@ -155509,14 +155514,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b24515c2eae59a89da64f03/media.mp3",
         "at": "2026-12-18T07:30:00Z",
         "t": "قسمت چهارهزار و سیصد و سی و یک"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b22af9d4164413c502f2c0f/media.mp3",
-        "at": "2026-12-16T16:51:00Z",
-        "t": "قسمت چهارهزار و سیصد و بیست و نه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T16:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7a7c12752d94ac70e11",
+        "title": "قسمت چهارهزار و سیصد و سی و هفت"
+      },
       {
         "at": "2026-12-20T13:51:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7424dfb12bd957d65fb",
@@ -155526,26 +155531,21 @@
         "at": "2026-12-20T13:24:07Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d6f5baf5fbc05697908c",
         "title": "قسمت چهارهزار و سیصد و سی و پنج"
-      },
-      {
-        "at": "2026-12-19T16:15:57Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b26adbf4dfb12bd95f9b2c6",
-        "title": "قسمت چهارهزار و سیصد و سی و چهار"
       }
     ],
     "recent_30d": [
       59,
-      90,
-      18,
+      91,
+      17,
       0,
       7,
-      44,
-      102,
+      45,
+      101,
       84,
       102,
       74,
       75,
-      72
+      73
     ],
     "status": "active"
   },
