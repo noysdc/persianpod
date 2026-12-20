@@ -25,7 +25,6 @@ published: true
 برای اینکه بفهمی اون طرف مرزها چه خبره، گوگل کردن فایده ای نداره! وقتشه این اطلاعات رو از کسی که اونجا داره زندگی میکنه بشنوی ...
 
 ## تازه‌ترین قسمت‌ها
-
 - [تجربه زندگی در کانادا 3](https://podcasters.spotify.com/pod/show/parsicanada/episodes/3-eqn4no){:target="_blank" rel="noopener"}
 - [واسه اینکه پشیمون نشی!](https://podcasters.spotify.com/pod/show/parsicanada/episodes/ep-eqe69a){:target="_blank" rel="noopener"}
 - [تجربه زندگی در کانادا 2](https://podcasters.spotify.com/pod/show/parsicanada/episodes/2-ephkvl){:target="_blank" rel="noopener"}

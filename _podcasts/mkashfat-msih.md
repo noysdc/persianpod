@@ -26,7 +26,6 @@ published: true
 پادکست مکاشفات مسیح توسط مسعود و رز رامندی تعالیم شناخت عیسی مسیح و هویت انسان در مسیح را بر اساس کتاب مقدس آشکار میکند. عیسی مسیح کیست, مرگ و رستاخیز عیسی مسیح به چه دلایلی بود, و انسان چگونه میتواند در هویت اصلی خودبه عنوان پادشاه و کاهن در مسیح بر روی زمین سلطنت کند, تعالیم اصلی این پادکست است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پایان عصر چیست - متی ۲۴:۳](https://podcasters.spotify.com/pod/show/mokashefatemasih/episodes/--e333nsp){:target="_blank" rel="noopener"}
 - [ویرانی و ساخت معبد - متی ۲۴](https://podcasters.spotify.com/pod/show/mokashefatemasih/episodes/--e333nku){:target="_blank" rel="noopener"}
 - [تعلیمی که کلیسا را یتیم می کند- سری آمدن عیسی مسیح ۱](https://podcasters.spotify.com/pod/show/mokashefatemasih/episodes/--e31msk5){:target="_blank" rel="noopener"}

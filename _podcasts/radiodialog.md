@@ -25,10 +25,9 @@ published: true
 رادیو دیالوگ روایت واقعی از داستانها و حس‌های درونی پیرامون زمان خود است، که به شکل صدا، موسیقی و دیالوگ درآمده است.
 
 ## تازه‌ترین قسمت‌ها
-
-- RadioDialogue | 25
-- RadioDialogue | 24
-- RadioDialogue | 23
+- [RadioDialogue | 25](https://s3.castbox.fm/86/b7/ed/fc1bf94b068f6e8195f9367ff4.mp3){:target="_blank" rel="noopener"}
+- [RadioDialogue | 24](https://s3.castbox.fm/60/41/c9/4a392f4bb3a0caa44da22dc3af.mp3){:target="_blank" rel="noopener"}
+- [RadioDialogue | 23](https://s3.castbox.fm/36/f6/ec/900fdd41eda173ec5a315bcaa3.mp3){:target="_blank" rel="noopener"}
 
 ---
 

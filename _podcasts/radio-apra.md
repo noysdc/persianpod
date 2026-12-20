@@ -27,7 +27,6 @@ published: true
 سفر به دنیای پر رمز و رازِ قصه های اُپرا
 
 ## تازه‌ترین قسمت‌ها
-
 - [EP09 | !از ارفئو تا ملکوت_اپرا در دستانِ کِیج](https://podcasters.spotify.com/pod/show/radio-opera){:target="_blank" rel="noopener"}
 - [EP08 | از اُرفئو تا ملکوت_آنتی اپرا](https://podcasters.spotify.com/pod/show/radio-opera){:target="_blank" rel="noopener"}
 - [EP07 | هزار خانه‌ی صدا_معلم آوازِ ایده آل!؟](https://podcasters.spotify.com/pod/show/radio-opera){:target="_blank" rel="noopener"}

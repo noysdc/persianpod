@@ -25,7 +25,6 @@ published: true
 سلام. من امیرهوشنگ نوایی هستم و داستان هایی رو که می خوانم اینجا به اشتراک می گذارم. امیدوارم که ما را همراهی کنید و لذت ببرید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [رمان صوتی « 1984 » | جورج اورول | ترجمه از محمدرضا قلیچ خانی | بخش اول | فصل هشتم](https://podcasters.spotify.com/pod/show/12130349413/episodes/1984-e2sr8ql){:target="_blank" rel="noopener"}
 - [رمان صوتی « 1984 » | جورج اورول | ترجمه از محمدرضا قلیچ خانی | بخش اول | فصل هفتم](https://podcasters.spotify.com/pod/show/12130349413/episodes/1984-e2sobla){:target="_blank" rel="noopener"}
 - [رمان صوتی « 1984 » | جورج اورول | ترجمه از محمدرضا قلیچ خانی | بخش اول | فصل ششم](https://podcasters.spotify.com/pod/show/12130349413/episodes/1984-e2sobkr){:target="_blank" rel="noopener"}

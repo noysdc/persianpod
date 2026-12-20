@@ -26,10 +26,9 @@ published: true
 در این پادکست ما یک گلچین مفرح از حکایات شیرین، شعرهای طنز، آهنگ های خاطره انگیز و داستان دنباله دار داریم. این برنامه از عید سال 99 و در ایام قرنطینه آغاز شد. فصل اول هفت قسمت داره. و داستان دنباله دار آن، کباب غاز محمدعلی جمالزاده است. فصل دوم 12قسمت خواهد داشت که تاکنون 3 قسمت پخش شده و شامل بخش های با طلا باید نوشت، حکایات، خروس لاری، کژواژه و داستان هفت پیکر نظامی است که به صورت دنباله دار پخش می‌شود. هدف ما از ساخت این برنامه ایجاد لحظاتی خوش برای شما است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [ویژه برنامه روز جهانی پادکست (معرفی پادکست های شنیدنی)](https://anchor.fm/radio-khatereh/episodes/ep-e185e3n){:target="_blank" rel="noopener"}
 - [ویژه برنامه عید سعید فطر 1400](https://podcasters.spotify.com/pod/show/radio-khatereh/episodes/1400-e10o1s8){:target="_blank" rel="noopener"}
 - [رمضان نامه - ویژه شهادت حضرت علی (ع) -](https://podcasters.spotify.com/pod/show/radio-khatereh/episodes/---------e105g2l){:target="_blank" rel="noopener"}
+- [رمضان نامه - ویژه برنامه ماه رمضان - قسمت دوم](https://podcasters.spotify.com/pod/show/radio-khatereh/episodes/--------evr3g2){:target="_blank" rel="noopener"}
 
 ---
 

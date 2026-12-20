@@ -26,10 +26,9 @@ published: true
 موفقیت مالی به برنامه‌ریزی و تصمیم‌گیری بهینه نیاز دارد. مانوکست رسانه‌ای تخصصی است که تلاش می‌کند در این مسیر گام به گام در کنار شما باشد
 
 ## تازه‌ترین قسمت‌ها
-
-- [سرمایه‌گذاری بورسی یا غیر بورسی در املاک](https://anchor.fm/manocast1/episodes/ep-e19udas){:target="_blank" rel="noopener"}
-- [روش 50-20-30 در بودجه بندی](https://anchor.fm/manocast1/episodes/50-20-30-e19mu0i){:target="_blank" rel="noopener"}
-- [سرمایه‌گذاری شش دانگ یا مشارکتی](https://anchor.fm/manocast1/episodes/ep-e19ctp3){:target="_blank" rel="noopener"}
+- [سرمایه‌گذاری بورسی یا غیر بورسی در املاک](https://podcasters.spotify.com/pod/show/manocast1/episodes/ep-e19udas){:target="_blank" rel="noopener"}
+- [شما چقدر در ماه پس‌انداز می‌کنید؟](https://podcasters.spotify.com/pod/show/manocast1/episodes/ep-e18s9r7){:target="_blank" rel="noopener"}
+- [روش 50-20-30 در بودجه بندی](https://podcasters.spotify.com/pod/show/manocast1/episodes/50-20-30-e19mu0i){:target="_blank" rel="noopener"}
 
 ---
 

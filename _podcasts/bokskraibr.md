@@ -25,7 +25,6 @@ published: true
 سلام به همهما اینجا قراره درباره کتاب ها حرف بزنیم درباره شخصیت کتاب ها نقد ها و نظرات خواننده های کتاب، نویسنده کتاب و گفتن قسمتی از ماجرای کتاب امیدوارم حسابی حسابی لذت ببرین
 
 ## تازه‌ترین قسمت‌ها
-
 - [chekke 13](https://zil.ink/bookscriber.padcast){:target="_blank" rel="noopener"}
 - [E:7 The Gigft | موهبت](https://anchor.fm/bookscriber-one-only/episodes/E7-The-Gigft-e1fk0b4){:target="_blank" rel="noopener"}
 - [chekke 12](https://anchor.fm/bookscriber-one-only/episodes/chekke-12-e1f84hs){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 توی این پادکست درمورد موضوعات مختلف روانشناسی و توسعه ی فردی و خودشکوفایی صحبت می کنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت بیست و پنجم - نگرانی های اطرافیان معمار](https://redcircle.com/shows/9c11f606-96e3-446d-9ec9-2a8ed2b7b581/episodes/e042ad02-ca81-4866-af11-a4add2d28342){:target="_blank" rel="noopener"}
 - [قسمت بیست و چهارم - ترس های یک معمار](https://redcircle.com/shows/9c11f606-96e3-446d-9ec9-2a8ed2b7b581/episodes/a25cbae1-6351-4214-8630-f507fa262cd2){:target="_blank" rel="noopener"}
 - [قسمت بیست و سوم - معماری من](https://redcircle.com/shows/9c11f606-96e3-446d-9ec9-2a8ed2b7b581/episodes/7ee32427-c8ec-4d23-8ddd-1dc1df8914a0){:target="_blank" rel="noopener"}
