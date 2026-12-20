@@ -21359,8 +21359,8 @@
       3,
       2,
       1,
-      4,
-      2
+      5,
+      1
     ],
     "status": "active"
   },
@@ -54020,8 +54020,8 @@
       0,
       0,
       0,
-      5,
-      7,
+      6,
+      6,
       2,
       2,
       2,
@@ -56319,8 +56319,8 @@
     ],
     "recent_30d": [
       0,
-      12,
-      2,
+      13,
+      1,
       0,
       0,
       0,
@@ -58735,8 +58735,8 @@
       0,
       0,
       0,
-      87,
-      112
+      88,
+      111
     ],
     "status": "active"
   },
@@ -72414,7 +72414,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -73671,8 +73671,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       1
     ],
     "status": "active"
@@ -140492,21 +140492,27 @@
     "status": "stopped"
   },
   "rpap": {
-    "avg_gap_days": 32.3,
-    "avg_length": 72,
-    "episodes": 44,
-    "eps_365": 10,
-    "eps_90": 1,
+    "avg_gap_days": 34.8,
+    "avg_length": 73,
+    "episodes": 45,
+    "eps_365": 11,
+    "eps_90": 2,
     "first_at": "2022-05-07",
     "first_year": 1401,
-    "last": "1405/08/02",
-    "last_at": "2026-10-24T17:56:17Z",
-    "last_link": "https://shows.acast.com/wrapup-podcast/episodes/6adcf142d39b76001f540924",
-    "last_title": "تاریخچه بلاهت",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T14:30:00Z",
+    "last_link": "https://shows.acast.com/wrapup-podcast/episodes/6b27c4b6baf5fbc0568fbf08",
+    "last_title": "دو قرن سکوت ( قسمت اول )",
     "max_length": 90,
     "median_length": 71,
     "min_length": 52,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/6b27c4b6baf5fbc0568fbf08/media.mp3",
+        "at": "2026-12-20T14:30:00Z",
+        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1797768219210-3ff97201-a4e4-4ce0-9ad0-9e7c44f1f3bb.jpeg",
+        "t": "دو قرن سکوت ( قسمت اول )"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/6adcf142d39b76001f540924/media.mp3",
         "at": "2026-10-24T17:56:17Z",
@@ -140548,15 +140554,15 @@
         "at": "2026-05-12T10:48:47Z",
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1778582751721-7076fb5b-e52c-46c9-a23e-fa6eb9517b62.jpeg",
         "t": "هنر شفاف اندیشیدن / قسمت اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/69ecf15a0b4baf3bf20c4897/media.mp3",
-        "at": "2026-04-26T06:22:05Z",
-        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1777134889478-9ad08288-b786-45e8-8883-27d16e8b4a43.jpeg",
-        "t": "مغز ایدئولوژیک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T14:30:00Z",
+        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1797768219210-3ff97201-a4e4-4ce0-9ad0-9e7c44f1f3bb.jpeg",
+        "link": "https://shows.acast.com/wrapup-podcast/episodes/6b27c4b6baf5fbc0568fbf08",
+        "title": "دو قرن سکوت ( قسمت اول )"
+      },
       {
         "at": "2026-10-24T17:56:17Z",
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1792864233584-e7c34dae-02fb-40db-8348-94ca97b5e224.jpeg",
@@ -140568,12 +140574,6 @@
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1789657069184-95fb5854-36e2-4291-932c-2e514e6ea460.jpeg",
         "link": "https://shows.acast.com/wrapup-podcast/episodes/6aac01914cef87591d880bc8",
         "title": "شهر فرنگ اروپا"
-      },
-      {
-        "at": "2026-08-03T14:30:00Z",
-        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1785757707448-72774511-6fcb-4209-92e1-3d5d2c7c3973.jpeg",
-        "link": "https://shows.acast.com/wrapup-podcast/episodes/6a7085032031aa1a28d4fa2c",
-        "title": "سیاست"
       }
     ],
     "recent_30d": [
@@ -140588,7 +140588,7 @@
       1,
       0,
       1,
-      0
+      1
     ],
     "status": "active"
   },
@@ -144980,8 +144980,8 @@
       34,
       17,
       20,
-      21,
-      26,
+      22,
+      25,
       26
     ],
     "status": "active"
