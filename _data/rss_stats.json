@@ -7368,10 +7368,10 @@
     "status": "stopped"
   },
   "ai-natives": {
-    "avg_gap_days": 45.1,
+    "avg_gap_days": 49.4,
     "avg_length": 53,
     "episodes": 32,
-    "eps_365": 9,
+    "eps_365": 8,
     "eps_90": 4,
     "first_at": "2025-08-05",
     "first_year": 1404,
@@ -93976,8 +93976,8 @@
       0,
       0,
       0,
-      10,
-      24,
+      11,
+      23,
       1,
       0,
       0,
@@ -134373,21 +134373,27 @@
     "status": "stopped"
   },
   "radiodoor": {
-    "avg_gap_days": 43.0,
-    "avg_length": 87,
-    "episodes": 63,
-    "eps_365": 9,
-    "eps_90": 4,
+    "avg_gap_days": 40.2,
+    "avg_length": 88,
+    "episodes": 64,
+    "eps_365": 10,
+    "eps_90": 5,
     "first_at": "2023-12-25",
     "first_year": 1402,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T17:03:27Z",
-    "last_link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/play.mp3?v=1",
-    "last_title": "قسمت شصت‌ودوم، غزل _ آدلاید",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T19:11:04Z",
+    "last_link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/59ee8559-9e2f-4414-889f-382181e89710/play.mp3?v=1",
+    "last_title": "قسمت شصت‌وسوم، رضا _ ریکاویک",
     "max_length": 161,
     "median_length": 81,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/59ee8559-9e2f-4414-889f-382181e89710/play.mp3?v=1",
+        "at": "2026-12-20T19:11:04Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/59ee8559-9e2f-4414-889f-382181e89710/artwork.jpg?v=1",
+        "t": "قسمت شصت‌وسوم، رضا _ ریکاویک"
+      },
       {
         "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/play.mp3?v=1",
         "at": "2026-12-02T17:03:27Z",
@@ -134429,15 +134435,15 @@
         "at": "2026-07-13T20:31:51Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/f84f33dc-878b-48d9-8c20-52c96704bdba/artwork.jpg?v=1",
         "t": "قسمت پنجاه‌وششم، سپهر _ تورنتو"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/6bdc05a9-8ca9-4ee1-90ff-8e44aa78b73a/play.mp3?v=1",
-        "at": "2026-06-11T23:05:08Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/6bdc05a9-8ca9-4ee1-90ff-8e44aa78b73a/artwork.jpg?v=1",
-        "t": "قسمت ۵۵، اسپین‌آف سوم _ جنگ دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T19:11:04Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/59ee8559-9e2f-4414-889f-382181e89710/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/59ee8559-9e2f-4414-889f-382181e89710/play.mp3?v=1",
+        "title": "قسمت شصت‌وسوم، رضا _ ریکاویک"
+      },
       {
         "at": "2026-12-02T17:03:27Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/cd6decb0-7ebe-4cd2-b759-37c04e5bf540/artwork.jpg?v=1",
@@ -134449,12 +134455,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/675d3e79-ff4d-450a-999c-d5dcefc4d86b/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/675d3e79-ff4d-450a-999c-d5dcefc4d86b/play.mp3?v=4",
         "title": "قسمت شصت‌ویکم، سامان _ آتن"
-      },
-      {
-        "at": "2026-10-31T17:03:01Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episodes/4a2b6ca8-1dc3-400f-bd88-10043dd7ce7b/artwork.jpg?v=2",
-        "link": "https://play.rabt.host/podcast/dd19cd16-6f08-4d73-8b71-14c8dd556ccc/episode/4a2b6ca8-1dc3-400f-bd88-10043dd7ce7b/play.mp3?v=1",
-        "title": "قسمت شصتم، سمیرا _ وکلابروک"
       }
     ],
     "recent_30d": [
@@ -134469,7 +134469,7 @@
       1,
       1,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -159457,7 +159457,7 @@
   },
   "tnz-oidio-chk": {
     "avg_length": 61,
-    "episodes": 17,
+    "episodes": 18,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-01-07",
@@ -159481,6 +159481,12 @@
         "at": "2023-02-24T06:53:45Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1677221619845-aeab729477db3.jpg",
         "t": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
+      },
+      {
+        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/63134557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-6%2F8a1a19b2-01a6-0c2e-5dcf-357e5b6008ac.mp3",
+        "at": "2023-01-06T08:49:10Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
+        "t": "طنز ویدیوچک-قسمت صد و سی و هشتم"
       },
       {
         "a": "https://anchor.fm/s/7b40b3cc/podcast/play/62858574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2Fd077b09f-300e-2275-99f3-b37277187f89.mp3",
@@ -159511,12 +159517,6 @@
         "at": "2022-05-13T06:41:16Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1652424061480-860d4cbb76a6b.jpg",
         "t": "طنز ویدیو چک-قسمت صد و بیست و هفتم"
-      },
-      {
-        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/51601950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-6%2Fc5ceb670-af50-f89e-4504-2eb9e7d5248c.mp3",
-        "at": "2022-05-06T06:49:57Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1651819790429-f5c5c6e18f4f1.jpg",
-        "t": "طنز ویدیو چک-قسمت صد و بیستم و ششم"
       }
     ],
     "recent": [
@@ -159533,10 +159533,10 @@
         "title": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
       },
       {
-        "at": "2022-12-30T06:24:36Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672381471963-a67410ba21fa2.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1sspse",
-        "title": "طنز ویدیوچک-قسمت صد و سی و هفتم"
+        "at": "2023-01-06T08:49:10Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1t57ct",
+        "title": "طنز ویدیوچک-قسمت صد و سی و هشتم"
       }
     ],
     "recent_30d": [
