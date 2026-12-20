@@ -95536,20 +95536,26 @@
   },
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
-    "avg_length": 20,
-    "episodes": 82,
-    "eps_365": 82,
-    "eps_90": 82,
+    "avg_length": 22,
+    "episodes": 83,
+    "eps_365": 83,
+    "eps_90": 83,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T04:31:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2601bec9a631d5653ea82d",
-    "last_title": "DISNEY | داستان کامل دیزنی؛ صد سال سرگرمی",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b26032318da88b9f5562f7b",
+    "last_title": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش",
     "max_length": 115,
-    "median_length": 12,
+    "median_length": 13,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b26032318da88b9f5562f7b/media.mp3",
+        "at": "2026-12-20T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653118914-f2395d05-a7ac-4c5c-b830-92e4f75802db.jpeg",
+        "t": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2601bec9a631d5653ea82d/media.mp3",
         "at": "2026-12-19T04:31:00Z",
@@ -95591,15 +95597,15 @@
         "at": "2026-12-16T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796919412086-88943b05-2846-4c33-9a58-be979bd174ff.jpeg",
         "t": "Binance #8 (2022) | داستان بایننس؛ پشت‌پرده؛ از صرافی متمرکز تا ساخت شبکه اختصاصی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1acec746abbcf5086e10e4/media.mp3",
-        "at": "2026-12-15T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796918877029-edbf7382-6d6a-4e5a-93a7-8dc69325f2ea.jpeg",
-        "t": "Binance #7 (2018 - 2021) | داستان بایننس؛ رگولاتوری؛ یک صرافی جهانی در برابر قوانین کشورها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653118914-f2395d05-a7ac-4c5c-b830-92e4f75802db.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b26032318da88b9f5562f7b",
+        "title": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
+      },
       {
         "at": "2026-12-19T04:31:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797652730935-a3d09294-754b-4714-8f72-10f8efa94fda.jpeg",
@@ -95611,12 +95617,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797651155988-991ea496-a23b-4191-95f8-2e8a8c09dfdd.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b25fb61ad7843f389a0f8e1",
         "title": "NETFLIX | داستان کامل نت‌فلیکس؛ از پاکت قرمز تا فرش قرمز"
-      },
-      {
-        "at": "2026-12-18T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796920442835-5b9e43b1-2161-411f-90ae-242b4b285efe.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad52c77a3c253835c3fc3",
-        "title": "Binance #10 (2023 - 2026) | داستان بایننس؛ شش ماه تا محاکمه و زندان؛ بایننس در برابر آمریکا"
       }
     ],
     "recent_30d": [
@@ -95631,7 +95631,7 @@
       0,
       9,
       36,
-      37
+      38
     ],
     "status": "active"
   },
