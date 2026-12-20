@@ -8509,19 +8509,25 @@
   "airan-tak": {
     "avg_gap_days": 4.2,
     "avg_length": 89,
-    "episodes": 87,
-    "eps_365": 84,
-    "eps_90": 5,
+    "episodes": 88,
+    "eps_365": 85,
+    "eps_90": 6,
     "first_at": "2025-11-23",
     "first_year": 1404,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T15:30:00Z",
-    "last_link": "https://www.spreaker.com/episode/mhmdjwad-ghlamrda-kashy-syast-zndgy-saz-frar-az-aydywlwzhy-hay-twdh-ay--77148191",
-    "last_title": "محمدجواد غلامرضا کاشی | سیاست زندگی‌ساز | فرار از ایدئولوژی‌های توده‌ای",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T15:30:00Z",
+    "last_link": "https://www.spreaker.com/episode/ly-wa-z-frst-hay-payan-dadn-bh-jng-az-knsrsywm-ghny-sazy-ta-amnyt-dsth-jm-y--77160985",
+    "last_title": "علی واعظ | فرصت‌های پایان دادن به جنگ | از کنسرسیوم غنی‌سازی تا امنیت دسته‌جمعی",
     "max_length": 160,
-    "median_length": 89,
+    "median_length": 88,
     "min_length": 43,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77160985/episode.mp3",
+        "at": "2026-12-20T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/af6a92374286dca08fd5b7932a5b76be.jpg",
+        "t": "علی واعظ | فرصت‌های پایان دادن به جنگ | از کنسرسیوم غنی‌سازی تا امنیت دسته‌جمعی"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77148191/episode.mp3",
         "at": "2026-12-18T15:30:00Z",
@@ -8563,15 +8569,15 @@
         "at": "2026-09-10T23:00:37Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7a0880a4058840d4edc5f9e8ddb0ee15.jpg",
         "t": "قسمت ۱ | جامعه-حکومت ناخوش (بخش اول)"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77148172/episode.mp3",
-        "at": "2026-09-10T23:00:23Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6fb2763afbac7632c182f7686f0bd4c6.jpg",
-        "t": "مصطفی مهرآیین | جامعه-حکومت ناخوش (بخش دوم)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/af6a92374286dca08fd5b7932a5b76be.jpg",
+        "link": "https://www.spreaker.com/episode/ly-wa-z-frst-hay-payan-dadn-bh-jng-az-knsrsywm-ghny-sazy-ta-amnyt-dsth-jm-y--77160985",
+        "title": "علی واعظ | فرصت‌های پایان دادن به جنگ | از کنسرسیوم غنی‌سازی تا امنیت دسته‌جمعی"
+      },
       {
         "at": "2026-12-18T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c8b0e49806f76cb9670634e05813f201.jpg",
@@ -8583,12 +8589,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1f666820dde544f8fca2ac7f4e69bb4c.jpg",
         "link": "https://www.spreaker.com/episode/mhmd-rda-asnafy-hkmrany-fday-mjazy-fyltryng-bh-nf-kyst--77148185",
         "title": "محمد رضا اصنافی | حکمرانی فضای مجازی | فیلترینگ به نفع کیست؟"
-      },
-      {
-        "at": "2026-12-14T15:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c71d0cde1811a758914c8e2d601370e4.jpg",
-        "link": "https://www.spreaker.com/episode/amyrhsyn-khalqy-az-yazdh-sptambr-ta-jng-hrmz-bazngry-dr-lybralysm--77148181",
-        "title": "امیرحسین خالقی |  از یازده سپتامبر تا جنگ هرمز | بازنگری در لیبرالیسم"
       }
     ],
     "recent_30d": [
@@ -8603,7 +8603,7 @@
       12,
       0,
       0,
-      5
+      6
     ],
     "status": "active"
   },
@@ -62762,7 +62762,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 21,
     "episodes": 755,
-    "eps_365": 624,
+    "eps_365": 623,
     "eps_90": 212,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -114393,7 +114393,7 @@
     "avg_gap_days": 7.3,
     "avg_length": 20,
     "episodes": 95,
-    "eps_365": 51,
+    "eps_365": 50,
     "eps_90": 16,
     "first_at": "2025-02-10",
     "first_year": 1403,
