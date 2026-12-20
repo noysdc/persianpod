@@ -18,8 +18,8 @@ pi_id: 1176105
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # کنگره ملی ایرانیان
