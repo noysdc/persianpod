@@ -26,9 +26,9 @@ published: true
 English Realmبا عرض درودمحمد منافی هستم مدرس زبان انگلیسی در این کانال قراره کتاب داستان های انگلیسی رو با هم تجزیه تحلیل کنیمTelegram. :@englishrealmm
 
 ## تازه‌ترین قسمت‌ها
+- [Overthinking. بیش فکری](https://www.spreaker.com/episode/overthinking-bysh-fkry--77163924){:target="_blank" rel="noopener"}
 - [Messi](https://www.spreaker.com/episode/messi--76884958){:target="_blank" rel="noopener"}
 - [راهکارهای تقویت انگلیسی](https://www.spreaker.com/episode/rahkarhay-tqwyt-anglysy--76239532){:target="_blank" rel="noopener"}
-- [Fun facts](https://www.spreaker.com/episode/fun-facts--75885086){:target="_blank" rel="noopener"}
 
 ---
 

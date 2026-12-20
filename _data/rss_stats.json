@@ -2342,21 +2342,27 @@
     "status": "stopped"
   },
   "aamozsh-zban-anglisi": {
-    "avg_gap_days": 38.9,
+    "avg_gap_days": 36.4,
     "avg_length": 17,
-    "episodes": 17,
-    "eps_365": 10,
-    "eps_90": 5,
+    "episodes": 18,
+    "eps_365": 11,
+    "eps_90": 6,
     "first_at": "2025-08-18",
     "first_year": 1404,
-    "last": "1405/09/15",
-    "last_at": "2026-12-06T16:05:02Z",
-    "last_link": "https://www.spreaker.com/episode/messi--76884958",
-    "last_title": "Messi",
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T19:22:44Z",
+    "last_link": "https://www.spreaker.com/episode/overthinking-bysh-fkry--77163924",
+    "last_title": "Overthinking. بیش فکری",
     "max_length": 37,
     "median_length": 15,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77163924/episode.mp3",
+        "at": "2026-12-20T19:22:44Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c39b8bd80104c9dff5f962b222fbbb4c.jpg",
+        "t": "Overthinking. بیش فکری"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76884958/episode.mp3",
         "at": "2026-12-06T16:05:02Z",
@@ -2398,15 +2404,15 @@
         "at": "2026-07-10T09:27:17Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e250437e65cb0412d178c4408379452d.jpg",
         "t": "بینوایان"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74132661/audio.mp3",
-        "at": "2026-06-04T16:54:32Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f7b799f5638e066840da715077aa424a.jpg",
-        "t": "اشتباهات رایج ایرانی ها در انگلیسی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T19:22:44Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c39b8bd80104c9dff5f962b222fbbb4c.jpg",
+        "link": "https://www.spreaker.com/episode/overthinking-bysh-fkry--77163924",
+        "title": "Overthinking. بیش فکری"
+      },
       {
         "at": "2026-12-06T16:05:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/112d950908f2c0a50b509b603cabad44.jpg",
@@ -2418,12 +2424,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/db9ef6b1ad5f37fc2341cdd806efd469.jpg",
         "link": "https://www.spreaker.com/episode/rahkarhay-tqwyt-anglysy--76239532",
         "title": "راهکارهای تقویت انگلیسی"
-      },
-      {
-        "at": "2026-10-20T19:22:33Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad0949ab9cf6e5a3d15e13e96ecbad4.jpg",
-        "link": "https://www.spreaker.com/episode/fun-facts--75885086",
-        "title": "Fun facts"
       }
     ],
     "recent_30d": [
@@ -2438,7 +2438,7 @@
       0,
       3,
       1,
-      1
+      2
     ],
     "status": "active"
   },
@@ -62844,7 +62844,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 21,
     "episodes": 759,
-    "eps_365": 624,
+    "eps_365": 623,
     "eps_90": 213,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -62931,8 +62931,8 @@
       4,
       0,
       0,
-      38,
-      65,
+      39,
+      64,
       57,
       62,
       55,
@@ -69434,7 +69434,7 @@
       }
     ],
     "recent_30d": [
-      10,
+      9,
       2,
       0,
       0,
@@ -93976,8 +93976,8 @@
       0,
       0,
       0,
-      12,
-      22,
+      13,
+      21,
       1,
       0,
       0,
@@ -120662,19 +120662,25 @@
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
     "avg_length": 203,
-    "episodes": 227,
-    "eps_365": 227,
-    "eps_90": 227,
+    "episodes": 228,
+    "eps_365": 228,
+    "eps_90": 228,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/09/29",
-    "last_at": "2026-12-20T17:10:27Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Jazayeri--Shamseddin-e3ulkdg",
-    "last_title": "Jazayeri, Shamseddin",
+    "last_at": "2026-12-20T19:24:46Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Ghoreishi--Ahmad-e3ulrm6",
+    "last_title": "Ghoreishi, Ahmad",
     "max_length": 291,
     "median_length": 123,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/131837062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc1c4be90-af8e-c26a-a8ec-86482b642697.mp3",
+        "at": "2026-12-20T19:24:46Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797794567488-86e4f019bc53f8.jpg",
+        "t": "Ghoreishi, Ahmad"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/131829616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F03f9a63c-40b5-4ebf-7758-bf06270cecc6.mp3",
         "at": "2026-12-20T17:10:27Z",
@@ -120716,15 +120722,15 @@
         "at": "2026-12-18T20:22:02Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797625229655-254415a7ea2128.jpg",
         "t": "Khosrovani, Ataollah Part 2"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131710358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F237ea5f7-6bb7-e032-597c-82178bea9a02.mp3",
-        "at": "2026-12-18T20:20:12Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797625111416-4724ce69221238.jpg",
-        "t": "Khosrovani, Ataollah Part 1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T19:24:46Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797794567488-86e4f019bc53f8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Ghoreishi--Ahmad-e3ulrm6",
+        "title": "Ghoreishi, Ahmad"
+      },
       {
         "at": "2026-12-20T17:10:27Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797786499019-4469df7718787.jpg",
@@ -120736,12 +120742,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716647808-6fa97b15dcae18.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Boroumand--Abdorrahman-e3uk93f",
         "title": "Boroumand, Abdorrahman"
-      },
-      {
-        "at": "2026-12-19T21:40:55Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716325839-61e50dfda5ea3.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Shanehchi--Mohammad-e3uk8s4",
-        "title": "Shanehchi, Mohammad"
       }
     ],
     "recent_30d": [
@@ -120756,7 +120756,7 @@
       0,
       0,
       137,
-      90
+      91
     ],
     "status": "active"
   },
@@ -155545,7 +155545,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4356,
-    "eps_365": 747,
+    "eps_365": 745,
     "eps_90": 223,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -155616,7 +155616,7 @@
       }
     ],
     "recent_30d": [
-      58,
+      57,
       92,
       16,
       0,
@@ -159457,7 +159457,7 @@
   },
   "tnz-oidio-chk": {
     "avg_length": 61,
-    "episodes": 18,
+    "episodes": 17,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-01-07",
@@ -159481,12 +159481,6 @@
         "at": "2023-02-24T06:53:45Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1677221619845-aeab729477db3.jpg",
         "t": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
-      },
-      {
-        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/63134557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-6%2F8a1a19b2-01a6-0c2e-5dcf-357e5b6008ac.mp3",
-        "at": "2023-01-06T08:49:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
-        "t": "طنز ویدیوچک-قسمت صد و سی و هشتم"
       },
       {
         "a": "https://anchor.fm/s/7b40b3cc/podcast/play/62858574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2Fd077b09f-300e-2275-99f3-b37277187f89.mp3",
@@ -159517,6 +159511,12 @@
         "at": "2022-05-13T06:41:16Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1652424061480-860d4cbb76a6b.jpg",
         "t": "طنز ویدیو چک-قسمت صد و بیست و هفتم"
+      },
+      {
+        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/51601950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-6%2Fc5ceb670-af50-f89e-4504-2eb9e7d5248c.mp3",
+        "at": "2022-05-06T06:49:57Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1651819790429-f5c5c6e18f4f1.jpg",
+        "t": "طنز ویدیو چک-قسمت صد و بیستم و ششم"
       }
     ],
     "recent": [
@@ -159533,10 +159533,10 @@
         "title": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
       },
       {
-        "at": "2023-01-06T08:49:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1t57ct",
-        "title": "طنز ویدیوچک-قسمت صد و سی و هشتم"
+        "at": "2022-12-30T06:24:36Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672381471963-a67410ba21fa2.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1sspse",
+        "title": "طنز ویدیوچک-قسمت صد و سی و هفتم"
       }
     ],
     "recent_30d": [
@@ -160676,7 +160676,7 @@
     "avg_length": 30,
     "episodes": 8,
     "eps_365": 8,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2026-08-10",
     "first_year": 1405,
     "last": "1405/07/06",
@@ -160765,8 +160765,8 @@
       0,
       0,
       2,
-      4,
-      2,
+      5,
+      1,
       0,
       0
     ],
