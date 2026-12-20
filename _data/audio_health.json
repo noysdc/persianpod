@@ -1,15 +1,15 @@
 {
- "checked_at": "2026-12-13T17:01:20Z",
- "podcasts": 1412,
- "probes": 2817,
- "ok": 2753,
+ "checked_at": "2026-12-20T09:01:03Z",
+ "podcasts": 1676,
+ "probes": 3341,
+ "ok": 3256,
  "kinds": {
-  "ok": 2753,
-  "network": 36,
-  "forbidden": 22,
-  "server-error": 1,
-  "rate-limited": 1,
-  "gone": 4
+  "ok": 3256,
+  "network": 47,
+  "forbidden": 26,
+  "gone": 7,
+  "http-409": 1,
+  "server-error": 4
  },
  "problems": {
   "aamozsh-ghrayt": {
@@ -24,7 +24,7 @@
     {
      "kind": "network",
      "host": "majma-alnoor.ir",
-     "ep": "آموزش تجوید – ۹",
+     "ep": "آموزش تجوید – 9",
      "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-36: ordinal not i"
     }
    ]
@@ -45,6 +45,28 @@
      "ct": "text/html",
      "host": "www.buzzsprout.com",
      "ep": "اقتصاد در عصر هوش مصنوعی؛ چه کسی برنده می‌شود؟"
+    }
+   ]
+  },
+  "adaih-o-ziarat": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "mahdi.etudfrance.com",
+     "ep": "مجموعه ی ارزشمند دعاهای منسوب به امام زمان (عج)",
+     "err": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ]
+  },
+  "adl-joian": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "adljooyan.com",
+     "ep": "دادخواست طلاق به دلیل اعتیاد شوهر ،راه های طلاق از شوهر معتا",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 24-27: ordinal not i"
     }
    ]
   },
@@ -73,13 +95,13 @@
     {
      "kind": "network",
      "host": "pod.iradio5.tk",
-     "ep": "F_2018_09_12_ددمنشيانه روحاني",
+     "ep": "F_2018_11_08-_-97_ايستگاه پنجشنبه_17_آبان",
      "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
      "kind": "network",
      "host": "pod.iradio5.tk",
-     "ep": "F_2018_11_08-_-97_ايستگاه پنجشنبه_17_آبان",
+     "ep": "F_2018_09_12_ددمنشيانه روحاني",
      "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
    ]
@@ -92,14 +114,14 @@
      "code": 403,
      "ct": "text/html",
      "host": "api.substack.com",
-     "ep": "مانیفست دولت چابک با پدرام کشاورزی"
+     "ep": "‫چرا اسکرام برای ما کار نمی‌کند؟ با پدرام کشاورزی"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "api.substack.com",
-     "ep": "‫چرا اسکرام برای ما کار نمی‌کند؟ با پدرام کشاورزی"
+     "ep": "مانیفست دولت چابک با پدرام کشاورزی"
     }
    ]
   },
@@ -122,14 +144,14 @@
      "code": 403,
      "ct": "text/html",
      "host": "dts.podtrac.com",
-     "ep": "Pulse and Perfusion series - part 4 - bedside echocardiograp"
+     "ep": "#020 - PAS special episode - part 3"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "dts.podtrac.com",
-     "ep": "#020 - PAS special episode - part 3"
+     "ep": "Pulse and Perfusion series - part 4 - bedside echocardiograp"
     }
    ]
   },
@@ -141,14 +163,61 @@
      "code": 403,
      "ct": "text/html",
      "host": "musiceiranian.ir",
-     "ep": "با موسیقی و تنظیم «مسعود سخاوت»"
+     "ep": "از طریق سایت خبری و تحلیلی «موسیقی ایرانیان» آنلاین بشنوید و"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "musiceiranian.ir",
-     "ep": "از طریق سایت خبری و تحلیلی «موسیقی ایرانیان» آنلاین بشنوید و"
+     "ep": "با موسیقی و تنظیم «مسعود سخاوت»"
+    }
+   ]
+  },
+  "bamdad-no": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "gone",
+     "code": 404,
+     "ct": "text/html",
+     "host": "tehranpodcast.ir",
+     "ep": "شاهنامه ی فردوسی"
+    },
+    {
+     "kind": "gone",
+     "code": 404,
+     "ct": "text/html",
+     "host": "tehranpodcast.ir",
+     "ep": "نهضت مشروطیت-تابلو ۱۵"
+    }
+   ]
+  },
+  "bit-baigani": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "textmaker.ir",
+     "ep": "بیت رپ اولد اسکول خیابونی",
+     "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+     "kind": "network",
+     "host": "textmaker.ir",
+     "ep": "بیت رپ اولد اسکول رایگان",
+     "err": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+   ]
+  },
+  "daa": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "mahdi.etudfrance.com",
+     "ep": "مجموعه ی ارزشمند دعاهای منسوب به امام زمان (عج)",
+     "err": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
    ]
   },
@@ -177,13 +246,13 @@
     {
      "kind": "network",
      "host": "sahardiary.ir",
-     "ep": "Movie – 12 Angry Men",
+     "ep": "Movie – Lincoln",
      "err": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
     },
     {
      "kind": "network",
      "host": "sahardiary.ir",
-     "ep": "Movie – Lincoln",
+     "ep": "Movie – 12 Angry Men",
      "err": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
     }
    ]
@@ -211,13 +280,13 @@
     {
      "kind": "network",
      "host": "mp3movies.ir",
-     "ep": "دانلود فیلم کن پامنار به صورت صوتی",
+     "ep": "دانلود فیلم جانان به صورت صوتی",
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
     },
     {
      "kind": "network",
      "host": "mp3movies.ir",
-     "ep": "دانلود فیلم جانان به صورت صوتی",
+     "ep": "دانلود فیلم کن پامنار به صورت صوتی",
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
     }
    ]
@@ -267,20 +336,43 @@
     }
    ]
   },
+  "kadi-podcast": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "play.rabt.host",
+     "ep": "اپیزود 03- آنتون چخوف (تهمت)",
+     "err": "TimeoutError: The read operation timed out"
+    }
+   ]
+  },
   "khatrh-angiz": {
    "status": "all-bad",
    "samples": [
     {
      "kind": "network",
      "host": "mp3movies.ir",
-     "ep": "دانلود فیلم قدیمی و خاطره انگیز دزد عروسکها.",
+     "ep": "دانلود فیلم تنگه ابو قریب به صورت صوتی",
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
     },
     {
      "kind": "network",
      "host": "mp3movies.ir",
-     "ep": "دانلود فیلم تنگه ابو قریب به صورت صوتی",
+     "ep": "دانلود فیلم قدیمی و خاطره انگیز دزد عروسکها.",
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+    }
+   ]
+  },
+  "ktab-aadm-i-zad": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "http-409",
+     "code": 409,
+     "ct": "text/plain",
+     "host": "sphinx.acast.com",
+     "ep": "چرا گاهی کسی که هیچ شباهتی به ما ندارد، بیشترین کشش را ایجاد"
     }
    ]
   },
@@ -307,13 +399,13 @@
     {
      "kind": "network",
      "host": "podkadeh.com",
-     "ep": "اپیزود سی و سوم از روح تسخیرناپذیر نوشته مایکل سینگر و با صد",
+     "ep": "اپیزود بیست وسوم از رمان بربادرفته اثر مارگارت میچل، ترجمه ش",
      "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
      "kind": "network",
      "host": "podkadeh.com",
-     "ep": "اپیزود بیست وسوم از رمان بربادرفته اثر مارگارت میچل، ترجمه ش",
+     "ep": "اپیزود سی و سوم از روح تسخیرناپذیر نوشته مایکل سینگر و با صد",
      "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     }
    ]
@@ -324,14 +416,25 @@
     {
      "kind": "network",
      "host": "dl.sinasharifzadeh.com",
-     "ep": "ثبت نام دوره آموزشی معماری اراده و اعتماد به نفس",
+     "ep": "مغز ضد استرس",
      "err": "URLError: <urlopen error timed out>"
     },
     {
      "kind": "network",
      "host": "dl.sinasharifzadeh.com",
-     "ep": "مغز ضد استرس",
+     "ep": "ثبت نام دوره آموزشی معماری اراده و اعتماد به نفس",
      "err": "URLError: <urlopen error timed out>"
+    }
+   ]
+  },
+  "mjlh-srgrmi-bhar": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "bahar-mag.com",
+     "ep": "آهنگ جدید محسن یگانه به نام بازم بخند …",
+     "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
    ]
   },
@@ -363,6 +466,18 @@
     }
    ]
   },
+  "noys": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "ct": "text/html",
+     "host": "play.rabt.host",
+     "ep": "نویز | اپیزود 03 : شبحی به نام جودی (پرونده کلاه‌برداری جودی"
+    }
+   ]
+  },
   "padkst-mraghbh-i-farsi-mditishn-padkst": {
    "status": "all-bad",
    "samples": [
@@ -386,17 +501,28 @@
    "status": "all-bad",
    "samples": [
     {
-     "kind": "server-error",
-     "code": 504,
-     "ct": "text/html",
+     "kind": "network",
      "host": "dl.aviny.com",
-     "ep": "دانلود  ادعیه وارده در زمان افطار - مخصوص ماه مبارک رمضان"
+     "ep": "دانلود  ادعیه وارده در زمان افطار - مخصوص ماه مبارک رمضان",
+     "err": "URLError: <urlopen error timed out>"
     },
     {
      "kind": "network",
      "host": "cdn.yjc.ir",
      "ep": "دانلود گلچین مداحی میثم مطیعی",
      "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+   ]
+  },
+  "podcast-fotbal-lb": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "ct": "text/html",
+     "host": "play.rabt.host",
+     "ep": "7/88- شاهین ترسو"
     }
    ]
   },
@@ -408,14 +534,14 @@
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "فصل جنگ های پیامبر | قسمت بیست و سوم"
+     "ep": "پادکست خانواده در قرآن | قسمت بیست و یکم"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "پادکست خانواده در قرآن | قسمت بیست و یکم"
+     "ep": "فصل جنگ های پیامبر | قسمت بیست و سوم"
     }
    ]
   },
@@ -446,7 +572,7 @@
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "صداها -  چادر شب"
+     "ep": "داستان- بعد از آن شب"
     },
     {
      "kind": "forbidden",
@@ -454,6 +580,18 @@
      "ct": "text/html",
      "host": "www.buzzsprout.com",
      "ep": "شب عید یابانجی‌ها"
+    }
+   ]
+  },
+  "podcast-shb-tab": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "ct": "text/html",
+     "host": "play.rabt.host",
+     "ep": "شب تاب: لیسنکو در برابر واویلُف - هفت: صادراتِ یک باور"
     }
    ]
   },
@@ -465,14 +603,26 @@
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "Muscle stiffness and tightness. دلیل خشکی بدن و درمان های اش"
+     "ep": "Everything about Menopause | واقعیت ها و افسانه های یائسگی"
     },
     {
      "kind": "forbidden",
      "code": 403,
      "ct": "text/html",
      "host": "www.buzzsprout.com",
-     "ep": "Everything about Menopause | واقعیت ها و افسانه های یائسگی"
+     "ep": "Muscle stiffness and tightness. دلیل خشکی بدن و درمان های اش"
+    }
+   ]
+  },
+  "radiodoor": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "server-error",
+     "code": 503,
+     "ct": "text/html",
+     "host": "play.rabt.host",
+     "ep": "قسمت شصت‌ودوم، غزل _ آدلاید"
     }
    ]
   },
@@ -490,6 +640,17 @@
      "host": "podkadeh.com",
      "ep": "ریکاوری یازدهم - حفظ آرامش روان در شرایط جنگی",
      "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+   ]
+  },
+  "ro-bh-rah": {
+   "status": "partial",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "tehranpodcast.ir",
+     "ep": "انواع عمل بای‌پس معده؛ کدام روش بهتر است؟",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not i"
     }
    ]
   },
@@ -517,7 +678,7 @@
      "kind": "network",
      "host": "mp3movies.ir",
      "ep": "دانلود فیلم ایرانی دوربین",
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+     "err": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     }
    ]
   },
@@ -532,15 +693,14 @@
     }
    ]
   },
-  "sdai-aidh-ha": {
+  "shar-kst": {
    "status": "partial",
    "samples": [
     {
-     "kind": "rate-limited",
-     "code": 429,
-     "ct": "text/plain",
-     "host": "sphinx.acast.com",
-     "ep": "اپیزود 43 - درمان از راه دور؛ نجات بیمار پیش از بازگشت به بی"
+     "kind": "network",
+     "host": "play.rabt.host",
+     "ep": "صد و هشتاد و سه - رخِ گل‌زار",
+     "err": "TimeoutError: The read operation timed out"
     }
    ]
   },
@@ -563,6 +723,17 @@
     }
    ]
   },
+  "skhnrani-fn-bian-o-artbatat": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "network",
+     "host": "paknezhad.com",
+     "ep": "فن بیان در احوالپرسی-احوال پرسی با کلاس- فرشید پاک نژاد",
+     "err": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 49-53: ordinal not i"
+    }
+   ]
+  },
   "skhnrani-ha-mizgrdha-o-msahbh-hai-almi": {
    "status": "all-bad",
    "samples": [
@@ -580,8 +751,27 @@
     }
    ]
   },
-  "tfsiro-khoansh-nimh-i-tarik-ojod-noshth-i-dbi-ford": {
+  "sozsh-adrak": {
    "status": "all-bad",
+   "samples": [
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "اپیزود سوم از فصل دوم: ضمن تشکر از بیانسه، شکسپیره"
+    },
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "اپیزود نوزدهم از فصل دوم: من این چیزا نمیره بهم"
+    }
+   ]
+  },
+  "tfsiro-khoansh-nimh-i-tarik-ojod-noshth-i-dbi-ford": {
+   "status": "partial",
    "samples": [
     {
      "kind": "gone",
@@ -589,13 +779,44 @@
      "ct": "text/plain",
      "host": "sphinx.acast.com",
      "ep": "فصل پنجم؛ سایه ات را بشناس، بخش اول"
+    }
+   ]
+  },
+  "tjli-hghight": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "کامل باشید"
+    },
+    {
+     "kind": "forbidden",
+     "code": 403,
+     "ct": "text/html",
+     "host": "www.buzzsprout.com",
+     "ep": "آزمایش - قسمت چهارم"
+    }
+   ]
+  },
+  "x-chromosoome": {
+   "status": "all-bad",
+   "samples": [
+    {
+     "kind": "gone",
+     "code": 404,
+     "ct": "application/json",
+     "host": "rss.audiyacreators.one",
+     "ep": "کروموزوم ایکس ۴ | نیوشا امیری"
     },
     {
      "kind": "gone",
      "code": 404,
-     "ct": "text/plain",
-     "host": "sphinx.acast.com",
-     "ep": "تمرین خودشناسی دبی فورد"
+     "ct": "application/json",
+     "host": "rss.audiyacreators.one",
+     "ep": "کروموزوم ایکس ۸ | ملیکا کریمی"
     }
    ]
   }

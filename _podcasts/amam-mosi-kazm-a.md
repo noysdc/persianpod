@@ -25,7 +25,6 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-
 - [دور گردنم زنجیر گریه میکنه – محمدرضا بذری](https://www.zahra-media.ir/%d8%af%d9%88%d8%b1-%da%af%d8%b1%d8%af%d9%86%d9%85-%d8%b2%d9%86%d8%ac%db%8c%d8%b1-%da%af%d8%b1%db%8c%d9%87-%d9%85%db%8c%da%a9%d9%86%d9%87-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d8%a8%d8%b0%d8%b1/){:target="_blank" rel="noopener"}
 - [به زندان بلا موسی بن جعفر – حسین سیب سرخی](https://www.zahra-media.ir/%d8%a8%d9%87-%d8%b2%d9%86%d8%af%d8%a7%d9%86-%d8%a8%d9%84%d8%a7-%d9%85%d9%88%d8%b3%db%8c-%d8%a8%d9%86-%d8%ac%d8%b9%d9%81%d8%b1-%d8%ad%d8%b3%db%8c%d9%86-%d8%b3%db%8c%d8%a8-%d8%b3%d8%b1%d8%ae%db%8c/){:target="_blank" rel="noopener"}
 - [دانلود مستند باب الحوائج](https://www.zahra-media.ir/%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%a6%d8%ac/){:target="_blank" rel="noopener"}
