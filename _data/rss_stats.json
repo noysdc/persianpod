@@ -25592,8 +25592,8 @@
       3,
       4,
       4,
-      5,
-      4,
+      6,
+      3,
       4
     ],
     "status": "active"
@@ -120287,7 +120287,7 @@
       {
         "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/9e55106b-ebde-4662-a029-ac165b44095a/play.mp3?v=1",
         "at": "2026-12-20T17:39:38Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=1",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=7",
         "t": "بزرگترین دروغی که به ما گفتن"
       },
       {
@@ -120336,7 +120336,7 @@
     "recent": [
       {
         "at": "2026-12-20T17:39:38Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=1",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=7",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/9e55106b-ebde-4662-a029-ac165b44095a/play.mp3?v=1",
         "title": "بزرگترین دروغی که به ما گفتن"
       },
@@ -132295,8 +132295,8 @@
       0,
       0,
       0,
-      1,
-      3
+      2,
+      2
     ],
     "status": "active"
   },
@@ -155616,7 +155616,7 @@
       }
     ],
     "recent_30d": [
-      56,
+      55,
       92,
       16,
       0,
@@ -159255,8 +159255,8 @@
       3,
       0,
       17,
-      57,
-      118,
+      58,
+      117,
       5,
       2,
       8,
@@ -162523,21 +162523,27 @@
     "status": "stopped"
   },
   "zhn-aaram-o-khlagh": {
-    "avg_gap_days": 13.1,
-    "avg_length": 13,
-    "episodes": 96,
-    "eps_365": 25,
-    "eps_90": 14,
+    "avg_gap_days": 12.7,
+    "avg_length": 14,
+    "episodes": 97,
+    "eps_365": 26,
+    "eps_90": 15,
     "first_at": "2023-06-01",
     "first_year": 1402,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T20:00:00Z",
-    "last_link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b23adbc424f592027eb73b8",
-    "last_title": "سه شب ، سه تمرین جادویی ؛ امشب قانون تلاش معکوس",
-    "max_length": 22,
+    "last": "1405/09/29",
+    "last_at": "2026-12-20T20:00:00Z",
+    "last_link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b23bdd4101177f3eb91452b",
+    "last_title": "سه شب ، سه تمرین جادویی ؛ امشب سه دروغ موفقیت",
+    "max_length": 23,
     "median_length": 11,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6b23bdd4101177f3eb91452b/media.mp3",
+        "at": "2026-12-20T20:00:00Z",
+        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797504368299-36987d5a-1f2e-44cc-aad1-270def97cdf1.jpeg",
+        "t": "سه شب ، سه تمرین جادویی ؛ امشب سه دروغ موفقیت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6b23adbc424f592027eb73b8/media.mp3",
         "at": "2026-12-18T20:00:00Z",
@@ -162579,15 +162585,15 @@
         "at": "2026-11-16T15:52:07Z",
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1794843992123-8e4b52fa-7f11-43a5-b700-ea7bb8b836e1.jpeg",
         "t": "شش ستون عزت نفس، جلسه دوم؛ پذیرفتن و بغل کردن خودِ واقعی‌مون"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65b22054c4139800169e2378/e/6af87dff28531eda45452f5e/media.mp3",
-        "at": "2026-11-14T15:28:01Z",
-        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1794669861679-32e455a6-6574-416c-95dd-d8132f5643e6.jpeg",
-        "t": "شش ستون عزت نفس، جلسه اول؛ چشم باز کردن به واقعیت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-20T20:00:00Z",
+        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797504368299-36987d5a-1f2e-44cc-aad1-270def97cdf1.jpeg",
+        "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b23bdd4101177f3eb91452b",
+        "title": "سه شب ، سه تمرین جادویی ؛ امشب سه دروغ موفقیت"
+      },
       {
         "at": "2026-12-18T20:00:00Z",
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797500469163-f6181a86-a3c4-405c-a438-d4b924c1f643.jpeg",
@@ -162599,12 +162605,6 @@
         "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1797430860368-9f4ef8fb-99e1-4c29-8591-66d1564d0e13.jpeg",
         "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/3night-night1",
         "title": "سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن"
-      },
-      {
-        "at": "2026-11-24T20:00:00Z",
-        "i": "https://assets.pippa.io/shows/65b22054c4139800169e2378/1795164772293-49b74a4d-ecfa-4385-b5c6-53d38f5fdb46.jpeg",
-        "link": "https://shows.acast.com/thhn-aram-o-khlak/episodes/6b000a7e322405712c94dcda",
-        "title": "شش ستون عزت نفس، جلسه ششم ؛ صداقت با خودم"
       }
     ],
     "recent_30d": [
@@ -162619,7 +162619,7 @@
       2,
       6,
       4,
-      4
+      5
     ],
     "status": "active"
   },
