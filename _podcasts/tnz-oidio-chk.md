@@ -28,7 +28,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [طنز ویدیوچک-قسمت صد و چهل و هفتم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e205fei){:target="_blank" rel="noopener"}
 - [طنز ویدیوچک-قسمت صد و چهل و پنجم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1vet93){:target="_blank" rel="noopener"}
-- [طنز ویدیوچک-قسمت صد و سی و هفتم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1sspse){:target="_blank" rel="noopener"}
+- [طنز ویدیوچک-قسمت صد و سی و هشتم](https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1t57ct){:target="_blank" rel="noopener"}
 
 ---
 
