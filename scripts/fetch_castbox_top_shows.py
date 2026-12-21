@@ -20,7 +20,7 @@ MAX_SCROLLS = 100
 
 
 def clean(value: str) -> str:
-    return re.sub(r"\\s+", " ", value or "").strip()
+    return re.sub(r"\s+", " ", value or "").strip()
 
 
 def collect_cards(page):
@@ -82,7 +82,7 @@ def main() -> int:
                 if not title:
                     continue
                 lines = [clean(x) for x in card.get("text", []) if clean(x)]
-                lines = [x for x in lines if x != title and not re.fullmatch(r"\\d{1,3}", x)]
+                lines = [x for x in lines if x != title and not re.fullmatch(r"\d{1,3}", x)]
                 creator = next((x for x in lines if x and x.lower() not in {"more podcast", "top shows"}), "")
                 records[href] = {
                     "title": title,
@@ -122,7 +122,7 @@ def main() -> int:
         "scrolls": scrolls,
         "items": items,
     }
-    (ARCHIVE / f"{today}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (ARCHIVE / f"{today}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     cutoff = datetime.now(timezone.utc).date() - timedelta(days=29)
     for old in ARCHIVE.glob("20??-??-??.json"):
