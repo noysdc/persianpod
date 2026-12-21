@@ -121,3 +121,62 @@
 .nw .nw-feed .nw-ep a{text-decoration:none}
 .nw .nw-feed .nw-ep a:hover{text-decoration:underline}
 .nw .nw-sep a{color:var(--acc)}
+
+
+/* ---------- تازه‌ها: هماهنگی کارت‌های فید و پادکست با کارت‌های Top Shows ---------- */
+.nw .nw-list{gap:9px}
+.nw .nw-row{
+  position:relative;
+  padding:11px 14px;
+  border:1px solid var(--gl-edge,var(--line));
+  border-radius:18px;
+  background:var(--gl-fill,var(--card));
+  box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.45)),0 5px 18px -16px var(--shadow,rgba(0,0,0,.22));
+  -webkit-backdrop-filter:blur(12px) saturate(145%);
+  backdrop-filter:blur(12px) saturate(145%);
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.nw .nw-row:hover{
+  border-color:rgba(8,203,0,.42);
+  box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.45)),0 9px 24px -17px rgba(8,203,0,.72);
+}
+.nw .nw-row.moved{border-color:rgba(8,203,0,.65)}
+.nw .nw-logo{
+  width:60px;height:60px;border-radius:14px;
+  box-shadow:0 0 0 1px var(--line),0 3px 10px -7px rgba(0,0,0,.35);
+}
+.nw .nw-rank{font-variant-numeric:tabular-nums}
+.nw .nw-main h2{font-size:.96rem;line-height:1.65}
+.nw .nw-main h2 a{transition:color .18s ease}
+.nw .nw-main h2 a:hover{color:var(--acc)}
+.nw .nw-ep{font-size:.82rem;line-height:1.75}
+.nw .nw-cat{background:var(--gl-flat,var(--card));border-color:var(--gl-edge,var(--line))}
+.nw .nw-side{gap:7px}
+.nw .nw-listen{
+  min-height:36px;padding-inline:14px;
+  border-color:rgba(8,203,0,.42);
+  background:var(--gl-flat,var(--card));
+  box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.45));
+  transition:background .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.nw .nw-listen:hover{
+  background:var(--gl-flat-hover,var(--card));
+  border-color:var(--acc);
+  box-shadow:0 6px 16px -10px var(--glow);
+}
+.nw .nw-new{box-shadow:0 3px 10px -7px rgba(8,203,0,.8)}
+@media(max-width:900px){
+  .nw .nw-row{grid-template-columns:30px 56px minmax(0,1fr) auto;gap:10px;padding:11px 12px}
+  .nw .nw-logo{width:56px;height:56px}
+}
+@media(max-width:640px){
+  .nw .nw-row{grid-template-columns:27px 50px minmax(0,1fr);gap:8px 9px;padding:10px;border-radius:16px}
+  .nw .nw-logo{width:50px;height:50px;border-radius:12px}
+  .nw .nw-main h2{font-size:.91rem}
+  .nw .nw-side{padding-top:8px}
+}
+@media(max-width:360px){
+  .nw .nw-row{grid-template-columns:44px minmax(0,1fr);padding:9px}
+  .nw .nw-logo{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){.nw .nw-row,.nw .nw-listen{transition:none}}

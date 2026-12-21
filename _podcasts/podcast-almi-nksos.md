@@ -27,9 +27,9 @@ published: true
 در پادکست علمی نکسوس، کاوشی عمیق در دنیای شگفت‌انگیز علوم زیستی خواهیم داشت. در این پادکست به پیچیدگی‌های حیات و تازه‌های علمی می‌پردازیم. جدیترین مطالب علمی را از منابع معتبر بررسی می‌کنیم. به زبان کاملا ساده «نکسوس» در زیست‌شناسی، به معنی نقطه اتصال، پیوند یا مرکز ارتباط است. نکسوس نمادی از ارتباط عمیق و بنیادین بین شاخه‌های مختلف علوم زیستی (مثل فیزیولوژی، ژنتیک، بیوشیمی، پزشکی و...) است.
 
 ## تازه‌ترین قسمت‌ها
+- [۶۲— آیا هورمون‌درمانی یائسگی می‌تواند جلوی پیری مغز را بگیرد؟](https://www.spreaker.com/episode/62-aya-hwrmwn-drmany-yaysgy-my-twand-jlwy-pyry-mghz-ra-bgyrd--77138299){:target="_blank" rel="noopener"}
 - [۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟](https://www.spreaker.com/episode/61-aya-cht-bat-hay-mwmy-waq-aa-zyst-shnasy-prwtyyn-ra-my-fhmnd--77011999){:target="_blank" rel="noopener"}
 - [۶۰— درمان افسردگی و اضطراب با داروهای روان‌گردان (سایکدلیک‌ها): شواهد علمی چیست؟](https://www.spreaker.com/episode/60-drman-afsrdgy-w-adtrab-ba-darwhay-rwan-grdan-saykdlyk-ha-shwahd-lmy-chyst--77009964){:target="_blank" rel="noopener"}
-- [۵۹— تغییرات مغز در بارداری و ارتباط آن با افسردگی پس از زایمان](https://www.spreaker.com/episode/59-tghyyrat-mghz-dr-bardary-w-artbat-an-ba-afsrdgy-ps-az-zayman--77009520){:target="_blank" rel="noopener"}
 
 ---
 

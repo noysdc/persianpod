@@ -26,7 +26,6 @@ published: true
 خوش آمدید به پادکست کتاب و زندگی در پادکست «کتاب و زندگی»، هر روز با خلاصه‌ای دقیق، روان و شنیدنی از کتاب‌های تاثیرگذار دنیا همراه شما هستیم. از توسعه فردی و روان‌شناسی گرفته تا تاریخ، رمان، فلسفه و اقتصاد — در هر اپیزود، محتوای کتابی ارزشمند را در 10 تا 15 دقیقه به زبان فارسی برایتان بازگو می‌کنیم. اگر به یادگیری سریع، کشف ایده‌های نو و آشنایی با دنیای کتاب علاقه‌مندید، این پادکست برای شماست
 
 ## تازه‌ترین قسمت‌ها
-
 - [هری پاتر و سنگ جادو قسمت پایانی](https://podcasters.spotify.com/pod/show/ketabvazendagi/episodes/ep-e3d4cl2){:target="_blank" rel="noopener"}
 - [هری پاتر و سنگ جادو قسمت یازدهم](https://podcasters.spotify.com/pod/show/ketabvazendagi/episodes/ep-e3d4cb3){:target="_blank" rel="noopener"}
 - [هری پاتر و سنگ جادو قسمت دهم](https://podcasters.spotify.com/pod/show/ketabvazendagi/episodes/ep-e3ckapt){:target="_blank" rel="noopener"}

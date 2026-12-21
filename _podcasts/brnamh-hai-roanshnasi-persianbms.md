@@ -27,9 +27,9 @@ published: true
 این پادکست، مجموعه‌ای است از برنامه‌های روانشناسی رسانه PersianBMS.
 
 ## تازه‌ترین قسمت‌ها
+- [اتاق مشاوره: ۴. ازدواج با مردی بزرگ‌تر از سن معمول](https://share.transistor.fm/s/f35360dd){:target="_blank" rel="noopener"}
 - [اتاق مشاوره: ۳. تاثیر زیاد مادر بر همسر](https://share.transistor.fm/s/452bbd22){:target="_blank" rel="noopener"}
 - [اتاق مشاوره: ۲. ویژگی‌‌ها و معیارهای شریک زندگی (بخش ۲)](https://share.transistor.fm/s/3b498d59){:target="_blank" rel="noopener"}
-- [اتاق مشاوره: ۱. ویژگی‌‌ها و معیارهای شریک زندگی (بخش ۱)](https://share.transistor.fm/s/26b2acd3){:target="_blank" rel="noopener"}
 
 ---
 

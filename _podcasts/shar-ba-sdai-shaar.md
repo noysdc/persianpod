@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [مهدی اخوان ثالث | تکیه‌گاه  (غزل ۳)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d0ff63c-2c27-42f6-a9cc-01386df1937f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مهدی اخوان ثالث | تکیه‌گاه (با صدای فروغ فرخزاد)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/223656fd-436b-40b2-86ce-18696ab12e0c/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سعدی |  کاروانی شکر  از مصر به شیراز آید](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/dcf04d01-cb8a-4414-b61b-aa17e1299623/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [منوچهر آتشی |‌ وعدۀ دیدار زیر پنجره](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/69f4179e-54cd-4d17-83a2-c796c2d4908b/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [واحد خاکدان |‌ شاعرانه‌های جنگ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سعدی | غم زمانه خورم یا فراق یار کشم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ca779f0-e6c4-4513-8706-687b020cbec3/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

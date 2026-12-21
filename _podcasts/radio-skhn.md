@@ -26,7 +26,6 @@ published: true
 اینجا داستان های کوتاه خودم رو می تونید بشنوید. بعضی اوقات شعرها و داستان های دیگران رو هم ممکنه بخونم و منتشر کنم. اما محدود به این سبک نیستم و گاهی ممکنه وارد موضوعات دیگه بشم. الهام بخش من در نوشتن داستان هام موسیقی ایران، ادبیات، طبیعت و روانشناسیه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [گفت و گوی پاییزی](https://podcasters.spotify.com/pod/show/radio-sokhan/episodes/ep-e1a7rq9){:target="_blank" rel="noopener"}
 - [شکلات داغ سفید](https://podcasters.spotify.com/pod/show/radio-sokhan/episodes/ep-eptusj){:target="_blank" rel="noopener"}
 - [گل ها هم تقویم دارند ؟](https://podcasters.spotify.com/pod/show/radio-sokhan/episodes/ep-ellavn){:target="_blank" rel="noopener"}

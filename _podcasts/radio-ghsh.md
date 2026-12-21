@@ -26,9 +26,9 @@ published: true
 اگه دنبال شنیدن قصه‌های کوتاهی، رادیو قصه رو دنبال کن.اینجا هر بار یک کتاب باز می‌کنیم و وارد دنیای تازه‌ای می‌شیم. دنیایی پر از آدم‌ها، اتفاق‌ها، احساسات و قصه‌هایی که شاید فقط چند دقیقه طول بکشن، اما مدت‌ها توی ذهنت باقی بمونن.در رادیو قصه، داستان‌های کوتاه از کتاب‌های مختلف انتخاب می‌شن و با صدا روایت می‌شن تا بتونی هر جا که هستی، برای چند دقیقه از دنیای اطرافت فاصله بگیری و خودت رو به یک قصه بسپری.توی راه، قبل از خواب، موقع استراحت یا هر وقت که دلت خواست چند دقیقه وارد دنیای دیگری بشی، رادیو قصه منتظرته.🎙️ رادیو قصههر بار یک کتاب، هر بار یک قصه، هر بار یک دنیای تازه.
 
 ## تازه‌ترین قسمت‌ها
+- [جادوگر شهر اوز | قسمت هجدهم | ساختمان ساخته شده از چینی ظریف](https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-hjdhm-sakhtman-sakhth-shdh-az-chyny-zryf--77161394){:target="_blank" rel="noopener"}
 - [جادوگر شهر اوز | قسمت هفدهم | رفتن به جنوب-حملهٔ درختان جنگجو |](https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-hfdhm-rftn-bh-jnwb-hmlh-drkhtan-jngjw--77116517){:target="_blank" rel="noopener"}
 - [جادوگر شهر اوز | قسمت شانزدهم | هنر جادوگری حقه باز بزرگ - چطور بالن پرواز کرد](https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-shanzdhm-hnr-jadwgry-hqh-baz-bzrg-chtwr-baln-prwaz-krd--77077756){:target="_blank" rel="noopener"}
-- [قسمت پانزدهم پی بردن به راز اوز ترسناک](https://www.spreaker.com/episode/qsmt-panzdhm-py-brdn-bh-raz-awz-trsnak--76900398){:target="_blank" rel="noopener"}
 
 ---
 

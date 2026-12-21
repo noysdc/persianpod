@@ -1,0 +1,133 @@
+/* PersianPod footer refinement — scoped to footer only */
+/* Footer controls: restore the original compact scale; change layout only. */
+.pp-foot .pp-side-contact{
+  width:min(100%,920px);
+  margin-inline:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.pp-foot .pp-donate{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  width:auto;
+  max-width:100%;
+  height:34px;
+  min-height:34px;
+  margin:4px auto 0;
+  padding:0 14px;
+  border:1.5px solid rgba(8,203,0,.6);
+  border-radius:999px;
+  background:var(--gl-flat,transparent);
+  color:var(--ink);
+  font-size:.84rem;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 0 0 1px rgba(8,203,0,.06),0 0 10px rgba(8,203,0,.07);
+  transition:box-shadow .25s ease,border-color .25s ease;
+}
+.pp-foot .pp-donate .i{width:15px;height:15px;flex:none}
+.pp-foot .pp-donate:hover{
+  border-color:rgba(8,203,0,.75);
+  box-shadow:0 0 12px rgba(8,203,0,.13);
+  transform:none;
+}
+.pp-foot .pp-side-links{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  gap:8px;
+  width:min(100%,760px);
+  margin:10px auto 0;
+  padding:0;
+  list-style:none;
+}
+.pp-foot .pp-side-links li{
+  display:block;
+  min-width:0;
+  width:100%;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.pp-foot .pp-side-links a,
+.pp-foot .pp-side-links button{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  width:100%;
+  min-width:0;
+  height:34px;
+  min-height:34px;
+  margin:0;
+  padding:0 8px;
+  border:1px solid var(--gl-edge,var(--line));
+  border-radius:999px!important;
+  background:var(--gl-flat,var(--card));
+  color:var(--ink);
+  box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.12)),0 2px 8px -7px rgba(0,0,0,.25);
+  font-family:inherit;
+  font-size:.82rem;
+  font-weight:700;
+  line-height:1.2;
+  text-align:center;
+  text-decoration:none;
+  white-space:nowrap;
+  cursor:pointer;
+  box-sizing:border-box;
+}
+.pp-foot .pp-side-links .i{
+  display:block;
+  width:15px;
+  height:15px;
+  flex:0 0 15px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.pp-foot .pp-side-links a:hover,
+.pp-foot .pp-side-links button:hover{
+  border-color:rgba(8,203,0,.55);
+  box-shadow:0 0 9px rgba(8,203,0,.12);
+  transform:none;
+}
+.pp-foot .pp-install{display:block;width:100%}
+.pp-foot .pp-install[hidden]{display:none!important}
+.pp-foot .pp-install button{font-family:inherit}
+.pp-foot .pp-footer-pages{margin-top:10px}
+.pp-foot .pp-install-hint{max-width:38rem;margin:10px auto 0}
+@media(max-width:600px){
+  .pp-foot .pp-side-contact{width:100%}
+  .pp-foot .pp-donate{height:34px;min-height:34px;width:auto;max-width:100%;padding:0 14px;font-size:.82rem}
+  .pp-foot .pp-side-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:min(100%,420px);margin-top:9px}
+  .pp-foot .pp-side-links a,
+  .pp-foot .pp-side-links button{height:34px;min-height:34px;padding:0 6px;gap:5px;font-size:.76rem}
+  .pp-foot .pp-side-links .i{width:14px;height:14px;flex-basis:14px}
+  /* When the install action is hidden, center the remaining third button. */
+  .pp-foot .pp-side-links:has(> .pp-install[hidden]) > li:last-child{
+    grid-column:1 / -1;
+    width:calc(50% - 3.5px);
+    justify-self:center;
+  }
+  .pp-foot .pp-footer-pages{margin-top:8px}
+}
+@media(max-width:360px){
+  .pp-foot .pp-side-links{gap:5px;width:100%}
+  .pp-foot .pp-side-links a,
+  .pp-foot .pp-side-links button{font-size:.70rem;padding-inline:3px;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){
+  .pp-foot .pp-donate,.pp-foot .pp-side-links a,.pp-foot .pp-side-links button{transition:none}
+}
+
+/* Desktop footer: keep three visible actions balanced; use four columns only
+   when the optional install action is actually present. */
+@media(min-width:601px){
+  .pp-foot .pp-side-links{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pp-foot .pp-side-links:has(> .pp-install:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
