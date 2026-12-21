@@ -13,9 +13,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "assets" / "data" / "castbox-top-shows"
-SOURCE = "https://castbox.fm/categories/Top-Shows-0?country=ir"
+SOURCE = "https://castbox.fm/categories/0?country=ir"
 TARGET = 200
-MIN_COMPLETE = 180
+MIN_COMPLETE = TARGET
 MAX_SCROLLS = 100
 
 
@@ -100,12 +100,12 @@ def main() -> int:
                 break
             previous = count
             page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-            page.wait_for_timeout(1200)
+            page.wait_for_timeout(1800)
             page_url = page.url
         browser.close()
 
     items = []
-    for rank, item in enumerate(records.values(), start=1):
+    for rank, item in enumerate(list(records.values())[:TARGET], start=1):
         items.append({"rank": rank, **item})
 
     complete = len(items) >= MIN_COMPLETE and stable >= 6 and "country=ir" in page_url
