@@ -20,12 +20,17 @@ SEEDS={
 "10028":[("10029","مسیر شغلی · Careers","https://castbox.fm/categories/Careers-10029?country=ir"),("10030","کارآفرینی · Entrepreneurship","https://castbox.fm/categories/Entrepreneurship-10030?country=ir"),("10031","سرمایه‌گذاری · Investing","https://castbox.fm/categories/Investing-10031?country=ir"),("10032","مدیریت · Management","https://castbox.fm/categories/Management--10032?country=ir"),("10033","بازاریابی · Marketing","https://castbox.fm/categories/Marketing-10033?country=ir"),("10034","سازمان‌های غیرانتفاعی · Non-profit","https://castbox.fm/categories/Non-profit-10034?country=ir")]
 }
 def clean(s): return re.sub(r"\s+"," ",s or "").strip()
+MAIN_CATEGORY_IDS={"10021","10028","10035","10039","10044","10048","10057","10058","10059","10066","10071","10075","10083","10091","10101","10107","10123","10124","10125"}
+
 def category_id(url):
     m=re.search(r"/categories/(?:[^/?#]*-)?(\d+)(?:[/?#]|$)",url)
     return m.group(1) if m else None
+
+def is_subcategory_id(cid,parent_id):
+    return bool(cid) and str(cid)!="0" and str(cid)!=str(parent_id) and str(cid) not in MAIN_CATEGORY_IDS
+
 def discover_subcategories(page,parent):
     found={}
-    main_ids={"10021","10028","10035","10039","10044","10048","10057","10058","10059","10066","10071","10075","10083","10091","10101","10107","10123","10124","10125"}
     try:
         anchors=page.locator('a[href*="/categories/"]')
         for i in range(min(anchors.count(),500)):
@@ -33,7 +38,7 @@ def discover_subcategories(page,parent):
             href=urljoin(page.url,a.get_attribute("href") or "")
             cid=category_id(href)
             name=clean(a.inner_text(timeout=700))
-            if not cid or cid=="0" or cid==str(parent["id"]) or cid in main_ids or not name: continue
+            if not is_subcategory_id(cid,parent["id"]) or not name: continue
             if "country=" in href and "country=ir" not in href: continue
             if "country=ir" not in href: href += ("&" if "?" in href else "?") + "country=ir"
             if cid not in found:
