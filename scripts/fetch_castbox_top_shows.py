@@ -105,10 +105,26 @@ def advance_scroll(page) -> None:
     }""")
 
 
+
+def load_known_covers() -> dict[str, str]:
+    """Reuse a previously verified cover for the exact same public channel URL."""
+    known: dict[str, str] = {}
+    for path in sorted(ARCHIVE.glob("20??-??-??.json"), reverse=True):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            for item in data.get("items", []):
+                url, image = item.get("url"), item.get("image")
+                if url and image and url not in known:
+                    known[url] = image
+        except (OSError, ValueError, TypeError):
+            continue
+    return known
+
 def main() -> int:
     today = datetime.now(timezone.utc).date().isoformat()
     ARCHIVE.mkdir(parents=True, exist_ok=True)
     records: dict[str, dict] = {}
+    known_covers = load_known_covers()
     stable = 0
     previous = 0
     steps = 0
@@ -202,6 +218,12 @@ def main() -> int:
                 except Exception as exc:
                     print(f"cover recovery failed for {item['url']}: {exc}", flush=True)
             image_page.close()
+
+        # If Castbox omits an image in the current HTML, retain the last known
+        # cover for that exact channel URL instead of publishing an empty one.
+        for item in records.values():
+            if not item.get("image") and known_covers.get(item.get("url", "")):
+                item["image"] = known_covers[item["url"]]
 
         browser.close()
 
