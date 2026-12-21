@@ -25,6 +25,16 @@
   tab.addEventListener("click", function () { showCastbox(true, null); });
   rssTabs.forEach(function (b) { b.addEventListener("click", function () { showCastbox(false, b); }); });
 
+  list.addEventListener("error", function (event) {
+    var img = event.target;
+    if (!img || img.tagName !== "IMG" || !img.classList.contains("nw-castbox-cover")) return;
+    var fallback = document.createElement("span");
+    fallback.className = "nw-castbox-cover nw-castbox-placeholder";
+    fallback.setAttribute("aria-hidden", "true");
+    fallback.textContent = "♪";
+    img.replaceWith(fallback);
+  }, true);
+
   function render() {
     var q = (search.value || "").trim().toLocaleLowerCase();
     var filtered = items.filter(function (x) {

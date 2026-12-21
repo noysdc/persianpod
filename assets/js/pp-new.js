@@ -87,12 +87,23 @@
     if (!r.img) return logoOf(r.p);
     return '<img class="nw-logo nw-ep-cover" src="' + esc(r.img) + '" data-fb="' + esc(r.p.logo || "") + '" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
   }
-  list.addEventListener("error", function (e) {            // کاور قسمت خراب بود ← لوگوی پادکست
+  list.addEventListener("error", function (e) {
     var im = e.target;
-    if (!im || !im.classList || !im.classList.contains("nw-ep-cover")) return;
+    if (!im || !im.tagName || im.tagName.toLowerCase() !== "img" || !im.classList.contains("nw-logo")) return;
     var fb = im.getAttribute("data-fb");
-    im.classList.remove("nw-ep-cover");
-    if (fb && im.src !== fb) im.src = fb;
+    if (im.classList.contains("nw-ep-cover") && fb && im.src !== fb) {
+      im.classList.remove("nw-ep-cover");
+      im.removeAttribute("data-fb");
+      im.src = fb;
+      return;
+    }
+    var p = im.closest("li");
+    var title = p && p.getAttribute("data-slug") ? p.getAttribute("data-slug").charAt(0).toLocaleUpperCase() : "♪";
+    var fallback = document.createElement("i");
+    fallback.className = "nw-logo nw-logo-fallback";
+    fallback.setAttribute("aria-hidden", "true");
+    fallback.textContent = "♪";
+    im.replaceWith(fallback);
   }, true);
   function listenOf(p) { return '<a class="nw-listen" href="' + esc("/listen/?p=" + encodeURIComponent(p.slug)) + '">گوش بده</a>'; }
 
