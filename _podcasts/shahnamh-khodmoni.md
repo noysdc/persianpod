@@ -27,9 +27,9 @@ published: true
 شاهنامه رو خودمونی بشنوید.داستان‌های شاهنامه با چاشنی نمک و موسیقی.پادکست فارسی «شاهنامه خودمونی» در همه اپ های پادگیربرای تبلیغات صوتی و اسپانسرینگ پادکست‌های فارسی، به شنوتو مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود۵۸- پرواز با اکوان دیو](https://shenoto.com/album/podcast/1906173/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B8-%20%D9%BE%D8%B1%D9%88%D8%A7%D8%B2%20%D8%A8%D8%A7%20%D8%A7%DA%A9%D9%88%D8%A7%D9%86%20%D8%AF%DB%8C%D9%88){:target="_blank" rel="noopener"}
 - [اپیزود۵۷- قلعۀ آدمخورها!](https://shenoto.com/album/podcast/1903088/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B7-%20%D9%82%D9%84%D8%B9%DB%80%20%D8%A2%D8%AF%D9%85%D8%AE%D9%88%D8%B1%D9%87%D8%A7!){:target="_blank" rel="noopener"}
 - [اپیزود۵۶- رستم و خاقان چین](https://shenoto.com/album/podcast/1899278/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B6-%20%D8%B1%D8%B3%D8%AA%D9%85%20%D9%88%20%D8%AE%D8%A7%D9%82%D8%A7%D9%86%20%DA%86%DB%8C%D9%86){:target="_blank" rel="noopener"}
-- [اپیزود۵۵- مسافری از هند](https://shenoto.com/album/podcast/1895906/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%DB%B5-%20%D9%85%D8%B3%D8%A7%D9%81%D8%B1%DB%8C%20%D8%A7%D8%B2%20%D9%87%D9%86%D8%AF){:target="_blank" rel="noopener"}
 
 ---
 
