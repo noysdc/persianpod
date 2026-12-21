@@ -78,11 +78,11 @@ def request_castbox_api_with_retry(request_context, url, headers):
     raise RuntimeError("Castbox API retry limit reached after {} attempts: {}".format(REQUEST_MAX_ATTEMPTS,last_error or "unknown error"))
 
 
-def goto_castbox_with_retry(page, url, timeout=45000):
+def goto_castbox_with_retry(page, url, timeout=45000, minimum_gap=PAGE_NAVIGATION_GAP_SECONDS):
     """Navigate to a public Castbox page with spacing and bounded retries for 429/5xx."""
     last_status=None
     for attempt in range(1,REQUEST_MAX_ATTEMPTS+1):
-        _wait_for_castbox_slot(PAGE_NAVIGATION_GAP_SECONDS)
+        _wait_for_castbox_slot(minimum_gap)
         try:
             response=page.goto(url,wait_until="domcontentloaded",timeout=timeout)
             status=response.status if response is not None else 200
@@ -635,7 +635,7 @@ def capture(page,meta,known_covers=None):
             for item in result["items"]:
                 if item.get("image"): continue
                 try:
-                    goto_castbox_with_retry(image_page,item["url"],timeout=20000)
+                    goto_castbox_with_retry(image_page,item["url"],timeout=20000,minimum_gap=4)
                     image_page.wait_for_timeout(700)
                     recovered=image_page.evaluate("""() => {
                       const valid=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(_){return ''}};
