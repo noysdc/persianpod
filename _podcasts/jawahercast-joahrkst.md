@@ -26,7 +26,6 @@ published: true
 اولین پادکست تخصصی در حوزه مفاهیم جواهرات
 
 ## تازه‌ترین قسمت‌ها
-
 - [مهروزبلادی_اپیزود دو](https://podcasters.spotify.com/pod/show/jawahercast/episodes/_-e3cis1m){:target="_blank" rel="noopener"}
 - [مستی رضایی_اپیزودیک](https://podcasters.spotify.com/pod/show/jawahercast/episodes/_-e3c9fm2){:target="_blank" rel="noopener"}
 - [محمدحسین شریفی_اپیزود بیست و یک](https://podcasters.spotify.com/pod/show/jawahercast/episodes/_-e284j8i){:target="_blank" rel="noopener"}

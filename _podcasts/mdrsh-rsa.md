@@ -25,10 +25,9 @@ published: true
 پادکست مدرسه ی رسا در حوزه ی سواد رسانه ای برای معلم هاست و به آنها کمک می کند دانش خود را در مورد سواد رسانه ای و کاربرد آن در کلاس بالا ببرند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [هافستد در کلاس درس: کاربرد نظریه یادگیری فرهنگی](https://anchor.fm/mania-alehpour/episodes/ep-e1ln4nv){:target="_blank" rel="noopener"}
-- [ویگوتسکی در کلاس درس؛ کاربرد نظریه اجتماعی فرهنگی](https://anchor.fm/mania-alehpour/episodes/ep-e1k83kt){:target="_blank" rel="noopener"}
-- [پیاژه در کلاس درس؛ کاربرد نظریه سازه گرایی](https://anchor.fm/mania-alehpour/episodes/ep-e1j6937){:target="_blank" rel="noopener"}
+- [هافستد در کلاس درس: کاربرد نظریه یادگیری فرهنگی](https://podcasters.spotify.com/pod/show/mania-alehpour/episodes/ep-e1ln4nv){:target="_blank" rel="noopener"}
+- [ویگوتسکی در کلاس درس؛ کاربرد نظریه اجتماعی فرهنگی](https://podcasters.spotify.com/pod/show/mania-alehpour/episodes/ep-e1k83kt){:target="_blank" rel="noopener"}
+- [پیاژه در کلاس درس؛ کاربرد نظریه سازه گرایی](https://podcasters.spotify.com/pod/show/mania-alehpour/episodes/ep-e1j6937){:target="_blank" rel="noopener"}
 
 ---
 

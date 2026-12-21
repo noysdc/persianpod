@@ -27,7 +27,6 @@ published: true
 This is the full audiobook of Khaled Siddiq Charkhi's "Az Khateratum".
 
 ## تازه‌ترین قسمت‌ها
-
 - [Chapter 31 and Closing Statement](https://www.spreaker.com/episode/chapter-31-and-closing-statement--15679510){:target="_blank" rel="noopener"}
 - [Chapter 20-30](https://www.spreaker.com/episode/chapter-20-30--15679509){:target="_blank" rel="noopener"}
 - [Chapter 19](https://www.spreaker.com/episode/chapter-19--15679508){:target="_blank" rel="noopener"}

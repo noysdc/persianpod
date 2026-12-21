@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [احمد کافی – ضعف انسان](http://yasmedia.ir/1397/05/05/kafi-zafe-ensan.html){:target="_blank" rel="noopener"}
-- [احمد کافی – امتحان الهی](http://yasmedia.ir/1396/11/17/kafi-emtahane-elahi.html){:target="_blank" rel="noopener"}
-- [احمد کافی – عوامل گرفتاری بشر](http://yasmedia.ir/1396/11/17/kafi-avamele-gereftariye-bashar.html){:target="_blank" rel="noopener"}
+- [احمد کافی – ضعف انسان](https://yme.ir/2018/07/27/kafi-zafe-ensan.html){:target="_blank" rel="noopener"}
+- [احمد کافی – امتحان الهی](https://yme.ir/2018/02/06/kafi-emtahane-elahi.html){:target="_blank" rel="noopener"}
+- [احمد کافی – عوامل گرفتاری بشر](https://yme.ir/2018/02/06/kafi-avamele-gereftariye-bashar.html){:target="_blank" rel="noopener"}
 
 ---
 

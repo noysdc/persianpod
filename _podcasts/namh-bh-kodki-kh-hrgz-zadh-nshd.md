@@ -26,10 +26,9 @@ published: true
 کتاب صوتی«نامه به کودکی که هرگز زاده نشد»کتابی که ما را با احساسات مختلف درگیر میکند و یادآور این نکته است که میتوان مسائل را از زوایای متفاوت نگاه کرد...
 
 ## تازه‌ترین قسمت‌ها
-
-- [«نامه به کودکی که هرگز زاده نشد»اپیـزود آخـــــــر: زندگـــی](https://anchor.fm/pardis00/episodes/ep-esh1qi){:target="_blank" rel="noopener"}
-- [اپیزود بیست و‌ دوم : خدای شک و تردیــد](https://anchor.fm/pardis00/episodes/ep-esctnq){:target="_blank" rel="noopener"}
-- [!اپیزود بیست و یکم : مـامان](https://anchor.fm/pardis00/episodes/ep-es8uh9){:target="_blank" rel="noopener"}
+- [«نامه به کودکی که هرگز زاده نشد»اپیـزود آخـــــــر: زندگـــی](https://podcasters.spotify.com/pod/show/pardis00/episodes/ep-esh1qi){:target="_blank" rel="noopener"}
+- [اپیزود بیست و‌ دوم : خدای شک و تردیــد](https://podcasters.spotify.com/pod/show/pardis00/episodes/ep-esctnq){:target="_blank" rel="noopener"}
+- [اپیزود بیست و یکم : مـامان](https://podcasters.spotify.com/pod/show/pardis00/episodes/ep-es8uh9){:target="_blank" rel="noopener"}
 
 ---
 

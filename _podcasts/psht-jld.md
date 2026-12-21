@@ -26,7 +26,6 @@ published: true
 اینجا جاییه که کنار هم لم میدیم و راحت کتابمونو میخونیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [طاعون - قسمت بیست و سوم](https://podcasters.spotify.com/pod/show/shervinras/episodes/--e37855q){:target="_blank" rel="noopener"}
 - [طاعون - قسمت بیست و دوم](https://podcasters.spotify.com/pod/show/shervinras/episodes/--e378358){:target="_blank" rel="noopener"}
 - [طاعون - قسمت بیست و یکم](https://podcasters.spotify.com/pod/show/shervinras/episodes/--e36trp2){:target="_blank" rel="noopener"}

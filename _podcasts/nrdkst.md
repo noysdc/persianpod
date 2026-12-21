@@ -26,10 +26,9 @@ published: true
 جدیدترین مباحث داغ مربوط به علم و فن آوری و ارائه نکات برای استفاده در زندگی روزانهits All about science baby :D
 
 ## تازه‌ترین قسمت‌ها
-
-- [فراتر از نوبل: داستان ناگفته خانواده کوری - قسمت دوم](https://shows.acast.com/n3rdcastt/episodes/6900e46f2d04968b77474945){:target="_blank" rel="noopener"}
-- [فراتر از نوبل: داستان ناگفته خانواده کوری - قسمت اول](https://shows.acast.com/n3rdcastt/episodes/68fa6bdaecac83b8e67989dc){:target="_blank" rel="noopener"}
-- [ترمودینامیک به زبان ساده](https://shows.acast.com/n3rdcastt/episodes/65c10932043c210017decb99){:target="_blank" rel="noopener"}
+- [آتیش آلزایمر از کجا شروع می‌شه؟](https://nerdcast.site){:target="_blank" rel="noopener"}
+- [آسمانی که ون‌گوگ دید](https://shows.acast.com/n3rdcastt/episodes/6ae1d531e188fd9d1deeaa36){:target="_blank" rel="noopener"}
+- [هشدارِ پدرخوانده](https://instagram.com/nerdcastt){:target="_blank" rel="noopener"}
 
 ---
 
