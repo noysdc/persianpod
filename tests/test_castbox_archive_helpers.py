@@ -10,6 +10,8 @@ from fetch_castbox_category_archives import (  # noqa: E402
     page_key,
     request_page_url,
     request_target_page_url,
+    sanitize_diagnostic_url,
+    summarize_castbox_json,
 )
 
 
@@ -38,6 +40,33 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
         query = parse_qs(urlparse(target).query)
         self.assertEqual(query["limit"], ["70"])
         self.assertEqual(query["skip"], ["20"])
+
+    def test_diagnostic_url_redacts_nonce_and_auth_values_but_keeps_pagination(self):
+        url = "https://everest.castbox.fm/data/top_channels/v2?category_id=10021&country=ir&skip=20&limit=60&m=secret&n=nonce&web=1"
+        safe = sanitize_diagnostic_url(url)
+        query = parse_qs(urlparse(safe).query)
+        self.assertEqual(query["category_id"], ["10021"])
+        self.assertEqual(query["skip"], ["20"])
+        self.assertEqual(query["limit"], ["60"])
+        self.assertEqual(query["web"], ["1"])
+        self.assertEqual(query["m"], ["[redacted]"])
+        self.assertEqual(query["n"], ["[redacted]"])
+
+    def test_json_summary_reports_channel_array_count_and_sample(self):
+        summary = summarize_castbox_json({
+            "data": {
+                "list": [
+                    {"cid": "123", "title": "First show"},
+                    {"cid": "456", "title": "Second show"},
+                ]
+            }
+        })
+        self.assertTrue(any(
+            item["path"] == "$.data.list"
+            and item["count"] == 2
+            and item["sample"][0]["id"] == "123"
+            for item in summary["arrays"]
+        ))
 
     def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
         a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
