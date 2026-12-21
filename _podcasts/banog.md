@@ -25,10 +25,9 @@ published: true
 بانوگ پادکستی است درباره‌ی زنان موفق و نام‌آور ایران زمین. زنانی که در شرایط سخت تاب آورند و واز دل مشکلات با همت والا و سعی و تلاش شبانه‌روزی بیرون آمدند. هدف از تولید این پادکست شناختن این عزیزان و ایجاد انگیزه برای تمام بانوان سرزمینم می باشد. با تشکر از دوستان و عزیزانی (آقای محمدصادق زارعی) که مرا دراین امر مهم یاری کردند. خوانش‌ها: سحر منصوری نسیم منصوری صبا منصوری کیمیا منصوری مسعود مومنی فر
 
 ## تازه‌ترین قسمت‌ها
-
-- [بانو ایران‌دخت تیمورتاش](https://anchor.fm/sahar390/episodes/ep-e1laepb){:target="_blank" rel="noopener"}
-- [بانو مهوش](https://anchor.fm/sahar390/episodes/ep-e1iln23){:target="_blank" rel="noopener"}
-- [بانو سیمین دانشور](https://anchor.fm/sahar390/episodes/ep-e1homin){:target="_blank" rel="noopener"}
+- [بانو غزاله علی‌زاده](https://podcasters.spotify.com/pod/show/sahar390/episodes/ep-e2utrm3){:target="_blank" rel="noopener"}
+- [بانو ایران‌دخت تیمورتاش](https://podcasters.spotify.com/pod/show/sahar390/episodes/ep-e1laepb){:target="_blank" rel="noopener"}
+- [بانو مهوش](https://podcasters.spotify.com/pod/show/sahar390/episodes/ep-e1iln23){:target="_blank" rel="noopener"}
 
 ---
 

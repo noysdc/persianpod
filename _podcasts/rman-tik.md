@@ -26,10 +26,9 @@ published: true
 کتاب‌هایی درباره‌ی پیچیدگی‌های دوست داشتن خوانش بهترین و پرفروشترین کتاب های 2026 نیویورک تایمز و آمازون 1. این کتاب منو یاد تو انداخت (This Book Made Me Think of You) | لیبی پیج | 2026 2. غریبه‌ها؛ داستان یک ازدواج | Strangers: A Memoir of Marriage | 2026 | Belle Burden 3. زنده ماندن بعد از باختن همه‌چیز | How to Survive Losing It All | 2026 | Lindsay Nicholson
 
 ## تازه‌ترین قسمت‌ها
-
-- معرفی پادکست جدید " خارش ذهنی "
-- این کتاب منو یاد تو انداخت - بخش شانزدهم
-- این کتاب منو یاد تو انداخت - بخش پانزدهم
+- [معرفی پادکست جدید " خارش ذهنی "](https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3){:target="_blank" rel="noopener"}
+- [این کتاب منو یاد تو انداخت - بخش شانزدهم](https://s3.castbox.fm/07/eb/95/832d91417794376c4c50e31c05.mp3){:target="_blank" rel="noopener"}
+- [این کتاب منو یاد تو انداخت - بخش پانزدهم](https://s3.castbox.fm/59/4c/04/b9a35f42ef9cd3afe21a82cb7d.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 پژوهشگر و سرپرست:ستایش مهربانی"کاپگراس" نوعی بیماری روانی و زیر مجموعه ی بیماری اسکیزوفرنی پارانوئید است که شامل دو مرحله ی توهمی خیال انگیز و نقاب می‌باشد.ویژگی آشکار این بیماری، باور هذیانی بیمار است که مردمان اطراف آن شخص حقیقتا خودشان نیستند و نقابی بر چهره ی آنها نقش بسته و تنها به آنها شباهت دارند.....مجموعه ی "رادیو کاپگراس" به مدت دو سال در این زمینه فعالیت هایی از جمله تحقیق و مطالعه، مصاحبه و تهیه ی گزارش کرده و در نهایت تصمیم به تولید پادکست با هدف شناخت بیشتر کاپگراس و تولید محتوا برای شنوندگان پادکست گرفته است.
 
 ## تازه‌ترین قسمت‌ها
-
-- [تو بگو](https://anchor.fm/capgras-radio/episodes/ep-e19d6c1){:target="_blank" rel="noopener"}
-- [وادی هجران من](https://anchor.fm/capgras-radio/episodes/ep-e11s141){:target="_blank" rel="noopener"}
-- [بخند دلبر 2](https://anchor.fm/capgras-radio/episodes/2-esrpiu){:target="_blank" rel="noopener"}
+- [| آنسوی آینه (قسمت سیزدهم) |](https://podcasters.spotify.com/pod/show/capgras-radio/episodes/ep-e246nrt){:target="_blank" rel="noopener"}
+- [| آنسوی آینه (قسمت دوازدهم) |](https://podcasters.spotify.com/pod/show/capgras-radio/episodes/ep-e246nm8){:target="_blank" rel="noopener"}
+- [‎| آنسوی آینه (قسمت یازدهم) |](https://podcasters.spotify.com/pod/show/capgras-radio/episodes/ep-e234853){:target="_blank" rel="noopener"}
 
 ---
 

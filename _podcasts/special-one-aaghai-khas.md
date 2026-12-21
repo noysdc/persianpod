@@ -28,7 +28,6 @@ published: true
 پادکستی برای عاشقان خاص ترین مرد تاریخ فوتبال تهیه کننده: محمدصالح یگانه تیم‌ محتوا: پارسا جواهری اعضا ثابت: سینا حسینی، محمد باقری گرافیست‌: امین افراشته تنظیم: فرشاد کوهستانی
 
 ## تازه‌ترین قسمت‌ها
-
 - [وضعیت خاکستری](https://shows.acast.com/speialone/episodes/631cb77801fae00012341219){:target="_blank" rel="noopener"}
 - [تغییر ذهنیت](https://shows.acast.com/speialone/episodes/change-of-mentality){:target="_blank" rel="noopener"}
 - [پیش فصل](https://www.instagram.com/p/ChQQk1RIaFP/?igshid=YmMyMTA2M2Y=){:target="_blank" rel="noopener"}
