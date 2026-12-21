@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [کتاب کیمیاگر/ از کجا بفهمیم کدام رویا ارزش دنبال کردن دارد⁩](https://www.spreaker.com/episode/ktab-kymyagr-az-kja-bfhmym-kdam-rwya-arzsh-dnbal-krdn-dard--77168559){:target="_blank" rel="noopener"}
 - [‎⁨خلاصه کتاب سکون سخن میگوید از اکهارت تله با مدیتیشن ⁩](https://www.spreaker.com/episode/khlash-ktab-skwn-skhn-mygwyd-az-akhart-tlh-ba-mdytyshn--77168093){:target="_blank" rel="noopener"}
 - [‎⁨خلاصه کتاب راهبی که فِراری اش را فروخت_ راز آرامش ذهن ⁩](https://www.spreaker.com/episode/khlash-ktab-rahby-kh-firary-ash-ra-frwkht-raz-aramsh-dhhn--77168092){:target="_blank" rel="noopener"}
-- [خلاصه کتاب بنویس تا اتفاق بیفتد ازهنریت اَن کلاوسر](https://www.spreaker.com/episode/khlash-ktab-bnwys-ta-atfaq-byftd-azhnryt-aan-klawsr--77121426){:target="_blank" rel="noopener"}
 
 ---
 
