@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Capture public Castbox Iran category Top Shows into an isolated archive."""
 from __future__ import annotations
-import json, os, re, sys
+import hashlib, json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
+from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse, quote
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,6 +13,9 @@ MANIFEST=BASE/"castbox-top-shows"/"categories.json"
 OUT=BASE/"castbox-categories"
 MAIN_ARCHIVE=BASE/"castbox-top-shows"
 TARGET=200
+API_PAGE_SIZE=70
+API_URL="https://everest.castbox.fm/data/top_channels/v2"
+NONCE_PERMUTATION=[24,13,4,19,6,0,8,21,25,7,28,1,15,31,10,9,17,18,22,11,27,23,2,26,12,5,29,14,20,30,16,3]
 MAX_STEPS=35
 WAIT_MS=900
 SEEDS={
@@ -416,7 +419,7 @@ def capture(page,meta,known_covers=None):
     result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
     try:
         page.goto(url,wait_until="domcontentloaded",timeout=45000)
-        page.wait_for_timeout(1500)
+        page.wait_for_timeout(2500)
         log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
         try:
