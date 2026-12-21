@@ -27,9 +27,9 @@ published: true
 حافظ بخونیم و از خوندنش لذت ببریم :) لطفاً پیشنهادات و انتقادات و نکته‌های خودتون رو توی توییتر و ایستاگرام بهمون بگین. @hafezartistry اگه دوس داشتین ازم حمایت کنین: 5859831122801094 یا از طریق سایت حامی باش: https://hamibash.com/hafezartistry
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت 53 - ساقی به نور باده برافروز جام ما](https://pod.co/hafez/53){:target="_blank" rel="noopener"}
 - [قسمت 52 - نماز شام غریبان چو گریه آغازم](https://pod.co/hafez/52){:target="_blank" rel="noopener"}
 - [قسمت 51 - یاری اندر کس نمی بینیم یاران را چه شد](https://pod.co/hafez/51){:target="_blank" rel="noopener"}
-- [قسمت 50 - رسید مژده که ایام غم نخواهد ماند](https://pod.co/hafez/50){:target="_blank" rel="noopener"}
 
 ---
 
