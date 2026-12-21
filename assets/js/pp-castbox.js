@@ -16,14 +16,14 @@
   function fa(n) { return String(n).replace(/\d/g, function (d) { return FA[d]; }); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]; }); }
   function safeUrl(s) { return /^https:\/\//i.test(s || "") ? s : ""; }
-  function showCastbox(on) {
+  function showCastbox(on, activeTab) {
     rssPanel.hidden = !!on;
     panel.hidden = !on;
     tab.setAttribute("aria-selected", on ? "true" : "false");
-    rssTabs.forEach(function (b) { b.setAttribute("aria-selected", "false"); });
+    rssTabs.forEach(function (b) { b.setAttribute("aria-selected", !on && b === activeTab ? "true" : "false"); });
   }
-  tab.addEventListener("click", function () { showCastbox(true); });
-  rssTabs.forEach(function (b) { b.addEventListener("click", function () { showCastbox(false); }); });
+  tab.addEventListener("click", function () { showCastbox(true, null); });
+  rssTabs.forEach(function (b) { b.addEventListener("click", function () { showCastbox(false, b); }); });
 
   function render() {
     var q = (search.value || "").trim().toLocaleLowerCase();
