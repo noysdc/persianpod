@@ -1,0 +1,39 @@
+name: Validate Castbox category archive
+
+on:
+  pull_request:
+    paths:
+      - "assets/js/pp-castbox.js"
+      - "assets/data/castbox-top-shows/categories.json"
+      - "scripts/fetch_castbox_category_archives.py"
+      - ".github/workflows/castbox-category-archive.yml"
+      - ".github/workflows/validate-castbox-category.yml"
+  push:
+    paths:
+      - "assets/js/pp-castbox.js"
+      - "assets/data/castbox-top-shows/categories.json"
+      - "scripts/fetch_castbox_category_archives.py"
+      - ".github/workflows/castbox-category-archive.yml"
+      - ".github/workflows/validate-castbox-category.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate Python syntax
+        run: python -m py_compile scripts/fetch_castbox_category_archives.py
+      - name: Validate JavaScript syntax
+        run: node --check assets/js/pp-castbox.js
+      - name: Validate category manifest JSON
+        run: python -c "import json; json.load(open('assets/data/castbox-top-shows/categories.json', encoding='utf-8'))"
