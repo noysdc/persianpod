@@ -114659,10 +114659,10 @@
     "status": "stopped"
   },
   "podcast-nim-chasht": {
-    "avg_gap_days": 45.0,
+    "avg_gap_days": 14.6,
     "avg_length": 38,
     "episodes": 23,
-    "eps_365": 7,
+    "eps_365": 6,
     "eps_90": 0,
     "first_at": "2025-03-05",
     "first_year": 1403,
@@ -140263,30 +140263,36 @@
   "rman-tik": {
     "avg_gap_days": 1.1,
     "avg_length": 21,
-    "episodes": 111,
-    "eps_365": 111,
-    "eps_90": 70,
+    "episodes": 112,
+    "eps_365": 112,
+    "eps_90": 71,
     "first_at": "2026-08-20",
     "first_year": 1405,
     "last": "1405/09/30",
-    "last_at": "2026-12-21T12:45:44Z",
-    "last_link": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
-    "last_title": "این کتاب منو یاد تو انداخت - بخش هفدهم",
+    "last_at": "2026-12-21T15:11:01Z",
+    "last_link": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
+    "last_title": "معرفی پادکست جدید \" خارش ذهنی \"",
     "max_length": 32,
-    "median_length": 20,
+    "median_length": 21,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
+        "at": "2026-12-21T15:11:01Z",
+        "i": "https://s3.castbox.fm/cf/51/ec/95e8e749fe9071cfae9741c92a.jpg",
+        "t": "معرفی پادکست جدید \" خارش ذهنی \""
+      },
+      {
+        "a": "https://s3.castbox.fm/8a/d5/20/58a5de44308bc9b148e22a0800.mp3",
+        "at": "2026-12-21T12:49:26Z",
+        "i": "https://s3.castbox.fm/72/32/fd/5b98124542b59aec5fac9740f8.jpg",
+        "t": "این کتاب منو یاد تو انداخت - بخش هجدهم"
+      },
       {
         "a": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
         "at": "2026-12-21T12:45:44Z",
         "i": "https://s3.castbox.fm/b6/49/12/87552440a6913a70f8b4516fcb.jpg",
         "t": "این کتاب منو یاد تو انداخت - بخش هفدهم"
-      },
-      {
-        "a": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
-        "at": "2026-12-20T17:25:27Z",
-        "i": "https://s3.castbox.fm/cf/51/ec/95e8e749fe9071cfae9741c92a.jpg",
-        "t": "معرفی پادکست جدید \" خارش ذهنی \""
       },
       {
         "a": "https://s3.castbox.fm/07/eb/95/832d91417794376c4c50e31c05.mp3",
@@ -140317,32 +140323,26 @@
         "at": "2026-12-16T12:52:36Z",
         "i": "https://s3.castbox.fm/56/2a/14/7a8e334d2bb1a8b7f3f5aa559a.jpg",
         "t": "این کتاب منو یاد تو انداخت - بخش دوازدهم"
-      },
-      {
-        "a": "https://s3.castbox.fm/c6/a7/ab/5338a24929a1afa1bce1b839c2.mp3",
-        "at": "2026-12-15T12:56:00Z",
-        "i": "https://s3.castbox.fm/61/41/77/e7c3d148a29ee4e52aaa8ddee5.jpg",
-        "t": "این کتاب منو یاد تو انداخت - بخش یازدهم"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-21T12:45:44Z",
-        "i": "https://s3.castbox.fm/b6/49/12/87552440a6913a70f8b4516fcb.jpg",
-        "link": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
-        "title": "این کتاب منو یاد تو انداخت - بخش هفدهم"
-      },
-      {
-        "at": "2026-12-20T17:25:27Z",
+        "at": "2026-12-21T15:11:01Z",
         "i": "https://s3.castbox.fm/cf/51/ec/95e8e749fe9071cfae9741c92a.jpg",
         "link": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
         "title": "معرفی پادکست جدید \" خارش ذهنی \""
       },
       {
-        "at": "2026-12-20T12:58:40Z",
-        "i": "https://s3.castbox.fm/72/d9/2c/f48162473a851878d123b5fb1e.jpg",
-        "link": "https://s3.castbox.fm/07/eb/95/832d91417794376c4c50e31c05.mp3",
-        "title": "این کتاب منو یاد تو انداخت - بخش شانزدهم"
+        "at": "2026-12-21T12:49:26Z",
+        "i": "https://s3.castbox.fm/72/32/fd/5b98124542b59aec5fac9740f8.jpg",
+        "link": "https://s3.castbox.fm/8a/d5/20/58a5de44308bc9b148e22a0800.mp3",
+        "title": "این کتاب منو یاد تو انداخت - بخش هجدهم"
+      },
+      {
+        "at": "2026-12-21T12:45:44Z",
+        "i": "https://s3.castbox.fm/b6/49/12/87552440a6913a70f8b4516fcb.jpg",
+        "link": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
+        "title": "این کتاب منو یاد تو انداخت - بخش هفدهم"
       }
     ],
     "recent_30d": [
@@ -140357,7 +140357,7 @@
       33,
       24,
       15,
-      31
+      32
     ],
     "status": "active"
   },
@@ -155485,7 +155485,7 @@
     "avg_length": 54,
     "episodes": 431,
     "eps_365": 9,
-    "eps_90": 4,
+    "eps_90": 3,
     "first_at": "2019-06-26",
     "first_year": 1398,
     "last": "1405/09/11",
@@ -155573,8 +155573,8 @@
       0,
       1,
       2,
-      0,
       1,
+      0,
       2,
       1
     ],
@@ -165705,10 +165705,10 @@
     "status": "inactive"
   },
   "zangetarikh": {
-    "avg_gap_days": 32.7,
+    "avg_gap_days": 16.8,
     "avg_length": 42,
     "episodes": 97,
-    "eps_365": 12,
+    "eps_365": 11,
     "eps_90": 8,
     "first_at": "2021-01-08",
     "first_year": 1399,
