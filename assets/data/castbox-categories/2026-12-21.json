@@ -4,7 +4,7 @@
   "scope": "pilot_arts_business_and_arts_books",
   "country": "ir",
   "source": "https://castbox.fm/categories?country=ir",
-  "captured_at": "2026-12-21T10:40:54.670656+00:00",
+  "captured_at": "2026-12-21T11:22:28.305155+00:00",
   "main": {
     "id": "0",
     "name": "فهرست اصلی Top Shows",
@@ -154,8 +154,7 @@
     "count": 20,
     "expected_count": 20,
     "complete": true,
-    "status": "complete",
-    "missing_cover_count": 0
+    "status": "complete"
   },
   "categories": [
     {
@@ -581,7 +580,7 @@
           "rank": 15,
           "title": "Bandar-E-Tehran | رادیو بندر تهران",
           "creator": "Bandar-E-Tehran | رادیو بندر تهران Mohammad Amin Chitgaran",
-          "image": "",
+          "image": "https://assets.pippa.io/shows/65e9c8c0fe108d0016af50de/show-cover.jpg",
           "url": "https://castbox.fm/channel/Bandar-E-Tehran-%7C-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%A8%D9%86%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-id6065608"
         },
         {
@@ -602,7 +601,7 @@
           "rank": 18,
           "title": "فنون مذاکره - محمدرضا شعبانعلی",
           "creator": "فنون مذاکره - محمدرضا شعبانعلی Ehsan Shariati",
-          "image": "",
+          "image": "https://s3.castbox.fm/2f/24/34/0b7ffc4853897288d4724ebda9.jpg",
           "url": "https://castbox.fm/channel/%D9%81%D9%86%D9%88%D9%86-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87---%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86%D8%B9%D9%84%DB%8C-id4635445"
         },
         {
@@ -628,7 +627,7 @@
       "pages_visited": [
         "https://castbox.fm/categories/10028?country=ir"
       ],
-      "missing_cover_count": 4,
+      "missing_cover_count": 2,
       "subcategory_discovery_complete": true,
       "subcategory_count": 0,
       "subcategories": []
