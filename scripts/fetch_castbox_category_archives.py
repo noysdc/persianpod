@@ -205,6 +205,11 @@ def capture(page,meta):
                 href=c["href"].split("#",1)[0]
                 if href not in found:
                     found[href]={"rank":len(found)+1,"title":clean(c["title"]),"creator":clean(c.get("creator","")),"image":c.get("image",""),"url":href}
+                else:
+                    if not found[href].get("image") and c.get("image"):
+                        found[href]["image"]=c["image"]
+                    if not found[href].get("creator") and c.get("creator"):
+                        found[href]["creator"]=clean(c["creator"])
             if len(found)>=TARGET: break
             before=len(found)
             next_href=more_podcast_href(page,meta["id"])
