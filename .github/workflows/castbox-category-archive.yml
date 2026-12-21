@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      ARCHIVE_MODE: ${{ github.event_name == 'schedule' && 'full' || inputs.mode || 'pilot' }}
+      ARCHIVE_MODE: ${{ github.event_name != 'workflow_dispatch' && 'full' || inputs.mode || 'pilot' }}
     steps:
       - uses: actions/checkout@v4
         with:
