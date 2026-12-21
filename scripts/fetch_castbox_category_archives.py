@@ -179,14 +179,22 @@ def more_podcast_href(page, expected_id):
     except Exception:
         return ""
 
-def request_target_page_url(href):
-    """Use Castbox's own public list URL, requesting the archive's 200-item target."""
+def request_page_url(href, offset=None, limit=None):
+    """Build a public Castbox category URL with an explicit pagination offset."""
     p=urlparse(href)
     query=parse_qs(p.query,keep_blank_values=True)
     if query.get("country",[""])[0]!="ir" or "limit" not in query or "skip" not in query:
         return ""
-    query["limit"]=[str(TARGET)]
+    if limit is not None:
+        query["limit"]=[str(limit)]
+    if offset is not None:
+        query["skip"]=[str(offset)]
     return urlunparse((p.scheme,p.netloc,p.path,p.params,urlencode(query,doseq=True),p.fragment))
+
+
+def request_target_page_url(href, offset=None):
+    """Use Castbox's public list URL, requesting up to 200 items at the next offset."""
+    return request_page_url(href, offset=offset, limit=TARGET)
 
 def click_more_button(page):
     try:
@@ -236,7 +244,7 @@ def capture(page,meta):
             before=len(found)
             next_href=more_podcast_href(page,meta["id"])
             if next_href:
-                target_href=request_target_page_url(next_href)
+                target_href=request_target_page_url(next_href, offset=len(found))
                 candidate=target_href if target_href and page_key(target_href) not in visited else next_href
                 next_key=page_key(candidate)
                 if next_key not in visited:
@@ -252,7 +260,8 @@ def capture(page,meta):
                         continue
                     if candidate!=next_href and page_key(next_href) not in visited:
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
-                        page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
+                        fallback_href=request_page_url(next_href, offset=len(found)) or next_href
+                        page.goto(fallback_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
                         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")

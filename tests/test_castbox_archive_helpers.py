@@ -8,6 +8,7 @@ from fetch_castbox_category_archives import (  # noqa: E402
     category_id,
     is_subcategory_id,
     page_key,
+    request_page_url,
     request_target_page_url,
 )
 
@@ -23,13 +24,20 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
         self.assertFalse(is_subcategory_id("10028", "10021"))
         self.assertTrue(is_subcategory_id("10022", "10021"))
 
-    def test_public_more_link_is_expanded_to_target_without_changing_offset(self):
-        href = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55"
-        target = request_target_page_url(href)
+    def test_public_more_link_uses_next_offset_and_200_item_target(self):
+        href = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=0"
+        target = request_target_page_url(href, offset=20)
         query = parse_qs(urlparse(target).query)
         self.assertEqual(query["country"], ["ir"])
         self.assertEqual(query["limit"], ["200"])
-        self.assertEqual(query["skip"], ["55"])
+        self.assertEqual(query["skip"], ["20"])
+
+    def test_fallback_keeps_castbox_page_size_but_advances_offset(self):
+        href = "https://castbox.fm/categories/Arts-10021?country=ir&limit=70&skip=0"
+        target = request_page_url(href, offset=20)
+        query = parse_qs(urlparse(target).query)
+        self.assertEqual(query["limit"], ["70"])
+        self.assertEqual(query["skip"], ["20"])
 
     def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
         a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
