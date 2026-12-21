@@ -24,7 +24,7 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     env:
       ARCHIVE_MODE: ${{ github.event_name != 'workflow_dispatch' && 'full' || inputs.mode || 'pilot' }}
     steps:
