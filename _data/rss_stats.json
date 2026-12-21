@@ -44949,8 +44949,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       0,
       0,
       0,
@@ -60263,10 +60263,10 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 199,
-    "eps_365": 199,
-    "eps_90": 199,
-    "first_at": "2026-11-04",
+    "episodes": 197,
+    "eps_365": 197,
+    "eps_90": 197,
+    "first_at": "2026-11-05",
     "first_year": 1405,
     "last": "1405/09/29",
     "last_at": "2026-12-20T21:08:37Z",
@@ -60342,8 +60342,8 @@
       0,
       0,
       0,
-      91,
-      108
+      90,
+      107
     ],
     "status": "active"
   },
@@ -128945,8 +128945,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       0,
@@ -132002,9 +132002,9 @@
     "min_length": 20,
     "play": [
       {
-        "a": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/audio/cmsvxv1zw00abafg079ez10x5/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "a": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/audio/cmtk0kfnx208tpd27iorovf4n/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2025-12-06T19:57:52Z",
-        "i": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/cover/cmsvxv1zw00abafg079ez10x5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/cover/cmtk0kfnx208tpd27iorovf4n/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "رادیو مسیر (۱۵): هنر و وجدان جمعی (۵)"
       },
       {
@@ -132053,7 +132053,7 @@
     "recent": [
       {
         "at": "2025-12-06T19:57:52Z",
-        "i": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/cover/cmsvxv1zw00abafg079ez10x5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmirqtt2n505fp7x9hdrj/cover/cmtk0kfnx208tpd27iorovf4n/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmirqtt2n505fp7x9hdrj",
         "title": "رادیو مسیر (۱۵): هنر و وجدان جمعی (۵)"
       },
@@ -159204,19 +159204,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4356,
-    "eps_365": 744,
-    "eps_90": 223,
+    "episodes": 4357,
+    "eps_365": 745,
+    "eps_90": 224,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T17:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7ed849f262ec1ee93af",
-    "last_title": "قسمت چهارهزار و سیصد و سی و هشت",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T11:12:06Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b290986844ab430cec3a229",
+    "last_title": "قسمت چهارهزار و سیصد و سی و نه",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b290986844ab430cec3a229/media.mp3",
+        "at": "2026-12-21T11:12:06Z",
+        "t": "قسمت چهارهزار و سیصد و سی و نه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b27d7ed849f262ec1ee93af/media.mp3",
         "at": "2026-12-20T17:30:00Z",
@@ -159251,14 +159256,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b24520f1c379582cca8ad0a/media.mp3",
         "at": "2026-12-18T11:30:00Z",
         "t": "قسمت چهارهزار و سیصد و سی و دو"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2450f52eae59a89da617b3/media.mp3",
-        "at": "2026-12-18T07:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و سی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T11:12:06Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b290986844ab430cec3a229",
+        "title": "قسمت چهارهزار و سیصد و سی و نه"
+      },
       {
         "at": "2026-12-20T17:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7ed849f262ec1ee93af",
@@ -159268,11 +159273,6 @@
         "at": "2026-12-20T16:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7a7c12752d94ac70e11",
         "title": "قسمت چهارهزار و سیصد و سی و هفت"
-      },
-      {
-        "at": "2026-12-20T13:51:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b27d7424dfb12bd957d65fb",
-        "title": "قسمت چهارهزار و سیصد و سی و شش"
       }
     ],
     "recent_30d": [
@@ -159287,7 +159287,7 @@
       102,
       77,
       73,
-      73
+      74
     ],
     "status": "active"
   },
