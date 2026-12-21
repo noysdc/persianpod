@@ -227,6 +227,8 @@ def capture(page,meta):
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
                         page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
+                        if "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
+                            raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
                         fallback_urls={x["href"] for x in cards(page)}
                         if len(fallback_urls-set(found))>0:
                             stable=0
