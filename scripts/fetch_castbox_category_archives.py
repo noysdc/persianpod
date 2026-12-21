@@ -21,8 +21,8 @@ WAIT_MS=1800
 API_REQUEST_GAP_SECONDS=8
 PAGE_NAVIGATION_GAP_SECONDS=10
 REQUEST_MAX_ATTEMPTS=5
-REQUEST_BACKOFF_BASE_SECONDS=30
-REQUEST_BACKOFF_MAX_SECONDS=240
+REQUEST_BACKOFF_BASE_SECONDS=15
+REQUEST_BACKOFF_MAX_SECONDS=120
 _last_castbox_request_at=0.0
 SEEDS={
 "10021":[("10022","کتاب‌ها · Books","https://castbox.fm/categories/Books-10022?country=ir"),("10023","طراحی · Design","https://castbox.fm/categories/Design-10023?country=ir"),("10024","مد و زیبایی · Fashion & Beauty","https://castbox.fm/categories/Fashion-%26-Beauty-10024?country=ir"),("10025","غذا · Food","https://castbox.fm/categories/Food-10025?country=ir"),("10026","هنرهای نمایشی · Performing Arts","https://castbox.fm/categories/Performing-Arts-10026?country=ir"),("10027","هنرهای تجسمی · Visual Arts","https://castbox.fm/categories/Visual-Arts-10027?country=ir")],
@@ -130,6 +130,22 @@ def snapshot_is_complete(snapshot):
         if not all(entry_is_complete(sub) for sub in category.get("subcategories",[])):
             return False
     return True
+
+def save_archive_checkpoint(path, date, mode, main_entry, categories, selected_count, previous_complete):
+    """Atomically persist progress after each top-level category/subcategory."""
+    payload={
+        "date":date,"mode":mode,
+        "scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books",
+        "country":"ir","source":"https://castbox.fm/categories?country=ir",
+        "captured_at":datetime.now(timezone.utc).isoformat(),
+        "main":main_entry,"categories":categories
+    }
+    if previous_complete and not snapshot_is_complete(payload):
+        return
+    temporary=path.with_name(path.name+".tmp")
+    temporary.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
+    temporary.replace(path)
+
 
 def sanitize_diagnostic_url(url):
     """Keep pagination inputs visible while redacting nonce/auth-like query values."""
@@ -684,7 +700,7 @@ def main():
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
             saved_category=previous_by_id.get(meta["id"])
             saved_subs={str(x.get("id")):x for x in (saved_category or {}).get("subcategories",[]) if isinstance(x,dict)}
-            if saved_category and entry_is_complete(saved_category) and saved_category.get("subcategory_discovery_complete",False) and all(entry_is_complete(x) for x in saved_category.get("subcategories",[])):
+            if saved_category and entry_is_complete(saved_category) and saved_category.get("subcategory_discovery_complete",False) and int(saved_category.get("subcategory_count",0))==len(saved_category.get("subcategories",[])) and all(entry_is_complete(x) for x in saved_category.get("subcategories",[])):
                 categories.append(saved_category)
                 print("RESUME: {} already complete; skipping its requests.".format(meta["name"]),flush=True)
                 continue
@@ -713,27 +729,18 @@ def main():
             entry["subcategory_discovery_complete"]=discovery_ok
             entry["subcategory_count"]=len(subs)
             entry["subcategories"]=[]
+            categories.append(entry)
+            save_archive_checkpoint(path,date,mode,main_entry,categories,len(selected_categories),previous_complete)
             for sub in subs:
                 saved_sub=saved_subs.get(str(sub.get("id")))
                 if saved_sub and entry_is_complete(saved_sub):
                     entry["subcategories"].append(saved_sub)
                     print("RESUME: {} / {} already complete; skipping its requests.".format(meta["name"],sub["name"]),flush=True)
-                    continue
-                sub_result=capture(page,sub,known_covers)
-                entry["subcategories"].append(sub_result)
-            categories.append(entry)
-            checkpoint={
-                "date":date,"mode":mode,
-                "scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books",
-                "country":"ir","source":"https://castbox.fm/categories?country=ir",
-                "captured_at":datetime.now(timezone.utc).isoformat(),
-                "main":main_entry,"categories":categories
-            }
-            if not (previous_complete and not snapshot_is_complete(checkpoint)):
-                temporary=path.with_name(path.name+".tmp")
-                temporary.write_text(json.dumps(checkpoint,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
-                temporary.replace(path)
-            print("CHECKPOINT: saved {} of {} selected top-level categories.".format(len(categories),len(selected_categories)),flush=True)
+                else:
+                    sub_result=capture(page,sub,known_covers)
+                    entry["subcategories"].append(sub_result)
+                save_archive_checkpoint(path,date,mode,main_entry,categories,len(selected_categories),previous_complete)
+            print("CHECKPOINT: saved progress for {} ({} of {} top-level categories).".format(meta["name"],len(categories),len(selected_categories)),flush=True)
         browser.close()
     payload={"date":date,"mode":mode,"scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books","country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
     current_complete=snapshot_is_complete(payload)
