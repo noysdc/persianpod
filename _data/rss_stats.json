@@ -14510,8 +14510,8 @@
       5,
       2,
       0,
-      0,
-      5
+      1,
+      4
     ],
     "status": "active"
   },
@@ -64360,8 +64360,8 @@
       56,
       62,
       55,
-      73,
-      86
+      74,
+      85
     ],
     "status": "active"
   },
@@ -100911,21 +100911,27 @@
     "status": "stopped"
   },
   "podcast-dndanpzshki-bistori": {
-    "avg_gap_days": 10.8,
-    "avg_length": 82,
-    "episodes": 144,
-    "eps_365": 34,
-    "eps_90": 15,
+    "avg_gap_days": 10.7,
+    "avg_length": 83,
+    "episodes": 145,
+    "eps_365": 35,
+    "eps_90": 16,
     "first_at": "2022-08-24",
     "first_year": 1401,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T11:45:07Z",
-    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori138",
-    "last_title": "بیستوری ۱۳۸| سپنج ۵| با حضور دکتر محمود وطن پور",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T16:42:57Z",
+    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori140",
+    "last_title": "بیستوری ۱۴۰| خاطره ها و ترانه ها قسمت سوم",
     "max_length": 141,
     "median_length": 72,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b29571264b06c9db8f8e837/media.mp3",
+        "at": "2026-12-21T16:42:57Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797871340310-4d8f13f6-af01-4b28-a0f7-a3e493803c6c.jpeg",
+        "t": "بیستوری ۱۴۰| خاطره ها و ترانه ها قسمت سوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b1d33c38a6c47888daa49b4/media.mp3",
         "at": "2026-12-12T11:45:07Z",
@@ -100967,15 +100973,15 @@
         "at": "2026-11-12T17:20:45Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1794503850902-6c7822fe-2ec8-4d6b-a8dd-315197c3719f.jpeg",
         "t": "بیستوری ۱۳۲| فرید هاشم نژاد: دندانسازی؛ چالشهای امروز و چشم انداز فردا"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6ae79238b478422f91ddc573/media.mp3",
-        "at": "2026-11-01T19:25:44Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1793560862877-a3e6a7e1-5440-4129-b121-003874816939.jpeg",
-        "t": "بیستوری ۱۳۱| نازنین ادیبی بخش دوم: فرهنگ سازمانی در اشترومن خاورمیانه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T16:42:57Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797871340310-4d8f13f6-af01-4b28-a0f7-a3e493803c6c.jpeg",
+        "link": "https://shows.acast.com/bistoori/episodes/bistoori140",
+        "title": "بیستوری ۱۴۰| خاطره ها و ترانه ها قسمت سوم"
+      },
       {
         "at": "2026-12-12T11:45:07Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797075406970-5d16f3ab-9216-4505-81a0-0502ba922e27.jpeg",
@@ -100987,12 +100993,6 @@
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797058715935-74dfb5c6-aa91-4c4d-95a4-0beb659e2024.jpeg",
         "link": "https://shows.acast.com/bistoori/episodes/bistoori137",
         "title": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی"
-      },
-      {
-        "at": "2026-12-04T17:27:23Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1796405185328-f11e50e9-fba9-420a-a646-dc50e1b80cf5.jpeg",
-        "link": "https://shows.acast.com/bistoori/episodes/bistoori136",
-        "title": "بیستوری ۱۳۶| سپنج ۴| پرونده دندانپزشکی در ادبیات داستانی"
       }
     ],
     "recent_30d": [
@@ -101007,7 +101007,7 @@
       3,
       4,
       7,
-      4
+      5
     ],
     "status": "active"
   },
@@ -146929,8 +146929,8 @@
     ],
     "recent_30d": [
       1,
-      0,
       1,
+      0,
       0,
       0,
       0,
