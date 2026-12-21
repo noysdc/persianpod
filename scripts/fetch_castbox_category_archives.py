@@ -327,7 +327,7 @@ def capture(page,meta):
                         stable=0
                         continue
                     if candidate!=next_href and page_key(next_href) not in visited:
-                        print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
+                        print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {fallback_href}",flush=True)
                         fallback_href=request_page_url(next_href, offset=len(found)) or next_href
                         page.goto(fallback_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
