@@ -22,7 +22,7 @@ WAIT_MS = 1600
 
 
 def clean(value: str) -> str:
-    return re.sub(r"\\s+", " ", value or "").strip()
+    return re.sub(r"\s+", " ", value or "").strip()
 
 
 def collect_cards(page):
@@ -56,10 +56,10 @@ def collect_cards(page):
 
 
 def click_more(page) -> bool:
-    """Click Castbox's visible More Podcast control when it exists."""
+    """Click Castbox's visible More Podcast control only when it loads a new batch."""
     try:
         candidates = page.locator("a, button, [role='button']").filter(
-            has_text=re.compile(r"more\\s+podcast", re.I)
+            has_text=re.compile(r"more\s+podcast", re.I)
         )
         for index in range(min(candidates.count(), 4)):
             item = candidates.nth(index)
@@ -72,14 +72,25 @@ def click_more(page) -> bool:
                     continue
                 if parsed.path and parsed.path != "/categories/0":
                     continue
+            before_count = page.locator('a[href*="/channel/"]').count()
+            before_url = page.url
             item.scroll_into_view_if_needed(timeout=2500)
             item.click(timeout=5000)
+            try:
+                page.wait_for_function(
+                    """({before, oldUrl}) =>
+                      document.querySelectorAll('a[href*="/channel/"]').length > before ||
+                      location.href !== oldUrl""",
+                    arg={"before": before_count, "oldUrl": before_url},
+                    timeout=5000,
+                )
+            except PlaywrightTimeoutError:
+                return False
             page.wait_for_timeout(WAIT_MS)
             return True
-    except (PlaywrightTimeoutError, Exception):
+    except Exception:
         return False
     return False
-
 
 def advance_scroll(page) -> None:
     # Castbox may place the list in an internal scroll container rather than
@@ -132,7 +143,7 @@ def main() -> int:
                     continue
                 lines = [clean(x) for x in card.get("lines", []) if clean(x)]
                 creator = next(
-                    (x for x in lines if x != title and not re.fullmatch(r"\\d{1,3}", x)
+                    (x for x in lines if x != title and not re.fullmatch(r"\d{1,3}", x)
                      and x.lower() not in {"more podcast", "top shows"}),
                     "",
                 )
@@ -205,7 +216,7 @@ def main() -> int:
                 print("Preserved the already-complete snapshot; this run was incomplete.", flush=True)
         except (OSError, ValueError):
             pass
-    daily_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    daily_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     cutoff = datetime.now(timezone.utc).date() - timedelta(days=29)
     for old_path in ARCHIVE.glob("20??-??-??.json"):
