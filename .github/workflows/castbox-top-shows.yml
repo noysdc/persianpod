@@ -1,0 +1,39 @@
+name: Castbox Iran Top Shows archive
+
+on:
+  schedule:
+    - cron: "35 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: castbox-top-shows
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Capture Castbox Iran Top Shows
+        run: python scripts/fetch_castbox_top_shows.py
+      - name: Commit archive
+        run: |
+          git config user.name "persianpod-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/data/castbox-top-shows
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: archive Castbox Iran Top Shows"
+          git pull --rebase
+          git push
