@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "assets" / "data" / "castbox-top-shows"
 SOURCE = "https://castbox.fm/categories/Top-Shows-0?country=ir"
 TARGET = 200
-MIN_COMPLETE = 160
+MIN_COMPLETE = 180
 MAX_SCROLLS = 100
 
 
@@ -108,7 +108,7 @@ def main() -> int:
     for rank, item in enumerate(records.values(), start=1):
         items.append({"rank": rank, **item})
 
-    complete = len(items) >= MIN_COMPLETE and "country=ir" in page_url
+    complete = len(items) >= MIN_COMPLETE and stable >= 6 and "country=ir" in page_url
     payload = {
         "date": today,
         "country": "ir",
