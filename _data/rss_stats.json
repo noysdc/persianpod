@@ -40916,8 +40916,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0
     ],
     "status": "active"
@@ -71178,8 +71178,8 @@
       0,
       0,
       1,
-      9,
       10,
+      9,
       10,
       2,
       2,
@@ -92713,7 +92713,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -113365,8 +113365,8 @@
     "recent_30d": [
       1,
       1,
-      2,
-      9,
+      3,
+      8,
       4,
       5,
       7,
@@ -123400,8 +123400,8 @@
       0,
       0,
       3,
-      2,
-      4,
+      3,
+      3,
       2,
       3,
       5,
@@ -132495,8 +132495,8 @@
       12,
       13,
       11,
-      11,
-      8,
+      12,
+      7,
       0
     ],
     "status": "active"
@@ -146616,19 +146616,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 44,
-    "eps_365": 44,
-    "eps_90": 44,
+    "episodes": 45,
+    "eps_365": 45,
+    "eps_90": 45,
     "first_at": "2026-12-10",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T18:35:02Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ca779f0-e6c4-4513-8706-687b020cbec3/play.mp3?v=1",
-    "last_title": "سعدی | غم زمانه خورم یا فراق یار کشم",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T05:34:31Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1",
+    "last_title": "واحد خاکدان |‌ شاعرانه‌های جنگ",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1",
+        "at": "2026-12-21T05:34:31Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/e1827187-77dc-41e6-8c64-efddf29901be/artwork.jpg?v=1",
+        "t": "واحد خاکدان |‌ شاعرانه‌های جنگ"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ca779f0-e6c4-4513-8706-687b020cbec3/play.mp3?v=1",
         "at": "2026-12-20T18:35:02Z",
@@ -146670,15 +146676,15 @@
         "at": "2026-12-19T19:54:26Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/223656fd-436b-40b2-86ce-18696ab12e0c/artwork.jpg?v=1",
         "t": "مهدی اخوان ثالث | تکیه‌گاه (با صدای فروغ فرخزاد)"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/dcf04d01-cb8a-4414-b61b-aa17e1299623/play.mp3?v=1",
-        "at": "2026-12-19T12:31:41Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/dcf04d01-cb8a-4414-b61b-aa17e1299623/artwork.jpg?v=1",
-        "t": "سعدی |  کاروانی شکر  از مصر به شیراز آید"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T05:34:31Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/e1827187-77dc-41e6-8c64-efddf29901be/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1",
+        "title": "واحد خاکدان |‌ شاعرانه‌های جنگ"
+      },
       {
         "at": "2026-12-20T18:35:02Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/0ca779f0-e6c4-4513-8706-687b020cbec3/artwork.jpg?v=1",
@@ -146690,12 +146696,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ccbab1ea-23b9-480b-bd09-1df91349f3a0/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ccbab1ea-23b9-480b-bd09-1df91349f3a0/play.mp3?v=1",
         "title": "حسین منزوی |‌ نام من عشق است آیا می‌شناسیدم؟"
-      },
-      {
-        "at": "2026-12-20T10:14:47Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/dc8aecc4-8456-4ab0-9764-79ffd11ed38c/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/dc8aecc4-8456-4ab0-9764-79ffd11ed38c/play.mp3?v=1",
-        "title": "هوشنگ ابتهاج | زمان میان من و او جدایی افکنده‌ست"
       }
     ],
     "recent_30d": [
@@ -146710,7 +146710,7 @@
       0,
       0,
       0,
-      44
+      45
     ],
     "status": "active"
   },
@@ -148115,7 +148115,7 @@
     "avg_length": 49,
     "episodes": 6,
     "eps_365": 6,
-    "eps_90": 6,
+    "eps_90": 5,
     "first_at": "2026-09-22",
     "first_year": 1405,
     "last": "1405/09/29",
@@ -148192,8 +148192,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       2,
       2
     ],
@@ -157741,8 +157741,8 @@
       0,
       0,
       25,
-      173,
-      181,
+      175,
+      179,
       13
     ],
     "status": "active"
