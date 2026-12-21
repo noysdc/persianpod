@@ -46,7 +46,7 @@
     currentDate = date;
     status.textContent = "در حال دریافت فهرست…";
     list.innerHTML = "";
-    fetch("/assets/data/castbox-top-shows/" + encodeURIComponent(date) + ".json", { cache: "no-store" })
+    var archiveBase = (window.PP_CASTBOX_INDEX || "/assets/data/castbox-top-shows/index.json").replace(/index\\.json(?:\\?.*)?$/, "");\n    fetch(archiveBase + encodeURIComponent(date) + ".json", { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error("not found"); return r.json(); })
       .then(function (data) {
         snapshot = data;
@@ -93,7 +93,7 @@
     var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/markdown;charset=utf-8" });
     var url = URL.createObjectURL(blob), a = document.createElement("a");
     a.href = url; a.download = "castbox-iran-top-shows-" + snapshot.date + ".md";
-    document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   });
   init();
 })();
