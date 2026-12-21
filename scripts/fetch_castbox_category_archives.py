@@ -19,7 +19,75 @@ SEEDS={
 "10021":[("10022","کتاب‌ها · Books","https://castbox.fm/categories/Books-10022?country=ir"),("10023","طراحی · Design","https://castbox.fm/categories/Design-10023?country=ir"),("10024","مد و زیبایی · Fashion & Beauty","https://castbox.fm/categories/Fashion-%26-Beauty-10024?country=ir"),("10025","غذا · Food","https://castbox.fm/categories/Food-10025?country=ir"),("10026","هنرهای نمایشی · Performing Arts","https://castbox.fm/categories/Performing-Arts-10026?country=ir"),("10027","هنرهای تجسمی · Visual Arts","https://castbox.fm/categories/Visual-Arts-10027?country=ir")],
 "10028":[("10029","مسیر شغلی · Careers","https://castbox.fm/categories/Careers-10029?country=ir"),("10030","کارآفرینی · Entrepreneurship","https://castbox.fm/categories/Entrepreneurship-10030?country=ir"),("10031","سرمایه‌گذاری · Investing","https://castbox.fm/categories/Investing-10031?country=ir"),("10032","مدیریت · Management","https://castbox.fm/categories/Management--10032?country=ir"),("10033","بازاریابی · Marketing","https://castbox.fm/categories/Marketing-10033?country=ir"),("10034","سازمان‌های غیرانتفاعی · Non-profit","https://castbox.fm/categories/Non-profit-10034?country=ir")]
 }
-def clean(s): return re.sub(r"\s+"," ",s or "").strip()
+def clean(s): return re.sub(r"\\s+"," ",s or "").strip()
+
+def sanitize_diagnostic_url(url):
+    """Keep pagination inputs visible while redacting nonce/auth-like query values."""
+    from urllib.parse import parse_qsl
+    p=urlparse(url)
+    sensitive={"m","n","token","access_token","authorization","signature","sig","key","api_key"}
+    query=[]
+    for key,value in parse_qsl(p.query,keep_blank_values=True):
+        query.append((key,"[redacted]" if key.lower() in sensitive else value))
+    return urlunparse((p.scheme,p.netloc,p.path,p.params,urlencode(query,doseq=True),p.fragment))
+
+def summarize_castbox_json(payload):
+    """Return compact evidence about channel arrays without dumping full API bodies."""
+    arrays=[]
+    def walk(value,path="$",depth=0):
+        if depth>7 or len(arrays)>=20: return
+        if isinstance(value,dict):
+            for key,item in value.items():
+                walk(item,f"{path}.{key}",depth+1)
+        elif isinstance(value,list):
+            sample=[]
+            for item in value[:5]:
+                if isinstance(item,dict):
+                    sample.append({
+                        "id":item.get("cid") or item.get("channel_id") or item.get("id"),
+                        "title":clean(str(item.get("title") or item.get("name") or item.get("channel_name") or ""))[:100]
+                    })
+            if value and sum(1 for x in sample if x.get("title") or x.get("id")):
+                arrays.append({"path":path,"count":len(value),"sample":sample[:3]})
+            for index,item in enumerate(value[:3]):
+                if isinstance(item,(dict,list)): walk(item,f"{path}[{index}]",depth+1)
+    walk(payload)
+    return {"top_level_keys":list(payload.keys())[:30] if isinstance(payload,dict) else [],"arrays":arrays[:8]}
+
+def attach_network_diagnostics(page):
+    """Trace public Castbox page/API traffic; never record cookies or request headers."""
+    seen=set()
+    count={"events":0}
+    def relevant(url):
+        p=urlparse(url)
+        return p.hostname and p.hostname.endswith("castbox.fm") and ("/data/" in p.path or "/categories/" in p.path or "top_channels" in p.path)
+    def on_request(request):
+        if not relevant(request.url) or count["events"]>=120: return
+        key=("request",request.url)
+        if key in seen: return
+        seen.add(key); count["events"]+=1
+        p=urlparse(request.url); q=parse_qs(p.query)
+        print("CASTBOX_NET "+json.dumps({"event":"request","method":request.method,"url":sanitize_diagnostic_url(request.url),"skip":q.get("skip",[]),"limit":q.get("limit",[]),"category_id":q.get("category_id",[]),"resource_type":request.resource_type},ensure_ascii=False),flush=True)
+    def on_response(response):
+        if not relevant(response.url) or count["events"]>=120: return
+        count["events"]+=1
+        p=urlparse(response.url); q=parse_qs(p.query)
+        record={"event":"response","status":response.status,"url":sanitize_diagnostic_url(response.url),"skip":q.get("skip",[]),"limit":q.get("limit",[]),"category_id":q.get("category_id",[]),"content_type":response.headers.get("content-type","")}
+        if "json" in record["content_type"].lower():
+            try:
+                payload=response.json()
+                record["json_summary"]=summarize_castbox_json(payload)
+            except Exception as exc:
+                record["json_parse_error"]=str(exc)[:160]
+        print("CASTBOX_NET "+json.dumps(record,ensure_ascii=False),flush=True)
+    def on_failed(request):
+        if relevant(request.url) and count["events"]<120:
+            count["events"]+=1
+            print("CASTBOX_NET "+json.dumps({"event":"request_failed","url":sanitize_diagnostic_url(request.url),"failure":(request.failure or "")[:180]},ensure_ascii=False),flush=True)
+    page.on("request",on_request)
+    page.on("response",on_response)
+    page.on("requestfailed",on_failed)
+    print("CASTBOX_NET "+json.dumps({"event":"diagnostics_started","note":"Only public Castbox URLs and response summaries are logged; cookies and headers are excluded."}),flush=True)
 MAIN_CATEGORY_IDS={"10021","10028","10035","10039","10044","10048","10057","10058","10059","10066","10071","10075","10083","10091","10101","10107","10123","10124","10125"}
 
 def category_id(url):
@@ -346,7 +414,7 @@ def main():
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         context=browser.new_context(locale="fa-IR",viewport={"width":1440,"height":1000})
-        page=context.new_page();page.set_default_timeout(8000)
+        page=context.new_page();page.set_default_timeout(8000);attach_network_diagnostics(page)
         for c in selected_categories:
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
             discovery_ok=True
