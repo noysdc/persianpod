@@ -3,14 +3,6 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.javadsharifian.com/vowel-poems/feed/"
   },
-  "1kalameh": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://shenoto.net/feed/a-word"
-  },
-  "60-sanih-ktab": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "rss": "https://shenoto.net/feed/60sanieketab"
-  },
   "aahng-hai-zban-anglisi": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "rss": "http://zabandownload.com/language/english/%D8%B4%D8%B9%D8%B1-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
@@ -22,10 +14,6 @@
   "aajil": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feeds.libsyn.com/419687/rss"
-  },
-  "aakadmi-zban-dar": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://shenoto.net/feed/zabandar"
   },
   "aamozsh-aalmani-ba-doich-kst": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
