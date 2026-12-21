@@ -108,6 +108,12 @@
   .pp-foot .pp-side-links a,
   .pp-foot .pp-side-links button{height:34px;min-height:34px;padding:0 6px;gap:5px;font-size:.76rem}
   .pp-foot .pp-side-links .i{width:14px;height:14px;flex-basis:14px}
+  /* When the install action is hidden, center the remaining third button. */
+  .pp-foot .pp-side-links:has(> .pp-install[hidden]) > li:last-child{
+    grid-column:1 / -1;
+    width:calc(50% - 3.5px);
+    justify-self:center;
+  }
   .pp-foot .pp-footer-pages{margin-top:8px}
 }
 @media(max-width:360px){
