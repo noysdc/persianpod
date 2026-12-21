@@ -26,7 +26,7 @@ def emit(event, **data):
 
 def cards(page):
     return page.locator('a[href*="/channel/"]').evaluate_all("""els => {
-      const clean=s=>(s||'').replace(/\\s+/g,' ').trim(), seen=new Set(), out=[];
+      const clean=s=>(s||'').replace(/\s+/g,' ').trim(), seen=new Set(), out=[];
       for(const a of els){const href=a.href||'',title=clean(a.innerText||a.textContent);
         if(!href.startsWith('https://castbox.fm/channel/')||!title||seen.has(href))continue;
         seen.add(href);out.push({href,title});} return out;
@@ -106,7 +106,7 @@ def main():
         emit("initial", status=first.status if first else None, url=safe_url(page.url),
              count=len(before), sample=before[:5])
 
-        controls = page.locator("a,button,[role='button']").filter(has_text=re.compile(r"more\\s+podcast", re.I))
+        controls = page.locator("a,button,[role='button']").filter(has_text=re.compile(r"more\s+podcast", re.I))
         details = []
         for index in range(min(controls.count(), 10)):
             element = controls.nth(index)
