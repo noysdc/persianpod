@@ -31,6 +31,7 @@ jobs:
       - name: Capture Castbox Iran Top Shows
         run: python scripts/fetch_castbox_top_shows.py
       - name: Commit archive
+        if: always()
         run: |
           set -e
           git config user.name "persianpod-bot"
