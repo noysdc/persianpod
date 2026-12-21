@@ -223,6 +223,14 @@ def capture(page,meta):
                     if new_count:
                         stable=0
                         continue
+                    if candidate!=next_href and page_key(next_href) not in visited:
+                        print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
+                        page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
+                        page.wait_for_timeout(1500)
+                        fallback_urls={x["href"] for x in cards(page)}
+                        if len(fallback_urls-set(found))>0:
+                            stable=0
+                            continue
                     print(f"{meta['name']}: public list URL yielded no new channels; stopping safely.",flush=True)
                     break
                 print(f"{meta['name']}: Castbox repeated an already visited More Podcast URL ({candidate}); trying its visible control once.",flush=True)
