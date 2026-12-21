@@ -163,7 +163,7 @@ def request_target_page_url(href):
 
 def click_more_button(page):
     try:
-        candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\\s+podcast",re.I))
+        candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\s+podcast",re.I))
         for i in range(min(candidates.count(),4)):
             item=candidates.nth(i)
             if not item.is_visible():
@@ -204,8 +204,8 @@ def capture(page,meta):
             before=len(found)
             next_href=more_podcast_href(page,meta["id"])
             if next_href:
-                target_href=request_target_page_url(next_href) if not visited else ""
-                candidate=target_href or next_href
+                target_href=request_target_page_url(next_href)
+                candidate=target_href if target_href and page_key(target_href) not in visited else next_href
                 next_key=page_key(candidate)
                 if next_key not in visited:
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
