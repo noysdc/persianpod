@@ -56,6 +56,7 @@ def discover_subcategories(page,parent):
             raise RuntimeError("could not isolate the current category subcategory navigation")
         for item in discovery.get("links",[])[:500]:
             href=urljoin(page.url,item.get("href",""))
+            if urlparse(href).netloc not in {"castbox.fm","www.castbox.fm"}: continue
             cid=category_id(href)
             name=clean(item.get("name",""))
             if not is_subcategory_id(cid,parent["id"]) or not name: continue
@@ -164,6 +165,7 @@ def more_podcast_href(page, expected_id):
             if (!visible(a) || !/more\\s+podcast/i.test((a.innerText||a.textContent||'').trim())) continue;
             try {
               const u=new URL(a.href,location.href);
+              if (!['castbox.fm','www.castbox.fm'].includes(u.hostname)) continue;
               const tail=u.pathname.split('/').pop()||'';
               const match=tail.match(/(\\d+)$/);
               if (!match || match[1]!==String(expectedId)) continue;
@@ -210,7 +212,7 @@ def capture(page,meta):
     try:
         page.goto(url,wait_until="domcontentloaded",timeout=45000)
         page.wait_for_timeout(1500)
-        if "country=ir" not in page.url: raise RuntimeError("Iran country filter missing")
+        if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
         found={}
         visited=set()
         stable=0
@@ -241,7 +243,7 @@ def capture(page,meta):
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
                     page.goto(candidate,wait_until="domcontentloaded",timeout=45000)
                     page.wait_for_timeout(1600)
-                    if "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
+                    if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
                     after_urls={x["href"] for x in cards(page)}
                     new_count=len(after_urls-set(found))
@@ -252,7 +254,7 @@ def capture(page,meta):
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
                         page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
-                        if "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
+                        if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
                         fallback_urls={x["href"] for x in cards(page)}
                         if len(fallback_urls-set(found))>0:
