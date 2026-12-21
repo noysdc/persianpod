@@ -8,6 +8,7 @@ from fetch_castbox_category_archives import (  # noqa: E402
     category_id,
     is_subcategory_id,
     page_key,
+    request_page_url,
     request_target_page_url,
 )
 
