@@ -98635,7 +98635,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -118793,21 +118793,27 @@
     "status": "stopped"
   },
   "podcast-tnz-kolian": {
-    "avg_gap_days": 34.8,
+    "avg_gap_days": 32.0,
     "avg_length": 18,
-    "episodes": 30,
-    "eps_365": 5,
-    "eps_90": 2,
+    "episodes": 31,
+    "eps_365": 6,
+    "eps_90": 3,
     "first_at": "2024-04-28",
     "first_year": 1403,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T05:09:53Z",
-    "last_link": "https://shows.acast.com/colian/episodes/29",
-    "last_title": "قسمت بیست و نه | سگ تو فوتبال: محمد پوررشیدی",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T05:01:14Z",
+    "last_link": "https://shows.acast.com/colian/episodes/30",
+    "last_title": "(قسمت سی | نام این داستان یک صدا است: اسکن (محمدرضا اسکندری",
     "max_length": 33,
     "median_length": 15,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/662e64193bcafa00124f73d5/e/6b28b1184dfb12bd95d653e2/media.mp3",
+        "at": "2026-12-21T05:01:14Z",
+        "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1797828726338-4855b744-a232-4157-b56b-1482c17314e4.jpeg",
+        "t": "(قسمت سی | نام این داستان یک صدا است: اسکن (محمدرضا اسکندری"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/662e64193bcafa00124f73d5/e/6b0c64c41318d7444c8e2149/media.mp3",
         "at": "2026-11-30T05:09:53Z",
@@ -118849,15 +118855,15 @@
         "at": "2025-11-03T05:45:34Z",
         "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1762112052299-4fdbdb9f-fd20-4c80-80d5-d4fb3c875f26.jpeg",
         "t": "قسمت بیست و سه | به رنگ قرمز: راضیه حسینی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/662e64193bcafa00124f73d5/e/68d97e97730cf5a7471f55aa/media.mp3",
-        "at": "2025-09-29T04:55:12Z",
-        "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1759084085506-4ef7111f-b919-4176-8402-b33ccd368f76.jpeg",
-        "t": "قسمت بیست و دو | بی‌معنا: امیرحسین مرادی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T05:01:14Z",
+        "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1797828726338-4855b744-a232-4157-b56b-1482c17314e4.jpeg",
+        "link": "https://shows.acast.com/colian/episodes/30",
+        "title": "(قسمت سی | نام این داستان یک صدا است: اسکن (محمدرضا اسکندری"
+      },
       {
         "at": "2026-11-30T05:09:53Z",
         "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1795974253273-6a7e34e3-be99-4d53-8960-f0824301a8db.jpeg",
@@ -118869,12 +118875,6 @@
         "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1791133888758-daaf0423-86da-404a-9b2a-02bc09eca731.jpeg",
         "link": "https://shows.acast.com/colian/episodes/6ac289d58da1db2e6f7a2fba",
         "title": "قسمت بیست و هشت |  وادی آخِر: فرناز کاوه"
-      },
-      {
-        "at": "2026-09-14T05:00:43Z",
-        "i": "https://assets.pippa.io/shows/662e64193bcafa00124f73d5/1789335707055-e5ede74b-e2ab-4c03-8443-2c6d51c96df9.jpeg",
-        "link": "https://shows.acast.com/colian/episodes/27",
-        "title": "قسمت بیست و هفت | تنها عاشقان زنده می‌مانند: امیرحسین مرادی"
       }
     ],
     "recent_30d": [
@@ -118889,7 +118889,7 @@
       1,
       1,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -157741,8 +157741,8 @@
       0,
       0,
       25,
-      166,
-      188,
+      168,
+      186,
       13
     ],
     "status": "active"
@@ -159457,7 +159457,7 @@
   },
   "tnz-oidio-chk": {
     "avg_length": 61,
-    "episodes": 18,
+    "episodes": 17,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-01-07",
@@ -159481,12 +159481,6 @@
         "at": "2023-02-24T06:53:45Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1677221619845-aeab729477db3.jpg",
         "t": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
-      },
-      {
-        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/63134557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-6%2F8a1a19b2-01a6-0c2e-5dcf-357e5b6008ac.mp3",
-        "at": "2023-01-06T08:49:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
-        "t": "طنز ویدیوچک-قسمت صد و سی و هشتم"
       },
       {
         "a": "https://anchor.fm/s/7b40b3cc/podcast/play/62858574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2Fd077b09f-300e-2275-99f3-b37277187f89.mp3",
@@ -159517,6 +159511,12 @@
         "at": "2022-05-13T06:41:16Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1652424061480-860d4cbb76a6b.jpg",
         "t": "طنز ویدیو چک-قسمت صد و بیست و هفتم"
+      },
+      {
+        "a": "https://anchor.fm/s/7b40b3cc/podcast/play/51601950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-6%2Fc5ceb670-af50-f89e-4504-2eb9e7d5248c.mp3",
+        "at": "2022-05-06T06:49:57Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1651819790429-f5c5c6e18f4f1.jpg",
+        "t": "طنز ویدیو چک-قسمت صد و بیستم و ششم"
       }
     ],
     "recent": [
@@ -159533,10 +159533,10 @@
         "title": "طنز ویدیوچک-قسمت صد و چهل و پنجم"
       },
       {
-        "at": "2023-01-06T08:49:10Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672994945511-43c4798058774.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1t57ct",
-        "title": "طنز ویدیوچک-قسمت صد و سی و هشتم"
+        "at": "2022-12-30T06:24:36Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/20578379/20578379-1672381471963-a67410ba21fa2.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sbc-radio/episodes/--e1sspse",
+        "title": "طنز ویدیوچک-قسمت صد و سی و هفتم"
       }
     ],
     "recent_30d": [
