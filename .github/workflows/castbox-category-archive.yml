@@ -3,6 +3,12 @@ name: 18 Castbox Iran category archive [auto, daily + manual]
 on:
   schedule:
     - cron: "30 3 * * *"
+  push:
+    branches:
+      - master
+    paths:
+      - "scripts/fetch_castbox_category_archives.py"
+      - ".github/workflows/castbox-category-archive.yml"
   workflow_dispatch:
     inputs:
       mode:
