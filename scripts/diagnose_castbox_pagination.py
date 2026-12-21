@@ -61,7 +61,7 @@ def main():
     first=page.goto(URL,wait_until="domcontentloaded",timeout=45000);page.wait_for_timeout(2500)
     before=cards(page)
     print("CASTBOX_CLICK "+json.dumps({"event":"initial","status":first.status if first else None,"url":safe_url(page.url),"count":len(before),"sample":before[:5]},ensure_ascii=False),flush=True)
-    controls=page.locator("a,button,[role='button']").filter(has_text=re.compile(r"more\\s+podcast",re.I))
+    controls=page.locator("a,button,[role='button']").filter(has_text=re.compile(r"more\s+podcast",re.I))
     details=[]
     for i in range(min(controls.count(),10)):
       el=controls.nth(i)
