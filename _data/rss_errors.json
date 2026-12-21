@@ -207,10 +207,6 @@
     "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://podkadeh.com/podcastxml/ghabcast.xml"
   },
-  "ghdrt-namhdod": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://unlimitedpower.ir/?feed=rss2"
-  },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/10b878fa0/podcast/rss"
