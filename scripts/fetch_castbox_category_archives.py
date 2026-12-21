@@ -62,7 +62,7 @@ def click_more(page):
     before={x["href"] for x in cards(page)}
     try:
         loc=page.get_by_text(re.compile(r"more\s+podcast",re.I)).first
-        if not loc.is_visible(timeout=500): return False
+        if not loc.is_visible(): return False
         href=loc.get_attribute("href")
         old=page.url
         if href:
