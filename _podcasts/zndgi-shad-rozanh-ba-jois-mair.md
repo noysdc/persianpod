@@ -26,9 +26,9 @@ published: true
 زندگی شاد روزانه یک برنامه رادیویی و تلویزیونی است که بصورت روزانه پخش می‌شود. این برنامه توسط خدمات جویس مایر تهیه شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [به شادی خود رقیق نکنید](https://joycemeyerfa.libsyn.com/ns3pc71ywxhn){:target="_blank" rel="noopener"}
 - [غلبه بر غم و تنهایی ۲](https://joycemeyerfa.libsyn.com/hh1som0h0cb5){:target="_blank" rel="noopener"}
 - [غلبه بر غم و تنهایی ۱](https://joycemeyerfa.libsyn.com/j4zo1ukuveiy){:target="_blank" rel="noopener"}
-- [تمرکز بر چیزهای مثبت زندگی](https://joycemeyerfa.libsyn.com/ponn3z3i1pf1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -60163,8 +60163,8 @@
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
     "episodes": 199,
-    "eps_365": 198,
-    "eps_90": 198,
+    "eps_365": 199,
+    "eps_90": 199,
     "first_at": "2026-11-05",
     "first_year": 1405,
     "last": "1405/09/30",
@@ -60242,7 +60242,7 @@
       0,
       0,
       92,
-      106
+      107
     ],
     "status": "active"
   },
@@ -124396,7 +124396,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       2,
       0,
       0,
@@ -161199,8 +161199,8 @@
       0,
       0,
       26,
-      210,
-      143,
+      212,
+      141,
       13
     ],
     "status": "active"
@@ -167624,21 +167624,26 @@
     "status": "active"
   },
   "zndgi-shad-rozanh-ba-jois-mair": {
-    "avg_gap_days": 8.3,
+    "avg_gap_days": 8.2,
     "avg_length": 25,
-    "episodes": 293,
-    "eps_365": 44,
-    "eps_90": 12,
+    "episodes": 294,
+    "eps_365": 45,
+    "eps_90": 13,
     "first_at": "2020-12-10",
     "first_year": 1399,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T14:00:00Z",
-    "last_link": "https://joycemeyerfa.libsyn.com/hh1som0h0cb5",
-    "last_title": "غلبه بر غم و تنهایی ۲",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T14:00:00Z",
+    "last_link": "https://joycemeyerfa.libsyn.com/ns3pc71ywxhn",
+    "last_title": "به شادی خود رقیق نکنید",
     "max_length": 28,
     "median_length": 25,
     "min_length": 18,
     "play": [
+      {
+        "a": "https://traffic.libsyn.com/secure/joycemeyerfa/FAS_1419_1.mp3?dest-id=2501420",
+        "at": "2026-12-21T14:00:00Z",
+        "t": "به شادی خود رقیق نکنید"
+      },
       {
         "a": "https://traffic.libsyn.com/secure/joycemeyerfa/FAS_1417_5.mp3?dest-id=2501420",
         "at": "2026-12-14T14:00:00Z",
@@ -167673,14 +167678,14 @@
         "a": "https://traffic.libsyn.com/secure/joycemeyerfa/FAS_1411_3.mp3?dest-id=2501420",
         "at": "2026-11-02T13:00:00Z",
         "t": "رشد روحانی، ثمره روح، صبر و استقامت"
-      },
-      {
-        "a": "https://traffic.libsyn.com/secure/joycemeyerfa/FAS_1410_3.mp3?dest-id=2501420",
-        "at": "2026-10-26T13:00:00Z",
-        "t": "بخشش - قسمت سوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T14:00:00Z",
+        "link": "https://joycemeyerfa.libsyn.com/ns3pc71ywxhn",
+        "title": "به شادی خود رقیق نکنید"
+      },
       {
         "at": "2026-12-14T14:00:00Z",
         "link": "https://joycemeyerfa.libsyn.com/hh1som0h0cb5",
@@ -167690,11 +167695,6 @@
         "at": "2026-12-07T14:00:00Z",
         "link": "https://joycemeyerfa.libsyn.com/j4zo1ukuveiy",
         "title": "غلبه بر غم و تنهایی ۱"
-      },
-      {
-        "at": "2026-11-30T14:00:00Z",
-        "link": "https://joycemeyerfa.libsyn.com/ponn3z3i1pf1",
-        "title": "تمرکز بر چیزهای مثبت زندگی"
       }
     ],
     "recent_30d": [
@@ -167709,7 +167709,7 @@
       5,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
