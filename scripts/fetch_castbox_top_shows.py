@@ -46,8 +46,34 @@ def collect_cards(page):
           }
         }
         const lines = (chosen?.innerText || title).split('\\n').map(x => x.trim()).filter(Boolean);
-        const img = chosen?.querySelector('img');
-        const image = img ? (img.currentSrc || img.src || img.getAttribute('data-src') || '') : '';
+        // Castbox may lazy-load covers or paint them as CSS backgrounds.
+        // Search the selected card and its nearby ancestors instead of relying
+        // on one img.src value, which can be empty before lazy loading.
+        let image = '';
+        let probe = a;
+        for (let depth = 0; depth < 9 && probe; depth++, probe = probe.parentElement) {
+          const imgs = [...probe.querySelectorAll('img')];
+          const img = imgs.find(el => {
+            const raw = el.currentSrc || el.getAttribute('src') ||
+              el.getAttribute('data-src') || el.getAttribute('data-original') ||
+              el.getAttribute('data-lazy-src') || el.getAttribute('srcset');
+            return raw && !/^(data:|about:)/i.test(raw);
+          });
+          if (img) {
+            image = img.currentSrc || img.getAttribute('src') ||
+              img.getAttribute('data-src') || img.getAttribute('data-original') ||
+              img.getAttribute('data-lazy-src') || '';
+            if (image && image.includes(',')) image = image.split(',')[0].trim().split(' ')[0];
+            if (image) break;
+          }
+          const bg = [...probe.querySelectorAll('*')].map(el =>
+            getComputedStyle(el).backgroundImage
+          ).find(value => value && value !== 'none' && /url\\(/i.test(value));
+          if (!image && bg) {
+            const match = bg.match(/url\\(["']?(.*?)["']?\\)/i);
+            if (match) { image = match[1]; break; }
+          }
+        }
         out.push({href, title, lines, image});
       }
       return out;
