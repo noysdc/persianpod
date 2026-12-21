@@ -145,12 +145,18 @@ def main() -> int:
                      and x.lower() not in {"more podcast", "top shows"}),
                     "",
                 )
-                records.setdefault(href, {
-                    "title": title,
-                    "creator": creator,
-                    "image": card.get("image", ""),
-                    "url": href,
-                })
+                if href not in records:
+                    records[href] = {
+                        "title": title,
+                        "creator": creator,
+                        "image": card.get("image", ""),
+                        "url": href,
+                    }
+                else:
+                    if not records[href].get("image") and card.get("image"):
+                        records[href]["image"] = card["image"]
+                    if not records[href].get("creator") and creator:
+                        records[href]["creator"] = creator
 
             count = len(records)
             print(
