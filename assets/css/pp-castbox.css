@@ -1,0 +1,23 @@
+.nw-castbox-panel[hidden]{display:none!important}
+.nw-castbox-intro{margin:12px 0 16px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.nw-castbox-intro h2{margin:0 0 5px;font-size:1rem}
+.nw-castbox-intro p{margin:0 0 6px;color:var(--mut);font-size:.88rem;line-height:1.9}
+.nw-castbox-intro>a{font-size:.84rem;color:var(--acc);text-decoration:none}
+.nw-castbox-tools{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:12px 0}
+.nw-castbox-tools label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:.82rem}
+.nw-castbox-tools select,.nw-castbox-tools input,.nw-castbox-tools button{height:38px;min-height:38px;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);font:inherit;padding:0 11px}
+.nw-castbox-tools input{min-width:220px}
+.nw-castbox-tools button{cursor:pointer;color:var(--acc);border-color:var(--acc)}
+.nw-castbox-tools button:disabled{opacity:.45;cursor:not-allowed}
+.nw-castbox-status{margin:8px 0 12px;text-align:center;color:var(--mut);font-size:.86rem}
+.nw-castbox-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.nw-castbox-row{display:grid;grid-template-columns:34px 56px minmax(0,1fr) auto;align-items:center;gap:11px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.nw-castbox-rank{text-align:center;font-weight:800;color:var(--mut)}
+.nw-castbox-cover{width:56px;height:56px;border-radius:13px;object-fit:cover;background:var(--line)}
+.nw-castbox-placeholder{display:grid;place-items:center;color:var(--mut);font-size:1.5rem}
+.nw-castbox-main{min-width:0}
+.nw-castbox-main h3{margin:0;font-size:.94rem;line-height:1.65;overflow-wrap:anywhere}
+.nw-castbox-main p{margin:2px 0 0;color:var(--mut);font-size:.82rem;line-height:1.6}
+.nw-castbox-link{white-space:nowrap;padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--acc);font-size:.8rem;text-decoration:none}
+.nw-castbox-empty{padding:20px;text-align:center;color:var(--mut)}
+@media(max-width:640px){.nw-castbox-row{grid-template-columns:27px 48px minmax(0,1fr);gap:8px;padding:9px}.nw-castbox-cover{width:48px;height:48px;border-radius:11px}.nw-castbox-link{grid-column:3;justify-self:start;padding:4px 10px}.nw-castbox-tools{align-items:stretch}.nw-castbox-tools label{flex:1 1 130px}.nw-castbox-tools input{min-width:0;width:100%}.nw-castbox-tools button{flex:1}}
