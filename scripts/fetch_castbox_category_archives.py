@@ -20,6 +20,74 @@ SEEDS={
 "10028":[("10029","مسیر شغلی · Careers","https://castbox.fm/categories/Careers-10029?country=ir"),("10030","کارآفرینی · Entrepreneurship","https://castbox.fm/categories/Entrepreneurship-10030?country=ir"),("10031","سرمایه‌گذاری · Investing","https://castbox.fm/categories/Investing-10031?country=ir"),("10032","مدیریت · Management","https://castbox.fm/categories/Management--10032?country=ir"),("10033","بازاریابی · Marketing","https://castbox.fm/categories/Marketing-10033?country=ir"),("10034","سازمان‌های غیرانتفاعی · Non-profit","https://castbox.fm/categories/Non-profit-10034?country=ir")]
 }
 def clean(s): return re.sub(r"\s+"," ",s or "").strip()
+
+def sanitize_diagnostic_url(url):
+    """Keep pagination inputs visible while redacting nonce/auth-like query values."""
+    from urllib.parse import parse_qsl
+    p=urlparse(url)
+    sensitive={"m","n","token","access_token","authorization","signature","sig","key","api_key"}
+    query=[]
+    for key,value in parse_qsl(p.query,keep_blank_values=True):
+        query.append((key,"[redacted]" if key.lower() in sensitive else value))
+    return urlunparse((p.scheme,p.netloc,p.path,p.params,urlencode(query,doseq=True),p.fragment))
+
+def summarize_castbox_json(payload):
+    """Return compact evidence about channel arrays without dumping full API bodies."""
+    arrays=[]
+    def walk(value,path="$",depth=0):
+        if depth>7 or len(arrays)>=20: return
+        if isinstance(value,dict):
+            for key,item in value.items():
+                walk(item,f"{path}.{key}",depth+1)
+        elif isinstance(value,list):
+            sample=[]
+            for item in value[:5]:
+                if isinstance(item,dict):
+                    sample.append({
+                        "id":item.get("cid") or item.get("channel_id") or item.get("id"),
+                        "title":clean(str(item.get("title") or item.get("name") or item.get("channel_name") or ""))[:100]
+                    })
+            if value and sum(1 for x in sample if x.get("title") or x.get("id")):
+                arrays.append({"path":path,"count":len(value),"sample":sample[:3]})
+            for index,item in enumerate(value[:3]):
+                if isinstance(item,(dict,list)): walk(item,f"{path}[{index}]",depth+1)
+    walk(payload)
+    return {"top_level_keys":list(payload.keys())[:30] if isinstance(payload,dict) else [],"arrays":arrays[:8]}
+
+def attach_network_diagnostics(page):
+    """Trace public Castbox page/API traffic; never record cookies or request headers."""
+    seen=set()
+    count={"events":0}
+    def relevant(url):
+        p=urlparse(url)
+        return (p.hostname == "castbox.fm" or (p.hostname or "").endswith(".castbox.fm")) and ("/data/" in p.path or "/categories/" in p.path or "top_channels" in p.path)
+    def on_request(request):
+        if not relevant(request.url) or count["events"]>=120: return
+        key=("request",request.url)
+        if key in seen: return
+        seen.add(key); count["events"]+=1
+        p=urlparse(request.url); q=parse_qs(p.query)
+        print("CASTBOX_NET "+json.dumps({"event":"request","method":request.method,"url":sanitize_diagnostic_url(request.url),"skip":q.get("skip",[]),"limit":q.get("limit",[]),"category_id":q.get("category_id",[]),"resource_type":request.resource_type},ensure_ascii=False),flush=True)
+    def on_response(response):
+        if not relevant(response.url) or count["events"]>=120: return
+        count["events"]+=1
+        p=urlparse(response.url); q=parse_qs(p.query)
+        record={"event":"response","status":response.status,"url":sanitize_diagnostic_url(response.url),"skip":q.get("skip",[]),"limit":q.get("limit",[]),"category_id":q.get("category_id",[]),"content_type":response.headers.get("content-type","")}
+        if "json" in record["content_type"].lower():
+            try:
+                payload=response.json()
+                record["json_summary"]=summarize_castbox_json(payload)
+            except Exception as exc:
+                record["json_parse_error"]=str(exc)[:160]
+        print("CASTBOX_NET "+json.dumps(record,ensure_ascii=False),flush=True)
+    def on_failed(request):
+        if relevant(request.url) and count["events"]<120:
+            count["events"]+=1
+            print("CASTBOX_NET "+json.dumps({"event":"request_failed","url":sanitize_diagnostic_url(request.url),"failure":(request.failure or "")[:180]},ensure_ascii=False),flush=True)
+    page.on("request",on_request)
+    page.on("response",on_response)
+    page.on("requestfailed",on_failed)
+    print("CASTBOX_NET "+json.dumps({"event":"diagnostics_started","note":"Only public Castbox URLs and response summaries are logged; cookies and headers are excluded."}),flush=True)
 MAIN_CATEGORY_IDS={"10021","10028","10035","10039","10044","10048","10057","10058","10059","10066","10071","10075","10083","10091","10101","10107","10123","10124","10125"}
 
 def category_id(url):
@@ -148,6 +216,17 @@ def cards(page):
       }
       return out;
     }""") or []
+def log_page_evidence(page, meta, stage):
+    """Log the rendered page and channel identities around pagination."""
+    try:
+        found=cards(page)
+        def sample(items):
+            return [{"channel_path":urlparse(x.get("href","")).path.rstrip("/")[-100:],"title":clean(x.get("title",""))[:90]} for x in items]
+        print("CASTBOX_PAGE "+json.dumps({"stage":stage,"category_id":str(meta.get("id","")),"requested_url":sanitize_diagnostic_url(meta.get("url","")),"final_url":sanitize_diagnostic_url(page.url),"rendered_channel_count":len(found),"sample_first":sample(found[:5]),"sample_last":sample(found[-3:])},ensure_ascii=False),flush=True)
+    except Exception as exc:
+        print("CASTBOX_PAGE "+json.dumps({"stage":stage,"category_id":str(meta.get("id","")),"error":str(exc)[:180]},ensure_ascii=False),flush=True)
+
+
 def page_key(url):
     from urllib.parse import parse_qsl, urlencode
     p=urlparse(url)
@@ -179,14 +258,22 @@ def more_podcast_href(page, expected_id):
     except Exception:
         return ""
 
-def request_target_page_url(href):
-    """Use Castbox's own public list URL, requesting the archive's 200-item target."""
+def request_page_url(href, offset=None, limit=None):
+    """Build a public Castbox category URL with an explicit pagination offset."""
     p=urlparse(href)
     query=parse_qs(p.query,keep_blank_values=True)
     if query.get("country",[""])[0]!="ir" or "limit" not in query or "skip" not in query:
         return ""
-    query["limit"]=[str(TARGET)]
+    if limit is not None:
+        query["limit"]=[str(limit)]
+    if offset is not None:
+        query["skip"]=[str(offset)]
     return urlunparse((p.scheme,p.netloc,p.path,p.params,urlencode(query,doseq=True),p.fragment))
+
+
+def request_target_page_url(href, offset=None):
+    """Use Castbox's public list URL, requesting up to 200 items at the next offset."""
+    return request_page_url(href, offset=offset, limit=TARGET)
 
 def click_more_button(page):
     try:
@@ -212,6 +299,7 @@ def capture(page,meta):
     try:
         page.goto(url,wait_until="domcontentloaded",timeout=45000)
         page.wait_for_timeout(1500)
+        log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
         found={}
         visited=set()
@@ -236,13 +324,14 @@ def capture(page,meta):
             before=len(found)
             next_href=more_podcast_href(page,meta["id"])
             if next_href:
-                target_href=request_target_page_url(next_href)
+                target_href=request_target_page_url(next_href, offset=len(found))
                 candidate=target_href if target_href and page_key(target_href) not in visited else next_href
                 next_key=page_key(candidate)
                 if next_key not in visited:
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
                     page.goto(candidate,wait_until="domcontentloaded",timeout=45000)
                     page.wait_for_timeout(1600)
+                    log_page_evidence(page,meta,"target_page")
                     if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
                     after_urls={x["href"] for x in cards(page)}
@@ -251,9 +340,11 @@ def capture(page,meta):
                         stable=0
                         continue
                     if candidate!=next_href and page_key(next_href) not in visited:
-                        print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {next_href}",flush=True)
-                        page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
+                        fallback_href=request_page_url(next_href, offset=len(found)) or next_href
+                        print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {fallback_href}",flush=True)
+                        page.goto(fallback_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
+                        log_page_evidence(page,meta,"fallback_page")
                         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
                         fallback_urls={x["href"] for x in cards(page)}
@@ -337,7 +428,7 @@ def main():
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         context=browser.new_context(locale="fa-IR",viewport={"width":1440,"height":1000})
-        page=context.new_page();page.set_default_timeout(8000)
+        page=context.new_page();page.set_default_timeout(8000);attach_network_diagnostics(page)
         for c in selected_categories:
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
             discovery_ok=True

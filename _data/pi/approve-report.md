@@ -1,24 +1,21 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **16**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **13**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **253**
 
 ### منتقل‌شده
-- `ahmd-kafi.md`
-- `az-khatratm-by-khald-sdigh-chrkh.md`
-- `fot-o-fn.md`
-- `frilnsr.md`
-- `jawahercast-joahrkst.md`
-- `kari-gp.md`
-- `mdrsh-rsa.md`
-- `mjlh-giah-khoari-airan.md`
-- `namh-bh-kodki-kh-hrgz-zadh-nshd.md`
-- `nrdkst.md`
-- `podcast-dniai-zibai-ma.md`
-- `podcast-histori-astar.md`
-- `podcast-srnad.md`
-- `psht-jld.md`
-- `radio-ghzal.md`
-- `rilks-sho.md`
+- `aait-allh-ohid-khrasani.md`
+- `chksh.md`
+- `chnl-ktab-soti-lotos-lotus.md`
+- `dkmo-padkst.md`
+- `filmi-podcast-padkst-filmi.md`
+- `ghorbaghh.md`
+- `khlash.md`
+- `naznin-danshor.md`
+- `podcast-mn.md`
+- `psing-shat.md`
+- `sdai-prspolis.md`
+- `snario-kst.md`
+- `tozihat-kanal-bkhonid.md`
 
