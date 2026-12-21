@@ -102385,21 +102385,27 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 10.9,
-    "avg_length": 45,
-    "episodes": 248,
-    "eps_365": 34,
-    "eps_90": 23,
+    "avg_gap_days": 10.6,
+    "avg_length": 44,
+    "episodes": 249,
+    "eps_365": 35,
+    "eps_90": 24,
     "first_at": "2019-07-06",
     "first_year": 1398,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T21:52:07Z",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T22:46:49Z",
     "last_link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-    "last_title": "هیولای سفید",
+    "last_title": "قتل در ساعت دوازده",
     "max_length": 75,
     "median_length": 35,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmxxvpdux00esii08k6l7uswq/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-21T22:46:49Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxxvpdux00esii08k6l7uswq/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "قتل در ساعت دوازده"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmxtj8ppc00egjt08i3equoyy/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-18T21:52:07Z",
@@ -102441,15 +102447,15 @@
         "at": "2026-11-28T02:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmwzt6aqw00ccl208n4kh8y8g/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "قاتلی که نباید آزاد شود"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmwuslllx00rzl6085nd7jxsc/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-24T14:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmwuslllx00rzl6085nd7jxsc/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "قصاب دروغگو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T22:46:49Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxxvpdux00esii08k6l7uswq/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
+        "title": "قتل در ساعت دوازده"
+      },
       {
         "at": "2026-12-18T21:52:07Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxtj8ppc00egjt08i3equoyy/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -102461,12 +102467,6 @@
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxo34hpy01mvl807bzsgsi4g/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
         "title": "عقرب قاتل سریالی زنان"
-      },
-      {
-        "at": "2026-12-12T02:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxjst6on00rzle07pyv9u9ir/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-        "title": "قتل برای فتیش جنسی"
       }
     ],
     "recent_30d": [
@@ -102481,7 +102481,7 @@
       1,
       6,
       9,
-      8
+      9
     ],
     "status": "active"
   },
