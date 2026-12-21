@@ -32,26 +32,29 @@ def is_subcategory_id(cid,parent_id):
 def discover_subcategories(page,parent):
     found={}
     try:
-        links=page.evaluate("""(parentId) => {
+        discovery=page.evaluate("""(parentId) => {
           const all=[...document.querySelectorAll('a[href*="/categories/"]')];
           const idOf=a=>{
             try { const p=new URL(a.href,location.href).pathname, m=p.match(/\\/categories\\/(?:[^/?#]*-)?(\\d+)(?:[/?#]|$)/); return m?m[1]:''; }
             catch (_) { return ''; }
           };
           const parentLink=all.find(a=>idOf(a)===String(parentId));
-          let container=parentLink&&parentLink.closest('ul,nav,[role="tablist"]');
-          if(!container&&parentLink){
+          let container=null;
+          if(parentLink){
             let node=parentLink.parentElement;
             while(node){
               const count=node.querySelectorAll('a[href*="/categories/"]').length;
               if(count>1&&count<=30){container=node;break;}
               node=node.parentElement;
             }
+            if(!container)container=parentLink.closest('ul,[role="tablist"],nav');
           }
-          const source=container?[...container.querySelectorAll('a[href*="/categories/"]')]:all;
-          return source.map(a=>({href:a.href||a.getAttribute('href')||'',name:(a.innerText||a.textContent||'').trim()}));
-        }""",str(parent["id"])) or []
-        for item in links[:500]:
+          const source=container?[...container.querySelectorAll('a[href*="/categories/"]')]:[];
+          return {scoped:!!(parentLink&&container),links:source.map(a=>({href:a.href||a.getAttribute('href')||'',name:(a.innerText||a.textContent||'').trim()}))};
+        }""",str(parent["id"])) or {"scoped":False,"links":[]}
+        if not discovery.get("scoped"):
+            raise RuntimeError("could not isolate the current category subcategory navigation")
+        for item in discovery.get("links",[])[:500]:
             href=urljoin(page.url,item.get("href",""))
             cid=category_id(href)
             name=clean(item.get("name",""))
