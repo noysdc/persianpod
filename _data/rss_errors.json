@@ -116,7 +116,7 @@
     "rss": "https://www.bangeney.ir/category/%D9%85%D8%AF%DB%8C%D8%A7/feed/"
   },
   "baigani-ha-padkst-mhndsi-snaia": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://iien.ir/category/podcast/feed/"
   },
   "baigani-ha-sda": {
@@ -358,6 +358,10 @@
   "padkstori": {
     "error": "ParseError: not well-formed (invalid token): line 1, column 0",
     "rss": "https://feeds.hubhopper.com/15f7ec051560ba6abe13d2f0c1ab94e9.rss"
+  },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
