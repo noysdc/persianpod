@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import re
-import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -246,7 +245,7 @@ def main() -> int:
         "snapshots": snapshots,
     }
     (ARCHIVE / "index.json").write_text(
-        json.dumps(index, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
