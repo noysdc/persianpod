@@ -17,12 +17,12 @@ API_PAGE_SIZE=70
 API_URL="https://everest.castbox.fm/data/top_channels/v2"
 NONCE_PERMUTATION=[24,13,4,19,6,0,8,21,25,7,28,1,15,31,10,9,17,18,22,11,27,23,2,26,12,5,29,14,20,30,16,3]
 MAX_STEPS=35
-WAIT_MS=1800
-API_REQUEST_GAP_SECONDS=8
-PAGE_NAVIGATION_GAP_SECONDS=10
-REQUEST_MAX_ATTEMPTS=5
-REQUEST_BACKOFF_BASE_SECONDS=15
-REQUEST_BACKOFF_MAX_SECONDS=120
+WAIT_MS=3000
+API_REQUEST_GAP_SECONDS=20
+PAGE_NAVIGATION_GAP_SECONDS=25
+REQUEST_MAX_ATTEMPTS=6
+REQUEST_BACKOFF_BASE_SECONDS=30
+REQUEST_BACKOFF_MAX_SECONDS=300
 _last_castbox_request_at=0.0
 SEEDS={
 "10021":[("10022","کتاب‌ها · Books","https://castbox.fm/categories/Books-10022?country=ir"),("10023","طراحی · Design","https://castbox.fm/categories/Design-10023?country=ir"),("10024","مد و زیبایی · Fashion & Beauty","https://castbox.fm/categories/Fashion-%26-Beauty-10024?country=ir"),("10025","غذا · Food","https://castbox.fm/categories/Food-10025?country=ir"),("10026","هنرهای نمایشی · Performing Arts","https://castbox.fm/categories/Performing-Arts-10026?country=ir"),("10027","هنرهای تجسمی · Visual Arts","https://castbox.fm/categories/Visual-Arts-10027?country=ir")],
@@ -547,7 +547,7 @@ def capture(page,meta,known_covers=None):
     result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
     try:
         goto_castbox_with_retry(page,url,timeout=45000)
-        page.wait_for_timeout(3500)
+        page.wait_for_timeout(6000)
         log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
         try:
@@ -587,7 +587,7 @@ def capture(page,meta,known_covers=None):
                 if next_key not in visited:
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
                     goto_castbox_with_retry(page,candidate,timeout=45000)
-                    page.wait_for_timeout(2500)
+                    page.wait_for_timeout(4000)
                     log_page_evidence(page,meta,"target_page")
                     if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
@@ -600,7 +600,7 @@ def capture(page,meta,known_covers=None):
                         fallback_href=request_page_url(next_href, offset=len(found)) or next_href
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {fallback_href}",flush=True)
                         goto_castbox_with_retry(page,fallback_href,timeout=45000)
-                        page.wait_for_timeout(2500)
+                        page.wait_for_timeout(4000)
                         log_page_evidence(page,meta,"fallback_page")
                         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
@@ -643,8 +643,8 @@ def capture(page,meta,known_covers=None):
             for item in result["items"]:
                 if item.get("image"): continue
                 try:
-                    goto_castbox_with_retry(image_page,item["url"],timeout=20000,minimum_gap=4)
-                    image_page.wait_for_timeout(700)
+                    goto_castbox_with_retry(image_page,item["url"],timeout=20000,minimum_gap=15)
+                    image_page.wait_for_timeout(1500)
                     recovered=image_page.evaluate("""() => {
                       const valid=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(_){return ''}};
                       for(const sel of ['meta[property="og:image"]','meta[name="twitter:image"]','meta[property="twitter:image"]']) {
@@ -718,7 +718,7 @@ def main():
             for discovery_attempt in range(1,4):
                 try:
                     goto_castbox_with_retry(page,meta["url"],timeout=45000)
-                    page.wait_for_timeout(3500 + (discovery_attempt-1)*1500)
+                    page.wait_for_timeout(8000 + (discovery_attempt-1)*3000)
                     subs=discover_subcategories(page,meta)
                     discovery_error=None
                     break
@@ -726,7 +726,7 @@ def main():
                     discovery_error=e
                     print("subcategory discovery attempt {}/3 failed for {}: {}".format(discovery_attempt,meta["name"],e),flush=True)
                     if discovery_attempt<3:
-                        time.sleep(20*discovery_attempt)
+                        time.sleep(60*discovery_attempt)
             if discovery_error is not None:
                 discovery_ok=False
                 print("discovery failed {}: {}".format(meta["name"],discovery_error),flush=True)
