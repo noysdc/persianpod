@@ -159,7 +159,9 @@ def main():
     snapshots=[]
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
-            x=json.loads(f.read_text(encoding="utf-8"));snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":bool(x.get("categories")) and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"]),"status":"complete" if bool(x.get("categories")) and all(c.get("complete") and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"]) else "incomplete"})
+            x=json.loads(f.read_text(encoding="utf-8"))
+            complete=bool(x.get("categories")) and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
+            snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":complete,"status":"complete" if complete else "incomplete"})
         except Exception: pass
     (OUT/"index.json").write_text(json.dumps({"country":"ir","retention_days":30,"snapshots":snapshots},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     total=sum(c["count"]+sum(s["count"] for s in c["subcategories"]) for c in categories)
