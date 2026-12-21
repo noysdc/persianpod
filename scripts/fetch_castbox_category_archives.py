@@ -34,7 +34,8 @@ def discover_subcategories(page,parent):
             cid=category_id(href)
             name=clean(a.inner_text(timeout=700))
             if not cid or cid==str(parent["id"]) or cid in main_ids or not name: continue
-            if "country=ir" not in href: continue
+            if "country=" in href and "country=ir" not in href: continue
+            if "country=ir" not in href: href += ("&" if "?" in href else "?") + "country=ir"
             if cid not in found:
                 found[cid]={"id":cid,"name":name,"url":href.split("#")[0],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
     except Exception as e: print(f"subcategory discovery warning {parent['id']}: {e}",flush=True)
@@ -130,13 +131,17 @@ def main():
         page=context.new_page();page.set_default_timeout(8000)
         for c in manifest.get("categories",[]):
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
+            discovery_ok=True
             try:
                 page.goto(meta["url"],wait_until="domcontentloaded",timeout=45000);page.wait_for_timeout(900)
                 subs=discover_subcategories(page,meta)
             except Exception as e:
+                discovery_ok=False
                 print(f"discovery failed {meta['name']}: {e}",flush=True);subs=SEEDS.get(meta["id"],[])
                 subs=[{"id":x[0],"name":x[1],"url":x[2],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]} for x in subs]
             entry=capture(page,meta)
+            entry["subcategory_discovery_complete"]=discovery_ok
+            entry["subcategory_count"]=len(subs)
             entry["subcategories"]=[]
             for sub in subs:
                 sub_result=capture(page,sub)
@@ -145,6 +150,12 @@ def main():
         browser.close()
     payload={"date":date,"country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
     path=OUT/f"{date}.json";path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    from datetime import timedelta
+    cutoff=datetime.now(timezone.utc).date()-timedelta(days=29)
+    for old in OUT.glob("20??-??-??.json"):
+        try:
+            if datetime.strptime(old.stem,"%Y-%m-%d").date()<cutoff: old.unlink()
+        except ValueError: pass
     snapshots=[]
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
