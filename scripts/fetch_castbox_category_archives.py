@@ -38,7 +38,7 @@ def discover_subcategories(page,parent):
             if "country=ir" not in href: href += ("&" if "?" in href else "?") + "country=ir"
             if cid not in found:
                 found[cid]={"id":cid,"name":name,"url":href.split("#")[0],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
-    except Exception as e: print(f"subcategory discovery warning {parent['id']}: {e}",flush=True)
+    except Exception as e: raise RuntimeError(f"subcategory discovery failed for {parent['id']}: {e}") from e
     for cid,name,url in SEEDS.get(str(parent["id"]),[]):
         found[cid]={"id":cid,"name":name,"url":url,"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
     return sorted(found.values(),key=lambda x:x["name"])
