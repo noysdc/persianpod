@@ -222,7 +222,7 @@ def capture(page,meta):
                     break
                 print(f"{meta['name']}: Castbox repeated an already visited More Podcast URL ({candidate}); trying its visible control once.",flush=True)
                 try:
-                    link=page.locator("a[href]").filter(has_text=re.compile(r"more\\s+podcast",re.I)).first
+                    link=page.locator("a[href]").filter(has_text=re.compile(r"more\s+podcast",re.I)).first
                     if link.is_visible():
                         before={x["href"] for x in cards(page)}
                         link.click(timeout=5000)
