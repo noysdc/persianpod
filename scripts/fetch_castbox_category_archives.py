@@ -32,12 +32,29 @@ def is_subcategory_id(cid,parent_id):
 def discover_subcategories(page,parent):
     found={}
     try:
-        anchors=page.locator('a[href*="/categories/"]')
-        for i in range(min(anchors.count(),500)):
-            a=anchors.nth(i)
-            href=urljoin(page.url,a.get_attribute("href") or "")
+        links=page.evaluate("""(parentId) => {
+          const all=[...document.querySelectorAll('a[href*="/categories/"]')];
+          const idOf=a=>{
+            try { const p=new URL(a.href,location.href).pathname, m=p.match(/\\/categories\\/(?:[^/?#]*-)?(\\d+)(?:[/?#]|$)/); return m?m[1]:''; }
+            catch (_) { return ''; }
+          };
+          const parentLink=all.find(a=>idOf(a)===String(parentId));
+          let container=parentLink&&parentLink.closest('ul,nav,[role="tablist"]');
+          if(!container&&parentLink){
+            let node=parentLink.parentElement;
+            while(node){
+              const count=node.querySelectorAll('a[href*="/categories/"]').length;
+              if(count>1&&count<=30){container=node;break;}
+              node=node.parentElement;
+            }
+          }
+          const source=container?[...container.querySelectorAll('a[href*="/categories/"]')]:all;
+          return source.map(a=>({href:a.href||a.getAttribute('href')||'',name:(a.innerText||a.textContent||'').trim()}));
+        }""",str(parent["id"])) or []
+        for item in links[:500]:
+            href=urljoin(page.url,item.get("href",""))
             cid=category_id(href)
-            name=clean(a.inner_text(timeout=700))
+            name=clean(item.get("name",""))
             if not is_subcategory_id(cid,parent["id"]) or not name: continue
             if "country=" in href and "country=ir" not in href: continue
             if "country=ir" not in href: href += ("&" if "?" in href else "?") + "country=ir"
