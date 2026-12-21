@@ -14,10 +14,10 @@ from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeo
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "assets" / "data" / "castbox-top-shows"
 SOURCE = "https://castbox.fm/categories/0?country=ir"
-TARGET = 200
-MAX_STEPS = 140
-STABLE_STEPS = 8
-WAIT_MS = 1600
+TARGET = 20
+MAX_STEPS = 12
+STABLE_STEPS = 2
+WAIT_MS = 1200
 
 
 def clean(value: str) -> str:
@@ -26,59 +26,32 @@ def clean(value: str) -> str:
 
 def collect_cards(page):
     return page.evaluate("""() => {
-      const anchors = [...document.querySelectorAll('a[href*="/channel/"]')];
-      const out = [];
-      const seen = new Set();
-      for (const a of anchors) {
-        const href = a.href || '';
-        if (!href.startsWith('https://castbox.fm/channel/') || seen.has(href)) continue;
-        const title = (a.innerText || a.textContent || '').trim();
-        if (!title) continue;
-        seen.add(href);
-        let node = a;
-        let chosen = a.parentElement;
-        for (let i = 0; i < 8 && node.parentElement; i++) {
-          node = node.parentElement;
-          const txt = (node.innerText || '').trim();
-          if (txt.length > 0 && txt.length < 1200 && txt.includes(title)) {
-            chosen = node;
-            if (/^\\s*\\d{1,3}\\b/m.test(txt)) break;
-          }
-        }
-        const lines = (chosen?.innerText || title).split('\\n').map(x => x.trim()).filter(Boolean);
-        // Castbox may lazy-load covers or paint them as CSS backgrounds.
-        // Search the selected card and its nearby ancestors instead of relying
-        // on one img.src value, which can be empty before lazy loading.
-        let image = '';
-        let probe = a;
-        for (let depth = 0; depth < 9 && probe; depth++, probe = probe.parentElement) {
-          const imgs = [...probe.querySelectorAll('img')];
-          const img = imgs.find(el => {
-            const raw = el.currentSrc || el.getAttribute('src') ||
-              el.getAttribute('data-src') || el.getAttribute('data-original') ||
-              el.getAttribute('data-lazy-src') || el.getAttribute('srcset');
-            return raw && !/^(data:|about:)/i.test(raw);
-          });
-          if (img) {
-            image = img.currentSrc || img.getAttribute('src') ||
-              img.getAttribute('data-src') || img.getAttribute('data-original') ||
-              img.getAttribute('data-lazy-src') || '';
-            if (image && image.includes(',')) image = image.split(',')[0].trim().split(' ')[0];
-            if (image) break;
-          }
-          const bg = [...probe.querySelectorAll('*')].map(el =>
-            getComputedStyle(el).backgroundImage
-          ).find(value => value && value !== 'none' && /url\\(/i.test(value));
-          if (!image && bg) {
-            const match = bg.match(/url\\(["']?(.*?)["']?\\)/i);
-            if (match) { image = match[1]; break; }
-          }
-        }
-        out.push({href, title, lines, image});
-      }
-      return out;
+      const clean=v=>(v||'').replace(/\s+/g,' ').trim();
+      const abs=v=>{try{const u=new URL(v,location.href);return /^https?:$/.test(u.protocol)?u.href:''}catch(_){return ''}};
+      const srcset=v=>{if(!v)return '';const p=v.split(',').map(x=>{const z=x.trim().split(/\s+/),d=z[1]||'1x',n=parseFloat(d)||1;return {u:z[0],s:d.endsWith('w')?n:n*1000}}).filter(x=>x.u).sort((x,y)=>y.s-x.s);return p.length?p[0].u:''};
+      const image=node=>{
+        if(!node)return '';
+        const imgs=[...node.querySelectorAll('img')].map(x=>{
+          const u=abs(x.currentSrc||x.getAttribute('src')||x.getAttribute('data-src')||x.getAttribute('data-original')||x.getAttribute('data-lazy-src')||x.getAttribute('data-lazy')||srcset(x.getAttribute('srcset')));
+          if(!u||/placeholder|avatar-default|logo-default/i.test(u))return null;
+          const w=x.naturalWidth||x.width||0,h=x.naturalHeight||x.height||0,r=w&&h?Math.min(w,h)/Math.max(w,h):0,m=((x.alt||'')+' '+(x.className||'')).toLowerCase();
+          let score=(/cover|podcast|channel|artwork/.test(m)?5:0)+(r>.75?3:0)+(w>=60&&h>=60?2:0)+(x.closest('a[href*="/channel/"]')?2:0)-(x.closest('a[href*="/episode/"]')?5:0);
+          return {u,score};
+        }).filter(Boolean).sort((a,b)=>b.score-a.score);
+        if(imgs.length)return imgs[0].u;
+        for(const el of [node,...node.querySelectorAll('*')]){const m=(getComputedStyle(el).backgroundImage||'').match(/url\(["']?(.*?)["']?\)/i);if(m){const u=abs(m[1]);if(u&&!/placeholder|avatar-default/i.test(u))return u;}}
+        return '';
+      };
+      const out=[],seen=new Set(),sel='a[href*="/channel/"]';
+      for(const a of document.querySelectorAll(sel)){
+        const href=abs(a.href||a.getAttribute('href')||''),title=clean(a.innerText||a.textContent||'');
+        if(!href||!href.startsWith('https://castbox.fm/channel/')||!title||seen.has(href))continue;
+        seen.add(href);let best=a.parentElement,imgNode=null,probe=a;
+        for(let d=0;d<9&&probe;d++,probe=probe.parentElement){const links=[...probe.querySelectorAll(sel)].filter(x=>abs(x.href||x.getAttribute('href')||'').startsWith('https://castbox.fm/channel/'));if(links.length!==1)continue;if(!best)best=probe;if(image(probe)){best=probe;imgNode=probe;break;}}
+        const card=imgNode||best||a.parentElement||a,lines=clean(card.innerText||title).split('\n').map(clean).filter(Boolean);
+        out.push({href,title,lines,image:image(card)});
+      }return out;
     }""") or []
-
 
 def click_more(page) -> bool:
     """Click Castbox's visible More Podcast control only when it loads a new batch."""
@@ -186,34 +159,48 @@ def main() -> int:
                 flush=True,
             )
             if count >= TARGET:
-                if count == previous:
-                    stable += 1
-                else:
-                    stable = 0
-                if stable >= STABLE_STEPS:
-                    break
+                break
             else:
                 stable = 0
 
             grew = count > previous
             previous = count
-
-            # Prefer Castbox's own "More Podcast" control when present. It is
-            # part of the public page UI and may fetch another batch without
-            # changing the document scroll height.
-            clicked = click_more(page)
-            if clicked:
-                actions["load_more_clicks"] += 1
-                continue
-
             advance_scroll(page)
             actions["scrolls"] += 1
             page.wait_for_timeout(WAIT_MS if grew else WAIT_MS * 2)
+            stable = stable + 1 if not grew else 0
+            if stable >= STABLE_STEPS:
+                break
+
+        # Recover missing covers from the matching public channel page.
+        if records:
+            image_page = context.new_page()
+            image_page.set_default_timeout(8000)
+            for item in records.values():
+                if item.get("image"):
+                    continue
+                try:
+                    image_page.goto(item["url"], wait_until="domcontentloaded", timeout=20000)
+                    image_page.wait_for_timeout(350)
+                    recovered = image_page.evaluate("""() => {
+                      const valid=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(_){return ''}};
+                      for(const sel of ['meta[property="og:image"]','meta[name="twitter:image"]','meta[property="twitter:image"]']){
+                        const el=document.querySelector(sel),u=el&&valid(el.content);if(u)return u;
+                      }
+                      const imgs=[...document.querySelectorAll('img')].map(x=>({u:valid(x.currentSrc||x.getAttribute('src')||x.getAttribute('data-src')||x.getAttribute('data-original')||''),w:x.naturalWidth||x.width||0,h:x.naturalHeight||x.height||0})).filter(x=>x.u&&!/placeholder|avatar-default/i.test(x.u));
+                      imgs.sort((a,b)=>(b.w>=60&&b.h>=60?2:0)+(b.w&&b.h&&Math.min(b.w,b.h)/Math.max(b.w,b.h)>.7?2:0)-(a.w>=60&&a.h>=60?2:0)-(a.w&&a.h&&Math.min(a.w,a.h)/Math.max(a.w,a.h)>.7?2:0));
+                      return imgs.length?imgs[0].u:'';
+                    }""")
+                    if recovered:
+                        item["image"] = recovered
+                except Exception as exc:
+                    print(f"cover recovery failed for {item['url']}: {exc}", flush=True)
+            image_page.close()
 
         browser.close()
 
     items = [{"rank": rank, **item} for rank, item in enumerate(list(records.values())[:TARGET], start=1)]
-    complete = len(items) == TARGET and stable >= STABLE_STEPS and "country=ir" in page_url
+    complete = len(items) == TARGET and "country=ir" in page_url
 
     payload = {
         "date": today,
@@ -276,9 +263,8 @@ def main() -> int:
     )
 
     print(
-        f"FINAL: {payload['count']} records; complete={payload['complete']}; "
-        f"steps={steps}; scrolls={actions['scrolls']}; "
-        f"load_more_clicks={actions['load_more_clicks']}",
+        f"FINAL: {payload['count']}/{TARGET} Top Shows records; complete={payload['complete']}; "
+        f"steps={steps}; scrolls={actions['scrolls']}; missing_covers={sum(1 for x in items if not x.get('image'))}",
         flush=True,
     )
     # Fail the workflow when the daily target was not actually achieved.
