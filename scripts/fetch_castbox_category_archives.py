@@ -216,6 +216,17 @@ def cards(page):
       }
       return out;
     }""") or []
+def log_page_evidence(page, meta, stage):
+    """Log the rendered page and channel identities around pagination."""
+    try:
+        found=cards(page)
+        def sample(items):
+            return [{"channel_path":urlparse(x.get("href","")).path.rstrip("/")[-100:],"title":clean(x.get("title",""))[:90]} for x in items]
+        print("CASTBOX_PAGE "+json.dumps({"stage":stage,"category_id":str(meta.get("id","")),"requested_url":sanitize_diagnostic_url(meta.get("url","")),"final_url":sanitize_diagnostic_url(page.url),"rendered_channel_count":len(found),"sample_first":sample(found[:5]),"sample_last":sample(found[-3:])},ensure_ascii=False),flush=True)
+    except Exception as exc:
+        print("CASTBOX_PAGE "+json.dumps({"stage":stage,"category_id":str(meta.get("id","")),"error":str(exc)[:180]},ensure_ascii=False),flush=True)
+
+
 def page_key(url):
     from urllib.parse import parse_qsl, urlencode
     p=urlparse(url)
@@ -288,6 +299,7 @@ def capture(page,meta):
     try:
         page.goto(url,wait_until="domcontentloaded",timeout=45000)
         page.wait_for_timeout(1500)
+        log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
         found={}
         visited=set()
@@ -319,6 +331,7 @@ def capture(page,meta):
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
                     page.goto(candidate,wait_until="domcontentloaded",timeout=45000)
                     page.wait_for_timeout(1600)
+                    log_page_evidence(page,meta,"target_page")
                     if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
                     after_urls={x["href"] for x in cards(page)}
@@ -331,6 +344,7 @@ def capture(page,meta):
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {fallback_href}",flush=True)
                         page.goto(fallback_href,wait_until="domcontentloaded",timeout=45000)
                         page.wait_for_timeout(1500)
+                        log_page_evidence(page,meta,"fallback_page")
                         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
                         fallback_urls={x["href"] for x in cards(page)}
