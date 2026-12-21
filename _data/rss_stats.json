@@ -16114,21 +16114,27 @@
     "status": "active"
   },
   "baran": {
-    "avg_gap_days": 12.0,
-    "avg_length": 36,
-    "episodes": 75,
-    "eps_365": 8,
-    "eps_90": 6,
+    "avg_gap_days": 12.2,
+    "avg_length": 37,
+    "episodes": 76,
+    "eps_365": 9,
+    "eps_90": 7,
     "first_at": "2022-05-21",
     "first_year": 1401,
-    "last": "1405/09/16",
-    "last_at": "2026-12-07T02:30:00Z",
-    "last_link": "https://shows.acast.com/baran-or-brn/episodes/6b10f832887354fcc3c7c835",
-    "last_title": "اپیزود هشتم: ترس از لویاتان",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T02:30:00Z",
+    "last_link": "https://shows.acast.com/baran-or-brn/episodes/6b276508baf5fbc05668ef5c",
+    "last_title": "اپیزود نهم: اراده معطوف به قدرت",
     "max_length": 62,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/6b276508baf5fbc05668ef5c/media.mp3",
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1797743404132-83475e76-4490-40cf-9a33-29fa461f1f93.jpeg",
+        "t": "اپیزود نهم: اراده معطوف به قدرت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/6b10f832887354fcc3c7c835/media.mp3",
         "at": "2026-12-07T02:30:00Z",
@@ -16170,15 +16176,15 @@
         "at": "2026-09-14T03:30:00Z",
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1789178390397-e7f17a8c-5287-460e-a290-9f2352bf7ccc.jpeg",
         "t": "اپیزود دوم: پیشگفتار؛ هسته اصلی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/625818e3e7163d001271b159/e/6aa4b1d62e8bb8424cc88c51/media.mp3",
-        "at": "2026-09-13T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1789178192599-f9c314e0-f91d-4af6-8438-8b53f943ff65.jpeg",
-        "t": "اپیزود اول: معرفی فصل چهار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1797743404132-83475e76-4490-40cf-9a33-29fa461f1f93.jpeg",
+        "link": "https://shows.acast.com/baran-or-brn/episodes/6b276508baf5fbc05668ef5c",
+        "title": "اپیزود نهم: اراده معطوف به قدرت"
+      },
       {
         "at": "2026-12-07T02:30:00Z",
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1796273368185-c978a3dd-4100-4042-9547-3f54350a56a4.jpeg",
@@ -16190,12 +16196,6 @@
         "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1795228259111-2e277ec5-feee-44d8-9f41-882c9fd22f54.jpeg",
         "link": "https://shows.acast.com/baran-or-brn/episodes/6b01db394f7f96174d1e860c",
         "title": "اپیزود هفتم: شیب لغزنده"
-      },
-      {
-        "at": "2026-11-09T04:24:34Z",
-        "i": "https://assets.pippa.io/shows/625818e3e7163d001271b159/1793943808697-ecc1f3d3-83e7-4672-8e19-9d45fdd3c118.jpeg",
-        "link": "https://shows.acast.com/baran-or-brn/episodes/6aed6fa32cf7bf4244877827",
-        "title": "اپیزود ششم: چطور لویاتان را مهار کنیم؟"
       }
     ],
     "recent_30d": [
@@ -16210,7 +16210,7 @@
       2,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -24878,7 +24878,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       0,
       0,
       0,
@@ -30578,20 +30578,26 @@
   },
   "dili-mod": {
     "avg_gap_days": 1.0,
-    "avg_length": 19,
-    "episodes": 80,
-    "eps_365": 80,
-    "eps_90": 80,
+    "avg_length": 20,
+    "episodes": 81,
+    "eps_365": 81,
+    "eps_90": 81,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep77",
-    "last_title": "اپیزود ۷۷: مهاجرت، آزمون رابطه",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep78",
+    "last_title": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b55d48bf441c380eb97/media.mp3",
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
+        "t": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b32d48bf441c380eb96/media.mp3",
         "at": "2026-12-20T02:30:00Z",
@@ -30633,15 +30639,15 @@
         "at": "2026-12-14T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791976379-b517f732-5695-4c1a-bd3f-83df9776e027.jpeg",
         "t": "اپیزود ۷۱: با «ای کاش»ها چه کنم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa0a25cd570fa877b0ed/media.mp3",
-        "at": "2026-12-13T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791959106-f88b65e2-6a2f-4da7-a9a5-a7fc6811e37d.jpeg",
-        "t": "اپیزود ۷۰: از دست دادن چطور بزرگ‌مان می‌کند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep78",
+        "title": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند"
+      },
       {
         "at": "2026-12-20T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
@@ -30653,12 +30659,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792076141-ed4bfdc8-b7c0-4dda-8b5b-6adc7c19e4e3.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep76",
         "title": "اپیزود ۷۶: شادی‌هایی که با عذاب وجدان می‌آیند"
-      },
-      {
-        "at": "2026-12-18T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792090132-e130477f-f9be-47e0-9ed3-7a743485dcd2.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep",
-        "title": "اپیزود ۷۵: دیگر آن آدم سابق نیستم؛ پس کی‌ام؟"
       }
     ],
     "recent_30d": [
@@ -30671,7 +30671,7 @@
       0,
       0,
       0,
-      20,
+      21,
       30,
       30
     ],
@@ -53037,8 +53037,8 @@
       5,
       14,
       7,
-      9,
-      9
+      10,
+      8
     ],
     "status": "active"
   },
@@ -93875,8 +93875,8 @@
       2,
       4,
       4,
-      4,
       5,
+      4,
       4,
       4,
       5,
@@ -99436,7 +99436,7 @@
     "avg_gap_days": 8.2,
     "avg_length": 22,
     "episodes": 19,
-    "eps_365": 7,
+    "eps_365": 6,
     "eps_90": 0,
     "first_at": "2025-09-28",
     "first_year": 1404,
@@ -113180,8 +113180,8 @@
       0,
       2,
       4,
-      4,
-      3,
+      5,
+      2,
       0,
       0,
       0
@@ -117406,8 +117406,8 @@
       4,
       2,
       2,
-      1,
-      5,
+      2,
+      4,
       4,
       4,
       3,
@@ -117718,21 +117718,27 @@
     "status": "inactive"
   },
   "podcast-sndogh": {
-    "avg_gap_days": 49.3,
-    "avg_length": 61,
-    "episodes": 58,
-    "eps_365": 4,
-    "eps_90": 1,
+    "avg_gap_days": 49.5,
+    "avg_length": 60,
+    "episodes": 59,
+    "eps_365": 5,
+    "eps_90": 2,
     "first_at": "2019-06-14",
     "first_year": 1398,
-    "last": "1405/08/10",
-    "last_at": "2026-11-01T02:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/7e3ae4d8-5c8e-4fa4-9618-7893494a0a20/play.mp3?v=1",
-    "last_title": "پادکست صندوق - قسمت 58: آدام جونز (Tool)",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T02:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/56b7ea27-b4c5-4e89-aace-7670d12db095/play.mp3?v=1",
+    "last_title": "پادکست صندوق - قسمت 59: جاستین چنسلر (Tool)",
     "max_length": 134,
     "median_length": 63,
     "min_length": 17,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/56b7ea27-b4c5-4e89-aace-7670d12db095/play.mp3?v=1",
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/56b7ea27-b4c5-4e89-aace-7670d12db095/artwork.jpg?v=1",
+        "t": "پادکست صندوق - قسمت 59: جاستین چنسلر (Tool)"
+      },
       {
         "a": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/7e3ae4d8-5c8e-4fa4-9618-7893494a0a20/play.mp3?v=1",
         "at": "2026-11-01T02:30:00Z",
@@ -117774,15 +117780,15 @@
         "at": "2025-08-04T02:00:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/9155e45b-f132-4818-96da-343936db6d14/artwork.jpg?v=1",
         "t": "پادکست صندوق - قسمت 52: آزی آزبورن، شاهزاده تاریکی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/1c1a54f4-f910-4fa0-8148-acd64a7eed6f/play.mp3?v=1",
-        "at": "2025-06-30T02:00:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/1c1a54f4-f910-4fa0-8148-acd64a7eed6f/artwork.jpg?v=1",
-        "t": "پادکست صندوق - قسمت 51: بهترین گیتاریست جهان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T02:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/56b7ea27-b4c5-4e89-aace-7670d12db095/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/56b7ea27-b4c5-4e89-aace-7670d12db095/play.mp3?v=1",
+        "title": "پادکست صندوق - قسمت 59: جاستین چنسلر (Tool)"
+      },
       {
         "at": "2026-11-01T02:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/7e3ae4d8-5c8e-4fa4-9618-7893494a0a20/artwork.jpg?v=1",
@@ -117794,12 +117800,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/78fd1d84-58a8-40fd-bc47-be967277e500/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/78fd1d84-58a8-40fd-bc47-be967277e500/play.mp3?v=1",
         "title": "پادکست صندوق - قسمت 57: Maneskin"
-      },
-      {
-        "at": "2026-07-18T02:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episodes/87b100ad-1749-4b63-8efa-a1199416ec5e/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/6aae6da6-4ca4-47bf-9d9d-6607969e49c0/episode/87b100ad-1749-4b63-8efa-a1199416ec5e/play.mp3?v=1",
-        "title": "پادکست صندوق - قسمت 56: موسیقی فولک بالکان"
       }
     ],
     "recent_30d": [
@@ -117814,7 +117814,7 @@
       1,
       0,
       1,
-      0
+      1
     ],
     "status": "active"
   },
@@ -119380,8 +119380,8 @@
     "recent_30d": [
       4,
       4,
-      4,
       5,
+      4,
       2,
       0,
       0,
@@ -132184,8 +132184,8 @@
       }
     ],
     "recent_30d": [
-      5,
-      18,
+      7,
+      16,
       12,
       13,
       6,
@@ -160964,8 +160964,8 @@
       1,
       2,
       4,
-      4,
       5,
+      4,
       3,
       5,
       7,
