@@ -142,7 +142,7 @@ def cards(page):
           if (imageFrom(probe)) { imageNode = probe; best = probe; break; }
         }
         const card = imageNode || best || a.parentElement || a;
-        const lines = clean(card.innerText || title).split('\n').map(clean).filter(Boolean);
+        const lines = clean(card.innerText || title).split(String.fromCharCode(10)).map(clean).filter(Boolean);
         const creator = lines.find(x => x !== title && !/^\d{1,3}$/.test(x) && !/more podcast|top shows/i.test(x)) || '';
         out.push({href,title,creator,lines,image:imageFrom(card)});
       }
