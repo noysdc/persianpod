@@ -474,6 +474,14 @@ def capture_via_api(page, meta, result, known_covers=None):
             }
             if len(found)>=TARGET:
                 break
+        # Keep each successful API page in memory immediately. If a later page is
+        # rate-limited, the caller can still checkpoint the records already received.
+        result["items"]=list(found.values())[:TARGET]
+        result["count"]=len(result["items"])
+        result["complete"]=result["count"]>=TARGET
+        result["status"]="complete" if result["complete"] else "incomplete"
+        result["missing_cover_count"]=sum(1 for item in result["items"] if not item.get("image"))
+        result["source"]="castbox_top_channels_v2"
         if len(found)>=TARGET or len(listing)<API_PAGE_SIZE:
             break
     result["items"]=list(found.values())[:TARGET]
