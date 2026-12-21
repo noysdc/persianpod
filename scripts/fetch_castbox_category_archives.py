@@ -292,7 +292,36 @@ def click_more_button(page):
         pass
     return False
 
-def capture(page,meta):
+
+
+def load_known_covers() -> dict[str, str]:
+    """Reuse verified covers from earlier Top Shows/category snapshots by channel URL."""
+    known: dict[str, str] = {}
+
+    def remember(items):
+        for item in items or []:
+            if not isinstance(item, dict):
+                continue
+            url, image = item.get("url"), item.get("image")
+            if url and image and url not in known:
+                known[url] = image
+
+    for folder in (MAIN_ARCHIVE, OUT):
+        for path in sorted(folder.glob("20??-??-??.json"), reverse=True):
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+                remember(data.get("items", []))
+                main = data.get("main") or {}
+                remember(main.get("items", []))
+                for category in data.get("categories", []):
+                    remember(category.get("items", []))
+                    for subcategory in category.get("subcategories", []):
+                        remember(subcategory.get("items", []))
+            except (OSError, ValueError, TypeError):
+                continue
+    return known
+
+def capture(page,meta,known_covers=None):
     url=meta["url"]
     result={k:meta[k] for k in ("id","name","url")}
     result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
@@ -401,6 +430,10 @@ def capture(page,meta):
                 except Exception as e:
                     print(f"cover recovery failed for {item['url']}: {e}",flush=True)
             image_page.close()
+        # Preserve a verified image for the same channel if the current page omits it.
+        for item in result["items"]:
+            if not item.get("image") and known_covers and known_covers.get(item.get("url", "")):
+                item["image"] = known_covers[item["url"]]
         result["missing_cover_count"]=sum(1 for x in result["items"] if not x.get("image"))
     except Exception as e:
         result["error"]=str(e)
@@ -425,6 +458,7 @@ def main():
         d=json.loads(main_path.read_text(encoding="utf-8"))
         main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
     categories=[]
+    known_covers=load_known_covers()
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         context=browser.new_context(locale="fa-IR",viewport={"width":1440,"height":1000})
@@ -440,12 +474,12 @@ def main():
                 discovery_ok=False
                 print(f"discovery failed {meta['name']}: {e}",flush=True);subs=SEEDS.get(meta["id"],[])
                 subs=[{"id":x[0],"name":x[1],"url":x[2],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]} for x in subs]
-            entry=capture(page,meta)
+            entry=capture(page,meta,known_covers)
             entry["subcategory_discovery_complete"]=discovery_ok
             entry["subcategory_count"]=len(subs)
             entry["subcategories"]=[]
             for sub in subs:
-                sub_result=capture(page,sub)
+                sub_result=capture(page,sub,known_covers)
                 entry["subcategories"].append(sub_result)
             categories.append(entry)
         browser.close()
