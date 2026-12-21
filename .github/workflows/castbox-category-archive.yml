@@ -15,7 +15,7 @@ on:
         description: "حالت دریافت؛ ابتدا آزمایشی اجرا شود"
         type: choice
         required: true
-        default: pilot
+        default: full
         options:
           - pilot
           - full
