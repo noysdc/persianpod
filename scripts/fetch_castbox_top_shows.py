@@ -25,12 +25,12 @@ def clean(value: str) -> str:
 
 def collect_cards(page):
     return page.evaluate("""() => {
-      const anchors = [...document.querySelectorAll('a[href*="/podcast/"]')];
+      const anchors = [...document.querySelectorAll('a[href*="/channel/"]')];
       const out = [];
       const seen = new Set();
       for (const a of anchors) {
         const href = a.href || '';
-        if (!href.includes('castbox.fm/podcast/') || seen.has(href)) continue;
+        if (!href.includes('castbox.fm/channel/') || seen.has(href)) continue;
         const title = (a.innerText || a.textContent || '').trim();
         if (!title) continue;
         seen.add(href);
@@ -76,7 +76,7 @@ def main() -> int:
             cards = collect_cards(page)
             for card in cards:
                 href = card.get("href", "").split("#", 1)[0]
-                if not href.startswith("https://castbox.fm/podcast/"):
+                if not href.startswith("https://castbox.fm/channel/"):
                     continue
                 title = clean(card.get("title"))
                 if not title:
