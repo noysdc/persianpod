@@ -375,14 +375,13 @@ def main():
     total=sum(c["count"]+sum(s["count"] for s in c["subcategories"]) for c in categories)
     complete=sum(1 for c in categories for x in [c]+c["subcategories"] if x.get("complete"))
     print(f"FINAL: {len(categories)} categories, {total} entries, {complete} lists complete",flush=True)
-    if mode=="full":
-        if len(categories)!=19:
-            print("ERROR: full archive did not process all 19 top-level categories.",file=sys.stderr)
-            return 2
-        incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not x.get("complete")]
-        undiscovered=[c["name"] for c in categories if not c.get("subcategory_discovery_complete",False)]
-        if incomplete or undiscovered:
-            print(f"ERROR: full archive remains incomplete: {len(incomplete)} ranking lists below {TARGET}; subcategory discovery failures={len(undiscovered)}.",file=sys.stderr)
-            return 3
+    if mode=="full" and len(categories)!=19:
+        print("ERROR: full archive did not process all 19 top-level categories.",file=sys.stderr)
+        return 2
+    incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not x.get("complete")]
+    undiscovered=[c["name"] for c in categories if not c.get("subcategory_discovery_complete",False)]
+    if incomplete or undiscovered:
+        print(f"ERROR: {mode} archive remains incomplete: {len(incomplete)} ranking lists below {TARGET}; subcategory discovery failures={len(undiscovered)}.",file=sys.stderr)
+        return 3
     return 0
 if __name__=="__main__":raise SystemExit(main())
