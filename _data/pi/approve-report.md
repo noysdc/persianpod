@@ -5,14 +5,14 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **253**
 
 ### منتقل‌شده
-- `aartist.md`
-- `hfdh-hftad-o-shsh-1776.md`
-- `krnr.md`
-- `nh-tfsir-dr-mord-hzb-kmonist.md`
-- `podcast-ktab-o-zndgi.md`
-- `podcast-mdad-narnji-frzndm.md`
-- `podcast-srkhabi.md`
-- `podcast-trnj-o-mahi.md`
-- `psht-chragh-ghrmz.md`
-- `radio-skhn.md`
+- `aab-dr-kozh-o-ma.md`
+- `alm-ba-ahsan.md`
+- `banog.md`
+- `ktab-goiai-lolita-lolita-audiobook.md`
+- `podcast-nghth-orod.md`
+- `radio-aapa.md`
+- `radio-kapgras.md`
+- `radio-khaoran.md`
+- `rman-tik.md`
+- `special-one-aaghai-khas.md`
 
