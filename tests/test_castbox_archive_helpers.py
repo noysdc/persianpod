@@ -1,0 +1,43 @@
+import sys
+import unittest
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from fetch_castbox_category_archives import (  # noqa: E402
+    category_id,
+    is_subcategory_id,
+    page_key,
+    request_target_page_url,
+)
+
+
+class CastboxArchiveHelpersTest(unittest.TestCase):
+    def test_category_ids_and_root_are_distinguished(self):
+        self.assertEqual(category_id("https://castbox.fm/categories/Arts-10021?country=ir"), "10021")
+        self.assertEqual(category_id("https://castbox.fm/categories/0?country=ir"), "0")
+
+    def test_root_parent_and_top_level_categories_are_not_subcategories(self):
+        self.assertFalse(is_subcategory_id("0", "10021"))
+        self.assertFalse(is_subcategory_id("10021", "10021"))
+        self.assertFalse(is_subcategory_id("10028", "10021"))
+        self.assertTrue(is_subcategory_id("10022", "10021"))
+
+    def test_public_more_link_is_expanded_to_target_without_changing_offset(self):
+        href = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55"
+        target = request_target_page_url(href)
+        query = parse_qs(urlparse(target).query)
+        self.assertEqual(query["country"], ["ir"])
+        self.assertEqual(query["limit"], ["200"])
+        self.assertEqual(query["skip"], ["55"])
+
+    def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
+        a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
+        b = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=two"
+        c = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=110"
+        self.assertEqual(page_key(a), page_key(b))
+        self.assertNotEqual(page_key(a), page_key(c))
+
+
+if __name__ == "__main__":
+    unittest.main()
