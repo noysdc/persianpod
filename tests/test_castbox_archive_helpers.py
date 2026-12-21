@@ -16,6 +16,7 @@ from fetch_castbox_category_archives import (  # noqa: E402
     summarize_castbox_json,
     entry_is_complete,
     snapshot_is_complete,
+    _retry_delay,
 )
 
 
@@ -106,6 +107,23 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
         self.assertTrue(snapshot_is_complete(snapshot))
         snapshot["categories"][0]["subcategory_discovery_complete"]=False
         self.assertFalse(snapshot_is_complete(snapshot))
+
+    def test_rate_limit_retry_delay_respects_retry_after_and_caps_it(self):
+        class Response:
+            headers = {"retry-after": "45"}
+
+        self.assertEqual(_retry_delay(Response(), 1), 45)
+        Response.headers = {"retry-after": "999"}
+        self.assertEqual(_retry_delay(Response(), 1), 120)
+
+    def test_rate_limit_retry_delay_uses_bounded_exponential_backoff(self):
+        class Response:
+            headers = {}
+
+        self.assertEqual(_retry_delay(Response(), 1), 15)
+        self.assertEqual(_retry_delay(Response(), 2), 30)
+        self.assertEqual(_retry_delay(Response(), 3), 60)
+        self.assertEqual(_retry_delay(Response(), 4), 120)
 
     def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
         a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
