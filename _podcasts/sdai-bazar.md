@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [آخرین آزمون تورمی سال در سایه تعطیلات کریسمس](https://dotcast.org/p/bozvcayr/c36m8eaxwb/){:target="_blank" rel="noopener"}
 - [از غافلگیری بانک انگلستان تا بازگشت قدرتمند وال‌استریت](https://dotcast.org/p/bozvcayr/tz99aufpst/){:target="_blank" rel="noopener"}
 - [پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟](https://dotcast.org/p/bozvcayr/5y8ezyp542/){:target="_blank" rel="noopener"}
-- [معمای قدرت دلار؛ چرا افت بازده اوراق مانع صعود دلار نشد؟](https://dotcast.org/p/bozvcayr/3ff4ajywwg/){:target="_blank" rel="noopener"}
 
 ---
 

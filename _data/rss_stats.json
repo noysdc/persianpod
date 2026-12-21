@@ -146555,19 +146555,24 @@
   "sdai-bazar": {
     "avg_gap_days": 4.2,
     "avg_length": 18,
-    "episodes": 521,
-    "eps_365": 87,
-    "eps_90": 61,
+    "episodes": 522,
+    "eps_365": 88,
+    "eps_90": 62,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T10:40:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/tz99aufpst/",
-    "last_title": "از غافلگیری بانک انگلستان تا بازگشت قدرتمند وال‌استریت",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T10:50:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/c36m8eaxwb/",
+    "last_title": "آخرین آزمون تورمی سال در سایه تعطیلات کریسمس",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/c36m8eaxwb/2026-12-21-10-58-53.mp3",
+        "at": "2026-12-21T10:50:00Z",
+        "t": "آخرین آزمون تورمی سال در سایه تعطیلات کریسمس"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/tz99aufpst/2026-12-18-11-03-43.mp3",
         "at": "2026-12-18T10:40:00Z",
@@ -146602,14 +146607,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/cnwclikt83/2026-12-10-09-11-31.mp3",
         "at": "2026-12-10T08:40:00Z",
         "t": "چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/imwdlh9cx9/2026-12-09-11-31-49.mp3",
-        "at": "2026-12-09T11:10:00Z",
-        "t": "چرا دلار ممکن است پس از افزایش نرخ فد افت کند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T10:50:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/c36m8eaxwb/",
+        "title": "آخرین آزمون تورمی سال در سایه تعطیلات کریسمس"
+      },
       {
         "at": "2026-12-18T10:40:00Z",
         "link": "https://dotcast.org/p/bozvcayr/tz99aufpst/",
@@ -146619,11 +146624,6 @@
         "at": "2026-12-17T10:40:00Z",
         "link": "https://dotcast.org/p/bozvcayr/5y8ezyp542/",
         "title": "پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟"
-      },
-      {
-        "at": "2026-12-16T11:00:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/3ff4ajywwg/",
-        "title": "معمای قدرت دلار؛ چرا افت بازده اوراق مانع صعود دلار نشد؟"
       }
     ],
     "recent_30d": [
@@ -146638,7 +146638,7 @@
       0,
       19,
       22,
-      20
+      21
     ],
     "status": "active"
   },
@@ -155496,7 +155496,7 @@
     "avg_gap_days": 7.1,
     "avg_length": 29,
     "episodes": 200,
-    "eps_365": 52,
+    "eps_365": 51,
     "eps_90": 10,
     "first_at": "2020-03-25",
     "first_year": 1399,
