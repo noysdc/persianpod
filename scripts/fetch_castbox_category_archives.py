@@ -25,6 +25,7 @@ def category_id(url):
     return m.group(1) if m else None
 def discover_subcategories(page,parent):
     found={}
+    main_ids={"10021","10028","10035","10039","10044","10048","10057","10058","10059","10066","10071","10075","10083","10091","10101","10107","10123","10124","10125"}
     try:
         anchors=page.locator('a[href*="/categories/"]')
         for i in range(min(anchors.count(),500)):
@@ -32,7 +33,7 @@ def discover_subcategories(page,parent):
             href=urljoin(page.url,a.get_attribute("href") or "")
             cid=category_id(href)
             name=clean(a.inner_text(timeout=700))
-            if not cid or cid==str(parent["id"]) or not name: continue
+            if not cid or cid==str(parent["id"]) or cid in main_ids or not name: continue
             if "country=ir" not in href: continue
             if cid not in found:
                 found[cid]={"id":cid,"name":name,"url":href.split("#")[0],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
@@ -60,7 +61,7 @@ def cards(page):
 def click_more(page):
     before={x["href"] for x in cards(page)}
     try:
-        loc=page.get_by_text(re.compile(r"more\\s+podcast",re.I)).first
+        loc=page.get_by_text(re.compile(r"more\s+podcast",re.I)).first
         if not loc.is_visible(timeout=500): return False
         href=loc.get_attribute("href")
         old=page.url
