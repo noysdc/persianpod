@@ -114,16 +114,17 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
 
         self.assertEqual(_retry_delay(Response(), 1), 45)
         Response.headers = {"retry-after": "999"}
-        self.assertEqual(_retry_delay(Response(), 1), 120)
+        self.assertEqual(_retry_delay(Response(), 1), 300)
 
     def test_rate_limit_retry_delay_uses_bounded_exponential_backoff(self):
         class Response:
             headers = {}
 
-        self.assertEqual(_retry_delay(Response(), 1), 15)
-        self.assertEqual(_retry_delay(Response(), 2), 30)
-        self.assertEqual(_retry_delay(Response(), 3), 60)
-        self.assertEqual(_retry_delay(Response(), 4), 120)
+        self.assertEqual(_retry_delay(Response(), 1), 30)
+        self.assertEqual(_retry_delay(Response(), 2), 60)
+        self.assertEqual(_retry_delay(Response(), 3), 120)
+        self.assertEqual(_retry_delay(Response(), 4), 240)
+        self.assertEqual(_retry_delay(Response(), 5), 300)
 
     def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
         a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
