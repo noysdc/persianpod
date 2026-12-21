@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive the public Castbox Iran Top Shows page, including its load-more list."""
+"""Archive the 20-item public Castbox Iran Top Shows landing list."""
 from __future__ import annotations
 
 import json
@@ -269,7 +269,7 @@ def main() -> int:
     )
     # Fail the workflow when the daily target was not actually achieved.
     if not payload.get("complete"):
-        print("ERROR: did not capture all 200 Iran Top Shows; snapshot remains marked incomplete.", file=sys.stderr)
+        print(f"ERROR: did not capture all {TARGET} Iran Top Shows; snapshot remains marked incomplete.", file=sys.stderr)
         return 2
     return 0
 
