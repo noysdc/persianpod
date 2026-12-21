@@ -4,7 +4,7 @@ from __future__ import annotations
 import json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -152,6 +152,15 @@ def more_podcast_href(page, expected_id):
     except Exception:
         return ""
 
+def request_target_page_url(href):
+    """Use Castbox's own public list URL, requesting the archive's 200-item target."""
+    p=urlparse(href)
+    query=parse_qs(p.query,keep_blank_values=True)
+    if query.get("country",[""])[0]!="ir" or "limit" not in query or "skip" not in query:
+        return ""
+    query["limit"]=[str(TARGET)]
+    return urlunparse((p.scheme,p.netloc,p.path,p.params,urlencode(query,doseq=True),p.fragment))
+
 def click_more_button(page):
     try:
         candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\\s+podcast",re.I))
@@ -195,11 +204,13 @@ def capture(page,meta):
             before=len(found)
             next_href=more_podcast_href(page,meta["id"])
             if next_href:
-                next_key=page_key(next_href)
+                target_href=request_target_page_url(next_href) if not visited else ""
+                candidate=target_href or next_href
+                next_key=page_key(candidate)
                 if next_key not in visited:
-                    print(f"{meta['name']}: pagination {len(visited)} -> {next_href}",flush=True)
-                    page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
-                    page.wait_for_timeout(1500)
+                    print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
+                    page.goto(candidate,wait_until="domcontentloaded",timeout=45000)
+                    page.wait_for_timeout(1600)
                     if "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
                     after_urls={x["href"] for x in cards(page)}
@@ -207,8 +218,21 @@ def capture(page,meta):
                     if new_count:
                         stable=0
                         continue
-                    print(f"{meta['name']}: next public page yielded no new channels; stopping safely.",flush=True)
+                    print(f"{meta['name']}: public list URL yielded no new channels; stopping safely.",flush=True)
                     break
+                print(f"{meta['name']}: Castbox repeated an already visited More Podcast URL ({candidate}); trying its visible control once.",flush=True)
+                try:
+                    link=page.locator("a[href]").filter(has_text=re.compile(r"more\\s+podcast",re.I)).first
+                    if link.is_visible():
+                        before={x["href"] for x in cards(page)}
+                        link.click(timeout=5000)
+                        page.wait_for_timeout(WAIT_MS)
+                        after={x["href"] for x in cards(page)}
+                        if len(after-before)>0:
+                            stable=0
+                            continue
+                except Exception:
+                    pass
             if click_more_button(page):
                 stable=0
                 continue
@@ -304,13 +328,21 @@ def main():
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
             x=json.loads(f.read_text(encoding="utf-8"))
-            complete=x.get("mode")=="full" and len(x.get("categories",[]))==19 and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
+            complete=x.get("mode")=="full" and bool(x.get("main",{}).get("complete")) and len(x.get("categories",[]))==19 and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
             snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":complete,"status":"complete" if complete else "incomplete"})
         except Exception: pass
     (OUT/"index.json").write_text(json.dumps({"country":"ir","retention_days":30,"snapshots":snapshots},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     total=sum(c["count"]+sum(s["count"] for s in c["subcategories"]) for c in categories)
     complete=sum(1 for c in categories for x in [c]+c["subcategories"] if x.get("complete"))
     print(f"FINAL: {len(categories)} categories, {total} entries, {complete} lists complete",flush=True)
-    if mode=="full" and len(categories)!=19:return 2
+    if mode=="full":
+        if len(categories)!=19:
+            print("ERROR: full archive did not process all 19 top-level categories.",file=sys.stderr)
+            return 2
+        incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not x.get("complete")]
+        undiscovered=[c["name"] for c in categories if not c.get("subcategory_discovery_complete",False)]
+        if incomplete or undiscovered:
+            print(f"ERROR: full archive remains incomplete: {len(incomplete)} ranking lists below {TARGET}; subcategory discovery failures={len(undiscovered)}.",file=sys.stderr)
+            return 3
     return 0
 if __name__=="__main__":raise SystemExit(main())
