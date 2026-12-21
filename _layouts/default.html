@@ -76,6 +76,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/pp-motion.css' | relative_url }}?v={{ site.asset_v }}">
 {% if page.url == '/' or page.url == '/listen/' %}<link rel="stylesheet" href="{{ '/assets/css/pp-arrows.css' | relative_url }}?v={{ site.asset_v }}">{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/pp-ios-nav.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="{{ '/assets/css/pp-footer.css' | relative_url }}?v={{ site.asset_v }}">
 </head>
 <body data-search="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}">
 <a class="pp-skip" href="#main">رفتن به محتوا</a>
@@ -162,11 +163,15 @@
       <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
       حمایت مالی از پرشین‌پاد
     </a>
-    <ul class="pp-side-links" aria-label="پیوندهای سایت">
-      <li><a href="{{ '/form/' | relative_url }}">ثبت پادکست</a></li>
-      <li class="pp-install" hidden><button type="button" id="pp-install">نصب روی گوشی</button></li>
-    </ul>
-    <ul class="pp-side-links pp-footer-pages" aria-label="اطلاعات و قوانین پرشین‌پاد">
+    <ul class="pp-side-links pp-footer-pages" aria-label="پیوندهای پرشین‌پاد">
+      <li><a href="{{ '/form/' | relative_url }}">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5M8 16h3M16 15v5M13.5 17.5h5"/></svg>
+        <span>ثبت پادکست</span>
+      </a></li>
+      <li class="pp-install" hidden><button type="button" id="pp-install">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4M12 6v7m-3-3 3 3 3-3"/></svg>
+        <span>نصب روی گوشی</span>
+      </button></li>
       <li><a href="{{ '/about-us/' | relative_url }}">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
         <span>درباره‌ی ما</span>
