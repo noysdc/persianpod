@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mjazi-zban-anglisi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://elearne.com/notes/feed"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -104,7 +100,7 @@
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ehsannasiri.com/category/podcast/feed/"
   },
   "baigani-ha-mdia": {
