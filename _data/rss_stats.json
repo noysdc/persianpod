@@ -11627,8 +11627,8 @@
     ],
     "recent_30d": [
       0,
-      2,
-      1,
+      3,
+      0,
       2,
       5,
       7,
@@ -93788,19 +93788,25 @@
   "podcast-ain-rozha": {
     "avg_gap_days": 8.3,
     "avg_length": 9,
-    "episodes": 211,
-    "eps_365": 43,
-    "eps_90": 9,
+    "episodes": 212,
+    "eps_365": 44,
+    "eps_90": 10,
     "first_at": "2019-02-11",
     "first_year": 1397,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T02:30:00Z",
-    "last_link": "https://share.transistor.fm/s/fd9ac81d",
-    "last_title": "گفتمان اجتماعی - کنفرانس اقلیمی",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T02:18:58Z",
+    "last_link": "https://share.transistor.fm/s/61b4122a",
+    "last_title": "شب یلدا و روز جهانی مدیتیشن",
     "max_length": 45,
     "median_length": 6,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://media.transistor.fm/61b4122a/af91dbd4.mp3",
+        "at": "2026-12-21T02:18:58Z",
+        "i": "https://img.transistorcdn.com/qN23dbbU9F6Pw-xMt03y2jLCNAqZ7drcW1voChacyuU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NjYx/NTE1MTkyOTZiOWE3/YTA3YmZmMWU2MTcy/ODZjYi5qcGc.jpg",
+        "t": "شب یلدا و روز جهانی مدیتیشن"
+      },
       {
         "a": "https://media.transistor.fm/fd9ac81d/839eea12.mp3",
         "at": "2026-12-14T02:30:00Z",
@@ -93842,15 +93848,15 @@
         "at": "2026-11-02T02:30:00Z",
         "i": "https://img.transistorcdn.com/3gNkCFT1nANkJxJr_FImNUxaX3DbMFODrvCmeMqCHfM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mY2Vm/MTBhNTY4ZWQ2ZjY1/NmM2NDA0MzU5MDE4/MDFiMS5qcGc.jpg",
         "t": "روز جهانی پایان دادن به مصونیت از مجازات برای جرائم علیه روزنامه‌نگاران"
-      },
-      {
-        "a": "https://media.transistor.fm/cd185cf0/cc38c7d3.mp3",
-        "at": "2026-10-05T02:30:00Z",
-        "i": "https://img.transistorcdn.com/3TGBi3bs9ZSw0_49ukxFUGFWl83OMD1Fc0Wr7Wk8Bn4/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kOWZl/MzcwMTFmMjBiMTZk/MzA3ZWMyMmU3N2Ri/Y2U0OS5qcGc.jpg",
-        "t": "روز جهانی معلم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T02:18:58Z",
+        "i": "https://img.transistorcdn.com/qN23dbbU9F6Pw-xMt03y2jLCNAqZ7drcW1voChacyuU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NjYx/NTE1MTkyOTZiOWE3/YTA3YmZmMWU2MTcy/ODZjYi5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/61b4122a",
+        "title": "شب یلدا و روز جهانی مدیتیشن"
+      },
       {
         "at": "2026-12-14T02:30:00Z",
         "i": "https://img.transistorcdn.com/9BrwBX_hO4BrKQCwZMyD1jdYZa-zk6prY3iuEWeoSXA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mOTYz/ZDVhNmIzMTUyZTUw/Mjc2YmFlMGZiZTJh/ZWFmZi5qcGc.jpg",
@@ -93862,12 +93868,6 @@
         "i": "https://img.transistorcdn.com/6nC7nWD2gFwB0ApIjmr94VXHplm-yKm7xelSNEt7D4E/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wN2Nj/MWFlM2YyZGQxOGJi/Mjk1ZTYyMjQ0MjU2/MDQ1Zi5qcGc.jpg",
         "link": "https://share.transistor.fm/s/6c39e3b9",
         "title": "در آستانه روز جهانی حقوق بشر"
-      },
-      {
-        "at": "2026-11-30T02:30:00Z",
-        "i": "https://img.transistorcdn.com/WMfG740sqxYSwgxpAbAlCD6d_aMOmDU_sqnD72GB2Jk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS85NDM4/MWM0MWMyNTFlN2E4/YmJkMGZjMDhhOWQw/ZWQ4Mi5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/fd6f7445",
-        "title": "وب‌سایت نشریۀ «به سوی جهانی بهتر»"
       }
     ],
     "recent_30d": [
@@ -93882,7 +93882,7 @@
       5,
       2,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -106487,8 +106487,8 @@
       5,
       5,
       6,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
@@ -117317,21 +117317,27 @@
     "status": "active"
   },
   "podcast-skhnrani": {
-    "avg_gap_days": 10.2,
+    "avg_gap_days": 10.1,
     "avg_length": 12,
-    "episodes": 250,
-    "eps_365": 36,
-    "eps_90": 7,
+    "episodes": 251,
+    "eps_365": 37,
+    "eps_90": 8,
     "first_at": "2019-02-18",
     "first_year": 1397,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T02:30:00Z",
-    "last_link": "https://share.transistor.fm/s/fb7fa2e2",
-    "last_title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۴)",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T02:22:01Z",
+    "last_link": "https://share.transistor.fm/s/f072d4ae",
+    "last_title": "نقش بهائیان در نهضت روشنفکری قفقاز و تأثیرش در انقلاب مشروطه ایران و منطقه (بخش ۱)",
     "max_length": 45,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://media.transistor.fm/f072d4ae/0ff16947.mp3",
+        "at": "2026-12-21T02:22:01Z",
+        "i": "https://img.transistorcdn.com/xHSuS3bkV3NshGYv4SLhr9pcw-4fiQ4AF85Xxn6OER0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81MGQ3/ODM3MmQ3ZTZmOGQz/MWZlZmFiOTFiMWY4/NDExYy5qcGc.jpg",
+        "t": "نقش بهائیان در نهضت روشنفکری قفقاز و تأثیرش در انقلاب مشروطه ایران و منطقه (بخش ۱)"
+      },
       {
         "a": "https://media.transistor.fm/fb7fa2e2/dbccb6a9.mp3",
         "at": "2026-12-14T02:30:00Z",
@@ -117373,15 +117379,15 @@
         "at": "2026-11-02T02:30:00Z",
         "i": "https://img.transistorcdn.com/jofJCFxUcFjfCMMAz5nMLmxyNF0jeIpr_dIGtXmbyD8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS85MGQ5/YTRmZmVkNjNkNWUx/YTI0YTM2ZTI5NDUy/ODdiYi5qcGc.jpg",
         "t": "نقش جامعه بهائی در تدوین «اعلامیه جهانی حقوق بشر» ۱۹۴۶ - ۱۹۴۸ (بخش ۱)"
-      },
-      {
-        "a": "https://media.transistor.fm/c45bfc1a/ae2a08c0.mp3",
-        "at": "2026-09-07T02:30:00Z",
-        "i": "https://img.transistorcdn.com/bOjrxA2xHho-3-JMK9_GE0YhKtWe3KQHvhzd0Evf1ZM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mYzAy/YmI5MTc1NTM2Zjg4/N2NjYTkyN2VjNGZl/OTE0NS5qcGc.jpg",
-        "t": "مشارکت بهائیان در پیشبرد فرهنگ صلح (بخش ۲)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T02:22:01Z",
+        "i": "https://img.transistorcdn.com/xHSuS3bkV3NshGYv4SLhr9pcw-4fiQ4AF85Xxn6OER0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81MGQ3/ODM3MmQ3ZTZmOGQz/MWZlZmFiOTFiMWY4/NDExYy5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/f072d4ae",
+        "title": "نقش بهائیان در نهضت روشنفکری قفقاز و تأثیرش در انقلاب مشروطه ایران و منطقه (بخش ۱)"
+      },
       {
         "at": "2026-12-14T02:30:00Z",
         "i": "https://img.transistorcdn.com/9AcVYSEaw9CNw1PAQpOPUyFfK9mhaCyEju-Gg-9kKcM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS84NDk4/OTlhODhhNDUxMjc4/ODFiZjczZTM0NjUy/YzgxMC5qcGc.jpg",
@@ -117393,12 +117399,6 @@
         "i": "https://img.transistorcdn.com/J44tSo2_qBajBRvwgCIjsOIUODTlohTCEz58mHl61YE/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yMWFj/MTAxNmM0NjdmOGNm/Y2IxMjczOTZhMTk2/ZjEyNy5qcGc.jpg",
         "link": "https://share.transistor.fm/s/729e0bb7",
         "title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران (بخش ۳)"
-      },
-      {
-        "at": "2026-11-30T02:30:00Z",
-        "i": "https://img.transistorcdn.com/UGGZrbn_cSaQJbv2ahG_CxCw27UaZMz8_k4JuY3bReo/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9hZmNh/Y2VkNWY3ZGJjMmFl/ZjVjMDYwZGIzOWIz/ODRmZC5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/642b6b72",
-        "title": "گاه‌شماری خورشیدی و پایداری نوروز در هویت فرهنگی ایران - (بخش۲)"
       }
     ],
     "recent_30d": [
@@ -117413,7 +117413,7 @@
       3,
       0,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -132184,8 +132184,8 @@
       }
     ],
     "recent_30d": [
-      4,
-      19,
+      5,
+      18,
       12,
       13,
       6,
