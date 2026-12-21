@@ -60241,8 +60241,8 @@
       0,
       0,
       0,
-      90,
-      107
+      91,
+      106
     ],
     "status": "active"
   },
@@ -140263,19 +140263,25 @@
   "rman-tik": {
     "avg_gap_days": 1.1,
     "avg_length": 21,
-    "episodes": 110,
-    "eps_365": 110,
-    "eps_90": 69,
+    "episodes": 111,
+    "eps_365": 111,
+    "eps_90": 70,
     "first_at": "2026-08-20",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T17:25:27Z",
-    "last_link": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
-    "last_title": "معرفی پادکست جدید \" خارش ذهنی \"",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T12:45:44Z",
+    "last_link": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
+    "last_title": "این کتاب منو یاد تو انداخت - بخش هفدهم",
     "max_length": 32,
     "median_length": 20,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
+        "at": "2026-12-21T12:45:44Z",
+        "i": "https://s3.castbox.fm/b6/49/12/87552440a6913a70f8b4516fcb.jpg",
+        "t": "این کتاب منو یاد تو انداخت - بخش هفدهم"
+      },
       {
         "a": "https://s3.castbox.fm/b9/52/a9/05fa744c5aa8a9d8ccded51aee.mp3",
         "at": "2026-12-20T17:25:27Z",
@@ -140317,15 +140323,15 @@
         "at": "2026-12-15T12:56:00Z",
         "i": "https://s3.castbox.fm/61/41/77/e7c3d148a29ee4e52aaa8ddee5.jpg",
         "t": "این کتاب منو یاد تو انداخت - بخش یازدهم"
-      },
-      {
-        "a": "https://s3.castbox.fm/04/3c/e2/a22e09434d8242e9a6c35c2c82.mp3",
-        "at": "2026-12-14T12:51:16Z",
-        "i": "https://s3.castbox.fm/07/89/9d/2092304a2d83279c448a6bdfe7.jpg",
-        "t": "این کتاب منو یاد تو انداخت - بخش دهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T12:45:44Z",
+        "i": "https://s3.castbox.fm/b6/49/12/87552440a6913a70f8b4516fcb.jpg",
+        "link": "https://s3.castbox.fm/39/7f/a7/998aea423e88b984bf4da9daf8.mp3",
+        "title": "این کتاب منو یاد تو انداخت - بخش هفدهم"
+      },
       {
         "at": "2026-12-20T17:25:27Z",
         "i": "https://s3.castbox.fm/cf/51/ec/95e8e749fe9071cfae9741c92a.jpg",
@@ -140337,12 +140343,6 @@
         "i": "https://s3.castbox.fm/72/d9/2c/f48162473a851878d123b5fb1e.jpg",
         "link": "https://s3.castbox.fm/07/eb/95/832d91417794376c4c50e31c05.mp3",
         "title": "این کتاب منو یاد تو انداخت - بخش شانزدهم"
-      },
-      {
-        "at": "2026-12-19T12:53:40Z",
-        "i": "https://s3.castbox.fm/16/78/1a/03d95244f7b8aa4326f5fc3f70.jpg",
-        "link": "https://s3.castbox.fm/59/4c/04/b9a35f42ef9cd3afe21a82cb7d.mp3",
-        "title": "این کتاب منو یاد تو انداخت - بخش پانزدهم"
       }
     ],
     "recent_30d": [
@@ -140357,7 +140357,7 @@
       33,
       24,
       15,
-      30
+      31
     ],
     "status": "active"
   },
@@ -147719,8 +147719,8 @@
       4,
       3,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
@@ -148320,8 +148320,8 @@
       34,
       18,
       20,
-      21,
-      25,
+      22,
+      24,
       28
     ],
     "status": "active"
@@ -150254,8 +150254,8 @@
       0,
       0,
       0,
-      0,
-      3,
+      1,
+      2,
       0,
       15,
       21,
