@@ -58737,9 +58737,9 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 200,
-    "eps_365": 200,
-    "eps_90": 200,
+    "episodes": 199,
+    "eps_365": 199,
+    "eps_90": 199,
     "first_at": "2026-11-04",
     "first_year": 1405,
     "last": "1405/09/29",
@@ -58816,7 +58816,7 @@
       0,
       0,
       0,
-      92,
+      91,
       108
     ],
     "status": "active"
@@ -145070,19 +145070,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 22,
-    "episodes": 145,
-    "eps_365": 145,
-    "eps_90": 74,
+    "episodes": 146,
+    "eps_365": 146,
+    "eps_90": 75,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T15:30:00Z",
-    "last_link": "https://bavexa.com/e/60321-sajjad-gholipour-yalda-night-2026",
-    "last_title": "Sajjad Gholipour - Yalda Night 2026",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T08:43:00Z",
+    "last_link": "https://bavexa.com/e/60363-deejay-al-yalda-mix-2026",
+    "last_title": "Deejay Al - Yalda Mix 2026",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/60363/source.mp3",
+        "at": "2026-12-21T08:43:00Z",
+        "i": "https://cdn.bavexa.com/episodes/IlpiP6q57GiSwyWh8qnni8AZAzRFzyF0md5jAPm7.jpg",
+        "t": "Deejay Al - Yalda Mix 2026"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/60321/source.mp3",
         "at": "2026-12-20T15:30:00Z",
@@ -145124,15 +145130,15 @@
         "at": "2026-12-14T04:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/6TFLkepPP0TfeI7M7c5JB9GDKEnpdwSC3pHmalUy.jpg",
         "t": "ریمیکس بهترین و شادترین آهنگ های سامی بیگی"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/59676/source.mp3",
-        "at": "2026-12-13T10:32:00Z",
-        "i": "https://cdn.bavexa.com/episodes/chKBEzeE1hvWnCmLy81t45Lfqa01LNIQ5pvIyxpy.jpg",
-        "t": "Dj Alzo - CarZo Ep.02"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T08:43:00Z",
+        "i": "https://cdn.bavexa.com/episodes/IlpiP6q57GiSwyWh8qnni8AZAzRFzyF0md5jAPm7.jpg",
+        "link": "https://bavexa.com/e/60363-deejay-al-yalda-mix-2026",
+        "title": "Deejay Al - Yalda Mix 2026"
+      },
       {
         "at": "2026-12-20T15:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/aqOWiiAwy23BNHpUGBO7szk8TVTY2Zaa8B2B12J4.jpg",
@@ -145144,12 +145150,6 @@
         "i": "https://cdn.bavexa.com/episodes/DgaVsByWFveLYQAzZCMeWoysBBV8exNZEUdShAml.jpg",
         "link": "https://bavexa.com/e/60318-seyyed-autobahn-15",
         "title": "Seyyed - Autobahn Ep.15"
-      },
-      {
-        "at": "2026-12-19T08:33:00Z",
-        "i": "https://cdn.bavexa.com/episodes/UuehY3kE4Omefw3SoWoznCd6aWRlIM1lsNYAKSeb.jpg",
-        "link": "https://bavexa.com/e/60147-ferovaal-lunacasa-midnight-luna-casa-01",
-        "title": "Ferovaal X Luna Casa - Midnight Luna Casa Ep.01"
       }
     ],
     "recent_30d": [
@@ -145164,7 +145164,7 @@
       19,
       22,
       25,
-      27
+      28
     ],
     "status": "active"
   },
