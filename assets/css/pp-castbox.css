@@ -96,3 +96,21 @@
   .nw-castbox-cover{width:44px;height:44px;border-radius:10px}
 }
 @media(prefers-reduced-motion:reduce){.nw-castbox-row,.nw-castbox-tools button{transition:none}}
+
+
+/* Category archive controls and full Markdown export */
+.nw-castbox-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
+.nw-castbox-tools #nw-castbox-download,
+.nw-castbox-tools #nw-castbox-download-all{min-height:46px;height:auto;padding:9px 12px}
+.nw-castbox-tools #nw-castbox-download-all{grid-column:span 2;background:var(--gl-flat,var(--card));color:var(--acc);border-color:rgba(8,203,0,.45);box-shadow:none}
+.nw-castbox-tools #nw-castbox-download-all:hover:not(:disabled){background:var(--gl-fill,var(--card))}
+.nw-castbox-footnote{margin:14px 2px 0;color:var(--mut);font-size:.82rem;line-height:1.9}
+@media(max-width:900px){
+ .nw-castbox-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nw-castbox-tools #nw-castbox-download-all{grid-column:1/-1}
+}
+@media(max-width:640px){
+ .nw-castbox-tools{grid-template-columns:minmax(0,1fr)}
+ .nw-castbox-tools #nw-castbox-download,.nw-castbox-tools #nw-castbox-download-all{grid-column:auto;width:100%;min-height:50px}
+ .nw-castbox-footnote{font-size:.8rem}
+}
