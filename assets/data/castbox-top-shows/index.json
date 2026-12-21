@@ -2,5 +2,12 @@
   "country": "ir",
   "source": "https://castbox.fm/categories/Top-Shows-0?country=ir",
   "retention_days": 30,
-  "snapshots": []
+  "snapshots": [
+    {
+      "date": "2026-12-21",
+      "count": 20,
+      "complete": false,
+      "status": "incomplete"
+    }
+  ]
 }
