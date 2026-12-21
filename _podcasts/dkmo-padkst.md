@@ -25,10 +25,9 @@ published: true
 چشماتونو ببندید، گوشاتونو باز کنید و حالا دکمو رو تماشا کنید
 
 ## تازه‌ترین قسمت‌ها
-
-- هم‌غصه بخون با من...
-- [هم‌غصه بخون با من...](https://redcircle.com/shows/f7c50df8-812a-43df-9e53-18f798e97249/episodes/bd7daf1e-6ea7-44a8-a216-c5955faa5b01){:target="_blank" rel="noopener"}
-- آخرین سنگر سکوته
+- [ایستگاه تئاتر شهر](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/2fa89df3-db06-4384-9cc1-13df48c63228/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [هم‌غصه بخون با من...](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1f3c77a8-bb4a-4135-8cf5-99b2781a151c/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [آخرین سنگر سکوته](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1925b6b9-e685-4e67-ad7c-1bdf807717fa/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 #زندگی#اجتماعی#تنها#مهاجرت#فرانسه
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیلان و‌مختصر ماهی که گذشت](https://podcasters.spotify.com/pod/show/delaram-keramat/episodes/ep-e1mai21){:target="_blank" rel="noopener"}
-- [اجاره نشینان](https://anchor.fm/delaram-keramat/episodes/ep-e1cihvb){:target="_blank" rel="noopener"}
-- [پارگی !](https://anchor.fm/delaram-keramat/episodes/ep-e1915t8){:target="_blank" rel="noopener"}
+- [اجاره نشینان](https://podcasters.spotify.com/pod/show/delaram-keramat/episodes/ep-e1cihvb){:target="_blank" rel="noopener"}
+- [پارگی !](https://podcasters.spotify.com/pod/show/delaram-keramat/episodes/ep-e1915t8){:target="_blank" rel="noopener"}
 
 ---
 

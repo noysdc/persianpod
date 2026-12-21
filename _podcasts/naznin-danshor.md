@@ -26,10 +26,9 @@ published: true
 من نازنین دانشور، موسس تخفیفان، کارآفرین، مامان دو تا جوجه، زنی که سعی میکنه رویاهاش رو زندگی کنی از خودم و تجربه زیسته‌ام خواهم گفتاز ایران، وطنماز آلمانمهاجرت سه بارهساختنجنگیدنقوی بودنپررنگ بودنجسور بودناز زن بودن خواهم گفت
 
 ## تازه‌ترین قسمت‌ها
-
-- [بایدها و نبایدهای تربیت فرزندان #تجربه شخصی من (بخش دوم)](https://shows.acast.com/nazdnr/episodes/661ea7e0797b17001755eb0a){:target="_blank" rel="noopener"}
-- [مسیر موفقیت یک برند جهانی : درس‌هایی از بنیانگذار نایکی](https://shows.acast.com/nazdnr/episodes/661ea31069431a00162d1cd9){:target="_blank" rel="noopener"}
-- [تربیت فرزندی با روان سالم | از دیسیپلین تا عشق‌ورزی به کودک](https://shows.acast.com/nazdnr/episodes/6613da307b1c270016b46301){:target="_blank" rel="noopener"}
+- [معنا و هدف زندگی رو پیدا کن! راز ژاپنی یه زندگی شاد!‌  من چطوری ایکیگای زندگی خودم رو پیدا کردم.](https://shows.acast.com/nazdnr/episodes/67fcbcc310b3098e4a1c21cf){:target="_blank" rel="noopener"}
+- [عادت‌های کوچک، زندگی بزرگ ( کتاب Atomic Habits ) : راز تغییر در ۱۴۰۴](https://shows.acast.com/nazdnr/episodes/atomic-habits){:target="_blank" rel="noopener"}
+- [بعد از مهاجرت به آلمان – جا بیفتین و موفق بشین](https://shows.acast.com/nazdnr/episodes/67ebb75d02e789100f6ab412){:target="_blank" rel="noopener"}
 
 ---
 

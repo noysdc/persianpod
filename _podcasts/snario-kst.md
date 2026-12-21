@@ -27,7 +27,6 @@ published: true
 پادکستی درباره فیلم های خاص سینمای جهان فیلم هایی با سناریوهای منحصر به فرد اگر اهل فیلم های درجه یک هستین، سناریوکست رو حتما دنبال کنینTelegram: https://t.me/scenariocast
 
 ## تازه‌ترین قسمت‌ها
-
 - [مرگ عدالت](https://shows.acast.com/scenario_cast/episodes/65218c0f35acc0001182d330){:target="_blank" rel="noopener"}
 - [متفاوت فکر کن](https://shows.acast.com/scenario_cast/episodes/64fbfd19977e5a001249eea9){:target="_blank" rel="noopener"}
 - [هوش شرور](https://shows.acast.com/scenario_cast/episodes/64d7125eb331200011064411){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 مجله خبری-تحلیلی تنیس
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل نخست | اپیزود بیست‌وسوم؛ «پلکانی به بهشت»](https://podcasters.spotify.com/pod/show/passingshotmag/episodes/ep-e2n7jda){:target="_blank" rel="noopener"}
 - [فصل نخست | اپیزود بیست‌ودوم؛ «برداشتی از مارچا ریال»](https://podcasters.spotify.com/pod/show/passingshotmag/episodes/ep-e2kpd3c){:target="_blank" rel="noopener"}
 - [فصل نخست | اپیزود بیست‌ویکم؛ «رویاهای ظریف»](https://podcasters.spotify.com/pod/show/passingshotmag/episodes/ep-e2e21lb){:target="_blank" rel="noopener"}

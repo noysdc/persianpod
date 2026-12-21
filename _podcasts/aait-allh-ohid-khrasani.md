@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [آیت الله العظمی وحید خراسانی – امام زمان علیه السلام](http://yasmedia.ir/1393/08/16/ayatollah-vahid-khorasani-68-emam-zaman.html){:target="_blank" rel="noopener"}
-- [آیت الله العظمی وحید خراسانی – عزادار واقعی حضرت فاطمه علیه السلام باشیم](http://yasmedia.ir/1393/08/15/ayatollah-vahid-khorasani-67-azadare-vagheiye-hazrate-fateme-bashim.html){:target="_blank" rel="noopener"}
-- [آیت الله العظمی وحید خراسانی – در باب قرآن و ایتام آل محمد علیه السلام](http://yasmedia.ir/1393/08/14/ayatollah-vahid-khorasani-66-dar-babe-ghoran-va-aytame-ale-mohamad.html){:target="_blank" rel="noopener"}
+- [آیت الله العظمی وحید خراسانی – امام زمان عليه السلام](https://yme.ir/2014/11/07/ayatollah-vahid-khorasani-68-emam-zaman.html){:target="_blank" rel="noopener"}
+- [آیت الله العظمی وحید خراسانی – عزادار واقعی حضرت فاطمه عليه السلام باشيم](https://yme.ir/2014/11/06/ayatollah-vahid-khorasani-67-azadare-vagheiye-hazrate-fateme-bashim.html){:target="_blank" rel="noopener"}
+- [آیت الله العظمی وحید خراسانی – در باب قرآن و ايتام آل محمد عليه السلام](https://yme.ir/2014/11/05/ayatollah-vahid-khorasani-66-dar-babe-ghoran-va-aytame-ale-mohamad.html){:target="_blank" rel="noopener"}
 
 ---
 

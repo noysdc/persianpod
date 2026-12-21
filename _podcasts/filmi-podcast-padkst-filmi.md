@@ -27,7 +27,6 @@ published: true
 این پادکست همونطور که از اسمش پیداست، یک پادکست کاملا فیلمی، برای تمام کسانی‌ که فیلم را به صورت یک اثر هنری مشاهده میکنند و از دیدن فیلم لذت میبرند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [بررسی و تحلیل فیلم برادران لیلا](https://www.filmicast.com/e/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%81%db%8c%d9%84%d9%85-%d8%a8%d8%b1%d8%a7%d8%af%d8%b1%d8%a7/){:target="_blank" rel="noopener"}
 - [Men بررسی و تحلیل فیلم](https://www.filmicast.com/e/men-%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%81%db%8c%d9%84%d9%85/){:target="_blank" rel="noopener"}
 - [Resurrection بررسی و تحلیل فیلم](https://www.filmicast.com/e/resurrection-%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%81%db%8c%d9%84%d9%85/){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 پادکست ،داستان اجتماعی، انتقادی
 
 ## تازه‌ترین قسمت‌ها
-
 - [الی](https://podcasters.spotify.com/pod/show/sadinam/episodes/ep-e13ou3b){:target="_blank" rel="noopener"}
 - [افغانستان غریبه تر از ونزوئلا!](https://podcasters.spotify.com/pod/show/sadinam/episodes/ep-e13krpk){:target="_blank" rel="noopener"}
 - [دخترک موطلا](https://podcasters.spotify.com/pod/show/sadinam/episodes/ep-e13fjca){:target="_blank" rel="noopener"}

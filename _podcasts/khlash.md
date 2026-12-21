@@ -27,10 +27,9 @@ published: true
 خلاصه گفتگوهای سیاسی اجتماعی
 
 ## تازه‌ترین قسمت‌ها
-
+- [ایران چیست؟ ایرانی کیست؟](https://podcasters.spotify.com/pod/show/kholaseh/episodes/ep-e32vf7a){:target="_blank" rel="noopener"}
 - [خلاصه مناظره مهدی نصیری و قیس قریشی درباره اسرائیل و ایران](https://podcasters.spotify.com/pod/show/kholaseh/episodes/ep-e2otn9g){:target="_blank" rel="noopener"}
 - [خلاصه مناظره صادق زیباکلام و محمد درودیان _ نقش انقلاب ۵۷ در آغاز جنگ](https://podcasters.spotify.com/pod/show/kholaseh/episodes/_-e2otkbp){:target="_blank" rel="noopener"}
-- [خلاصه ی مناظره بین صادق زیباکلام و علی پورصفر](https://podcasters.spotify.com/pod/show/kholaseh/episodes/ep-e2orr6l){:target="_blank" rel="noopener"}
 
 ---
 
