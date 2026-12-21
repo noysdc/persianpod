@@ -130731,7 +130731,7 @@
     "avg_gap_days": 5.2,
     "avg_length": 44,
     "episodes": 261,
-    "eps_365": 69,
+    "eps_365": 68,
     "eps_90": 20,
     "first_at": "2023-08-10",
     "first_year": 1402,
@@ -131504,21 +131504,27 @@
     "status": "active"
   },
   "radio-nghth": {
-    "avg_gap_days": 0.0,
-    "avg_length": 7,
-    "episodes": 34,
-    "eps_365": 6,
-    "eps_90": 6,
+    "avg_gap_days": 14.2,
+    "avg_length": 8,
+    "episodes": 35,
+    "eps_365": 7,
+    "eps_90": 7,
     "first_at": "2019-11-06",
     "first_year": 1398,
-    "last": "1405/07/05",
-    "last_at": "2026-09-27T10:58:47Z",
-    "last_link": "https://shenoto.com/album/podcast/1884383/پرونده بسته شد",
-    "last_title": "پرونده بسته شد",
-    "max_length": 20,
-    "median_length": 5,
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T10:48:00Z",
+    "last_link": "https://shenoto.com/album/podcast/1906128/یلدا به روایت ما (اجرای تعاملی پادکست)",
+    "last_title": "یلدا به روایت ما (اجرای تعاملی پادکست)",
+    "max_length": 37,
+    "median_length": 6,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/fd85eb33-fd2b-11f1-9fd1-4edc2eefe3b3.mp3",
+        "at": "2026-12-21T10:48:00Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9652260/88a4dfc41b0fb92158ed4400aa2f567d3875e1e2d072baf588cfc28d8b38e62b/3000.png",
+        "t": "یلدا به روایت ما (اجرای تعاملی پادکست)"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/6a39ac69-ba62-11f1-afe3-fe131d34812e.mp3",
         "at": "2026-09-27T10:58:47Z",
@@ -131560,15 +131566,15 @@
         "at": "2023-12-09T09:40:37Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/0d4f12e9-6fe2-49c6-b77c-b251ba938465/cover/3000.jpg",
         "t": "مثل همه عصر ها ( یک زندگی)"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/e4bb8efb-6a8f-11ee-9dda-0242ac170010.mp3",
-        "at": "2023-10-14T12:47:54Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/6d0ba7a1-6e54-4750-84aa-f35ff6542fc3/cover/3000.jpg",
-        "t": "مثل همه عصرها(مثل بهار)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T10:48:00Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9652260/88a4dfc41b0fb92158ed4400aa2f567d3875e1e2d072baf588cfc28d8b38e62b/3000.png",
+        "link": "https://shenoto.com/album/podcast/1906128/یلدا به روایت ما (اجرای تعاملی پادکست)",
+        "title": "یلدا به روایت ما (اجرای تعاملی پادکست)"
+      },
       {
         "at": "2026-09-27T10:58:47Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/90a1faf5-83ee-45b1-aa38-3bb5660208e8/cover/3000.jpg",
@@ -131580,12 +131586,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/d3c1f84e-3dd0-4cef-bcea-e872fc2cc3e8/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/1884382/رفیق هفت خط",
         "title": "رفیق هفت خط"
-      },
-      {
-        "at": "2026-09-27T10:53:55Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/9963463e-4365-4d43-b64a-35b27e2aa19f/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1884381/پیانو فروخته شده",
-        "title": "پیانو فروخته شده"
       }
     ],
     "recent_30d": [
@@ -131600,7 +131600,7 @@
       0,
       6,
       0,
-      0
+      1
     ],
     "status": "active"
   },
