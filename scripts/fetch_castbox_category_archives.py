@@ -661,6 +661,19 @@ def main():
     if main_path:
         d=json.loads(main_path.read_text(encoding="utf-8"))
         main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"missing_cover_count":sum(1 for item in d.get("items",[]) if not isinstance(item.get("image"),str) or not item.get("image","").startswith("https://")),"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
+    path=OUT/f"{date}.json"
+    previous=None
+    if path.exists():
+        try:
+            previous=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,ValueError,TypeError):
+            previous=None
+    previous_by_id={
+        str(item.get("id")):item
+        for item in (previous or {}).get("categories",[])
+        if isinstance(item,dict) and item.get("id") is not None
+    } if (previous or {}).get("mode")=="full" else {}
+    previous_complete=snapshot_is_complete(previous)
     categories=[]
     known_covers=load_known_covers()
     with sync_playwright() as p:
@@ -669,31 +682,60 @@ def main():
         page=context.new_page();page.set_default_timeout(8000);attach_network_diagnostics(page)
         for c in selected_categories:
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
+            saved_category=previous_by_id.get(meta["id"])
+            saved_subs={str(x.get("id")):x for x in (saved_category or {}).get("subcategories",[]) if isinstance(x,dict)}
+            if saved_category and entry_is_complete(saved_category) and saved_category.get("subcategory_discovery_complete",False) and all(entry_is_complete(x) for x in saved_category.get("subcategories",[])):
+                categories.append(saved_category)
+                print("RESUME: {} already complete; skipping its requests.".format(meta["name"]),flush=True)
+                continue
             discovery_ok=True
-            try:
-                goto_castbox_with_retry(page,meta["url"],timeout=45000);page.wait_for_timeout(3500)
-                subs=discover_subcategories(page,meta)
-                if mode=="pilot": subs=subs[:1] if meta["id"]=="10021" else []
-            except Exception as e:
+            discovery_error=None
+            subs=None
+            for discovery_attempt in range(1,4):
+                try:
+                    goto_castbox_with_retry(page,meta["url"],timeout=45000)
+                    page.wait_for_timeout(3500 + (discovery_attempt-1)*1500)
+                    subs=discover_subcategories(page,meta)
+                    discovery_error=None
+                    break
+                except Exception as e:
+                    discovery_error=e
+                    print("subcategory discovery attempt {}/3 failed for {}: {}".format(discovery_attempt,meta["name"],e),flush=True)
+                    if discovery_attempt<3:
+                        time.sleep(20*discovery_attempt)
+            if discovery_error is not None:
                 discovery_ok=False
-                print(f"discovery failed {meta['name']}: {e}",flush=True);subs=SEEDS.get(meta["id"],[])
+                print("discovery failed {}: {}".format(meta["name"],discovery_error),flush=True)
+                subs=SEEDS.get(meta["id"],[])
                 subs=[{"id":x[0],"name":x[1],"url":x[2],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]} for x in subs]
+            if mode=="pilot": subs=subs[:1] if meta["id"]=="10021" else []
             entry=capture(page,meta,known_covers)
             entry["subcategory_discovery_complete"]=discovery_ok
             entry["subcategory_count"]=len(subs)
             entry["subcategories"]=[]
             for sub in subs:
+                saved_sub=saved_subs.get(str(sub.get("id")))
+                if saved_sub and entry_is_complete(saved_sub):
+                    entry["subcategories"].append(saved_sub)
+                    print("RESUME: {} / {} already complete; skipping its requests.".format(meta["name"],sub["name"]),flush=True)
+                    continue
                 sub_result=capture(page,sub,known_covers)
                 entry["subcategories"].append(sub_result)
             categories.append(entry)
+            checkpoint={
+                "date":date,"mode":mode,
+                "scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books",
+                "country":"ir","source":"https://castbox.fm/categories?country=ir",
+                "captured_at":datetime.now(timezone.utc).isoformat(),
+                "main":main_entry,"categories":categories
+            }
+            if not (previous_complete and not snapshot_is_complete(checkpoint)):
+                temporary=path.with_name(path.name+".tmp")
+                temporary.write_text(json.dumps(checkpoint,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+                temporary.replace(path)
+            print("CHECKPOINT: saved {} of {} selected top-level categories.".format(len(categories),len(selected_categories)),flush=True)
         browser.close()
     payload={"date":date,"mode":mode,"scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books","country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
-    path=OUT/f"{date}.json"
-    previous=None
-    if path.exists():
-        try: previous=json.loads(path.read_text(encoding="utf-8"))
-        except (OSError,ValueError,TypeError): previous=None
-    previous_complete=snapshot_is_complete(previous)
     current_complete=snapshot_is_complete(payload)
     if mode=="pilot" and previous_complete:
         print("PILOT SKIPPED: preserving the already complete full archive for today.",flush=True)
