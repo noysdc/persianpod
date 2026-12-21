@@ -124,3 +124,10 @@
 @media(prefers-reduced-motion:reduce){
   .pp-foot .pp-donate,.pp-foot .pp-side-links a,.pp-foot .pp-side-links button{transition:none}
 }
+
+/* Desktop footer: keep three visible actions balanced; use four columns only
+   when the optional install action is actually present. */
+@media(min-width:601px){
+  .pp-foot .pp-side-links{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pp-foot .pp-side-links:has(> .pp-install:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
