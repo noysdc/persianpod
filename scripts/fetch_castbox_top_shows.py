@@ -210,6 +210,7 @@ def main() -> int:
         "captured_at": datetime.now(timezone.utc).isoformat(),
         "count": len(items),
         "expected_count": TARGET,
+        "missing_cover_count": sum(1 for item in items if not item.get("image")),
         "complete": complete,
         "status": "complete" if complete else "incomplete",
         "steps": steps,
