@@ -12,10 +12,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "حالت دریافت؛ ابتدا آزمایشی اجرا شود"
+        description: "دامنه دریافت رتبه‌بندی‌های کست‌باکس ایران"
         type: choice
         required: true
-        default: pilot
+        default: full
         options:
           - pilot
           - full

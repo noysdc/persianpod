@@ -14,6 +14,8 @@ from fetch_castbox_category_archives import (  # noqa: E402
     sanitize_diagnostic_url,
     signed_top_channels_url,
     summarize_castbox_json,
+    entry_is_complete,
+    snapshot_is_complete,
 )
 
 
@@ -88,6 +90,22 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
             and item["sample"][0]["id"] == "123"
             for item in summary["arrays"]
         ))
+
+    def test_complete_entry_requires_expected_count_and_https_covers(self):
+        entry={"complete":True,"expected_count":2,"items":[{"image":"https://cdn.castbox.fm/a.jpg"},{"image":"https://cdn.castbox.fm/b.jpg"}]}
+        self.assertTrue(entry_is_complete(entry))
+        entry["items"][1]["image"]=""
+        self.assertFalse(entry_is_complete(entry))
+        entry["items"]=[{"image":"https://cdn.castbox.fm/a.jpg"}]
+        self.assertFalse(entry_is_complete(entry))
+
+    def test_snapshot_completeness_requires_all_categories_and_discovery(self):
+        item=lambda: {"image":"https://cdn.castbox.fm/a.jpg"}
+        entry=lambda: {"complete":True,"expected_count":1,"items":[item()]}
+        snapshot={"mode":"full","main":entry(),"categories":[dict(entry(),subcategory_discovery_complete=True,subcategories=[]) for _ in range(19)]}
+        self.assertTrue(snapshot_is_complete(snapshot))
+        snapshot["categories"][0]["subcategory_discovery_complete"]=False
+        self.assertFalse(snapshot_is_complete(snapshot))
 
     def test_page_key_ignores_tracking_timestamp_but_keeps_pagination(self):
         a = "https://castbox.fm/categories/Arts-10021?country=ir&limit=55&skip=55&_t=one"
