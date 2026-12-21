@@ -2,7 +2,7 @@
 layout: default
 title: تازه‌ها؛ آخرین قسمت‌های پادکست‌های فارسی
 permalink: /new/
-description: فهرست زنده‌ی پادکست‌های فارسی بر اساس زمان انتشار آخرین قسمت؛ هر پادکستی قسمت تازه منتشر کند به صدر فهرست می‌آید.
+description: فهرست زنده‌ی پادکست‌های فارسی و آرشیو رتبه‌بندی روزانه‌ی کست‌باکس ایران.
 styles: [/assets/css/pp-dir.css, /assets/css/pp-new.css, /assets/css/pp-castbox.css]
 scripts: [/assets/js/pp-new.js, /assets/js/pp-castbox.js]
 ---
@@ -24,20 +24,28 @@ scripts: [/assets/js/pp-new.js, /assets/js/pp-castbox.js]
   <section id="nw-castbox-panel" class="nw-castbox-panel" hidden aria-labelledby="nw-castbox-heading">
     <div class="nw-castbox-intro">
       <h2 id="nw-castbox-heading">رتبه‌بندی روزانه‌ی پادکست‌ها در کست‌باکس</h2>
-      <p>این فهرست مستقیماً از بخش Top Shows کست‌باکس برای کشور ایران دریافت می‌شود. رتبه و ترتیب نمایش متعلق به کست‌باکس است؛ دسته‌بندی‌ها و رتبه‌بندی داخلی پرشین‌پاد در آن اعمال نمی‌شود.</p>
-      <a href="https://castbox.fm/categories/Top-Shows-0?country=ir" target="_blank" rel="noopener noreferrer">مشاهده‌ی منبع در کست‌باکس</a>
+      <p>فهرست اصلی Top Shows و رتبه‌بندی مستقل دسته‌ها و زیر‌دسته‌ها. این داده‌ها مستقیماً از صفحات عمومی کست‌باکس برای کشور ایران آرشیو می‌شوند و دسته‌بندی داخلی پرشین‌پاد در آن‌ها دخالتی ندارد.</p>
+      <a href="https://castbox.fm/categories/0?country=ir" target="_blank" rel="noopener noreferrer">مشاهده‌ی منبع فهرست اصلی در کست‌باکس</a>
     </div>
     <div class="nw-castbox-tools">
       <label>روز آرشیو
         <select id="nw-castbox-date" aria-label="انتخاب روز آرشیو" disabled><option>در حال دریافت…</option></select>
       </label>
+      <label>دسته‌بندی
+        <select id="nw-castbox-category" aria-label="انتخاب دسته‌بندی" disabled><option value="">همه‌ی دسته‌ها / فهرست اصلی</option></select>
+      </label>
+      <label>زیر‌دسته
+        <select id="nw-castbox-subcategory" aria-label="انتخاب زیر‌دسته" disabled><option value="">همه‌ی زیر‌دسته‌ها</option></select>
+      </label>
       <label class="nw-castbox-search">جست‌وجو
         <input id="nw-castbox-search" type="search" placeholder="نام پادکست یا سازنده…" autocomplete="off">
       </label>
-      <button type="button" id="nw-castbox-download" disabled>دانلود Markdown</button>
+      <button type="button" id="nw-castbox-download" disabled>دانلود همین فهرست · Markdown</button>
+      <button type="button" id="nw-castbox-download-all" disabled>دانلود آرشیو کامل · همه‌ی دسته‌ها و زیر‌دسته‌ها</button>
     </div>
     <p id="nw-castbox-status" class="nw-castbox-status" role="status" aria-live="polite">در حال بارگذاری آرشیو…</p>
     <ol id="nw-castbox-list" class="nw-castbox-list"></ol>
+    <p class="nw-castbox-footnote">دانلود فقط از آرشیو ذخیره‌شده در سایت ساخته می‌شود و درخواست تازه‌ای به کست‌باکس نمی‌فرستد. رتبه‌بندی تکراری یک پادکست در دسته‌های مختلف حفظ می‌شود؛ فهرست‌های ناقص نیز در خروجی با وضعیت مشخص می‌شوند.</p>
   </section>
 </section>
-<script>window.PP_NEW_URL = "{{ '/new.json' | relative_url }}"; window.PP_STATS_RAW = "{{ site.rss_stats_raw }}"; window.PP_CASTBOX_INDEX = "{{ '/assets/data/castbox-top-shows/index.json' | relative_url }}";</script>
+<script>window.PP_NEW_URL = "{{ '/new.json' | relative_url }}"; window.PP_STATS_RAW = "{{ site.rss_stats_raw }}"; window.PP_CASTBOX_INDEX = "{{ '/assets/data/castbox-top-shows/index.json' | relative_url }}"; window.PP_CASTBOX_CATEGORIES = "{{ '/assets/data/castbox-top-shows/categories.json' | relative_url }}";</script>
