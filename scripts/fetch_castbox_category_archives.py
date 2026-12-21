@@ -24,6 +24,30 @@ SEEDS={
 }
 def clean(s): return re.sub(r"\s+"," ",s or "").strip()
 
+def entry_is_complete(entry):
+    """A ranking is complete only when it has the target count and every item has an HTTPS cover."""
+    if not isinstance(entry, dict) or not entry.get("complete"):
+        return False
+    items=entry.get("items") or []
+    expected=int(entry.get("expected_count") or TARGET)
+    if len(items)<expected:
+        return False
+    return all(isinstance(item,dict) and isinstance(item.get("image"),str) and item["image"].startswith("https://") for item in items)
+
+def snapshot_is_complete(snapshot):
+    """Validate the full daily snapshot before allowing it to replace a complete archive."""
+    if not isinstance(snapshot,dict) or snapshot.get("mode")!="full" or not entry_is_complete(snapshot.get("main")):
+        return False
+    categories=snapshot.get("categories") or []
+    if len(categories)!=19:
+        return False
+    for category in categories:
+        if not entry_is_complete(category) or not category.get("subcategory_discovery_complete",False):
+            return False
+        if not all(entry_is_complete(sub) for sub in category.get("subcategories",[])):
+            return False
+    return True
+
 def sanitize_diagnostic_url(url):
     """Keep pagination inputs visible while redacting nonce/auth-like query values."""
     from urllib.parse import parse_qsl
@@ -343,7 +367,9 @@ def capture_via_api(page, meta, result, known_covers=None):
             channel_url=api_channel_url(raw_item,cid)
             image=(raw_item.get("https_cover_url") or raw_item.get("big_cover_url")
                    or raw_item.get("small_cover_url") or raw_item.get("cover_url") or "")
-            if not isinstance(image,str) or not image.startswith(("https://","http://")):
+            if isinstance(image,str) and image.startswith("http://"):
+                image="https://"+image[7:]
+            if not isinstance(image,str) or not image.startswith("https://"):
                 image=""
             found[cid]={
                 "rank":len(found)+1,
@@ -554,7 +580,7 @@ def main():
     main_entry=None
     if main_path:
         d=json.loads(main_path.read_text(encoding="utf-8"))
-        main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
+        main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"missing_cover_count":sum(1 for item in d.get("items",[]) if not isinstance(item.get("image"),str) or not item.get("image","").startswith("https://")),"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
     categories=[]
     known_covers=load_known_covers()
     with sync_playwright() as p:
@@ -582,7 +608,20 @@ def main():
             categories.append(entry)
         browser.close()
     payload={"date":date,"mode":mode,"scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books","country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
-    path=OUT/f"{date}.json";path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    path=OUT/f"{date}.json"
+    previous=None
+    if path.exists():
+        try: previous=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,ValueError,TypeError): previous=None
+    previous_complete=snapshot_is_complete(previous)
+    current_complete=snapshot_is_complete(payload)
+    if mode=="pilot" and previous_complete:
+        print("PILOT SKIPPED: preserving the already complete full archive for today.",flush=True)
+        return 0
+    if mode=="full" and not current_complete and previous_complete:
+        print("ERROR: full capture was incomplete; preserving the existing complete archive.",file=sys.stderr,flush=True)
+        return 3
+    path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     from datetime import timedelta
     cutoff=datetime.now(timezone.utc).date()-timedelta(days=29)
     for old in OUT.glob("20??-??-??.json"):
@@ -593,7 +632,7 @@ def main():
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
             x=json.loads(f.read_text(encoding="utf-8"))
-            complete=x.get("mode")=="full" and bool(x.get("main",{}).get("complete")) and len(x.get("categories",[]))==19 and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
+            complete=snapshot_is_complete(x)
             snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":complete,"status":"complete" if complete else "incomplete"})
         except Exception: pass
     (OUT/"index.json").write_text(json.dumps({"country":"ir","retention_days":30,"snapshots":snapshots},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -603,7 +642,7 @@ def main():
     if mode=="full" and len(categories)!=19:
         print("ERROR: full archive did not process all 19 top-level categories.",file=sys.stderr)
         return 2
-    incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not x.get("complete")]
+    incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not entry_is_complete(x)]
     undiscovered=[c["name"] for c in categories if not c.get("subcategory_discovery_complete",False)]
     if incomplete or undiscovered:
         print(f"ERROR: {mode} archive remains incomplete: {len(incomplete)} ranking lists below {TARGET}; subcategory discovery failures={len(undiscovered)}.",file=sys.stderr)
