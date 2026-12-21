@@ -6,6 +6,8 @@ on:
       - "assets/js/pp-castbox.js"
       - "assets/data/castbox-top-shows/categories.json"
       - "scripts/fetch_castbox_category_archives.py"
+      - "scripts/fetch_castbox_top_shows.py"
+      - "tests/test_castbox_archive_helpers.py"
       - ".github/workflows/castbox-category-archive.yml"
       - ".github/workflows/validate-castbox-category.yml"
   push:
@@ -31,8 +33,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Install Python test dependency
+        run: pip install playwright
       - name: Validate Python syntax
-        run: python -m py_compile scripts/fetch_castbox_category_archives.py
+        run: python -m py_compile scripts/fetch_castbox_category_archives.py scripts/fetch_castbox_top_shows.py
+      - name: Run Castbox archive regression tests
+        run: python -m unittest discover -s tests -p "test_castbox_archive_helpers.py" -v
       - name: Validate JavaScript syntax
         run: node --check assets/js/pp-castbox.js
       - name: Validate category manifest JSON
