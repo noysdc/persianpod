@@ -33,85 +33,197 @@ def discover_subcategories(page,parent):
             href=urljoin(page.url,a.get_attribute("href") or "")
             cid=category_id(href)
             name=clean(a.inner_text(timeout=700))
-            if not cid or cid==str(parent["id"]) or cid in main_ids or not name: continue
+            if not cid or cid=="0" or cid==str(parent["id"]) or cid in main_ids or not name: continue
             if "country=" in href and "country=ir" not in href: continue
             if "country=ir" not in href: href += ("&" if "?" in href else "?") + "country=ir"
             if cid not in found:
                 found[cid]={"id":cid,"name":name,"url":href.split("#")[0],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
     except Exception as e: raise RuntimeError(f"subcategory discovery failed for {parent['id']}: {e}") from e
+    ordered={}
     for cid,name,url in SEEDS.get(str(parent["id"]),[]):
-        found[cid]={"id":cid,"name":name,"url":url,"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
-    return sorted(found.values(),key=lambda x:x["name"])
+        ordered[cid]={"id":cid,"name":name,"url":url,"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]}
+    for cid,item in found.items():
+        if cid!="0" and cid not in ordered:
+            ordered[cid]=item
+    return list(ordered.values())
 def cards(page):
     return page.evaluate("""() => {
-      const seen=new Set(),out=[];
-      for(const a of document.querySelectorAll('a[href*="/channel/"]')){
-        const href=a.href||'',title=(a.innerText||a.textContent||'').trim();
-        if(!href.startsWith('https://castbox.fm/channel/')||!title||seen.has(href))continue;
-        seen.add(href);let node=a,chosen=a.parentElement;
-        for(let n=0;n<7&&node.parentElement;n++){node=node.parentElement;const t=(node.innerText||'').trim();if(t.length<1000&&t.includes(title)){chosen=node;if(/^\\s*\\d{1,3}\\b/m.test(t))break;}}
-        const lines=(chosen?.innerText||title).split('\\n').map(x=>x.trim()).filter(Boolean);
-        let image='';let probe=a;
-        for(let d=0;d<8&&probe;d++,probe=probe.parentElement){
-          const im=[...probe.querySelectorAll('img')].find(x=>[x.currentSrc,x.getAttribute('src'),x.getAttribute('data-src'),x.getAttribute('data-original'),x.getAttribute('data-lazy-src')].some(v=>v&&!/^(data:|about:)/i.test(v)));
-          if(im){image=im.currentSrc||im.getAttribute('src')||im.getAttribute('data-src')||im.getAttribute('data-original')||im.getAttribute('data-lazy-src')||'';if(image)break;}
+      const clean = value => (value || '').replace(/\s+/g, ' ').trim();
+      const channelSelector = 'a[href*="/channel/"]';
+      const absolute = value => {
+        if (!value) return '';
+        try {
+          const url = new URL(value, location.href);
+          return /^https?:$/.test(url.protocol) ? url.href : '';
+        } catch (_) { return ''; }
+      };
+      const srcsetBest = value => {
+        if (!value) return '';
+        const choices = value.split(',').map(part => {
+          const bits = part.trim().split(/\s+/);
+          const descriptor = bits[1] || '1x';
+          const n = parseFloat(descriptor) || 1;
+          return {url: bits[0], score: descriptor.endsWith('w') ? n : n * 1000};
+        }).filter(x => x.url);
+        choices.sort((a,b) => b.score-a.score);
+        return choices.length ? choices[0].url : '';
+      };
+      const imageFrom = node => {
+        if (!node) return '';
+        const imgs = [...node.querySelectorAll('img')];
+        const ranked = imgs.map(img => {
+          const raw = img.currentSrc || img.getAttribute('src') ||
+            img.getAttribute('data-src') || img.getAttribute('data-original') ||
+            img.getAttribute('data-lazy-src') || img.getAttribute('data-lazy') ||
+            srcsetBest(img.getAttribute('srcset'));
+          const url = absolute(raw);
+          if (!url || /placeholder|avatar-default|logo-default/i.test(url)) return null;
+          const w = img.naturalWidth || img.width || parseInt(img.getAttribute('width') || '0',10);
+          const h = img.naturalHeight || img.height || parseInt(img.getAttribute('height') || '0',10);
+          const ratio = w && h ? Math.min(w,h)/Math.max(w,h) : 0;
+          const meta = ((img.alt || '')+' '+(img.className || '')+' '+(img.getAttribute('title') || '')).toLowerCase();
+          let score = 0;
+          if (/cover|podcast|channel|artwork/.test(meta)) score += 5;
+          if (ratio >= 0.75) score += 3;
+          if (w >= 60 && h >= 60) score += 2;
+          if (img.closest('a[href*="/channel/"]')) score += 2;
+          if (img.closest('a[href*="/episode/"]')) score -= 5;
+          return {url,score};
+        }).filter(Boolean).sort((a,b)=>b.score-a.score);
+        if (ranked.length) return ranked[0].url;
+        for (const el of [node,...node.querySelectorAll('*')]) {
+          const bg = getComputedStyle(el).backgroundImage || '';
+          const match = bg.match(/url\(["']?(.*?)["']?\)/i);
+          if (match) {
+            const url = absolute(match[1]);
+            if (url && !/placeholder|avatar-default|logo-default/i.test(url)) return url;
+          }
         }
-        out.push({href,title,creator:lines.find(x=>x!==title&&!/^\\d{1,3}$/.test(x)&&!/more podcast|top shows/i.test(x))||'',image});
-      }return out;
+        return '';
+      };
+      const out = [], seen = new Set();
+      for (const a of document.querySelectorAll(channelSelector)) {
+        const href = absolute(a.href || a.getAttribute('href') || '');
+        const title = clean(a.innerText || a.textContent || '');
+        if (!href || !href.startsWith('https://castbox.fm/channel/') || !title || seen.has(href)) continue;
+        seen.add(href);
+        let best = a.parentElement, imageNode = null;
+        let probe = a;
+        for (let depth=0; depth<9 && probe; depth++, probe=probe.parentElement) {
+          const links = [...probe.querySelectorAll(channelSelector)].filter(x => absolute(x.href || x.getAttribute('href') || '').startsWith('https://castbox.fm/channel/'));
+          if (links.length !== 1) continue;
+          if (!best) best = probe;
+          if (imageFrom(probe)) { imageNode = probe; best = probe; break; }
+        }
+        const card = imageNode || best || a.parentElement || a;
+        const lines = clean(card.innerText || title).split('\n').map(clean).filter(Boolean);
+        const creator = lines.find(x => x !== title && !/^\d{1,3}$/.test(x) && !/more podcast|top shows/i.test(x)) || '';
+        out.push({href,title,creator,lines,image:imageFrom(card)});
+      }
+      return out;
     }""") or []
-def click_more(page):
-    before={x["href"] for x in cards(page)}
+def page_key(url):
+    from urllib.parse import parse_qsl, urlencode
+    p=urlparse(url)
+    query=sorted((k,v) for k,v in parse_qsl(p.query,keep_blank_values=True) if k not in {"_t","timestamp"})
+    return p.path+"?"+urlencode(query)
+
+def more_podcast_href(page, expected_id):
     try:
-        loc=page.get_by_text(re.compile(r"more\s+podcast",re.I)).first
-        if not loc.is_visible(): return False
-        href=loc.get_attribute("href")
-        old=page.url
-        if href:
-            target=urljoin(page.url,href)
-            p=urlparse(target)
-            if p.netloc not in ("castbox.fm","www.castbox.fm") or not p.path.startswith("/categories/"): return False
-            if target!=old:
-                page.goto(target,wait_until="domcontentloaded",timeout=30000)
-            else: loc.click(timeout=4000)
-        else: loc.click(timeout=4000)
-        try: page.wait_for_function("""old => location.href!==old || [...document.querySelectorAll('a[href*="/channel/"]')].length>0""",arg=old,timeout=7000)
-        except PlaywrightTimeoutError: pass
-        page.wait_for_timeout(WAIT_MS)
-        after={x["href"] for x in cards(page)}
-        return len(after)>len(before) or page.url!=old
-    except Exception: return False
+        return page.evaluate("""(expectedId) => {
+          const visible = el => {
+            const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+            return r.width>0 && r.height>0 && s.visibility!=='hidden' && s.display!=='none';
+          };
+          for (const a of document.querySelectorAll('a[href]')) {
+            if (!visible(a) || !/more\\s+podcast/i.test((a.innerText||a.textContent||'').trim())) continue;
+            try {
+              const u=new URL(a.href,location.href);
+              const m=u.pathname.match(/\\/categories\\/(?:[^/?#]*-)?(\\d+)(?:[/?#]|$)/);
+              if (!m || m[1]!==String(expectedId) || u.searchParams.get('country')!=='ir') continue;
+              if (!u.searchParams.has(
 def capture(page,meta):
     url=meta["url"]
     result={k:meta[k] for k in ("id","name","url")}
-    result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0})
+    result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
     try:
-        page.goto(url,wait_until="domcontentloaded",timeout=45000);page.wait_for_timeout(1800)
+        page.goto(url,wait_until="domcontentloaded",timeout=45000)
+        page.wait_for_timeout(1500)
         if "country=ir" not in page.url: raise RuntimeError("Iran country filter missing")
         found={}
+        visited=set()
         stable=0
         for step in range(1,MAX_STEPS+1):
             result["steps"]=step
+            current=page.url
+            key=page_key(current)
+            if key not in visited:
+                visited.add(key)
+                result["pages_visited"].append(current)
             for c in cards(page):
                 href=c["href"].split("#",1)[0]
                 if href not in found:
-                    found[href]={"rank":len(found)+1,"title":clean(c["title"]),"creator":clean(c["creator"]),"image":c["image"],"url":href}
+                    found[href]={"rank":len(found)+1,"title":clean(c["title"]),"creator":clean(c.get("creator","")),"image":c.get("image",""),"url":href}
             if len(found)>=TARGET: break
             before=len(found)
-            if click_more(page): continue
-            page.evaluate("""()=>{for(const el of document.querySelectorAll('body *')){const s=getComputedStyle(el);if(/auto|scroll/.test(s.overflowY)&&el.scrollHeight>el.clientHeight+80)el.scrollTop=el.scrollHeight;}window.scrollTo(0,document.body.scrollHeight);}""")
+            next_href=more_podcast_href(page,meta["id"])
+            if next_href:
+                next_key=page_key(next_href)
+                if next_key not in visited:
+                    print(f"{meta['name']}: pagination {len(visited)} -> {next_href}",flush=True)
+                    page.goto(next_href,wait_until="domcontentloaded",timeout=45000)
+                    page.wait_for_timeout(1500)
+                    if "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
+                        raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
+                    after_urls={x["href"] for x in cards(page)}
+                    new_count=len(after_urls-set(found))
+                    if new_count:
+                        stable=0
+                        continue
+                    print(f"{meta['name']}: next public page yielded no new channels; stopping safely.",flush=True)
+                    break
+            if click_more_button(page):
+                stable=0
+                continue
+            page.evaluate("""()=>{window.scrollTo(0,document.body.scrollHeight);for(const el of document.querySelectorAll('body *')){const s=getComputedStyle(el);if(/auto|scroll/.test(s.overflowY)&&el.scrollHeight>el.clientHeight+80)el.scrollTop=el.scrollHeight;}}""")
             page.wait_for_timeout(WAIT_MS)
-            if len(found)==before: stable+=1
+            after=len({x["href"] for x in cards(page)})
+            if after<=before: stable+=1
             else: stable=0
-            if stable>=5: break
+            if stable>=3: break
         result["items"]=list(found.values())[:TARGET]
         result["count"]=len(result["items"])
         result["complete"]=result["count"]>=TARGET
         result["status"]="complete" if result["complete"] else "incomplete"
+        # Recover only missing covers from each podcast's own public channel page.
+        if result["items"]:
+            image_page=page.context.new_page()
+            image_page.set_default_timeout(8000)
+            for item in result["items"]:
+                if item.get("image"): continue
+                try:
+                    image_page.goto(item["url"],wait_until="domcontentloaded",timeout=20000)
+                    image_page.wait_for_timeout(350)
+                    recovered=image_page.evaluate("""() => {
+                      const valid=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(_){return ''}};
+                      for(const sel of ['meta[property="og:image"]','meta[name="twitter:image"]','meta[property="twitter:image"]']) {
+                        const el=document.querySelector(sel),u=el&&valid(el.content);if(u)return u;
+                      }
+                      const imgs=[...document.querySelectorAll('img')].map(x=>({u:valid(x.currentSrc||x.getAttribute('src')||x.getAttribute('data-src')||x.getAttribute('data-original')||''),w:x.naturalWidth||x.width||0,h:x.naturalHeight||x.height||0,alt:(x.alt||'').toLowerCase()})).filter(x=>x.u&&!/placeholder|avatar-default/i.test(x.u));
+                      imgs.sort((a,b)=>(b.w>=60&&b.h>=60?2:0)+(b.w&&b.h&&Math.min(b.w,b.h)/Math.max(b.w,b.h)>.7?2:0)-(a.w>=60&&a.h>=60?2:0)-(a.w&&a.h&&Math.min(a.w,a.h)/Math.max(a.w,a.h)>.7?2:0));
+                      return imgs.length?imgs[0].u:'';
+                    }""")
+                    if recovered: item["image"]=recovered
+                except Exception as e:
+                    print(f"cover recovery failed for {item['url']}: {e}",flush=True)
+            image_page.close()
+        result["missing_cover_count"]=sum(1 for x in result["items"] if not x.get("image"))
     except Exception as e:
         result["error"]=str(e)
         print(f"capture failed {meta['name']}: {e}",flush=True)
-    print(f"{meta['name']}: {result['count']}/{TARGET} complete={result['complete']}",flush=True)
+    print(f"{meta['name']}: {result['count']}/{TARGET} complete={result['complete']} pages={len(result['pages_visited'])} missing_covers={result['missing_cover_count']}",flush=True)
     return result
+
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
     manifest=json.loads(MANIFEST.read_text(encoding="utf-8"))
