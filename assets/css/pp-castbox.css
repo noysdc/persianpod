@@ -114,3 +114,23 @@
  .nw-castbox-tools #nw-castbox-download,.nw-castbox-tools #nw-castbox-download-all{grid-column:auto;width:100%;min-height:50px}
  .nw-castbox-footnote{font-size:.8rem}
 }
+
+/* Download controls: two balanced rows on desktop, compact stacking on smaller screens. */
+@media(min-width:901px){
+  .nw-castbox-tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .nw-castbox-tools #nw-castbox-download,
+  .nw-castbox-tools #nw-castbox-download-all{grid-column:span 2;min-width:0}
+}
+@media(min-width:641px) and (max-width:900px){
+  .nw-castbox-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nw-castbox-tools #nw-castbox-download,
+  .nw-castbox-tools #nw-castbox-download-all{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .nw-castbox-tools{grid-template-columns:minmax(0,1fr);gap:9px;padding:11px}
+  .nw-castbox-tools #nw-castbox-download,
+  .nw-castbox-tools #nw-castbox-download-all{
+    grid-column:1/-1;width:100%;min-height:50px;padding:11px 14px;
+    line-height:1.65;white-space:normal;overflow-wrap:anywhere;
+  }
+}
