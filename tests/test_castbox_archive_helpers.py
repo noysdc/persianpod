@@ -5,12 +5,14 @@ from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from fetch_castbox_category_archives import (  # noqa: E402
+    api_channel_url,
     category_id,
     is_subcategory_id,
     page_key,
     request_page_url,
     request_target_page_url,
     sanitize_diagnostic_url,
+    signed_top_channels_url,
     summarize_castbox_json,
 )
 
@@ -51,6 +53,25 @@ class CastboxArchiveHelpersTest(unittest.TestCase):
         self.assertEqual(query["web"], ["1"])
         self.assertEqual(query["m"], ["[redacted]"])
         self.assertEqual(query["n"], ["[redacted]"])
+
+    def test_signed_top_channels_url_uses_castbox_nonce_and_page_parameters(self):
+        url = signed_top_channels_url("10021", "ir", 20, 70, stamp="20261221")
+        query = parse_qs(urlparse(url).query)
+        self.assertEqual(query["category_id"], ["10021"])
+        self.assertEqual(query["country"], ["ir"])
+        self.assertEqual(query["skip"], ["20"])
+        self.assertEqual(query["limit"], ["70"])
+        self.assertEqual(query["m"], ["20261221"])
+        self.assertEqual(query["n"], ["e72ad7096afc8344077975c6ff9a5f11"])
+
+    def test_api_channel_url_prefers_castbox_link_and_can_build_id_link(self):
+        self.assertEqual(
+            api_channel_url({"link": "https://castbox.fm/channel/example-id123"}, "123"),
+            "https://castbox.fm/channel/example-id123",
+        )
+        generated = api_channel_url({"title": "آزمایش پادکست"}, "456")
+        self.assertTrue(generated.startswith("https://castbox.fm/channel/"))
+        self.assertTrue(generated.endswith("-id456"))
 
     def test_json_summary_reports_channel_array_count_and_sample(self):
         summary = summarize_castbox_json({
