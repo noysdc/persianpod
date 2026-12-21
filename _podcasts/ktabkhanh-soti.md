@@ -27,9 +27,9 @@ published: true
 کتابخانه صوتی راتا، هر هفته سه‌شنبه‌ها و پنج‌شنبه‌ها یک کتاب صوتی را منتشر می‌کند. کتاب‌ها با اجازه‌ ناشر منتشر می‌شود و می‌توانید آن را به صورت قانونی گوش دهید. تماس برای اطلاعات بیشتر:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
+- [آنجا که تمام می‌شود، پیدایم کن (بخش نهم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-nhm--76262904){:target="_blank" rel="noopener"}
 - [آنجا که تمام می‌شود، پیدایم کن (بخش هشتم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-hshtm--76281064){:target="_blank" rel="noopener"}
 - [آنجا که تمام می‌شود، پیدایم کن (بخش هفتم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-hftm--76281008){:target="_blank" rel="noopener"}
-- [آنجا که تمام می‌شود، پیدایم کن (بخش ششم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-shshm--76262679){:target="_blank" rel="noopener"}
 
 ---
 
