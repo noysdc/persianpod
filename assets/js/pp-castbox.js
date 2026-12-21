@@ -28,7 +28,7 @@
     if(!searchFiltered.length)list.innerHTML='<li class="nw-castbox-empty">'+(entry?"موردی برای نمایش پیدا نشد.":"برای این انتخاب هنوز آرشیوی ثبت نشده است.")+'</li>';
     var count=selectedItems.length,complete=!!(entry&&entry.complete);
     status.textContent=entry?(entry.name||"فهرست اصلی")+" · "+fa(count)+" رکورد · "+(complete?"کامل":"ناقص / در انتظار تکمیل")+" · "+dateEl.value+(q?" · "+fa(searchFiltered.length)+" نتیجه از جست‌وجو":""):"برای این تاریخ و دسته داده‌ای ثبت نشده است.";
-    oneBtn.disabled=!count;allBtn.disabled=!(archive&&((archive.main&&archive.main.items&&archive.main.items.length)||(archive.categories||[]).length));
+    oneBtn.disabled=!count;allBtn.disabled=!(archive&&(archive.categories||[]).length);
   }
   function categoryChange(){var c=(archive&&archive.categories||[]).find(function(x){return String(x.id)===String(catEl.value);});var seeded=allCategories().find(function(x){return String(x.id)===String(catEl.value);});var subs=c&&c.subcategories&&c.subcategories.length?c.subcategories:(seeded&&seeded.subcategories||[]);options(subEl,subs,"همه‌ی زیر‌دسته‌ها");subEl.disabled=!catEl.value||!subs.length;renderSelection();}
   function tableFor(entry,heading){var items=Array.isArray(entry.items)?entry.items:[];var out=["## "+heading,"","- تعداد ثبت‌شده: "+items.length,"- تعداد مورد انتظار: "+(entry.expected_count||"نامشخص"),"- وضعیت: "+(entry.complete?"کامل":"ناقص"),"","| رتبه | پادکست | سازنده / ناشر | لینک |","|---:|---|---|---|"];items.forEach(function(x){function cell(v){return String(v||"").replace(/[|\r\n]/g," ").trim();}out.push("| "+(x.rank||"")+" | "+cell(x.title)+" | "+cell(x.creator)+" | [مشاهده]("+safeUrl(x.url)+") |");});return out.join("\n");}
