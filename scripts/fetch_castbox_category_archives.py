@@ -60,7 +60,7 @@ def attach_network_diagnostics(page):
     count={"events":0}
     def relevant(url):
         p=urlparse(url)
-        return p.hostname and p.hostname.endswith("castbox.fm") and ("/data/" in p.path or "/categories/" in p.path or "top_channels" in p.path)
+        return (p.hostname == "castbox.fm" or (p.hostname or "").endswith(".castbox.fm")) and ("/data/" in p.path or "/categories/" in p.path or "top_channels" in p.path)
     def on_request(request):
         if not relevant(request.url) or count["events"]>=120: return
         key=("request",request.url)
