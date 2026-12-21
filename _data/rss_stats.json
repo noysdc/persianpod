@@ -51491,21 +51491,26 @@
     "status": "inactive"
   },
   "iran-nameh": {
-    "avg_gap_days": 2.8,
-    "avg_length": 26,
-    "episodes": 9,
-    "eps_365": 9,
-    "eps_90": 9,
+    "avg_gap_days": 3.7,
+    "avg_length": 24,
+    "episodes": 10,
+    "eps_365": 10,
+    "eps_90": 10,
     "first_at": "2026-11-17",
     "first_year": 1405,
-    "last": "1405/09/19",
-    "last_at": "2026-12-10T16:19:07Z",
-    "last_link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/5f7117c2-ad51-4828-bf7a-41b370e86e8b/play.mp3?v=1",
-    "last_title": "وایکینگ‌ها در ایران | راز گنج‌های ساسانی در شمال اروپا",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T08:28:31Z",
+    "last_link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/9c66168b-295d-46f4-9e51-452edf029296/play.mp3?v=1",
+    "last_title": "اطلاعیه مهم - لطفا کانال جدید ایران نامه رو دنبال کنید!",
     "max_length": 42,
-    "median_length": 26,
-    "min_length": 15,
+    "median_length": 25,
+    "min_length": 3,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/9c66168b-295d-46f4-9e51-452edf029296/play.mp3?v=1",
+        "at": "2026-12-21T08:28:31Z",
+        "t": "اطلاعیه مهم - لطفا کانال جدید ایران نامه رو دنبال کنید!"
+      },
       {
         "a": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/5f7117c2-ad51-4828-bf7a-41b370e86e8b/play.mp3?v=1",
         "at": "2026-12-10T16:19:07Z",
@@ -51546,15 +51551,14 @@
         "at": "2026-11-19T18:56:14Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/7d4bec43-e204-4037-88c9-1dd4917a1f7e/artwork.jpg?v=1",
         "t": "بومیان ایران پیش از آریایی‌ها | قسمت  سوم  پادکست ایران نامه"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/ac61bd97-0a59-4d12-b31a-05348c3d94d7/play.mp3?v=1",
-        "at": "2026-11-18T14:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/ac61bd97-0a59-4d12-b31a-05348c3d94d7/artwork.jpg?v=1",
-        "t": "قسمت دوم ایران‌نامه | چرا عرب نشدیم؟ راز بقای هویت ایران"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T08:28:31Z",
+        "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/9c66168b-295d-46f4-9e51-452edf029296/play.mp3?v=1",
+        "title": "اطلاعیه مهم - لطفا کانال جدید ایران نامه رو دنبال کنید!"
+      },
       {
         "at": "2026-12-10T16:19:07Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/5f7117c2-ad51-4828-bf7a-41b370e86e8b/artwork.jpg?v=1",
@@ -51566,11 +51570,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/episodes/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c66fec6c-e0fa-47b4-9c52-8137632fe6d0/play.mp3?v=1",
         "title": "مومیایی‌های ارگ بم | راز پنهان در دیوارهای خشتی"
-      },
-      {
-        "at": "2026-11-27T04:30:00Z",
-        "link": "https://play.rabt.host/podcast/25711ad9-bfa1-4726-81e8-df0e989e78dd/episode/c23446e1-2664-404c-ac91-bcb7d73490d1/play.mp3?v=1",
-        "title": "برده ایتالیایی که ملکه اشکانی شد | قسمت هفتم ایران نامه"
       }
     ],
     "recent_30d": [
@@ -51585,7 +51584,7 @@
       0,
       0,
       4,
-      5
+      6
     ],
     "status": "active"
   },
@@ -75379,7 +75378,7 @@
       }
     ],
     "recent_30d": [
-      26,
+      25,
       28,
       29,
       28,
@@ -104204,7 +104203,7 @@
     "avg_length": 18,
     "episodes": 177,
     "eps_365": 80,
-    "eps_90": 42,
+    "eps_90": 41,
     "first_at": "2024-06-09",
     "first_year": 1403,
     "last": "1405/09/21",
@@ -104293,8 +104292,8 @@
       0,
       7,
       13,
-      17,
-      22,
+      18,
+      21,
       11,
       9
     ],
@@ -152134,21 +152133,26 @@
     "status": "stopped"
   },
   "slh-dron": {
-    "avg_gap_days": 7.2,
+    "avg_gap_days": 7.1,
     "avg_length": 29,
     "episodes": 200,
-    "eps_365": 51,
-    "eps_90": 9,
-    "first_at": "2020-03-23",
+    "eps_365": 52,
+    "eps_90": 10,
+    "first_at": "2020-03-25",
     "first_year": 1399,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T18:30:00Z",
-    "last_link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b5%d8%b1%d9%86%d8%ac%d9%90-%d9%86%d8%b1%d8%b3%db%8c%d8%af%d9%86%d8%9b%d9%88%d9%82%d8%aa%db%8c/",
-    "last_title": "اپیزود ۲۲۵ - رنجِ نرسیدن؛ وقتی نمی‌تونی چیزی رو که می‌خوای داشته باشی",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T08:28:07Z",
+    "last_link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b6-%d8%af%d8%b1-%d8%a8%d8%a7%d8%a8-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7/",
+    "last_title": "اپیزود ۲۲۶ - در باب شب یلدا",
     "max_length": 77,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://mcdn.podbean.com/mf/web/qt7umjpqiqhfxknc/226-solhedaroon.mp3",
+        "at": "2026-12-21T08:28:07Z",
+        "t": "اپیزود ۲۲۶ - در باب شب یلدا"
+      },
       {
         "a": "https://mcdn.podbean.com/mf/web/bs5fzp8psk4sairi/225-solhedaroon.mp3",
         "at": "2026-12-18T18:30:00Z",
@@ -152183,14 +152187,14 @@
         "a": "https://mcdn.podbean.com/mf/web/2qy5wtx5zmdaxayt/Moghaser-nisti.m4a",
         "at": "2026-10-07T08:34:28Z",
         "t": "صلح درون در یوتیوب - تو مقصر نیستی"
-      },
-      {
-        "a": "https://mcdn.podbean.com/mf/web/286bcx7ucavgc8d5/221-solhedaroon.m4a",
-        "at": "2026-09-29T08:07:06Z",
-        "t": "اپیزود ۲۲۱ - انرژی حیات و انعطاف پذیری ضامن ادامه بقای ماست"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T08:28:07Z",
+        "link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b6-%d8%af%d8%b1-%d8%a8%d8%a7%d8%a8-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7/",
+        "title": "اپیزود ۲۲۶ - در باب شب یلدا"
+      },
       {
         "at": "2026-12-18T18:30:00Z",
         "link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b5%d8%b1%d9%86%d8%ac%d9%90-%d9%86%d8%b1%d8%b3%db%8c%d8%af%d9%86%d8%9b%d9%88%d9%82%d8%aa%db%8c/",
@@ -152200,11 +152204,6 @@
         "at": "2026-12-08T11:16:23Z",
         "link": "https://sepblog.podbean.com/e/%d8%b5%d9%84%d8%ad-%d8%af%d8%b1%d9%88%d9%86-%d8%af%d8%b1-%db%8c%d9%88%d8%aa%db%8c%d9%88%d8%a8%d8%a8%d8%a7-%d9%be%d8%a7%d8%aa%d9%86%d8%b1%d9%85/",
         "title": "صلح درون در یوتیوب - با پاتنرمون چطور رفتار نکنیم؟"
-      },
-      {
-        "at": "2026-11-20T10:52:34Z",
-        "link": "https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b4%d9%88%d9%82%d8%aa%db%8c-%d8%ae%d9%88%d9%86%d9%87-%d8%ac%d8%a7%db%8c-%d8%a7%d9%85%d9%86/",
-        "title": "اپیزود ۲۲۴ - وقتی خونه جای امنی نیست"
       }
     ],
     "recent_30d": [
@@ -152219,7 +152218,7 @@
       2,
       5,
       2,
-      2
+      3
     ],
     "status": "active"
   },

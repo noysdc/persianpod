@@ -26,9 +26,9 @@ published: true
 پادكست "صلح درون" با هدف بهبود حال درونى ما و ايجاد احساس بهترى نسبت به خودمان توليد مى شود
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود ۲۲۶ - در باب شب یلدا](https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b6-%d8%af%d8%b1-%d8%a8%d8%a7%d8%a8-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7/){:target="_blank" rel="noopener"}
 - [اپیزود ۲۲۵ - رنجِ نرسیدن؛ وقتی نمی‌تونی چیزی رو که می‌خوای داشته باشی](https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b5%d8%b1%d9%86%d8%ac%d9%90-%d9%86%d8%b1%d8%b3%db%8c%d8%af%d9%86%d8%9b%d9%88%d9%82%d8%aa%db%8c/){:target="_blank" rel="noopener"}
 - [صلح درون در یوتیوب - با پاتنرمون چطور رفتار نکنیم؟](https://sepblog.podbean.com/e/%d8%b5%d9%84%d8%ad-%d8%af%d8%b1%d9%88%d9%86-%d8%af%d8%b1-%db%8c%d9%88%d8%aa%db%8c%d9%88%d8%a8%d8%a8%d8%a7-%d9%be%d8%a7%d8%aa%d9%86%d8%b1%d9%85/){:target="_blank" rel="noopener"}
-- [اپیزود ۲۲۴ - وقتی خونه جای امنی نیست](https://sepblog.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%b2%db%b2%db%b4%d9%88%d9%82%d8%aa%db%8c-%d8%ae%d9%88%d9%86%d9%87-%d8%ac%d8%a7%db%8c-%d8%a7%d9%85%d9%86/){:target="_blank" rel="noopener"}
 
 ---
 
