@@ -2,6 +2,15 @@ name: Castbox Iran category archive (manual)
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "حالت دریافت؛ ابتدا آزمایشی اجرا شود"
+        type: choice
+        required: true
+        default: pilot
+        options:
+          - pilot
+          - full
 
 permissions:
   contents: write
@@ -14,6 +23,8 @@ jobs:
   archive:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      ARCHIVE_MODE: ${{ inputs.mode || 'pilot' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,6 +39,13 @@ jobs:
           playwright install --with-deps chromium
       - name: Capture public category and subcategory rankings
         run: python scripts/fetch_castbox_category_archives.py
+      - name: Explain capture scope
+        run: |
+          if [ "$ARCHIVE_MODE" = "pilot" ]; then
+            echo "Pilot: Arts, Business, and the first discovered Arts subcategory. No full sweep is run."
+          else
+            echo "Full: all 19 top-level categories and discovered subcategories."
+          fi
       - name: Commit category archive
         if: always()
         run: |

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capture public Castbox Iran category Top Shows into an isolated archive."""
 from __future__ import annotations
-import json, re, sys
+import json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -116,6 +116,10 @@ def main():
     OUT.mkdir(parents=True,exist_ok=True)
     manifest=json.loads(MANIFEST.read_text(encoding="utf-8"))
     date=datetime.now(timezone.utc).date().isoformat()
+    mode=os.environ.get("ARCHIVE_MODE","pilot").strip().lower()
+    if mode not in {"pilot","full"}: raise ValueError("ARCHIVE_MODE must be pilot or full")
+    source_categories=manifest.get("categories",[])
+    selected_categories=source_categories if mode=="full" else source_categories[:2]
     main_path=MAIN_ARCHIVE/f"{date}.json"
     if not main_path.exists():
         latest=sorted(MAIN_ARCHIVE.glob("20??-??-??.json"),reverse=True)
@@ -129,12 +133,13 @@ def main():
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         context=browser.new_context(locale="fa-IR",viewport={"width":1440,"height":1000})
         page=context.new_page();page.set_default_timeout(8000)
-        for c in manifest.get("categories",[]):
+        for c in selected_categories:
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
             discovery_ok=True
             try:
                 page.goto(meta["url"],wait_until="domcontentloaded",timeout=45000);page.wait_for_timeout(900)
                 subs=discover_subcategories(page,meta)
+                if mode=="pilot": subs=subs[:1] if meta["id"]=="10021" else []
             except Exception as e:
                 discovery_ok=False
                 print(f"discovery failed {meta['name']}: {e}",flush=True);subs=SEEDS.get(meta["id"],[])
@@ -148,7 +153,7 @@ def main():
                 entry["subcategories"].append(sub_result)
             categories.append(entry)
         browser.close()
-    payload={"date":date,"country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
+    payload={"date":date,"mode":mode,"scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books","country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
     path=OUT/f"{date}.json";path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     from datetime import timedelta
     cutoff=datetime.now(timezone.utc).date()-timedelta(days=29)
@@ -160,13 +165,13 @@ def main():
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
             x=json.loads(f.read_text(encoding="utf-8"))
-            complete=bool(x.get("categories")) and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
+            complete=x.get("mode")=="full" and len(x.get("categories",[]))==19 and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
             snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":complete,"status":"complete" if complete else "incomplete"})
         except Exception: pass
     (OUT/"index.json").write_text(json.dumps({"country":"ir","retention_days":30,"snapshots":snapshots},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     total=sum(c["count"]+sum(s["count"] for s in c["subcategories"]) for c in categories)
     complete=sum(1 for c in categories for x in [c]+c["subcategories"] if x.get("complete"))
     print(f"FINAL: {len(categories)} categories, {total} entries, {complete} lists complete",flush=True)
-    if len(categories)!=19:return 2
+    if mode=="full" and len(categories)!=19:return 2
     return 0
 if __name__=="__main__":raise SystemExit(main())
