@@ -11,7 +11,8 @@
   align-items:center;
   justify-content:center;
   gap:10px;
-  width:100%;
+  width:min(100%,910px);
+  max-width:910px;
   min-height:58px;
   margin:4px auto 0;
   padding:10px 20px;
@@ -97,16 +98,17 @@
 .pp-foot .pp-install button{font-family:inherit}
 .pp-foot .pp-footer-pages{margin-top:10px}
 .pp-foot .pp-install-hint{max-width:38rem;margin:10px auto 0}
-@media(max-width:520px){
+@media(max-width:600px){
   .pp-foot .pp-side-contact{width:100%}
-  .pp-foot .pp-side-links{gap:7px;margin-top:10px}
+  .pp-foot .pp-donate{width:100%;max-width:100%;min-height:52px;padding:9px 16px}
+  .pp-foot .pp-side-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
   .pp-foot .pp-side-links a,
   .pp-foot .pp-side-links button{min-height:54px;padding:7px 5px;gap:4px;font-size:.78rem}
   .pp-foot .pp-side-links .i{width:16px;height:16px;flex-basis:16px}
   .pp-foot .pp-footer-pages{margin-top:8px}
 }
 @media(max-width:360px){
-  .pp-foot .pp-side-links{gap:5px}
+  .pp-foot .pp-side-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
   .pp-foot .pp-side-links a,
   .pp-foot .pp-side-links button{font-size:.72rem;padding-inline:3px}
 }
