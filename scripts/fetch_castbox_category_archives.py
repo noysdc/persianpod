@@ -139,9 +139,36 @@ def more_podcast_href(page, expected_id):
             if (!visible(a) || !/more\\s+podcast/i.test((a.innerText||a.textContent||'').trim())) continue;
             try {
               const u=new URL(a.href,location.href);
-              const m=u.pathname.match(/\\/categories\\/(?:[^/?#]*-)?(\\d+)(?:[/?#]|$)/);
-              if (!m || m[1]!==String(expectedId) || u.searchParams.get('country')!=='ir') continue;
-              if (!u.searchParams.has(
+              const tail=u.pathname.split('/').pop()||'';
+              const match=tail.match(/(\\d+)$/);
+              if (!match || match[1]!==String(expectedId)) continue;
+              if (u.searchParams.get('country')!=='ir') continue;
+              if (!u.searchParams.has('limit') || !u.searchParams.has('skip')) continue;
+              return u.href;
+            } catch (_) {}
+          }
+          return '';
+        }""",str(expected_id)) or ""
+    except Exception:
+        return ""
+
+def click_more_button(page):
+    try:
+        candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\\s+podcast",re.I))
+        for i in range(min(candidates.count(),4)):
+            item=candidates.nth(i)
+            if not item.is_visible():
+                continue
+            before={x["href"] for x in cards(page)}
+            item.click(timeout=5000)
+            page.wait_for_timeout(WAIT_MS)
+            after={x["href"] for x in cards(page)}
+            if len(after-before)>0:
+                return True
+    except Exception:
+        pass
+    return False
+
 def capture(page,meta):
     url=meta["url"]
     result={k:meta[k] for k in ("id","name","url")}
