@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Capture public Castbox Iran category Top Shows into an isolated archive."""
 from __future__ import annotations
-import json, os, re, sys
+import hashlib, json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
+from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse, quote
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,6 +13,9 @@ MANIFEST=BASE/"castbox-top-shows"/"categories.json"
 OUT=BASE/"castbox-categories"
 MAIN_ARCHIVE=BASE/"castbox-top-shows"
 TARGET=200
+API_PAGE_SIZE=70
+API_URL="https://everest.castbox.fm/data/top_channels/v2"
+NONCE_PERMUTATION=[24,13,4,19,6,0,8,21,25,7,28,1,15,31,10,9,17,18,22,11,27,23,2,26,12,5,29,14,20,30,16,3]
 MAX_STEPS=35
 WAIT_MS=900
 SEEDS={
@@ -275,6 +278,95 @@ def request_target_page_url(href, offset=None):
     """Use Castbox's public list URL, requesting up to 200 items at the next offset."""
     return request_page_url(href, offset=offset, limit=TARGET)
 
+def signed_top_channels_url(category_id_value, country, offset, limit, stamp=None):
+    """Build Castbox's public top_channels/v2 URL using its web nonce pattern."""
+    stamp=stamp or datetime.now(timezone.utc).strftime("%Y%m%d")
+    params={"category_id":str(category_id_value),"country":country,"limit":int(limit),"r":1,"skip":int(offset),"web":1}
+    query="&".join("{}={}".format(key,params[key]) for key in sorted(params))
+    digest=hashlib.md5("{}evst{}".format(query,stamp).encode("utf-8")).hexdigest()
+    nonce="".join(digest[index] for index in NONCE_PERMUTATION)
+    return "{}?{}&m={}&n={}".format(API_URL,query,stamp,nonce)
+
+
+def api_channel_url(item, cid):
+    """Prefer Castbox's canonical link; otherwise use its public channel-id URL form."""
+    raw=clean(str(item.get("link") or ""))
+    if raw.startswith("//"):
+        raw="https:"+raw
+    elif raw.startswith("/"):
+        raw=urljoin("https://castbox.fm",raw)
+    parsed=urlparse(raw)
+    if parsed.scheme in {"http","https"} and parsed.netloc in {"castbox.fm","www.castbox.fm"} and "/channel/" in parsed.path:
+        return raw.split("#",1)[0]
+    title=clean(str(item.get("title") or item.get("name") or ""))
+    slug=quote(title or "channel-{}".format(cid),safe="")
+    return "https://castbox.fm/channel/{}-id{}".format(slug,cid)
+
+
+def capture_via_api(page, meta, result, known_covers=None):
+    """Read the public Castbox category ranking in signed 70-item pages."""
+    found={}
+    request_context=page.context.request
+    for offset in range(0,TARGET,API_PAGE_SIZE):
+        url=signed_top_channels_url(meta["id"],"ir",offset,API_PAGE_SIZE)
+        try:
+            response=request_context.get(url,headers={
+                "Referer":meta["url"],
+                "Origin":"https://castbox.fm",
+                "Accept":"application/json, text/plain, */*",
+            },timeout=30000)
+        except Exception as exc:
+            raise RuntimeError("Castbox top_channels request failed at offset {}: {}".format(offset,exc)) from exc
+        if response.status!=200:
+            raise RuntimeError("Castbox top_channels returned HTTP {} at offset {}".format(response.status,offset))
+        try:
+            payload=response.json()
+        except Exception as exc:
+            raise RuntimeError("Castbox top_channels returned invalid JSON at offset {}".format(offset)) from exc
+        if not isinstance(payload,dict) or payload.get("code") not in (0,"0",None):
+            code=payload.get("code") if isinstance(payload,dict) else "invalid"
+            raise RuntimeError("Castbox top_channels returned API code {} at offset {}".format(code,offset))
+        data=payload.get("data") or {}
+        listing=data.get("list") if isinstance(data,dict) else None
+        if not isinstance(listing,list):
+            raise RuntimeError("Castbox top_channels has no data.list at offset {}".format(offset))
+        result["steps"]+=1
+        # Persist pagination evidence without signed nonce values.
+        result["pages_visited"].append("{}?category_id={}&country=ir&skip={}&limit={}".format(API_URL,meta["id"],offset,API_PAGE_SIZE))
+        for raw_item in listing:
+            if not isinstance(raw_item,dict):
+                continue
+            cid=str(raw_item.get("cid") or raw_item.get("channel_id") or raw_item.get("id") or "").strip()
+            title=clean(str(raw_item.get("title") or raw_item.get("name") or ""))
+            if not cid or not title or cid in found:
+                continue
+            channel_url=api_channel_url(raw_item,cid)
+            image=(raw_item.get("https_cover_url") or raw_item.get("big_cover_url")
+                   or raw_item.get("small_cover_url") or raw_item.get("cover_url") or "")
+            if not isinstance(image,str) or not image.startswith(("https://","http://")):
+                image=""
+            found[cid]={
+                "rank":len(found)+1,
+                "title":title,
+                "creator":clean(str(raw_item.get("author") or raw_item.get("author_name") or "")),
+                "image":image,
+                "url":channel_url,
+            }
+            if len(found)>=TARGET:
+                break
+        if len(found)>=TARGET or len(listing)<API_PAGE_SIZE:
+            break
+    result["items"]=list(found.values())[:TARGET]
+    result["count"]=len(result["items"])
+    result["complete"]=result["count"]>=TARGET
+    result["status"]="complete" if result["complete"] else "incomplete"
+    for item in result["items"]:
+        if not item.get("image") and known_covers and known_covers.get(item.get("url","")):
+            item["image"]=known_covers[item["url"]]
+    result["missing_cover_count"]=sum(1 for item in result["items"] if not item.get("image"))
+    result["source"]="castbox_top_channels_v2"
+    return True
+
 def click_more_button(page):
     try:
         candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\s+podcast",re.I))
@@ -327,9 +419,15 @@ def capture(page,meta,known_covers=None):
     result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
     try:
         page.goto(url,wait_until="domcontentloaded",timeout=45000)
-        page.wait_for_timeout(1500)
+        page.wait_for_timeout(2500)
         log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
+        try:
+            if capture_via_api(page,meta,result,known_covers):
+                print("{}: Castbox public API {}/{} complete={} pages={} missing_covers={}".format(meta["name"],result["count"],TARGET,result["complete"],result["steps"],result["missing_cover_count"]),flush=True)
+                return result
+        except Exception as api_error:
+            print("{}: public API pagination unavailable; falling back to public HTML: {}".format(meta["name"],api_error),flush=True)
         found={}
         visited=set()
         stable=0
