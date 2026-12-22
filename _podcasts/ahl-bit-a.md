@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-- [نواهنگ عجب سروی – محمود کریمی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%b9%d8%ac%d8%a8-%d8%b3%d8%b1%d9%88%db%8c-%d9%85%d8%ad%d9%85%d9%88%d8%af-%da%a9%d8%b1%db%8c%d9%85%db%8c/){:target="_blank" rel="noopener"}
-- [نواهنگ تمام دلخوشی من – منصور ارضی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%84%d8%ae%d9%88%d8%b4%db%8c-%d9%85%d9%86-%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%a7%d8%b1%d8%b6%db%8c/){:target="_blank" rel="noopener"}
-- [نواهنگ سمت نجف – منصور ارضی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%b3%d9%85%d8%aa-%d9%86%d8%ac%d9%81-%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%a7%d8%b1%d8%b6%db%8c/){:target="_blank" rel="noopener"}
+- [نواهنگ شیعه علی شدن افتخاره – مهدی رعنایی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%b4%db%8c%d8%b9%d9%87-%d8%b9%d9%84%db%8c-%d8%b4%d8%af%d9%86-%d8%a7%d9%81%d8%aa%d8%ae%d8%a7%d8%b1%d9%87-%d9%85%d9%87%d8%af%db%8c-%d8%b1%d8%b9%d9%86%d8%a7%db%8c/){:target="_blank" rel="noopener"}
+- [نواهنگ ب مثل بابا – مهدی رعنایی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%a8-%d9%85%d8%ab%d9%84-%d8%a8%d8%a7%d8%a8%d8%a7-%d9%85%d9%87%d8%af%db%8c-%d8%b1%d8%b9%d9%86%d8%a7%db%8c%db%8c/){:target="_blank" rel="noopener"}
+- [نواهنگ خبر مرگ مرا بین نجف پخش کنید – منصور ارضی](https://www.zahra-media.ir/%d9%86%d9%88%d8%a7%d9%87%d9%86%da%af-%d8%ae%d8%a8%d8%b1-%d9%85%d8%b1%da%af-%d9%85%d8%b1%d8%a7-%d8%a8%db%8c%d9%86-%d9%86%d8%ac%d9%81-%d9%be%d8%ae%d8%b4-%da%a9%d9%86%db%8c%d8%af-%d9%85%d9%86%d8%b5/){:target="_blank" rel="noopener"}
 
 ---
 
