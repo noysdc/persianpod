@@ -111793,10 +111793,10 @@
     "status": "active"
   },
   "podcast-ktab-o-zndgi": {
-    "avg_gap_days": 1.4,
+    "avg_gap_days": 1.5,
     "avg_length": 12,
     "episodes": 24,
-    "eps_365": 10,
+    "eps_365": 9,
     "eps_90": 0,
     "first_at": "2025-06-01",
     "first_year": 1404,
@@ -111878,7 +111878,7 @@
       }
     ],
     "recent_30d": [
-      5,
+      4,
       0,
       0,
       0,
@@ -148229,19 +148229,25 @@
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
     "avg_length": 22,
-    "episodes": 146,
-    "eps_365": 146,
-    "eps_90": 74,
+    "episodes": 147,
+    "eps_365": 147,
+    "eps_90": 75,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T08:43:00Z",
-    "last_link": "https://bavexa.com/e/60363-deejay-al-yalda-mix-2026",
-    "last_title": "Deejay Al - Yalda Mix 2026",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T05:00:00Z",
+    "last_link": "https://bavexa.com/e/60373-leeroy-beatz-fusion-20",
+    "last_title": "LeeRoy BeatZ - Fusion Ep.20",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/60373/source.mp3",
+        "at": "2026-12-22T05:00:00Z",
+        "i": "https://cdn.bavexa.com/episodes/qPd5oTk19J82GnNdHLNd37OS4l2k3AeMxiI8ZGS8.jpg",
+        "t": "LeeRoy BeatZ - Fusion Ep.20"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/60363/source.mp3",
         "at": "2026-12-21T08:43:00Z",
@@ -148283,15 +148289,15 @@
         "at": "2026-12-15T04:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/qhf6mwOYKzkAqJM5p0gRaEe6iHl4zcxqubnTnvzb.jpg",
         "t": "Dj Darbuka - Darbcast Ep.02"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/59686/source.mp3",
-        "at": "2026-12-14T04:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/6TFLkepPP0TfeI7M7c5JB9GDKEnpdwSC3pHmalUy.jpg",
-        "t": "ریمیکس بهترین و شادترین آهنگ های سامی بیگی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T05:00:00Z",
+        "i": "https://cdn.bavexa.com/episodes/qPd5oTk19J82GnNdHLNd37OS4l2k3AeMxiI8ZGS8.jpg",
+        "link": "https://bavexa.com/e/60373-leeroy-beatz-fusion-20",
+        "title": "LeeRoy BeatZ - Fusion Ep.20"
+      },
       {
         "at": "2026-12-21T08:43:00Z",
         "i": "https://cdn.bavexa.com/episodes/IlpiP6q57GiSwyWh8qnni8AZAzRFzyF0md5jAPm7.jpg",
@@ -148303,12 +148309,6 @@
         "i": "https://cdn.bavexa.com/episodes/aqOWiiAwy23BNHpUGBO7szk8TVTY2Zaa8B2B12J4.jpg",
         "link": "https://bavexa.com/e/60321-sajjad-gholipour-yalda-night-2026",
         "title": "Sajjad Gholipour - Yalda Night 2026"
-      },
-      {
-        "at": "2026-12-20T05:48:00Z",
-        "i": "https://cdn.bavexa.com/episodes/DgaVsByWFveLYQAzZCMeWoysBBV8exNZEUdShAml.jpg",
-        "link": "https://bavexa.com/e/60318-seyyed-autobahn-15",
-        "title": "Seyyed - Autobahn Ep.15"
       }
     ],
     "recent_30d": [
@@ -148323,7 +148323,7 @@
       20,
       22,
       24,
-      28
+      29
     ],
     "status": "active"
   },
@@ -161110,7 +161110,7 @@
     "avg_length": 21,
     "episodes": 392,
     "eps_365": 392,
-    "eps_90": 366,
+    "eps_90": 365,
     "first_at": "2026-08-27",
     "first_year": 1405,
     "last": "1405/09/29",
@@ -161199,8 +161199,8 @@
       0,
       0,
       0,
-      26,
-      214,
+      27,
+      213,
       140,
       12
     ],
