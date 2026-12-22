@@ -26,9 +26,9 @@ published: true
 رادیو هوش هر روز داغ‌ترین خبر دنیای هوش مصنوعی را، از مدل‌های تازه و مقاله‌های پژوهشی تا ابزارهای برنامه‌نویسی و تحولات شرکت‌های بزرگ، در یک گفت‌وگوی 20 تا 45 دقیقه‌ای به زبان فارسی بررسی می‌کند. گویندگان این برنامه انسان نیستند؛ صداها با هوش مصنوعی (Google NotebookLM) ساخته شده‌اند و اپیزودها به‌صورت خودکار از منابع عمومی تهیه می‌شوند. نسخهٔ انگلیسی این برنامه با نام Radio Hoosh منتشر می‌شود.
 
 ## تازه‌ترین قسمت‌ها
+- [‏‫Claude Opus 5.6 و Sonnet 5.6: قوی‌تر و ارزان‌تر، اما با انتقاد‬](https://share.transistor.fm/s/17a85cf4){:target="_blank" rel="noopener"}
+- [‏‫EY: بررسی کار ایجنت‌های هوش مصنوعی برای ۵۸٪ کارکنان زحمت بیشتری دارد‬](https://share.transistor.fm/s/3368f71f){:target="_blank" rel="noopener"}
 - [‏‫GPT-Live-1.2؛ هوش مصنوعی OpenAI که ویدیو می‌بیند و همزمان حرف می‌زند‬](https://share.transistor.fm/s/f1681fd9){:target="_blank" rel="noopener"}
-- [‏‫OpenAI Skydive: ChatGPT حالا با سرعت بالا مک شما را کنترل می‌کند‬](https://share.transistor.fm/s/8825e731){:target="_blank" rel="noopener"}
-- [‏‫LingSante-3.1-flash: هوش مصنوعی پزشکی Ant Group متن‌باز شد‬](https://share.transistor.fm/s/2cba8d1c){:target="_blank" rel="noopener"}
 
 ---
 

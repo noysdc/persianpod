@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [نفس باد صبا | حافظ | صدای بهاءالدین خرمشاهی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c57942d7-2fa2-4df5-8885-1bfb775895a1/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [منوچهر آتشی |‌ وعدۀ دیدار زیر پنجره](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/69f4179e-54cd-4d17-83a2-c796c2d4908b/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [واحد خاکدان |‌ شاعرانه‌های جنگ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سعدی | غم زمانه خورم یا فراق یار کشم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0ca779f0-e6c4-4513-8706-687b020cbec3/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

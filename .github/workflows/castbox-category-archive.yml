@@ -2,20 +2,14 @@ name: 18 Castbox Iran category archive [auto, daily + manual]
 
 on:
   schedule:
-    - cron: "30 3 * * *"
-  push:
-    branches:
-      - master
-    paths:
-      - "scripts/fetch_castbox_category_archives.py"
-      - ".github/workflows/castbox-category-archive.yml"
+    - cron: "0 5 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "حالت دریافت؛ ابتدا آزمایشی اجرا شود"
+        description: "دامنه دریافت رتبه‌بندی‌های کست‌باکس ایران"
         type: choice
         required: true
-        default: pilot
+        default: full
         options:
           - pilot
           - full
@@ -30,9 +24,9 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
-      ARCHIVE_MODE: ${{ github.event_name == 'schedule' && 'full' || inputs.mode || 'pilot' }}
+      ARCHIVE_MODE: ${{ github.event_name != 'workflow_dispatch' && 'full' || inputs.mode || 'pilot' }}
     steps:
       - uses: actions/checkout@v4
         with:

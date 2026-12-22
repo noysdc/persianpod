@@ -26,9 +26,9 @@ published: true
 مجموعه سخنرانی های دکتر هلاکویی
 
 ## تازه‌ترین قسمت‌ها
+- [نگرانی مالی](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/2hnjewayw92k){:target="_blank" rel="noopener"}
 - [میدونم، نمیتونم، نمیشه](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/5x85onnzfnol){:target="_blank" rel="noopener"}
 - [مهاجرت نامناسب](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/7dawe02qyh9v){:target="_blank" rel="noopener"}
-- [وطن پرستیِ مثبت، ملی گرایی و پنجاه روز آینده](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/l3i7t4prbvq0){:target="_blank" rel="noopener"}
 
 ---
 

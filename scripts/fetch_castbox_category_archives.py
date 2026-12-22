@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Capture public Castbox Iran category Top Shows into an isolated archive."""
 from __future__ import annotations
-import json, os, re, sys
+import hashlib, json, os, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse
+from urllib.parse import urljoin, urlparse, parse_qs, urlencode, urlunparse, quote
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,13 +13,139 @@ MANIFEST=BASE/"castbox-top-shows"/"categories.json"
 OUT=BASE/"castbox-categories"
 MAIN_ARCHIVE=BASE/"castbox-top-shows"
 TARGET=200
+API_PAGE_SIZE=70
+API_URL="https://everest.castbox.fm/data/top_channels/v2"
+NONCE_PERMUTATION=[24,13,4,19,6,0,8,21,25,7,28,1,15,31,10,9,17,18,22,11,27,23,2,26,12,5,29,14,20,30,16,3]
 MAX_STEPS=35
-WAIT_MS=900
+WAIT_MS=3000
+API_REQUEST_GAP_SECONDS=20
+PAGE_NAVIGATION_GAP_SECONDS=25
+REQUEST_MAX_ATTEMPTS=6
+REQUEST_BACKOFF_BASE_SECONDS=30
+REQUEST_BACKOFF_MAX_SECONDS=300
+_last_castbox_request_at=0.0
 SEEDS={
 "10021":[("10022","کتاب‌ها · Books","https://castbox.fm/categories/Books-10022?country=ir"),("10023","طراحی · Design","https://castbox.fm/categories/Design-10023?country=ir"),("10024","مد و زیبایی · Fashion & Beauty","https://castbox.fm/categories/Fashion-%26-Beauty-10024?country=ir"),("10025","غذا · Food","https://castbox.fm/categories/Food-10025?country=ir"),("10026","هنرهای نمایشی · Performing Arts","https://castbox.fm/categories/Performing-Arts-10026?country=ir"),("10027","هنرهای تجسمی · Visual Arts","https://castbox.fm/categories/Visual-Arts-10027?country=ir")],
 "10028":[("10029","مسیر شغلی · Careers","https://castbox.fm/categories/Careers-10029?country=ir"),("10030","کارآفرینی · Entrepreneurship","https://castbox.fm/categories/Entrepreneurship-10030?country=ir"),("10031","سرمایه‌گذاری · Investing","https://castbox.fm/categories/Investing-10031?country=ir"),("10032","مدیریت · Management","https://castbox.fm/categories/Management--10032?country=ir"),("10033","بازاریابی · Marketing","https://castbox.fm/categories/Marketing-10033?country=ir"),("10034","سازمان‌های غیرانتفاعی · Non-profit","https://castbox.fm/categories/Non-profit-10034?country=ir")]
 }
 def clean(s): return re.sub(r"\s+"," ",s or "").strip()
+
+def _wait_for_castbox_slot(minimum_gap):
+    """Keep top-level requests spaced even when several categories are processed in sequence."""
+    global _last_castbox_request_at
+    now=time.monotonic()
+    delay=minimum_gap-(now-_last_castbox_request_at)
+    if delay>0:
+        time.sleep(delay)
+    _last_castbox_request_at=time.monotonic()
+
+
+def _retry_delay(response, attempt):
+    retry_after=(getattr(response,"headers",{}) or {}).get("retry-after","")
+    try:
+        if retry_after:
+            return min(REQUEST_BACKOFF_MAX_SECONDS,max(1,int(float(retry_after))))
+    except (TypeError,ValueError):
+        pass
+    return min(REQUEST_BACKOFF_MAX_SECONDS,REQUEST_BACKOFF_BASE_SECONDS*(2**(attempt-1)))
+
+
+def request_castbox_api_with_retry(request_context, url, headers):
+    """Retry Castbox rate limits and transient server/network errors with bounded backoff."""
+    last_error=None
+    for attempt in range(1,REQUEST_MAX_ATTEMPTS+1):
+        _wait_for_castbox_slot(API_REQUEST_GAP_SECONDS)
+        try:
+            response=request_context.get(url,headers=headers,timeout=45000)
+            status=response.status
+            if status==200:
+                return response
+            if status!=429 and status<500:
+                raise RuntimeError("Castbox top_channels returned HTTP {}.".format(status))
+            last_error="HTTP {}".format(status)
+            if attempt<REQUEST_MAX_ATTEMPTS:
+                delay=_retry_delay(response,attempt)
+                print("Castbox API {} at attempt {}/{}; waiting {}s before retry.".format(last_error,attempt,REQUEST_MAX_ATTEMPTS,delay),flush=True)
+                time.sleep(delay)
+        except RuntimeError:
+            raise
+        except Exception as exc:
+            last_error=str(exc)[:240]
+            if attempt<REQUEST_MAX_ATTEMPTS:
+                delay=min(REQUEST_BACKOFF_MAX_SECONDS,REQUEST_BACKOFF_BASE_SECONDS*(2**(attempt-1)))
+                print("Castbox API network error at attempt {}/{}; waiting {}s before retry: {}".format(attempt,REQUEST_MAX_ATTEMPTS,delay,last_error),flush=True)
+                time.sleep(delay)
+    raise RuntimeError("Castbox API retry limit reached after {} attempts: {}".format(REQUEST_MAX_ATTEMPTS,last_error or "unknown error"))
+
+
+def goto_castbox_with_retry(page, url, timeout=45000, minimum_gap=PAGE_NAVIGATION_GAP_SECONDS):
+    """Navigate to a public Castbox page with spacing and bounded retries for 429/5xx."""
+    last_status=None
+    for attempt in range(1,REQUEST_MAX_ATTEMPTS+1):
+        _wait_for_castbox_slot(minimum_gap)
+        try:
+            response=page.goto(url,wait_until="domcontentloaded",timeout=timeout)
+            status=response.status if response is not None else 200
+            if status==200 or (status<400 and status!=429):
+                return response
+            last_status=status
+            if status!=429 and status<500:
+                raise RuntimeError("Castbox page returned HTTP {} for {}".format(status,url))
+            if attempt<REQUEST_MAX_ATTEMPTS:
+                delay=min(REQUEST_BACKOFF_MAX_SECONDS,REQUEST_BACKOFF_BASE_SECONDS*(2**(attempt-1)))
+                print("Castbox page HTTP {}; waiting {}s before retry ({}/{}).".format(status,delay,attempt,REQUEST_MAX_ATTEMPTS),flush=True)
+                time.sleep(delay)
+        except RuntimeError:
+            raise
+        except Exception as exc:
+            if attempt==REQUEST_MAX_ATTEMPTS:
+                raise
+            delay=min(REQUEST_BACKOFF_MAX_SECONDS,REQUEST_BACKOFF_BASE_SECONDS*(2**(attempt-1)))
+            print("Castbox page navigation error; waiting {}s before retry ({}/{}): {}".format(delay,attempt,REQUEST_MAX_ATTEMPTS,str(exc)[:180]),flush=True)
+            time.sleep(delay)
+    raise RuntimeError("Castbox page retry limit reached; last HTTP status {}".format(last_status))
+
+
+
+def entry_is_complete(entry):
+    """A ranking is complete only when it has the target count and every item has an HTTPS cover."""
+    if not isinstance(entry, dict) or not entry.get("complete"):
+        return False
+    items=entry.get("items") or []
+    expected=int(entry.get("expected_count") or TARGET)
+    if len(items)<expected:
+        return False
+    return all(isinstance(item,dict) and isinstance(item.get("image"),str) and item["image"].startswith("https://") for item in items)
+
+def snapshot_is_complete(snapshot):
+    """Validate the full daily snapshot before allowing it to replace a complete archive."""
+    if not isinstance(snapshot,dict) or snapshot.get("mode")!="full" or not entry_is_complete(snapshot.get("main")):
+        return False
+    categories=snapshot.get("categories") or []
+    if len(categories)!=19:
+        return False
+    for category in categories:
+        if not entry_is_complete(category) or not category.get("subcategory_discovery_complete",False):
+            return False
+        if not all(entry_is_complete(sub) for sub in category.get("subcategories",[])):
+            return False
+    return True
+
+def save_archive_checkpoint(path, date, mode, main_entry, categories, selected_count, previous_complete):
+    """Atomically persist progress after each top-level category/subcategory."""
+    payload={
+        "date":date,"mode":mode,
+        "scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books",
+        "country":"ir","source":"https://castbox.fm/categories?country=ir",
+        "captured_at":datetime.now(timezone.utc).isoformat(),
+        "main":main_entry,"categories":categories
+    }
+    if previous_complete and not snapshot_is_complete(payload):
+        return
+    temporary=path.with_name(path.name+".tmp")
+    temporary.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
+    temporary.replace(path)
+
 
 def sanitize_diagnostic_url(url):
     """Keep pagination inputs visible while redacting nonce/auth-like query values."""
@@ -275,6 +401,100 @@ def request_target_page_url(href, offset=None):
     """Use Castbox's public list URL, requesting up to 200 items at the next offset."""
     return request_page_url(href, offset=offset, limit=TARGET)
 
+def signed_top_channels_url(category_id_value, country, offset, limit, stamp=None):
+    """Build Castbox's public top_channels/v2 URL using its web nonce pattern."""
+    stamp=stamp or datetime.now(timezone.utc).strftime("%Y%m%d")
+    params={"category_id":str(category_id_value),"country":country,"limit":int(limit),"r":1,"skip":int(offset),"web":1}
+    query="&".join("{}={}".format(key,params[key]) for key in sorted(params))
+    digest=hashlib.md5("{}evst{}".format(query,stamp).encode("utf-8")).hexdigest()
+    nonce="".join(digest[index] for index in NONCE_PERMUTATION)
+    return "{}?{}&m={}&n={}".format(API_URL,query,stamp,nonce)
+
+
+def api_channel_url(item, cid):
+    """Prefer Castbox's canonical link; otherwise use its public channel-id URL form."""
+    raw=clean(str(item.get("link") or ""))
+    if raw.startswith("//"):
+        raw="https:"+raw
+    elif raw.startswith("/"):
+        raw=urljoin("https://castbox.fm",raw)
+    parsed=urlparse(raw)
+    if parsed.scheme in {"http","https"} and parsed.netloc in {"castbox.fm","www.castbox.fm"} and "/channel/" in parsed.path:
+        return raw.split("#",1)[0]
+    title=clean(str(item.get("title") or item.get("name") or ""))
+    slug=quote(title or "channel-{}".format(cid),safe="")
+    return "https://castbox.fm/channel/{}-id{}".format(slug,cid)
+
+
+def capture_via_api(page, meta, result, known_covers=None):
+    """Read the public Castbox category ranking in signed 70-item pages."""
+    found={}
+    request_context=page.context.request
+    for offset in range(0,TARGET,API_PAGE_SIZE):
+        url=signed_top_channels_url(meta["id"],"ir",offset,API_PAGE_SIZE)
+        response=request_castbox_api_with_retry(request_context,url,{
+            "Referer":meta["url"],
+            "Origin":"https://castbox.fm",
+            "Accept":"application/json, text/plain, */*",
+        })
+        try:
+            payload=response.json()
+        except Exception as exc:
+            raise RuntimeError("Castbox top_channels returned invalid JSON at offset {}".format(offset)) from exc
+        if not isinstance(payload,dict) or payload.get("code") not in (0,"0",None):
+            code=payload.get("code") if isinstance(payload,dict) else "invalid"
+            raise RuntimeError("Castbox top_channels returned API code {} at offset {}".format(code,offset))
+        data=payload.get("data") or {}
+        listing=data.get("list") if isinstance(data,dict) else None
+        if not isinstance(listing,list):
+            raise RuntimeError("Castbox top_channels has no data.list at offset {}".format(offset))
+        result["steps"]+=1
+        # Persist pagination evidence without signed nonce values.
+        result["pages_visited"].append("{}?category_id={}&country=ir&skip={}&limit={}".format(API_URL,meta["id"],offset,API_PAGE_SIZE))
+        for raw_item in listing:
+            if not isinstance(raw_item,dict):
+                continue
+            cid=str(raw_item.get("cid") or raw_item.get("channel_id") or raw_item.get("id") or "").strip()
+            title=clean(str(raw_item.get("title") or raw_item.get("name") or ""))
+            if not cid or not title or cid in found:
+                continue
+            channel_url=api_channel_url(raw_item,cid)
+            image=(raw_item.get("https_cover_url") or raw_item.get("big_cover_url")
+                   or raw_item.get("small_cover_url") or raw_item.get("cover_url") or "")
+            if isinstance(image,str) and image.startswith("http://"):
+                image="https://"+image[7:]
+            if not isinstance(image,str) or not image.startswith("https://"):
+                image=""
+            found[cid]={
+                "rank":len(found)+1,
+                "title":title,
+                "creator":clean(str(raw_item.get("author") or raw_item.get("author_name") or "")),
+                "image":image,
+                "url":channel_url,
+            }
+            if len(found)>=TARGET:
+                break
+        # Keep each successful API page in memory immediately. If a later page is
+        # rate-limited, the caller can still checkpoint the records already received.
+        result["items"]=list(found.values())[:TARGET]
+        result["count"]=len(result["items"])
+        result["complete"]=result["count"]>=TARGET
+        result["status"]="complete" if result["complete"] else "incomplete"
+        result["missing_cover_count"]=sum(1 for item in result["items"] if not item.get("image"))
+        result["source"]="castbox_top_channels_v2"
+        if len(found)>=TARGET or len(listing)<API_PAGE_SIZE:
+            break
+    result["items"]=list(found.values())[:TARGET]
+    result["count"]=len(result["items"])
+    result["complete"]=result["count"]>=TARGET
+    result["status"]="complete" if result["complete"] else "incomplete"
+    for item in result["items"]:
+        if not item.get("image") and known_covers and known_covers.get(item.get("url","")):
+            item["image"]=known_covers[item["url"]]
+    result["missing_cover_count"]=sum(1 for item in result["items"] if not item.get("image"))
+    result["source"]="castbox_top_channels_v2"
+    return True
+
 def click_more_button(page):
     try:
         candidates=page.locator("button,[role='button']").filter(has_text=re.compile(r"more\s+podcast",re.I))
@@ -292,15 +512,52 @@ def click_more_button(page):
         pass
     return False
 
-def capture(page,meta):
+
+
+def load_known_covers() -> dict[str, str]:
+    """Reuse verified covers from earlier Top Shows/category snapshots by channel URL."""
+    known: dict[str, str] = {}
+
+    def remember(items):
+        for item in items or []:
+            if not isinstance(item, dict):
+                continue
+            url, image = item.get("url"), item.get("image")
+            if url and image and url not in known:
+                known[url] = image
+
+    for folder in (MAIN_ARCHIVE, OUT):
+        for path in sorted(folder.glob("20??-??-??.json"), reverse=True):
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+                remember(data.get("items", []))
+                main = data.get("main") or {}
+                remember(main.get("items", []))
+                for category in data.get("categories", []):
+                    remember(category.get("items", []))
+                    for subcategory in category.get("subcategories", []):
+                        remember(subcategory.get("items", []))
+            except (OSError, ValueError, TypeError):
+                continue
+    return known
+
+def capture(page,meta,known_covers=None):
     url=meta["url"]
     result={k:meta[k] for k in ("id","name","url")}
     result.update({"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"incomplete","steps":0,"pages_visited":[],"missing_cover_count":0})
     try:
-        page.goto(url,wait_until="domcontentloaded",timeout=45000)
-        page.wait_for_timeout(1500)
+        goto_castbox_with_retry(page,url,timeout=45000)
+        page.wait_for_timeout(6000)
         log_page_evidence(page,meta,"initial")
         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url: raise RuntimeError("Castbox Iran category page could not be verified")
+        try:
+            if capture_via_api(page,meta,result,known_covers):
+                print("{}: Castbox public API {}/{} complete={} pages={} missing_covers={}".format(meta["name"],result["count"],TARGET,result["complete"],result["steps"],result["missing_cover_count"]),flush=True)
+                return result
+        except Exception as api_error:
+            if "HTTP 429" in str(api_error) or "retry limit reached" in str(api_error):
+                raise
+            print("{}: public API pagination unavailable; falling back to public HTML: {}".format(meta["name"],api_error),flush=True)
         found={}
         visited=set()
         stable=0
@@ -329,8 +586,8 @@ def capture(page,meta):
                 next_key=page_key(candidate)
                 if next_key not in visited:
                     print(f"{meta['name']}: following public Castbox list URL -> {candidate}",flush=True)
-                    page.goto(candidate,wait_until="domcontentloaded",timeout=45000)
-                    page.wait_for_timeout(1600)
+                    goto_castbox_with_retry(page,candidate,timeout=45000)
+                    page.wait_for_timeout(4000)
                     log_page_evidence(page,meta,"target_page")
                     if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                         raise RuntimeError(f"pagination left the requested Iran category: {page.url}")
@@ -342,8 +599,8 @@ def capture(page,meta):
                     if candidate!=next_href and page_key(next_href) not in visited:
                         fallback_href=request_page_url(next_href, offset=len(found)) or next_href
                         print(f"{meta['name']}: 200-item request did not advance; falling back to Castbox's original More Podcast URL -> {fallback_href}",flush=True)
-                        page.goto(fallback_href,wait_until="domcontentloaded",timeout=45000)
-                        page.wait_for_timeout(1500)
+                        goto_castbox_with_retry(page,fallback_href,timeout=45000)
+                        page.wait_for_timeout(4000)
                         log_page_evidence(page,meta,"fallback_page")
                         if urlparse(page.url).netloc not in {"castbox.fm","www.castbox.fm"} or "country=ir" not in page.url or category_id(page.url)!=str(meta["id"]):
                             raise RuntimeError(f"fallback pagination left the requested Iran category: {page.url}")
@@ -386,8 +643,8 @@ def capture(page,meta):
             for item in result["items"]:
                 if item.get("image"): continue
                 try:
-                    image_page.goto(item["url"],wait_until="domcontentloaded",timeout=20000)
-                    image_page.wait_for_timeout(350)
+                    goto_castbox_with_retry(image_page,item["url"],timeout=20000,minimum_gap=15)
+                    image_page.wait_for_timeout(1500)
                     recovered=image_page.evaluate("""() => {
                       const valid=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(_){return ''}};
                       for(const sel of ['meta[property="og:image"]','meta[name="twitter:image"]','meta[property="twitter:image"]']) {
@@ -401,6 +658,10 @@ def capture(page,meta):
                 except Exception as e:
                     print(f"cover recovery failed for {item['url']}: {e}",flush=True)
             image_page.close()
+        # Preserve a verified image for the same channel if the current page omits it.
+        for item in result["items"]:
+            if not item.get("image") and known_covers and known_covers.get(item.get("url", "")):
+                item["image"] = known_covers[item["url"]]
         result["missing_cover_count"]=sum(1 for x in result["items"] if not x.get("image"))
     except Exception as e:
         result["error"]=str(e)
@@ -423,34 +684,81 @@ def main():
     main_entry=None
     if main_path:
         d=json.loads(main_path.read_text(encoding="utf-8"))
-        main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
+        main_entry={"id":"0","name":"فهرست اصلی Top Shows","url":"https://castbox.fm/categories/0?country=ir","items":d.get("items",[]),"count":d.get("count",0),"expected_count":20,"complete":len(d.get("items",[]))>=20,"missing_cover_count":sum(1 for item in d.get("items",[]) if not isinstance(item.get("image"),str) or not item.get("image","").startswith("https://")),"status":"complete" if len(d.get("items",[]))>=20 else "incomplete"}
+    path=OUT/f"{date}.json"
+    previous=None
+    if path.exists():
+        try:
+            previous=json.loads(path.read_text(encoding="utf-8"))
+        except (OSError,ValueError,TypeError):
+            previous=None
+    previous_by_id={
+        str(item.get("id")):item
+        for item in (previous or {}).get("categories",[])
+        if isinstance(item,dict) and item.get("id") is not None
+    } if (previous or {}).get("mode")=="full" else {}
+    previous_complete=snapshot_is_complete(previous)
     categories=[]
+    known_covers=load_known_covers()
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         context=browser.new_context(locale="fa-IR",viewport={"width":1440,"height":1000})
         page=context.new_page();page.set_default_timeout(8000);attach_network_diagnostics(page)
         for c in selected_categories:
             meta={"id":str(c["id"]),"name":c["name"],"url":c["url"]}
+            saved_category=previous_by_id.get(meta["id"])
+            saved_subs={str(x.get("id")):x for x in (saved_category or {}).get("subcategories",[]) if isinstance(x,dict)}
+            if saved_category and entry_is_complete(saved_category) and saved_category.get("subcategory_discovery_complete",False) and int(saved_category.get("subcategory_count",0))==len(saved_category.get("subcategories",[])) and all(entry_is_complete(x) for x in saved_category.get("subcategories",[])):
+                categories.append(saved_category)
+                print("RESUME: {} already complete; skipping its requests.".format(meta["name"]),flush=True)
+                continue
             discovery_ok=True
-            try:
-                page.goto(meta["url"],wait_until="domcontentloaded",timeout=45000);page.wait_for_timeout(900)
-                subs=discover_subcategories(page,meta)
-                if mode=="pilot": subs=subs[:1] if meta["id"]=="10021" else []
-            except Exception as e:
+            discovery_error=None
+            subs=None
+            for discovery_attempt in range(1,4):
+                try:
+                    goto_castbox_with_retry(page,meta["url"],timeout=45000)
+                    page.wait_for_timeout(8000 + (discovery_attempt-1)*3000)
+                    subs=discover_subcategories(page,meta)
+                    discovery_error=None
+                    break
+                except Exception as e:
+                    discovery_error=e
+                    print("subcategory discovery attempt {}/3 failed for {}: {}".format(discovery_attempt,meta["name"],e),flush=True)
+                    if discovery_attempt<3:
+                        time.sleep(60*discovery_attempt)
+            if discovery_error is not None:
                 discovery_ok=False
-                print(f"discovery failed {meta['name']}: {e}",flush=True);subs=SEEDS.get(meta["id"],[])
+                print("discovery failed {}: {}".format(meta["name"],discovery_error),flush=True)
+                subs=SEEDS.get(meta["id"],[])
                 subs=[{"id":x[0],"name":x[1],"url":x[2],"items":[],"count":0,"expected_count":TARGET,"complete":False,"status":"not_captured","subcategories":[]} for x in subs]
-            entry=capture(page,meta)
+            if mode=="pilot": subs=subs[:1] if meta["id"]=="10021" else []
+            entry=capture(page,meta,known_covers)
             entry["subcategory_discovery_complete"]=discovery_ok
             entry["subcategory_count"]=len(subs)
             entry["subcategories"]=[]
-            for sub in subs:
-                sub_result=capture(page,sub)
-                entry["subcategories"].append(sub_result)
             categories.append(entry)
+            save_archive_checkpoint(path,date,mode,main_entry,categories,len(selected_categories),previous_complete)
+            for sub in subs:
+                saved_sub=saved_subs.get(str(sub.get("id")))
+                if saved_sub and entry_is_complete(saved_sub):
+                    entry["subcategories"].append(saved_sub)
+                    print("RESUME: {} / {} already complete; skipping its requests.".format(meta["name"],sub["name"]),flush=True)
+                else:
+                    sub_result=capture(page,sub,known_covers)
+                    entry["subcategories"].append(sub_result)
+                save_archive_checkpoint(path,date,mode,main_entry,categories,len(selected_categories),previous_complete)
+            print("CHECKPOINT: saved progress for {} ({} of {} top-level categories).".format(meta["name"],len(categories),len(selected_categories)),flush=True)
         browser.close()
     payload={"date":date,"mode":mode,"scope":"all_categories" if mode=="full" else "pilot_arts_business_and_arts_books","country":"ir","source":"https://castbox.fm/categories?country=ir","captured_at":datetime.now(timezone.utc).isoformat(),"main":main_entry,"categories":categories}
-    path=OUT/f"{date}.json";path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    current_complete=snapshot_is_complete(payload)
+    if mode=="pilot" and previous_complete:
+        print("PILOT SKIPPED: preserving the already complete full archive for today.",flush=True)
+        return 0
+    if mode=="full" and not current_complete and previous_complete:
+        print("ERROR: full capture was incomplete; preserving the existing complete archive.",file=sys.stderr,flush=True)
+        return 3
+    path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     from datetime import timedelta
     cutoff=datetime.now(timezone.utc).date()-timedelta(days=29)
     for old in OUT.glob("20??-??-??.json"):
@@ -461,7 +769,7 @@ def main():
     for f in sorted(OUT.glob("20??-??-??.json"),reverse=True):
         try:
             x=json.loads(f.read_text(encoding="utf-8"))
-            complete=x.get("mode")=="full" and bool(x.get("main",{}).get("complete")) and len(x.get("categories",[]))==19 and all(c.get("complete") and c.get("subcategory_discovery_complete",False) and all(s.get("complete") for s in c.get("subcategories",[])) for c in x["categories"])
+            complete=snapshot_is_complete(x)
             snapshots.append({"date":x["date"],"category_count":len(x.get("categories",[])),"complete":complete,"status":"complete" if complete else "incomplete"})
         except Exception: pass
     (OUT/"index.json").write_text(json.dumps({"country":"ir","retention_days":30,"snapshots":snapshots},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -471,7 +779,7 @@ def main():
     if mode=="full" and len(categories)!=19:
         print("ERROR: full archive did not process all 19 top-level categories.",file=sys.stderr)
         return 2
-    incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not x.get("complete")]
+    incomplete=[x for c in categories for x in [c]+c.get("subcategories",[]) if not entry_is_complete(x)]
     undiscovered=[c["name"] for c in categories if not c.get("subcategory_discovery_complete",False)]
     if incomplete or undiscovered:
         print(f"ERROR: {mode} archive remains incomplete: {len(incomplete)} ranking lists below {TARGET}; subcategory discovery failures={len(undiscovered)}.",file=sys.stderr)
