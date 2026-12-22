@@ -38591,8 +38591,8 @@
     ],
     "recent_30d": [
       2,
-      0,
       1,
+      0,
       0,
       0,
       1,
@@ -161108,19 +161108,25 @@
   "thlil-jama-aghlani-aashora": {
     "avg_gap_days": 0.3,
     "avg_length": 21,
-    "episodes": 392,
-    "eps_365": 392,
-    "eps_90": 365,
+    "episodes": 393,
+    "eps_365": 393,
+    "eps_90": 366,
     "first_at": "2026-08-27",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T07:13:51Z",
-    "last_link": "https://rss.com/podcasts/ashura-history/3448476",
-    "last_title": "مفهوم رسالت و امامت در هرم معرفتی هدایت {1}",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T07:06:46Z",
+    "last_link": "https://rss.com/podcasts/ashura-history/3455869",
+    "last_title": "مفهوم رسالت و امامت در هرم معرفتی هدایت {2}",
     "max_length": 39,
     "median_length": 22,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/410104/3455869/ashura-history/2026_12_22_07_06_14_5d26c5de-9f44-443d-88dd-22ac51920eb9.mp3",
+        "at": "2026-12-22T07:06:46Z",
+        "i": "https://media.rss.com/ashura-history/ep_cover_20261222_070554_283e0ce9022ba5309137f06297ec15da.jpg",
+        "t": "مفهوم رسالت و امامت در هرم معرفتی هدایت {2}"
+      },
       {
         "a": "https://content.rss.com/episodes/410104/3448476/ashura-history/2026_12_20_07_13_44_cd5ec78c-92a8-4936-b787-2fe387fb2fd1.mp3",
         "at": "2026-12-20T07:13:51Z",
@@ -161162,15 +161168,15 @@
         "at": "2026-12-06T07:11:43Z",
         "i": "https://media.rss.com/ashura-history/ep_cover_20261206_071050_49aad2f0bcb0300fd9947cc31ce770e7.jpg",
         "t": "امام شناسی در زیارت جامعه کبیره {1}"
-      },
-      {
-        "a": "https://content.rss.com/episodes/410104/3381090/ashura-history/2026_12_03_13_51_04_e738829c-7ae3-4460-8975-2f44f0645bba.mp3",
-        "at": "2026-12-03T13:51:10Z",
-        "i": "https://media.rss.com/ashura-history/ep_cover_20261203_135038_9227c1b5f28194da639ee09f3061aa1e.jpg",
-        "t": "امام: تعدد شخص، وحدت شخصیت (انسان 1460ساله) {3}"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T07:06:46Z",
+        "i": "https://media.rss.com/ashura-history/ep_cover_20261222_070554_283e0ce9022ba5309137f06297ec15da.jpg",
+        "link": "https://rss.com/podcasts/ashura-history/3455869",
+        "title": "مفهوم رسالت و امامت در هرم معرفتی هدایت {2}"
+      },
       {
         "at": "2026-12-20T07:13:51Z",
         "i": "https://media.rss.com/ashura-history/ep_cover_20261220_071327_0831e6d18c62e26ec01e76a12a83c2dd.jpg",
@@ -161182,12 +161188,6 @@
         "i": "https://media.rss.com/ashura-history/ep_cover_20261217_130920_10e36bb91bfe16e719a230b311ef7773.jpg",
         "link": "https://rss.com/podcasts/ashura-history/3435859",
         "title": "مرجعیت اعتقادی زیارت جامعه کبیره"
-      },
-      {
-        "at": "2026-12-15T08:55:57Z",
-        "i": "https://media.rss.com/ashura-history/ep_cover_20261222_064934_44158ebfa4f9ec73016f3b795b71e170.jpg",
-        "link": "https://rss.com/podcasts/ashura-history/3422508",
-        "title": "بررسی سند زیارت جامعه کبیره {4}"
       }
     ],
     "recent_30d": [
@@ -161200,9 +161200,9 @@
       0,
       0,
       27,
-      223,
-      130,
-      12
+      224,
+      129,
+      13
     ],
     "status": "active"
   },

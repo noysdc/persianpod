@@ -299,9 +299,9 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
-  "mhrm-alhram": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://www.komeily.com/category/%D9%85%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85/feed/"
+  "mhnds-khradpor": {
+    "error": "ParseError: unclosed CDATA section: line 241, column 0",
+    "rss": "http://kharradpour.com/category/ms-project/feed/"
   },
   "mhsolat-danlodi": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
