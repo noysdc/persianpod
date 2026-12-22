@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
+- [علي عين صراط المستقيم است …](https://www.zahra-media.ir/%d8%b9%d9%84%d9%8a-%d8%b9%d9%8a%d9%86-%d8%b5%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d9%8a%d9%85-%d8%a7%d8%b3%d8%aa/){:target="_blank" rel="noopener"}
 - [همیشه در اول و صدری علی – محمدرضا بذری](https://www.zahra-media.ir/%d9%87%d9%85%db%8c%d8%b4%d9%87-%d8%af%d8%b1-%d8%a7%d9%88%d9%84-%d9%88-%d8%b5%d8%af%d8%b1%db%8c-%d8%b9%d9%84%db%8c-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d8%a8%d8%b0%d8%b1%db%8c/){:target="_blank" rel="noopener"}
 - [۱۴ قرن است که روزی ما را می دهد – محمدرضا بذری](https://www.zahra-media.ir/%d9%82%d8%b5%d9%87-%d8%b4%d8%a7%d9%87-%d9%88-%da%af%d8%af%d8%a7-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d8%a8%d8%b0%d8%b1%db%8c/){:target="_blank" rel="noopener"}
-- [هرکس ادله خواست علی را نشان بده – محمدرضا بذری](https://www.zahra-media.ir/%d9%87%d8%b1%da%a9%d8%b3-%d8%a7%d8%af%d9%84%d9%87-%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b9%d9%84%db%8c-%d8%b1%d8%a7-%d9%86%d8%b4%d8%a7%d9%86-%d8%a8%d8%af%d9%87-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6/){:target="_blank" rel="noopener"}
 
 ---
 
