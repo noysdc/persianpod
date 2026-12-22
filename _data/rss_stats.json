@@ -66454,19 +66454,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 21,
-    "episodes": 764,
-    "eps_365": 610,
-    "eps_90": 217,
+    "episodes": 765,
+    "eps_365": 611,
+    "eps_90": 218,
     "first_at": "2025-10-22",
     "first_year": 1404,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T18:30:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b295497b6eab462d17ee069",
-    "last_title": "آخرین هدیه -2026 - بخش  سی و پنجم",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T16:30:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2aa3bf243cf4ec6a330b41",
+    "last_title": "آخرین هدیه -2026 - بخش سی و ششم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2aa3bf243cf4ec6a330b41/media.mp3",
+        "at": "2026-12-22T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797956407245-157ef7f5-747f-4b89-941d-c1fa983e2bab.jpeg",
+        "t": "آخرین هدیه -2026 - بخش سی و ششم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b295497b6eab462d17ee069/media.mp3",
         "at": "2026-12-21T18:30:00Z",
@@ -66508,15 +66514,15 @@
         "at": "2026-12-20T17:35:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797768038754-6c9a0d69-7e8d-4282-98c0-2b1b824e36ae.jpeg",
         "t": "آخرین هدیه -2026 - بخش بیست و نهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b27c355baf5fbc0568f43aa/media.mp3",
-        "at": "2026-12-20T17:08:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797767949122-a5e8ec07-ebc9-4527-bdb3-27e7922ac118.jpeg",
-        "t": "آخرین هدیه -2026 - بخش بیست و هشتم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T16:30:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797956407245-157ef7f5-747f-4b89-941d-c1fa983e2bab.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b2aa3bf243cf4ec6a330b41",
+        "title": "آخرین هدیه -2026 - بخش سی و ششم"
+      },
       {
         "at": "2026-12-21T18:30:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797869935204-f7d76834-ff1d-42cf-95a9-1a518b194cd8.jpeg",
@@ -66528,12 +66534,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797869861055-cbef7af5-1fad-4cd5-8444-268c53a49a0c.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b295141ff6cb79ec84fecab",
         "title": "آخرین هدیه -2026 - بخش سی و چهارم"
-      },
-      {
-        "at": "2026-12-21T17:35:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797869482028-59dbe814-83d8-4eb8-b5b2-3b464026aa5e.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2950e8900571d9e1704682",
-        "title": "آخرین هدیه -2026 - بخش سی و سوم"
       }
     ],
     "recent_30d": [
@@ -66548,7 +66548,7 @@
       63,
       55,
       73,
-      89
+      90
     ],
     "status": "active"
   },
@@ -99398,7 +99398,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       1,
       0,
       0,
@@ -113681,7 +113681,7 @@
     "avg_length": 32,
     "episodes": 139,
     "eps_365": 36,
-    "eps_90": 14,
+    "eps_90": 13,
     "first_at": "2019-12-09",
     "first_year": 1398,
     "last": "1405/09/29",
@@ -113770,8 +113770,8 @@
       0,
       6,
       8,
-      5,
       6,
+      5,
       3,
       5
     ],
@@ -119892,7 +119892,7 @@
     "avg_gap_days": 7.6,
     "avg_length": 11,
     "episodes": 109,
-    "eps_365": 49,
+    "eps_365": 48,
     "eps_90": 4,
     "first_at": "2025-05-22",
     "first_year": 1404,
@@ -152269,8 +152269,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -153136,8 +153136,8 @@
       3,
       0,
       1,
-      9,
-      5,
+      10,
+      4,
       5,
       2,
       3,
