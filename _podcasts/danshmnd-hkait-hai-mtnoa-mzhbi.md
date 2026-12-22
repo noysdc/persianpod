@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانشمند – ترس از مرگ و روز قیامت](http://yasmedia.ir/1392/06/11/mahdi-daneshmand-tars-az-marg-va-roze-ghiamat.html){:target="_blank" rel="noopener"}
-- [دانشمند – خدا و کوهنورد آمریکایی](http://yasmedia.ir/1392/06/11/mahdi-daneshmand-khoda-va-kohnavarde-amricai.html){:target="_blank" rel="noopener"}
-- [دانشمند – نفس](http://yasmedia.ir/1392/06/10/mahdi-daneshmand-nafs.html){:target="_blank" rel="noopener"}
+- [دانشمند – ترس از مرگ و روز قیامت](https://yme.ir/2013/09/02/mahdi-daneshmand-tars-az-marg-va-roze-ghiamat.html){:target="_blank" rel="noopener"}
+- [دانشمند – خدا و کوهنورد آمریکایی](https://yme.ir/2013/09/02/mahdi-daneshmand-khoda-va-kohnavarde-amricai.html){:target="_blank" rel="noopener"}
+- [دانشمند – نفس](https://yme.ir/2013/09/01/mahdi-daneshmand-nafs.html){:target="_blank" rel="noopener"}
 
 ---
 

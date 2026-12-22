@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mkalmh-anglisi": {
-    "error": "RuntimeError: HTTP 418 (reauthentication required) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -243,6 +239,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://mp3movies.ir/category/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2/feed"
   },
+  "khodm-o-khodt": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://anchor.fm/s/b8d9e834/podcast/rss"
+  },
   "kit-aahng": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
     "rss": "https://www.baranbax.com/category/sample-loop/kit/feed/"
@@ -274,6 +274,10 @@
   "laghri": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
+  },
+  "lili-o-kami": {
+    "error": "ValueError: no items in feed",
+    "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
@@ -346,6 +350,10 @@
   "padkst-hkmt-khn-jhan-no": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
+  },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",

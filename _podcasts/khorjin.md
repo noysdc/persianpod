@@ -27,10 +27,9 @@ published: true
 خورجین یعنی باردان، اینو دهخدا گفته. یعنی وقتی داریم می‌ریم سفر، بار و بندیل رو جمع می‌کنیم توی باردان و راهی می‌شیم. توی این خورجین هم پر از سفرنامه است. سفرنامه آدم‌های جسور و بی‌نظیر که ما بنا داریم هم‌سفر ماجراجویی‌هاشون باشیم.
 
 ## تازه‌ترین قسمت‌ها
-
+- [22-خداحافظ سرزمین مردم آزاد](https://dotcast.org/p/84lpc88c/t8fa2fevqs/){:target="_blank" rel="noopener"}
 - [21- بودا و همچنان شاهزاده خانم سیامی](https://dotcast.org/p/84lpc88c/6amv4vxegn/){:target="_blank" rel="noopener"}
 - [20-شاهزاده خانم سیامی](https://dotcast.org/p/84lpc88c/lkui2r1jco/){:target="_blank" rel="noopener"}
-- [19-آشیانه بمب‌های آمریکایی](https://dotcast.org/p/84lpc88c/cobfhjzsb4/){:target="_blank" rel="noopener"}
 
 ---
 

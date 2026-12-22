@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-- [ما مست تو شدیم ساقی کوثر – مهدی اکبری](https://www.zahra-media.ir/%d9%85%d8%a7-%d9%85%d8%b3%d8%aa-%d8%aa%d9%88-%d8%b4%d8%af%db%8c%d9%85-%d8%b3%d8%a7%d9%82%db%8c-%da%a9%d9%88%d8%ab%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%a7%da%a9%d8%a8%d8%b1%db%8c/){:target="_blank" rel="noopener"}
-- [علی شاه نجف علی صاحب صحن حرم الله نجف – محمدرضا بذری](https://www.zahra-media.ir/%d8%b9%d9%84%db%8c-%d8%b4%d8%a7%d9%87-%d9%86%d8%ac%d9%81-%d8%b9%d9%84%db%8c-%d8%b5%d8%a7%d8%ad%d8%a8-%d8%b5%d8%ad%d9%86-%d8%ad%d8%b1%d9%85-%d8%a7%d9%84%d9%84%d9%87-%d9%86%d8%ac%d9%81-%d9%85%d8%ad/){:target="_blank" rel="noopener"}
-- [دانلود انیمیشن سریالی قضاوت های حضرت علی (ع) با لینک مستقیم – کیفیت عالی](https://www.zahra-media.ir/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%b1%db%8c%d8%a7%d9%84-%d9%82%d8%b6%d8%a7%d9%88%d8%aa-%d9%87%d8%a7%db%8c-%d8%ad%d8%b6%d8%b1%d8%aa-%d8%b9%d9%84%db%8c-%d8%b9-%d8%a8%d8%a7-%d9%84%db%8c/){:target="_blank" rel="noopener"}
+- [تواشیح گروه نجوا در مدح امیرالمومنین(ع)](https://www.zahra-media.ir/%d8%aa%d9%88%d8%a7%d8%b4%db%8c%d8%ad-%da%af%d8%b1%d9%88%d9%87-%d9%86%d8%ac%d9%88%d8%a7-%d8%af%d8%b1-%d9%85%d8%af%d8%ad-%d8%a7%d9%85%db%8c%d8%b1%d8%a7%d9%84%d9%85%d9%88%d9%85%d9%86%db%8c%d9%86%d8%b9/){:target="_blank" rel="noopener"}
+- [خدا تو ابرا نوشته علی منحصر به فرده – مهدی مختاری](https://www.zahra-media.ir/%d9%85%d9%87%d8%af%db%8c-%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%db%8c-%d8%ae%d8%af%d8%a7-%d8%aa%d9%88-%d8%a7%d8%a8%d8%b1%d8%a7-%d9%86%d9%88%d8%b4%d8%aa%d9%87-%d8%b9%d9%84%db%8c-%d9%85%d9%86%d8%ad%d8%b5/){:target="_blank" rel="noopener"}
+- [علی آنکه مهر فروزان کشد از جمالش خجالت](https://www.zahra-media.ir/%d8%b9%d9%84%db%8c-%d8%a2%d9%86%da%a9%d9%87-%d9%85%d9%87%d8%b1-%d9%81%d8%b1%d9%88%d8%b2%d8%a7%d9%86-%da%a9%d8%b4%d8%af-%d8%a7%d8%b2-%d8%ac%d9%85%d8%a7%d9%84%d8%b4-%d8%ae%d8%ac%d8%a7%d9%84%d8%aa/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -5,20 +5,20 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **255**
 
 ### منتقل‌شده
-- `adaih-arfani.md`
-- `ba-chlsi.md`
-- `danshmnd-hkait-hai-mtnoa-mzhbi.md`
-- `darkst.md`
-- `dastan-nina.md`
-- `khodm-o-khodt.md`
-- `khorjin.md`
-- `ktab-aol-aashgh-khodt-bash.md`
-- `mdrsh-karkst.md`
-- `podcast-arzisho.md`
-- `podcast-bikranh-ha.md`
-- `podcast-oaghai.md`
-- `podcast-shahpr.md`
-- `sfrnamh-khanh-safarnamekhane.md`
-- `sinmator.md`
-- `zibatrin-trjmh-ghraan.md`
+- `aahng-hai-amo-piman.md`
+- `afzaish-amlkrd.md`
+- `az-blkh-ta-ghonih.md`
+- `chsb-zkhm.md`
+- `dastanhai-koala-kocholo.md`
+- `dsht.md`
+- `frshad-makoii.md`
+- `hogl.md`
+- `kafi-dastan-hai-mtnoa-mzhbi.md`
+- `kargah-tiatr-nmaish-airan.md`
+- `lili-o-kami.md`
+- `podcast-mhajrti-lanch-pd.md`
+- `radio-aai.md`
+- `radio-koktab.md`
+- `radio-srgzsht-radiosargozasht.md`
+- `tk-mzrab.md`
 

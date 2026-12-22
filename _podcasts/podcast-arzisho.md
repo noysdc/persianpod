@@ -26,7 +26,6 @@ published: true
 به پادکست اَرزیشو خوش اومدید. تویِ این پادکست به سراغ آدم‌هایی می‌ریم که در بازار کار بین‌المللی فعالیت دارن و تونستن به درآمد دلاری برسن و قصه‌ی اون‌ها رو از زبونِ خودشون روایت می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ارزی‌تاک قسمت دوم، مسیر کارآفرینی دلاری با مدیرعامل میناپی ایمان ایران نژاد](https://podcasters.spotify.com/pod/show/arzisho/episodes/ep-e1nlucj){:target="_blank" rel="noopener"}
 - [مسیر جذب مشتری خارجی با حضور علی سیاه کلاه](https://podcasters.spotify.com/pod/show/arzisho/episodes/ep-e1mkctv){:target="_blank" rel="noopener"}
 - [چه شکلی از طراحی به درآمد دلاری رسیدم؟](https://podcasters.spotify.com/pod/show/arzisho/episodes/ep-e1at34o){:target="_blank" rel="noopener"}

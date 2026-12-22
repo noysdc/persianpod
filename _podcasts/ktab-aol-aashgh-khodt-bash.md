@@ -25,10 +25,9 @@ published: true
 افزایش عزت نفس در 30 روز! راه های غلبه بر عزت نفس پایین،اضطراب،تنش،حس ناامنی و عدم اعتماد به نفس.
 
 ## تازه‌ترین قسمت‌ها
-
-- کتاب جدید.
-- چه کتابی بخونم؟
-- قسمت پایانی
+- [چه کتابی بخونم؟](https://s3.castbox.fm/e2/06/75/270d6147ff88b58742dca992bf.m4a){:target="_blank" rel="noopener"}
+- [قسمت پایانی](https://s3.castbox.fm/48/9a/2a/41aa874fa3babc57b4f0f96cea.mp3){:target="_blank" rel="noopener"}
+- [فصل هفتم_ آخر(قسمت دوم)](https://s3.castbox.fm/6b/ed/b2/9e5bba48428823fa500e6acfef.mp3){:target="_blank" rel="noopener"}
 
 ---
 
