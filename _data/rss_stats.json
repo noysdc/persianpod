@@ -31227,19 +31227,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 20,
-    "episodes": 81,
-    "eps_365": 81,
-    "eps_90": 81,
+    "episodes": 82,
+    "eps_365": 82,
+    "eps_90": 82,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep78",
-    "last_title": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep79",
+    "last_title": "اپیزود ۷۹: وقتی همیشه «خارجی» می‌مانی",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b94d48bf441c380eb98/media.mp3",
+        "at": "2026-12-22T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792125404-5e98c2ab-ba61-4a1e-a992-2620998b5149.jpeg",
+        "t": "اپیزود ۷۹: وقتی همیشه «خارجی» می‌مانی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b55d48bf441c380eb97/media.mp3",
         "at": "2026-12-21T02:30:00Z",
@@ -31281,15 +31287,15 @@
         "at": "2026-12-15T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791991120-1ced4dcc-f3e4-4885-8673-fbdae21296c1.jpeg",
         "t": "اپیزود ۷۲: با نبود یک عزیز چطور سر کنیم؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa3025cd570fa877b0ee/media.mp3",
-        "at": "2026-12-14T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796791976379-b517f732-5695-4c1a-bd3f-83df9776e027.jpeg",
-        "t": "اپیزود ۷۱: با «ای کاش»ها چه کنم؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792125404-5e98c2ab-ba61-4a1e-a992-2620998b5149.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep79",
+        "title": "اپیزود ۷۹: وقتی همیشه «خارجی» می‌مانی"
+      },
       {
         "at": "2026-12-21T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
@@ -31301,12 +31307,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep77",
         "title": "اپیزود ۷۷: مهاجرت، آزمون رابطه"
-      },
-      {
-        "at": "2026-12-19T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792076141-ed4bfdc8-b7c0-4dda-8b5b-6adc7c19e4e3.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep76",
-        "title": "اپیزود ۷۶: شادی‌هایی که با عذاب وجدان می‌آیند"
       }
     ],
     "recent_30d": [
