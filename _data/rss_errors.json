@@ -244,7 +244,7 @@
     "rss": "https://mp3movies.ir/category/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2/feed"
   },
   "kit-aahng": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.baranbax.com/category/sample-loop/kit/feed/"
   },
   "klisai-nor-o-lbkhnd": {
@@ -350,6 +350,10 @@
   "padkstori": {
     "error": "ParseError: not well-formed (invalid token): line 1, column 0",
     "rss": "https://feeds.hubhopper.com/15f7ec051560ba6abe13d2f0c1ab94e9.rss"
+  },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
