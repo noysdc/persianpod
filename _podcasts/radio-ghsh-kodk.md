@@ -25,9 +25,9 @@ published: true
 امیدواریم از قصه‌ها لذت ببرید. قبل اینکه قصه‌ای رو برای کودکتون پخش کنید به گروه سنی قصه دقت کنید. رادیو قصه کودک خاله سمینا قصه شب قصه کودک کانال اصلی رادیو قصه قصه‌های کودکانه صوتی شب لالایی شب
 
 ## تازه‌ترین قسمت‌ها
+- [باربد و بنیتا کوچولو](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/01866029-926d-427d-be1c-8c8961076357/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [ماهی کوچولو وماه_قصه کودکانه صوتی](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/f56621be-e67f-4702-acca-d83488791a6f/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [سنجاب کوچولوی بازیگوش](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2addea92-79cd-4a16-afb9-99899147dbab/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [دکتر که ترس نداره](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4283c78b-8a28-4848-a0bd-99dd63ea22b3/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

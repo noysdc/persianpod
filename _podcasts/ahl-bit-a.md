@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-- [۱۴۰ سخنرانی با موضوع سیره ی امیرالمومنین (ع)](https://www.zahra-media.ir/140-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d8%a8%d8%a7-%d9%85%d9%88%d8%b6%d9%88%d8%b9-%d8%b3%db%8c%d8%b1%d9%87-%db%8c-%d8%a7%d9%85%db%8c%d8%b1%d8%a7%d9%84%d9%85%d9%88%d9%85%d9%86%db%8c%d9%86/){:target="_blank" rel="noopener"}
-- [آهنگ آفتاب – گروه عقیق](https://www.zahra-media.ir/%d9%86%d9%85%d8%a7%d9%87%d9%86%da%af-%d8%a2%d9%81%d8%aa%d8%a7%d8%a8-%da%af%d8%b1%d9%88%d9%87-%d8%b9%d9%82%db%8c%d9%82/){:target="_blank" rel="noopener"}
-- [ما مست و خمار تو شدیم ساقی کوثر – مهدی اکبری](https://www.zahra-media.ir/%d9%85%d8%a7-%d9%85%d8%b3%d8%aa-%d9%88-%d8%ae%d9%85%d8%a7%d8%b1-%d8%aa%d9%88-%d8%b4%d8%af%db%8c%d9%85-%d8%b3%d8%a7%d9%82%db%8c-%da%a9%d9%88%d8%ab%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%a7%da%a9%d8%a8/){:target="_blank" rel="noopener"}
+- [پر و بالم علی ه برکت سالم علی ه – وحید یوسفی](https://www.zahra-media.ir/%d9%be%d8%b1-%d9%88-%d8%a8%d8%a7%d9%84%d9%85-%d8%b9%d9%84%db%8c-%d9%87-%d8%a8%d8%b1%da%a9%d8%aa-%d8%b3%d8%a7%d9%84%d9%85-%d8%b9%d9%84%db%8c-%d9%87-%d9%88%d8%ad%db%8c%d8%af-%db%8c%d9%88%d8%b3%d9%81/){:target="_blank" rel="noopener"}
+- [شبی در محفلی ذکر علی بود – محمدحسین پویانفر](https://www.zahra-media.ir/%d8%b4%d8%a8%db%8c-%d8%af%d8%b1-%d9%85%d8%ad%d9%81%d9%84%db%8c-%d8%b0%da%a9%d8%b1-%d8%b9%d9%84%db%8c-%d8%a8%d9%88%d8%af-%d9%85%d8%ad%d9%85%d8%af%d8%ad%d8%b3%db%8c%d9%86-%d9%be%d9%88%db%8c%d8%a7/){:target="_blank" rel="noopener"}
+- [ثناگوی حیدر – حسین سیب سرخی](https://www.zahra-media.ir/%d8%ab%d9%86%d8%a7%da%af%d9%88%db%8c-%d8%ad%db%8c%d8%af%d8%b1-%d8%ad%d8%b3%db%8c%d9%86-%d8%b3%db%8c%d8%a8-%d8%b3%d8%b1%d8%ae%db%8c/){:target="_blank" rel="noopener"}
 
 ---
 
