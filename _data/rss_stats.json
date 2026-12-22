@@ -33361,8 +33361,8 @@
     ],
     "recent_30d": [
       2,
-      2,
-      1,
+      3,
+      0,
       0,
       0,
       2,
@@ -115644,7 +115644,7 @@
     "avg_length": 52,
     "episodes": 191,
     "eps_365": 70,
-    "eps_90": 26,
+    "eps_90": 25,
     "first_at": "2018-11-17",
     "first_year": 1397,
     "last": "1405/09/29",
@@ -115733,29 +115733,35 @@
       5,
       7,
       8,
-      6,
-      9,
+      7,
       8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
   "podcast-prondh-baz": {
     "avg_gap_days": 5.5,
-    "avg_length": 47,
-    "episodes": 34,
-    "eps_365": 34,
-    "eps_90": 18,
+    "avg_length": 48,
+    "episodes": 35,
+    "eps_365": 35,
+    "eps_90": 19,
     "first_at": "2026-06-16",
     "first_year": 1405,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T04:00:00Z",
-    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b1a89402995d8aa9a99be45",
-    "last_title": "مردی که روزنامه‌ها ساختند - جک ریپر - قسمت ۴",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T04:00:00Z",
+    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b23a6e0424f592027e6ae3b",
+    "last_title": "لانگ لیز - جک ریپر - قسمت ۵",
     "max_length": 66,
-    "median_length": 40,
+    "median_length": 42,
     "min_length": 29,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b23a6e0424f592027e6ae3b/media.mp3",
+        "at": "2026-12-22T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1797498586923-d6e7c5de-83ed-45e6-aa32-5ddec38816a1.jpeg",
+        "t": "لانگ لیز - جک ریپر - قسمت ۵"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b1a89402995d8aa9a99be45/media.mp3",
         "at": "2026-12-15T04:00:00Z",
@@ -115797,15 +115803,15 @@
         "at": "2026-11-03T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1793352330034-9f40d6fa-206a-468c-bd3b-7eeec467be2b.jpeg",
         "t": "پرونده بیلی میلیگان - قسمت ۶: کریستوفر کار"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6ae4643639c71ad1746f3950/media.mp3",
-        "at": "2026-10-31T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1793352719302-0093718e-1241-44ef-92e9-472976c5eacf.jpeg",
-        "t": "پرونده بیلی میلیگان - قسمت ۵: معلم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1797498586923-d6e7c5de-83ed-45e6-aa32-5ddec38816a1.jpeg",
+        "link": "https://shows.acast.com/parvandebaz/episodes/6b23a6e0424f592027e6ae3b",
+        "title": "لانگ لیز - جک ریپر - قسمت ۵"
+      },
       {
         "at": "2026-12-15T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796901009471-e04d08ff-9e39-4022-93bd-659b43a2573d.jpeg",
@@ -115817,12 +115823,6 @@
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796299361537-f9e6fdd0-a99c-4c2c-863e-67b52fc2ce23.jpeg",
         "link": "https://shows.acast.com/parvandebaz/episodes/6b115b7cb86ddb184ef3b23d",
         "title": "پشت شماره ۲۹ - جک ریپر - قسمت ۳"
-      },
-      {
-        "at": "2026-12-01T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796296221456-f80e1f60-994d-4f50-afc1-2fb5cb3705d4.jpeg",
-        "link": "https://shows.acast.com/parvandebaz/episodes/6b09869fc42112621521c081",
-        "title": "کلاه تازه پالی - جک ریپر - قسمت ۲"
       }
     ],
     "recent_30d": [
@@ -115837,7 +115837,7 @@
       7,
       8,
       6,
-      4
+      5
     ],
     "status": "active"
   },
@@ -131584,8 +131584,8 @@
       3,
       2,
       8,
-      6,
-      6
+      7,
+      5
     ],
     "status": "active"
   },
@@ -144700,8 +144700,8 @@
       0,
       0,
       0,
-      13,
-      1,
+      14,
+      0,
       0,
       0,
       0,

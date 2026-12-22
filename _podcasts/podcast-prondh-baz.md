@@ -26,9 +26,9 @@ published: true
 پادکست پرونده باز درباره پرونده‌هایی با ماهیت جنایی و براساس واقعیت است. در هر پرونده از این پادکست سراغ یک ماجرای واقعی جنایی می‌ریم و اون پرونده رو باز می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [لانگ لیز - جک ریپر - قسمت ۵](https://shows.acast.com/parvandebaz/episodes/6b23a6e0424f592027e6ae3b){:target="_blank" rel="noopener"}
 - [مردی که روزنامه‌ها ساختند - جک ریپر - قسمت ۴](https://shows.acast.com/parvandebaz/episodes/6b1a89402995d8aa9a99be45){:target="_blank" rel="noopener"}
 - [پشت شماره ۲۹ - جک ریپر - قسمت ۳](https://shows.acast.com/parvandebaz/episodes/6b115b7cb86ddb184ef3b23d){:target="_blank" rel="noopener"}
-- [کلاه تازه پالی - جک ریپر - قسمت ۲](https://shows.acast.com/parvandebaz/episodes/6b09869fc42112621521c081){:target="_blank" rel="noopener"}
 
 ---
 
