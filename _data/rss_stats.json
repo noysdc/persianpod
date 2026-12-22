@@ -51636,21 +51636,27 @@
     "status": "inactive"
   },
   "hri-patr-ba-lomos": {
-    "avg_gap_days": 32.2,
-    "avg_length": 86,
-    "episodes": 213,
-    "eps_365": 12,
-    "eps_90": 4,
+    "avg_gap_days": 30.0,
+    "avg_length": 85,
+    "episodes": 214,
+    "eps_365": 13,
+    "eps_90": 5,
     "first_at": "2021-02-25",
     "first_year": 1399,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T15:30:00Z",
-    "last_link": "https://shows.acast.com/lumos/episodes/6b22aad60cfc0e8ec35dcd1d",
-    "last_title": "لوموس سریال: فصل ۱: تغییر شخصیت‌های سریال",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T20:35:06Z",
+    "last_link": "https://shows.acast.com/lumos/episodes/6b2adefd5b1d8a999498033a",
+    "last_title": "لوموس سریال: فصل ۱: رازهای دیوار هاگوارتس",
     "max_length": 164,
     "median_length": 83,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6b2adefd5b1d8a999498033a/media.mp3",
+        "at": "2026-12-22T20:35:06Z",
+        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1797970262203-373ad71c-747c-482c-8906-8af5eceec53b.jpeg",
+        "t": "لوموس سریال: فصل ۱: رازهای دیوار هاگوارتس"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6b22aad60cfc0e8ec35dcd1d/media.mp3",
         "at": "2026-12-16T15:30:00Z",
@@ -51692,15 +51698,15 @@
         "at": "2026-06-27T13:30:00Z",
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1782482342085-000b8e9b-7447-4c9a-86f9-356d95dcec0c.jpeg",
         "t": "یادگاران مرگ – فصل ۱۲: جادو، قدرت است"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624033855f49c70012cb4dfe/e/6a368d7ef1612f1c691db928/media.mp3",
-        "at": "2026-06-20T13:30:00Z",
-        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1781959879144-e2739172-7823-433c-9320-5851cb7f5e7b.jpeg",
-        "t": "یادگاران مرگ - فصل ۱۱: رشوه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T20:35:06Z",
+        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1797970262203-373ad71c-747c-482c-8906-8af5eceec53b.jpeg",
+        "link": "https://shows.acast.com/lumos/episodes/6b2adefd5b1d8a999498033a",
+        "title": "لوموس سریال: فصل ۱: رازهای دیوار هاگوارتس"
+      },
       {
         "at": "2026-12-16T15:30:00Z",
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1797431499477-149b8dc3-2a32-40a7-925d-58af614891fe.jpeg",
@@ -51712,12 +51718,6 @@
         "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1796978392186-d21b7997-14b0-40dd-9506-171e4cd28b4f.jpeg",
         "link": "https://wzrcnt.com/lumos_s7e17",
         "title": "یادگاران مرگ – فصل ۱۷: راز باتیلدا"
-      },
-      {
-        "at": "2026-11-28T14:10:28Z",
-        "i": "https://assets.pippa.io/shows/624033855f49c70012cb4dfe/1795874560316-3607d69b-78f5-428a-8bf5-9ec4aa53d1de.jpeg",
-        "link": "https://wzrcnt.com/lumos_s7e16",
-        "title": "یادگاران مرگ – فصل ۱۶: گادریکس هالو"
       }
     ],
     "recent_30d": [
@@ -51732,7 +51732,7 @@
       0,
       0,
       1,
-      3
+      4
     ],
     "status": "active"
   },
@@ -101601,7 +101601,7 @@
   },
   "podcast-bosh-shar": {
     "avg_length": 27,
-    "episodes": 20,
+    "episodes": 18,
     "eps_365": 1,
     "eps_90": 0,
     "first_at": "2022-01-08",
@@ -101611,7 +101611,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e3p2dl6",
     "last_title": "آهستگی",
     "max_length": 46,
-    "median_length": 31,
+    "median_length": 32,
     "min_length": 3,
     "play": [
       {
