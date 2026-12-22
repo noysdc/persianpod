@@ -9146,21 +9146,27 @@
     "status": "inactive"
   },
   "airan-tak": {
-    "avg_gap_days": 4.2,
+    "avg_gap_days": 4.1,
     "avg_length": 89,
-    "episodes": 88,
-    "eps_365": 85,
-    "eps_90": 6,
+    "episodes": 89,
+    "eps_365": 86,
+    "eps_90": 7,
     "first_at": "2025-11-23",
     "first_year": 1404,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T15:30:00Z",
-    "last_link": "https://www.spreaker.com/episode/ly-wa-z-frst-hay-payan-dadn-bh-jng-az-knsrsywm-ghny-sazy-ta-amnyt-dsth-jm-y--77160985",
-    "last_title": "علی واعظ | فرصت‌های پایان دادن به جنگ | از کنسرسیوم غنی‌سازی تا امنیت دسته‌جمعی",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T23:30:00Z",
+    "last_link": "https://www.spreaker.com/episode/rhman-qhrman-pwr-brzkh-atsh-bs-ayndh-tqabl-ayran-w-asrayyl--77201374",
+    "last_title": "رحمان قهرمان‌پور |  برزخ آتش‌بس | آینده تقابل ایران و اسرائیل",
     "max_length": 160,
     "median_length": 88,
     "min_length": 43,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77201374/episode.mp3",
+        "at": "2026-12-22T23:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/af6a92374286dca08fd5b7932a5b76be.jpg",
+        "t": "رحمان قهرمان‌پور |  برزخ آتش‌بس | آینده تقابل ایران و اسرائیل"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77160985/episode.mp3",
         "at": "2026-12-20T15:30:00Z",
@@ -9202,15 +9208,15 @@
         "at": "2026-09-10T23:00:37Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/259b4f60ebad90243ff6a0fee208be70.jpg",
         "t": "مصطفی مهرآیین | جامعه-حکومت ناخوش (بخش اول)"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75058387/episode.mp3",
-        "at": "2026-09-10T23:00:37Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7a0880a4058840d4edc5f9e8ddb0ee15.jpg",
-        "t": "قسمت ۱ | جامعه-حکومت ناخوش (بخش اول)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T23:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/af6a92374286dca08fd5b7932a5b76be.jpg",
+        "link": "https://www.spreaker.com/episode/rhman-qhrman-pwr-brzkh-atsh-bs-ayndh-tqabl-ayran-w-asrayyl--77201374",
+        "title": "رحمان قهرمان‌پور |  برزخ آتش‌بس | آینده تقابل ایران و اسرائیل"
+      },
       {
         "at": "2026-12-20T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/af6a92374286dca08fd5b7932a5b76be.jpg",
@@ -9222,12 +9228,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/c8b0e49806f76cb9670634e05813f201.jpg",
         "link": "https://www.spreaker.com/episode/mhmdjwad-ghlamrda-kashy-syast-zndgy-saz-frar-az-aydywlwzhy-hay-twdh-ay--77148191",
         "title": "محمدجواد غلامرضا کاشی | سیاست زندگی‌ساز | فرار از ایدئولوژی‌های توده‌ای"
-      },
-      {
-        "at": "2026-12-15T15:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1f666820dde544f8fca2ac7f4e69bb4c.jpg",
-        "link": "https://www.spreaker.com/episode/mhmd-rda-asnafy-hkmrany-fday-mjazy-fyltryng-bh-nf-kyst--77148185",
-        "title": "محمد رضا اصنافی | حکمرانی فضای مجازی | فیلترینگ به نفع کیست؟"
       }
     ],
     "recent_30d": [
@@ -9242,7 +9242,7 @@
       8,
       0,
       0,
-      6
+      7
     ],
     "status": "active"
   },
