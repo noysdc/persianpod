@@ -66542,8 +66542,8 @@
       4,
       0,
       0,
-      43,
-      65,
+      44,
+      64,
       53,
       62,
       57,
@@ -101601,7 +101601,7 @@
   },
   "podcast-bosh-shar": {
     "avg_length": 27,
-    "episodes": 20,
+    "episodes": 18,
     "eps_365": 1,
     "eps_90": 0,
     "first_at": "2022-01-08",
@@ -101611,7 +101611,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e3p2dl6",
     "last_title": "آهستگی",
     "max_length": 46,
-    "median_length": 31,
+    "median_length": 32,
     "min_length": 3,
     "play": [
       {
@@ -122042,21 +122042,27 @@
     "status": "active"
   },
   "podcast-shrgh": {
-    "avg_gap_days": 11.1,
-    "avg_length": 64,
-    "episodes": 87,
-    "eps_365": 33,
-    "eps_90": 14,
+    "avg_gap_days": 10.8,
+    "avg_length": 63,
+    "episodes": 88,
+    "eps_365": 34,
+    "eps_90": 15,
     "first_at": "2020-06-22",
     "first_year": 1399,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T18:22:34Z",
+    "last": "1405/09/30",
+    "last_at": "2026-12-21T14:53:37Z",
     "last_link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-    "last_title": "می‌خواهم مطبوعاتی بمانم",
+    "last_title": "حمل‌ونقل تهران؛ اولویت‌های وارونه",
     "max_length": 135,
-    "median_length": 28,
+    "median_length": 29,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/cmxz0yo1w032lk308q0ea8v64/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-21T14:53:37Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmxz0yo1w032lk308q0ea8v64/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "حمل‌ونقل تهران؛ اولویت‌های وارونه"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/cmxt36dsl01g0l30796rqnzah/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-17T18:22:34Z",
@@ -122098,15 +122104,15 @@
         "at": "2026-11-24T14:04:12Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/42c68db2ccfdf79c/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "گفت‌وگوی شرق با حسین مرعشی درباره ضرورت‌های ایران پس از جنگ | زمان خوشه‌چینی ایران است"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/bae16ef6e425b2c6/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-20T14:28:52Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/bae16ef6e425b2c6/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "جنگ‌های اخیر از نوع تمدنی هستند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-21T14:53:37Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmxz0yo1w032lk308q0ea8v64/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
+        "title": "حمل‌ونقل تهران؛ اولویت‌های وارونه"
+      },
       {
         "at": "2026-12-17T18:22:34Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmxt36dsl01g0l30796rqnzah/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -122118,12 +122124,6 @@
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/d21103e8aa7e56a1/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
         "title": "کارهایم از «سقاخانه» جدا هستند"
-      },
-      {
-        "at": "2026-12-04T15:14:58Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/879e1f3c731d2fa2/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-        "title": "گفت‌وگوی احمد غلامی با عباس آخوندی | آرایش قدرت در ایران پساجنگ"
       }
     ],
     "recent_30d": [
@@ -122138,7 +122138,7 @@
       0,
       2,
       5,
-      7
+      8
     ],
     "status": "active"
   },
@@ -162759,7 +162759,7 @@
     "avg_length": 10,
     "episodes": 4363,
     "eps_365": 745,
-    "eps_90": 230,
+    "eps_90": 229,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/01",
@@ -162837,8 +162837,8 @@
       49,
       105,
       84,
-      94,
-      78,
+      95,
+      77,
       75,
       77
     ],
@@ -164954,8 +164954,8 @@
       0,
       0,
       27,
-      233,
-      120,
+      237,
+      116,
       13
     ],
     "status": "active"
