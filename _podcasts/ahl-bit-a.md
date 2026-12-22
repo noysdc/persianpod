@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-- [علي عين صراط المستقيم است …](https://www.zahra-media.ir/%d8%b9%d9%84%d9%8a-%d8%b9%d9%8a%d9%86-%d8%b5%d8%b1%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d9%8a%d9%85-%d8%a7%d8%b3%d8%aa/){:target="_blank" rel="noopener"}
-- [همیشه در اول و صدری علی – محمدرضا بذری](https://www.zahra-media.ir/%d9%87%d9%85%db%8c%d8%b4%d9%87-%d8%af%d8%b1-%d8%a7%d9%88%d9%84-%d9%88-%d8%b5%d8%af%d8%b1%db%8c-%d8%b9%d9%84%db%8c-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d8%a8%d8%b0%d8%b1%db%8c/){:target="_blank" rel="noopener"}
-- [۱۴ قرن است که روزی ما را می دهد – محمدرضا بذری](https://www.zahra-media.ir/%d9%82%d8%b5%d9%87-%d8%b4%d8%a7%d9%87-%d9%88-%da%af%d8%af%d8%a7-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d8%a8%d8%b0%d8%b1%db%8c/){:target="_blank" rel="noopener"}
+- [ما مست و خمار تو شدیم ساقی کوثر – مهدی اکبری](https://www.zahra-media.ir/%d9%85%d8%a7-%d9%85%d8%b3%d8%aa-%d9%88-%d8%ae%d9%85%d8%a7%d8%b1-%d8%aa%d9%88-%d8%b4%d8%af%db%8c%d9%85-%d8%b3%d8%a7%d9%82%db%8c-%da%a9%d9%88%d8%ab%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%a7%da%a9%d8%a8/){:target="_blank" rel="noopener"}
+- [ما را فقط به عشق علی خلق کرده اند – محمدرضا بذری](https://www.zahra-media.ir/%d9%85%d8%a7-%d8%b1%d8%a7-%d9%81%d9%82%d8%b7-%d8%a8%d9%87-%d8%b9%d8%b4%d9%82-%d8%b9%d9%84%db%8c-%d8%ae%d9%84%d9%82-%da%a9%d8%b1%d8%af%d9%87-%d8%a7%d9%86%d8%af-%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6/){:target="_blank" rel="noopener"}
+- [همه عالم میدونن حق با علی مرتضاست-مجتبی رمضانی](https://www.zahra-media.ir/%d9%87%d9%85%d9%87-%d8%b9%d8%a7%d9%84%d9%85-%d9%85%db%8c%d8%af%d9%88%d9%86%d9%86-%d8%ad%d9%82-%d8%a8%d8%a7-%d8%b9%d9%84%db%8c-%d9%85%d8%b1%d8%aa%d8%b6%d8%a7%d8%b3%d8%aa-%d9%85%d8%ac%d8%aa%d8%a8%db%8c/){:target="_blank" rel="noopener"}
 
 ---
 
