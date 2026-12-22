@@ -26,10 +26,9 @@ published: true
 دریا فرشاد هستم. کارشناس و کارشناس ارشد روانشناسی، پژوهشگر و نویسنده. دارکست در زمینه‌ی آگاهی بخشی از دانش روانشناسی پادکستی رو تولید کرده که شما رو در مسیر شناسایی و شناخت هر چه بهتر روان‌درمانگر و رویکردهای روان‌درمانی راهنمایی کنه. همزمان هم با زندگی و نظریات افراد بزرگ ِ دانش روان‌شناسی آشنا می‌شید. فصل اول دارکست راجع به زیگموند فروید پدر دانش روان‌کاویه. با شنیدن این فصل میتونید با زندگی، کتاب‌ها، نظریات و گزارش اتاق درمان فروید، این نابغه دانش روان‌شناسی آشنا بشید. آدرس ایمیل: Daarcast@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [The Last Alchemist/آخرین کیمیاگر](https://anchor.fm/darcastpod/episodes/The-Last-Alchemist-e1kv6sf){:target="_blank" rel="noopener"}
-- [پاپ جوان/The Young Pope](https://anchor.fm/darcastpod/episodes/The-Young-Pope-e1km5c6){:target="_blank" rel="noopener"}
-- [درون برون/Inside Out](https://anchor.fm/darcastpod/episodes/Inside-Out-e1kcic9){:target="_blank" rel="noopener"}
+- [Death Rattle/خُرخُر مرگ](https://podcasters.spotify.com/pod/show/darcastpod/episodes/Death-Rattle-e2bo9bp){:target="_blank" rel="noopener"}
+- [Molly Coddle/ پرقو](https://podcasters.spotify.com/pod/show/darcastpod/episodes/Molly-Coddle-e2bo98g){:target="_blank" rel="noopener"}
+- [Grace/آمرزش](https://podcasters.spotify.com/pod/show/darcastpod/episodes/Grace-e2bo89i){:target="_blank" rel="noopener"}
 
 ---
 

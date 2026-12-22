@@ -26,7 +26,6 @@ published: true
 من ممتاز بیکران هستم و اینجا پادکست بیکرانه هاست. پیشرفت فردی واسرار موفقیت موضوع این پادکست است و من با تولید محتوای با ارزش و پر از انرژی مثبت و انگیزه تلاش میکنم تا کمک کنم هر روز زندگی زیباتر و ایده آل داشته باشید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [چرا باید تسلیم نشویم؟ | پادکست بیکرانه ها](https://podcasters.spotify.com/pod/show/bikaranaha/episodes/ep-e1su5fq){:target="_blank" rel="noopener"}
 - [چطور با خود رابطه برقرار کنیم؟](https://podcasters.spotify.com/pod/show/bikaranaha/episodes/ep-e9c44e){:target="_blank" rel="noopener"}
 - [کلید حذف چیست؟](https://podcasters.spotify.com/pod/show/bikaranaha/episodes/ep-e9c3re){:target="_blank" rel="noopener"}

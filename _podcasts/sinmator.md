@@ -26,10 +26,9 @@ published: true
 تو هر قسمت این پادکست من امید آریایی به سراغ یک فیلم میرم و در موردش با دوستام گپ میزنم
 
 ## تازه‌ترین قسمت‌ها
-
-- [S3E2: Free Guy - من بازیچه نیستم](https://podcasters.spotify.com/pod/show/omid-aryaei/episodes/S3E2-Free-Guy---e19bq55){:target="_blank" rel="noopener"}
 - [S3E1: The Fountain - تشنگی پایان ناپذیر](https://podcasters.spotify.com/pod/show/omid-aryaei/episodes/S3E1-The-Fountain---e172poc){:target="_blank" rel="noopener"}
 - [S2E10: The Platform - پیتزام کی میرسه پایین؟](https://podcasters.spotify.com/pod/show/omid-aryaei/episodes/S2E10-The-Platform---e132m1r){:target="_blank" rel="noopener"}
+- [S2E9: The Founder - کشورگشایی به روش مک دونالد](https://podcasters.spotify.com/pod/show/omid-aryaei/episodes/S2E9-The-Founder---e11qidp){:target="_blank" rel="noopener"}
 
 ---
 

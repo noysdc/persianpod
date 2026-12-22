@@ -27,7 +27,6 @@ published: true
 هر بار یک نامه و یک موسیقی می‌شنویم؛ نامه‌هایی واقعی از جهان‌های واقعی که احتمالاً نویسنده‌هایشان را برایمان واقعی‌تر می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۲. من باید از کسانی که آزارم می‌دهند انتقام بکشم](https://dotcast.org/p/69oeohbg/8ztnelwo1g/){:target="_blank" rel="noopener"}
 - [۲۱. قرار نیست جلّاد تو باشم](https://dotcast.org/p/69oeohbg/7d6mdpwcta/){:target="_blank" rel="noopener"}
 - [۲۰. گویی دنیا هرگز نبوده و آخرت همواره بوده است](https://dotcast.org/p/69oeohbg/s83m36r1j1/){:target="_blank" rel="noopener"}

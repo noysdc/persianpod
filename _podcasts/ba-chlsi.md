@@ -27,10 +27,9 @@ published: true
 کاری از گروه چلسی ایرانیان فنز
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت پایانی | ژوئن ۲۰۲۱](https://anchor.fm/cifcast/episodes/ep-e14lcpd){:target="_blank" rel="noopener"}
 - [قسمت ۲۶ | فوریه ۲۰۲۱](https://podcasters.spotify.com/pod/show/cifcast/episodes/ep-e14lck5){:target="_blank" rel="noopener"}
-- [قسمت ۲۵ | ژانویه ۲۰۲۱](https://anchor.fm/cifcast/episodes/ep-e14lcgg){:target="_blank" rel="noopener"}
+- [قسمت ۲۴ | ژانویه ۲۰۲۱](https://podcasters.spotify.com/pod/show/cifcast/episodes/ep-e14lcap){:target="_blank" rel="noopener"}
+- [قسمت ۲۲ | دسامبر ۲۰۲۰](https://podcasters.spotify.com/pod/show/cifcast/episodes/ep-e14l9g6){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 نینا نوشته دکتر مهدی مشگینی است که در مرداد 1398 خورشیدی منتشر شده است. داستان نینا تعریفی از زندگی دختری از نسل دهه 30 شمسی است. روایت تاریخی و جذاب عاشقانه از دختری پرشور که دربرهه های مختلف تاریخ ایران زیسته است. این روایت نوع دیگری از عشق و دلدادگی را بیان می کند. عاشق‌هایی که به بالندگی یکدیگر کمک می‌کنند و به هم نیروی زندگی کردن می‌دهند. جدال با گذر زمان و به ‌ناچار مضامین مرگ، عشق و تمنای انسان برای جاودانگی در کتاب نینا وجود دارد. آدرس شبکه های اجتماعی: Instagram: www.instagram.com/podcast.nina t.channel: https://t.me/Ninastory2020 youtube: Podcast. Nina Storytelling
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان نینا، بخش ۲۲، نوشته دکتر مهدی مشگینی](https://podcasters.spotify.com/pod/show/nina2122/episodes/ep-e135ghs){:target="_blank" rel="noopener"}
 - [داستان نینا، بخش ۲۱، نوشته دکتر مهدی مشگینی](https://podcasters.spotify.com/pod/show/nina2122/episodes/ep-e135gcq){:target="_blank" rel="noopener"}
 - [داستان نینا، بخش ۲۰، نوشته دکتر مهدی مشگینی](https://podcasters.spotify.com/pod/show/nina2122/episodes/ep-e12m457){:target="_blank" rel="noopener"}

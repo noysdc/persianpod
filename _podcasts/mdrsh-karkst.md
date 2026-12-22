@@ -27,7 +27,6 @@ published: true
 مدرسه ی کارکست پادکستیه که توی اون من، محمدهادی شیرانی، به همراه تیم کارکست میریم سراغ بهترین محتواهای آموزشی موجود برای شروع استارتاپ و از این محتوای آموزشی مرحله به مرحله با هم میریم جلو و سعی میکنیم یادبگیریم چطوری به صورت موفقیت آمیز استارتاپ خودمون رو شروع کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [21: جمع‌بندی + قانع‌کردن سرمایه‌گذار](https://dotcast.org/p/Karcast-School/s9lgp3v6hg/){:target="_blank" rel="noopener"}
 - [20: جذب سرمایه](https://dotcast.org/p/Karcast-School/38ymbnkdd7/){:target="_blank" rel="noopener"}
 - [19: قیمت‌گذاری](https://dotcast.org/p/Karcast-School/f3ouyg2sla/){:target="_blank" rel="noopener"}
