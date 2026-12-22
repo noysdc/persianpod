@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [چرا خدا ما را آزمایش می‌کند؟](https://swl-w-jwb.simplecast.com/episodes/gq-0085-XVoa11vJ-afl4Pb81){:target="_blank" rel="noopener"}
 - [چرا باید وجود خدا برای من اهمیت داشته باشد؟](https://swl-w-jwb.simplecast.com/episodes/gq-0085-FGJf6b_5){:target="_blank" rel="noopener"}
 - [خدا چیست؟](https://swl-w-jwb.simplecast.com/episodes/gq-0084-R_k9qulQ){:target="_blank" rel="noopener"}
-- [در حضور خدا بودن یعنی چه؟](https://swl-w-jwb.simplecast.com/episodes/gq-0083-et29bLXm){:target="_blank" rel="noopener"}
 
 ---
 
