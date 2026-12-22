@@ -347,10 +347,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
   },
-  "padkstori": {
-    "error": "ParseError: not well-formed (invalid token): line 1, column 0",
-    "rss": "https://feeds.hubhopper.com/15f7ec051560ba6abe13d2f0c1ab94e9.rss"
-  },
   "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
     "error": "RuntimeError: TimeoutError: timed out",
     "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
@@ -546,10 +542,6 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
-  },
-  "trtil-30-jz-ghraan-krim": {
-    "error": "ParseError: not well-formed (invalid token): line 1, column 0",
-    "rss": "https://feeds.hubhopper.com/2db984734f5a7a0b76cb81b9d65fa9ad.rss"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
