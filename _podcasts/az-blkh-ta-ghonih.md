@@ -26,10 +26,9 @@ published: true
 سفر حضرت مولانا جلال الدین محمد بلخی (خداوندگار بلخ) از زادگاه اش تا قونیه به آواز استاد پرتو نادری نشر سخنور | Sokhanwar.Com
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت بیست و دوم
-- قسمت بیست و یکم
-- قسمت بیستم
+- [قسمت بیست و دوم](https://s3.castbox.fm/00/75/e2/d59c9b42f1b03ef11031e3c49e.mp3){:target="_blank" rel="noopener"}
+- [قسمت بیست و یکم](https://s3.castbox.fm/7a/a0/7b/78231f4a9f991bb5b1fef6b2d8.mp3){:target="_blank" rel="noopener"}
+- [قسمت بیستم](https://s3.castbox.fm/8a/24/e8/d40669468190a5e88d8167a411.mp3){:target="_blank" rel="noopener"}
 
 ---
 

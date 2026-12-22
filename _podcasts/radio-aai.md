@@ -26,7 +26,6 @@ published: true
 در رادیو آی با شما از سرگذشت آی اول تا یای آخر زندگی خواهم گفت سرگذشت من، تو، دیگری سرگذشت تلخ، شیرین، قند پهلو رادیو آی، از خاطرات ارزشمند شما استقبال میکند حال خوشی خواهم داشت اگر شنونده رادیو آی باشید و من گوینده سرگذشت های ناب شما در سفر زندگی باشم سرگذشت های زندگیتون رو که از سر گذروندین رو به آدرس ایمیل ما بفرستید Radioeyepodcast@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [پایان فصل دوم از پادکست رادیو آی](https://podcasters.spotify.com/pod/show/fariba-sadeghzadeh/episodes/ep-e3dlq2i){:target="_blank" rel="noopener"}
 - [اپیزود ۱۷ قسمت دوم- بالاخره پیر شدی](https://podcasters.spotify.com/pod/show/fariba-sadeghzadeh/episodes/--e3col40){:target="_blank" rel="noopener"}
 - [بالاخره پیر شدی-اپیزود ۱۷ قسمت اول](https://podcasters.spotify.com/pod/show/fariba-sadeghzadeh/episodes/--e3c35as){:target="_blank" rel="noopener"}

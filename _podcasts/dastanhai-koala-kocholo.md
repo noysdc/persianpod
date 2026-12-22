@@ -26,10 +26,9 @@ published: true
 🐨 داستانهای کوالا کوچولو 🐨 📚کتاب با محتوای خوب میخوانیم با نیکا و رایان کوچکمان برای خوشحالی بچه‌ها🍀 و گسترش دانایی و توانایی آنها📚 تا دنیایی زیباتر داشته باشیم🐨🌱 littlekoalastories@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [دزده و مرغ فلفلی](https://anchor.fm/little-koala/episodes/ep-e1gc19c){:target="_blank" rel="noopener"}
-- [من خوب هستم!](https://anchor.fm/little-koala/episodes/ep-e1fcdfh){:target="_blank" rel="noopener"}
-- [هیولای رنگ‌ها](https://anchor.fm/little-koala/episodes/ep-e1eujjr){:target="_blank" rel="noopener"}
+- [دزده و مرغ فلفلی](https://podcasters.spotify.com/pod/show/little-koala/episodes/ep-e1gc19c){:target="_blank" rel="noopener"}
+- [من خوب هستم!](https://podcasters.spotify.com/pod/show/little-koala/episodes/ep-e1fcdfh){:target="_blank" rel="noopener"}
+- [هیولای رنگ‌ها](https://podcasters.spotify.com/pod/show/little-koala/episodes/ep-e1eujjr){:target="_blank" rel="noopener"}
 
 ---
 

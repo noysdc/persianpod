@@ -27,10 +27,9 @@ published: true
 احمد نوری، سخنران و مدرس افزایش عملکرد شخصی و شغلی "با یادگیری افزایش عملکرد، سدهای درآمد خودتان را بشکنید" از سایت من دیدن کنید: www.AhmadNouri.com
 
 ## تازه‌ترین قسمت‌ها
-
-- لطفا خلاق باشید!
-- عشق همه چیز است!
-- مدل برداری ذهن ثروت ساز
+- [احمد نوری - لطفا خلاق باشید!](https://shenoto.com/album/podcast/131136/%D8%A7%D8%AD%D9%85%D8%AF%20%D9%86%D9%88%D8%B1%DB%8C%20-%20%D9%84%D8%B7%D9%81%D8%A7%20%D8%AE%D9%84%D8%A7%D9%82%20%D8%A8%D8%A7%D8%B4%DB%8C%D8%AF!){:target="_blank" rel="noopener"}
+- [آلبوم انگیزه - عشق همه چیز است!](https://shenoto.com/album/podcast/130597/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D8%A7%D9%86%DA%AF%DB%8C%D8%B2%D9%87%20-%20%D8%B9%D8%B4%D9%82%20%D9%87%D9%85%D9%87%20%DA%86%DB%8C%D8%B2%20%D8%A7%D8%B3%D8%AA!){:target="_blank" rel="noopener"}
+- [احمد نوری - مدل برداری ذهن ثروت ساز](https://shenoto.com/album/podcast/130158/%D8%A7%D8%AD%D9%85%D8%AF%20%D9%86%D9%88%D8%B1%DB%8C%20-%20%D9%85%D8%AF%D9%84%20%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C%20%D8%B0%D9%87%D9%86%20%D8%AB%D8%B1%D9%88%D8%AA%20%D8%B3%D8%A7%D8%B2){:target="_blank" rel="noopener"}
 
 ---
 

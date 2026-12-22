@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [کافی – شیخ علی اکبر ترک](http://yasmedia.ir/1391/11/28/kafi-sheikh-ali-akbar-tork.html){:target="_blank" rel="noopener"}
-- [کافی – روضه خوانی مرحوم مجلسی برای امام حسین](http://yasmedia.ir/1391/11/28/kafi-rozeh-khani-marhom-majlesi-baray-emam-hossein.html){:target="_blank" rel="noopener"}
-- [کافی – طی الارض میر اسحاق استرآبادی](http://yasmedia.ir/1391/11/28/kafi-tey-al-arz-mir-eshagh-esterabadi.html){:target="_blank" rel="noopener"}
+- [کافی – شیخ علی اکبر ترک](https://yme.ir/2013/02/16/kafi-sheikh-ali-akbar-tork.html){:target="_blank" rel="noopener"}
+- [کافی – روضه خوانی مرحوم مجلسی برای امام حسین](https://yme.ir/2013/02/16/kafi-rozeh-khani-marhom-majlesi-baray-emam-hossein.html){:target="_blank" rel="noopener"}
+- [کافی – طی الارض میر اسحاق استرآبادی](https://yme.ir/2013/02/16/kafi-tey-al-arz-mir-eshagh-esterabadi.html){:target="_blank" rel="noopener"}
 
 ---
 

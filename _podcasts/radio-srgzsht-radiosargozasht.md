@@ -26,7 +26,6 @@ published: true
 «روایتِ تاریخِ سرگذشتِ موسیقیِ ایران»
 
 ## تازه‌ترین قسمت‌ها
-
 - [نمرهٔ بیست‌ویکم: «میرزا عبدالله - قسمت سوم: شاگردان»](https://podcasters.spotify.com/pod/show/u0631u0627u062fu06ccu0648-u0633u0631u06afu0630u0634u062a/episodes/--ed45k9){:target="_blank" rel="noopener"}
 - [نمرهٔ بیستم: «میرزا عبدالله - قسمت دوم: سبک»](https://podcasters.spotify.com/pod/show/u0631u0627u062fu06ccu0648-u0633u0631u06afu0630u0634u062a/episodes/--ed45h4){:target="_blank" rel="noopener"}
 - [نمرهٔ نوزدهم: «میرزا عبدالله - قسمت اول: سرگذشت»](https://podcasters.spotify.com/pod/show/u0631u0627u062fu06ccu0648-u0633u0631u06afu0630u0634u062a/episodes/--ed45f1){:target="_blank" rel="noopener"}

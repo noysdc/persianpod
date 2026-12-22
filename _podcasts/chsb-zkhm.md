@@ -26,10 +26,9 @@ published: true
 پادکست چسب زخم روایت داستان زندگی مهاجران است . اگر دوست دارید مهمان این پادکست باشید ازطریق پج اینستاگرام چسب زخم با ما در تماس باشید. اپیزود صفر مروری است بر آنچه قرار است در این پادکست شنیده شود. Instagram : Chasbezaakhm
 
 ## تازه‌ترین قسمت‌ها
-
+- [🎧 چسب زخم | فصل سوم – قسمت دوم: دگردیسی](https://podcasters.spotify.com/pod/show/chasb-zakhm/episodes/ep-e3p38vc){:target="_blank" rel="noopener"}
+- [🎧 چسب زخم | فصل سوم – قسمت اول: از چمدان تا درمان](https://podcasters.spotify.com/pod/show/chasb-zakhm/episodes/ep-e3mq6h1){:target="_blank" rel="noopener"}
 - [چسب زخم - فصل دوم، اپیزود 6](https://podcasters.spotify.com/pod/show/chasb-zakhm/episodes/-----6-e3blmv1){:target="_blank" rel="noopener"}
-- [پادکست چسب زخم - فصل دوم، قسمت ششم - زبان مادری از دل نوت ها](https://podcasters.spotify.com/pod/show/chasb-zakhm/episodes/--------e3aoahs){:target="_blank" rel="noopener"}
-- [پادکست چسب زخم - فصل دوم، قسمت پنجم (2) - از خیال تا حقیقت](https://podcasters.spotify.com/pod/show/chasb-zakhm/episodes/------2---e37dgcs){:target="_blank" rel="noopener"}
 
 ---
 

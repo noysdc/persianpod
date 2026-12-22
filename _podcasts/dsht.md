@@ -30,10 +30,9 @@ published: true
 ما معمولا ترانه ها رو می شنویم. ولی به ندرت به شعرش توجه می کنیم. اگه هم توجه کنیم اغلب اوقات نمی دونیم داستان سروده شدن این شعر چیه. تو این پادکست می خوام در این باره حرف بزنم. شاید باعث بشه ترانه هایی که شنیدید رو بهتر درک کنید. سایت: http://ictbank.ir/dashtpodcast فید پادکست: http://ictbank.ir/dashtpodcast/feed/podcast تلگرام: https://t.me/dashtpodcast اینستاگرام: https://instagram.com/dashtpodcast soundcloud: https://soundcloud.com/dashtpodcast spotify: https://open.spotify.com/show/0DXD8NDJC41nBKeCX6ibv4 ناملیک: http://namlik.me/channel/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AF%D8%B4%D8%AA
 
 ## تازه‌ترین قسمت‌ها
-
-- [DASHT / 21 / Mara Beboos](http://ictbank.ir/dashtpodcast/archives/podcast/e21_mara_beboos){:target="_blank" rel="noopener"}
-- [DASHT / 20 / Gonjeshkake Ashi Mashi](http://ictbank.ir/dashtpodcast/archives/podcast/e20_gonejshgake_ashi_mashi){:target="_blank" rel="noopener"}
-- [DASHT / 19 / Gole Nasraani](http://ictbank.ir/dashtpodcast/archives/podcast/e19_gole_nasraani){:target="_blank" rel="noopener"}
+- [قسمت بیست و یکم – مرا ببوس](https://ictbank.ir/dashtpodcast/archives/podcast/e21_mara_beboos){:target="_blank" rel="noopener"}
+- [قسمت بیستم – گنجشگک اشی مشی](https://ictbank.ir/dashtpodcast/archives/podcast/e20_gonejshgake_ashi_mashi){:target="_blank" rel="noopener"}
+- [قسمت نوزدهم – گل نصرانی](https://ictbank.ir/dashtpodcast/archives/podcast/e19_gole_nasraani){:target="_blank" rel="noopener"}
 
 ---
 

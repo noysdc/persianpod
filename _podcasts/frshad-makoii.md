@@ -28,10 +28,9 @@ published: true
 پادکست سایفر برای شنیدن اخبار هفته در هیپ هاپ / اد-لیب شناسی / معرفی آرتیست و پلی لیست هفتگی موزیک به کانال فرشادماکویی بپیوندید. . برای شنیدن و دانلود آهنگ های معرفی شده در پادکست به کانال سایفر پلی لیست در تلگرام پیوندید. @CypherPlaylist Telegram : https://t.me/cypherpodcast . نسخه ی تصویری پادکست ها در صفحه ی اینستاگرام، آپارات و یوتیوب قرار می گیرد. اینستاگرام : @farshad_makooyi https://www.instagram.com/farshad_makooyi آپارات : https://www.aparat.com/bboyfarshad یوتیوب : https://www.youtube.com/channel/UCvUp-2enMAOnZ8r1ZN0aMlw?view_as=subscriber
 
 ## تازه‌ترین قسمت‌ها
-
-- Cypher Playlist - سایفر پلی لیست - قسمت 11
-- Cypher Playlist - سایفر پلی لیست - قسمت 10
-- Cypher Playlist - سایفر پلی لیست - قسمت 9
+- [Cypher Playlist - سایفر پلی لیست - قسمت 11](https://s3.castbox.fm/85/30/71/99c63147e0ab4364d8a5813f86.mp3){:target="_blank" rel="noopener"}
+- [Cypher Playlist - سایفر پلی لیست - قسمت 10](https://s3.castbox.fm/bf/2f/1e/62bda744b7b06d757456e850c6.mp3){:target="_blank" rel="noopener"}
+- [Cypher Playlist - سایفر پلی لیست - قسمت 9](https://s3.castbox.fm/67/a9/db/cc21a6489991e6402c860514a6.mp3){:target="_blank" rel="noopener"}
 
 ---
 
