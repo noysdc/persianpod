@@ -91838,8 +91838,8 @@
       0,
       0,
       0,
-      31,
-      14
+      32,
+      13
     ],
     "status": "active"
   },
@@ -96408,21 +96408,27 @@
     "status": "stopped"
   },
   "podcast-aadmhai-mamoli": {
-    "avg_gap_days": 3.0,
-    "avg_length": 140,
-    "episodes": 116,
-    "eps_365": 2,
-    "eps_90": 2,
+    "avg_gap_days": 2.5,
+    "avg_length": 141,
+    "episodes": 117,
+    "eps_365": 3,
+    "eps_90": 3,
     "first_at": "2022-06-24",
     "first_year": 1401,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T17:18:23Z",
-    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b26bc6018da88b9f5a4f1dc",
-    "last_title": "اپیزود صدوچهاردهم | امیر هاشمی، افسر امنیت اطلاعات | مسیر شغلی امنیت اطلاعات و حریم خصوصی",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T11:37:41Z",
+    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b2a6106b2ecd50f712a2c54",
+    "last_title": "اپیزود صدوپانزدهم | بهزاد ولی‌پور، دکتری اپیدمیالوژی،‌ دانشمند داده‌های جغرافیایی | دیتاساینس در علوم طبیعی",
     "max_length": 236,
     "median_length": 129,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b2a6106b2ecd50f712a2c54/media.mp3",
+        "at": "2026-12-22T11:37:41Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797939076461-3f199900-2f28-4f93-b800-f998e2bb57ba.jpeg",
+        "t": "اپیزود صدوپانزدهم | بهزاد ولی‌پور، دکتری اپیدمیالوژی،‌ دانشمند داده‌های جغرافیایی | دیتاساینس در علوم طبیعی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b26bc6018da88b9f5a4f1dc/media.mp3",
         "at": "2026-12-19T17:18:23Z",
@@ -96464,15 +96470,15 @@
         "at": "2025-01-19T09:16:18Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/ac82f79ae7216bfda7d230f4caadb827.jpg",
         "t": "اپیزود صدودهم | احسان فریدونی، دکترا شیمی، مهندس توسعه تکنولوژی اینتل و یوتوبر | توسعه فردی موازی رشد شغلی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-eba28fe25b7e498083b738d0dd2e4aef/media.mp3",
-        "at": "2025-01-12T09:44:05Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/a16b406ddf1a1712facc8910af4e7bb9.jpg",
-        "t": "اپیزود صدونهم | کارشناس‌ارشد بیوشیمی و مهندس تضمین کیفیت در نروژ | چالش‌های‌ شغلی قبل و بعد از مهاجرت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T11:37:41Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797939076461-3f199900-2f28-4f93-b800-f998e2bb57ba.jpeg",
+        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2a6106b2ecd50f712a2c54",
+        "title": "اپیزود صدوپانزدهم | بهزاد ولی‌پور، دکتری اپیدمیالوژی،‌ دانشمند داده‌های جغرافیایی | دیتاساینس در علوم طبیعی"
+      },
       {
         "at": "2026-12-19T17:18:23Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797700261790-f556d54a-69b5-4d76-a1ee-607a26389096.jpeg",
@@ -96484,12 +96490,6 @@
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797431162567-b4f44fa4-8545-465a-9472-9f1ec776f6d6.jpeg",
         "link": "https://shows.acast.com/ordmen-podcast/episodes/6b22a24b0cfc0e8ec358bcca",
         "title": "اپیزود صدوسیزدهم | علی میرفردوس، تک لید، مهندس نرم‌افزار و ماشین لرنینگ | هوش مصنوعی مولد و تحولات شغلی"
-      },
-      {
-        "at": "2025-10-22T10:45:04Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/cdb23882992dee8fb51a88cb2f6d0a51.jpg",
-        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2274e93453b83326e8d2a3",
-        "title": "عضویت در آموک - دسترسی به اپیزودهای صوتی، وبینارها، کتاب‌ها، ابزارها و کامیونیتی"
       }
     ],
     "recent_30d": [
@@ -96504,7 +96504,7 @@
       0,
       0,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -135425,8 +135425,8 @@
       3,
       7,
       9,
-      8,
-      7
+      9,
+      6
     ],
     "status": "active"
   },
@@ -162837,8 +162837,8 @@
       7,
       49,
       105,
-      80,
-      98,
+      81,
+      97,
       78,
       75,
       74
