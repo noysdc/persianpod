@@ -149719,20 +149719,25 @@
   },
   "sdai-bazar": {
     "avg_gap_days": 4.2,
-    "avg_length": 18,
-    "episodes": 522,
-    "eps_365": 87,
-    "eps_90": 62,
+    "avg_length": 19,
+    "episodes": 523,
+    "eps_365": 88,
+    "eps_90": 63,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T10:50:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/c36m8eaxwb/",
-    "last_title": "آخرین آزمون تورمی سال در سایه تعطیلات کریسمس",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T10:50:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/lxj18zmy9c/",
+    "last_title": "جنگ تراشه‌ها؛ آیا کنگره آمریکا رالی بابانوئل را متوقف می‌کند؟",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/lxj18zmy9c/2026-12-22-11-08-19.mp3",
+        "at": "2026-12-22T10:50:00Z",
+        "t": "جنگ تراشه‌ها؛ آیا کنگره آمریکا رالی بابانوئل را متوقف می‌کند؟"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/c36m8eaxwb/2026-12-21-10-58-53.mp3",
         "at": "2026-12-21T10:50:00Z",
@@ -149767,14 +149772,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/pi9onwca6s/2026-12-11-11-47-55.mp3",
         "at": "2026-12-11T11:20:00Z",
         "t": "چرا گزارش تورم نوامبر به نفع دلار تمام شد؟"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/cnwclikt83/2026-12-10-09-11-31.mp3",
-        "at": "2026-12-10T08:40:00Z",
-        "t": "چرا جهش اولیه دلار پس از نشست فد دوام نیاورد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T10:50:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/lxj18zmy9c/",
+        "title": "جنگ تراشه‌ها؛ آیا کنگره آمریکا رالی بابانوئل را متوقف می‌کند؟"
+      },
       {
         "at": "2026-12-21T10:50:00Z",
         "link": "https://dotcast.org/p/bozvcayr/c36m8eaxwb/",
@@ -149784,11 +149789,6 @@
         "at": "2026-12-18T10:40:00Z",
         "link": "https://dotcast.org/p/bozvcayr/tz99aufpst/",
         "title": "از غافلگیری بانک انگلستان تا بازگشت قدرتمند وال‌استریت"
-      },
-      {
-        "at": "2026-12-17T10:40:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/5y8ezyp542/",
-        "title": "پنجشنبه سرنوشت‌ساز بازار ارز؛ آیا یورو و پوند به صعود دلار پایان می‌دهند؟"
       }
     ],
     "recent_30d": [
@@ -149803,7 +149803,7 @@
       0,
       20,
       21,
-      21
+      22
     ],
     "status": "active"
   },
@@ -153341,19 +153341,31 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 47,
-    "eps_365": 47,
-    "eps_90": 47,
+    "episodes": 49,
+    "eps_365": 49,
+    "eps_90": 49,
     "first_at": "2026-12-10",
     "first_year": 1405,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T18:46:36Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c57942d7-2fa2-4df5-8885-1bfb775895a1/play.mp3?v=1",
-    "last_title": "نفس باد صبا | حافظ | صدای بهاءالدین خرمشاهی",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T11:14:28Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c1bb6917-9341-481f-8d84-709c48df67ca/play.mp3?v=1",
+    "last_title": "اردلان سرفراز | سوغاتی",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c1bb6917-9341-481f-8d84-709c48df67ca/play.mp3?v=1",
+        "at": "2026-12-22T11:14:28Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c1bb6917-9341-481f-8d84-709c48df67ca/artwork.jpg?v=1",
+        "t": "اردلان سرفراز | سوغاتی"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a779762d-9fd7-429f-91ad-aaa86537f990/play.mp3?v=1",
+        "at": "2026-12-22T11:14:12Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/a779762d-9fd7-429f-91ad-aaa86537f990/artwork.jpg?v=1",
+        "t": "فریدون مشیری |  به تو می‌اندیشم (آخریم جرعۀ این جام تهی را تو بنوش)"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c57942d7-2fa2-4df5-8885-1bfb775895a1/play.mp3?v=1",
         "at": "2026-12-21T18:46:36Z",
@@ -153389,38 +153401,26 @@
         "at": "2026-12-20T10:14:47Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/dc8aecc4-8456-4ab0-9764-79ffd11ed38c/artwork.jpg?v=1",
         "t": "هوشنگ ابتهاج | زمان میان من و او جدایی افکنده‌ست"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/30381c03-3109-42c9-b7e6-ed385a37c76f/play.mp3?v=1",
-        "at": "2026-12-20T09:55:10Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/30381c03-3109-42c9-b7e6-ed385a37c76f/artwork.jpg?v=1",
-        "t": "رضا براهنی | که مرا لمس نمی‌کنند"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/926dfb8a-bfcd-4bca-9f51-5cfd1a460bd2/play.mp3?v=1",
-        "at": "2026-12-20T09:54:56Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/926dfb8a-bfcd-4bca-9f51-5cfd1a460bd2/artwork.jpg?v=1",
-        "t": "نجیب بارور | هر کجا مرز کشیدند، شما پل بزنید"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T11:14:28Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c1bb6917-9341-481f-8d84-709c48df67ca/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c1bb6917-9341-481f-8d84-709c48df67ca/play.mp3?v=1",
+        "title": "اردلان سرفراز | سوغاتی"
+      },
+      {
+        "at": "2026-12-22T11:14:12Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/a779762d-9fd7-429f-91ad-aaa86537f990/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a779762d-9fd7-429f-91ad-aaa86537f990/play.mp3?v=1",
+        "title": "فریدون مشیری |  به تو می‌اندیشم (آخریم جرعۀ این جام تهی را تو بنوش)"
+      },
       {
         "at": "2026-12-21T18:46:36Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c57942d7-2fa2-4df5-8885-1bfb775895a1/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c57942d7-2fa2-4df5-8885-1bfb775895a1/play.mp3?v=1",
         "title": "نفس باد صبا | حافظ | صدای بهاءالدین خرمشاهی"
-      },
-      {
-        "at": "2026-12-21T07:17:16Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/69f4179e-54cd-4d17-83a2-c796c2d4908b/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/69f4179e-54cd-4d17-83a2-c796c2d4908b/play.mp3?v=1",
-        "title": "منوچهر آتشی |‌ وعدۀ دیدار زیر پنجره"
-      },
-      {
-        "at": "2026-12-21T05:34:31Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/e1827187-77dc-41e6-8c64-efddf29901be/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1",
-        "title": "واحد خاکدان |‌ شاعرانه‌های جنگ"
       }
     ],
     "recent_30d": [
@@ -153435,7 +153435,7 @@
       0,
       0,
       0,
-      47
+      49
     ],
     "status": "active"
   },
