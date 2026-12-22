@@ -7362,21 +7362,27 @@
     "status": "active"
   },
   "ahangsaz": {
-    "avg_gap_days": 14.0,
-    "avg_length": 52,
-    "episodes": 40,
-    "eps_365": 2,
-    "eps_90": 1,
+    "avg_gap_days": 50.0,
+    "avg_length": 51,
+    "episodes": 41,
+    "eps_365": 3,
+    "eps_90": 2,
     "first_at": "2019-09-27",
     "first_year": 1398,
-    "last": "1405/07/05",
-    "last_at": "2026-09-27T14:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/3e1bcd96-cb30-440b-a2f1-6aa961e7570a/play.mp3?v=1",
-    "last_title": "مصاحبه اختصاصی با حمید صدری  قسمت دوم",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T12:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/90d44eb5-164b-431d-bce9-5a5de463da29/play.mp3?v=1",
+    "last_title": "موسیقی انیمیشن |  دیزنی و پیکسار",
     "max_length": 105,
     "median_length": 46,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/90d44eb5-164b-431d-bce9-5a5de463da29/play.mp3?v=1",
+        "at": "2026-12-22T12:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/90d44eb5-164b-431d-bce9-5a5de463da29/artwork.jpg?v=1",
+        "t": "موسیقی انیمیشن |  دیزنی و پیکسار"
+      },
       {
         "a": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/3e1bcd96-cb30-440b-a2f1-6aa961e7570a/play.mp3?v=1",
         "at": "2026-09-27T14:30:00Z",
@@ -7418,15 +7424,15 @@
         "at": "2024-05-26T09:30:02Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/56209ffd-ae9e-4e72-8376-807dd9d41733/artwork.jpg?v=1",
         "t": "مصاحبه اختصاصی پادکست آهنگساز با شهرداد روحانی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/d3c1ea91-52bf-453b-8460-c5d57ac110bf/play.mp3",
-        "at": "2024-03-30T13:30:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/d3c1ea91-52bf-453b-8460-c5d57ac110bf/cover.webp",
-        "t": "اپیزود ویژه نوروز 1403 قسمت دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T12:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/90d44eb5-164b-431d-bce9-5a5de463da29/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/90d44eb5-164b-431d-bce9-5a5de463da29/play.mp3?v=1",
+        "title": "موسیقی انیمیشن |  دیزنی و پیکسار"
+      },
       {
         "at": "2026-09-27T14:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/3e1bcd96-cb30-440b-a2f1-6aa961e7570a/artwork.jpg?v=1",
@@ -7438,12 +7444,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/ab056354-9993-47a4-a5a8-8a8ccc657cd3/cover.webp?v=2",
         "link": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/ab056354-9993-47a4-a5a8-8a8ccc657cd3/play.mp3?v=1",
         "title": "مصاحبه اختصاصی با حمید صدری"
-      },
-      {
-        "at": "2025-08-12T12:29:24Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episodes/00134c3d-75e6-41a2-85b0-4521cbf8989e/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/22cfaba7-c1cf-4929-bbbf-43d2dbc96097/episode/00134c3d-75e6-41a2-85b0-4521cbf8989e/play.mp3",
-        "title": "نقاشی ملودی ها :  موسیقی در دنیای انیمه"
       }
     ],
     "recent_30d": [
@@ -7458,7 +7458,7 @@
       1,
       1,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -22766,8 +22766,8 @@
       0,
       4,
       4,
-      4,
       5,
+      4,
       4,
       4,
       5
@@ -123130,7 +123130,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -149333,7 +149333,7 @@
     "avg_length": 95,
     "episodes": 21,
     "eps_365": 1,
-    "eps_90": 1,
+    "eps_90": 0,
     "first_at": "2024-05-20",
     "first_year": 1403,
     "last": "1405/07/01",
@@ -149422,8 +149422,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0
     ],
@@ -153725,8 +153725,8 @@
       2,
       0,
       18,
-      19,
-      4
+      20,
+      3
     ],
     "status": "active"
   },
@@ -156655,8 +156655,8 @@
       2,
       0,
       0,
-      3,
-      3,
+      4,
+      2,
       2,
       1,
       0,
@@ -162837,8 +162837,8 @@
       7,
       49,
       105,
-      81,
-      97,
+      82,
+      96,
       78,
       75,
       74
@@ -163035,21 +163035,27 @@
     "status": "stopped"
   },
   "tarikh-hnr-khfn": {
-    "avg_gap_days": 23.0,
-    "avg_length": 61,
-    "episodes": 67,
-    "eps_365": 15,
-    "eps_90": 3,
+    "avg_gap_days": 24.3,
+    "avg_length": 60,
+    "episodes": 68,
+    "eps_365": 16,
+    "eps_90": 4,
     "first_at": "2024-06-17",
     "first_year": 1403,
-    "last": "1405/08/18",
-    "last_at": "2026-11-09T15:57:23Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3s2jge",
-    "last_title": "ساکن شدن خدایان",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T12:30:42Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3uqdk8",
+    "last_title": "تاریخ آشورشناسی",
     "max_length": 87,
     "median_length": 59,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://anchor.fm/s/f7bbd8dc/podcast/play/131986504/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fa2b29fa9-c896-acae-1e36-95c6e0a37bd8.mp3",
+        "at": "2026-12-22T12:30:42Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1797942612506-6a2a33b4640cb8.jpg",
+        "t": "تاریخ آشورشناسی"
+      },
       {
         "a": "https://anchor.fm/s/f7bbd8dc/podcast/play/129108942/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2Fcc1c2e76-1f82-f705-369f-264982ac8b3e.mp3",
         "at": "2026-11-09T15:57:23Z",
@@ -163091,15 +163097,15 @@
         "at": "2026-07-16T14:24:18Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1784211831822-0b1d2a39cd838.jpg",
         "t": "پارینه سنگی میانه: انسان نئاندرتال"
-      },
-      {
-        "a": "https://anchor.fm/s/f7bbd8dc/podcast/play/122027845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-26%2F84798bd8-94bc-594f-e3f5-04117a84a129.mp3",
-        "at": "2026-06-27T06:42:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1782482742151-504ddd0919682.jpg",
-        "t": "پارینه سنگی قدیم در ایران - بخش دوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T12:30:42Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1797942612506-6a2a33b4640cb8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3uqdk8",
+        "title": "تاریخ آشورشناسی"
+      },
       {
         "at": "2026-11-09T15:57:23Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1794228166677-db20b96ec88f4.jpg",
@@ -163111,12 +163117,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1793024608552-f8f21a3a6dc5c.jpg",
         "link": "https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/ep-e3r4877",
         "title": "فصل سوم، مقدمه"
-      },
-      {
-        "at": "2026-10-04T17:18:04Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41462831/41462831-1791134228668-274b10abd33e5.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/paneer-podcast2/episodes/--e3psehi",
-        "title": "انسان خردمند - قسمت دوم"
       }
     ],
     "recent_30d": [
@@ -163131,7 +163131,7 @@
       2,
       1,
       2,
-      0
+      1
     ],
     "status": "active"
   },
