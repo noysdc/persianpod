@@ -52509,8 +52509,8 @@
       9,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       5,
       10,
       7,
@@ -74508,8 +74508,8 @@
       0,
       1,
       18,
-      10,
-      9,
+      11,
+      8,
       1,
       2,
       0,
@@ -103482,21 +103482,27 @@
     "status": "stopped"
   },
   "podcast-dndanpzshki-bistori": {
-    "avg_gap_days": 9.2,
-    "avg_length": 83,
-    "episodes": 145,
-    "eps_365": 34,
-    "eps_90": 16,
+    "avg_gap_days": 9.0,
+    "avg_length": 81,
+    "episodes": 146,
+    "eps_365": 35,
+    "eps_90": 17,
     "first_at": "2022-08-24",
     "first_year": 1401,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T16:42:57Z",
-    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori140",
-    "last_title": "بیستوری ۱۴۰| خاطره ها و ترانه ها قسمت سوم",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T19:59:27Z",
+    "last_link": "https://shows.acast.com/bistoori/episodes/bistoori139",
+    "last_title": "بیستوری ۱۳۹| دکتر علی یزدی نژاد| پزشک، پژوهشگر تاریخ پزشکی و مدیر انتشارات میرماه",
     "max_length": 141,
     "median_length": 72,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b2ad6aa83f1f99f641eb2ef/media.mp3",
+        "at": "2026-12-22T19:59:27Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797969538427-b93d5bdc-b691-456d-b8f7-6d88a7ac108a.jpeg",
+        "t": "بیستوری ۱۳۹| دکتر علی یزدی نژاد| پزشک، پژوهشگر تاریخ پزشکی و مدیر انتشارات میرماه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6b29571264b06c9db8f8e837/media.mp3",
         "at": "2026-12-21T16:42:57Z",
@@ -103538,15 +103544,15 @@
         "at": "2026-11-20T15:12:27Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1795187533912-bb90e67d-b8c0-40b2-9062-6b815ff0d80f.jpeg",
         "t": "بیستوری ۱۳۳| دکتر ساندرا خدابنده لو| از دندانپزشکی عمومی تا امضای شخصی در دندانپزشکی زیبایی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6302f99289c44f001281e16a/e/6af5f56e28531eda457ac979/media.mp3",
-        "at": "2026-11-12T17:20:45Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1794503850902-6c7822fe-2ec8-4d6b-a8dd-315197c3719f.jpeg",
-        "t": "بیستوری ۱۳۲| فرید هاشم نژاد: دندانسازی؛ چالشهای امروز و چشم انداز فردا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T19:59:27Z",
+        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797969538427-b93d5bdc-b691-456d-b8f7-6d88a7ac108a.jpeg",
+        "link": "https://shows.acast.com/bistoori/episodes/bistoori139",
+        "title": "بیستوری ۱۳۹| دکتر علی یزدی نژاد| پزشک، پژوهشگر تاریخ پزشکی و مدیر انتشارات میرماه"
+      },
       {
         "at": "2026-12-21T16:42:57Z",
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797871340310-4d8f13f6-af01-4b28-a0f7-a3e493803c6c.jpeg",
@@ -103558,12 +103564,6 @@
         "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797075406970-5d16f3ab-9216-4505-81a0-0502ba922e27.jpeg",
         "link": "https://shows.acast.com/bistoori/episodes/bistoori138",
         "title": "بیستوری ۱۳۸| سپنج ۵| با حضور دکتر محمود وطن پور"
-      },
-      {
-        "at": "2026-12-12T07:02:06Z",
-        "i": "https://assets.pippa.io/shows/6302f99289c44f001281e16a/1797058715935-74dfb5c6-aa91-4c4d-95a4-0beb659e2024.jpeg",
-        "link": "https://shows.acast.com/bistoori/episodes/bistoori137",
-        "title": "بیستوری ۱۳۷| دکتر ابوالحسن ابوالحسنی"
       }
     ],
     "recent_30d": [
@@ -103578,7 +103578,7 @@
       3,
       4,
       7,
-      5
+      6
     ],
     "status": "active"
   },
@@ -170032,8 +170032,8 @@
       3,
       2,
       6,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
