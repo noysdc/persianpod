@@ -26,7 +26,6 @@ published: true
 کارگاه گریدن آهنگ‌ها
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت 21 - سندی - پری - بخش دوم](https://shows.acast.com/ahangaran/episodes/21){:target="_blank" rel="noopener"}
 - [قسمت 20 - سندی - پری - بخش اول](https://shows.acast.com/ahangaran/episodes/20){:target="_blank" rel="noopener"}
 - [قسمت 19 - سوزان روشن - آریا](https://shows.acast.com/ahangaran/episodes/19){:target="_blank" rel="noopener"}

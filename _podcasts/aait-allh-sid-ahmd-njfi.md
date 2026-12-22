@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [آیت الله احمد نجفی – انکار ماجرای غدیر](http://yasmedia.ir/1392/07/30/seyed-ahmad-najafi-enkare-majaraye-ghadir.html){:target="_blank" rel="noopener"}
-- [آیت الله احمد نجفی – رسیدن به مقامات معنویت](http://yasmedia.ir/1392/07/29/seyed-ahmad-najafi-residan-be-maghamate-manaviat.html){:target="_blank" rel="noopener"}
-- [آیت الله احمد نجفی – فضائل امام حسین و فضائل امیرالمومنین](http://yasmedia.ir/1392/07/28/seyed-ahmad-najafi-fazael-emam-hossein-va-fazael-amiralmomenin.html){:target="_blank" rel="noopener"}
+- [آیت الله احمد نجفی – انکار ماجرای غدیر](https://yme.ir/2013/10/22/seyed-ahmad-najafi-enkare-majaraye-ghadir.html){:target="_blank" rel="noopener"}
+- [آیت الله احمد نجفی – رسیدن به مقامات معنویت](https://yme.ir/2013/10/21/seyed-ahmad-najafi-residan-be-maghamate-manaviat.html){:target="_blank" rel="noopener"}
+- [آیت الله احمد نجفی – فضائل امام حسین و فضائل امیرالمومنین](https://yme.ir/2013/10/20/seyed-ahmad-najafi-fazael-emam-hossein-va-fazael-amiralmomenin.html){:target="_blank" rel="noopener"}
 
 ---
 

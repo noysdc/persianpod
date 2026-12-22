@@ -25,10 +25,9 @@ published: true
 با هم دیگه شعر و چند تا چیز دیگه می‌شنویم.
 
 ## تازه‌ترین قسمت‌ها
-
-- Aseman
-- سرود گل- فریدون مشیری
-- بارون- شاملو
+- [Aseman](https://s3.castbox.fm/d7/fe/c2/15743942c8bd18d1b1feb80a82.mp3){:target="_blank" rel="noopener"}
+- [سرود گل- فریدون مشیری](https://s3.castbox.fm/9b/de/46/7fd1814fa49227b33eb4649c42.mp3){:target="_blank" rel="noopener"}
+- [بارون- شاملو](https://s3.castbox.fm/c0/c0/bf/836d56407aa1715bdc8d2c229c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

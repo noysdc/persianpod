@@ -27,7 +27,6 @@ published: true
 دکتر سیار، تراپیست ناهنجارBecome a supporter of this podcast: https://www.spreaker.com/podcast/dktr-syar--6237344/support.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت بیستم؛ بار سنگین گربه بودن](https://www.spreaker.com/episode/qsmt-bystm-bar-sngyn-grbh-bwdn--75699556){:target="_blank" rel="noopener"}
 - [قسمت نوزدهم؛ چکمه‌های براق (بخش دوم)](https://www.spreaker.com/episode/qsmt-nwzdhm-chkmh-hay-braq-bkhsh-dwm--72111762){:target="_blank" rel="noopener"}
 - [قسمت نوزدهم؛ چکمه‌های براق (بخش اول)](https://www.spreaker.com/episode/qsmt-nwzdhm-chkmh-hay-braq-bkhsh-awl--69241104){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 پادکست شمارسانه
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست شمارسانه - قسمت بیست و هفتم](https://podcasters.spotify.com/pod/show/shomarasane/episodes/--elak7r){:target="_blank" rel="noopener"}
 - [پادکست شمارسانه - قسمت بیست و ششم](https://podcasters.spotify.com/pod/show/shomarasane/episodes/--ekudar){:target="_blank" rel="noopener"}
 - [پادکست شمارسانه - قسمت بیست وپنجم](https://podcasters.spotify.com/pod/show/shomarasane/episodes/--eknfb1){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 بندر شبانه پادکستی است از جنوب، از کنار دریا، جایی برای گفتگوهای آرام اما عمیق. در هر قسمت، از کتاب‌هایی که خوانده‌ام می‌گویم، از فلسفه، تکنولوژی، روان‌شناسی، علم، اینترنت، جامعه و تجربه‌های شخصی. اینجا جایی‌ست برای فکر کردن، شنیدن و گم شدن در موج‌های واژه‌ها. Bandareshabane is a Persian podcast from the southern coast — a space for quiet but deep conversations. In each episode, I explore books I’ve read and ideas I live with. It’s about thinking, listening, and drifting with thought waves. گوینده: کوچنشین جنوبی | پادکستی برای ذهن‌های کنجکاو 🌊 | A podcast for curious minds
 
 ## تازه‌ترین قسمت‌ها
-
-- 022 - NBA Part 2 (درفت چیست؟) - تولد یک ستاره
-- 021 - NBA Part 1 (ساختار ان‌بی‌ای) - به خانه برمیگردم
-- 020 - Sleep cycle (چرخه خواب)
+- [022 - NBA Part 2 (درفت چیست؟) - تولد یک ستاره](https://s3.castbox.fm/b4/ab/dc/b34a004e97b16e51f6f099a8f5.m4a){:target="_blank" rel="noopener"}
+- [021 - NBA Part 1 (ساختار ان‌بی‌ای) - به خانه برمیگردم](https://s3.castbox.fm/33/e4/59/0df9fd4f239c5a00cf6a9f8989.m4a){:target="_blank" rel="noopener"}
+- [020 - Sleep cycle (چرخه خواب)](https://s3.castbox.fm/69/ed/bd/e11f984c28a11f3f06451d1448.m4a){:target="_blank" rel="noopener"}
 
 ---
 

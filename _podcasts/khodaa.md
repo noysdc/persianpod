@@ -27,10 +27,9 @@ published: true
 ای آنکه تو طالب خدایی، به خود آ... از خود بطلب کز تو جدا نیست خدا... اول به‌ خود آ چون به خود آیی، به خدا... که‌اقرار نمایی به خداییِ خدا... Mindfulness, Quantum , Meditation and books with Mahar ذهن‌آگاهی، کوانتوم، مراقبه و کتاب با محر https://t.me/MaharMindfulnessQuantum
 
 ## تازه‌ترین قسمت‌ها
-
-- [روز۲۱ «۲۱ روز مراقبه با محر»](https://podcasters.spotify.com/pod/show/%D8%AE%D9%88%D8%AF%D8%A2/episodes/ep-ed70gi){:target="_blank" rel="noopener"}
 - [روز۲۰ «۲۱ روز مراقبه با محر»](https://podcasters.spotify.com/pod/show/%D8%AE%D9%88%D8%AF%D8%A2/episodes/ep-ed6un2){:target="_blank" rel="noopener"}
 - [روز۱۹ «۲۱ روز مراقبه با محر»](https://podcasters.spotify.com/pod/show/%D8%AE%D9%88%D8%AF%D8%A2/episodes/ep-ed4hv5){:target="_blank" rel="noopener"}
+- [روز۱۷ «۲۱ روز مراقبه با محر»](https://podcasters.spotify.com/pod/show/%D8%AE%D9%88%D8%AF%D8%A2/episodes/ep-ed3rlp){:target="_blank" rel="noopener"}
 
 ---
 

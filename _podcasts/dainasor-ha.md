@@ -26,7 +26,6 @@ published: true
 دایناسورها
 
 ## تازه‌ترین قسمت‌ها
-
 - [دایناسور ها اول](https://podcasters.spotify.com/pod/show/u0633u06ccu062f-u0646u0627u0635u0631-u0633u06ccu062f-u0627u0633u0645u0627u0/episodes/ep-ed9hpf){:target="_blank" rel="noopener"}
 - [جام ف ۱](https://podcasters.spotify.com/pod/show/u0633u06ccu062f-u0646u0627u0635u0631-u0633u06ccu062f-u0627u0633u0645u0627u0/episodes/ep-ec9tlq){:target="_blank" rel="noopener"}
 - [جام پرو ۴۷ پروستات](https://podcasters.spotify.com/pod/show/u0633u06ccu062f-u0646u0627u0635u0631-u0633u06ccu062f-u0627u0633u0645u0627u0/episodes/ep-ebp29l){:target="_blank" rel="noopener"}

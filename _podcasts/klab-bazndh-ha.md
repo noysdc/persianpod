@@ -25,10 +25,9 @@ published: true
 مزخرف ولی عمیق، اکثر اپیزودهای این پادکست با یک موضوع مشخص شروع میشه و به موضوع و عاقبتی نامشخص می‌رسه
 
 ## تازه‌ترین قسمت‌ها
-
-- [مردان آهنین در دنیای واقعی](https://anchor.fm/farshid82/episodes/ep-e1n32t7){:target="_blank" rel="noopener"}
-- [واقعیت ماجرا](https://anchor.fm/farshid82/episodes/ep-e1htnbd){:target="_blank" rel="noopener"}
-- [اپیزودک](https://anchor.fm/farshid82/episodes/ep-e1hb85v){:target="_blank" rel="noopener"}
+- [بهشت زیر پای همه مادران نیست](https://podcasters.spotify.com/pod/show/farshid820/episodes/ep-e2m2gro){:target="_blank" rel="noopener"}
+- [سلامت روان با امیرحسین](https://podcasters.spotify.com/pod/show/farshid820/episodes/ep-e299pc7){:target="_blank" rel="noopener"}
+- [توی این شهری که…](https://podcasters.spotify.com/pod/show/farshid820/episodes/ep-e28v8ct){:target="_blank" rel="noopener"}
 
 ---
 
