@@ -26,9 +26,9 @@ published: true
 «رابطه‌ ما» پادکستی درباره‌ی رابطه‌های انسانی است؛ درباره‌ی چیزهایی که بین ما اتفاق می‌افتند، اما همیشه به زبان نمی‌آیند. درباره‌ی نزدیک شدن و فاصله گرفتن، سوءتفاهم‌ها، ترس‌ها، تعارض‌ها و چرخه‌هایی که گاهی بدون اینکه متوجه باشیم، بین ما شکل می‌گیرند. در هر قسمت تلاش می‌کنیم دقیق‌تر به رفتار خودمان و طرف مقابلمان نگاه کنیم، اتفاق را از تفسیری که از آن ساخته‌ایم جدا کنیم و بفهمیم چه چیزی پشت واکنش‌های ما قرار دارد؛ بدون قضاوت عجولانه، برچسب‌زنی یا توجیه رفتار آسیب‌زننده. چون فهمیدن یک رفتار، لزوماً به معنی پذیرفتن یا توجیه آن نیست.
 
 ## تازه‌ترین قسمت‌ها
+- [جرا فراموش نمی‌شه | دلایل دلتنگی بعد از کات](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3uquuj){:target="_blank" rel="noopener"}
 - [رابطه سمّي | هر اختلافی که اسمش سمی نیست](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3uk6mr){:target="_blank" rel="noopener"}
 - [یک اتفاق، دو واکنش | نظریه دلبستگی جان بالبی](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3t50ag){:target="_blank" rel="noopener"}
-- [بمونم یا برم؟ | چرا در رابطمون به این نقطه می‌رسیم](https://podcasters.spotify.com/pod/show/pedram-rahiminik8/episodes/ep-e3tsjqf){:target="_blank" rel="noopener"}
 
 ---
 
