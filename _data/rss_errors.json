@@ -304,7 +304,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "malino": {
@@ -520,7 +520,7 @@
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
@@ -566,10 +566,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: HTTP 503 (Service Unavailable) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
