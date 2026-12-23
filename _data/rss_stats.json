@@ -88356,21 +88356,27 @@
     "status": "inactive"
   },
   "nghashi-khial-ba-shar": {
-    "avg_gap_days": 20.7,
+    "avg_gap_days": 19.4,
     "avg_length": 3,
-    "episodes": 110,
-    "eps_365": 14,
-    "eps_90": 7,
+    "episodes": 111,
+    "eps_365": 15,
+    "eps_90": 8,
     "first_at": "2020-08-14",
     "first_year": 1399,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T02:03:47Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3ukikp",
-    "last_title": "روایت عاشقی",
+    "last": "1405/10/01",
+    "last_at": "2026-12-22T23:50:28Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3urln4",
+    "last_title": "گجه‌لر",
     "max_length": 13,
     "median_length": 3,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://anchor.fm/s/2ec157f4/podcast/play/132027556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F00c629d1-5c6d-873f-26f3-f2f9efd6d9ab.mp3",
+        "at": "2026-12-22T23:50:28Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1797983156798-47bbda5c43e7f8.jpg",
+        "t": "گجه‌لر"
+      },
       {
         "a": "https://anchor.fm/s/2ec157f4/podcast/play/131795033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc6a77c48-74a0-3f2d-66ab-5d2770c79e58.mp3",
         "at": "2026-12-20T02:03:47Z",
@@ -88412,15 +88418,15 @@
         "at": "2026-10-04T02:32:53Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1791081139989-0529396609c8a.jpg",
         "t": "من آمدم"
-      },
-      {
-        "a": "https://anchor.fm/s/2ec157f4/podcast/play/126179465/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2Ffe8d62c2-cf46-43ad-e687-3971ce22e921.mp3",
-        "at": "2026-09-23T07:38:37Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1790148941861-765ea3f1ee561.jpg",
-        "t": "تنگه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-22T23:50:28Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1797983156798-47bbda5c43e7f8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3urln4",
+        "title": "گجه‌لر"
+      },
       {
         "at": "2026-12-20T02:03:47Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1797732198737-7a3d415afc8e3.jpg",
@@ -88432,12 +88438,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1796127340189-489e3fe469966.jpg",
         "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3tbd75",
         "title": "کبودر"
-      },
-      {
-        "at": "2026-11-14T08:37:28Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/7744229/7744229-1794645056918-b6b5f4949b772.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/gholamreza-aminian/episodes/ep-e3sc33p",
-        "title": "نیم‌دایره"
       }
     ],
     "recent_30d": [
@@ -88452,7 +88452,7 @@
       3,
       3,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -125407,8 +125407,8 @@
       1,
       4,
       5,
-      5,
-      5
+      6,
+      4
     ],
     "status": "active"
   },
