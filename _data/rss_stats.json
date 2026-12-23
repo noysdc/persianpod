@@ -135066,20 +135066,25 @@
   },
   "radio-hosh": {
     "avg_gap_days": 1.0,
-    "avg_length": 16,
-    "episodes": 60,
-    "eps_365": 60,
-    "eps_90": 60,
+    "avg_length": 15,
+    "episodes": 61,
+    "eps_365": 61,
+    "eps_90": 61,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T09:06:14Z",
-    "last_link": "https://share.transistor.fm/s/17a85cf4",
-    "last_title": "‏‫Claude Opus 5.6 و Sonnet 5.6: قوی‌تر و ارزان‌تر، اما با انتقاد‬",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T10:43:22Z",
+    "last_link": "https://share.transistor.fm/s/a4e9e250",
+    "last_title": "‏‫AI Agent‌های خودگردان، SMT Solver بهتر از برندگان مسابقه ساختند‬",
     "max_length": 26,
     "median_length": 16,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://media.transistor.fm/a4e9e250/0399e9c8.mp3",
+        "at": "2026-12-23T10:43:22Z",
+        "t": "‏‫AI Agent‌های خودگردان، SMT Solver بهتر از برندگان مسابقه ساختند‬"
+      },
       {
         "a": "https://media.transistor.fm/17a85cf4/d41ef012.mp3",
         "at": "2026-12-22T09:06:14Z",
@@ -135114,14 +135119,14 @@
         "a": "https://media.transistor.fm/3b4775c3/0a6dd6dd.mp3",
         "at": "2026-12-09T07:19:09Z",
         "t": "‏‫Nano Banana 3؛ مدل تصویری جدید Google با لایه و پس‌زمینه شفاف‬"
-      },
-      {
-        "a": "https://media.transistor.fm/c0f6c428/d838c4d2.mp3",
-        "at": "2026-12-06T13:45:49Z",
-        "t": "‏‫Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟‬"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T10:43:22Z",
+        "link": "https://share.transistor.fm/s/a4e9e250",
+        "title": "‏‫AI Agent‌های خودگردان، SMT Solver بهتر از برندگان مسابقه ساختند‬"
+      },
       {
         "at": "2026-12-22T09:06:14Z",
         "link": "https://share.transistor.fm/s/17a85cf4",
@@ -135131,11 +135136,6 @@
         "at": "2026-12-21T18:06:11Z",
         "link": "https://share.transistor.fm/s/3368f71f",
         "title": "‏‫EY: بررسی کار ایجنت‌های هوش مصنوعی برای ۵۸٪ کارکنان زحمت بیشتری دارد‬"
-      },
-      {
-        "at": "2026-12-19T11:16:22Z",
-        "link": "https://share.transistor.fm/s/f1681fd9",
-        "title": "‏‫GPT-Live-1.2؛ هوش مصنوعی OpenAI که ویدیو می‌بیند و همزمان حرف می‌زند‬"
       }
     ],
     "recent_30d": [
@@ -135150,7 +135150,7 @@
       0,
       0,
       44,
-      16
+      17
     ],
     "status": "active"
   },
@@ -140783,10 +140783,10 @@
     "status": "stopped"
   },
   "radio-saikt-mdrsh-alm-o-fnaori-koantom": {
-    "avg_gap_days": 14.6,
+    "avg_gap_days": 15.3,
     "avg_length": 27,
     "episodes": 181,
-    "eps_365": 23,
+    "eps_365": 22,
     "eps_90": 12,
     "first_at": "2023-12-18",
     "first_year": 1402,
@@ -146570,21 +146570,27 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 8.0,
-    "avg_length": 32,
-    "episodes": 163,
-    "eps_365": 45,
-    "eps_90": 27,
+    "avg_gap_days": 7.8,
+    "avg_length": 31,
+    "episodes": 164,
+    "eps_365": 46,
+    "eps_90": 28,
     "first_at": "2025-02-05",
     "first_year": 1403,
     "last": "1405/10/02",
-    "last_at": "2026-12-23T09:12:58Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27",
-    "last_title": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)",
+    "last_at": "2026-12-23T10:37:34Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100",
+    "last_title": "راز رازها فصل اخر",
     "max_length": 83,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2ba46c5b3ff3bf92927100/media.mp3",
+        "at": "2026-12-23T10:37:34Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798022161628-896026de-e588-42ab-903c-1411e0209bc5.jpeg",
+        "t": "راز رازها فصل اخر"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2b90995b3ff3bf92871d27/media.mp3",
         "at": "2026-12-23T09:12:58Z",
@@ -146626,15 +146632,15 @@
         "at": "2026-12-06T18:21:22Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796581159852-96bdf647-cb32-4174-97c7-8773024cfc18.jpeg",
         "t": "راز رازها (فصل صدوشانزده تا صدوهجده)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b0efe37054da09190352751/media.mp3",
-        "at": "2026-12-01T17:04:54Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796144572724-466aea74-d290-4d4d-b0a9-80a1b1cd8690.jpeg",
-        "t": "راز رازها (فصل صدوسیزده تا صدوپانزده)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T10:37:34Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798022161628-896026de-e588-42ab-903c-1411e0209bc5.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100",
+        "title": "راز رازها فصل اخر"
+      },
       {
         "at": "2026-12-23T09:12:58Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798016883956-70a295f6-27bc-42cc-b200-eca36a72786b.jpeg",
@@ -146646,12 +146652,6 @@
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797927940835-152a1e85-834a-4d8e-9382-879e4f410413.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b2a34703646ccb4976853ca",
         "title": "راز رازها (فصل صدوسی و سه تا صدوسی وپنج)"
-      },
-      {
-        "at": "2026-12-21T19:56:15Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797882652229-cf372c49-3bdf-4339-bacc-8a820e1843d0.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b29845db4c7c9720139a2d4",
-        "title": "راز رازها (فصل صدوبیست و هشت تا صدوسی ودو)"
       }
     ],
     "recent_30d": [
@@ -146666,7 +146666,7 @@
       8,
       7,
       11,
-      9
+      10
     ],
     "status": "active"
   },
