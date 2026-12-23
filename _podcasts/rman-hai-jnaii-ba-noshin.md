@@ -25,9 +25,9 @@ published: true
 اینجا با هم کتاب می خونیم و لذت می بریم
 
 ## تازه‌ترین قسمت‌ها
+- [راز رازها (فصل صدوسی وشش تا صدوسی وهشت)](https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27){:target="_blank" rel="noopener"}
 - [راز رازها (فصل صدوسی و سه تا صدوسی وپنج)](https://shows.acast.com/nooshin/episodes/6b2a34703646ccb4976853ca){:target="_blank" rel="noopener"}
 - [راز رازها (فصل صدوبیست و هشت تا صدوسی ودو)](https://shows.acast.com/nooshin/episodes/6b29845db4c7c9720139a2d4){:target="_blank" rel="noopener"}
-- [راز رازها (فصل صدوبیست و پنج تا صدوبیست وهفت)](https://shows.acast.com/nooshin/episodes/6b22e3a398415c879067b51c){:target="_blank" rel="noopener"}
 
 ---
 

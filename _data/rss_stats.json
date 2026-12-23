@@ -23343,21 +23343,27 @@
     "status": "stopped"
   },
   "camper": {
-    "avg_gap_days": 49.7,
-    "avg_length": 32,
-    "episodes": 10,
-    "eps_365": 4,
-    "eps_90": 2,
+    "avg_gap_days": 42.0,
+    "avg_length": 31,
+    "episodes": 11,
+    "eps_365": 5,
+    "eps_90": 3,
     "first_at": "2025-02-18",
     "first_year": 1403,
-    "last": "1405/09/13",
-    "last_at": "2026-12-04T14:09:05Z",
-    "last_link": "https://shows.acast.com/camper/episodes/6b12c9821650b219b852ca59",
-    "last_title": "سفر نهم: حجره آقاجون",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T09:07:39Z",
+    "last_link": "https://shows.acast.com/camper/episodes/6b2b8f5c8a8d60a8b97dd9a2",
+    "last_title": "سفر دهم: بهشت موسیقی",
     "max_length": 78,
-    "median_length": 31,
+    "median_length": 27,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67b3b19ebce64a0601b2a001/e/6b2b8f5c8a8d60a8b97dd9a2/media.mp3",
+        "at": "2026-12-23T09:07:39Z",
+        "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1798016579480-fc258714-dc44-4fa0-a02b-eabde786007c.jpeg",
+        "t": "سفر دهم: بهشت موسیقی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67b3b19ebce64a0601b2a001/e/6b12c9821650b219b852ca59/media.mp3",
         "at": "2026-12-04T14:09:05Z",
@@ -23399,15 +23405,15 @@
         "at": "2025-05-21T16:29:18Z",
         "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1747844798587-ddd8f3a5-9631-4efb-a62c-0d906abaf99e.jpeg",
         "t": "سفر سوم: دیوهای مازندرانی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67b3b19ebce64a0601b2a001/e/68053e4ff4bf76eb4148c3ec/media.mp3",
-        "at": "2025-04-20T18:34:55Z",
-        "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1745173982587-e8b29e34-66a8-4637-9ef8-45dc5ad2a898.jpeg",
-        "t": "سفر دوم: چَکِّه سِما"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T09:07:39Z",
+        "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1798016579480-fc258714-dc44-4fa0-a02b-eabde786007c.jpeg",
+        "link": "https://shows.acast.com/camper/episodes/6b2b8f5c8a8d60a8b97dd9a2",
+        "title": "سفر دهم: بهشت موسیقی"
+      },
       {
         "at": "2026-12-04T14:09:05Z",
         "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1796392419857-7e24769d-b404-44a5-b038-734a4abe27ea.jpeg",
@@ -23419,12 +23425,6 @@
         "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1791126773317-26d43632-4b3e-49df-80e1-6794994875ff.jpeg",
         "link": "https://shows.acast.com/camper/episodes/6ac26de51b614c9be06f21a9",
         "title": "سفر هشتم: کارگاه قالی بافی"
-      },
-      {
-        "at": "2026-08-20T11:33:29Z",
-        "i": "https://assets.pippa.io/shows/67b3b19ebce64a0601b2a001/1787223323260-57ccaa14-7332-4aaa-a4c4-49ca43a6f5b1.jpeg",
-        "link": "https://shows.acast.com/camper/episodes/6a86e60a8b730c47c17e61c5",
-        "title": "سفر هفتم: ماجرای مهناز و شهداد"
       }
     ],
     "recent_30d": [
@@ -23439,7 +23439,7 @@
       0,
       1,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -119970,8 +119970,8 @@
       8,
       5,
       7,
-      8,
-      2,
+      9,
+      1,
       5
     ],
     "status": "active"
@@ -129222,10 +129222,10 @@
     "status": "active"
   },
   "radio-aros": {
-    "avg_gap_days": 57.8,
+    "avg_gap_days": 63.2,
     "avg_length": 43,
     "episodes": 70,
-    "eps_365": 7,
+    "eps_365": 6,
     "eps_90": 2,
     "first_at": "2021-09-11",
     "first_year": 1400,
@@ -144001,21 +144001,27 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 8.1,
+    "avg_gap_days": 8.0,
     "avg_length": 32,
-    "episodes": 162,
-    "eps_365": 44,
-    "eps_90": 26,
+    "episodes": 163,
+    "eps_365": 45,
+    "eps_90": 27,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T08:27:28Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2a34703646ccb4976853ca",
-    "last_title": "راز رازها (فصل صدوسی و سه تا صدوسی وپنج)",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T09:12:58Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27",
+    "last_title": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)",
     "max_length": 83,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2b90995b3ff3bf92871d27/media.mp3",
+        "at": "2026-12-23T09:12:58Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798016883956-70a295f6-27bc-42cc-b200-eca36a72786b.jpeg",
+        "t": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2a34703646ccb4976853ca/media.mp3",
         "at": "2026-12-22T08:27:28Z",
@@ -144057,15 +144063,15 @@
         "at": "2026-12-01T17:04:54Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796144572724-466aea74-d290-4d4d-b0a9-80a1b1cd8690.jpeg",
         "t": "راز رازها (فصل صدوسیزده تا صدوپانزده)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b092869c421126215ede80a/media.mp3",
-        "at": "2026-11-27T06:51:20Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1795762201973-c7d0f3e8-e843-41a4-b72f-7f6ac98602ab.jpeg",
-        "t": "راز رازها (فصل صدویازده وصدودوازده)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T09:12:58Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798016883956-70a295f6-27bc-42cc-b200-eca36a72786b.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27",
+        "title": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)"
+      },
       {
         "at": "2026-12-22T08:27:28Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797927940835-152a1e85-834a-4d8e-9382-879e4f410413.jpeg",
@@ -144077,12 +144083,6 @@
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797882652229-cf372c49-3bdf-4339-bacc-8a820e1843d0.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b29845db4c7c9720139a2d4",
         "title": "راز رازها (فصل صدوبیست و هشت تا صدوسی ودو)"
-      },
-      {
-        "at": "2026-12-16T19:16:51Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797447926146-4a11c0c0-233f-4877-b961-6b761d7c6b68.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b22e3a398415c879067b51c",
-        "title": "راز رازها (فصل صدوبیست و پنج تا صدوبیست وهفت)"
       }
     ],
     "recent_30d": [
@@ -144097,7 +144097,7 @@
       8,
       7,
       11,
-      8
+      9
     ],
     "status": "active"
   },
@@ -167230,7 +167230,7 @@
     "avg_gap_days": 1.4,
     "avg_length": 22,
     "episodes": 464,
-    "eps_365": 259,
+    "eps_365": 258,
     "eps_90": 92,
     "first_at": "2024-08-22",
     "first_year": 1403,
