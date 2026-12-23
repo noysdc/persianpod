@@ -27,7 +27,6 @@ published: true
 گفت و گوهایی برای حال خوب با بهار
 
 ## تازه‌ترین قسمت‌ها
-
 - [شماره ۲۱. انگیزه شروع تا وزن ایده آل](https://podcasters.spotify.com/pod/show/bahareh-pourhemat/episodes/ep-e2ifkm0){:target="_blank" rel="noopener"}
 - [شماره ۲۰. انگیزه شروع](https://podcasters.spotify.com/pod/show/bahareh-pourhemat/episodes/ep-e2gm7lg){:target="_blank" rel="noopener"}
 - [شماره١۹-معجزه شكرگزاري](https://podcasters.spotify.com/pod/show/bahareh-pourhemat/episodes/--e28mqk5){:target="_blank" rel="noopener"}

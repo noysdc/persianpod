@@ -26,10 +26,9 @@ published: true
 پادکست رادیوما مجموعه رمان‌های ایرانی و خارجی را در هر اپیزود با صدای عسل اسدیان تقدیم می کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیوما-چشمهایش(بزرگ علوی)قسمت۱۷](https://anchor.fm/asal26/episodes/--e1j8r9m){:target="_blank" rel="noopener"}
-- [رادیوما-بهترین داستان‌های کوتاه آنتوان چخوف-داستان شکارچی](https://anchor.fm/asal26/episodes/-------e1j0cev){:target="_blank" rel="noopener"}
-- [رادیوما-چشمهایش(بزرگ علوی)قسمت۱۶](https://anchor.fm/asal26/episodes/--e1h36h4){:target="_blank" rel="noopener"}
+- [رادیوما-چشمهایش(بزرگ علوی)قسمت۱۷](https://podcasters.spotify.com/pod/show/asal26/episodes/--e1j8r9m){:target="_blank" rel="noopener"}
+- [رادیوما-بهترین داستان‌های کوتاه آنتوان چخوف-داستان شکارچی](https://podcasters.spotify.com/pod/show/asal26/episodes/-------e1j0cev){:target="_blank" rel="noopener"}
+- [رادیوما-چشمهایش(بزرگ علوی)قسمت۱۶](https://podcasters.spotify.com/pod/show/asal26/episodes/--e1h36h4){:target="_blank" rel="noopener"}
 
 ---
 

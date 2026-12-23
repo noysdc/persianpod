@@ -27,10 +27,9 @@ published: true
 داستان‌های کوتاه ایرانی به انتخاب و اجرای بهاءالدین مرشدی
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان کوتاه «باشه‌ها» نوشته محمدرضا پورجعفری](https://anchor.fm/sedakhone/episodes/ep-e1ev0s4){:target="_blank" rel="noopener"}
-- [داستان کوتاه «آرام» نوشته آزاده شریعت](https://anchor.fm/sedakhone/episodes/ep-e1encis){:target="_blank" rel="noopener"}
-- [داستان کوتاه «آب دریاها» نوشته عباس معروفی](https://anchor.fm/sedakhone/episodes/ep-e1ecmgt){:target="_blank" rel="noopener"}
+- [داستان کوتاه «باشه‌ها» نوشته محمدرضا پورجعفری](https://podcasters.spotify.com/pod/show/sedakhone/episodes/ep-e1ev0s4){:target="_blank" rel="noopener"}
+- [داستان کوتاه «آرام» نوشته آزاده شریعت](https://podcasters.spotify.com/pod/show/sedakhone/episodes/ep-e1encis){:target="_blank" rel="noopener"}
+- [داستان کوتاه «آب دریاها» نوشته عباس معروفی](https://podcasters.spotify.com/pod/show/sedakhone/episodes/ep-e1ecmgt){:target="_blank" rel="noopener"}
 
 ---
 

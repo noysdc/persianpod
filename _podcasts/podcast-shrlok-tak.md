@@ -26,7 +26,6 @@ published: true
 به پادکست شرلوک تاک خوش اومدین !جایی که کارآگاه شرلوک و دکتر واتسون پرونده های جنایی،راز آلود و معمایی دنیا رو بررسی می کنن‌آدرس شبکه‌های اجتماعی شرلوک تاک:@sherlocktalk‌
 
 ## تازه‌ترین قسمت‌ها
-
 - [هفدهم - مرگ مرموز چارلز مورگان](https://feeds.acast.com/public/shows/624e8e748208e300137c77ad){:target="_blank" rel="noopener"}
 - [شانزدهم - پرونده مرموزترین خانواده استرالیا ‌](https://feeds.acast.com/public/shows/624e8e748208e300137c77ad){:target="_blank" rel="noopener"}
 - [فان اپیزود بی‌شماره - پشت پرده آیفون ۲۰میلیونی کوروش کمپانی](https://feeds.acast.com/public/shows/624e8e748208e300137c77ad){:target="_blank" rel="noopener"}

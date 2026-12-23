@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [حورایی – موانع موفقیت در خودسازی](http://yasmedia.ir/1397/05/05/hoorayi-mavanee-movafaghiyat-dar-khod-sazi.html){:target="_blank" rel="noopener"}
-- [حورایی – جهاد با نفس](http://yasmedia.ir/1397/05/05/hoorayi-jahad-ba-nafs.html){:target="_blank" rel="noopener"}
-- [عدالتیان – راه های موفقیت در خود سازی](http://yasmedia.ir/1397/05/05/edalatiyan-rah-haye-movafaghiyat-dar-khodsazi.html){:target="_blank" rel="noopener"}
+- [حورایی – موانع موفقیت در خودسازی](https://yme.ir/2018/07/27/hoorayi-mavanee-movafaghiyat-dar-khod-sazi.html){:target="_blank" rel="noopener"}
+- [حورایی – جهاد با نفس](https://yme.ir/2018/07/27/hoorayi-jahad-ba-nafs.html){:target="_blank" rel="noopener"}
+- [عدالتیان – راه های موفقیت در خود سازی](https://yme.ir/2018/07/27/edalatiyan-rah-haye-movafaghiyat-dar-khodsazi.html){:target="_blank" rel="noopener"}
 
 ---
 

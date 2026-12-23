@@ -27,10 +27,9 @@ published: true
 پادکستی برای موسیقی جز
 
 ## تازه‌ترین قسمت‌ها
-
-- [JazzBuzz 21: Best of 2023](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/JazzBuzz-21-Best-of-2023-e2i3c0f){:target="_blank" rel="noopener"}
-- [ـJazzBuzz 20: Free Jazz](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/JazzBuzz-20-Free-Jazz-e2f1j6q){:target="_blank" rel="noopener"}
-- [JazzBuzz | جزباز (Trailer)](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/ep-e2bc5uo){:target="_blank" rel="noopener"}
+- [اطلاعیه جزباز](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/ep-e39c7gs){:target="_blank" rel="noopener"}
+- [JazzBuzz 22: Best of 2024 \[Part 1\]](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/JazzBuzz-22-Best-of-2024-Part-1-e30dubg){:target="_blank" rel="noopener"}
+- [JazzBuzz 05: St. Louis Blues](https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/JazzBuzz-05-St--Louis-Blues-e1561vm){:target="_blank" rel="noopener"}
 
 ---
 

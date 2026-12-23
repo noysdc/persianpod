@@ -26,7 +26,6 @@ published: true
 A friendly chat about Iran's cultural and social happenings - یه گپ خودمونی درباره اتفاقات فرهنگی و هنری ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 43 - سوپرلیگ اروپا](https://podcasters.spotify.com/pod/show/gappodcast/episodes/Episode-43---e11bihv){:target="_blank" rel="noopener"}
 - [Episode 42 - سوگواری](https://podcasters.spotify.com/pod/show/gappodcast/episodes/Episode-42---ekgdrm){:target="_blank" rel="noopener"}
 - [Episode 41 - علیرضا عالم نژاد](https://podcasters.spotify.com/pod/show/gappodcast/episodes/Episode-41---ekgdt1){:target="_blank" rel="noopener"}
