@@ -67417,8 +67417,8 @@
     ],
     "recent_30d": [
       4,
-      11,
-      1,
+      12,
+      0,
       0,
       0,
       16,
@@ -91943,21 +91943,27 @@
     "status": "active"
   },
   "osoas-jnait": {
-    "avg_gap_days": 24.4,
-    "avg_length": 41,
-    "episodes": 44,
-    "eps_365": 6,
-    "eps_90": 3,
+    "avg_gap_days": 25.5,
+    "avg_length": 42,
+    "episodes": 45,
+    "eps_365": 7,
+    "eps_90": 4,
     "first_at": "2022-12-28",
     "first_year": 1401,
-    "last": "1405/09/01",
-    "last_at": "2026-11-22T09:25:35Z",
-    "last_link": "https://shows.acast.com/crime-obsession/episodes/6b02b50fd0e980d0cfa6e06c",
-    "last_title": "اپیزود 12- مردی که از تاریکی می آمد",
-    "max_length": 55,
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T04:19:43Z",
+    "last_link": "https://shows.acast.com/crime-obsession/episodes/6b2b4bdf8a8d60a8b9633c10",
+    "last_title": "اپیزود 13- جعبه ابزار",
+    "max_length": 59,
     "median_length": 41,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6802fb196aefdc1cfc23680b/e/6b2b4bdf8a8d60a8b9633c10/media.mp3",
+        "at": "2026-12-23T04:19:43Z",
+        "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1797999514960-e40a20eb-f1cc-4278-8ca0-c92e2ead5b17.jpeg",
+        "t": "اپیزود 13- جعبه ابزار"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6802fb196aefdc1cfc23680b/e/6b02b50fd0e980d0cfa6e06c/media.mp3",
         "at": "2026-11-22T09:25:35Z",
@@ -91999,15 +92005,15 @@
         "at": "2025-12-09T09:22:02Z",
         "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1765271779888-99488844-b9ef-4bb8-a6bf-5fc2d0469b27.jpeg",
         "t": "اپیزود 6- رستگاری دروغین"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6802fb196aefdc1cfc23680b/e/68afcebc67c7fac20cc6d67c/media.mp3",
-        "at": "2025-08-28T03:36:27Z",
-        "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1756352272054-c8038f16-47f9-4cef-a73e-7e4ebb55f2fe.jpeg",
-        "t": "اپیزود 05- باشگاه آدمکشها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T04:19:43Z",
+        "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1797999514960-e40a20eb-f1cc-4278-8ca0-c92e2ead5b17.jpeg",
+        "link": "https://shows.acast.com/crime-obsession/episodes/6b2b4bdf8a8d60a8b9633c10",
+        "title": "اپیزود 13- جعبه ابزار"
+      },
       {
         "at": "2026-11-22T09:25:35Z",
         "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1795339319892-8dd7d727-b175-4556-b2ad-967a5783112b.jpeg",
@@ -92019,12 +92025,6 @@
         "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1792852059715-54020c8b-8ed0-4597-a49d-578bd8276205.jpeg",
         "link": "https://shows.acast.com/crime-obsession/episodes/6adcc25afe64430a935e64bc",
         "title": "اپیزود 11- دو جسد، یک قاتل نامرئی- قسمت دوم و پایانی"
-      },
-      {
-        "at": "2026-10-17T05:46:58Z",
-        "i": "https://assets.pippa.io/shows/6802fb196aefdc1cfc23680b/1792215768736-ef417bc8-19d6-4cf0-9cbd-276d5d2c7aa4.jpeg",
-        "link": "https://shows.acast.com/crime-obsession/episodes/6ad30bd2b9a0305b85833184",
-        "title": "اپیزود 10- دو جسد، یک قاتل نامرئی- قسمت اول"
       }
     ],
     "recent_30d": [
@@ -92039,7 +92039,7 @@
       1,
       1,
       2,
-      0
+      1
     ],
     "status": "active"
   },
