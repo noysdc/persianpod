@@ -24218,8 +24218,8 @@
       0,
       0,
       0,
-      37,
-      20,
+      38,
+      19,
       29,
       19,
       5
@@ -67441,7 +67441,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 21,
     "episodes": 770,
-    "eps_365": 605,
+    "eps_365": 604,
     "eps_90": 223,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -115730,8 +115730,8 @@
       0,
       1,
       0,
-      3,
-      7,
+      4,
+      6,
       6,
       5,
       5,
@@ -117709,8 +117709,8 @@
       3,
       0,
       0,
-      1,
-      4,
+      2,
+      3,
       4
     ],
     "status": "active"
@@ -124683,8 +124683,8 @@
       2,
       4,
       0,
-      1,
-      1,
+      2,
+      0,
       4,
       2,
       4,
@@ -146758,19 +146758,25 @@
   "rman-tik": {
     "avg_gap_days": 1.1,
     "avg_length": 20,
-    "episodes": 116,
-    "eps_365": 116,
-    "eps_90": 73,
+    "episodes": 117,
+    "eps_365": 117,
+    "eps_90": 74,
     "first_at": "2026-08-20",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T13:01:52Z",
-    "last_link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/d9f1fe40-06fc-4d16-a2fd-e06edf787ec9/play.mp3?v=1",
-    "last_title": "این کتاب منو یاد تو انداخت - بخش بیست ودوم",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T13:58:08Z",
+    "last_link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e175dd63-09d3-43f3-827f-406ff246b2d4/play.mp3?v=1",
+    "last_title": "این کتاب منو یاد تو انداخت - بخش بیست و سوم",
     "max_length": 32,
     "median_length": 21,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e175dd63-09d3-43f3-827f-406ff246b2d4/play.mp3?v=1",
+        "at": "2026-12-23T13:58:08Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/e175dd63-09d3-43f3-827f-406ff246b2d4/artwork.jpg?v=1",
+        "t": "این کتاب منو یاد تو انداخت - بخش بیست و سوم"
+      },
       {
         "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/d9f1fe40-06fc-4d16-a2fd-e06edf787ec9/play.mp3?v=1",
         "at": "2026-12-22T13:01:52Z",
@@ -146812,15 +146818,15 @@
         "at": "2026-12-21T12:45:44Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/6210d2bc-8950-4f12-8599-82482061bf11/artwork.jpg?v=1",
         "t": "این کتاب منو یاد تو انداخت - بخش هفدهم"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/84bf35db-db17-4557-9ff4-027f26cd3c9c/play.mp3?v=1",
-        "at": "2026-12-20T12:58:40Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/84bf35db-db17-4557-9ff4-027f26cd3c9c/artwork.jpg?v=1",
-        "t": "این کتاب منو یاد تو انداخت - بخش شانزدهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T13:58:08Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/e175dd63-09d3-43f3-827f-406ff246b2d4/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e175dd63-09d3-43f3-827f-406ff246b2d4/play.mp3?v=1",
+        "title": "این کتاب منو یاد تو انداخت - بخش بیست و سوم"
+      },
       {
         "at": "2026-12-22T13:01:52Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/d9f1fe40-06fc-4d16-a2fd-e06edf787ec9/artwork.jpg?v=1",
@@ -146832,12 +146838,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/dbd2e350-d348-4928-b431-86904d6f54d2/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/dbd2e350-d348-4928-b431-86904d6f54d2/play.mp3?v=1",
         "title": "این کتاب منو یاد تو می ندازه - بخش بیست و یکم"
-      },
-      {
-        "at": "2026-12-21T17:39:48Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/e9d631bc-779c-4dfa-b9a0-78bf7c5fff3b/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e9d631bc-779c-4dfa-b9a0-78bf7c5fff3b/play.mp3?v=1",
-        "title": "این کتاب منو یاد تو انداخت - بخش بیستم"
       }
     ],
     "recent_30d": [
@@ -146852,7 +146852,7 @@
       30,
       23,
       16,
-      34
+      35
     ],
     "status": "active"
   },
@@ -146961,7 +146961,7 @@
     "avg_length": 18,
     "episodes": 37,
     "eps_365": 37,
-    "eps_90": 32,
+    "eps_90": 31,
     "first_at": "2026-09-23",
     "first_year": 1405,
     "last": "1405/07/17",
@@ -147050,8 +147050,8 @@
       0,
       0,
       0,
-      5,
-      32,
+      6,
+      31,
       0,
       0
     ],
@@ -169967,7 +169967,7 @@
     "avg_length": 60,
     "episodes": 11,
     "eps_365": 3,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2025-02-11",
     "first_year": 1403,
     "last": "1405/09/10",
@@ -170056,8 +170056,8 @@
       0,
       1,
       0,
-      0,
       1,
+      0,
       0,
       1
     ],
@@ -175350,8 +175350,8 @@
       5,
       4,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
