@@ -112324,21 +112324,27 @@
     "status": "active"
   },
   "podcast-kafh-bist-ta-si": {
-    "avg_gap_days": 9.0,
-    "avg_length": 60,
-    "episodes": 110,
-    "eps_365": 4,
-    "eps_90": 4,
+    "avg_gap_days": 7.8,
+    "avg_length": 59,
+    "episodes": 111,
+    "eps_365": 5,
+    "eps_90": 5,
     "first_at": "2017-01-03",
     "first_year": 1395,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T00:12:36Z",
-    "last_link": "https://shows.acast.com/20ta30/episodes/s4e4-malleability",
-    "last_title": "اتفاق است، پیش می‌آید: در ستایش چکش‌خواری",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T07:54:55Z",
+    "last_link": "https://shows.acast.com/20ta30/episodes/s4e5-i-waste-time-therefore-i-am",
+    "last_title": "وقتم را تلف می‌کنم، پس هستم",
     "max_length": 127,
     "median_length": 58,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/626c2af04e6d72001222399b/e/6b2b7e505b1d8a9994e2e9dd/media.mp3",
+        "at": "2026-12-23T07:54:55Z",
+        "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1798012467113-fce08bac-770b-43e6-bc3c-2471592484f3.jpeg",
+        "t": "وقتم را تلف می‌کنم، پس هستم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/626c2af04e6d72001222399b/e/6b25c899854d3b9f34a19609/media.mp3",
         "at": "2026-12-19T00:12:36Z",
@@ -112380,15 +112386,15 @@
         "at": "2025-04-03T15:34:08Z",
         "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1743692602785-8d86e772-8997-4e82-b62e-ec0444f0c2ac.jpeg",
         "t": "خلاقیت در عصر هوش مصنوعی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/626c2af04e6d72001222399b/e/67e7d38de270d6e036b9c2b4/media.mp3",
-        "at": "2025-03-29T11:04:12Z",
-        "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1743245610422-52b78497-4d34-44f6-bfd0-d622658e3c89.jpeg",
-        "t": "درنگی کوتاه در باب نوابیغ"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T07:54:55Z",
+        "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1798012467113-fce08bac-770b-43e6-bc3c-2471592484f3.jpeg",
+        "link": "https://shows.acast.com/20ta30/episodes/s4e5-i-waste-time-therefore-i-am",
+        "title": "وقتم را تلف می‌کنم، پس هستم"
+      },
       {
         "at": "2026-12-19T00:12:36Z",
         "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1797639137359-d4c451a3-f3ae-4e26-adbb-6d43974caeb4.jpeg",
@@ -112400,12 +112406,6 @@
         "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1797109481565-a03c67e6-26b0-4e7b-859f-207330182b67.jpeg",
         "link": "https://shows.acast.com/20ta30/episodes/s4e3-a-safety-margin-for-failure",
         "title": "حاشیه امن برای شکست"
-      },
-      {
-        "at": "2026-12-09T00:35:10Z",
-        "i": "https://assets.pippa.io/shows/626c2af04e6d72001222399b/1796774285740-4ec2deb6-f1be-4782-a538-2171ae4830bd.jpeg",
-        "link": "https://shows.acast.com/20ta30/episodes/s4e2-why-effort-is-not-always-enough",
-        "title": "چرا تلاش همیشه کافی نیست؟"
       }
     ],
     "recent_30d": [
@@ -112420,7 +112420,7 @@
       0,
       0,
       1,
-      3
+      4
     ],
     "status": "active"
   },
@@ -164563,8 +164563,8 @@
       0,
       0,
       28,
-      274,
-      78,
+      275,
+      77,
       13
     ],
     "status": "active"
@@ -166079,8 +166079,8 @@
       15,
       8,
       11,
-      36,
-      42,
+      37,
+      41,
       35,
       25,
       32
