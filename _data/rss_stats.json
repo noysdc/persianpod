@@ -43327,8 +43327,8 @@
       0,
       0,
       0,
-      6,
       7,
+      6,
       1,
       1,
       1,
@@ -70760,8 +70760,8 @@
       0,
       0,
       0,
-      18,
-      16,
+      19,
+      15,
       0,
       0,
       0,
@@ -83131,8 +83131,8 @@
       0,
       4,
       14,
-      17,
-      20,
+      18,
+      19,
       1,
       30,
       20,
@@ -93707,19 +93707,25 @@
   "one-thousand-and-one-nights": {
     "avg_gap_days": 1.1,
     "avg_length": 24,
-    "episodes": 46,
-    "eps_365": 46,
-    "eps_90": 46,
+    "episodes": 47,
+    "eps_365": 47,
+    "eps_90": 47,
     "first_at": "2026-11-03",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T15:42:29Z",
-    "last_link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/191b0c38-1a42-497f-8417-defdb2be2fac/play.mp3?v=1",
-    "last_title": "شب چهل و پنجم _ افسانه هزار و یک شب",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T20:30:36Z",
+    "last_link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/2c20362f-9102-42b6-bda5-b1d67b3e59ac/play.mp3?v=1",
+    "last_title": "شب چهل و ششم _ هزار و یک شب",
     "max_length": 28,
     "median_length": 24,
     "min_length": 19,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/2c20362f-9102-42b6-bda5-b1d67b3e59ac/play.mp3?v=1",
+        "at": "2026-12-23T20:30:36Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/2c20362f-9102-42b6-bda5-b1d67b3e59ac/artwork.jpg?v=1",
+        "t": "شب چهل و ششم _ هزار و یک شب"
+      },
       {
         "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/191b0c38-1a42-497f-8417-defdb2be2fac/play.mp3?v=1",
         "at": "2026-12-22T15:42:29Z",
@@ -93761,15 +93767,15 @@
         "at": "2026-12-19T20:16:37Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/d4e15270-8442-430c-bf80-9d2f90a103dd/artwork.jpg?v=1",
         "t": "شب سی و نهم  _ افسانه هزار و یک شب"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/6442f5b3-657b-417c-b17d-54a4172461eb/play.mp3?v=2",
-        "at": "2026-11-28T19:18:17Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/6442f5b3-657b-417c-b17d-54a4172461eb/artwork.jpg?v=2",
-        "t": "شب سی و هشتم _ افسانه هزار و یک شب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T20:30:36Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/2c20362f-9102-42b6-bda5-b1d67b3e59ac/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/2c20362f-9102-42b6-bda5-b1d67b3e59ac/play.mp3?v=1",
+        "title": "شب چهل و ششم _ هزار و یک شب"
+      },
       {
         "at": "2026-12-22T15:42:29Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/191b0c38-1a42-497f-8417-defdb2be2fac/artwork.jpg?v=1",
@@ -93781,12 +93787,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/46c0cdf2-fef5-4790-8afc-b1835edfd5ed/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/46c0cdf2-fef5-4790-8afc-b1835edfd5ed/play.mp3?v=1",
         "title": "شب چهل و چهارم _ افسانه هزار و یک شب"
-      },
-      {
-        "at": "2026-12-21T21:22:33Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episodes/5398f11d-9cae-40d2-b6aa-63fee1f73f86/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/f0667b60-a83b-4bb7-8dd5-34e54dc1224b/episode/5398f11d-9cae-40d2-b6aa-63fee1f73f86/play.mp3?v=1",
-        "title": "شب چهل و سوّم _ افسانه هزار و یک شب"
       }
     ],
     "recent_30d": [
@@ -93801,7 +93801,7 @@
       0,
       0,
       34,
-      12
+      13
     ],
     "status": "active"
   },
@@ -169875,18 +169875,23 @@
     "avg_gap_days": 1.4,
     "avg_length": 33,
     "episodes": 600,
-    "eps_365": 260,
-    "eps_90": 63,
-    "first_at": "2024-09-04",
+    "eps_365": 261,
+    "eps_90": 64,
+    "first_at": "2024-09-05",
     "first_year": 1403,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0033-g0xPMOU_",
-    "last_title": "پیدایش ۱۴: ۱ تا ۲۴",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0034-bo9SVtYW",
+    "last_title": "پیدایش ۱۵: ۱ تا ۱۷",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/bd37528e-9c44-4139-ae43-443cc450e6b1/group-item/ec56e147-b1d7-463f-bfb6-afcb020f7245/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-23T20:30:00Z",
+        "t": "پیدایش ۱۵: ۱ تا ۱۷"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/81139f76-1e2c-4b93-af09-4ea881d2dd10/group-item/4cff9cda-3c7b-4e50-8765-4e08e4ea3768/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-22T20:30:00Z",
@@ -169921,14 +169926,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/438a5372-2f5e-4ac8-8f98-450e28e1ede8/group-item/89a2d64e-0559-4771-94d1-a6a22bb685a1/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-14T20:30:00Z",
         "t": "پیدایش ۹: ۱ تا ۱۷"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/1b0189fd-51b7-4083-9e97-0d688644120d/group-item/c3a6eeba-4cf7-4056-a397-7c8fbe19b40f/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-12-13T20:30:00Z",
-        "t": "پیدایش ۸: ۱ تا ۲۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0034-bo9SVtYW",
+        "title": "پیدایش ۱۵: ۱ تا ۱۷"
+      },
       {
         "at": "2026-12-22T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0033-g0xPMOU_",
@@ -169938,11 +169943,6 @@
         "at": "2026-12-21T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0032-_3M10new",
         "title": "پیدایش ۱۳: ۱ تا ۱۸"
-      },
-      {
-        "at": "2026-12-20T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0031-cyAv_JLM",
-        "title": "پیدایش ۱۲: ۹ تا ۲۰"
       }
     ],
     "recent_30d": [
@@ -169957,7 +169957,7 @@
       22,
       20,
       22,
-      21
+      22
     ],
     "status": "active"
   },
