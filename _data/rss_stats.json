@@ -5176,21 +5176,27 @@
     "status": "active"
   },
   "abdit-o-ik-roz": {
-    "avg_gap_days": 32.5,
-    "avg_length": 144,
-    "episodes": 416,
-    "eps_365": 12,
-    "eps_90": 9,
+    "avg_gap_days": 30.2,
+    "avg_length": 145,
+    "episodes": 417,
+    "eps_365": 13,
+    "eps_90": 10,
     "first_at": "2019-01-27",
     "first_year": 1397,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T09:07:15Z",
-    "last_link": "https://s3.castbox.fm/b0/70/23/bdaee94c158a15b94648d70594.mp3",
-    "last_title": "ابدیت و یک روز - شماره دویست و هفتاد و هشت - تصنیف موسیقی فیلم «مادر» به روایت ارسلان کامکار",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T20:08:19Z",
+    "last_link": "https://s3.castbox.fm/6f/bf/5e/4da94d4cc2b48e80bdecbbdd7c.mp3",
+    "last_title": "پادکست ابدیت و یک روز - شماره دویست و هفتاد و نه - به یاد «ناصر طهماسب»، با همراهی احمد بخشی",
     "max_length": 288,
     "median_length": 108,
     "min_length": 19,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/6f/bf/5e/4da94d4cc2b48e80bdecbbdd7c.mp3",
+        "at": "2026-12-23T20:08:19Z",
+        "i": "https://s3.castbox.fm/b8/78/dd/c9471043d8acf90430642638e8.jpg",
+        "t": "پادکست ابدیت و یک روز - شماره دویست و هفتاد و نه - به یاد «ناصر طهماسب»، با همراهی احمد بخشی"
+      },
       {
         "a": "https://s3.castbox.fm/b0/70/23/bdaee94c158a15b94648d70594.mp3",
         "at": "2026-12-19T09:07:15Z",
@@ -5232,15 +5238,15 @@
         "at": "2026-10-29T07:30:16Z",
         "i": "https://s3.castbox.fm/8b/be/97/4517c6410fa14cb3c0bfa3810a.jpg",
         "t": "ابدیت و یک روز - شماره دویست و هفتاد و دو - روی عرشه تنهایی؛ مجموعه گفت‌وگوهایی در یادبود «ناصر تقوایی» - امیرحسین سیادت، کاوه جلالی موسوی و امید بلاغتی - بخش ا"
-      },
-      {
-        "a": "https://s3.castbox.fm/a9/f0/93/49a56448bbbfd89b1c94bcd3b5.mp3",
-        "at": "2026-09-30T20:25:35Z",
-        "i": "https://s3.castbox.fm/98/0c/a1/9b361641da986c894912f19f25.jpg",
-        "t": "ابدیت و یک روز - شماره دویست و هفتاد و یک - مروری گذرا بر تصویر رستوران و غذا در فیلم‌های سینمای ایران با جضور سوشیانس شجاعی‌فرد و سعید نوری - بخش پایانی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T20:08:19Z",
+        "i": "https://s3.castbox.fm/b8/78/dd/c9471043d8acf90430642638e8.jpg",
+        "link": "https://s3.castbox.fm/6f/bf/5e/4da94d4cc2b48e80bdecbbdd7c.mp3",
+        "title": "پادکست ابدیت و یک روز - شماره دویست و هفتاد و نه - به یاد «ناصر طهماسب»، با همراهی احمد بخشی"
+      },
       {
         "at": "2026-12-19T09:07:15Z",
         "i": "https://s3.castbox.fm/ea/32/8d/b335fe4b71929e3e8ecf6cc066.jpg",
@@ -5252,12 +5258,6 @@
         "i": "https://s3.castbox.fm/90/13/9b/bac46746c695644f349c65935c.jpg",
         "link": "https://s3.castbox.fm/a9/e2/f1/5c47484f8b8fdb95e8894c26b5.mp3",
         "title": "ابدیت و یک روز - شماره دویست و هفتاد و هفت - مجموعه مستند «نصرت کریمی؛ هنرمند بودن در ایران» به روایت سازندگان‌اش - روح‌الله انصاری"
-      },
-      {
-        "at": "2026-12-05T16:46:56Z",
-        "i": "https://s3.castbox.fm/ed/a1/e1/f79d3945c9ae84afb9672c32e3.jpg",
-        "link": "https://s3.castbox.fm/d7/76/19/c96894494b96dc904826d0d976.mp3",
-        "title": "ابدیت و یک روز - شماره دویست و هفتاد و شش - مروری بر «کارگاه نمایش» با یاد و خاطره «فردوس کاویانی» و «آتیلا پسیانی» در گفت‌وگو با علیرضا مجلل - بخش پایانی"
       }
     ],
     "recent_30d": [
@@ -5272,7 +5272,7 @@
       2,
       2,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -88384,19 +88384,24 @@
   "naaji": {
     "avg_gap_days": 6.9,
     "avg_length": 38,
-    "episodes": 113,
-    "eps_365": 52,
-    "eps_90": 12,
+    "episodes": 114,
+    "eps_365": 53,
+    "eps_90": 13,
     "first_at": "2020-04-16",
     "first_year": 1399,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T16:18:56Z",
-    "last_link": "https://shows.acast.com/naaji/episodes/6b22b9f198415c87904f8501",
-    "last_title": "Ep 150 - چطور از رابطه سمی بیرون بیایم؟ - Toxic Relationships",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T20:11:20Z",
+    "last_link": "https://shows.acast.com/naaji/episodes/6b2c2ae95b1d8a99943c2783",
+    "last_title": "Ep 151 - کنترل خشم و عصبانیت - Anger Management",
     "max_length": 71,
     "median_length": 32,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b2c2ae95b1d8a99943c2783/media.mp3",
+        "at": "2026-12-23T20:11:20Z",
+        "t": "Ep 151 - کنترل خشم و عصبانیت - Anger Management"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6b22b9f198415c87904f8501/media.mp3",
         "at": "2026-12-16T16:18:56Z",
@@ -88432,14 +88437,14 @@
         "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6af4a173280bc7461ace79f0/media.mp3",
         "at": "2026-11-11T17:10:08Z",
         "t": "Ep 145 - میترسی بقیه ازت ناراحت بشن ؟ - People Pleasing"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67ca6c9effae9c0f4e3e7637/e/6aeb59d47be9b695a63ac361/media.mp3",
-        "at": "2026-11-04T16:14:12Z",
-        "t": "Ep 144 - بهت کم‌محلی میکنه ولی تو بیشتر بهش جذب‌ میشی؟ - Emotional Uncertainty"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T20:11:20Z",
+        "link": "https://shows.acast.com/naaji/episodes/6b2c2ae95b1d8a99943c2783",
+        "title": "Ep 151 - کنترل خشم و عصبانیت - Anger Management"
+      },
       {
         "at": "2026-12-16T16:18:56Z",
         "link": "https://shows.acast.com/naaji/episodes/6b22b9f198415c87904f8501",
@@ -88449,11 +88454,6 @@
         "at": "2026-12-09T17:19:43Z",
         "link": "https://shows.acast.com/naaji/episodes/6b198db00e679124700939d4",
         "title": "Ep 149 -حس میکنم واقعا موفق نیستم ‌- Imposter Syndrome"
-      },
-      {
-        "at": "2026-12-02T17:53:29Z",
-        "link": "https://shows.acast.com/naaji/episodes/6b105b1bea5951cae9bf7202",
-        "title": "Ep 148 - کنترل اضطراب و نشخوار فکری - Anxiety and Overthinking"
       }
     ],
     "recent_30d": [
@@ -88468,7 +88468,7 @@
       4,
       3,
       4,
-      5
+      6
     ],
     "status": "active"
   },
@@ -109990,10 +109990,10 @@
     "status": "stopped"
   },
   "podcast-fotbal-lb": {
-    "avg_gap_days": 10.1,
+    "avg_gap_days": 10.3,
     "avg_length": 177,
     "episodes": 654,
-    "eps_365": 37,
+    "eps_365": 36,
     "eps_90": 14,
     "first_at": "2019-06-20",
     "first_year": 1398,
@@ -133264,8 +133264,8 @@
   },
   "radio-dstnoshth-ha": {
     "avg_gap_days": 96.5,
-    "avg_length": 48,
-    "episodes": 48,
+    "avg_length": 49,
+    "episodes": 45,
     "eps_365": 3,
     "eps_90": 1,
     "first_at": "2017-10-26",
@@ -133275,7 +133275,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/mahmoud-azimaee/episodes/------e3rksgl",
     "last_title": "سخنگوی آیت‌الله - اپیزود ۲۴ - ایر خمینی",
     "max_length": 87,
-    "median_length": 42,
+    "median_length": 41,
     "min_length": 1,
     "play": [
       {
@@ -166246,7 +166246,7 @@
     "avg_length": 10,
     "episodes": 4368,
     "eps_365": 745,
-    "eps_90": 229,
+    "eps_90": 228,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/02",
@@ -166324,8 +166324,8 @@
       56,
       97,
       88,
-      96,
-      72,
+      97,
+      71,
       77,
       80
     ],
