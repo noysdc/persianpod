@@ -28,7 +28,7 @@
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
   "aamozsh-mkalmh-anglisi": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
   },
   "aamozsh-zban-anglisi-talk-stop": {
@@ -400,8 +400,12 @@
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
   },
   "podcast-khoshfkri": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://www.khoshfekri.com/feed/podcast/"
+  },
+  "podcast-kolh-grd-kooleh-gard": {
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://blog.shab.ir/feed/podcast/"
   },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
