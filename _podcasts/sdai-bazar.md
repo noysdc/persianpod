@@ -27,9 +27,9 @@ published: true
 اینجا به‌صورت منظم تحلیل روزانه از بازارهای مالی جهانی به ویژه بازار فارکس و همچنین بازارهای مالی ایران ارائه می‌شود.مناسب برای معامله‌گران روزانه و علاقه‌مندان به اخبار بازارهای جهانی و فعالین بازارهای مالی ایران
 
 ## تازه‌ترین قسمت‌ها
+- [آخرین آزمون تورمی سال؛ آیا PCE معادلات بازار را تغییر می‌دهد؟](https://dotcast.org/p/bozvcayr/2txqdu2a37/){:target="_blank" rel="noopener"}
 - [جنگ تراشه‌ها؛ آیا کنگره آمریکا رالی بابانوئل را متوقف می‌کند؟](https://dotcast.org/p/bozvcayr/lxj18zmy9c/){:target="_blank" rel="noopener"}
 - [آخرین آزمون تورمی سال در سایه تعطیلات کریسمس](https://dotcast.org/p/bozvcayr/c36m8eaxwb/){:target="_blank" rel="noopener"}
-- [از غافلگیری بانک انگلستان تا بازگشت قدرتمند وال‌استریت](https://dotcast.org/p/bozvcayr/tz99aufpst/){:target="_blank" rel="noopener"}
 
 ---
 

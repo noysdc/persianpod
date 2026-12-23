@@ -14114,7 +14114,7 @@
     "avg_gap_days": 9.4,
     "episodes": 30,
     "eps_365": 28,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2025-11-27",
     "first_year": 1404,
     "last": "1405/07/23",
@@ -14189,8 +14189,8 @@
       8,
       1,
       0,
-      1,
       2,
+      1,
       0,
       0
     ],
@@ -63136,8 +63136,8 @@
       0,
       0,
       0,
-      94,
-      105
+      95,
+      104
     ],
     "status": "active"
   },
@@ -76368,7 +76368,7 @@
     "avg_length": 35,
     "episodes": 297,
     "eps_365": 111,
-    "eps_90": 8,
+    "eps_90": 7,
     "first_at": "2025-09-16",
     "first_year": 1404,
     "last": "1405/07/13",
@@ -76457,8 +76457,8 @@
       4,
       13,
       25,
-      15,
-      8,
+      16,
+      7,
       0,
       0
     ],
@@ -101666,8 +101666,8 @@
       0,
       1,
       8,
-      2,
-      8,
+      3,
+      7,
       3,
       3,
       7,
@@ -103378,7 +103378,7 @@
   },
   "podcast-bosh-shar": {
     "avg_length": 27,
-    "episodes": 20,
+    "episodes": 18,
     "eps_365": 1,
     "eps_90": 0,
     "first_at": "2022-01-08",
@@ -103388,7 +103388,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/ali-soroush0/episodes/ep-e3p2dl6",
     "last_title": "آهستگی",
     "max_length": 46,
-    "median_length": 31,
+    "median_length": 32,
     "min_length": 3,
     "play": [
       {
@@ -121969,19 +121969,25 @@
   "podcast-roanshnasi": {
     "avg_gap_days": 7.3,
     "avg_length": 20,
-    "episodes": 95,
-    "eps_365": 50,
-    "eps_90": 15,
+    "episodes": 96,
+    "eps_365": 51,
+    "eps_90": 16,
     "first_at": "2025-02-10",
     "first_year": 1403,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T09:33:02Z",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T10:30:59Z",
     "last_link": "https://bioe.ir/rang-ravan/",
-    "last_title": "پادکست روانشناسی رنگ روان : پلى آموزى يا تنوع طلبى؟",
+    "last_title": "پادکست روانشناسی رنگ روان : طناب دار آبرو",
     "max_length": 42,
     "median_length": 18,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/08d9c74a-6ebb-424b-9d85-ecf9a409f4fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=08d9c74a-6ebb-424b-9d85-ecf9a409f4fa&feed=F_u2pLhu",
+        "at": "2026-12-23T10:30:59Z",
+        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/dca8d645-5d8a-4afc-8b6e-503eb9161f44/3000x3000/cover_001.png?aid=rss_feed",
+        "t": "پادکست روانشناسی رنگ روان : طناب دار آبرو"
+      },
       {
         "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/d274170b-f69f-414c-8666-f754caea7371/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=d274170b-f69f-414c-8666-f754caea7371&feed=F_u2pLhu",
         "at": "2026-12-19T09:33:02Z",
@@ -122023,15 +122029,15 @@
         "at": "2026-10-24T09:10:00Z",
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/c80287a9-1ed7-49b2-9527-7720de993794/3000x3000/cropped_1792759173693.jpg?aid=rss_feed",
         "t": "پادکست روانشناسی رنگ روان : چرا تراپی یک ضرورت هست؟"
-      },
-      {
-        "a": "https://injector.simplecastaudio.com/4d91876a-9615-49b4-abce-9bc2c9147d08/episodes/73701387-2066-4e1b-aabf-40242915d162/audio/128/default.mp3?aid=rss_feed&awCollectionId=4d91876a-9615-49b4-abce-9bc2c9147d08&awEpisodeId=73701387-2066-4e1b-aabf-40242915d162&feed=F_u2pLhu",
-        "at": "2026-10-22T11:27:49Z",
-        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/2e70f811-7047-4295-8e0a-c79010058a77/3000x3000/cropped_1792668404884.jpg?aid=rss_feed",
-        "t": "پادکست روانشناسی رنگ روان : تله ی من خودم از پسش بر میام"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T10:30:59Z",
+        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/dca8d645-5d8a-4afc-8b6e-503eb9161f44/3000x3000/cover_001.png?aid=rss_feed",
+        "link": "https://bioe.ir/rang-ravan/",
+        "title": "پادکست روانشناسی رنگ روان : طناب دار آبرو"
+      },
       {
         "at": "2026-12-19T09:33:02Z",
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/0c52fc61-dd5f-44cc-9063-dc7ea66c3f6b/3000x3000/cover_001.png?aid=rss_feed",
@@ -122043,12 +122049,6 @@
         "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/873a43bd-4440-4067-9129-290e55755e22/3000x3000/cover_001.png?aid=rss_feed",
         "link": "https://bioe.ir/rang-ravan/",
         "title": "پادکست روانشناسی رنگ روان : سادومازوخيسم عاطفى"
-      },
-      {
-        "at": "2026-12-12T09:51:02Z",
-        "i": "https://image.simplecastcdn.com/images/be40d65c-69bb-400e-a95a-5191160c7244/6918931a-53bd-497d-a12d-483244277806/3000x3000/cover_001.png?aid=rss_feed",
-        "link": "https://bioe.ir/rang-ravan/",
-        "title": "پادکست روانشناسی رنگ روان : راز فانتزى هاى جنسى تاريك"
       }
     ],
     "recent_30d": [
@@ -122063,7 +122063,7 @@
       7,
       9,
       1,
-      5
+      6
     ],
     "status": "active"
   },
@@ -127563,8 +127563,8 @@
     ],
     "recent_30d": [
       5,
-      4,
       5,
+      4,
       2,
       0,
       1,
@@ -140783,10 +140783,10 @@
     "status": "stopped"
   },
   "radio-saikt-mdrsh-alm-o-fnaori-koantom": {
-    "avg_gap_days": 14.0,
+    "avg_gap_days": 14.6,
     "avg_length": 27,
     "episodes": 181,
-    "eps_365": 24,
+    "eps_365": 23,
     "eps_90": 12,
     "first_at": "2023-12-18",
     "first_year": 1402,
@@ -153020,21 +153020,26 @@
     "status": "active"
   },
   "sdai-bazar": {
-    "avg_gap_days": 4.2,
-    "avg_length": 19,
-    "episodes": 523,
-    "eps_365": 88,
-    "eps_90": 62,
+    "avg_gap_days": 4.1,
+    "avg_length": 18,
+    "episodes": 524,
+    "eps_365": 89,
+    "eps_90": 63,
     "first_at": "2024-09-02",
     "first_year": 1403,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T10:50:00Z",
-    "last_link": "https://dotcast.org/p/bozvcayr/lxj18zmy9c/",
-    "last_title": "جنگ تراشه‌ها؛ آیا کنگره آمریکا رالی بابانوئل را متوقف می‌کند؟",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T10:10:00Z",
+    "last_link": "https://dotcast.org/p/bozvcayr/2txqdu2a37/",
+    "last_title": "آخرین آزمون تورمی سال؛ آیا PCE معادلات بازار را تغییر می‌دهد؟",
     "max_length": 62,
     "median_length": 15,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/bozvcayr/2txqdu2a37/2026-12-23-10-18-28.mp3",
+        "at": "2026-12-23T10:10:00Z",
+        "t": "آخرین آزمون تورمی سال؛ آیا PCE معادلات بازار را تغییر می‌دهد؟"
+      },
       {
         "a": "https://feed.dotcast.org/e/bozvcayr/lxj18zmy9c/2026-12-22-11-08-19.mp3",
         "at": "2026-12-22T10:50:00Z",
@@ -153069,14 +153074,14 @@
         "a": "https://feed.dotcast.org/e/bozvcayr/i0nyocx2r5/2026-12-14-10-23-45.mp3",
         "at": "2026-12-14T10:10:00Z",
         "t": "هفته سرنوشت‌ساز دلار در تقابل با سه بانک مرکزی"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/bozvcayr/pi9onwca6s/2026-12-11-11-47-55.mp3",
-        "at": "2026-12-11T11:20:00Z",
-        "t": "چرا گزارش تورم نوامبر به نفع دلار تمام شد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T10:10:00Z",
+        "link": "https://dotcast.org/p/bozvcayr/2txqdu2a37/",
+        "title": "آخرین آزمون تورمی سال؛ آیا PCE معادلات بازار را تغییر می‌دهد؟"
+      },
       {
         "at": "2026-12-22T10:50:00Z",
         "link": "https://dotcast.org/p/bozvcayr/lxj18zmy9c/",
@@ -153086,11 +153091,6 @@
         "at": "2026-12-21T10:50:00Z",
         "link": "https://dotcast.org/p/bozvcayr/c36m8eaxwb/",
         "title": "آخرین آزمون تورمی سال در سایه تعطیلات کریسمس"
-      },
-      {
-        "at": "2026-12-18T10:40:00Z",
-        "link": "https://dotcast.org/p/bozvcayr/tz99aufpst/",
-        "title": "از غافلگیری بانک انگلستان تا بازگشت قدرتمند وال‌استریت"
       }
     ],
     "recent_30d": [
@@ -153105,7 +153105,7 @@
       1,
       20,
       20,
-      22
+      23
     ],
     "status": "active"
   },
