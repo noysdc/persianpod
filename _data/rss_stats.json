@@ -79305,7 +79305,7 @@
     "avg_gap_days": 1.1,
     "avg_length": 8,
     "episodes": 1029,
-    "eps_365": 326,
+    "eps_365": 325,
     "eps_90": 79,
     "first_at": "2023-11-21",
     "first_year": 1402,
@@ -101225,19 +101225,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 26,
-    "episodes": 85,
-    "eps_365": 85,
-    "eps_90": 85,
+    "episodes": 86,
+    "eps_365": 86,
+    "eps_90": 86,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T04:30:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fbbab2c9448bec1c71ab",
-    "last_title": "FIRST AD EVER | داستان اولین تبلیغ تاریخ",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T04:30:00Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f",
+    "last_title": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b29fd5361fd82b08605b92f/media.mp3",
+        "at": "2026-12-23T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
+        "t": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b29fbbab2c9448bec1c71ab/media.mp3",
         "at": "2026-12-22T04:30:00Z",
@@ -101279,15 +101285,15 @@
         "at": "2026-12-19T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797651155988-991ea496-a23b-4191-95f8-2e8a8c09dfdd.jpeg",
         "t": "NETFLIX | داستان کامل نت‌فلیکس؛ از پاکت قرمز تا فرش قرمز"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b1ad52c77a3c253835c3fc3/media.mp3",
-        "at": "2026-12-18T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796920442835-5b9e43b1-2161-411f-90ae-242b4b285efe.jpeg",
-        "t": "Binance #10 (2023 - 2026) | داستان بایننس؛ شش ماه تا محاکمه و زندان؛ بایننس در برابر آمریکا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T04:30:00Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f",
+        "title": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
+      },
       {
         "at": "2026-12-22T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913402942-3818df9e-72a5-4b6e-b90a-c6f0be9cd641.jpeg",
@@ -101299,12 +101305,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1796921098739-b77839bd-dea8-4640-b773-f97367764885.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b1ad75b418afd86e0d31c10",
         "title": "BINANCE | داستان کامل بایننس؛ شش ماه تا تاج‌گذاری"
-      },
-      {
-        "at": "2026-12-20T16:04:06Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653679694-94601b4a-2622-4b0c-9cc4-6b0a0e32d9ca.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2604e318da88b9f5571adf",
-        "title": "AIRBNB | داستان کامل ایر‌بی‌ان بی؛ خاطرات تشک بادی"
       }
     ],
     "recent_30d": [
@@ -101319,7 +101319,7 @@
       0,
       19,
       32,
-      34
+      35
     ],
     "status": "active"
   },
@@ -130908,7 +130908,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       1,
       0,
       0,
@@ -157814,8 +157814,8 @@
     ],
     "recent_30d": [
       7,
-      1,
       2,
+      1,
       0,
       0,
       0,
@@ -162756,19 +162756,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4364,
-    "eps_365": 745,
-    "eps_90": 227,
+    "episodes": 4365,
+    "eps_365": 746,
+    "eps_90": 228,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T18:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab1a0780462613537d5ba",
-    "last_title": "قسمت چهارهزار و سیصد و چهل و شش",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T04:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab26578046261353841c9",
+    "last_title": "قسمت چهارهزار و سیصد و چهل و هفت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2ab26578046261353841c9/media.mp3",
+        "at": "2026-12-23T04:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و چهل و هفت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2ab1a0780462613537d5ba/media.mp3",
         "at": "2026-12-22T18:30:00Z",
@@ -162803,14 +162808,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2909f3844ab430cec3d59c/media.mp3",
         "at": "2026-12-21T11:30:00Z",
         "t": "قسمت چهارهزار و سیصد و چهل"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b290986844ab430cec3a229/media.mp3",
-        "at": "2026-12-21T11:12:06Z",
-        "t": "قسمت چهارهزار و سیصد و سی و نه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T04:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab26578046261353841c9",
+        "title": "قسمت چهارهزار و سیصد و چهل و هفت"
+      },
       {
         "at": "2026-12-22T18:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab1a0780462613537d5ba",
@@ -162820,11 +162825,6 @@
         "at": "2026-12-22T17:59:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab000780462613536c658",
         "title": "قسمت چهارهزار و سیصد و چهل و پنج"
-      },
-      {
-        "at": "2026-12-22T17:30:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2aaf749c2c4283e7c30538",
-        "title": "قسمت چهارهزار و سیصد و چهل و چهار"
       }
     ],
     "recent_30d": [
@@ -162839,7 +162839,7 @@
       98,
       74,
       75,
-      78
+      79
     ],
     "status": "active"
   },
@@ -164953,8 +164953,8 @@
       0,
       0,
       27,
-      248,
-      105,
+      249,
+      104,
       13
     ],
     "status": "active"
