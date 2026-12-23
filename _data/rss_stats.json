@@ -6412,8 +6412,8 @@
       0,
       5,
       14,
-      6,
-      10,
+      7,
+      9,
       6
     ],
     "status": "active"
@@ -18095,7 +18095,7 @@
     "avg_length": 141,
     "episodes": 202,
     "eps_365": 23,
-    "eps_90": 9,
+    "eps_90": 8,
     "first_at": "2020-03-13",
     "first_year": 1398,
     "last": "1405/09/26",
@@ -18184,8 +18184,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      3,
+      3,
       3,
       2
     ],
@@ -97368,21 +97368,27 @@
     "status": "stopped"
   },
   "pishkhoan-ktab": {
-    "avg_gap_days": 29.6,
+    "avg_gap_days": 27.6,
     "avg_length": 23,
-    "episodes": 171,
-    "eps_365": 13,
-    "eps_90": 8,
+    "episodes": 172,
+    "eps_365": 14,
+    "eps_90": 9,
     "first_at": "2022-06-29",
     "first_year": 1401,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T07:09:08Z",
-    "last_link": "https://shows.acast.com/pishkhan/episodes/6b277f14c12752d94aa40cca",
-    "last_title": "همه ما در معرض دیوانگی هستیم",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T14:11:17Z",
+    "last_link": "https://shows.acast.com/pishkhan/episodes/6b2bd6858a8d60a8b9a0d568",
+    "last_title": "ای دی اچ دی و اختلافات زناشویی",
     "max_length": 328,
     "median_length": 24,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6b2bd6858a8d60a8b9a0d568/media.mp3",
+        "at": "2026-12-23T14:11:17Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1798034908107-b0d83394-1087-4182-959f-5b9bfc173a36.jpeg",
+        "t": "ای دی اچ دی و اختلافات زناشویی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6b277f14c12752d94aa40cca/media.mp3",
         "at": "2026-12-20T07:09:08Z",
@@ -97424,15 +97430,15 @@
         "at": "2026-10-05T16:58:12Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1791209967215-056543ba-a32f-4f7f-8c6e-ba7409786b62.jpeg",
         "t": "مهم ترین ارگان جنسی انسان مغزشه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6ac0ac63ab90e256c380b212/media.mp3",
-        "at": "2026-10-03T07:18:59Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1791011703718-c6bc2208-dc6c-4335-a6bc-61440bc19ca3.jpeg",
-        "t": "خاطرات گوگوش قسمت دوم« گوگوش  شدن»"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T14:11:17Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1798034908107-b0d83394-1087-4182-959f-5b9bfc173a36.jpeg",
+        "link": "https://shows.acast.com/pishkhan/episodes/6b2bd6858a8d60a8b9a0d568",
+        "title": "ای دی اچ دی و اختلافات زناشویی"
+      },
       {
         "at": "2026-12-20T07:09:08Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1797750367621-dd69ed44-d129-4727-90d0-d4d9a98a52d9.jpeg",
@@ -97444,12 +97450,6 @@
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1797100894010-18615e4c-429d-404a-a0b6-bba1f5648710.jpeg",
         "link": "https://shows.acast.com/pishkhan/episodes/6b1d35b28a6c47888daad5ec",
         "title": "«هزاران مسیری که هرگز به مقصد نرسیده‌اند»"
-      },
-      {
-        "at": "2026-12-08T11:14:34Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1796726264811-ee5ef700-6a04-4acb-8d18-48c570429914.jpeg",
-        "link": "https://shows.acast.com/pishkhan/episodes/adhd",
-        "title": "ذهن‌های پراکنده"
       }
     ],
     "recent_30d": [
@@ -97464,7 +97464,7 @@
       2,
       3,
       2,
-      3
+      4
     ],
     "status": "active"
   },
