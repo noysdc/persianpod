@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [انتقاد جناح اپوزیسیون از دولت درباره مقابله با حملات سایبری](https://www.sbs.com.au/language/persian/fa/podcast-episode/opposition-criticises-government-over-response-to-cyber-attacks/6smee4vbg){:target="_blank" rel="noopener"}
 - [پرونده ناپدید شدن کودک سه‌ساله در نیوساوت‌ولز پس از ۱۲ سال بی‌نتیجه ماند](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-case-of-the-three-year-old-child-who-went-missing-in-new-south-wales-remains-unsolved/xl9dwp86e){:target="_blank" rel="noopener"}
 - [موج حملات سایبری در استرالیا؛ هشدار مقام‌های امنیتی درباره بازگشت شتاب‌زده خدمات آنلاین](https://www.sbs.com.au/language/persian/fa/podcast-episode/cyber-attacks-hit-australia-as-security-officials-warn-against-rushing-to-restore-online-services/hunumzdmn){:target="_blank" rel="noopener"}
-- [حمایت از کاهش مهاجرت در استرالیا با آشکار شدن هزینه‌هایش سست می‌شود](https://www.sbs.com.au/language/persian/fa/podcast-episode/support-for-cutting-migration-softens-once-australians-see-the-cost/qb8w5ypsj){:target="_blank" rel="noopener"}
 
 ---
 
