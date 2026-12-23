@@ -12364,8 +12364,8 @@
       2,
       0,
       6,
-      5,
-      5,
+      6,
+      4,
       0,
       0,
       0
@@ -115628,8 +115628,8 @@
       1,
       2,
       3,
-      5,
-      3,
+      6,
+      2,
       3,
       4,
       3,
@@ -115828,21 +115828,27 @@
     "status": "inactive"
   },
   "podcast-khrghh": {
-    "avg_gap_days": 10.3,
-    "avg_length": 32,
-    "episodes": 139,
-    "eps_365": 36,
-    "eps_90": 13,
+    "avg_gap_days": 10.1,
+    "avg_length": 33,
+    "episodes": 140,
+    "eps_365": 37,
+    "eps_90": 14,
     "first_at": "2019-12-09",
     "first_year": 1398,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T16:30:00Z",
-    "last_link": "https://dotcast.org/p/7nmh50se/yg3joypttx/",
-    "last_title": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت پنجم",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T16:00:00Z",
+    "last_link": "https://dotcast.org/p/7nmh50se/z0kd6kzhgf/",
+    "last_title": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ پایان کتاب",
     "max_length": 110,
     "median_length": 33,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://feed.dotcast.org/e/7nmh50se/z0kd6kzhgf/2026-12-23-14-12-41.mp3",
+        "at": "2026-12-23T16:00:00Z",
+        "i": "https://feed.dotcast.org/e/7nmh50se/z0kd6kzhgf/2026-12-23-14-02-26.jpg",
+        "t": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ پایان کتاب"
+      },
       {
         "a": "https://feed.dotcast.org/e/7nmh50se/yg3joypttx/2026-12-20-16-41-52.mp3",
         "at": "2026-12-20T16:30:00Z",
@@ -115884,15 +115890,15 @@
         "at": "2026-10-30T11:00:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/khgmrq7hha/2026-10-30-10-59-15.jpg",
         "t": "کتاب صوتی «عارف جان‌سوخته»/ قسمت بیست‌وهشتم"
-      },
-      {
-        "a": "https://feed.dotcast.org/e/7nmh50se/mxk5mgn2er/2026-10-25-13-52-53.mp3",
-        "at": "2026-10-25T15:30:00Z",
-        "i": "https://feed.dotcast.org/e/7nmh50se/mxk5mgn2er/2026-10-25-13-09-12.jpg",
-        "t": "کتاب صوتی «عارف جان‌سوخته»/ قسمت بیست‌وهفتم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T16:00:00Z",
+        "i": "https://feed.dotcast.org/e/7nmh50se/z0kd6kzhgf/2026-12-23-14-02-26.jpg",
+        "link": "https://dotcast.org/p/7nmh50se/z0kd6kzhgf/",
+        "title": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ پایان کتاب"
+      },
       {
         "at": "2026-12-20T16:30:00Z",
         "i": "https://feed.dotcast.org/e/7nmh50se/yg3joypttx/2026-12-20-16-38-47.jpg",
@@ -115904,12 +115910,6 @@
         "i": "https://feed.dotcast.org/e/7nmh50se/njixfij95b/2026-12-16-12-05-19.jpg",
         "link": "https://dotcast.org/p/7nmh50se/njixfij95b/",
         "title": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت چهارم"
-      },
-      {
-        "at": "2026-12-13T10:30:00Z",
-        "i": "https://feed.dotcast.org/e/7nmh50se/dt3wu9o0ai/2026-12-13-10-33-33.jpg",
-        "link": "https://dotcast.org/p/7nmh50se/dt3wu9o0ai/",
-        "title": "حدیث مرده بر دار کردن آن سوار که.../هوشنگ گلشیری/ قسمت سوم"
       }
     ],
     "recent_30d": [
@@ -115924,7 +115924,7 @@
       5,
       5,
       3,
-      5
+      6
     ],
     "status": "active"
   },
@@ -146658,7 +146658,7 @@
     "avg_length": 31,
     "episodes": 164,
     "eps_365": 46,
-    "eps_90": 28,
+    "eps_90": 27,
     "first_at": "2025-02-05",
     "first_year": 1403,
     "last": "1405/10/02",
@@ -146747,8 +146747,8 @@
       0,
       0,
       9,
-      8,
-      7,
+      9,
+      6,
       11,
       10
     ],
@@ -161565,7 +161565,7 @@
       }
     ],
     "recent_30d": [
-      691,
+      680,
       88,
       0,
       0,
