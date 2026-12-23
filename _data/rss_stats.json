@@ -3392,9 +3392,9 @@
       0,
       0,
       15,
-      16,
+      17,
       22,
-      20,
+      19,
       17,
       0,
       0
@@ -22570,8 +22570,8 @@
       5,
       4,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
@@ -54443,7 +54443,7 @@
     "avg_gap_days": 3.1,
     "avg_length": 48,
     "episodes": 1272,
-    "eps_365": 65,
+    "eps_365": 64,
     "eps_90": 0,
     "first_at": "2020-04-04",
     "first_year": 1399,
@@ -87291,19 +87291,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 35,
-    "episodes": 404,
-    "eps_365": 206,
-    "eps_90": 88,
+    "episodes": 405,
+    "eps_365": 207,
+    "eps_90": 89,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/1-1405dey",
-    "last_title": "سه شنبه 1 دی 1405",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T06:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/xas405",
+    "last_title": "بازپخش اپیزود ویژه: کریسمس",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2aa2179c2c4283e7bb975a/media.mp3",
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797956042324-7b09c929-2c68-4998-81bf-443d0533557f.jpeg",
+        "t": "بازپخش اپیزود ویژه: کریسمس"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b296caeb6eab462d18d6ce5/media.mp3",
         "at": "2026-12-22T01:30:00Z",
@@ -87345,15 +87351,15 @@
         "at": "2026-12-16T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797374530048-6c83ffbf-4999-486d-a4f9-17cfe7423471.jpeg",
         "t": "چهارشنبه 25 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2071de9768621b5fd894f7/media.mp3",
-        "at": "2026-12-15T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797288138365-78d5ee1b-470d-4ee0-ac84-2123c563a191.jpeg",
-        "t": "سه‌شنبه 24 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797956042324-7b09c929-2c68-4998-81bf-443d0533557f.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/xas405",
+        "title": "بازپخش اپیزود ویژه: کریسمس"
+      },
       {
         "at": "2026-12-22T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797875775244-aa32a8c5-c772-4097-8a99-a86e11896bd1.jpeg",
@@ -87365,12 +87371,6 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797274586246-ffc0a5c6-6291-4ad4-a9fe-a385d943b7a0.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/relaz",
         "title": "بازپخش اپیزود ویژه: یلدا"
-      },
-      {
-        "at": "2026-12-21T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797801132175-0b2bbaba-e7e3-4f8c-9343-f47ed7ef3c9a.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/30091405",
-        "title": "دوشنبه 30 آذر 1405"
       }
     ],
     "recent_30d": [
@@ -87385,7 +87385,7 @@
       29,
       28,
       30,
-      30
+      31
     ],
     "status": "active"
   },
@@ -109634,21 +109634,27 @@
     "status": "stopped"
   },
   "podcast-hai-ali-mirsadghi": {
-    "avg_gap_days": 50.9,
-    "avg_length": 33,
-    "episodes": 276,
-    "eps_365": 8,
-    "eps_90": 5,
+    "avg_gap_days": 44.9,
+    "avg_length": 34,
+    "episodes": 277,
+    "eps_365": 9,
+    "eps_90": 6,
     "first_at": "2020-05-27",
     "first_year": 1399,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T14:14:59Z",
-    "last_link": "https://s3.castbox.fm/41/be/ee/d013204a869a5581b054a8af28.mp3",
-    "last_title": "اکت کست : قسمت پنجم",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T06:30:00Z",
+    "last_link": "https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3",
+    "last_title": "اکت کست : قسمت ششم",
     "max_length": 132,
     "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3",
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://s3.castbox.fm/4f/b7/40/295ea9401fae15e18c99542fd3.jpg",
+        "t": "اکت کست : قسمت ششم"
+      },
       {
         "a": "https://s3.castbox.fm/41/be/ee/d013204a869a5581b054a8af28.mp3",
         "at": "2026-12-19T14:14:59Z",
@@ -109690,15 +109696,15 @@
         "at": "2026-01-04T11:30:00Z",
         "i": "https://s3.castbox.fm/8d/85/2f/1ee9fb462ca23c91505ce4e355.jpg",
         "t": "ADHD|روان‌شناسی کسب و کار قسمت دهم"
-      },
-      {
-        "a": "https://s3.castbox.fm/dc/10/49/1d76294b61aaca8126700e6bda.mp3",
-        "at": "2025-12-28T11:30:00Z",
-        "i": "https://s3.castbox.fm/e0/2f/8a/ef29d84af48b5526d898a69667.jpg",
-        "t": "willingnes|روانشناسی کسب و کار قسمت نُهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://s3.castbox.fm/4f/b7/40/295ea9401fae15e18c99542fd3.jpg",
+        "link": "https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3",
+        "title": "اکت کست : قسمت ششم"
+      },
       {
         "at": "2026-12-19T14:14:59Z",
         "i": "https://s3.castbox.fm/bc/5d/4b/0f3823499ab0f1666da47b11e6.jpg",
@@ -109710,12 +109716,6 @@
         "i": "https://s3.castbox.fm/8f/a1/33/d01c074010b2ad701c27815edd.jpg",
         "link": "https://s3.castbox.fm/0f/c2/e0/b16f1e42098c348313ce82588a.mp3",
         "title": "اکت کست : قسمت چهارم"
-      },
-      {
-        "at": "2026-12-12T06:30:00Z",
-        "i": "https://s3.castbox.fm/25/51/cc/e3d9084399924bc723d9f5e0a4.jpg",
-        "link": "https://s3.castbox.fm/e6/1b/ab/31fded44fc96917cfc4e7a564d.mp3",
-        "title": "اکت کست : قسمت سوم"
       }
     ],
     "recent_30d": [
@@ -109730,7 +109730,7 @@
       0,
       0,
       0,
-      5
+      6
     ],
     "status": "active"
   },
@@ -112117,8 +112117,8 @@
       3,
       3,
       2,
-      1,
-      2
+      2,
+      1
     ],
     "status": "active"
   },
@@ -117428,8 +117428,8 @@
       0,
       0,
       4,
-      4,
-      1,
+      5,
+      0,
       0,
       0,
       0,
@@ -138141,7 +138141,7 @@
     "avg_length": 62,
     "episodes": 226,
     "eps_365": 124,
-    "eps_90": 19,
+    "eps_90": 18,
     "first_at": "2024-10-31",
     "first_year": 1403,
     "last": "1405/08/16",
@@ -138230,8 +138230,8 @@
       12,
       12,
       12,
-      11,
-      13,
+      12,
+      12,
       6,
       0
     ],
@@ -139910,8 +139910,8 @@
       0,
       0,
       2,
-      0,
       1,
+      0,
       0
     ],
     "status": "active"
@@ -151202,20 +151202,26 @@
   },
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
-    "avg_length": 22,
-    "episodes": 147,
-    "eps_365": 147,
-    "eps_90": 74,
+    "avg_length": 23,
+    "episodes": 148,
+    "eps_365": 148,
+    "eps_90": 75,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T05:00:00Z",
-    "last_link": "https://bavexa.com/e/60373-leeroy-beatz-fusion-20",
-    "last_title": "LeeRoy BeatZ - Fusion Ep.20",
+    "last": "1405/10/02",
+    "last_at": "2026-12-23T06:30:00Z",
+    "last_link": "https://bavexa.com/e/60460-ebi-best-songs",
+    "last_title": "بهترین موزیک‌های ابی (Ebi Best Songs)",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/60460/source.mp3",
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/hUls9a57BGh6hz3xZ4FjjTy9hS8lIT717CL5psXQ.jpg",
+        "t": "بهترین موزیک‌های ابی (Ebi Best Songs)"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/60373/source.mp3",
         "at": "2026-12-22T05:00:00Z",
@@ -151257,15 +151263,15 @@
         "at": "2026-12-16T03:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/nNRxgY74KufmICQfR215vtP2gxyORRnGAo5U7XWu.jpg",
         "t": "DJ Kourosh - Level Up Ep.20 (Amir Tataloo Collection)"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/59727/source.mp3",
-        "at": "2026-12-15T04:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/qhf6mwOYKzkAqJM5p0gRaEe6iHl4zcxqubnTnvzb.jpg",
-        "t": "Dj Darbuka - Darbcast Ep.02"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T06:30:00Z",
+        "i": "https://cdn.bavexa.com/episodes/hUls9a57BGh6hz3xZ4FjjTy9hS8lIT717CL5psXQ.jpg",
+        "link": "https://bavexa.com/e/60460-ebi-best-songs",
+        "title": "بهترین موزیک‌های ابی (Ebi Best Songs)"
+      },
       {
         "at": "2026-12-22T05:00:00Z",
         "i": "https://cdn.bavexa.com/episodes/qPd5oTk19J82GnNdHLNd37OS4l2k3AeMxiI8ZGS8.jpg",
@@ -151277,12 +151283,6 @@
         "i": "https://cdn.bavexa.com/episodes/IlpiP6q57GiSwyWh8qnni8AZAzRFzyF0md5jAPm7.jpg",
         "link": "https://bavexa.com/e/60363-deejay-al-yalda-mix-2026",
         "title": "Deejay Al - Yalda Mix 2026"
-      },
-      {
-        "at": "2026-12-20T15:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/aqOWiiAwy23BNHpUGBO7szk8TVTY2Zaa8B2B12J4.jpg",
-        "link": "https://bavexa.com/e/60321-sajjad-gholipour-yalda-night-2026",
-        "title": "Sajjad Gholipour - Yalda Night 2026"
       }
     ],
     "recent_30d": [
@@ -151297,7 +151297,7 @@
       20,
       21,
       25,
-      28
+      29
     ],
     "status": "active"
   },
@@ -162366,19 +162366,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4365,
-    "eps_365": 746,
-    "eps_90": 228,
+    "episodes": 4366,
+    "eps_365": 747,
+    "eps_90": 229,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/02",
-    "last_at": "2026-12-23T04:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab26578046261353841c9",
-    "last_title": "قسمت چهارهزار و سیصد و چهل و هفت",
+    "last_at": "2026-12-23T06:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab2dd7804626135387665",
+    "last_title": "قسمت چهارهزار و سیصد و چهل و هشت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2ab2dd7804626135387665/media.mp3",
+        "at": "2026-12-23T06:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و چهل و هشت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2ab26578046261353841c9/media.mp3",
         "at": "2026-12-23T04:30:00Z",
@@ -162413,14 +162418,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b290a2e900571d9e1483677/media.mp3",
         "at": "2026-12-21T13:30:00Z",
         "t": "قسمت چهارهزار و سیصد و چهل و یک"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2909f3844ab430cec3d59c/media.mp3",
-        "at": "2026-12-21T11:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و چهل"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T06:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab2dd7804626135387665",
+        "title": "قسمت چهارهزار و سیصد و چهل و هشت"
+      },
       {
         "at": "2026-12-23T04:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab26578046261353841c9",
@@ -162430,11 +162435,6 @@
         "at": "2026-12-22T18:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab1a0780462613537d5ba",
         "title": "قسمت چهارهزار و سیصد و چهل و شش"
-      },
-      {
-        "at": "2026-12-22T17:59:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2ab000780462613536c658",
-        "title": "قسمت چهارهزار و سیصد و چهل و پنج"
       }
     ],
     "recent_30d": [
@@ -162442,13 +162442,13 @@
       100,
       8,
       0,
-      7,
-      53,
+      8,
+      52,
       101,
       84,
       98,
       74,
-      75,
+      76,
       79
     ],
     "status": "active"
@@ -166081,8 +166081,8 @@
       11,
       36,
       42,
-      34,
-      26,
+      35,
+      25,
       32
     ],
     "status": "active"
