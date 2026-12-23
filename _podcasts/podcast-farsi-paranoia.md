@@ -30,7 +30,7 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [جهت قدردانی](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/b59afc5c-5af1-4972-bb41-92ce3a01a93f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [پارانویا - آخرین مسافر - قسمت اول](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/6dfd83bb-3aea-4405-84b9-d1669b045300/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [پارانویا | آخرین مسافر | قسمت اول](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/6dfd83bb-3aea-4405-84b9-d1669b045300/play.mp3?v=2){:target="_blank" rel="noopener"}
 - [اعلام وضعیت](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/6dec8809-41d5-4a71-b2e5-4aa0c27d52c4/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
