@@ -26,7 +26,6 @@ published: true
 از هر چیزی که بلدم، علاقه مندم تا دانش جدیدی که کسب کنم رو اینجا میزارم. امین زندی روانشناس بالینی و چیزای دیگه
 
 ## تازه‌ترین قسمت‌ها
-
 - [پاسخ به سوالات شما | با نریمان کیوپید](https://www.spreaker.com/episode/paskh-bh-swalat-shma-ba-nryman-kywpyd--66198375){:target="_blank" rel="noopener"}
 - [روانشناسی بازی کردن در کودکی و بزرگسالی | با نریمان کیوپید](https://www.spreaker.com/episode/rwanshnasy-bazy-krdn-dr-kwdky-w-bzrgsaly-ba-nryman-kywpyd--66155388){:target="_blank" rel="noopener"}
 - [موفقیت یا خوشبختی؟! | گفتگو با دوستان](https://www.spreaker.com/episode/mwfqyt-ya-khwshbkhty-gftgw-ba-dwstan--65538893){:target="_blank" rel="noopener"}

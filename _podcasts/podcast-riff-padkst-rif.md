@@ -27,10 +27,9 @@ published: true
 ما اینجا با مجموعه‌ای از آواها و کلام‌ها و نواها میزبان شما هستیم، تا لمس کنیم احساسات مختلف رو... تا تهش بمونه یه چیزی تو ذهنمون. چیزی که در موزیک "ریف" گفته میشه...ریف، یعنی قالب و ایده‌ی اصلی یک موزیک
 
 ## تازه‌ترین قسمت‌ها
-
+- [شماره۲۱: غلاف تمام فلزی](https://shows.acast.com/podcastriff/episodes/21jang){:target="_blank" rel="noopener"}
+- [شماره ۲۰: خاک گرامی](https://shows.acast.com/podcastriff/episodes/iran){:target="_blank" rel="noopener"}
 - [شماره نوزده: در خیابان آری، سخنی رانده شده](https://shows.acast.com/podcastriff/episodes/khiaban){:target="_blank" rel="noopener"}
-- [شماره هیجده: شب سرودش را خواند، نوبت پنجره‌هاست.](https://shows.acast.com/podcastriff/episodes/panjereh){:target="_blank" rel="noopener"}
-- [شماره هفده: مدارا کن، که خوی چرخ تند است](https://www.instagram.com/podcastriff/){:target="_blank" rel="noopener"}
 
 ---
 

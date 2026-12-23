@@ -26,7 +26,6 @@ published: true
 «نیمه پنهان بیزنس» به بخش‌های پنهان کسب‌وکار می‌پردازد؛ همان قسمت‌هایی که دیده نمی‌شوند اما تمام بیزنس را شکل می‌دهند. در این پادکست مستقیم با صاحبان کسب‌وکار صحبت می‌کنیم و از داستان‌ها، تصمیمات کلیدی و چالش‌هایی که بیزنس‌شان را ساخته، می‌شنویم. هر بیزنس نتیجه تصمیماتی است که گرفته شده یا نشده. جایی که امروز هستیم، حاصل تصمیمات گذشته است و آینده‌مان هم به تصمیماتی بستگی دارد که همین حالا می‌گیریم. در این پادکست به عمق این تصمیمات و «چرا»های پشت آن‌ها از زبان خود کارآفرینان می‌پردازیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [از یک مشکل واقعی تا یک ایده کسب‌وکار | آرمین اصفهانی، بنیانگذار Drive Trust Auto](https://podcasters.spotify.com/pod/show/ali-goudarzi/episodes/Drive-Trust-Auto-e3q1ec9){:target="_blank" rel="noopener"}
 - [بازار، بزرگ‌ترین دانشگاه کسب‌وکار است | گفتگو با امیر سلطانی | نیمه پنهان بیزنس](https://podcasters.spotify.com/pod/show/ali-goudarzi/episodes/ep-e3piulq){:target="_blank" rel="noopener"}
 - [از یک ایده تا ساخت کالجی برای همه | گفتگو با یلدا احمدوند، بنیانگذار DEA Canadian College](https://podcasters.spotify.com/pod/show/ali-goudarzi/episodes/DEA-Canadian-College-e3p0knv){:target="_blank" rel="noopener"}

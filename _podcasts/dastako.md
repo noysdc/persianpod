@@ -26,7 +26,6 @@ published: true
 گریزی به دنیای بزرگ داستان کوتاه
 
 ## تازه‌ترین قسمت‌ها
-
 - [یک جفت جوراب ابریشمی ساق بلند زنانه-کیت شوپن](https://shows.acast.com/dastaako/episodes/stockings){:target="_blank" rel="noopener"}
 - [یک تکه از دیوار برلین-سم شپرد](https://shows.acast.com/dastaako/episodes/berlin){:target="_blank" rel="noopener"}
 - [تالپا-خوان رولفو](https://shows.acast.com/dastaako/episodes/talpa){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 Audio Lectures on Imam Ali's Nahjol Balaqeh in Farsi (Persian) by Abdolali Bazargan درسهائي از نهج البلاغه امام علي به فارسي توسط عبدالعلي بازرگان
 
 ## تازه‌ترین قسمت‌ها
-
-- Introduction to Nahjol Balaqeh
-- Imam Ali's Critique Letter to Basreh's Governor
-- Imam Ali's Supplication
+- [Introduction to Nahjol Balaqeh](http://www.bazargan.com/abdolali/MP3/4b20a.mp3){:target="_blank" rel="noopener"}
+- [Imam Ali's Critique Letter to Basreh's Governor](http://www.bazargan.com/abdolali/MP3/4b21a.mp3){:target="_blank" rel="noopener"}
+- [Imam Ali's Supplication](http://www.bazargan.com/abdolali/MP3/4b22a.mp3){:target="_blank" rel="noopener"}
 
 ---
 

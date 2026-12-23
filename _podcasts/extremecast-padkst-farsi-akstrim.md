@@ -26,10 +26,9 @@ published: true
 سلام ما در ExtremeCast سعی در ساخت قسمت‌هایی از فیلم و سریال‌های مختلف داریم و تلاشمون اینه که در هر پادکست مفهومی مشخص رو با چیدمان ترانه‌ها، دکلمه‌ها و دیالوگ‌های مختلف برسونیم. ممنون که مارو گوش می‌کنید. :لینک ارتباط باما https://zil.ink/extremecast #پادکست_فارسی_اکستریم #ExtremeCast
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت 16: مبتلای زندگی
-- قسمت 15 : هم پیوندِ هستی
-- قسمت 14 : شوق رهایی
+- [قسمت 16: مبتلای زندگی](https://s3.castbox.fm/a9/ee/4d/7b0f4b437bb55f9db6010d881c.mp3){:target="_blank" rel="noopener"}
+- [قسمت 15 : هم پیوندِ هستی](https://s3.castbox.fm/08/a9/2c/d07e2c4677bc2c78b691760c73.mp3){:target="_blank" rel="noopener"}
+- [قسمت 14 : شوق رهایی](https://s3.castbox.fm/e3/7e/fd/aa520e4bd6b329e3f4f96dbe9c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 نام اثر:انسان در جستجوی معنا خوانش:سامان سهل آبادی
 
 ## تازه‌ترین قسمت‌ها
-
-- کیمیاگر - اپیزود ۳ - سامان سهل آبادی
-- کیمیاگر - اپیزود ۲ - سامان سهل آبادی
-- کیمیاگر - اپیزود ۱ سامان سهل آبادی
+- [کیمیاگر  - اپیزود ۳ - سامان سهل آبادی](https://s3.castbox.fm/fa/07/98/5f3dad4528af5608a3c7b928ea.m4a){:target="_blank" rel="noopener"}
+- [کیمیاگر - اپیزود ۲ - سامان سهل آبادی](https://s3.castbox.fm/f3/0e/ee/d9ea3f4c6dbf71629e6de9fd9d.m4a){:target="_blank" rel="noopener"}
+- [کیمیاگر  - اپیزود ۱    سامان سهل آبادی](https://s3.castbox.fm/c5/a6/50/d12b6b41b481107a938d03d3dd.m4a){:target="_blank" rel="noopener"}
 
 ---
 

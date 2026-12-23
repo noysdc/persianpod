@@ -26,7 +26,6 @@ published: true
 مغز ما همه چیز ماست. جورچین، یه پادکست روان شناسیه که داستان مغز رو براتون روایت کنه. داستانی که مثل یه پازل هزار تیکه، پر از ریزه کاری و جزئیاته. جزئیاتی که وقتی خوب درک شون کنیم؛ می تونیم ذات انسانها رو بهتر بفهمیم و از این مسیر رفتار خودمون و دیگران رو دقیق تر تبیین کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود چهاردهم: زندان ذهن](https://shows.acast.com/gorn-b-dtr-hsn-mtn-fr/episodes/65f8042b77636f0018d8952c){:target="_blank" rel="noopener"}
 - [هزاران چشم](https://shows.acast.com/gorn-b-dtr-hsn-mtn-fr/episodes/65e051727805a100165e8943){:target="_blank" rel="noopener"}
 - [روز هفتم](https://shows.acast.com/gorn-b-dtr-hsn-mtn-fr/episodes/65114270f11885001165a9e7){:target="_blank" rel="noopener"}

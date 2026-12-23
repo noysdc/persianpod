@@ -25,10 +25,9 @@ published: true
 سایت خبری تحلیلی ملیون ایران
 
 ## تازه‌ترین قسمت‌ها
-
-- [خصیصه‌های نظام نکبت و نقش مشروعیت ساز انتخابات](https://melliun.org/iran/427605){:target="_blank" rel="noopener"}
-- [راهکارهای امروزی توسعه ی پایدار و همگون (۳)](https://melliun.org/iran/228072){:target="_blank" rel="noopener"}
-- [راهکارهای امروزی توسعه ی پایدار و همگون](https://melliun.org/iran/230283){:target="_blank" rel="noopener"}
+- [چه کسانی نخواهند گذاشت صلح شود؟](https://melliun.org/iran/544637){:target="_blank" rel="noopener"}
+- [بحث آزاد جمعه ها: جنگ در جنوب و بحران در سراسر ایران (بخش نخست)](https://melliun.org/iran/535007){:target="_blank" rel="noopener"}
+- [کانون سخن: گفتگوی کامبیز قائم مقام با دکتر ریموند رخشانی؛ نکات اساسی تفاهم نامه ایران و آمریکا](https://melliun.org/iran/531263){:target="_blank" rel="noopener"}
 
 ---
 

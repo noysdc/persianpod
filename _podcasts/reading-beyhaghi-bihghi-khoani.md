@@ -26,7 +26,6 @@ published: true
 من محمدرضا مجیدی پور هستم و دراین پادکست تاریخ بیهقی رو بر اساس تصحیح دکتر فیاض شنبه هر هفته برای شما میخونم .
 
 ## تازه‌ترین قسمت‌ها
-
 - [بیهقی خوانی 20 Reading Beyhaghi 20](https://podcasters.spotify.com/pod/show/mohamadreza-majodi-pour/episodes/20-Reading-Beyhaghi-20-e2sbpi5){:target="_blank" rel="noopener"}
 - [بیهقی‌خوانی ۱۹ Reading Beyhagh 19](https://podcasters.spotify.com/pod/show/mohamadreza-majodi-pour/episodes/Reading-Beyhagh-19-e2s1s6c){:target="_blank" rel="noopener"}
 - [بیهقی‌خوانی ۱۸ Reading Beyhaghi 18](https://podcasters.spotify.com/pod/show/mohamadreza-majodi-pour/episodes/Reading-Beyhaghi-18-e2roojd){:target="_blank" rel="noopener"}
