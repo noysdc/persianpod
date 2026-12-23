@@ -30868,10 +30868,10 @@
     "status": "active"
   },
   "dastan-zndgi-mn-ba-aiman-khrmi-nzhad": {
-    "avg_gap_days": 35.5,
+    "avg_gap_days": 13.0,
     "avg_length": 146,
     "episodes": 252,
-    "eps_365": 11,
+    "eps_365": 10,
     "eps_90": 8,
     "first_at": "2021-11-04",
     "first_year": 1400,
@@ -72397,8 +72397,8 @@
       0,
       0,
       0,
-      12,
-      39,
+      13,
+      38,
       0,
       0,
       0,
@@ -90661,8 +90661,8 @@
     ],
     "recent_30d": [
       2,
-      2,
-      2,
+      3,
+      1,
       1,
       5,
       1,
@@ -103087,19 +103087,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.8,
     "avg_length": 27,
-    "episodes": 87,
-    "eps_365": 87,
-    "eps_90": 87,
+    "episodes": 88,
+    "eps_365": 88,
+    "eps_90": 88,
     "first_at": "2026-10-10",
     "first_year": 1405,
     "last": "1405/10/02",
-    "last_at": "2026-12-23T17:49:48Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c09be5b3ff3bf92c657d9",
-    "last_title": "از «استودیو» بشنوید؛ چطور از تولید محتوا به یک رسانه محتوایی برسیم؟",
+    "last_at": "2026-12-23T17:52:15Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c0a4f5b1d8a99942d7945",
+    "last_title": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2c0a4f5b1d8a99942d7945/media.mp3",
+        "at": "2026-12-23T17:52:15Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048245950-b127cd61-ed8b-43f2-b076-aa1834e867a4.jpeg",
+        "t": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2c09be5b3ff3bf92c657d9/media.mp3",
         "at": "2026-12-23T17:49:48Z",
@@ -103141,15 +103147,15 @@
         "at": "2026-12-20T08:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653368276-f6f0c076-225c-4268-b69f-55de66244fb3.jpeg",
         "t": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2601bec9a631d5653ea82d/media.mp3",
-        "at": "2026-12-19T04:31:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797652730935-a3d09294-754b-4714-8f72-10f8efa94fda.jpeg",
-        "t": "DISNEY | داستان کامل دیزنی؛ صد سال سرگرمی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-23T17:52:15Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048245950-b127cd61-ed8b-43f2-b076-aa1834e867a4.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c0a4f5b1d8a99942d7945",
+        "title": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست"
+      },
       {
         "at": "2026-12-23T17:49:48Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048084724-abac99f1-6842-4f8f-8d24-3b731facd066.jpeg",
@@ -103161,12 +103167,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f",
         "title": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
-      },
-      {
-        "at": "2026-12-22T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913402942-3818df9e-72a5-4b6e-b90a-c6f0be9cd641.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fbbab2c9448bec1c71ab",
-        "title": "FIRST AD EVER | داستان اولین تبلیغ تاریخ"
       }
     ],
     "recent_30d": [
@@ -103181,7 +103181,7 @@
       0,
       20,
       31,
-      36
+      37
     ],
     "status": "active"
   },
@@ -143918,8 +143918,8 @@
     "recent_30d": [
       0,
       0,
-      2,
-      20,
+      5,
+      17,
       2,
       8,
       12,
@@ -150320,8 +150320,8 @@
       2,
       1,
       1,
-      0,
       1,
+      0,
       1
     ],
     "status": "active"
@@ -157002,8 +157002,8 @@
     "recent_30d": [
       3,
       6,
-      3,
-      2,
+      4,
+      1,
       0,
       0,
       0,
