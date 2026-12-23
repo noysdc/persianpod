@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانشمند – کاهش جمعیت شیعیان ایران](http://yasmedia.ir/1392/12/01/mahdi-daneshmand-kaheshe-jamiyate-shiayane-iran.html){:target="_blank" rel="noopener"}
-- [دانشمند – آتش زدن قلب امام زمان با بی غیرتی شیعه](http://yasmedia.ir/1392/11/29/mahdi-daneshmand-atash-zadane-ghalbe-emame-zaman-ba-bigheyratiye-shia.html){:target="_blank" rel="noopener"}
-- [دانشمند – مژده امام صادق به جوانان با تقوا در آخر الزمان](http://yasmedia.ir/1392/11/28/mahdi-daneshmand-mozhdeh-emame-sadegh-be-javanane-ba-taghva-dar-akharozaman.html){:target="_blank" rel="noopener"}
+- [دانشمند – دفاع از وجود مقدس حضرت رقیه (ویدئو)](https://yme.ir/2014/08/12/daneshmand-defa-az-vojode-moghadase-hazrat-roghayeh-video.html){:target="_blank" rel="noopener"}
+- [دانشمند – کاهش جمعیت شیعیان ایران](https://yme.ir/2014/02/20/mahdi-daneshmand-kaheshe-jamiyate-shiayane-iran.html){:target="_blank" rel="noopener"}
+- [دانشمند – آتش زدن قلب امام زمان با بی غيرتی شيعه](https://yme.ir/2014/02/18/mahdi-daneshmand-atash-zadane-ghalbe-emame-zaman-ba-bigheyratiye-shia.html){:target="_blank" rel="noopener"}
 
 ---
 
