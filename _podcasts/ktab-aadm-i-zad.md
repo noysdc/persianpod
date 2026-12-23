@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
+- [-ماتاهاری؛ زیبایی، فریب و جاسوسی - بخش اول](https://shows.acast.com/statusmarried/episodes/6b2be71583f1f99f64a0904e){:target="_blank" rel="noopener"}
 - [ماتاهاری؛ زنی که تاریخ به او خیانت کرد](https://shows.acast.com/statusmarried/episodes/6b2be67c5b3ff3bf92b3f4c0){:target="_blank" rel="noopener"}
 - [تجربه من از خوندن  " این کتاب " آخرین هدیه](https://shows.acast.com/statusmarried/episodes/6b2aa6db3e52a5fbbea3cbcf){:target="_blank" rel="noopener"}
-- [آخرین هدیه -2026 - بخش پایانی](https://shows.acast.com/statusmarried/episodes/6b2aa5e33e52a5fbbea35996){:target="_blank" rel="noopener"}
 
 ---
 
