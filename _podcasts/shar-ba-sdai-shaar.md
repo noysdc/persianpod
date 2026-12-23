@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [نفس باد صبا | حافظ | صدای بهاءالدین خرمشاهی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c57942d7-2fa2-4df5-8885-1bfb775895a1/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [منوچهر آتشی |‌ وعدۀ دیدار زیر پنجره](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/69f4179e-54cd-4d17-83a2-c796c2d4908b/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [واحد خاکدان |‌ شاعرانه‌های جنگ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/e1827187-77dc-41e6-8c64-efddf29901be/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فروغ فرخزاد | پری کوچک غمگین](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/b65655ae-52a3-418b-b164-e9f2baff1556/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [ایرج جنتی عطایی | پوست شیر](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5061fab0-7d9a-4ac4-926c-2fd5b8e1c6f9/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [قیصر امین پور | حسرت همیشگی (ناگهان زود دیر می‌شود)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/80f7b776-407a-4da3-8671-1d6e3fad7a25/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

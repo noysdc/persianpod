@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
-- [تواشیح گروه نجوا در مدح امیرالمومنین(ع)](https://www.zahra-media.ir/%d8%aa%d9%88%d8%a7%d8%b4%db%8c%d8%ad-%da%af%d8%b1%d9%88%d9%87-%d9%86%d8%ac%d9%88%d8%a7-%d8%af%d8%b1-%d9%85%d8%af%d8%ad-%d8%a7%d9%85%db%8c%d8%b1%d8%a7%d9%84%d9%85%d9%88%d9%85%d9%86%db%8c%d9%86%d8%b9/){:target="_blank" rel="noopener"}
-- [خدا تو ابرا نوشته علی منحصر به فرده – مهدی مختاری](https://www.zahra-media.ir/%d9%85%d9%87%d8%af%db%8c-%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%db%8c-%d8%ae%d8%af%d8%a7-%d8%aa%d9%88-%d8%a7%d8%a8%d8%b1%d8%a7-%d9%86%d9%88%d8%b4%d8%aa%d9%87-%d8%b9%d9%84%db%8c-%d9%85%d9%86%d8%ad%d8%b5/){:target="_blank" rel="noopener"}
-- [علی آنکه مهر فروزان کشد از جمالش خجالت](https://www.zahra-media.ir/%d8%b9%d9%84%db%8c-%d8%a2%d9%86%da%a9%d9%87-%d9%85%d9%87%d8%b1-%d9%81%d8%b1%d9%88%d8%b2%d8%a7%d9%86-%da%a9%d8%b4%d8%af-%d8%a7%d8%b2-%d8%ac%d9%85%d8%a7%d9%84%d8%b4-%d8%ae%d8%ac%d8%a7%d9%84%d8%aa/){:target="_blank" rel="noopener"}
+- [حیدر ای فخر کل انبیا – حسین سیب سرخی](https://www.zahra-media.ir/%d8%ad%db%8c%d8%af%d8%b1-%d8%a7%db%8c-%d9%81%d8%ae%d8%b1-%da%a9%d9%84-%d8%a7%d9%86%d8%a8%db%8c%d8%a7-%d8%ad%d8%b3%db%8c%d9%86-%d8%b3%db%8c%d8%a8-%d8%b3%d8%b1%d8%ae%db%8c/){:target="_blank" rel="noopener"}
+- [علی ای حیدر – مهدی رعنایی](https://www.zahra-media.ir/%d8%b9%d9%84%db%8c-%d8%a7%db%8c-%d8%ad%db%8c%d8%af%d8%b1-%d9%85%d9%87%d8%af%db%8c-%d8%b1%d8%b9%d9%86%d8%a7%db%8c%db%8c/){:target="_blank" rel="noopener"}
+- [ما افتخارمان به غلامی حیدر است – مهدی رعنایی](https://www.zahra-media.ir/%d9%85%d8%a7-%d8%a7%d9%81%d8%aa%d8%ae%d8%a7%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d9%87-%d8%ba%d9%84%d8%a7%d9%85%db%8c-%d8%ad%db%8c%d8%af%d8%b1-%d8%a7%d8%b3%d8%aa-%d9%85%d9%87%d8%af%db%8c-%d8%b1%d8%b9/){:target="_blank" rel="noopener"}
 
 ---
 

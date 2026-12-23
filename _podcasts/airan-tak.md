@@ -28,9 +28,9 @@ published: true
 محمد فاضلی در این پادکست با متخصصان عرصه‌های مختلف درباره مشکلات و مسائل ایران گفت‌وگو می‌کند تا ایران را از زوایای مختلف بشناسد و بشناساند.کانال یوتوب ایران‌تاک:https://www.youtube.com/@irantalks روش‌های حمایت مالی:🔸 حمایت ریالی از طریق ریمیت:https://reymit.ir/irantalk🔸 حمایت ریالی کارت به کارت:5041721070999579به نام مسعود امجدیان🔸 حمایت ارزی از طریق پتریون:https://www.patreon.com/daghdaghetalkحمایت با ارز دیجیتال (تتر-ولت خصوصی):USDT (TRC20)TXgFzo7cNeyKkMiWJPKyyzaUeBvTN52SQPUSDT (ERC20)0x64c883ce33474f586272ffb759154d5d9985d9a7USDT (BEP20)0x64C883ce33474f586272ffb759154d5D9985D9a7 برای پیشنهادها و تبلیغات در پادکست فارسی با ما در ارتباط باشید:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
-- [علی واعظ | فرصت‌های پایان دادن به جنگ | از کنسرسیوم غنی‌سازی تا امنیت دسته‌جمعی](https://www.spreaker.com/episode/ly-wa-z-frst-hay-payan-dadn-bh-jng-az-knsrsywm-ghny-sazy-ta-amnyt-dsth-jm-y--77160985){:target="_blank" rel="noopener"}
-- [محمدجواد غلامرضا کاشی | سیاست زندگی‌ساز | فرار از ایدئولوژی‌های توده‌ای](https://www.spreaker.com/episode/mhmdjwad-ghlamrda-kashy-syast-zndgy-saz-frar-az-aydywlwzhy-hay-twdh-ay--77148191){:target="_blank" rel="noopener"}
-- [محمد رضا اصنافی | حکمرانی فضای مجازی | فیلترینگ به نفع کیست؟](https://www.spreaker.com/episode/mhmd-rda-asnafy-hkmrany-fday-mjazy-fyltryng-bh-nf-kyst--77148185){:target="_blank" rel="noopener"}
+- [ولی کالجی |  توافق صلح ارمنستان و جمهوری آذربایجان | کریدور زنگزور و منافع ملی ایران](https://www.spreaker.com/episode/wly-kaljy-twafq-slh-armnstan-w-jmhwry-adhrbayjan-krydwr-zngzwr-w-mnaf-mly-ayran--77201598){:target="_blank" rel="noopener"}
+- [آریابرزن محمدی | جغرافیای اقتصادی جنگ ایران و اسرائیل](https://www.spreaker.com/episode/aryabrzn-mhmdy-jghrafyay-aqtsady-jng-ayran-w-asrayyl--77201597){:target="_blank" rel="noopener"}
+- [رحمان قهرمان پور |  آینده جنگ آمریکا و ایران | پیچیدگی‌های ساختاری و ابهامات بازیگران](https://www.spreaker.com/episode/rhman-qhrman-pwr-ayndh-jng-amryka-w-ayran-pychydgy-hay-sakhtary-w-abhamat-bazygran--77201595){:target="_blank" rel="noopener"}
 
 ---
 

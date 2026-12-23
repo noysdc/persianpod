@@ -27,9 +27,9 @@ published: true
 پادکست فارسی هفتگی تحلیل فوتبال باشگاهی اروپا و ایران - فوتبال یک بازی ساده است که 22 نفر برای 90 دقیقه دنبال توپ می‌دوند و ما آن‌را برایتان تحلیل می‌کنیم!
 
 ## تازه‌ترین قسمت‌ها
+- [9-18 یلدای نامبارک یونایتد و رم](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/87ea5a0d-7d01-40e1-9e00-6868e8f2adcc/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [9-17 خرابکاران پیچیده مغز](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/791d13ce-ade2-4b9f-a1c1-818cd5de30d9/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [9-16 افتضاح انگلیسی در اروپا](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/fd008bc7-8797-436e-b46f-b130d3ea59ca/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [9-15 فوتبال ضد پیش بینی](https://play.rabt.host/podcast/8071ef26-26c8-490a-9f23-c6555f43f246/episode/7524ec0d-7733-4f01-b1ab-16194dd4aca9/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

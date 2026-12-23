@@ -25,9 +25,9 @@ published: true
 لست سکند از سال 1390 و برای اولین در شبکه جهانی اینترنت فارسی زبانها بستر سفرنامه نویسی را برای کاربران فراهم کرد. از آن سال تاکنون بیش از 1300 سفرنامه در سایت منتشر شده و لست کسند به عنوان مهمترین و قدیمی ترین مرجع و بستر سفرنامه نویسی برای کاربران مبدل شده است. در این صفحه قصد داریم که سفرنامه هایی که توسط خود کاربر به صورت صوتی برای ما ارسال بشوند را در این صفحه منشتر نماییم
 
 ## تازه‌ترین قسمت‌ها
+- [بهترین موزیک‌های ابی (Ebi Best Songs)](https://bavexa.com/e/60460-ebi-best-songs){:target="_blank" rel="noopener"}
 - [LeeRoy BeatZ - Fusion Ep.20](https://bavexa.com/e/60373-leeroy-beatz-fusion-20){:target="_blank" rel="noopener"}
 - [Deejay Al - Yalda Mix 2026](https://bavexa.com/e/60363-deejay-al-yalda-mix-2026){:target="_blank" rel="noopener"}
-- [Sajjad Gholipour - Yalda Night 2026](https://bavexa.com/e/60321-sajjad-gholipour-yalda-night-2026){:target="_blank" rel="noopener"}
 
 ---
 
