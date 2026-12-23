@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mjazi-zban-anglisi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://elearne.com/notes/feed"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -38,10 +34,6 @@
   "aaoishn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
-  },
-  "adaih-o-ziarat": {
-    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-    "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/feed/"
   },
   "adaih-o-ziarat": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -379,10 +371,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
   },
-  "podcast-farsi-hlghh-hai-mfghodh": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://missedlinkspodcast.com/?feed=podcast"
-  },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
@@ -546,10 +534,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
