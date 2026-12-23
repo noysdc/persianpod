@@ -9938,10 +9938,10 @@
     "status": "stopped"
   },
   "aknon": {
-    "avg_gap_days": 2.8,
+    "avg_gap_days": 3.0,
     "avg_length": 65,
     "episodes": 631,
-    "eps_365": 6,
+    "eps_365": 5,
     "eps_90": 0,
     "first_at": "2020-09-05",
     "first_year": 1399,
@@ -33323,8 +33323,8 @@
       0,
       2,
       4,
-      0,
-      3,
+      1,
+      2,
       5
     ],
     "status": "active"
@@ -141373,8 +141373,8 @@
       0,
       0,
       0,
-      8,
-      7
+      9,
+      6
     ],
     "status": "active"
   },
@@ -164563,8 +164563,8 @@
       0,
       0,
       28,
-      272,
-      80,
+      274,
+      78,
       13
     ],
     "status": "active"
