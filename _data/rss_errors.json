@@ -87,10 +87,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/otaghehya/feed/"
   },
-  "awr-farsi": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://podcasts.awr.org/xml/xmliTunes/FASBE_ROH.xml"
-  },
   "az-no": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feeds.simplecast.com/9UHhm0yb"
@@ -460,7 +456,7 @@
     "rss": "https://castopod.kompektiva.org/@radiojadi/feed.xml"
   },
   "radio-jhani-adontist": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "ValueError: no items in feed",
     "rss": "https://podcasts.awr.org/xml/xmliTunes/FASCO_AWR.xml"
   },
   "radio-mfid": {
