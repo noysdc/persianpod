@@ -699,6 +699,17 @@
    "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
    "result": "fetch_error"
   },
+  "atopia": {
+   "attempts": 0,
+   "block_hash": "531d9fd2f0e6c90b",
+   "error": "",
+   "fp": "1a0acb238e274223",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مطلع، مؤلفه، سینماگرگراف، هنرها، elyar mohammadzadeh، زمان زیر، زمان 10",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "az-blkh-ta-ghonih": {
    "attempts": 0,
    "block_hash": "da456ec0bf9bef55",
@@ -979,6 +990,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-11T20:09:01Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (ساختار غیرمجاز در «فرم و ساختار برنامه»)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: وزمزمه، اندازند، لطیف، نشانگر، پرثمری",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "brkhordha": {
+   "attempts": 0,
+   "block_hash": "b5dd9d95c05922d1",
+   "error": "",
+   "fp": "d5ac2e3ad2db4ed5",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ ",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -2190,6 +2212,17 @@
    "last_run": "2026-12-16T13:45:05Z",
    "last_why": "6 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: موزوه، بناپارت، کاراواجو، فرانسیسکو، مونک، چایکوفسکی، اش",
    "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
+  "jzbaz": {
+   "attempts": 0,
+   "block_hash": "7aeb5564533ff282",
+   "error": "",
+   "fp": "e45a3f76bcdfa6b0",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "2 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: سالانه",
+   "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
   "jzo-britania": {
@@ -4382,6 +4415,17 @@
    "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "result": "fetch_error"
   },
+  "podcast-ghtb-nma": {
+   "attempts": 0,
+   "block_hash": "4eadc97bfafe62bc",
+   "error": "",
+   "fp": "355dae8f9e6ac2cb",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 5 ← 3)؛ بازبینی 2: اعمال شد (موارد مشکوک 3 ← 3)؛ 🧹 حذف خودکار جمله‌های دارای: پورهمت، معوق، بهار پورهمت",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "podcast-gnj-skhn": {
    "attempts": 0,
    "block_hash": "1d16dab367a98f16",
@@ -4401,6 +4445,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-13T18:29:57Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 4 ← 3)؛ بازبینی 2: اعمال شد (موارد مشکوک 3 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: پردازان",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-gp": {
+   "attempts": 0,
+   "block_hash": "731fedc42b116b1d",
+   "error": "",
+   "fp": "446c2e2566bd66e6",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: گفتجوهای، بپردازند، مشابهی",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -4430,6 +4485,17 @@
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: سازندگانی، ازدست، سازوکارهای",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "podcast-hghoghi-dfilh": {
+   "attempts": 0,
+   "block_hash": "e1dbb51a03a36f8b",
+   "error": "",
+   "fp": "c7384a2bda41071e",
+   "last_result": "updated",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1 با gemini-3.6-flash: ناموفق",
+   "model": "gemini-3.5-flash-lite",
+   "result": "updated"
   },
   "podcast-hich": {
    "attempts": 0,
@@ -4808,6 +4874,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-17T10:35:57Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.5-flash-lite: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: کدنویسی، دهندگانی، بازدهی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "podcast-radio-rdif": {
+   "attempts": 0,
+   "block_hash": "421012dae0e21158",
+   "error": "",
+   "fp": "4f292db70babe0ce",
+   "last_result": "fixed",
+   "last_run": "2026-12-23T09:05:36Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: کمترشنیده، برجا",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -6727,6 +6804,12 @@
   }
  },
  "queue": [
+  "podcast-shrlok-tak",
+  "radioma-asal-asadian",
+  "rshd-ba-ik",
+  "sair-skhnranan",
+  "sdakhonh",
+  "thelifetalk-gft-o-shnodhai-zndgi",
   "radio-psa",
   "radio-ri-ra",
   "radiokrbla",
@@ -6748,7 +6831,6 @@
   "toronto-book-club-kanon-ktab-tornto",
   "jz-az-kl",
   "ktabafon",
-  "ma-o-aaghai-khmini",
   "nzami-gnjoi",
   "okaliom",
   "pnart",
@@ -6835,7 +6917,6 @@
   "alf-ghaf",
   "alhiat",
   "ali-akbr-iaghi-tbar",
-  "ali-sdart",
   "amozesh-aamozsh",
   "amozsh-zban-aspaniaii-mina-khoshian",
   "amr-bh-marof-o-nhi-az-mnkr",
@@ -7990,7 +8071,6 @@
   "mnbr-aintrnti",
   "podcast-lkht-oaor",
   "radio-i",
-  "khaharaneh-khoahranh",
   "mami-ban",
   "mhbobalishah",
   "az-no",
