@@ -1,25 +1,23 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **17**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **15**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **260**
 
 ### منتقل‌شده
-- `dijital-markting.md`
-- `dlnoshth-hai-mn.md`
-- `fih-ma-fi-padkst-soad-mali.md`
-- `hft-chnar.md`
-- `ktab-dr-zndgi-skht-ngirid.md`
-- `lal-khamosh.md`
-- `lern-deutsch-aalmani-iad-bgir.md`
-- `mdadsiah.md`
-- `nlp-aakadmik.md`
-- `oaki-taki.md`
-- `podcast-mtl.md`
-- `podcast-shnh-jrm.md`
-- `radio-almp.md`
-- `radio-mehrazi-radio-mhrazi.md`
-- `radio-srosda.md`
-- `sair-mnasbt-ha.md`
-- `tfsir-sorh-iosf.md`
+- `amin-zndi.md`
+- `azadari-ha.md`
+- `dastako.md`
+- `dktr-rimond-rkhshani.md`
+- `extremecast-padkst-farsi-akstrim.md`
+- `ghhoh-srd-aaghai-noisndh.md`
+- `hidden-side-of-business-nimh-pnhan-bizns.md`
+- `jorchin-ba-dktr-ahsan-mtin-fr.md`
+- `ktab-kart.md`
+- `ktabkhanh-i-saman.md`
+- `lessons-from-imam-ali-s-nahjol-balaqeh-drshayi-az-nhj.md`
+- `mhdi-danshmnd.md`
+- `mlodain.md`
+- `podcast-riff-padkst-rif.md`
+- `reading-beyhaghi-bihghi-khoani.md`
 
