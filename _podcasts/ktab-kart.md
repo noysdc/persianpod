@@ -26,9 +26,9 @@ published: true
 کتاب‌کارت، پادکست خلاصه کتاب صوتی: در هر قسمت یک کتاب غیرداستانی را در چند ایده‌ی اصلی و نکته‌ی کاربردی، با کلمات خودمان، مرور می‌کنیم؛ از خودسازی و عادت‌ها تا روان‌شناسی. اگر رمان یا زندگی‌نامه باشد، از ابتدا می‌گوییم. نسخه‌ی انگلیسی هم داریم. کارت‌های خلاصه‌ی تصویری: [ketabcard.com](https://ketabcard.com/fa) روایت با هوش مصنوعی. پروژه‌ای مستقل، بدون وابستگی یا تأیید نویسندگان و ناشران. جای خواندن خود کتاب را نمی‌گیرد.
 
 ## تازه‌ترین قسمت‌ها
+- [خلاصه کتاب مصائب زندگی صادقانه | دن آریلی](https://podcasters.spotify.com/pod/show/najandz7/episodes/ep-e3utbd7){:target="_blank" rel="noopener"}
 - [خلاصه کتاب روان‌شناسی پول | مورگان هاوسل](https://podcasters.spotify.com/pod/show/najandz7/episodes/ep-e3ujtr2){:target="_blank" rel="noopener"}
 - [خلاصه کتاب زندگی شجاعانه | برنه براون](https://podcasters.spotify.com/pod/show/najandz7/episodes/ep-e3ucp3q){:target="_blank" rel="noopener"}
-- [خلاصه کتاب هرگز سازش نکنید | کریس واس](https://podcasters.spotify.com/pod/show/najandz7/episodes/ep-e3tt6i5){:target="_blank" rel="noopener"}
 
 ---
 
