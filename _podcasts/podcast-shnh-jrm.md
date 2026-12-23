@@ -26,10 +26,9 @@ published: true
 A Persian Podcast that tellings stories based on police reports and local evidence.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود پنجاه ویکم - بازیگر](https://podcasters.spotify.com/pod/show/sahneyejorm/episodes/--e2scsrd){:target="_blank" rel="noopener"}
 - [اپیزود پنجاه - نامرئی](https://podcasters.spotify.com/pod/show/sahneyejorm/episodes/--e2qqkt6){:target="_blank" rel="noopener"}
 - [هیولای چومرا](https://podcasters.spotify.com/pod/show/sahneyejorm/episodes/ep-e2os0ob){:target="_blank" rel="noopener"}
+- [شکنجه - قسمت پایانی](https://podcasters.spotify.com/pod/show/sahneyejorm/episodes/--e2m21n2){:target="_blank" rel="noopener"}
 
 ---
 

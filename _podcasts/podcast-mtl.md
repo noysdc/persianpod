@@ -26,10 +26,9 @@ published: true
 در هر قسمت از پادکست متل یک داستان کوتاه عموما ایرانی را برای شما روایت میکنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت بیست و چهارم- هم‌بازی اثر مهدی بردبار](https://podcasters.spotify.com/pod/show/matalpodcast/episodes/--e108eut){:target="_blank" rel="noopener"}
 - [قسمت بیست و سوم - ضد ضرب اثر فاطمه مسیح پور](https://podcasters.spotify.com/pod/show/matalpodcast/episodes/--esf5go){:target="_blank" rel="noopener"}
 - [قسمت بیست و دوم - نوه پیرزن اثر جمال میرصادقی](https://podcasters.spotify.com/pod/show/matalpodcast/episodes/--em11t8){:target="_blank" rel="noopener"}
+- [قسمت بیست و یکم - نادیا پیراسته اثر حسن بهرامی](https://podcasters.spotify.com/pod/show/matalpodcast/episodes/--edv0p7){:target="_blank" rel="noopener"}
 
 ---
 

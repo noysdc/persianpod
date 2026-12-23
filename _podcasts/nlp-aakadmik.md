@@ -25,10 +25,9 @@ published: true
 آکادمیک ان ال پی با هدف آموزش تخصصی ان ال پی براساس معتبرترین منابع و تکنیک‌های عملی این دانش شگفت انگیز در جهان، راه‌اندازی شده است. https://academicnlp.com
 
 ## تازه‌ترین قسمت‌ها
-
-- آموزش nlp
-- رابطه قانون جذب و nlp
-- دوره غیر حضوری NLP
+- [آموزش nlp](https://s3.castbox.fm/e8/1c/5f/8345f647169a61ed40faf889ad.mp3){:target="_blank" rel="noopener"}
+- [رابطه قانون جذب و nlp](https://s3.castbox.fm/ee/7f/5b/999bf747a9b92fceb6e524890d.mp3){:target="_blank" rel="noopener"}
+- [دوره غیر حضوری NLP](https://s3.castbox.fm/d2/86/39/f0cf6f4e29810bee39a47fd50e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

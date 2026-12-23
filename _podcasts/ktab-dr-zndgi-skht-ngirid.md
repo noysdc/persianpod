@@ -26,10 +26,9 @@ published: true
 امیدوارم لذت ببرید
 
 ## تازه‌ترین قسمت‌ها
-
-- [کتاب در زندگی سخت نگیرید...روش ۲۰](https://anchor.fm/nazanin-rajabian/episodes/ep-evvvj0){:target="_blank" rel="noopener"}
-- [کتاب در زندگی سخت نگیرید...روش ۱۹](https://anchor.fm/nazanin-rajabian/episodes/ep-evvvi4){:target="_blank" rel="noopener"}
-- [کتاب در زندگی سخت نگیرید...روش ۱۸](https://anchor.fm/nazanin-rajabian/episodes/ep-evvvgp){:target="_blank" rel="noopener"}
+- [کتاب در زندگی سخت نگیرید...روش ۲۰](https://podcasters.spotify.com/pod/show/nazanin-rajabian/episodes/ep-evvvj0){:target="_blank" rel="noopener"}
+- [کتاب در زندگی سخت نگیرید...روش ۱۹](https://podcasters.spotify.com/pod/show/nazanin-rajabian/episodes/ep-evvvi4){:target="_blank" rel="noopener"}
+- [کتاب در زندگی سخت نگیرید...روش ۱۸](https://podcasters.spotify.com/pod/show/nazanin-rajabian/episodes/ep-evvvgp){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 رسانه مستقل معماری معاصر رادیو مهرازی یک پادکست تصویری است و برای دسترسی به ویدیو پادکست مارا در اینستاگرام دنبال کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- Sou Fujimoto 02- Complementary Opposites
-- Sou Fujimoto 01- Staying Open-Minded
-- David ruy 03- زیبایی عدم قطعیت
+- [Sou Fujimoto 02-  Complementary Opposites](https://s3.castbox.fm/80/db/cc/89aad444019aab4353bbe9da75.mp3){:target="_blank" rel="noopener"}
+- [Sou Fujimoto 01-  Staying Open-Minded](https://s3.castbox.fm/aa/e2/19/46e55a4972bd7877bce638a4aa.mp3){:target="_blank" rel="noopener"}
+- [David ruy 03- زیبایی عدم قطعیت](https://s3.castbox.fm/b1/07/08/f70dc24a74919b7c8fe334d777.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 صدای خدایان، افسانه‌ها و اسطوره‌ها
 
 ## تازه‌ترین قسمت‌ها
-
-- ایلوتریا، خدابانوی آزادی
-- اژدهایان وستروس؛ چگونه و از کجا به دنیا آمدند؟
-- افسانه شاه میمون و سفر به غرب، بخش آخر
+- [نیکس، الهه‌ای که زئوس هم از او می‌ترسید](https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e34rcfl){:target="_blank" rel="noopener"}
+- [آشیل، جنگجویی که به مرگ خندید](https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e304ht4){:target="_blank" rel="noopener"}
+- [وقتی آپولو عاشق یک فانی شد](https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e2u6kv9){:target="_blank" rel="noopener"}
 
 ---
 

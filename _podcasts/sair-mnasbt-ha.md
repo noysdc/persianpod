@@ -25,10 +25,9 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بیانات آیت الله العظمی وحید خراسانی مد ظله العالی به مناسبت شهادت امام موسی کاظم علیه السلام رجب ۱۴۳۵](http://yasmedia.ir/1393/03/06/bayanate-ayatollah-vahid-khorasani-be-monasebate-shahadate-emam-musa-kazem-1435.html){:target="_blank" rel="noopener"}
-- [آیت الله علی حسینی میلانی – مظلومیت غدیر](http://yasmedia.ir/1392/08/12/ayatollah-ali-hosseini-milani-mazlomiate-ghadir.html){:target="_blank" rel="noopener"}
-- [بیانات آیت الله العظمی وحید خراسانی مد ظله به مناسبت عید سعید غدیر۱۴۳۴](http://yasmedia.ir/1392/08/09/bayanat-ayatollah-vahid-khorasani-be-monasebate-eyde-saeeid-ghadir1434.html){:target="_blank" rel="noopener"}
+- [آیت الله وحید خراسانی – دعا و توسل عمومی جهت تعجیل ظهور امام عصر 1431 (ویدئو)](https://yme.ir/2014/07/03/ayatollah-vahid-khorasani-nime-shaban-1431.html){:target="_blank" rel="noopener"}
+- [بیانات آیت الله العظمی وحید خراسانی مد ظله العالی به مناسبت شهادت امام موسی کاظم علیه السلام رجب 1435](https://yme.ir/2014/05/27/bayanate-ayatollah-vahid-khorasani-be-monasebate-shahadate-emam-musa-kazem-1435.html){:target="_blank" rel="noopener"}
+- [آیت الله علی حسینی میلانی – مظلومیت غدیر](https://yme.ir/2013/11/03/ayatollah-ali-hosseini-milani-mazlomiate-ghadir.html){:target="_blank" rel="noopener"}
 
 ---
 

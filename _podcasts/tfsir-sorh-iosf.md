@@ -25,10 +25,9 @@ published: true
 تفسیر سوره مبارکه یوسف آیت الله دستغیب
 
 ## تازه‌ترین قسمت‌ها
-
-- تفسیر سوره یوسف جلسه ۲۱
-- تفسیر سوره یوسف جلسه ۲۰
-- تفسیر سوره یوسف جلسه ۱۹
+- [تفسیر سوره یوسف جلسه ۲۱](https://s3.castbox.fm/5a/2d/b3/fb5184436b978a5477346bd531.mp3){:target="_blank" rel="noopener"}
+- [تفسیر سوره یوسف جلسه ۲۰](https://s3.castbox.fm/74/0c/16/acd411409d9973b2ffecc0ce55.mp3){:target="_blank" rel="noopener"}
+- [تفسیر سوره یوسف جلسه ۱۹](https://s3.castbox.fm/35/25/c2/bc88f24479ac3ea861f18f1b8c.mp3){:target="_blank" rel="noopener"}
 
 ---
 

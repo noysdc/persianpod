@@ -26,7 +26,6 @@ published: true
 پادکست "واکی تاکی" گفت و گوی خودمونی و صمیمی هست که در کنار 4 تا از دوستام به موضوعات کاملا رندوم در فضاهای مختلف (اجتماعی،ترسناک،علمی،روابط دختر پسری و …) میپردازیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [Walkie Talkie - Episode 21 (واکی تاکی - قسمت بیست و یکم (افسردگی دوران کرونا](https://podcasters.spotify.com/pod/show/walki-talki/episodes/Walkie-Talkie---Episode-21-----e110ffn){:target="_blank" rel="noopener"}
 - [Walkie Talkie - Episode 20 | (قسمت بیستم واکی تاکی (سریال قورباغه](https://podcasters.spotify.com/pod/show/walki-talki/episodes/Walkie-Talkie---Episode-20-e110f9a){:target="_blank" rel="noopener"}
 - [Walkie Talkie - Episode 19 (واکی تاکی - قسمت نوزدهم (آزارهای جنسی](https://podcasters.spotify.com/pod/show/walki-talki/episodes/Walkie-Talkie---Episode-19-----e110eru){:target="_blank" rel="noopener"}

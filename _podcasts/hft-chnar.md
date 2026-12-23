@@ -27,10 +27,9 @@ published: true
 از این دنیا به فلسفه، ادبیّات و هنر پناه ببرید. زیرا تنها در این سه عرصه می‌توانید با جهان با آن شکلی روبرو شوید که باید باشد ولی نیست. اینجا به داستان پناه می‌بریم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [ساخارین](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e2k93ds){:target="_blank" rel="noopener"}
-- [شب‌نشینی‌های دو پیامبر بازنشسته۲](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e2jk7ka){:target="_blank" rel="noopener"}
-- [شب‌نشینی‌های دو پیامبر بازنشسته۱](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e2jjrgl){:target="_blank" rel="noopener"}
+- [پنجره رو به حیاط](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e3k249s){:target="_blank" rel="noopener"}
+- [شاه مقصود](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e37gv58){:target="_blank" rel="noopener"}
+- [عینک دودی، دکلته نارنجی](https://podcasters.spotify.com/pod/show/haftchenar/episodes/ep-e2sr0vg){:target="_blank" rel="noopener"}
 
 ---
 

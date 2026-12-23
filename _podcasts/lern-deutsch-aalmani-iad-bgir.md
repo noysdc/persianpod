@@ -26,10 +26,9 @@ published: true
 آموزش صوتی زبان آلمانی
 
 ## تازه‌ترین قسمت‌ها
-
-- [Deutsche Hits: Episode 2](https://anchor.fm/nazi-arezoufar/episodes/Deutsche-Hits-Episode-2-e15nkhj){:target="_blank" rel="noopener"}
-- [Deutsche Hits : Episode 1](https://anchor.fm/nazi-arezoufar/episodes/Deutsche-Hits--Episode-1-e152t00){:target="_blank" rel="noopener"}
 - [لغت دانی آلمانی](https://podcasters.spotify.com/pod/show/nazi-arezoufar/episodes/ep-eif2vn){:target="_blank" rel="noopener"}
+- [Kleidungsstücke](https://podcasters.spotify.com/pod/show/nazi-arezoufar/episodes/Kleidungsstcke-ei4lt4){:target="_blank" rel="noopener"}
+- [جملات کاربردی آلمانی](https://podcasters.spotify.com/pod/show/nazi-arezoufar/episodes/ep-ei3bun){:target="_blank" rel="noopener"}
 
 ---
 

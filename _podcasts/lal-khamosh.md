@@ -25,7 +25,6 @@ published: true
 نويسنده : بانو جميله فاضل
 
 ## تازه‌ترین قسمت‌ها
-
 - [لعل خاموش - فصل بيست و يكم](https://podcasters.spotify.com/pod/show/sara7977/episodes/--ep0f7m){:target="_blank" rel="noopener"}
 - [لعل خاموش - فصل بيستم](https://podcasters.spotify.com/pod/show/sara7977/episodes/--ep0ec2){:target="_blank" rel="noopener"}
 - [لعل خاموش - فصل نونزدهم](https://podcasters.spotify.com/pod/show/sara7977/episodes/--eottbm){:target="_blank" rel="noopener"}
