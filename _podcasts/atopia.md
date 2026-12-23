@@ -25,10 +25,9 @@ published: true
 پادکستی در مورد ارتباط سینما با زندگی روزمره خودمون و تاثیرش در توسعه فردی.ما میشینیم با هم دیگه در مورد فیلم ها و سریال های مختلف و اینکه چه چیزایی ازشون یاد گرفتیم گپ میزنیم.*دوستان هر اپیزودی که اسپویل داشته باشه به موقعش اطلاع میدیم. با خیالت راحت گوش بدید*
 
 ## تازه‌ترین قسمت‌ها
-
-- [20- آخرین جوانهِ امید (Wall-E و فرآیند ساخت انیمیشن ها - مهمان: مصطفوی؛ انیماتور)](https://shows.acast.com/62516a4614edb100145ad4dd/episodes/wall-e){:target="_blank" rel="noopener"}
-- [19- بازیِ زندگی (حق انتخاب و فیلم رخ دیوانه)](https://shows.acast.com/62516a4614edb100145ad4dd/episodes/rokhedivaneh){:target="_blank" rel="noopener"}
-- [18- تولد یک هنر (سینما در گذر زمان (2)- فیلم های نخستین)](https://shows.acast.com/62516a4614edb100145ad4dd/episodes/tarikh2){:target="_blank" rel="noopener"}
+- [20- آخرین جوانهِ امید (Wall-E و فرآیند ساخت انیمیشن ها - مهمان: مصطفوی؛ انیماتور)](https://shows.acast.com/utopia-or-to/episodes/wall-e){:target="_blank" rel="noopener"}
+- [19- بازیِ زندگی (حق انتخاب و فیلم رخ دیوانه)](https://shows.acast.com/utopia-or-to/episodes/rokhedivaneh){:target="_blank" rel="noopener"}
+- [18- تولد یک هنر (سینما در گذر زمان (2)- فیلم های نخستین)](https://shows.acast.com/utopia-or-to/episodes/tarikh2){:target="_blank" rel="noopener"}
 
 ---
 

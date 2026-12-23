@@ -26,7 +26,6 @@ published: true
 پادکست برخوردها از آتور بخشی از پروژه ی برخوردها از آتور که در هر نسخه با یک هنرمند یک همکاری و یک مصاحبه انجام می شه. Encounters by Atour Interviews with collaborators on the Encounters project by Atour.
 
 ## تازه‌ترین قسمت‌ها
-
 - [برخورد بیست و یکم - هودادکا و دوستی](https://podcasters.spotify.com/pod/show/atour/episodes/--e2lq7t6){:target="_blank" rel="noopener"}
 - [برخورد بیستم - صفیر](https://podcasters.spotify.com/pod/show/atour/episodes/--e2kvrbi){:target="_blank" rel="noopener"}
 - [برخورد نوزدهم - پاپابویز](https://podcasters.spotify.com/pod/show/atour/episodes/--e2g7p8b){:target="_blank" rel="noopener"}

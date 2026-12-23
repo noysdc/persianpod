@@ -26,7 +26,6 @@ published: true
 توی هر قسمت پادکستِ دِفیله، یه موضوع حقوقی‌ به زبان ساده و با نگاهی به قانون روایت می‌شه
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود بیست و یکم- پرونده قتل](https://defilepodcast.ir/){:target="_blank" rel="noopener"}
 - [اپیزود بیستم- حقوق در سینما](https://shows.acast.com/dst-hkok-dflh-or-defile-legal-podcast/episodes/6581c96588eb8d0017790a67){:target="_blank" rel="noopener"}
 - [اپیزود نوزدهم- حقوق متهم](https://defilepodcast.ir/){:target="_blank" rel="noopener"}

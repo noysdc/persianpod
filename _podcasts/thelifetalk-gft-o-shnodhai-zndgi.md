@@ -26,10 +26,9 @@ published: true
 به همان سادگی ، به همان شیوه همیشگی که وقتی با هم هستیم ، حرف می زنیم ، از زندگی ، از روز ها و شب های آسان و سخت آن ، از دوست داشتن ها و از علاقمندی ها ... از فرزندانمان ، از دوستانمان ، از همسایه ها ، همه این ها موضوع گفت و شنودهای زندگی است ، به همین سادگی
 
 ## تازه‌ترین قسمت‌ها
-
-- [ارتباط خورشیدی یا تک به تک میان فرزندان و اعضای خانواده](https://anchor.fm/thelifetalk/episodes/ep-e1eg3ol){:target="_blank" rel="noopener"}
-- [فرزندان اهل گفت و شنود ، فرزندان اهل شنیدن و گوش دادن ...](https://anchor.fm/thelifetalk/episodes/ep-e1defjb){:target="_blank" rel="noopener"}
-- [فرزندم دست به سیاه و سفید نمی زند !!](https://anchor.fm/thelifetalk/episodes/ep-e1cqmcu){:target="_blank" rel="noopener"}
+- [گفت و شنود های زندگی/فصل اول/اپیزود بیستم- پایانی/ارتباط خورشیدی میان فرزندان و اعضای خانواده](https://podcasters.spotify.com/pod/show/thelifetalk/episodes/--e1eg3ol){:target="_blank" rel="noopener"}
+- [گفت و شنود های زندگی/فصل اول/اپیزود نوزدهم/فرزندان اهل گفت و شنود ، فرزندان اهل شنیدن و گوش دادن](https://podcasters.spotify.com/pod/show/thelifetalk/episodes/ep-e1defjb){:target="_blank" rel="noopener"}
+- [گفت و شنود های زندگی/فصل اول/اپیزود هجدهم/فرزندم دست به سیاه و سفید نمی زند!!](https://podcasters.spotify.com/pod/show/thelifetalk/episodes/ep-e1cqmcu){:target="_blank" rel="noopener"}
 
 ---
 
