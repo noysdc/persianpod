@@ -64536,8 +64536,8 @@
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
     "episodes": 194,
-    "eps_365": 193,
-    "eps_90": 193,
+    "eps_365": 194,
+    "eps_90": 194,
     "first_at": "2026-11-07",
     "first_year": 1405,
     "last": "1405/10/03",
@@ -64615,7 +64615,7 @@
       0,
       0,
       98,
-      95
+      96
     ],
     "status": "active"
   },
@@ -69090,13 +69090,13 @@
       }
     ],
     "recent_30d": [
-      54,
+      53,
       58,
       0,
       0,
       0,
-      53,
-      62,
+      54,
+      61,
       51,
       63,
       54,
@@ -128845,8 +128845,8 @@
     "status": "stopped"
   },
   "podcast-th-klas": {
-    "avg_length": 42,
-    "episodes": 36,
+    "avg_length": 41,
+    "episodes": 35,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-04-13",
@@ -128856,7 +128856,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/benyamin-abasi-tahekelas/episodes/---44-e2fanan",
     "last_title": "پادکست ته کلاس - قسمت 44؛ چهره‌ی خداوند (نخستین)",
     "max_length": 92,
-    "median_length": 37,
+    "median_length": 36,
     "min_length": 17,
     "play": [
       {
@@ -135816,21 +135816,27 @@
     "status": "stopped"
   },
   "radio-fikshn-dastan": {
-    "avg_gap_days": 28.4,
-    "avg_length": 36,
-    "episodes": 85,
-    "eps_365": 13,
-    "eps_90": 8,
+    "avg_gap_days": 27.8,
+    "avg_length": 39,
+    "episodes": 86,
+    "eps_365": 14,
+    "eps_90": 9,
     "first_at": "2024-09-30",
     "first_year": 1403,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T22:51:38Z",
-    "last_link": "https://www.spreaker.com/episode/dastan-zndgy-mn-mhndsy-mba-w-bymh-mr-qsmt-dwm--76835769",
-    "last_title": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  - قسمت  دوم",
-    "max_length": 133,
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T18:57:47Z",
+    "last_link": "https://www.spreaker.com/episode/tb-snty-ya-pzshky-mdrn-kdam-darwha-w-rwshha-dr-dnyay-amrwz-drstn--77236605",
+    "last_title": "طب سنتی یا پزشکی مدرن  کدام داروها و روشها در دنیای امروز درستن؟",
+    "max_length": 150,
     "median_length": 27,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://api.spreaker.com/download/episode/77236605/media.mp3",
+        "at": "2026-12-24T18:57:47Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a72b41ebd28e71862b19043892856985.jpg",
+        "t": "طب سنتی یا پزشکی مدرن  کدام داروها و روشها در دنیای امروز درستن؟"
+      },
       {
         "a": "https://api.spreaker.com/download/episode/76835769/media.mp3",
         "at": "2026-12-03T22:51:38Z",
@@ -135872,15 +135878,15 @@
         "at": "2026-10-17T14:08:07Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a5ccb4bbb76ca433a5d7bbfa2fd226d4.jpg",
         "t": "قصه های من و بابام - پادکستری"
-      },
-      {
-        "a": "https://api.spreaker.com/download/episode/75790496/media.mp3",
-        "at": "2026-10-14T16:24:17Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e854c90d9a39317ec19ca8ad4376a174.jpg",
-        "t": "شاهزاده ی خانه نشین - اپیزود طنز"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T18:57:47Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a72b41ebd28e71862b19043892856985.jpg",
+        "link": "https://www.spreaker.com/episode/tb-snty-ya-pzshky-mdrn-kdam-darwha-w-rwshha-dr-dnyay-amrwz-drstn--77236605",
+        "title": "طب سنتی یا پزشکی مدرن  کدام داروها و روشها در دنیای امروز درستن؟"
+      },
       {
         "at": "2026-12-03T22:51:38Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a9c58cdf5fdda9cf632fdb19f969184c.jpg",
@@ -135892,12 +135898,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/64e9f59d537e56c8d0297fe9ca4eee58.jpg",
         "link": "https://www.spreaker.com/episode/dastan-zndgy-mn-mhndsy-mba-w-bymh-mr--76607732",
         "title": "- داستان زندگی من : مهندسی، MBA  و بیمه عمر  -"
-      },
-      {
-        "at": "2026-11-16T16:14:42Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b52ecf5d2e9cc9f4ed81497e12085e3b.jpg",
-        "link": "https://www.spreaker.com/episode/waldyn-nsl-sandwychy--76404181",
-        "title": "والدین نسل ساندویچی"
       }
     ],
     "recent_30d": [
@@ -135912,7 +135912,7 @@
       1,
       4,
       2,
-      2
+      3
     ],
     "status": "active"
   },
