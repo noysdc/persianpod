@@ -6649,8 +6649,8 @@
       0,
       0,
       0,
-      8,
-      11,
+      9,
+      10,
       7,
       9,
       6
@@ -158621,21 +158621,27 @@
     "status": "active"
   },
   "shab-tab-shb-tab": {
-    "avg_gap_days": 24.3,
-    "avg_length": 38,
-    "episodes": 30,
-    "eps_365": 14,
-    "eps_90": 10,
+    "avg_gap_days": 23.1,
+    "avg_length": 37,
+    "episodes": 31,
+    "eps_365": 15,
+    "eps_90": 11,
     "first_at": "2022-06-07",
     "first_year": 1401,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T17:20:02Z",
-    "last_link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-hft-sadrati-yk-bawr--77095001",
-    "last_title": "شب تاب: لیسنکو در برابر واویلُف - هفت: صادراتِ یک باور",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T15:20:51Z",
+    "last_link": "https://www.spreaker.com/episode/shb-tab-lysinkw-dr-brabr-wawyluf-qsmt-akhr-shbh--77233533",
+    "last_title": "شب تاب: لیسِنکو در برابر واویلُف - قسمت آخر: شبح",
     "max_length": 71,
     "median_length": 37,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77233533/shabtab_s_06_e_08.mp3",
+        "at": "2026-12-24T15:20:51Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/12d0eb7e5fea05ef440f5185449ef86b.jpg",
+        "t": "شب تاب: لیسِنکو در برابر واویلُف - قسمت آخر: شبح"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77095001/shabtab_s_06_e_07.mp3",
         "at": "2026-12-16T17:20:02Z",
@@ -158677,15 +158683,15 @@
         "at": "2026-11-01T21:38:20Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3cfe38345462e6c975f9d729fe0b458f.jpg",
         "t": "شب تاب: لیسنکو در برابر واویلُف - یک: طلا در برابر بذر"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75524196/episode.mp3",
-        "at": "2026-10-06T15:05:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/dd278856e12519247880419730558d1b.jpg",
-        "t": "شب تاب: گروه دانر - شش: نه چندان نجات"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T15:20:51Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/12d0eb7e5fea05ef440f5185449ef86b.jpg",
+        "link": "https://www.spreaker.com/episode/shb-tab-lysinkw-dr-brabr-wawyluf-qsmt-akhr-shbh--77233533",
+        "title": "شب تاب: لیسِنکو در برابر واویلُف - قسمت آخر: شبح"
+      },
       {
         "at": "2026-12-16T17:20:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6071ff86071ca00cca83f22686a70b21.jpg",
@@ -158697,12 +158703,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/aa2a3471d30c358b0a0dbe9b5dc03832.jpg",
         "link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-shsh-t-tyly-yk-lm--76872598",
         "title": "شب تاب: لیسنکو در برابر واویلُف - شش: تعطیلی یک علم"
-      },
-      {
-        "at": "2026-11-29T10:20:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4d597b13625712735cb25a2a88b5bf30.jpg",
-        "link": "https://www.spreaker.com/episode/shb-tab-lysnkw-dr-brabr-wawyluf-pnj-dw-grsngy--76663301",
-        "title": "شب تاب: لیسنکو در برابر واویلُف - پنج: دو گرسنگی"
       }
     ],
     "recent_30d": [
@@ -158717,7 +158717,7 @@
       3,
       3,
       4,
-      3
+      4
     ],
     "status": "active"
   },
