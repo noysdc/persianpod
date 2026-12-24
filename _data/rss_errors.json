@@ -167,6 +167,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/5586a8d0/podcast/rss"
   },
+  "dktr-rimond-rkhshani": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://melliun.org/iran/author/dr-raymond-rakhshani/feed"
+  },
   "dlnoshth-hai-mn": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/eab195d4bb6549eebf51724cfbe98787.xml"
