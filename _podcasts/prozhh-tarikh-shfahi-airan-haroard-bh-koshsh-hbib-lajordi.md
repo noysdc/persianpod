@@ -26,9 +26,9 @@ published: true
 The Iranian Oral History Project is a unique resource for the study of modern Iranian history. The collection consists of the personal accounts of 134 individuals who played major roles in or were eyewitnesses to important political events in Iran from the 1920s to the 1980s. Of these, 118 narratives have been digitized and are available to researchers through this database.
 
 ## تازه‌ترین قسمت‌ها
+- [Zarghamee, Mehdi Part 2](https://podcasters.spotify.com/pod/show/sayena5/episodes/Zarghamee--Mehdi-Part-2-e3uvr5m){:target="_blank" rel="noopener"}
+- [Zarghamee, Mehdi Part 1](https://podcasters.spotify.com/pod/show/sayena5/episodes/Zarghamee--Mehdi-Part-1-e3uvr2t){:target="_blank" rel="noopener"}
 - [Zirakzadeh, Ahmad Part 2](https://podcasters.spotify.com/pod/show/sayena5/episodes/Zirakzadeh--Ahmad-Part-2-e3uucb9){:target="_blank" rel="noopener"}
-- [Zirakzadeh, Ahmad Part 1](https://podcasters.spotify.com/pod/show/sayena5/episodes/Zirakzadeh--Ahmad-Part-1-e3uuc8s){:target="_blank" rel="noopener"}
-- [Ghoreishi, Ahmad](https://podcasters.spotify.com/pod/show/sayena5/episodes/Ghoreishi--Ahmad-e3ulrm6){:target="_blank" rel="noopener"}
 
 ---
 

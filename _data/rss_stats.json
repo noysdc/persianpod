@@ -396,8 +396,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       4
     ],
     "status": "active"
@@ -54240,7 +54240,7 @@
   },
   "hsti-arian": {
     "avg_length": 94,
-    "episodes": 288,
+    "episodes": 286,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-09-10",
@@ -128844,8 +128844,8 @@
     "status": "stopped"
   },
   "podcast-th-klas": {
-    "avg_length": 42,
-    "episodes": 36,
+    "avg_length": 41,
+    "episodes": 35,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-04-13",
@@ -128855,7 +128855,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/benyamin-abasi-tahekelas/episodes/---44-e2fanan",
     "last_title": "پادکست ته کلاس - قسمت 44؛ چهره‌ی خداوند (نخستین)",
     "max_length": 92,
-    "median_length": 37,
+    "median_length": 36,
     "min_length": 17,
     "play": [
       {
@@ -130991,19 +130991,31 @@
   "prozhh-tarikh-shfahi-airan-haroard-bh-koshsh-hbib-lajordi": {
     "avg_gap_days": 0.2,
     "avg_length": 200,
-    "episodes": 230,
-    "eps_365": 230,
-    "eps_90": 230,
+    "episodes": 232,
+    "eps_365": 232,
+    "eps_90": 232,
     "first_at": "2026-11-01",
     "first_year": 1405,
     "last": "1405/10/03",
-    "last_at": "2026-12-24T05:51:02Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zirakzadeh--Ahmad-Part-2-e3uucb9",
-    "last_title": "Zirakzadeh, Ahmad Part 2",
+    "last_at": "2026-12-24T23:28:19Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zarghamee--Mehdi-Part-2-e3uvr5m",
+    "last_title": "Zarghamee, Mehdi Part 2",
     "max_length": 291,
     "median_length": 123,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/132164214/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fc61752b6-85f3-cd29-8882-b1e44302a3ca.mp3",
+        "at": "2026-12-24T23:28:19Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798154802355-650db9c32e20b8.jpg",
+        "t": "Zarghamee, Mehdi Part 2"
+      },
+      {
+        "a": "https://anchor.fm/s/e0e08694/podcast/play/132164125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F604d13c4-9284-7961-4bea-5ee8e7305d77.mp3",
+        "at": "2026-12-24T23:26:24Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798154693532-7ad7b0dcc6411.jpg",
+        "t": "Zarghamee, Mehdi Part 1"
+      },
       {
         "a": "https://anchor.fm/s/e0e08694/podcast/play/132116265/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F97fd0fe6-b92a-1381-276d-41be77f7a4b6.mp3",
         "at": "2026-12-24T05:51:02Z",
@@ -131039,38 +131051,26 @@
         "at": "2026-12-19T21:40:55Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797716325839-61e50dfda5ea3.jpg",
         "t": "Shanehchi, Mohammad"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131768727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F6c753705-542c-c2d5-dbca-855c7d980035.mp3",
-        "at": "2026-12-19T15:37:12Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797694487472-80950a09400738.jpg",
-        "t": "Shakeri, Khosrow"
-      },
-      {
-        "a": "https://anchor.fm/s/e0e08694/podcast/play/131721869/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F55afd5f5-7bb3-441a-b079-657b02f58198.mp3",
-        "at": "2026-12-18T23:23:42Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797636117623-8d927e65c4197.jpg",
-        "t": "Baniahmad, Ahmad Part 2"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T23:28:19Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798154802355-650db9c32e20b8.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zarghamee--Mehdi-Part-2-e3uvr5m",
+        "title": "Zarghamee, Mehdi Part 2"
+      },
+      {
+        "at": "2026-12-24T23:26:24Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798154693532-7ad7b0dcc6411.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zarghamee--Mehdi-Part-1-e3uvr2t",
+        "title": "Zarghamee, Mehdi Part 1"
+      },
       {
         "at": "2026-12-24T05:51:02Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798091371656-839f26046c9608.jpg",
         "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zirakzadeh--Ahmad-Part-2-e3uucb9",
         "title": "Zirakzadeh, Ahmad Part 2"
-      },
-      {
-        "at": "2026-12-24T05:48:32Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1798091215697-fc57babdcc5818.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Zirakzadeh--Ahmad-Part-1-e3uuc8s",
-        "title": "Zirakzadeh, Ahmad Part 1"
-      },
-      {
-        "at": "2026-12-20T19:24:46Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/37628109/37628109-1797794567488-86e4f019bc53f8.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/sayena5/episodes/Ghoreishi--Ahmad-e3ulrm6",
-        "title": "Ghoreishi, Ahmad"
       }
     ],
     "recent_30d": [
@@ -131085,7 +131085,7 @@
       0,
       0,
       152,
-      78
+      80
     ],
     "status": "active"
   },
