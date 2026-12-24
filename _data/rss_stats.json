@@ -40253,10 +40253,10 @@
     "status": "active"
   },
   "fragftar": {
-    "avg_gap_days": 128.0,
+    "avg_gap_days": 0.0,
     "avg_length": 62,
     "episodes": 68,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 0,
     "first_at": "2020-01-01",
     "first_year": 1398,
@@ -49935,8 +49935,8 @@
       0,
       0,
       7,
-      5,
-      4,
+      6,
+      3,
       2,
       2,
       0,
@@ -68497,8 +68497,8 @@
       0,
       0,
       0,
-      17,
-      12,
+      18,
+      11,
       1,
       2,
       7,
@@ -80955,19 +80955,25 @@
   "mhm-trin-akhbar-amroz-astralia": {
     "avg_gap_days": 1.1,
     "avg_length": 8,
-    "episodes": 1029,
-    "eps_365": 324,
-    "eps_90": 77,
+    "episodes": 1030,
+    "eps_365": 325,
+    "eps_90": 78,
     "first_at": "2023-11-21",
     "first_year": 1402,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T01:32:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/opposition-criticises-government-over-response-to-cyber-attacks/6smee4vbg",
-    "last_title": "انتقاد جناح اپوزیسیون از دولت درباره مقابله با حملات سایبری",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T04:21:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-biosecurity-warning-incoming-travellers/f2bupqd8y",
+    "last_title": "هشدار به مسافران ورودی به استرالیا درباره خطرات امنیت زیستی و اقلام ممنوعه",
     "max_length": 16,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261224152153_426973-persian-c0330e05-9601-4952-bbbc-1d110fbcdcd9.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-a635-d8f6-abee-efb76edd0000&dur_cat=2",
+        "at": "2026-12-24T04:21:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261224152155_550469-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "t": "هشدار به مسافران ورودی به استرالیا درباره خطرات امنیت زیستی و اقلام ممنوعه"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261223123314_390100-persian-bc6f9873-772b-41be-87ef-486927d01cb3.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-a075-db6e-a9a7-b8f7e7960000&dur_cat=2",
         "at": "2026-12-23T01:32:00Z",
@@ -81009,15 +81015,15 @@
         "at": "2026-12-15T04:36:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261215153833_437280-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "t": "چالش وولورس برای پر کردن قفسه‌هایش با با نزدیک شدن به کریسمس"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/persian-newsflash/20261215121045_476353-persian-151226-nf.mp3?awCollectionId=persian-newsflash&awGenre=News&awEpisodeId=000001a2-773a-dd71-a1ae-7fbe46ae0000&dur_cat=2",
-        "at": "2026-12-15T01:10:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261215121122_207465-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "t": "حمله سایبری به وولورس؛ بحران کمبود مواد غذایی در استرالیا و زیان ۱۸۰ میلیون دلاری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T04:21:00Z",
+        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261224152155_550469-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-biosecurity-warning-incoming-travellers/f2bupqd8y",
+        "title": "هشدار به مسافران ورودی به استرالیا درباره خطرات امنیت زیستی و اقلام ممنوعه"
+      },
       {
         "at": "2026-12-23T01:32:00Z",
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261223123421_539575-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
@@ -81029,12 +81035,6 @@
         "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261222154305_718619-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/the-case-of-the-three-year-old-child-who-went-missing-in-new-south-wales-remains-unsolved/xl9dwp86e",
         "title": "پرونده ناپدید شدن کودک سه‌ساله در نیوساوت‌ولز پس از ۱۲ سال بی‌نتیجه ماند"
-      },
-      {
-        "at": "2026-12-22T02:30:00Z",
-        "i": "https://sbs-rss.streamguys1.com/persian-newsflash/20261222133147_401970-sbs-podcasts-persian-newsflash-3000x3000px-ltr.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/cyber-attacks-hit-australia-as-security-officials-warn-against-rushing-to-restore-online-services/hunumzdmn",
-        "title": "موج حملات سایبری در استرالیا؛ هشدار مقام‌های امنیتی درباره بازگشت شتاب‌زده خدمات آنلاین"
       }
     ],
     "recent_30d": [
@@ -81049,7 +81049,7 @@
       26,
       27,
       27,
-      23
+      24
     ],
     "status": "active"
   },
@@ -174104,8 +174104,8 @@
       0,
       0,
       3,
-      0,
       1,
+      0,
       0,
       0,
       0,
