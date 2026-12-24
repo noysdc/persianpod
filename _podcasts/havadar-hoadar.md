@@ -26,10 +26,9 @@ published: true
 توی پادکست هوادار من از فوتبال و مسائل فراموش شده یا مسائلی که کمتر بهشون پرداخته شده میپردازم
 
 ## تازه‌ترین قسمت‌ها
-
-- [Episode 5 - Burnden Park Disaster](https://anchor.fm/havadarpodcast/episodes/Episode-5---Burnden-Park-Disaster-e1fhijm){:target="_blank" rel="noopener"}
-- [EPISODE 4 - Hillsborough Disaster](https://anchor.fm/havadarpodcast/episodes/EPISODE-4---Hillsborough-Disaster-e1du28o){:target="_blank" rel="noopener"}
-- [Episode 3 - SERBIAN HERO](https://anchor.fm/havadarpodcast/episodes/Episode-3---SERBIAN-HERO-e1anagv){:target="_blank" rel="noopener"}
+- [Episode 5 - Burnden Park Disaster](https://podcasters.spotify.com/pod/show/havadarpodcast/episodes/Episode-5---Burnden-Park-Disaster-e1fhijm){:target="_blank" rel="noopener"}
+- [EPISODE 4 - Hillsborough Disaster](https://podcasters.spotify.com/pod/show/havadarpodcast/episodes/EPISODE-4---Hillsborough-Disaster-e1du28o){:target="_blank" rel="noopener"}
+- [Episode 3 - SERBIAN HERO](https://podcasters.spotify.com/pod/show/havadarpodcast/episodes/Episode-3---SERBIAN-HERO-e1anagv){:target="_blank" rel="noopener"}
 
 ---
 
