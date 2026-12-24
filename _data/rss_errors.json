@@ -123,6 +123,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://cpsmbroker.com/feed/podcast/bookbourseava"
   },
+  "brd-brd": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://feeds.simplecast.com/_hVWwZ12"
+  },
   "dako": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://dakocast.ir/?feed=podcast"
@@ -163,6 +167,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
+  "drs-gftarhai-ghraan": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://s3.ir-thr-at1.arvanstorage.com/podcasts-quran/rt-quran.rss"
+  },
   "farks-ba-aitska": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/itscabrokers/feed.xml"
@@ -183,8 +191,12 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://falsafidan.com/feed/"
   },
+  "frdai-aghtsad": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4"
+  },
   "galri-film": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
   "ghabcast-ghab-kst": {
@@ -198,6 +210,14 @@
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
+  },
+  "ghsh-o-tranh-kodkanh": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://zarafeyejadooyi.com/category/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86/feed/"
+  },
+  "han": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://rss.audiyacreators.one/cmispceibuk0wxtn1k1lx"
   },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -334,10 +354,6 @@
   "mozik-trki": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://www.aharri.ir/category/%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C/feed/"
-  },
-  "mtaors": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://feeds.simplecast.com/U4MnbHBx"
   },
   "nh-tfsir-dr-mord-hzb-kmonist": {
     "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
