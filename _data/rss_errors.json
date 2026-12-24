@@ -544,7 +544,7 @@
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
   },
   "rayfi-por-bazgsht-fraon": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
+    "error": "ValueError: no items in feed",
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
@@ -574,14 +574,6 @@
   "said-pnahi": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://mp3movies.ir/author/saeed/feed"
-  },
-  "sair-mnasbt-ha": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://yasmedia.ir/category/monasebatha/sayer-monasebatha/feed"
-  },
-  "sair-skhnranan": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://yasmedia.ir/category/sokhanranan/sayer-sokhanranan/feed"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
