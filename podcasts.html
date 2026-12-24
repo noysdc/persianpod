@@ -1,11 +1,109 @@
 ---
-layout: null
+layout: default
+title: دسته‌بندی پادکست‌های فارسی
+description: دسته‌بندی و کشف پادکست‌های فارسی در پرشین‌پاد؛ پادکست‌ها را بر اساس موضوع و زیردسته پیدا کن و به فهرست هر موضوع برو.
 permalink: /podcasts/
-sitemap: false
 ---
-<!doctype html>
-<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>پادکست‌های فارسی | پرشین‌پاد</title>
-<meta name="robots" content="noindex"><link rel="canonical" href="{{ '/' | absolute_url }}">
-<meta http-equiv="refresh" content="0;url={{ '/' | relative_url }}">
-<script>location.replace("{{ '/' | relative_url }}" + location.search + location.hash)</script></head>
-<body><p><a href="{{ '/' | relative_url }}">رفتن به فهرست پادکست‌ها</a></p></body></html>
+{% assign podcast_entries = site.podcasts | where_exp: 'p', 'p.slug != nil' %}
+{% assign podcast_groups = podcast_entries | group_by: 'category' %}
+{% assign total_podcasts = podcast_entries | size %}
+<section class="pp-podcats" aria-labelledby="pp-podcats-title">
+  <header class="pp-podcats-head">
+    <p class="pp-podcats-kicker">راهنمای دایرکتوری پرشین‌پاد</p>
+    <h1 id="pp-podcats-title">پادکست‌های فارسی بر اساس موضوع</h1>
+    <p class="pp-podcats-intro">برای پیدا کردن پادکست دلخواهت، از موضوع‌های اصلی شروع کن یا زیردسته‌ها را باز کن تا دقیق‌تر به محتوای موردنظرت برسی. فهرست و تعدادها مستقیماً از اطلاعات پادکست‌های ثبت‌شده در پرشین‌پاد ساخته می‌شوند.</p>
+    <div class="pp-podcats-stats">
+      <strong>{{ total_podcasts }}</strong> پادکست در
+      <strong>{% assign active_categories = 0 %}{% for cdef in site.data.categories %}{% assign cg = podcast_groups | where: 'name', cdef.name | first %}{% assign cg_count = cg.items | size %}{% if cg_count > 0 %}{% assign active_categories = active_categories | plus: 1 %}{% endif %}{% endfor %}{{ active_categories }}</strong> دسته‌ی فعال
+    </div>
+    <a class="pp-podcats-all" href="{{ '/' | relative_url }}">مشاهده‌ی همه‌ی پادکست‌ها <span aria-hidden="true">←</span></a>
+  </header>
+
+  <div class="pp-podcats-grid" aria-label="دسته‌بندی‌های پادکست">
+    {% for cdef in site.data.categories %}
+      {% assign cat_group = podcast_groups | where: 'name', cdef.name | first %}
+      {% assign cat_count = cat_group.items | size %}
+      {% if cat_count > 0 %}
+        {% assign cat_encoded = cdef.name | uri_escape %}
+        {% assign cat_href = '/?category=' | append: cat_encoded | relative_url %}
+        {% assign sub_total = 0 %}
+        {% for sb in cdef.subcategories %}
+          {% assign sub_count = 0 %}
+          {% for p in cat_group.items %}
+            {% if p.subcategories contains sb %}
+              {% assign sub_count = sub_count | plus: 1 %}
+            {% endif %}
+          {% endfor %}
+          {% if sub_count > 0 %}{% assign sub_total = sub_total | plus: 1 %}{% endif %}
+        {% endfor %}
+        <article class="pp-podcat-card">
+          <div class="pp-podcat-top">
+            <span class="pp-podcat-count">{{ cat_count }} پادکست</span>
+            <span class="pp-podcat-mark" aria-hidden="true">♪</span>
+          </div>
+          <h2><a href="{{ cat_href }}">{{ cdef.name }}</a></h2>
+          <p class="pp-podcat-subcount">{{ sub_total }} زیردسته‌ی دارای پادکست</p>
+          <details class="pp-podcat-details">
+            <summary>دیدن زیردسته‌ها <span aria-hidden="true">＋</span></summary>
+            <div class="pp-podcat-subs">
+              {% for sb in cdef.subcategories %}
+                {% assign sub_count = 0 %}
+                {% for p in cat_group.items %}
+                  {% if p.subcategories contains sb %}
+                    {% assign sub_count = sub_count | plus: 1 %}
+                  {% endif %}
+                {% endfor %}
+                {% if sub_count > 0 %}
+                  {% assign sub_encoded = sb | uri_escape %}
+                  {% assign sub_href = '/?category=' | append: cat_encoded | append: '&sub=' | append: sub_encoded | relative_url %}
+                  <a href="{{ sub_href }}"><span>{{ sb }}</span><small>{{ sub_count }}</small></a>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </details>
+          <a class="pp-podcat-browse" href="{{ cat_href }}">مشاهده‌ی پادکست‌های این دسته <span aria-hidden="true">←</span></a>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <section class="pp-podcats-note" aria-labelledby="pp-podcats-note-title">
+    <h2 id="pp-podcats-note-title">چطور پادکست موردنظرت را پیدا کنی؟</h2>
+    <p>هر دسته، موضوعی کلی را پوشش می‌دهد و زیردسته‌ها کمک می‌کنند جست‌وجو را محدودتر کنی. با انتخاب هر موضوع، به فهرست پادکست‌های همان دسته در دایرکتوری می‌روی؛ از آنجا هم می‌توانی پادکست‌ها را بررسی کنی و وارد صفحه‌ی اختصاصی هرکدام شوی.</p>
+    <p>اگر پادکستی را در پرشین‌پاد پیدا نکردی، می‌توانی از صفحه‌ی <a href="{{ '/form/' | relative_url }}">ثبت پادکست</a> برای معرفی آن استفاده کنی.</p>
+  </section>
+</section>
+
+<style>
+.pp-podcats{max-width:1180px;margin:0 auto;padding:clamp(18px,3vw,34px) clamp(12px,2vw,24px) 48px}
+.pp-podcats-head{padding:clamp(20px,4vw,42px);border:1px solid var(--line);border-radius:24px;background:var(--card);box-shadow:0 12px 36px rgba(0,0,0,.045)}
+.pp-podcats-kicker{margin:0 0 8px;color:var(--acc);font-size:.84rem;font-weight:800}
+.pp-podcats-head h1{margin:0 0 12px;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.5}
+.pp-podcats-intro{max-width:850px;margin:0;color:var(--mut);line-height:2}
+.pp-podcats-stats{margin-top:16px;color:var(--mut);font-size:.92rem}
+.pp-podcats-stats strong{color:var(--ink)}
+.pp-podcats-all{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 18px;border-radius:999px;background:#08cb00;color:#0b0e0c;text-decoration:none;font-weight:700}
+.pp-podcats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.pp-podcat-card{min-width:0;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:0 8px 24px rgba(0,0,0,.035)}
+.pp-podcat-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pp-podcat-count{padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut);font-size:.78rem}
+.pp-podcat-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc);font-size:1.3rem}
+.pp-podcat-card h2{margin:12px 0 2px;font-size:1.18rem}
+.pp-podcat-card h2 a{text-decoration:none}
+.pp-podcat-card h2 a:hover,.pp-podcat-subs a:hover{color:var(--acc)}
+.pp-podcat-subcount{margin:0;color:var(--mut);font-size:.82rem}
+.pp-podcat-details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.pp-podcat-details summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;font-size:.88rem;font-weight:700}
+.pp-podcat-details summary::-webkit-details-marker{display:none}
+.pp-podcat-details[open] summary span{transform:rotate(45deg)}
+.pp-podcat-subs{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.pp-podcat-subs a{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:5px 9px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:.78rem;text-decoration:none}
+.pp-podcat-subs a small{flex:none;color:var(--mut);font-size:.72rem}
+.pp-podcat-browse{display:inline-flex;align-items:center;gap:7px;margin-top:14px;color:var(--acc);font-size:.86rem;font-weight:800;text-decoration:none}
+.pp-podcats-note{margin-top:24px;padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.pp-podcats-note h2{margin:0 0 8px;font-size:1.08rem}
+.pp-podcats-note p{margin:6px 0;color:var(--mut);line-height:2}
+.pp-podcats-note a{color:var(--acc);font-weight:700}
+@media(max-width:900px){.pp-podcats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pp-podcats{padding:14px 10px 32px}.pp-podcats-head{padding:20px 16px;border-radius:18px}.pp-podcats-grid{grid-template-columns:1fr;gap:12px}.pp-podcat-card{padding:16px}.pp-podcats-note{padding:17px}}
+</style>
