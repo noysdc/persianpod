@@ -48016,17 +48016,22 @@
     "status": "stopped"
   },
   "ghsh-kodkanh-mtn-archives": {
-    "avg_gap_days": 10.0,
-    "episodes": 202,
-    "eps_365": 3,
-    "eps_90": 0,
+    "avg_gap_days": 67.7,
+    "episodes": 203,
+    "eps_365": 4,
+    "eps_90": 1,
     "first_at": "2018-12-03",
     "first_year": 1397,
-    "last": "1405/04/03",
-    "last_at": "2026-06-24T15:58:25Z",
-    "last_link": "https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%81%db%8c%d9%86-%d9%81%db%8c%d9%86-%d9%88-%d8%ad%d8%a8%d8%a7%d8%a8%d9%87%d8%a7%db%8c%d8%b1%d9%86%da%af%db%8c/",
-    "last_title": "ماجرای فین فین و حباب‌های‌رنگی",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T18:08:42Z",
+    "last_link": "https://someina.com/%d8%b1%d8%a7%d8%b2-%d9%82%d8%b4%d9%86%da%af-%d8%ac%d9%86%da%af%d9%84-%d8%b3%d8%a8%d8%b2/",
+    "last_title": "راز قشنگ جنگل سبز",
     "play": [
+      {
+        "a": "https://someina.com/wp-content/uploads/2026/12/راز-قشنگ-جنگل-سبز-سمینا.mp3",
+        "at": "2026-12-24T18:08:42Z",
+        "t": "راز قشنگ جنگل سبز"
+      },
       {
         "a": "https://someina.com/wp-content/uploads/2026/06/ماجرای-فین-فین-و-حباب‌های‌رنگی-سمینا.mp3",
         "at": "2026-06-24T15:58:25Z",
@@ -48061,14 +48066,14 @@
         "a": "https://someina.com/wp-content/uploads/2025/05/فری-فرزه-سمینا.mp3",
         "at": "2025-05-14T20:31:50Z",
         "t": "فری فرزه"
-      },
-      {
-        "a": "https://someina.com/wp-content/uploads/2025/05/قل-قل-دوقلو-سمینا.mp3",
-        "at": "2025-05-14T20:09:58Z",
-        "t": "قل قلو دوقلوها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T18:08:42Z",
+        "link": "https://someina.com/%d8%b1%d8%a7%d8%b2-%d9%82%d8%b4%d9%86%da%af-%d8%ac%d9%86%da%af%d9%84-%d8%b3%d8%a8%d8%b2/",
+        "title": "راز قشنگ جنگل سبز"
+      },
       {
         "at": "2026-06-24T15:58:25Z",
         "link": "https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%81%db%8c%d9%86-%d9%81%db%8c%d9%86-%d9%88-%d8%ad%d8%a8%d8%a7%d8%a8%d9%87%d8%a7%db%8c%d8%b1%d9%86%da%af%db%8c/",
@@ -48078,11 +48083,6 @@
         "at": "2026-06-24T11:11:49Z",
         "link": "https://someina.com/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d8%ae%d8%b1%da%af%d9%88%d8%b4-%da%a9%d9%88%da%86%d9%88%d9%84%d9%88-%d9%88%da%af%d9%88%d8%b4%d9%87%d8%a7%db%8c-%d8%a8%d9%84%d9%86%d8%af%d8%b4/",
         "title": "ماجرای خرگوش کوچولو وگوش‌های بلندش"
-      },
-      {
-        "at": "2026-06-04T11:54:21Z",
-        "link": "https://someina.com/%d9%88%db%8c%d9%87%d8%a7%d9%86-%d8%af%d8%b1-%d8%b3%d9%81%d8%b1-%d8%a8%d9%87-%da%a9%d9%87%da%a9%d8%b4%d8%a7%d9%86%d9%87%d8%a7/",
-        "title": "ویهان در سفر به کهکشان‌ها"
       }
     ],
     "recent_30d": [
@@ -48097,7 +48097,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -69095,8 +69095,8 @@
       1,
       0,
       0,
-      51,
-      62,
+      52,
+      61,
       53,
       62,
       52,
@@ -169177,19 +169177,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4369,
-    "eps_365": 746,
-    "eps_90": 226,
+    "episodes": 4370,
+    "eps_365": 747,
+    "eps_90": 227,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/03",
-    "last_at": "2026-12-24T17:55:28Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2d5c8eb5c6cfcf8e95af2e",
-    "last_title": "قسمت چهارهزار و سیصد و پنجاه و یک",
+    "last_at": "2026-12-24T18:04:52Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2d5ec12daa8316e6573557",
+    "last_title": "قسمت چهارهزار و سیصد و پنجاه و چهار",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2d5ec12daa8316e6573557/media.mp3",
+        "at": "2026-12-24T18:04:52Z",
+        "t": "قسمت چهارهزار و سیصد و پنجاه و چهار"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2d5c8eb5c6cfcf8e95af2e/media.mp3",
         "at": "2026-12-24T17:55:28Z",
@@ -169224,14 +169229,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2ab000780462613536c658/media.mp3",
         "at": "2026-12-22T17:59:00Z",
         "t": "قسمت چهارهزار و سیصد و چهل و پنج"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2aaf749c2c4283e7c30538/media.mp3",
-        "at": "2026-12-22T17:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و چهل و چهار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T18:04:52Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2d5ec12daa8316e6573557",
+        "title": "قسمت چهارهزار و سیصد و پنجاه و چهار"
+      },
       {
         "at": "2026-12-24T17:55:28Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2d5c8eb5c6cfcf8e95af2e",
@@ -169241,11 +169246,6 @@
         "at": "2026-12-23T15:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2be5af5b1d8a99941b0151",
         "title": "قسمت چهارهزار و سیصد و پنجاه"
-      },
-      {
-        "at": "2026-12-23T15:11:27Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2be49f5b3ff3bf92b29008",
-        "title": "قسمت چهارهزار و سیصد و چهل و نه"
       }
     ],
     "recent_30d": [
@@ -169260,7 +169260,7 @@
       96,
       68,
       77,
-      81
+      82
     ],
     "status": "active"
   },
@@ -172911,9 +172911,9 @@
     "min_length": 47,
     "play": [
       {
-        "a": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/audio/cmx4nzztq0001l908iqy39qux/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "a": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/audio/0738a20e75636a16/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-01T12:20:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/cmx4nzztq0001l908iqy39qux/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/0738a20e75636a16/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "شماره‌ی ۷ | خانه | آخرین سنگر"
       },
       {
@@ -172962,7 +172962,7 @@
     "recent": [
       {
         "at": "2026-12-01T12:20:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/cmx4nzztq0001l908iqy39qux/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "i": "https://rss.audiyacreators.one/media/cmi7ikjrxmjqp5zueuer1/cover/0738a20e75636a16/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmi7ikjrxmjqp5zueuer1",
         "title": "شماره‌ی ۷ | خانه | آخرین سنگر"
       },
@@ -173182,7 +173182,7 @@
       }
     ],
     "recent_30d": [
-      25,
+      23,
       3,
       0,
       26,
