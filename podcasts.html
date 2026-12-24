@@ -14,7 +14,7 @@ permalink: /podcasts/
     <p class="pp-podcats-intro">برای پیدا کردن پادکست دلخواهت، از موضوع‌های اصلی شروع کن یا زیردسته‌ها را باز کن تا دقیق‌تر به محتوای موردنظرت برسی. فهرست و تعدادها مستقیماً از اطلاعات پادکست‌های ثبت‌شده در پرشین‌پاد ساخته می‌شوند.</p>
     <div class="pp-podcats-stats">
       <strong>{{ total_podcasts }}</strong> پادکست در
-      <strong>{% assign active_categories = 0 %}{% for cdef in site.data.categories %}{% assign cg = podcast_groups | where: 'name', cdef.name | first %}{% if cg.items.size > 0 %}{% assign active_categories = active_categories | plus: 1 %}{% endif %}{% endfor %}{{ active_categories }}</strong> دسته‌ی فعال
+      <strong>{% assign active_categories = 0 %}{% for cdef in site.data.categories %}{% assign cg = podcast_groups | where: 'name', cdef.name | first %}{% assign cg_count = cg.items | size %}{% if cg_count > 0 %}{% assign active_categories = active_categories | plus: 1 %}{% endif %}{% endfor %}{{ active_categories }}</strong> دسته‌ی فعال
     </div>
     <a class="pp-podcats-all" href="{{ '/' | relative_url }}">مشاهده‌ی همه‌ی پادکست‌ها <span aria-hidden="true">←</span></a>
   </header>
@@ -82,7 +82,7 @@ permalink: /podcasts/
 .pp-podcats-intro{max-width:850px;margin:0;color:var(--mut);line-height:2}
 .pp-podcats-stats{margin-top:16px;color:var(--mut);font-size:.92rem}
 .pp-podcats-stats strong{color:var(--ink)}
-.pp-podcats-all{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 18px;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700}
+.pp-podcats-all{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 18px;border-radius:999px;background:#08cb00;color:#0b0e0c;text-decoration:none;font-weight:700}
 .pp-podcats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
 .pp-podcat-card{min-width:0;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:0 8px 24px rgba(0,0,0,.035)}
 .pp-podcat-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
