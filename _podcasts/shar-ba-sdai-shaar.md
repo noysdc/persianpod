@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [نیما یوشیج | وقت است | صدای احمد کیایی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5599240d-18e4-4a93-a3b6-3b7b419f607c/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [خسرو گلسرخی | ای سرزمین من](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/12af6e2f-5c0f-41a0-b95d-d488c7cc5d6f/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [حسین پناهی | سه شعر کوتاه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/24d11e09-a027-478d-b7ad-7d53ca94d1f7/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | از هوش می](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ea9c0a4c-38b9-405a-a510-b1b1a3416881/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [فروغ فرخزاد | پری کوچک غمگین](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/b65655ae-52a3-418b-b164-e9f2baff1556/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
