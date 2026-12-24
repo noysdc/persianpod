@@ -32835,20 +32835,26 @@
   },
   "dili-mod": {
     "avg_gap_days": 1.0,
-    "avg_length": 20,
-    "episodes": 83,
-    "eps_365": 83,
-    "eps_90": 83,
+    "avg_length": 19,
+    "episodes": 84,
+    "eps_365": 84,
+    "eps_90": 84,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep80",
-    "last_title": "اپیزود ۸۰: رفتنی که انتخابی نبود",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep81",
+    "last_title": "اپیزود ۸۱: «خوش به حالت»؟ کوفت!",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180c07d48bf441c380eb9a/media.mp3",
+        "at": "2026-12-24T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792161491-9531fc31-8b8f-49e5-8ff2-4a0bcd5fc416.jpeg",
+        "t": "اپیزود ۸۱: «خوش به حالت»؟ کوفت!"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180bdcd48bf441c380eb99/media.mp3",
         "at": "2026-12-23T02:30:00Z",
@@ -32890,15 +32896,15 @@
         "at": "2026-12-17T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792019000-db7e5db3-701f-4004-9908-8e6cb7543786.jpeg",
         "t": "اپیزود ۷۴: مهاجرت و گم کردن خود قبلی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b0caa9825cd570fa877b0f0/media.mp3",
-        "at": "2026-12-16T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792005300-754d5513-fece-4013-8de7-5ad9e1396964.jpeg",
-        "t": "اپیزود ۷۳: وقتی جوانی و سلامتی می‌رود"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792161491-9531fc31-8b8f-49e5-8ff2-4a0bcd5fc416.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep81",
+        "title": "اپیزود ۸۱: «خوش به حالت»؟ کوفت!"
+      },
       {
         "at": "2026-12-23T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792141706-73fadd3d-20d6-4018-bd7b-6d9c0a21b997.jpeg",
@@ -32910,12 +32916,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792125404-5e98c2ab-ba61-4a1e-a992-2620998b5149.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep79",
         "title": "اپیزود ۷۹: وقتی همیشه «خارجی» می‌مانی"
-      },
-      {
-        "at": "2026-12-21T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep78",
-        "title": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند"
       }
     ],
     "recent_30d": [
@@ -32928,7 +32928,7 @@
       0,
       0,
       0,
-      23,
+      24,
       30,
       30
     ],
@@ -80956,7 +80956,7 @@
     "avg_gap_days": 1.1,
     "avg_length": 8,
     "episodes": 1029,
-    "eps_365": 325,
+    "eps_365": 324,
     "eps_90": 79,
     "first_at": "2023-11-21",
     "first_year": 1402,
@@ -154070,7 +154070,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       2,
       0,
       0,
