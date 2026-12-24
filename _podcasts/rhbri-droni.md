@@ -27,9 +27,9 @@ published: true
 سلام! به پادکست رهبری درونی خوش آمدی. جایی برای تجربه‌ی عشق، آرامش، و آزادی من افسانه آسایی هستم، کوچ زندگی، ذهن آگاهی و کارآفرینی، و همراهت در این سفر درونی. در هر قسمت، با تمرین‌های مراقبه، تصویرسازی، و کوچینگ همراهت می‌شوم تا خودشناسی و خودآگاهی‌ات را عمیق‌تر کنی و از جایگاهی سرشار از آرامش و عشق بدون قید و شرط دست به آفرینش بزنی. 🕊️ برای آشنایی بیشتر یا همکاری با من، به وب‌سایت زیر سر بزن www.afsanehasaei.com مراقب خودت باش دوستدارت افسانه 💝
 
 ## تازه‌ترین قسمت‌ها
+- [مدیدنس دل خود گم نکنم 💃: عبور از خود فراموشی و انتخاب کیفیت تازه زندگی](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3ut66g){:target="_blank" rel="noopener"}
 - [🎁 یاد دوست: هدیه ویژه از یلدا تا نوروز 🎁](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3uldcc){:target="_blank" rel="noopener"}
 - [تمرین سوالات قدرتمند برای موفقیت و شکوفایی](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3tk8n2){:target="_blank" rel="noopener"}
-- [گشودن جلسات کاری با مدیتیشن](https://podcasters.spotify.com/pod/show/afi-coaching--mindful-car/episodes/ep-e3t0575){:target="_blank" rel="noopener"}
 
 ---
 

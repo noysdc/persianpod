@@ -26,9 +26,9 @@ published: true
 جایی برای کتاب و زندگی
 
 ## تازه‌ترین قسمت‌ها
+- [ای دی اچ دی و اختلافات زناشویی](https://shows.acast.com/pishkhan/episodes/6b2bd6858a8d60a8b9a0d568){:target="_blank" rel="noopener"}
 - [همه ما در معرض دیوانگی هستیم](https://shows.acast.com/pishkhan/episodes/6b277f14c12752d94aa40cca){:target="_blank" rel="noopener"}
 - [«هزاران مسیری که هرگز به مقصد نرسیده‌اند»](https://shows.acast.com/pishkhan/episodes/6b1d35b28a6c47888daad5ec){:target="_blank" rel="noopener"}
-- [ذهن‌های پراکنده](https://shows.acast.com/pishkhan/episodes/adhd){:target="_blank" rel="noopener"}
 
 ---
 

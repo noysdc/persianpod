@@ -27,9 +27,9 @@ published: true
 تمرینو ناشر تخصصی بدنسازی و ارائه دهنده برنامه‌های روز بدنسازی است در این سلسله پادکست‌ها در مورد مسائل مرتبط و گاهی اوقات غیرمرتبط با بدنسازی صحبت می‌کنیم😉
 
 ## تازه‌ترین قسمت‌ها
+- [تفاوت پروتئین وی و پروتئین گیاهی (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3utm11){:target="_blank" rel="noopener"}
+- [پروتئین نخود را مصرف بکنیم یا نه؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3utb8f){:target="_blank" rel="noopener"}
 - [بین مکمل وی و کازئین کدامیک بهتر هستند؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ulkue){:target="_blank" rel="noopener"}
-- [مقایسه پروتئین وی بز و پروتئین وی گاو (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3uhrrp){:target="_blank" rel="noopener"}
-- [دناتوره شدن پروتئین چیست؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3ubrnu){:target="_blank" rel="noopener"}
 
 ---
 

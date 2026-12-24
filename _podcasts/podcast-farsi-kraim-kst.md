@@ -26,9 +26,9 @@ published: true
 پادکست های جنایی واقعی رو با کرایم کست دنبال کنید. یک مرجع کامل و جامع برای برطرف کردن عطش تروکرایم شما مارو به دوستانتون معرفی کنید ❤️ می تونی مارو یک قهوه مهمون کنی؟☕ از لینک حامی باش، کنارمون باش :) https://hamibash.com/crimecast ارتباط با ما: Crimecast.ir@gmail.com
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود 18 | آیلین کارول وورنوس | نسخه باجه تلفن](https://s3.castbox.fm/3f/0d/98/b0da9c45659b3ec89bed9a68e5.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 18 | آیلین کارول وورنوس | نسخه عادی](https://s3.castbox.fm/8e/f6/26/9b3c8443d4ae2be3976341a3e9.mp3){:target="_blank" rel="noopener"}
 - [اپیزود 17 | تد باندی | قسمت 5 | نسخه باجه تلفن](https://s3.castbox.fm/00/7e/81/8ee0d0408297a77361c88f5f2a.mp3){:target="_blank" rel="noopener"}
-- [اپیزود 17 | تد باندی | قسمت 5 | نسخه عادی](https://s3.castbox.fm/83/52/84/3a21704419aba4fb089e801094.mp3){:target="_blank" rel="noopener"}
-- [اپیزود 17 | تد باندی | قسمت 4 | نسخه باجه تلفن](https://s3.castbox.fm/c3/8c/77/79824e4f8f833f811cf9bf0fb9.mp3){:target="_blank" rel="noopener"}
 
 ---
 
