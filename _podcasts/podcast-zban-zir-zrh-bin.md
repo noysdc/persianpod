@@ -27,9 +27,9 @@ published: true
 به پادکست زبان زیر ذره بین با صدای هادی جهانشاهی و الناز یوسف زاده گوش می‌دهید ...این مجموعه به آموزش زبان در قالب داستان از سطح ساده و با سرعت آهسته تا سطح پیشرفته می پردازد. در بخش دیگر نیز آموزش چطور زبان خواندن را خواهیم داد.ما را دنبال کنید.
 
 ## تازه‌ترین قسمت‌ها
+- [General English Stories - Week 34 - هفته سی و چهارم](https://www.youtube.com/@GEUS){:target="_blank" rel="noopener"}
 - [General English Stories - Week 33 - هفته سی و سوم](https://www.youtube.com/@GEUS){:target="_blank" rel="noopener"}
 - [General English Stories - Week 32 - هفته سی و دوم](https://www.youtube.com/@GEUS){:target="_blank" rel="noopener"}
-- [General English Stories - Week 31 - هفته سی و یکم](https://www.youtube.com/@GEUS){:target="_blank" rel="noopener"}
 
 ---
 

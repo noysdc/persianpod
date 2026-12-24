@@ -127460,21 +127460,27 @@
     "status": "stopped"
   },
   "podcast-zban-zir-zrh-bin": {
-    "avg_gap_days": 181.5,
+    "avg_gap_days": 121.0,
     "avg_length": 10,
-    "episodes": 36,
-    "eps_365": 3,
-    "eps_90": 1,
+    "episodes": 37,
+    "eps_365": 4,
+    "eps_90": 2,
     "first_at": "2024-11-10",
     "first_year": 1403,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T23:28:12Z",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T05:11:15Z",
     "last_link": "https://www.youtube.com/@GEUS",
-    "last_title": "General English Stories - Week 33 - هفته سی و سوم",
+    "last_title": "General English Stories - Week 34 - هفته سی و چهارم",
     "max_length": 26,
     "median_length": 10,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/6b2ca9731665a9e5169b59f6/media.mp3",
+        "at": "2026-12-24T05:11:15Z",
+        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798088966090-a437e487-0e33-43be-996d-7eef44caffe6.jpeg",
+        "t": "General English Stories - Week 34 - هفته سی و چهارم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/6b2c590c83f1f99f64d9e6bb/media.mp3",
         "at": "2026-12-23T23:28:12Z",
@@ -127516,15 +127522,15 @@
         "at": "2025-11-29T04:42:13Z",
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1764391241358-dc62ee79-ba98-441b-8ae9-1d1259eab7d4.jpeg",
         "t": "General English Stories - Week 27 - هفته بیست و هفتم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/691ead945e54c6660a57e1a0/media.mp3",
-        "at": "2025-11-20T05:56:37Z",
-        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1763618071604-0279e798-2894-4e18-b1cb-9c7b926a4be1.jpeg",
-        "t": "General English Stories - Week 26 - هفته بیست و ششم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T05:11:15Z",
+        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798088966090-a437e487-0e33-43be-996d-7eef44caffe6.jpeg",
+        "link": "https://www.youtube.com/@GEUS",
+        "title": "General English Stories - Week 34 - هفته سی و چهارم"
+      },
       {
         "at": "2026-12-23T23:28:12Z",
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798068337296-62e63ede-33d4-4244-9186-b3067ffd1e0d.jpeg",
@@ -127536,12 +127542,6 @@
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1767287204740-f59e233d-5985-4122-bb04-9700fd0a643a.jpeg",
         "link": "https://www.youtube.com/@GEUS",
         "title": "General English Stories - Week 32 - هفته سی و دوم"
-      },
-      {
-        "at": "2025-12-25T15:01:40Z",
-        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1766674806930-2f150951-2f25-4b1d-92b8-a230adc05c22.jpeg",
-        "link": "https://www.youtube.com/@GEUS",
-        "title": "General English Stories - Week 31 - هفته سی و یکم"
       }
     ],
     "recent_30d": [
@@ -127556,7 +127556,7 @@
       0,
       0,
       0,
-      1
+      2
     ],
     "status": "active"
   },
