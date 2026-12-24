@@ -27,10 +27,9 @@ published: true
 در این صفحه می توانید پادکست های مرتبط انجمن گیمیفیکیشن ایران را ببینید .
 
 ## تازه‌ترین قسمت‌ها
-
-- [15 امین اپیزود باشگاه گیمیفیکیشن - کامران حاتمی](https://shenoto.com/album/podcast/122990/15%20%D8%A7%D9%85%DB%8C%D9%86%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87%20%DA%AF%DB%8C%D9%85%DB%8C%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20-%20%DA%A9%D8%A7%D9%85%D8%B1%D8%A7%D9%86%20%D8%AD%D8%A7%D8%AA%D9%85%DB%8C){:target="_blank" rel="noopener"}
 - [15 امین اپیزود باشگاه گیمیفیکیشن - شیوا خاتونی](https://shenoto.com/album/podcast/122982/15%20%D8%A7%D9%85%DB%8C%D9%86%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87%20%DA%AF%DB%8C%D9%85%DB%8C%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20-%20%D8%B4%DB%8C%D9%88%D8%A7%20%D8%AE%D8%A7%D8%AA%D9%88%D9%86%DB%8C){:target="_blank" rel="noopener"}
-- [چهاردهمین اپیزود باشگاه گیمفیکیشن - ارسلان شورابی (کاربرد گیمیفیکیشن در بازاریابی)](https://shenoto.com/album/podcast/122626/%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85%DB%8C%D9%86%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87%20%DA%AF%DB%8C%D9%85%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20-%20%D8%A7%D8%B1%D8%B3%D9%84%D8%A7%D9%86%20%D8%B4%D9%88%D8%B1%D8%A7%D8%A8%DB%8C%20(%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%20%DA%AF%DB%8C%D9%85%DB%8C%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C)){:target="_blank" rel="noopener"}
+- [15 امین اپیزود باشگاه گیمیفیکیشن - کامران حاتمی](https://shenoto.com/album/podcast/122990/15%20%D8%A7%D9%85%DB%8C%D9%86%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87%20%DA%AF%DB%8C%D9%85%DB%8C%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20-%20%DA%A9%D8%A7%D9%85%D8%B1%D8%A7%D9%86%20%D8%AD%D8%A7%D8%AA%D9%85%DB%8C){:target="_blank" rel="noopener"}
+- [چهاردهمین اپیزود باشگاه گیمفیکیشن - ارسلان شورابی (کاربرد گیمیفیکیشن در بازاریابی)](https://shenoto.com/album/podcast/122626/%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85%DB%8C%D9%86%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87%20%DA%AF%DB%8C%D9%85%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20-%20%D8%A7%D8%B1%D8%B3%D9%84%D8%A7%D9%86%20%D8%B4%D9%88%D8%B1%D8%A7%D8%A8%DB%8C%20%28%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%20%DA%AF%DB%8C%D9%85%DB%8C%D9%81%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%20%D8%AF%D8%B1%20%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C%29){:target="_blank" rel="noopener"}
 
 ---
 

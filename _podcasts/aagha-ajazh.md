@@ -25,8 +25,9 @@ published: true
 Thoughts of an Unresting Soul
 
 ## تازه‌ترین قسمت‌ها
-
-- [مصاحبه با رادیو زمانه پیرامون اینترنت در ایران و گزارش فریدم هاوس](https://aghaejaze.wordpress.com/2013/10/04/4234/){:target="_blank" rel="noopener"}
+- [ادامه این وبلاگ در سایت نویدار](https://aghaejaze.wordpress.com/2018/08/22/%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%a7%db%8c%d9%86-%d9%88%d8%a8%d9%84%d8%a7%da%af-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d8%aa-%d9%86%d9%88%db%8c%d8%af%d8%a7%d8%b1/){:target="_blank" rel="noopener"}
+- [مصاحبه امروز من با دویچه وله در باره این که چرا ایرانیان مقیم خارج به کشور بازنمی‌گردند و تجربه خود در این باره!](https://aghaejaze.wordpress.com/2015/06/03/dw/){:target="_blank" rel="noopener"}
+- [امشب در برنامه افق در صدای آمریکا در باره امنیت اینترنت و فیلترشکن ها گفتگو داشتیم.](https://aghaejaze.wordpress.com/2015/05/05/%d8%a7%d9%85%d8%b4%d8%a8-%d8%af%d8%b1-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%a7%d9%81%d9%82-%d8%af%d8%b1-%d8%b5%d8%af%d8%a7%db%8c-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d8%a8%d8%a7%d8%b1/){:target="_blank" rel="noopener"}
 
 ---
 

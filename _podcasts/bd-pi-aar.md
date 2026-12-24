@@ -26,10 +26,9 @@ published: true
 اینجا بد پی‌آره. من احمد واحدی هستم و در گفتگو با مهمانانم به بررسی تجارب بد _والبته خوب_ در حوزه روابط‌عمومی می‌پردازمبد پی‌آر را با این شناسه در اینستاگرام و یوتیوب دنبال کنید@badprcast....
 
 ## تازه‌ترین قسمت‌ها
-
+- [Bad PR S3 E1 روابط‌عمومی پوششی](https://youtube.com/@badprcast?si=apIkA6xlXCYu2Ron){:target="_blank" rel="noopener"}
 - [Bad PR S2 E7 ارتباطات داخلی در بحران](https://youtube.com/@badprcast?si=apIkA6xlXCYu2Ron){:target="_blank" rel="noopener"}
 - [Bad PR S2 E6 مسئولیت اجتماعی در بحران](https://youtube.com/@badprcast?si=apIkA6xlXCYu2Ron){:target="_blank" rel="noopener"}
-- [Bad PR S2 E5 مرور بحران میلی](https://youtube.com/@badprcast?si=apIkA6xlXCYu2Ron){:target="_blank" rel="noopener"}
 
 ---
 

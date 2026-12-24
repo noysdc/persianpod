@@ -26,10 +26,9 @@ published: true
 یه پادکست کمدی برای اون لحظه هایی که گفتی: خب از این بدتر نمیشهاینجا ما از گرفتاریها یا لحظات شرم آوری حرف می زنیم که خودمون تجربه اش کردیم.برای حمایت از پادکست رادیو پیمان ،‌ ما رو به دیکران معرفی کنین و اکر دوست دارین حمایت مالی کنین، هر ماه روی لینک زیر بزنین .https://hamibash.com/shirinstyle
 
 ## تازه‌ترین قسمت‌ها
-
 - [محسن کیانی](https://www.spreaker.com/episode/mhsn-kyany--73324292){:target="_blank" rel="noopener"}
 - [محمد زیکساری ۲](https://www.spreaker.com/episode/mhmd-zyksary-2--73167816){:target="_blank" rel="noopener"}
-- [ONLY MUSIC 02](https://www.spreaker.com/episode/only-music-02--73167817){:target="_blank" rel="noopener"}
+- [سروش شاکر](https://www.spreaker.com/episode/srwsh-shakr--73167819){:target="_blank" rel="noopener"}
 
 ---
 

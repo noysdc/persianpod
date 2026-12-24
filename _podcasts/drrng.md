@@ -26,7 +26,6 @@ published: true
 در هر قسمت دُررنگ یک موضوع ساده، بهانه‌ای می‌شه برای گشت و گذار در دنیای فرهنگ و هنر.
 
 ## تازه‌ترین قسمت‌ها
-
 - [آخرین شوخی پشت دیوار چهارم](https://shows.acast.com/dorrang/episodes/6898c5832c2bd3fa2a51949f){:target="_blank" rel="noopener"}
 - [گیره: آینه](https://shows.acast.com/dorrang/episodes/689677c2c6d7c56cdaac91f5){:target="_blank" rel="noopener"}
 - [قویِ خاکستریِ راه راه](https://shows.acast.com/dorrang/episodes/683d77c162f4742d488345ed){:target="_blank" rel="noopener"}

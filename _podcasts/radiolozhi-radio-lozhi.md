@@ -26,10 +26,9 @@ published: true
 radiolozhi17@gmail.com Telegram.me/Radiolozhi Soundcloud.com/Radiolozhi Instagram.com/Radiolozhi Twitter.com/Radiolozhi
 
 ## تازه‌ترین قسمت‌ها
-
-- [پس آن‌گاه زمین...](https://podcasters.spotify.com/pod/show/radiolozhi/episodes/ep-e5h632){:target="_blank" rel="noopener"}
-- [هیچ](https://podcasters.spotify.com/pod/show/radiolozhi/episodes/ep-e5c8mt){:target="_blank" rel="noopener"}
-- [میلادِ مهر](https://anchor.fm/radiolozhi/episodes/ep-e58aqj){:target="_blank" rel="noopener"}
+- [رقصان در آستانه‌ی اجبار](https://podcasters.spotify.com/pod/show/radiolozhi/episodes/ep-e4niht){:target="_blank" rel="noopener"}
+- [حروفِ سفید](https://podcasters.spotify.com/pod/show/radiolozhi/episodes/ep-e4fn5n){:target="_blank" rel="noopener"}
+- [بومِ خیال](https://podcasters.spotify.com/pod/show/radiolozhi/episodes/ep-e3q1nc){:target="_blank" rel="noopener"}
 
 ---
 

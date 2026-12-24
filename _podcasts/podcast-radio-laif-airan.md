@@ -26,10 +26,9 @@ published: true
 رسانه دیداری و شنیداری لایف ایران تی وی به مدیریت علیرضا مرادی www.lifeirantv.com www.instagram.com/lifeirantv https://t.me/lifeirantv https://www.aparat.com/LifeiranTv Email : lifeirantv@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- پادکست لحظه | دلبر
-- مثل آباد | یه خشت هم بزار در دیگ
-- پادکست لحظه | غریبه
+- [پادکست لحظه | دلبر](https://s3.castbox.fm/b0/80/e8/f20d5c4b74a7e9dd11511eaba6.mp3){:target="_blank" rel="noopener"}
+- [مثل آباد | یه خشت هم بزار در دیگ](https://s3.castbox.fm/31/a3/1c/be8707407a94ac2558b0f586f9.mp3){:target="_blank" rel="noopener"}
+- [پادکست لحظه | غریبه](https://s3.castbox.fm/fc/2a/fd/4226f748949928b83d6ce05558.mp3){:target="_blank" rel="noopener"}
 
 ---
 

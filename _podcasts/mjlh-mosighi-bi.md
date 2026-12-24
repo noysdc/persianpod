@@ -25,10 +25,9 @@ published: true
 بهترین موزیک های تاریخ
 
 ## تازه‌ترین قسمت‌ها
-
+- [داستان2: قهرمان جنگ](https://bmusic.wordpress.com/2014/02/14/hero-of-war-rise-against/){:target="_blank" rel="noopener"}
+- [65 سال پیش در چنین روزی…](https://bmusic.wordpress.com/2013/05/26/stevie-nicks/){:target="_blank" rel="noopener"}
 - [داستان1: تامی فضانورد دلتنگ](https://bmusic.wordpress.com/2013/04/18/david-bowie-space-oddity/){:target="_blank" rel="noopener"}
-- [لیست: 5 آهنگ درباره کالیفرنیا](https://bmusic.wordpress.com/2013/03/28/california/){:target="_blank" rel="noopener"}
-- [آیا ‌می‌دانستید؟؟](https://bmusic.wordpress.com/2010/08/17/hawking-pinkfloyd/){:target="_blank" rel="noopener"}
 
 ---
 
