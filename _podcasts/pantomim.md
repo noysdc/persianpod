@@ -26,7 +26,6 @@ published: true
 🎙پادکست 📚کتاب 📻 دکلمه 📕 بوک_بلاگر 🌱✨لباس قدیمی‌ات را بپوش و کتاب جدیدی بخر🌱✨
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل هفتم کتاب صوتی مغازه خودکشی](https://podcasters.spotify.com/pod/show/pantomeem/episodes/ep-e192ab9){:target="_blank" rel="noopener"}
 - [فصل ششم کتاب صوتی مغازه خودکشی](https://podcasters.spotify.com/pod/show/pantomeem/episodes/ep-e192a6v){:target="_blank" rel="noopener"}
 - [فصل پنجم کتاب صوتی مغازه خودکشی](https://podcasters.spotify.com/pod/show/pantomeem/episodes/ep-e192a3d){:target="_blank" rel="noopener"}

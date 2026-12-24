@@ -26,10 +26,9 @@ published: true
 کست فا پادکست فارسی زبانان پادکستی متفاوت تر از آنچه تا کنون شنیده اید
 
 ## تازه‌ترین قسمت‌ها
-
+- [داستان دختران رادیومی](https://podcasters.spotify.com/pod/show/castfa/episodes/ep-e3m2r9v){:target="_blank" rel="noopener"}
+- [داستان ساخت راه آهن ایران](https://podcasters.spotify.com/pod/show/castfa/episodes/ep-e3lugji){:target="_blank" rel="noopener"}
 - [اپیزود بیست - امپراتوری که گوشت انسان میخورد](https://podcasters.spotify.com/pod/show/castfa/episodes/--e2aeam2){:target="_blank" rel="noopener"}
-- [اپیزود نونزده - استفاده ارتش نازی و هیتلر از مواد مخدر](https://podcasters.spotify.com/pod/show/castfa/episodes/--e25v7m8){:target="_blank" rel="noopener"}
-- [اپیزود هجده - بیوگرافی پرفسور فیروز نادری](https://podcasters.spotify.com/pod/show/castfa/episodes/--e25hinq){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 کاغذ و قلم یک پادکست 5 دقیقه ای که آموزش نویسندگی می دهد
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت بیست و دوم](https://AtiSoltani.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88-%d8%af%d9%88%d9%85-%da%a9%d8%a7%d8%ba%d8%b0-%d9%88-%d9%82%d9%84%d9%85/){:target="_blank" rel="noopener"}
-- [قسمت بیست و یکم](https://AtiSoltani.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88-%db%8c%da%a9%d9%85/){:target="_blank" rel="noopener"}
 - [قسمت بیستم کاغذ و قلم](https://AtiSoltani.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa-%d8%a8%db%8c%d8%b3%d8%aa%d9%85-%da%a9%d8%a7%d8%ba%d8%b0-%d9%88-%d9%82%d9%84%d9%85/){:target="_blank" rel="noopener"}
+- [قسمت نوزدهم کاغذ و قلم](https://AtiSoltani.podbean.com/e/%d9%82%d8%b3%d9%85%d8%aa-%d9%86%d9%88%d8%b2%d8%af%d9%87%d9%85-%da%a9%d8%a7%d8%ba%d8%b0-%d9%88-%d9%82%d9%84%d9%85/){:target="_blank" rel="noopener"}
+- [قسمت هجدهم کاغذ و قلم](https://AtiSoltani.podbean.com/e/%d9%87%da%98%d8%af%d9%87%d9%85%db%8c%d9%86-%d9%82%d8%b3%d9%85%d8%aa-%da%a9%d8%a7%d8%ba%d8%b0-%d9%88-%d9%82%d9%84%d9%85/){:target="_blank" rel="noopener"}
 
 ---
 

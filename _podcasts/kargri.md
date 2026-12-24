@@ -23,10 +23,9 @@ published: true
 # کارگری
 
 ## تازه‌ترین قسمت‌ها
-
-- [اخبار و اعتراضات کارگری ٢۴ اردیبهشت١۴٠٠ تهیه و اجراء از؛ امیر جواهری لنگرودى](https://www.radiofarhang.nu/archive/35118.htm){:target="_blank" rel="noopener"}
-- [اخبار و اعتراضات کارگری ٢ اردیبهشت١۴٠٠ تهیه و اجراء از؛ امیر جواهری لنگرودى](https://www.radiofarhang.nu/archive/34858.htm){:target="_blank" rel="noopener"}
-- [اخبار و اعتراضات کارگری جمعه ١٣ فروردین١۴٠٠ تهیه و اجراء از؛ امیر جواهری لنگرودى](https://www.radiofarhang.nu/archive/34636.htm){:target="_blank" rel="noopener"}
+- [کانون نویسندگان ایران در آستانه روز جهانی کارگر خواستار آزادی همه‌‌ کارگران و فعالان کارگری زندانی شد](https://www.radiofarhang.nu/archive/42533.htm){:target="_blank" rel="noopener"}
+- [یادداشت کارگری هفته، به استقبال اول ماه مه ۱۴۰۱ بشتابیم! (بخش پنجم) امیرجواهری لنگرودی](https://www.radiofarhang.nu/archive/38441.htm){:target="_blank" rel="noopener"}
+- [امیر جواهری لنگرودی :  یادداشت کارگری هفته : به استقبال اول ماه مه ۱۴۰۱ بشتابیم! (بخش چهارم)](https://www.radiofarhang.nu/archive/38381.htm){:target="_blank" rel="noopener"}
 
 ---
 

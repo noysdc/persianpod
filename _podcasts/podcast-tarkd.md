@@ -25,10 +25,9 @@ published: true
 روایتی متفاوت از تاریخ معاصر
 
 ## تازه‌ترین قسمت‌ها
-
-- اپیزود 20: ضربه دوم
-- اپیزود 19: نفوذی مقرب
-- اپیزود 18: مرد سایه - قسمت دوم
+- [اپیزود 20: ضربه دوم](https://s3.castbox.fm/99/4d/13/5249e44d279ba47eaa63d4ec9e.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 19: نفوذی مقرب](https://s3.castbox.fm/b7/68/bf/f65447499db9679c40f9e29c9a.mp3){:target="_blank" rel="noopener"}
+- [اپیزود 18: مرد سایه - قسمت دوم](https://s3.castbox.fm/cc/9c/86/ca8d304c88b4199b92a87f2235.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 instagram : rezamelody.irwebsite : www.rezamelody.irtelegram channel : rezamelodyir
 
 ## تازه‌ترین قسمت‌ها
-
-- [شب هفتم - حضرت علی اصغر (ع)](https://anchor.fm/radiomelody/episodes/--e15v19e){:target="_blank" rel="noopener"}
-- [شب سوم حضرت رقیه (س)](https://anchor.fm/radiomelody/episodes/ep-e15pcv1){:target="_blank" rel="noopener"}
-- [شب دوم محرم 1400](https://anchor.fm/radiomelody/episodes/1400-e15nlh8){:target="_blank" rel="noopener"}
+- [شب هفتم - حضرت علی اصغر (ع)](https://podcasters.spotify.com/pod/show/radiomelody/episodes/--e15v19e){:target="_blank" rel="noopener"}
+- [شب سوم حضرت رقیه (س)](https://podcasters.spotify.com/pod/show/radiomelody/episodes/ep-e15pcv1){:target="_blank" rel="noopener"}
+- [شب دوم محرم 1400](https://podcasters.spotify.com/pod/show/radiomelody/episodes/1400-e15nlh8){:target="_blank" rel="noopener"}
 
 ---
 

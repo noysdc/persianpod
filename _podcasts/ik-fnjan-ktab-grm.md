@@ -25,10 +25,9 @@ published: true
 با هم یک فنجان کتاب گرم بنوشیم!
 
 ## تازه‌ترین قسمت‌ها
-
-- [#ویل_دورانت](https://anchor.fm/firdavs-azam/episodes/_-e19op5i){:target="_blank" rel="noopener"}
-- [جنایت و مکافات](https://anchor.fm/firdavs-azam/episodes/ep-e19jsvb){:target="_blank" rel="noopener"}
-- [ناپلئون هیل](https://anchor.fm/firdavs-azam/episodes/ep-e19ibsh){:target="_blank" rel="noopener"}
+- [#ویل_دورانت](https://podcasters.spotify.com/pod/show/firdavs-azam/episodes/_-e19op5i){:target="_blank" rel="noopener"}
+- [جنایت و مکافات](https://podcasters.spotify.com/pod/show/firdavs-azam/episodes/ep-e19jsvb){:target="_blank" rel="noopener"}
+- [ناپلئون هیل](https://podcasters.spotify.com/pod/show/firdavs-azam/episodes/ep-e19ibsh){:target="_blank" rel="noopener"}
 
 ---
 

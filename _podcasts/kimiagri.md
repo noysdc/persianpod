@@ -25,10 +25,9 @@ published: true
 کیمیاگری به زبان فارسی
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست کیمیاگری و تاروت](https://anchor.fm/maryam-kia/episodes/ep-e1c2u9a){:target="_blank" rel="noopener"}
-- [پادکست کیمیاگری و تاروت](https://anchor.fm/maryam-kia/episodes/ep-e1c2u8h){:target="_blank" rel="noopener"}
-- [پادکست کیمیاگری و تاروت](https://anchor.fm/maryam-kia/episodes/ep-e1c2u7p){:target="_blank" rel="noopener"}
+- [داستان‌های روزمره انقلاب زنانه ایران](https://podcasters.spotify.com/pod/show/maryam-kia/episodes/ep-e1quh9t){:target="_blank" rel="noopener"}
+- [داستان‌های روزمره انقلاب زنانه ایران](https://podcasters.spotify.com/pod/show/maryam-kia/episodes/ep-e1quh8m){:target="_blank" rel="noopener"}
+- [داستان‌های روزمره انقلاب زنانه ایران](https://podcasters.spotify.com/pod/show/maryam-kia/episodes/ep-e1quh4g){:target="_blank" rel="noopener"}
 
 ---
 

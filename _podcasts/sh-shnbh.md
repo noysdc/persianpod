@@ -27,10 +27,9 @@ published: true
 سه شنبه ها هم قدم با میچ به عیادت موری میریم...
 
 ## تازه‌ترین قسمت‌ها
-
-- پایان خدمت
-- اپیزود شش/ جادوی دینامیت
-- اپیزود پنج/ چیست دریا...؟!
+- [پایان خدمت](https://shenoto.com/album/podcast/56569/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA){:target="_blank" rel="noopener"}
+- [اپیزود شش/ جادوی دینامیت](https://shenoto.com/album/podcast/55827/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D8%B4%D8%B4/%20%D8%AC%D8%A7%D8%AF%D9%88%DB%8C%20%D8%AF%DB%8C%D9%86%D8%A7%D9%85%DB%8C%D8%AA){:target="_blank" rel="noopener"}
+- [اپیزود پنج/ چیست دریا؟!](https://shenoto.com/album/podcast/55081/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D9%BE%D9%86%D8%AC/%20%DA%86%DB%8C%D8%B3%D8%AA%20%D8%AF%D8%B1%DB%8C%D8%A7%D8%9F!){:target="_blank" rel="noopener"}
 
 ---
 

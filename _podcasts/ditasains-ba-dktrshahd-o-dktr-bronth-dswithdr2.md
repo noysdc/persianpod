@@ -26,7 +26,6 @@ published: true
 پادکستی در مورد جوانب مختلف دیتاساینس Podcast about various aspects of data science
 
 ## تازه‌ترین قسمت‌ها
-
 - [دیتاساینس، دیتاساینتیست و علی‍‍‍‍‍‍‍‍‍‍‍ّت با مهندس فاطمه نجفی](https://podcasters.spotify.com/pod/show/dr-ali-shahed/episodes/ep-e223iqo){:target="_blank" rel="noopener"}
 - [دیتاساینس با دکتر شاهد و دکتر برونته: دکتر عمار ملکی بنیانگذار موسسه نظرسنجی گمان](https://podcasters.spotify.com/pod/show/dr-ali-shahed/episodes/ep-e20ktfn){:target="_blank" rel="noopener"}
 - [Data Science with Dr. Shahed and Dr. Bronthe: Precision Medicine and AI with Dr. Babak Rasolzadeh](https://podcasters.spotify.com/pod/show/dr-ali-shahed/episodes/Data-Science-with-Dr--Shahed-and-Dr--Bronthe-Precision-Medicine-and-AI-with-Dr--Babak-Rasolzadeh-e209ngb){:target="_blank" rel="noopener"}
