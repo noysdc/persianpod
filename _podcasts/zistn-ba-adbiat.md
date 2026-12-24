@@ -28,9 +28,9 @@ published: true
 در این خانه واژه‌ها را نفس می‌کشیم، زیر باران شعر خیس می‌شویم. اینجا سرزمین ترانه و شعر است، همراه ما شوید تا در هوای ادبیات فارسی نفسی تازه کنیم. پادکست عبدالجبار کاکایی و زیستن با شعر و ادبیات.حتما با فیلترشکن بشنوید..صفحه ما در یوتیوب:https://www.youtube.com/@ajkakaei .حمایت مالی و تبلیغات:kakaei.contact@gmail.comBecome a supporter of this podcast: https://www.spreaker.com/podcast/zystn-ba-adbyat-bdaljbar-kakayy--7232940/support.
 
 ## تازه‌ترین قسمت‌ها
+- [ادعای شگفت بایزید بسطامی | مثنوی معنوی مولانا](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/92a1b25f-0f58-449b-8537-d02a4770e8d0/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [غزل گفتی و در سفتی | شرح غزلیات حافظ | الا یا ایها الساقی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/be4397f5-1a24-4742-906f-4c5558d8a386/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [گره گشای | پروین اعتصامی](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/689ad071-3301-4be8-a2f1-423fb764e8d0/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [خرید و فروش | مثنوی معنوی | مولانا](https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/89972c76-91f2-434d-ae1a-ec2fe31a399c/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
