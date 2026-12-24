@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [رضا براهنی | ستایش (دست‌هایی شبیه بوسه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47672059-d191-4135-b6aa-1c1e3690d7a8/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [منوچهر آتشی | سینه‌سرخ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/deaa1c8f-bf1f-4e54-9b88-ea04b4d07103/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [سعدی | اگر تو فارغی از حال دوستان یارا](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/430ab8d5-9388-46a4-90b5-99734fb894fe/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [نیما یوشیج | وقت است | صدای احمد کیایی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5599240d-18e4-4a93-a3b6-3b7b419f607c/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [خسرو گلسرخی | ای سرزمین من](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/12af6e2f-5c0f-41a0-b95d-d488c7cc5d6f/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
