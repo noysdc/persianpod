@@ -191,10 +191,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
-  "drs-gftarhai-ghraan": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://s3.ir-thr-at1.arvanstorage.com/podcasts-quran/rt-quran.rss"
-  },
   "farks-ba-aitska": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/itscabrokers/feed.xml"
@@ -215,12 +211,8 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://falsafidan.com/feed/"
   },
-  "frdai-aghtsad": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4"
-  },
   "galri-film": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
   "ghabcast-ghab-kst": {
@@ -234,14 +226,6 @@
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "ghsh-o-tranh-kodkanh": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://zarafeyejadooyi.com/category/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86/feed/"
-  },
-  "han": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://rss.audiyacreators.one/cmispceibuk0wxtn1k1lx"
   },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -415,10 +399,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
   },
-  "podcast-farsi-hlghh-hai-mfghodh": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://missedlinkspodcast.com/?feed=podcast"
-  },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
@@ -586,10 +566,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "shlmchh": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
