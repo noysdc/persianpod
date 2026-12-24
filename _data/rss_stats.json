@@ -44331,8 +44331,8 @@
       0,
       0,
       0,
-      7,
-      6,
+      8,
+      5,
       1,
       1,
       1,
@@ -69008,7 +69008,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 774,
-    "eps_365": 595,
+    "eps_365": 594,
     "eps_90": 221,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -72327,8 +72327,8 @@
       0,
       0,
       0,
-      19,
-      15,
+      20,
+      14,
       0,
       0,
       0,
@@ -153650,9 +153650,9 @@
       0,
       0,
       1,
+      31,
       30,
-      30,
-      25
+      24
     ],
     "status": "active"
   },
@@ -172809,17 +172809,22 @@
     "avg_length": 33,
     "episodes": 600,
     "eps_365": 261,
-    "eps_90": 64,
-    "first_at": "2024-09-05",
+    "eps_90": 65,
+    "first_at": "2024-09-08",
     "first_year": 1403,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0034-bo9SVtYW",
-    "last_title": "پیدایش ۱۵: ۱ تا ۱۷",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0035-_ccEzl8Y",
+    "last_title": "پیدایش ۱۶: ۱ تا ۱۶",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/affe1eeb-94b1-4ec7-94e0-afeb50751eb6/group-item/cedacfc6-4468-444d-b379-e44457081ab4/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-24T20:30:00Z",
+        "t": "پیدایش ۱۶: ۱ تا ۱۶"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/bd37528e-9c44-4139-ae43-443cc450e6b1/group-item/ec56e147-b1d7-463f-bfb6-afcb020f7245/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-23T20:30:00Z",
@@ -172854,14 +172859,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/5328998c-97c1-4fa2-807d-a7abca4146f2/group-item/48b334f4-6e1d-461f-8f38-992793145edd/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-15T20:30:00Z",
         "t": "پیدایش ۹: ۱۸ تا ۲۹ و ۱۰: ۱ تا ۳۲"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/438a5372-2f5e-4ac8-8f98-450e28e1ede8/group-item/89a2d64e-0559-4771-94d1-a6a22bb685a1/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-12-14T20:30:00Z",
-        "t": "پیدایش ۹: ۱ تا ۱۷"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0035-_ccEzl8Y",
+        "title": "پیدایش ۱۶: ۱ تا ۱۶"
+      },
       {
         "at": "2026-12-23T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0034-bo9SVtYW",
@@ -172871,24 +172876,19 @@
         "at": "2026-12-22T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0033-g0xPMOU_",
         "title": "پیدایش ۱۴: ۱ تا ۲۴"
-      },
-      {
-        "at": "2026-12-21T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0032-_3M10new",
-        "title": "پیدایش ۱۳: ۱ تا ۱۸"
       }
     ],
     "recent_30d": [
       22,
+      21,
+      21,
+      22,
       22,
       20,
       22,
       22,
       21,
       21,
-      22,
-      22,
-      20,
       22,
       22
     ],
