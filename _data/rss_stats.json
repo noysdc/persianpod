@@ -12692,8 +12692,8 @@
       2,
       0,
       6,
-      6,
-      4,
+      7,
+      3,
       0,
       0,
       0
@@ -102522,7 +102522,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -120142,8 +120142,8 @@
       0,
       1,
       2,
-      0,
-      2,
+      1,
+      1,
       1,
       2,
       0
@@ -145992,21 +145992,27 @@
     "status": "stopped"
   },
   "radiocrime-padkst-jnaii-radio-kraim": {
-    "avg_gap_days": 5.8,
-    "avg_length": 53,
-    "episodes": 99,
-    "eps_365": 37,
-    "eps_90": 26,
+    "avg_gap_days": 5.7,
+    "avg_length": 52,
+    "episodes": 100,
+    "eps_365": 38,
+    "eps_90": 27,
     "first_at": "2024-07-04",
     "first_year": 1403,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T16:40:19Z",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T16:00:13Z",
     "last_link": "https://radiocrimepodcast.com/",
-    "last_title": "تنها بازمانده یک جنایت خانوادگی؛ داستان فالون فیناچی",
+    "last_title": "آخرین دفاع لوئیجی منجیونی در دادگاه | خانواده برایان تامپسون چه گفتند؟",
     "max_length": 82,
     "median_length": 17,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b2d418db5c6cfcf8e8a8a89/media.mp3",
+        "at": "2026-12-24T16:00:13Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1798128001850-ca2e3692-493a-4dec-bb1a-975d86e0277a.jpeg",
+        "t": "آخرین دفاع لوئیجی منجیونی در دادگاه | خانواده برایان تامپسون چه گفتند؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b295672b6eab462d180063e/media.mp3",
         "at": "2026-12-21T16:40:19Z",
@@ -146048,15 +146054,15 @@
         "at": "2026-12-07T15:30:00Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796488492414-df35ecd9-a639-43c5-befb-b686b3955979.jpeg",
         "t": "قتل در خانه؛ یک شاهد ۱۴ ساله همه‌چیز را دید"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6683f24d4cb273e461378fc6/e/6b118d42b86ddb184e0cc7fb/media.mp3",
-        "at": "2026-12-03T15:39:46Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1796312128074-b5080d2a-a048-4d4c-92d5-013a0d00bedc.jpeg",
-        "t": "۱۶ سال فاصله بین دو جنایت؛ آیا ارنست پاین راز یک قتل قدیمی را پنهان می‌کرد؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T16:00:13Z",
+        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1798128001850-ca2e3692-493a-4dec-bb1a-975d86e0277a.jpeg",
+        "link": "https://radiocrimepodcast.com/",
+        "title": "آخرین دفاع لوئیجی منجیونی در دادگاه | خانواده برایان تامپسون چه گفتند؟"
+      },
       {
         "at": "2026-12-21T16:40:19Z",
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1797871097660-ede5301e-c0bf-439d-9cc2-d0c3172b70b8.jpeg",
@@ -146068,12 +146074,6 @@
         "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1797870604945-7102ecb1-bf9d-4c2d-862f-be4db54a074e.jpeg",
         "link": "https://radiocrimepodcast.com/",
         "title": "«هرگز آزادشان نکنید!» درخواست فرزندان روبی فرانکه"
-      },
-      {
-        "at": "2026-12-17T17:17:42Z",
-        "i": "https://assets.pippa.io/shows/6683f24d4cb273e461378fc6/1797527838243-334d8107-55c5-4a44-8270-276c9828bed6.jpeg",
-        "link": "https://radiocrimepodcast.com/",
-        "title": "۲۰ دقیقه در جهنم؛ حمله وحشیانه به یک پزشک"
       }
     ],
     "recent_30d": [
@@ -146088,7 +146088,7 @@
       3,
       6,
       9,
-      11
+      12
     ],
     "status": "active"
   },
@@ -146473,8 +146473,8 @@
       0,
       16,
       6,
-      6,
-      4,
+      7,
+      3,
       12,
       1,
       13,
@@ -169939,8 +169939,8 @@
       5,
       4,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
