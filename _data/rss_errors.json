@@ -187,10 +187,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
-  "drs-gftarhai-ghraan": {
-    "error": "RuntimeError: HTTP 502 (Bad Gateway) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://s3.ir-thr-at1.arvanstorage.com/podcasts-quran/rt-quran.rss"
-  },
   "farks-ba-aitska": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/itscabrokers/feed.xml"
@@ -226,10 +222,6 @@
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "ghsh-o-tranh-kodkanh": {
-    "error": "RuntimeError: HTTP 504 (Gateway Time-out) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://zarafeyejadooyi.com/category/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86/feed/"
   },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -298,6 +290,10 @@
   "lzt-dniai-ktab": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
+  },
+  "mah-dr-aab": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://feed.podbean.com/mozhdehehsani/feed.xml"
   },
   "malino": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -439,6 +435,10 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://host.podkadeh.com/XML/sorkhabi.xml"
   },
+  "podcast-tngbar": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://tehranpodcast.ir/category/tangbarpodcast/feed/"
+  },
   "podcast-zist-ngah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/zistnegah/feed/"
@@ -542,6 +542,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shlmchh": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3-%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%ac%d9%86%da%af%db%8c/%d8%b4%d9%84%d9%85%da%86%d9%87/feed/"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",

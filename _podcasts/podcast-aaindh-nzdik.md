@@ -26,7 +26,6 @@ published: true
 در هر اپیزود پادکست آینده نزدیک درباره یک تکنولوژی یا اختراع صحبت می‌کنیم که ممکنه در آینده نزدیک زندگی ما انسان‌ها رو تحت تاثیر خودش بذاره
 
 ## تازه‌ترین قسمت‌ها
-
 - [نوزده | تولد مصنوعی](https://nearfuturepod.podbean.com/e/%d9%86%d9%88%d8%b2%d8%af%d9%87-%d8%aa%d9%88%d9%84%d8%af-%d9%85%d8%b5%d9%86%d9%88%d8%b9%db%8c/){:target="_blank" rel="noopener"}
 - [هجده | آجرهایی که نور می‌تابند](https://nearfuturepod.podbean.com/e/%d9%87%d8%ac%d8%af%d9%87%d8%a2%d8%ac%d8%b1%d9%87%d8%a7%db%8c%db%8c-%da%a9%d9%87-%d9%86%d9%88%d8%b1%d9%85%db%8c%e2%80%8c%d8%aa%d8%a7%d8%a8%d9%86%d8%af/){:target="_blank" rel="noopener"}
 - [هفده | زیرسایه ماموت‌ها](https://nearfuturepod.podbean.com/e/%d9%87%d9%81%d8%af%d9%87-%d8%b2%db%8c%d8%b1%d8%b3%d8%a7%db%8c%d9%87-%d9%85%d8%a7%d9%85%d9%88%d8%aa%e2%80%8c%d9%87%d8%a7/){:target="_blank" rel="noopener"}

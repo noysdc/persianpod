@@ -26,10 +26,9 @@ published: true
 هاکی روی یخ
 
 ## تازه‌ترین قسمت‌ها
-
-- [خطا در بازی هاکی روی یخ](https://anchor.fm/atiyeh-rezaee/episodes/ep-e1nbv6g){:target="_blank" rel="noopener"}
-- [خطا در بازی هاکی روی یخ (۲)](https://anchor.fm/atiyeh-rezaee/episodes/ep-e1mel3m){:target="_blank" rel="noopener"}
-- [خطا در بازی هاکی روی یخ](https://anchor.fm/atiyeh-rezaee/episodes/ep-e1kof2u){:target="_blank" rel="noopener"}
+- [اپیزود ۱ ( فصل سوم)](https://podcasters.spotify.com/pod/show/atiyeh-rezaee/episodes/ep-e2kq4b5){:target="_blank" rel="noopener"}
+- [خطا در بازی هاکی روی یخ](https://podcasters.spotify.com/pod/show/atiyeh-rezaee/episodes/ep-e1nbv6g){:target="_blank" rel="noopener"}
+- [خطا در بازی هاکی روی یخ (۲)](https://podcasters.spotify.com/pod/show/atiyeh-rezaee/episodes/ep-e1mel3m){:target="_blank" rel="noopener"}
 
 ---
 
