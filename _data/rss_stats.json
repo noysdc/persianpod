@@ -37736,12 +37736,12 @@
       0,
       0,
       0,
-      4,
       5,
+      4,
       2,
       2,
-      1,
-      3
+      2,
+      2
     ],
     "status": "active"
   },
@@ -56789,8 +56789,8 @@
       5,
       5,
       16,
-      5,
-      12,
+      6,
+      11,
       6
     ],
     "status": "active"
@@ -64476,8 +64476,8 @@
       5,
       4,
       5,
-      5,
-      7,
+      6,
+      6,
       3,
       6,
       6,
@@ -89343,19 +89343,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 35,
-    "episodes": 405,
+    "episodes": 406,
     "eps_365": 206,
-    "eps_90": 89,
+    "eps_90": 90,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T06:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/xas405",
-    "last_title": "بازپخش اپیزود ویژه: کریسمس",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T01:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/31405",
+    "last_title": "پنجشنبه 3 دی 1405",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2c733a9c7c2acf24cf864b/media.mp3",
+        "at": "2026-12-24T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1798075130744-953bfeba-4972-4cb3-ab47-68c345690b3e.jpeg",
+        "t": "پنجشنبه 3 دی 1405"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2aa2179c2c4283e7bb975a/media.mp3",
         "at": "2026-12-23T06:30:00Z",
@@ -89397,15 +89403,15 @@
         "at": "2026-12-17T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797455964327-2b2fbd3c-9243-4e26-b420-bb80d6e064e8.jpeg",
         "t": "پنجشنبه 26 آذر 1405"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b21c2e769e72c235a58153c/media.mp3",
-        "at": "2026-12-16T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797374530048-6c83ffbf-4999-486d-a4f9-17cfe7423471.jpeg",
-        "t": "چهارشنبه 25 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1798075130744-953bfeba-4972-4cb3-ab47-68c345690b3e.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/31405",
+        "title": "پنجشنبه 3 دی 1405"
+      },
       {
         "at": "2026-12-23T06:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797956042324-7b09c929-2c68-4998-81bf-443d0533557f.jpeg",
@@ -89417,25 +89423,19 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797875775244-aa32a8c5-c772-4097-8a99-a86e11896bd1.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/1-1405dey",
         "title": "سه شنبه 1 دی 1405"
-      },
-      {
-        "at": "2026-12-21T14:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797274586246-ffc0a5c6-6291-4ad4-a9fe-a385d943b7a0.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/relaz",
-        "title": "بازپخش اپیزود ویژه: یلدا"
       }
     ],
     "recent_30d": [
-      9,
+      8,
       14,
       1,
       0,
       0,
-      15,
-      22,
+      16,
+      21,
       23,
       29,
-      28,
+      29,
       30,
       31
     ],
@@ -106817,10 +106817,10 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 10.6,
+    "avg_gap_days": 10.8,
     "avg_length": 44,
     "episodes": 249,
-    "eps_365": 35,
+    "eps_365": 34,
     "eps_90": 24,
     "first_at": "2019-07-06",
     "first_year": 1398,
@@ -111185,8 +111185,8 @@
       0,
       0,
       2,
-      2,
       3,
+      2,
       2,
       2,
       3,
@@ -143922,8 +143922,8 @@
       2,
       8,
       12,
-      0,
-      14,
+      1,
+      13,
       7,
       1,
       0
