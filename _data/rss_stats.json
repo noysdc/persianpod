@@ -84883,8 +84883,8 @@
       0,
       0,
       5,
-      13,
-      18,
+      14,
+      17,
       19,
       1,
       31,
@@ -136811,21 +136811,27 @@
     "status": "active"
   },
   "radio-ghsh-kodk": {
-    "avg_gap_days": 9.1,
+    "avg_gap_days": 8.7,
     "avg_length": 8,
     "episodes": 259,
-    "eps_365": 21,
-    "eps_90": 19,
+    "eps_365": 22,
+    "eps_90": 20,
     "first_at": "2018-07-17",
     "first_year": 1397,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T17:00:09Z",
-    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/54a52e80-e1f4-466c-abf7-5306ba7e2826/play.mp3?v=1",
-    "last_title": "دندون باید برق بزنه- قصه های صوتی کودکانه",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T17:00:10Z",
+    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/d6a03d1d-b05d-4c15-a529-151ba7776ea5/play.mp3?v=1",
+    "last_title": "خانه تکانی خال خالی عنکبوت",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/d6a03d1d-b05d-4c15-a529-151ba7776ea5/play.mp3?v=1",
+        "at": "2026-12-24T17:00:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/d6a03d1d-b05d-4c15-a529-151ba7776ea5/artwork.jpg?v=1",
+        "t": "خانه تکانی خال خالی عنکبوت"
+      },
       {
         "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/54a52e80-e1f4-466c-abf7-5306ba7e2826/play.mp3?v=1",
         "at": "2026-12-23T17:00:09Z",
@@ -136867,15 +136873,15 @@
         "at": "2026-12-19T15:45:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/200ac7fa-bce2-4569-a2ee-f39b34ca03a6/artwork.jpg?v=1",
         "t": "لوبیای من"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/9edfab6d-c18f-41dc-ae3f-46be967274dc/play.mp3?v=1",
-        "at": "2026-12-19T15:44:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/9edfab6d-c18f-41dc-ae3f-46be967274dc/artwork.jpg?v=1",
-        "t": "گلفروشی اکبر آقا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T17:00:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/d6a03d1d-b05d-4c15-a529-151ba7776ea5/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/d6a03d1d-b05d-4c15-a529-151ba7776ea5/play.mp3?v=1",
+        "title": "خانه تکانی خال خالی عنکبوت"
+      },
       {
         "at": "2026-12-23T17:00:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/54a52e80-e1f4-466c-abf7-5306ba7e2826/artwork.jpg?v=1",
@@ -136887,12 +136893,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/01866029-926d-427d-be1c-8c8961076357/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/01866029-926d-427d-be1c-8c8961076357/play.mp3?v=1",
         "title": "باربد و بنیتا کوچولو"
-      },
-      {
-        "at": "2026-12-21T17:00:09Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/f56621be-e67f-4702-acca-d83488791a6f/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/f56621be-e67f-4702-acca-d83488791a6f/play.mp3?v=1",
-        "title": "ماهی کوچولو وماه_قصه کودکانه صوتی"
       }
     ],
     "recent_30d": [
@@ -136907,7 +136907,7 @@
       0,
       0,
       0,
-      19
+      20
     ],
     "status": "active"
   },
