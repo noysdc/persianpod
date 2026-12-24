@@ -591,6 +591,17 @@
    "model": "gemini-3.6-flash",
    "result": "fixed"
   },
+  "airan-haki-tim": {
+   "attempts": 0,
+   "block_hash": "12eff289efb62283",
+   "error": "",
+   "fp": "b4e1809670307c3e",
+   "last_result": "fixed",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "airanm": {
    "attempts": 0,
    "block_hash": "330bfe572a1106c5",
@@ -2203,6 +2214,17 @@
    "last_why": "5 بخش",
    "model": ""
   },
+  "havadar-hoadar": {
+   "attempts": 0,
+   "block_hash": "ebe5d5c251a01ec4",
+   "error": "",
+   "fp": "317d1f7d0dbe8c09",
+   "last_result": "fixed",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: کمتردیده، هیاهوهای",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "hfdh-hftad-o-shsh-1776": {
    "attempts": 0,
    "block_hash": "1038d11e12b327ae",
@@ -2552,6 +2574,17 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 5 ← 1)؛ بازبینی 2: اعمال شد (موارد مشکوک 1 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "ketab-dastani-ktab-dastani": {
+   "attempts": 0,
+   "block_hash": "0fc76286843224a8",
+   "error": "",
+   "fp": "118ded32fde3e2f0",
+   "last_result": "fixed",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: نظیرش، دختری جوان",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "khaharaneh-khoahranh": {
    "attempts": 1,
@@ -3322,6 +3355,14 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 8 ← 5)؛ بازبینی 2: اعمال شد (موارد مشکوک 5 ← 5)؛ 🧹 حذف خودکار جمله‌های دارای: وابستگانشان، وکارشان، زنبورداری، مشابهی، کند ",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "mah-dr-aab": {
+   "attempts": 1,
+   "error": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "result": "fetch_error"
   },
   "majrai-mshroth": {
    "block_hash": "c17dcd2584d5c5dd",
@@ -4266,6 +4307,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "podcast-aaindh-nzdik": {
+   "attempts": 0,
+   "block_hash": "27377ac5d8601cdd",
+   "error": "",
+   "fp": "fd662ee17790128b",
+   "last_result": "fixed",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "2 بخش | مدل: gemini-3.8-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: موادی، نشریاتی، فوربز",
+   "model": "gemini-3.8-flash",
+   "result": "fixed"
+  },
   "podcast-aamozh-hai-no": {
    "attempts": 0,
    "block_hash": "fe5388acc143f453",
@@ -4909,6 +4961,17 @@
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: گشاید، دودمان، پسین، تمامی قسمت",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "podcast-hm-zn": {
+   "attempts": 0,
+   "block_hash": "455df80907a33fba",
+   "error": "",
+   "fp": "b1c7c91f28e5e41b",
+   "last_result": "updated",
+   "last_run": "2026-12-24T09:19:40Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 0)",
+   "model": "gemini-3.5-flash-lite",
+   "result": "updated"
   },
   "podcast-hsht-ktab-shrab-sphri": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
@@ -7551,6 +7614,9 @@
   }
  },
  "queue": [
+  "podcast-tahrh-ghrh-alain",
+  "podcast-tngbar",
+  "shlmchh",
   "aamozsh-frosh-dr-aamazon",
   "aamozsh-ghrayt",
   "aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla",
@@ -8894,6 +8960,7 @@
   "aakhr-shb-ba-roh",
   "aamozsh-aalmani-ba-doich-kst",
   "aamozsh-blak-chin-o-kripto-ha",
-  "aamozsh-fransh-ba-mstfi-shalchi"
+  "aamozsh-fransh-ba-mstfi-shalchi",
+  "mah-dr-aab"
  ]
 }
