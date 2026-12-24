@@ -1,0 +1,39 @@
+---
+title: "پادکست تارکد"
+title_en: ""
+slug: "podcast-tarkd"
+description: "روایتی متفاوت از تاریخ معاصر"
+category: "تاریخ"
+subcategories: ["تاریخ معاصر"]
+tags: ["تاریخ","تاریخ معاصر"]
+status: "متوقف شده"
+language: "فارسی"
+creator: "Tarcode"
+episode_count: 20
+logo: "/assets/img/podcasts/podcast-tarkd.webp"
+rss: "https://rss.castbox.fm/everest/efd07284833a4bff8bb5e4d927ddccaa.xml"
+pi_id: 2493784
+source: "podcastindex"
+ai_category: true
+auto_imported: true
+reviewed: true
+published: true
+---
+
+# پادکست تارکد
+
+روایتی متفاوت از تاریخ معاصر
+
+## تازه‌ترین قسمت‌ها
+
+- اپیزود 20: ضربه دوم
+- اپیزود 19: نفوذی مقرب
+- اپیزود 18: مرد سایه - قسمت دوم
+
+---
+
+## لینک‌های مرتبط و ارتباطات
+
+- [فید RSS](https://rss.castbox.fm/everest/efd07284833a4bff8bb5e4d927ddccaa.xml){:target="_blank" rel="noopener"}
+
+> این صفحه بر اساس اطلاعات عمومی منتشرشده‌ی پادکست شما (فید RSS) تهیه شده است. اگر صاحب یا نماینده‌ی این پادکست هستید، خوشحال می‌شویم با تکمیل [فرم معرفی پادکست](https://persianpod.ir/form/) به کامل‌تر و دقیق‌تر شدن این صفحه کمک کنید. برای هرگونه اصلاح، تکمیل یا حذف صفحه هم می‌توانید به contact@persianpod.ir پیام بدهید.
