@@ -51771,8 +51771,8 @@
       1,
       1,
       1,
-      0,
-      2,
+      1,
+      1,
       1,
       1,
       2,
@@ -137584,8 +137584,8 @@
       0,
       0,
       0,
-      15,
-      9,
+      16,
+      8,
       2,
       2,
       8,
@@ -170063,20 +170063,26 @@
   },
   "tmrin-mditishn": {
     "avg_gap_days": 1.4,
-    "avg_length": 22,
+    "avg_length": 21,
     "episodes": 466,
     "eps_365": 260,
     "eps_90": 94,
     "first_at": "2024-08-22",
     "first_year": 1403,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T14:30:00Z",
-    "last_link": "https://youtu.be/ODvrSDUqIL0",
-    "last_title": "مدیتیشن عصرگاهی بازگشت به حضور 🌅مدیتیشن",
+    "last": "1405/10/03",
+    "last_at": "2026-12-24T07:37:43Z",
+    "last_link": "https://shows.acast.com/tamrinemeditation/episodes/6ab81611079b46c819469a0a",
+    "last_title": "مدیتیشن |مدیتیشن عمیق برای پاکسازی روح، سرزندگی",
     "max_length": 99,
     "median_length": 12,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6ab81611079b46c819469a0a/media.mp3",
+        "at": "2026-12-24T07:37:43Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1798097851134-289e1bda-06f4-4a10-997e-8e9e55802c7e.jpeg",
+        "t": "مدیتیشن |مدیتیشن عمیق برای پاکسازی روح، سرزندگی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b2b941583f1f99f6476e17a/media.mp3",
         "at": "2026-12-23T14:30:00Z",
@@ -170118,15 +170124,15 @@
         "at": "2026-12-17T00:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796478460357-aac1aa6f-33b4-4bff-9f20-d653fcd64afe.jpeg",
         "t": "جملات تاکیدی شروع روز و دریافت انرژی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/692001c0087c4173ab4d08ba/e/6b1ac7ccdd5caa0f5c97b9cd/media.mp3",
-        "at": "2026-12-15T08:48:33Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1796917186305-595adeef-534b-4f9f-be00-7e3e96f8c211.jpeg",
-        "t": "جملات تاکیدی صبحگاهی میانه آذر ❄️🤍 | استقبال از زمستان با عشق، آرامش و فراوانی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-24T07:37:43Z",
+        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1798097851134-289e1bda-06f4-4a10-997e-8e9e55802c7e.jpeg",
+        "link": "https://shows.acast.com/tamrinemeditation/episodes/6ab81611079b46c819469a0a",
+        "title": "مدیتیشن |مدیتیشن عمیق برای پاکسازی روح، سرزندگی"
+      },
       {
         "at": "2026-12-23T14:30:00Z",
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1798018500314-7fdcf97d-c3c6-4f23-8c9d-651f7bd2f410.jpeg",
@@ -170138,12 +170144,6 @@
         "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797937769673-f01f8c33-a998-4ba4-ad68-e37b8d543085.jpeg",
         "link": "https://youtu.be/nW8zyoMksWk",
         "title": "مدیتیشن| مدیتیشن صبحگاهی ذهن سبک"
-      },
-      {
-        "at": "2026-12-22T08:30:00Z",
-        "i": "https://assets.pippa.io/shows/692001c0087c4173ab4d08ba/1797516152257-5e213542-0f17-4185-8d0b-05e36356ca9e.jpeg",
-        "link": "https://youtu.be/7GXgNEHt3Ow",
-        "title": "جادوگر سفید | اپیزود 15"
       }
     ],
     "recent_30d": [
@@ -170156,9 +170156,9 @@
       12,
       36,
       41,
-      36,
+      35,
       24,
-      34
+      35
     ],
     "status": "active"
   },
