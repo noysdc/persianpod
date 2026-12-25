@@ -27,9 +27,9 @@ published: true
 تمرینو ناشر تخصصی بدنسازی و ارائه دهنده برنامه‌های روز بدنسازی است در این سلسله پادکست‌ها در مورد مسائل مرتبط و گاهی اوقات غیرمرتبط با بدنسازی صحبت می‌کنیم😉
 
 ## تازه‌ترین قسمت‌ها
+- [راهنمای جامع مصرف مکمل کلاژن (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3v1puv){:target="_blank" rel="noopener"}
 - [پپتید کلاژن را مصرف کنیم یا نه؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3uuvtu){:target="_blank" rel="noopener"}
 - [تفاوت پروتئین وی و پروتئین گیاهی (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3utm11){:target="_blank" rel="noopener"}
-- [پروتئین نخود را مصرف بکنیم یا نه؟ (نسخه هوش مصنوعی)](https://podcasters.spotify.com/pod/show/tamrino/episodes/ep-e3utb8f){:target="_blank" rel="noopener"}
 
 ---
 
