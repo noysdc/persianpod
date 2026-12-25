@@ -77,7 +77,6 @@ collab_types: ""
     <div class="links">
         <a href="https://persianpod.ir/podcasts/mosavvar/" target="_blank" rel="noopener">🏠 خانه‌ی مُصوّر در پرشین پاد</a>
         <a href="https://castbox.fm/ch/7544772" target="_blank" rel="noopener">🎧 Castbox</a>
-        <a href="https://candocast.com/api/v1/feeds/mosavvarcom.xml" target="_blank" rel="noopener">📡 RSS</a>
         <a href="mailto:info@mosavvar.com">✉️ Email</a>
     </div>
     <p class="quote">«تصویری کامل از آنچه در جهان ارتباطات و هوش مصنوعی می‌گذرد.»</p>
