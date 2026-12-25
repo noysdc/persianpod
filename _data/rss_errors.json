@@ -123,6 +123,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.bangeney.ir/category/%D9%85%D8%AF%DB%8C%D8%A7/feed/"
   },
+  "baigani-ha-padkst-mhndsi-snaia": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
+    "rss": "https://iien.ir/category/podcast/feed/"
+  },
   "baigani-ha-sda": {
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://musiceiranian.ir/type/audio/feed"
@@ -263,10 +267,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ielts-toefl-tehran.com/feed/"
   },
-  "klip-soti-o-tsoiri-baigani": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://monji12.com/vidio-and-audio/feed"
-  },
   "klisai-nor-o-lbkhnd": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.pod.co/kelisaye-nor-o-labkhand"
@@ -338,6 +338,10 @@
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
+  },
+  "mhrm-alhram": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.komeily.com/category/%D9%85%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85/feed/"
   },
   "mhsolat-danlodi": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
