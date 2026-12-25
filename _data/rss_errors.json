@@ -23,10 +23,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/blockchain/feed/"
   },
-  "aamozsh-ghrayt": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://majma-alnoor.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%82%D8%B1%D8%A2%D8%A6%D8%AA/feed/"
-  },
   "aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla": {
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
@@ -39,17 +35,9 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
-  "aapartaid-jnsiti": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
-  },
   "adl-joian": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 113] No route to host>",
     "rss": "https://adljooyan.com/feed/podcast/"
-  },
-  "ahsan-ashrfi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://shamsrumi.com/author/admin3/feed"
   },
   "ahsan-ashrfi": {
     "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
@@ -406,10 +394,6 @@
   "podcast-khonh-tkoni": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
-  },
-  "podcast-kolh-grd-kooleh-gard": {
-    "error": "RuntimeError: HTTP 503 (Service Unavailable) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://blog.shab.ir/feed/podcast/"
   },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
