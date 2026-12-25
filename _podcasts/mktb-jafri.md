@@ -25,10 +25,9 @@ published: true
 سخنرانی های شیخ مهدی جعفری
 
 ## تازه‌ترین قسمت‌ها
-
-- شب نوزدهم ماه مبارک رمضان
-- شب هجدهم ماه مبارک رمضان
-- شب هفدهم ماه مبارک رمضان
+- [شب نوزدهم ماه مبارک رمضان](https://s3.castbox.fm/dc/c5/de/3a7b9a482f843ac71cf8b44b08.mp3){:target="_blank" rel="noopener"}
+- [شب هجدهم ماه مبارک رمضان](https://s3.castbox.fm/6b/65/ae/de6e1f4ffab22ac6d98de8d672.mp3){:target="_blank" rel="noopener"}
+- [شب هفدهم ماه مبارک رمضان](https://s3.castbox.fm/b3/fb/0c/d2ef7b472f963d07acb2d6aaf5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 پادکستی درباره چریک‌ها
 
 ## تازه‌ترین قسمت‌ها
-
-- [نقی حمیدیان | مردان قانونی که شورشی شدند](https://guerrillas-age.podbean.com/){:target="_blank" rel="noopener"}
-- [مجید عبدالرحیم‌پور | چریک مسافر](https://guerrillas-age.podbean.com/){:target="_blank" rel="noopener"}
-- [طهماسب وزیری | زندگی در وضعیت اضطراری](https://guerrillas-age.podbean.com/){:target="_blank" rel="noopener"}
+- [نقی حمیدیان  | مردان قانونی که شورشی شدند](https://rss.audiyacreators.one/cmirr0wgul01ivvael75h){:target="_blank" rel="noopener"}
+- [گفت‌وگوی احمد غلامی با نقی حمیدیان: مردان قانونی که شورشی شدند](https://rss.audiyacreators.one/cmirr0wgul01ivvael75h){:target="_blank" rel="noopener"}
+- [مجید عبدالرحیم‌پور | چریک مسافر](https://rss.audiyacreators.one/cmirr0wgul01ivvael75h){:target="_blank" rel="noopener"}
 
 ---
 

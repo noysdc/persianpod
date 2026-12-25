@@ -26,10 +26,9 @@ published: true
 پادکستی که در آن در هر اپیزود آن بهناز شیربانی به گفت‌وگو با یکی از سینماگران می‌نشیند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رضا گوران و سعید چنگیزیان | تئاتر و مواجهه‌ هنرمند با شرایط اجتماعی](https://mise-en-scene.podbean.com/){:target="_blank" rel="noopener"}
-- [گفت‌وگو با پرویز پرستویی | از بازیگری جان می‌گیرم](https://mise-en-scene.podbean.com/){:target="_blank" rel="noopener"}
-- [گفت‌وگو با فرهاد آئیش | من کمدینم، ایرادی دارد؟](https://mise-en-scene.podbean.com/){:target="_blank" rel="noopener"}
+- [گفت‌وگوی شرق با حمید نعمت الله به بهانه اکران فیلم«بت» | نگران سینمای ایران هستم](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
+- [شبکه نمایش خانگی به کمیته انضباطی نیاز دارد!](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
+- [گفت‌وگو با یوسف حاتمی‌کیا | قهرمان خاکستری](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
 
 ---
 

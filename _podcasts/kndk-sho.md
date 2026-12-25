@@ -26,7 +26,6 @@ published: true
 یک گفتگوی دوستانه با افراد متخصص حوزه‌های مختلف
 
 ## تازه‌ترین قسمت‌ها
-
 - [۲۰ - گفتگو با نفیر](https://podcasters.spotify.com/pod/show/kondek-show/episodes/--ee0kd1){:target="_blank" rel="noopener"}
 - [۱۹ - مهلا گلمکانی](https://podcasters.spotify.com/pod/show/kondek-show/episodes/--ee0kbq){:target="_blank" rel="noopener"}
 - [۱۸ - گفتگو با غزاله](https://podcasters.spotify.com/pod/show/kondek-show/episodes/--ee0jr8){:target="_blank" rel="noopener"}

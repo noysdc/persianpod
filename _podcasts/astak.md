@@ -26,7 +26,6 @@ published: true
 فایل‌های صوتی برنامه ویدیویی استاک.تقدیم به شما با افتخار از طرف هاشم آردم
 
 ## تازه‌ترین قسمت‌ها
-
 - [بورس ۹۹ تکرار می‌شود؟](https://shows.acast.com/persianstalk/episodes/69483496e2b7985fa2e13fda){:target="_blank" rel="noopener"}
 - [زمان اصلاح سبدها فرارسید](https://shows.acast.com/persianstalk/episodes/693ec24f9bb376c45de3be43){:target="_blank" rel="noopener"}
 - [آیا بازارها در آستانه جهش هستند؟](https://shows.acast.com/persianstalk/episodes/692c44b89b21443f85ce1a84){:target="_blank" rel="noopener"}

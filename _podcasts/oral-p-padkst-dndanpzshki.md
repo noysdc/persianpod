@@ -25,7 +25,6 @@ published: true
 dentistry persian podcast پیداش کردی جواب مطمعن به سوالای دهان ودندانت همینجاس💎از آگاهی تا سلامتی
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود هفدهم : سردرد و میگرن](https://shows.acast.com/oral_p-dst-dndnzsh/episodes/6a4957f42d7a15a97911a4b6){:target="_blank" rel="noopener"}
 - [اپیزود شانزدهم:کودکان ۲](https://shows.acast.com/oral_p-dst-dndnzsh/episodes/662a07b057a7a900123c240f){:target="_blank" rel="noopener"}
 - [اپیزود پانزدهم: کودکان ۱](https://shows.acast.com/oral_p-dst-dndnzsh/episodes/65cfbadae7b2e2001666acb3){:target="_blank" rel="noopener"}
