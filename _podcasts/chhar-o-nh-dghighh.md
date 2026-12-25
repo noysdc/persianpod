@@ -27,7 +27,6 @@ published: true
 سلام من امیرحسینم و ساعت چهار و نه دقیقه است.این پادکست چیزی نیست به غیر از حرف‌های من به دوستانم.موضوعات این پادکست متنوع و از نوع نگاه، زندگی و علایق من سرچشمه میگیرند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [19: Self acceptance | !تو ماشین نیستی](https://shows.acast.com/the0409pod/episodes/19-self-acceptance){:target="_blank" rel="noopener"}
 - [18: Notes to Nika | دلیر بادپا](https://shows.acast.com/the0409pod/episodes/18-notes-to-nika){:target="_blank" rel="noopener"}
 - [17: Your Enemy | انقلاب واقعی](https://shows.acast.com/the0409pod/episodes/17-your-enemy){:target="_blank" rel="noopener"}

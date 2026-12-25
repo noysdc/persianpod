@@ -27,7 +27,6 @@ published: true
 پلاسبو جاییه برای شناخت عميق تر دارو من، امین غلامحسینی میزبان شما در پلاسبو هستم
 
 ## تازه‌ترین قسمت‌ها
-
 - [13_ اسفندیار و بیماری هاش](https://www.spreaker.com/episode/13-asfndyar-w-bymary-hash--66775187){:target="_blank" rel="noopener"}
 - [12_اسفندیار و بیماری هاش](https://www.spreaker.com/episode/12-asfndyar-w-bymary-hash--66775186){:target="_blank" rel="noopener"}
 - [11_ این کوچولوی نازنین](https://www.spreaker.com/episode/11-ayn-kwchwlwy-naznyn--65259772){:target="_blank" rel="noopener"}

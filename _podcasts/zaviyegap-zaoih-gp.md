@@ -26,7 +26,6 @@ published: true
 Psychological issues discuss between a mother who is therapist and her daughter. Each episode focuses on a subject that they experienced in their own life. این پادکست گفتگوی من، ندا یارایی، دکترای مشاوره، به عنوان یک مادر، با فرزندم کیانا شهروزی است. هر قسمت روی یکی از موضوعات چالشی زندگی که خودمون تجربه کرده ایم صحبت می کنیم. بحث‌ ما روانشناسی در زندگی روزمره و روابط رو بررسی می کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهار، فصل دو: درباره مصرف مواد روان‌گردان](https://www.spreaker.com/episode/qsmt-chhar-fsl-dw-drbarh-msrf-mwad-rwan-grdan--65808549){:target="_blank" rel="noopener"}
 - [زاویه گپ فصل ۲ قسمت ۳ - اضطراب](https://www.spreaker.com/episode/zawyh-gp-fsl-2-qsmt-3-adtrab--60220678){:target="_blank" rel="noopener"}
 - [زاویه گپ فصل ۲ قسمت ۲ - ده سال آینده قراره کجا باشی؟ سرزمین فردا](https://www.spreaker.com/episode/zawyh-gp-fsl-2-qsmt-2-dh-sal-ayndh-qrarh-kja-bashy-srzmyn-frda--60162439){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 به پادکست رادیو فرنچایز خوش اومدین؛ پادکستی که من، امیرمهدی جوادی فرنچایز به فرنچایز به دنیاهای مختلف سفر می‌کنم و به بررسی تخصصی محبوب‌ترین آثار دنیا می‌پردازم
 
 ## تازه‌ترین قسمت‌ها
-
-- [1-6 اندور، حکایات جدای،بدبچ فصل ۲ و فصل ۳ مندلورین](https://podcasters.spotify.com/pod/show/amirmahdi-javad/episodes/1-6-e236erp){:target="_blank" rel="noopener"}
 - [12-1 آواتار، بازتاب تاریخ بشریت](https://podcasters.spotify.com/pod/show/amirmahdi-javad/episodes/12-1-e22bvip){:target="_blank" rel="noopener"}
 - [1-11 مثل پدر، مثل دختر](https://podcasters.spotify.com/pod/show/amirmahdi-javad/episodes/1-11-e20q3p1){:target="_blank" rel="noopener"}
+- [2-10 مرگ ساول](https://podcasters.spotify.com/pod/show/amirmahdi-javad/episodes/2-10-e1nb74b){:target="_blank" rel="noopener"}
 
 ---
 

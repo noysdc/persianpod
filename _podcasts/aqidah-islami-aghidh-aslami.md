@@ -26,7 +26,6 @@ published: true
 The explanation Aqidah books in the Farsi language.دروس عقیده به زبان دری فارسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [19_موقف_الإسلام_من_موضوعات_الأناجیل](https://www.spreaker.com/episode/19-mwqf-alaslam-mn-mwdw-at-alanajyl--53693319){:target="_blank" rel="noopener"}
 - [18. النصرانیة](https://www.spreaker.com/episode/18-alnsranyt--53693322){:target="_blank" rel="noopener"}
 - [17. الفرق الیهودیة](https://www.spreaker.com/episode/17-alfrq-alyhwdyt--53693318){:target="_blank" rel="noopener"}

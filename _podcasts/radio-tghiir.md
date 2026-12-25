@@ -26,7 +26,6 @@ published: true
 رادیو تغییر بستری است برای مصاحبه با پژوهندگان درباره چشم‌انداز تغییر به سوی یک ایران دموکراتیک و سکولار. ما گروهی از اساتید دانشگاه در حیطه علوم اجتماعی هستیم و سوال‌های زیادی داریم، بی‌آنکه توهمی داشته باشیم که جواب‌شان را می‌دانیم،‌ یا تاییدی داشته باشیم که لزوما همه نظرات مهمانان رادیو بازتاب نظرات ما ویا مردم ایران باشند. Radio Change is a platform for interviewing researchers about the prospects of a transition to a democratic and secular Iran. We are a group of academics in social sciences, and here we have many questions, without claiming that we have specific answers for them.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Labor movement with Peyman Jafari- جنبش نیروی کار با پیمان جعفری- قسمت سوم](https://podcasters.spotify.com/pod/show/radio-change/episodes/Labor-movement-with-Peyman-Jafari---------e2jrchp){:target="_blank" rel="noopener"}
 - [Labor movement with Peyman Jafari-جنبش نیروی کار با پیمان جعفری- قسمت دوم](https://podcasters.spotify.com/pod/show/radio-change/episodes/Labor-movement-with-Peyman-Jafari--------e2jrcfo){:target="_blank" rel="noopener"}
 - [Labor movement with Peyman Jafari-جنبش نیروی کار با پیمان جعفری](https://podcasters.spotify.com/pod/show/radio-change/episodes/Labor-movement-with-Peyman-Jafari--e2iek63){:target="_blank" rel="noopener"}

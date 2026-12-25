@@ -26,10 +26,9 @@ published: true
 صحبت دوستانه و خودمونی راجع به بازی از هر نوع و شکلش discord: https://discord.gg/Z35KCxE twitter: @jetonepodcast IG: @jetonepodcast YouTube: https://tinyUrl.com/JetoneTube
 
 ## تازه‌ترین قسمت‌ها
-
-- Episode 16 - Helldivers 2 and Prince of Persia The Lost Crown
-- RoJ-Special
-- Episode 15 - Social Deduction & Stray
+- [Episode 16 - Helldivers 2 and Prince of Persia The Lost Crown](https://chtbl.com/track/65CABE/https://s3.castbox.fm/8e/cd/34/7cc83e4ae79cfa057dd1bf82be.mp3){:target="_blank" rel="noopener"}
+- [RoJ-Special](https://chtbl.com/track/65CABE/https://s3.castbox.fm/8e/2d/de/94e3f34afcb435ea72ed80d03f.mp3){:target="_blank" rel="noopener"}
+- [Episode 15 - Social Deduction & Stray](https://chtbl.com/track/65CABE/https://s3.castbox.fm/7f/f3/11/1982eb4c58b0c6bb1e393804a4.mp3){:target="_blank" rel="noopener"}
 
 ---
 

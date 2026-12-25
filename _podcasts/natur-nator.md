@@ -26,10 +26,9 @@ published: true
 به ما بپیوندید تا در هر قسمت یک خطای شناختی ذهن را بشناسیم. هدف ما آگاهی بیشتر از ذهن انسان و نحوه اندیشیدن است. این پادکست توسط مهبد و امیرحسین به شما ارائه می شود. لطفاً نظرات خود را با ما درمیان بگذارید. Instagram: @natur.podcast Email: naturpodcast@gmail.com Intro songs: -Alessandro Di Virgilio - New Waltz -Alba - Bon Entendeur
 
 ## تازه‌ترین قسمت‌ها
-
-- پایه تمام فیزیک: اصل کمترین کنش
-- جنگ 12 روزه یا بمباران رسانه ای
-- نسبیت و مفهوم زمان
+- [پایه تمام فیزیک: اصل کمترین کنش](https://s3.castbox.fm/50/b2/c0/c9cdca4c859d95bc6e394c14f7.mp3){:target="_blank" rel="noopener"}
+- [جنگ 12 روزه یا بمباران رسانه ای](https://s3.castbox.fm/a7/84/87/c72bcf42c6966606c885602971.mp3){:target="_blank" rel="noopener"}
+- [نسبیت و مفهوم زمان](https://s3.castbox.fm/f0/5c/d0/817a7345759d8c3918fb43892e.mp3){:target="_blank" rel="noopener"}
 
 ---
 

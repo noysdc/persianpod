@@ -26,10 +26,9 @@ published: true
 کتابکست علی صفری خوش اومدی اینجا با هم زیاد کار داریم پیشنهاد میکنم کتابها رو به ترتیبی که من خوندم گوش بدی امیدوارم مفید باشه و لذت ببری
 
 ## تازه‌ترین قسمت‌ها
-
-- دوئل ۱۹ (بخش پایانی)
-- دوئل ۱۸
-- دوئل ۱۷
+- [دوئل ۱۹ (بخش پایانی)](https://s3.castbox.fm/d7/f1/6b/4556eb4e68b19c6d878b8041ae.mp3){:target="_blank" rel="noopener"}
+- [دوئل ۱۸](https://s3.castbox.fm/84/3d/32/6674fe4758ac569d8c2327b02f.mp3){:target="_blank" rel="noopener"}
+- [دوئل ۱۷](https://s3.castbox.fm/a7/9a/1a/3a68474e1790672d48934c4b9d.mp3){:target="_blank" rel="noopener"}
 
 ---
 
