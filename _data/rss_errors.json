@@ -295,10 +295,6 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
   },
-  "lessons-from-imam-ali-s-nahjol-balaqeh-drshayi-az-nhj": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "http://bazargan.com/abdolali/MP3/nahjolbalaqeh.rss"
-  },
   "lili-o-kami": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
@@ -386,10 +382,6 @@
   "padkst-hkmt-khn-jhan-no": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
-  },
-  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
