@@ -5,19 +5,19 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **265**
 
 ### منتقل‌شده
-- `aqidah-islami-aghidh-aslami.md`
-- `chhar-o-nh-dghighh.md`
-- `doyl-aantoan-chkhof.md`
-- `hra-hara.md`
-- `je-tone-zhton.md`
-- `natur-nator.md`
-- `placebo-plasbo.md`
-- `podcast-tok.md`
-- `radio-franchaiz.md`
-- `radio-hsth-skht.md`
-- `radio-mhmom.md`
-- `radio-tghiir.md`
-- `razhai-pilats.md`
-- `websima-academy-aakadmi-obsima.md`
-- `zaviyegap-zaoih-gp.md`
+- `asrangsht.md`
+- `baks-aafis-aoardz-box-office-awards.md`
+- `homka.md`
+- `khodemooni-khodmoni.md`
+- `kidkst.md`
+- `klip-soti-o-tsoiri-baigani.md`
+- `ktab-soti-ghdrt-mn-hstm-jzb-anrzhi-msbt-jzb-knndh-brkt-o.md`
+- `mnfi-pnj.md`
+- `padksti-drbarh-aab.md`
+- `podcast-aotsaidrz.md`
+- `radio-afra.md`
+- `radio-baks-aafis.md`
+- `radio-zimd.md`
+- `raha-roshd-rharshd.md`
+- `toring.md`
 
