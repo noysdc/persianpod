@@ -27,9 +27,9 @@ published: true
 زیبایی اسرار آمیز در هر ژانری می‌تواند سوژه‌ی صحبت ما باشد./فیلم/ سریال/ انیمیشن/ فوتبال ...
 
 ## تازه‌ترین قسمت‌ها
+- [ورکشاپ جادوی سیاه در هاگوارتز!](https://shenoto.com/album/podcast/1906839/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE%20%D8%AC%D8%A7%D8%AF%D9%88%DB%8C%20%D8%B3%DB%8C%D8%A7%D9%87%20%D8%AF%D8%B1%20%D9%87%D8%A7%DA%AF%D9%88%D8%A7%D8%B1%D8%AA%D8%B2!){:target="_blank" rel="noopener"}
 - [ما شیطان را پیدا کردیم!](https://shenoto.com/album/podcast/1893907/%D9%85%D8%A7%20%D8%B4%DB%8C%D8%B7%D8%A7%D9%86%20%D8%B1%D8%A7%20%D9%BE%DB%8C%D8%AF%D8%A7%20%DA%A9%D8%B1%D8%AF%DB%8C%D9%85!){:target="_blank" rel="noopener"}
 - [شکست بخور تا آدم شی!](https://shenoto.com/album/podcast/1888883/%D8%B4%DA%A9%D8%B3%D8%AA%20%D8%A8%D8%AE%D9%88%D8%B1%20%D8%AA%D8%A7%20%D8%A2%D8%AF%D9%85%20%D8%B4%DB%8C!){:target="_blank" rel="noopener"}
-- [جنگ بی‌پایان، صلح بی‌دوام و فیلم‌های ناتمام](https://shenoto.com/album/podcast/1871746/%D8%AC%D9%86%DA%AF%20%D8%A8%DB%8C%E2%80%8C%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%D8%8C%20%D8%B5%D9%84%D8%AD%20%D8%A8%DB%8C%E2%80%8C%D8%AF%D9%88%D8%A7%D9%85%20%D9%88%20%D9%81%DB%8C%D9%84%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%86%D8%A7%D8%AA%D9%85%D8%A7%D9%85){:target="_blank" rel="noopener"}
 
 ---
 
