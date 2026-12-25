@@ -74774,19 +74774,25 @@
   "ktab-soti-lbkhnd-kaghzi": {
     "avg_gap_days": 2.3,
     "avg_length": 13,
-    "episodes": 58,
-    "eps_365": 58,
-    "eps_90": 25,
+    "episodes": 59,
+    "eps_365": 59,
+    "eps_90": 26,
     "first_at": "2026-08-12",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T06:40:38Z",
-    "last_link": "https://www.spreaker.com/episode/napdyd-shdn-kryspyna-ambrly--77146173",
-    "last_title": "ناپدید شدن کریسپینا آمبرلی",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T07:21:26Z",
+    "last_link": "https://www.spreaker.com/episode/jst-w-jw--77241945",
+    "last_title": "جست و جو",
     "max_length": 24,
     "median_length": 12,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77241945/7689344f56a507a0d25ed8101a.mp3",
+        "at": "2026-12-25T07:21:26Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2672958d555781c4e8b74937c883f7d5.jpg",
+        "t": "جست و جو"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77146173/858f37408395fa70aaad337135.mp3",
         "at": "2026-12-19T06:40:38Z",
@@ -74828,15 +74834,15 @@
         "at": "2026-11-04T19:28:33Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/52c23ab3f167cae8ec91146f15296802.jpg",
         "t": "فیلبوید استاج"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76140788/435b2743e5807da4c4beff1b57.mp3",
-        "at": "2026-11-02T18:13:45Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7da71877d4a2b95ca3994ec7760ebddc.jpg",
-        "t": "درخت به"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T07:21:26Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2672958d555781c4e8b74937c883f7d5.jpg",
+        "link": "https://www.spreaker.com/episode/jst-w-jw--77241945",
+        "title": "جست و جو"
+      },
       {
         "at": "2026-12-19T06:40:38Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8289181760a8e944457bbfea6a79eb09.jpg",
@@ -74848,12 +74854,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/daf6f51a0fa2e1a5fc9697e1a8d1f963.jpg",
         "link": "https://www.spreaker.com/episode/amlt-byzansy--77126210",
         "title": "املت بیزانسی"
-      },
-      {
-        "at": "2026-12-17T06:32:23Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e05e91defeaac64ecd9eaba286ec053.jpg",
-        "link": "https://www.spreaker.com/episode/qsh-prdazha--77110286",
-        "title": "قصه پردازها"
       }
     ],
     "recent_30d": [
@@ -74868,7 +74868,7 @@
       19,
       16,
       6,
-      3
+      4
     ],
     "status": "active"
   },
@@ -171156,8 +171156,8 @@
       0,
       0,
       29,
-      307,
-      45,
+      310,
+      42,
       12
     ],
     "status": "active"
