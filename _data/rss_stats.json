@@ -7547,8 +7547,8 @@
       0,
       0,
       1,
-      6,
-      8,
+      7,
+      7,
       4,
       8,
       7,
@@ -44004,8 +44004,8 @@
       0,
       0,
       0,
-      26,
-      10,
+      27,
+      9,
       2,
       0,
       1,
@@ -70225,19 +70225,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 772,
+    "episodes": 773,
     "eps_365": 587,
-    "eps_90": 218,
+    "eps_90": 219,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/04",
-    "last_at": "2026-12-25T16:51:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2e5913f313de9df7a2282d",
-    "last_title": "عطشِ مهم بودن - بخش اول",
+    "last_at": "2026-12-25T17:29:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2e598dfb425084d841e39f",
+    "last_title": "عطشِ مهم بودن - بخش دوم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2e598dfb425084d841e39f/media.mp3",
+        "at": "2026-12-25T17:29:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798199523535-8dd46765-b2ea-4d98-b9de-cd1c94870182.jpeg",
+        "t": "عطشِ مهم بودن - بخش دوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2e5913f313de9df7a2282d/media.mp3",
         "at": "2026-12-25T16:51:00Z",
@@ -70279,15 +70285,15 @@
         "at": "2026-12-22T17:40:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797956570609-642d58cd-db73-4213-9a21-7e0bf304a985.jpeg",
         "t": "آخرین هدیه -2026 - بخش سی و هشتم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2aa3f0243cf4ec6a331ebd/media.mp3",
-        "at": "2026-12-22T17:05:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1797956453286-d7bc531e-81c2-4b76-8ec3-2838210e542f.jpeg",
-        "t": "آخرین هدیه -2026 - بخش سی و هفتم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T17:29:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798199523535-8dd46765-b2ea-4d98-b9de-cd1c94870182.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b2e598dfb425084d841e39f",
+        "title": "عطشِ مهم بودن - بخش دوم"
+      },
       {
         "at": "2026-12-25T16:51:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798199362540-6905c99d-b6aa-4cef-a667-bbb0c4506426.jpeg",
@@ -70299,12 +70305,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798198819885-bd697eea-a9ba-4dfa-89c9-21a0a24d3f1c.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b2e56461665a9e51641438c",
         "title": "معرفی کتاب عطشِ مهم بودن 2026"
-      },
-      {
-        "at": "2026-12-23T17:09:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798038449218-21d63e3b-6737-4756-a5a7-29f46e34128b.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2aa6db3e52a5fbbea3cbcf",
-        "title": "تجربه من از خوندن  \" این کتاب \" آخرین هدیه"
       }
     ],
     "recent_30d": [
@@ -70315,11 +70315,11 @@
       0,
       54,
       62,
-      51,
-      63,
-      54,
-      69,
-      95
+      52,
+      62,
+      55,
+      68,
+      96
     ],
     "status": "active"
   },
@@ -82877,7 +82877,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       2,
       0,
       0,
@@ -89529,8 +89529,8 @@
       0,
       1,
       4,
-      4,
       5,
+      4,
       3,
       1,
       6,
@@ -152618,7 +152618,7 @@
     "avg_length": 20,
     "episodes": 120,
     "eps_365": 120,
-    "eps_90": 75,
+    "eps_90": 74,
     "first_at": "2026-08-20",
     "first_year": 1405,
     "last": "1405/10/04",
@@ -152706,9 +152706,9 @@
       0,
       0,
       0,
-      15,
+      16,
       30,
-      21,
+      20,
       19,
       35
     ],
@@ -158182,8 +158182,8 @@
       0,
       0,
       3,
-      4,
-      4,
+      5,
+      3,
       3,
       4,
       3
@@ -167606,7 +167606,7 @@
       }
     ],
     "recent_30d": [
-      624,
+      619,
       88,
       0,
       0,
@@ -170351,21 +170351,27 @@
     "status": "active"
   },
   "status-married": {
-    "avg_gap_days": 9.6,
-    "avg_length": 14,
-    "episodes": 32,
-    "eps_365": 32,
-    "eps_90": 13,
+    "avg_gap_days": 9.5,
+    "avg_length": 15,
+    "episodes": 33,
+    "eps_365": 33,
+    "eps_90": 14,
     "first_at": "2026-02-24",
     "first_year": 1404,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T15:30:00Z",
-    "last_link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b27c27d4dfb12bd95758fc9",
-    "last_title": "معرفی پادکست خارش ذهنی با حامد",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T17:32:00Z",
+    "last_link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b2e9fa16daa6281e8d40b6d",
+    "last_title": "اپیزود چهارم - ماکسیما",
     "max_length": 57,
     "median_length": 9,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6b2e9fa16daa6281e8d40b6d/media.mp3",
+        "at": "2026-12-25T17:32:00Z",
+        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1798217502993-8757f165-89c8-4a9c-be24-3f6426a6c1a9.jpeg",
+        "t": "اپیزود چهارم - ماکسیما"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6b27c27d4dfb12bd95758fc9/media.mp3",
         "at": "2026-12-20T15:30:00Z",
@@ -170407,15 +170413,15 @@
         "at": "2026-11-20T17:38:00Z",
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1795091862602-3ab57861-c0f3-426d-a694-d864d661de64.jpeg",
         "t": "اپیزود ششم - تموم شد، ولی از کِی؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6af72c0f34f69b9edd534f2c/media.mp3",
-        "at": "2026-11-13T17:35:00Z",
-        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1794591686743-5bc0d872-7c3d-4d6b-a24a-c52dff70f6ce.jpeg",
-        "t": "اپیزود پنجم - خبر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T17:32:00Z",
+        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1798217502993-8757f165-89c8-4a9c-be24-3f6426a6c1a9.jpeg",
+        "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b2e9fa16daa6281e8d40b6d",
+        "title": "اپیزود چهارم - ماکسیما"
+      },
       {
         "at": "2026-12-20T15:30:00Z",
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1797767720554-9f978d6d-a94f-4612-bd13-b091995f0a58.jpeg",
@@ -170427,12 +170433,6 @@
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1797596952998-7680227b-1a54-46bb-bbde-ea1725b6bbe7.jpeg",
         "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b2523941c379582cc0cfd08",
         "title": "اپیزود سوم - قرار نبود ازدواج کنیم"
-      },
-      {
-        "at": "2026-12-11T17:55:00Z",
-        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1797011124061-72e7c58c-ecc6-4faf-b08c-82201b91b399.jpeg",
-        "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b1c2cb70697b4830178f4f5",
-        "title": "اپیزود دوم - از اول معلوم بود ؟"
       }
     ],
     "recent_30d": [
@@ -170447,7 +170447,7 @@
       2,
       3,
       4,
-      6
+      7
     ],
     "status": "active"
   },
@@ -172185,19 +172185,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4375,
-    "eps_365": 748,
+    "episodes": 4376,
+    "eps_365": 749,
     "eps_90": 228,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/04",
-    "last_at": "2026-12-25T14:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73ae1780e242cb16e99c",
-    "last_title": "قسمت چهارهزار و سیصد و پنجاه و شش",
+    "last_at": "2026-12-25T17:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73e89ef57a6575f9a6c8",
+    "last_title": "قسمت چهارهزار و سیصد و پنجاه و هفت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2e73e89ef57a6575f9a6c8/media.mp3",
+        "at": "2026-12-25T17:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و پنجاه و هفت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2e73ae1780e242cb16e99c/media.mp3",
         "at": "2026-12-25T14:30:00Z",
@@ -172232,14 +172237,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2d5c8eb5c6cfcf8e95af2e/media.mp3",
         "at": "2026-12-24T17:55:28Z",
         "t": "قسمت چهارهزار و سیصد و پنجاه و یک"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2be5af5b1d8a99941b0151/media.mp3",
-        "at": "2026-12-23T15:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و پنجاه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T17:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73e89ef57a6575f9a6c8",
+        "title": "قسمت چهارهزار و سیصد و پنجاه و هفت"
+      },
       {
         "at": "2026-12-25T14:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73ae1780e242cb16e99c",
@@ -172249,11 +172254,6 @@
         "at": "2026-12-25T13:55:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73589ef57a6575f97db3",
         "title": "قسمت چهارهزار و سیصد و پنجاه و پنج"
-      },
-      {
-        "at": "2026-12-25T13:42:04Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e72ad526200ae18f122f4",
-        "title": "قسمت چهارهزار و سیصد و پنجاه و چهار"
       }
     ],
     "recent_30d": [
@@ -172265,10 +172265,10 @@
       60,
       97,
       92,
-      96,
-      67,
+      97,
+      66,
       75,
-      86
+      87
     ],
     "status": "active"
   },
