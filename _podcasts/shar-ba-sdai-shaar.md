@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [یدالله رویایی | دریایی‌ها ۳۳](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fa9f9498-5f79-4df2-8e1f-e39a74c140a5/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فریدون مشیری | ریشه در خاک](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/04d53547-9ea1-47c9-915f-93df11823730/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [هوشنگ ابتهاج | هرچند عمر در غم و حرمان گذاشتم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47ff9b76-721e-4cce-a5d8-a9af8a1eaad1/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [محمد صالح‌علا | امشب تمام عاشقان را دست به سر کن](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/179b94fc-f35f-4c0f-9550-1598b981db40/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | ستایش (دست‌هایی شبیه بوسه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47672059-d191-4135-b6aa-1c1e3690d7a8/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
