@@ -19,8 +19,8 @@ pi_id: 3112257
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # رادیو حزب دمکرات ایران

@@ -17,8 +17,8 @@ pi_id: 3409323
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # SOPHIA سوفیا

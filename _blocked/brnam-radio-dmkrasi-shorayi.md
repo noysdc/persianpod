@@ -16,8 +16,8 @@ pi_id: 1826843
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # برنامۀ راديو دمکراسی شورائی
