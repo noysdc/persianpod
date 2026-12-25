@@ -25,9 +25,9 @@ published: true
 امیدواریم از قصه‌ها لذت ببرید. قبل اینکه قصه‌ای رو برای کودکتون پخش کنید به گروه سنی قصه دقت کنید. رادیو قصه کودک خاله سمینا قصه شب قصه کودک کانال اصلی رادیو قصه قصه‌های کودکانه صوتی شب لالایی شب
 
 ## تازه‌ترین قسمت‌ها
+- [راز قشنگ جنگل سبز](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/6b03c3a0-da63-42f9-8e7b-43451df704f0/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [خانه تکانی خال خالی عنکبوت](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/d6a03d1d-b05d-4c15-a529-151ba7776ea5/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [دندون باید برق بزنه- قصه های صوتی کودکانه](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/54a52e80-e1f4-466c-abf7-5306ba7e2826/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [باربد و بنیتا کوچولو](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/01866029-926d-427d-be1c-8c8961076357/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [ماهی کوچولو وماه_قصه کودکانه صوتی](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/f56621be-e67f-4702-acca-d83488791a6f/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 البودكاست الذي تعرفون، الحلقات طويلة و الضيوف مرتاحين
 
 ## تازه‌ترین قسمت‌ها
+- [من الجاذبية إلى الثقوب السوداء: كيف تغيّر فهمنا للكون؟ | د.يحيى المؤمن](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep199ym-HPL41AoT){:target="_blank" rel="noopener"}
 - [هل نفقد السيطرة على الذكاء الاصطناعي؟ | د.محمد زهران](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep198mz-JSrS_Al1){:target="_blank" rel="noopener"}
 - [إلى أين تتجه أمريكا؟ | حسن بايكر](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep197hp-qWXd57aB){:target="_blank" rel="noopener"}
-- [ما الذي يجعل زواجك ناجحًا؟ | ديما نجار](https://bidon-waraq-bdwn-wrq.simplecast.com/episodes/ep196dn-luaTn6gL){:target="_blank" rel="noopener"}
 
 ---
 

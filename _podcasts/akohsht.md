@@ -26,9 +26,9 @@ published: true
 برنامه تحلیلی اقتصادی
 
 ## تازه‌ترین قسمت‌ها
+- [اقتصاد مهاجرت ایرانیان در میانه جنگ و محاصره | اکوهشت با بهرام صلواتی](https://www.spreaker.com/episode/aqtsad-mhajrt-ayranyan-dr-myanh-jng-w-mhasrh-akwhsht-ba-bhram-slwaty--77234771){:target="_blank" rel="noopener"}
 - [کاسبان تورم در ایران چه کسانی هستند؟ آخرین فرصت فرار از ابرتورم | اکوهشت با سهراب دل انگیزان](https://www.spreaker.com/episode/kasban-twrm-dr-ayran-chh-ksany-hstnd-akhryn-frst-frar-az-abrtwrm-akwhsht-ba-shrab-dl-angyzan--76922436){:target="_blank" rel="noopener"}
 - [پشت پرده جهش قیمت لوازم خانگی و خطر قحطی کالا | اکوهشت با احسان فدایی](https://www.spreaker.com/episode/psht-prdh-jhsh-qymt-lwazm-khangy-w-khtr-qhty-kala-akwhsht-ba-ahsan-fdayy--76698785){:target="_blank" rel="noopener"}
-- [خط فقر یا خط مرگ؟ |  سقوط طبقه متوسط؛ آیا ما هم فقیر شدیم؟](https://www.spreaker.com/episode/kht-fqr-ya-kht-mrg-sqwt-tbqh-mtwst-aya-ma-hm-fqyr-shdym--76362485){:target="_blank" rel="noopener"}
 
 ---
 

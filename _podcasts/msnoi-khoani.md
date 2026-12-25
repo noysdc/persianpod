@@ -26,9 +26,9 @@ published: true
 اين بار مولانا را نخوانيم، بلكه بفهميم مثنوي را بيت به بيت گوش كنيم و پيام مولانا با زبان ساده دريابيم گر شدی عطشان بحر معنوی فرجه‌ای کن در جزیره‌ی مثنوی تبلیغات: +98 996 569 1194 حمایت: https://hamibash.com/masnavipodcast
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت سیصد و شانزدهم ابیات ۲۴۰۶۱ تا ۲۴۲۳۳](https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevff){:target="_blank" rel="noopener"}
 - [قسمت سیصد و پانزدهم ابیات ۲۳۹۳۶ تا ۲۴۰۶۰](https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevcg){:target="_blank" rel="noopener"}
 - [قسمت سیصد و چهاردهم ابیات ۲۳۸۲۲ تا ۲۳۹۳۵](https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevbq){:target="_blank" rel="noopener"}
-- [قسمت سیصد و سیزدهم ابیات ۲۳۷۳۰ تا ۲۳۸۲۱](https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mev9i){:target="_blank" rel="noopener"}
 
 ---
 

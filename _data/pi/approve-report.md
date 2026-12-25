@@ -1,22 +1,23 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **14**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **15**
 - ردشده (تکراری یا از قبل موجود): 0
-- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **260**
+- در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **265**
 
 ### منتقل‌شده
-- `aagha-ajazh.md`
-- `anjmn-gimifikishn-airan.md`
-- `astad-ali-akbr-rayfi-por.md`
-- `bd-pi-aar.md`
-- `brnam-radio-dmkrasi-shorayi.md`
-- `drrng.md`
-- `froghksb.md`
-- `ktab-rah-hnrmnd.md`
-- `mjlh-mosighi-bi.md`
-- `podcast-radio-laif-airan.md`
-- `radio-piman.md`
-- `radio-raino.md`
-- `radiolozhi-radio-lozhi.md`
-- `rayfi-por-bazgsht-fraon.md`
+- `aqidah-islami-aghidh-aslami.md`
+- `chhar-o-nh-dghighh.md`
+- `doyl-aantoan-chkhof.md`
+- `hra-hara.md`
+- `je-tone-zhton.md`
+- `natur-nator.md`
+- `placebo-plasbo.md`
+- `podcast-tok.md`
+- `radio-franchaiz.md`
+- `radio-hsth-skht.md`
+- `radio-mhmom.md`
+- `radio-tghiir.md`
+- `razhai-pilats.md`
+- `websima-academy-aakadmi-obsima.md`
+- `zaviyegap-zaoih-gp.md`
 

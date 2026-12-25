@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [نیما یوشیج | وقت است | صدای احمد کیایی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/5599240d-18e4-4a93-a3b6-3b7b419f607c/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [خسرو گلسرخی | ای سرزمین من](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/12af6e2f-5c0f-41a0-b95d-d488c7cc5d6f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [حسین پناهی | سه شعر کوتاه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/24d11e09-a027-478d-b7ad-7d53ca94d1f7/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [هوشنگ ابتهاج | هرچند عمر در غم و حرمان گذاشتم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47ff9b76-721e-4cce-a5d8-a9af8a1eaad1/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [محمد صالح‌علا | امشب تمام عاشقان را دست به سر کن](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/179b94fc-f35f-4c0f-9550-1598b981db40/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی | ستایش (دست‌هایی شبیه بوسه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47672059-d191-4135-b6aa-1c1e3690d7a8/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

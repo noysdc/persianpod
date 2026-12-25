@@ -109,3 +109,28 @@ collab_types: "اسپانسری قسمت"
 - [شنیدن کافه بزرگسالی در کست‌باکس](https://castbox.fm/ch/4568483){:target="_blank" rel="noopener"}
 - [شنیدن چپتر در کست‌باکس](https://castbox.fm/ch/5775643){:target="_blank" rel="noopener"}
 - [شنیدن شاعرانه‌ها و قصه‌های شبنم حکیم هاشمی در کست‌باکس](https://castbox.fm/ch/6123781){:target="_blank" rel="noopener"}
+
+
+---
+
+## PersianPod
+
+<div class="channel">
+    <h3>PersianPod</h3>
+    <p class="tag">راهنمای پادکست‌های فارسی</p>
+    <div class="links">
+        <a href="https://persianpod.ir/" target="_blank" rel="noopener">🌐 وب‌سایت PersianPod</a>
+        <a href="https://t.me/persianpod" target="_blank" rel="noopener">✈️ تلگرام PersianPod</a>
+        <a href="mailto:info@persianpod.ir">✉️ ایمیل PersianPod</a>
+    </div>
+    <p class="quote">«خانه‌ی پادکست‌های فارسی»</p>
+    <p class="signature">— PersianPod</p>
+</div>
+
+---
+
+<div class="footer-note" style="text-align: center;">
+    <a href="https://persianpod.ir/" target="_blank" rel="noopener">پرشین پاد</a>؛ خانه‌ی همه‌ی پادکست‌های فارسی ❤️
+</div>
+
+---
