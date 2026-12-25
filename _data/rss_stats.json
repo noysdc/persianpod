@@ -17733,8 +17733,8 @@
       0,
       0,
       2,
-      2,
       3,
+      2,
       2
     ],
     "status": "active"
@@ -27186,7 +27186,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -122803,8 +122803,8 @@
       8,
       6,
       9,
-      8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
@@ -157730,21 +157730,27 @@
     "status": "stopped"
   },
   "sfri-dr-dl-tarikh": {
-    "avg_gap_days": 16.1,
+    "avg_gap_days": 15.8,
     "avg_length": 49,
-    "episodes": 74,
-    "eps_365": 23,
-    "eps_90": 9,
+    "episodes": 75,
+    "eps_365": 24,
+    "eps_90": 10,
     "first_at": "2018-11-05",
     "first_year": 1397,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T03:30:00Z",
-    "last_link": "https://shows.acast.com/travelcast/episodes/hafezieh-yalda",
-    "last_title": "اولین فال حافظ",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T03:30:00Z",
+    "last_link": "https://shows.acast.com/travelcast/episodes/history-of-the-christmas-tree",
+    "last_title": "تاریخچه درخت کریسمس",
     "max_length": 76,
     "median_length": 40,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b2aac73243cf4ec6a370a75/media.mp3",
+        "at": "2026-12-25T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1797958142925-d55c89f9-43ce-44f9-8fb2-d867a90e5125.jpeg",
+        "t": "تاریخچه درخت کریسمس"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6b20385c9768621b5fba4b6b/media.mp3",
         "at": "2026-12-15T03:30:00Z",
@@ -157786,15 +157792,15 @@
         "at": "2026-10-25T03:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1792481089332-538d19f5-f896-4623-b6f4-4f37ff38da53.jpeg",
         "t": "داستان استوانه کوروش از بابل تا لندن"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/628e5d6928045e0012b17009/e/6ac647903dc1c1be4aa60851/media.mp3",
-        "at": "2026-10-15T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1792484117621-406df622-d803-4cf6-8aaf-19df02916455.jpeg",
-        "t": "از رؤیای یک پادشاه تا قلعه دیزنی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T03:30:00Z",
+        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1797958142925-d55c89f9-43ce-44f9-8fb2-d867a90e5125.jpeg",
+        "link": "https://shows.acast.com/travelcast/episodes/history-of-the-christmas-tree",
+        "title": "تاریخچه درخت کریسمس"
+      },
       {
         "at": "2026-12-15T03:30:00Z",
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1797273728099-1755a4a7-18ef-4002-b3f6-eb52499c58f9.jpeg",
@@ -157806,12 +157812,6 @@
         "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1796309841041-4a9fd6a6-c81d-4415-bddc-b8d393d6c3cd.jpeg",
         "link": "https://shows.acast.com/travelcast/episodes/prison-of-oblivion",
         "title": "زندان فراموشی؛ دژ گمشدهٔ ساسانیان"
-      },
-      {
-        "at": "2026-11-30T03:30:00Z",
-        "i": "https://assets.pippa.io/shows/628e5d6928045e0012b17009/1795602940316-902436e3-ee2d-43d3-918b-b8c910e61d44.jpeg",
-        "link": "https://shows.acast.com/travelcast/episodes/lady-godiva-coventry-part-2",
-        "title": "سرگذشت بانوی برهنه انگلیسی (2)"
       }
     ],
     "recent_30d": [
@@ -157825,7 +157825,7 @@
       3,
       2,
       3,
-      2,
+      3,
       4
     ],
     "status": "active"
@@ -169248,7 +169248,7 @@
       }
     ],
     "recent_30d": [
-      39,
+      38,
       108,
       0,
       0,
