@@ -43537,21 +43537,27 @@
     "status": "inactive"
   },
   "gah-kst": {
-    "avg_gap_days": 14.2,
+    "avg_gap_days": 15.4,
     "avg_length": 30,
-    "episodes": 35,
-    "eps_365": 7,
-    "eps_90": 5,
+    "episodes": 36,
+    "eps_365": 8,
+    "eps_90": 6,
     "first_at": "2024-11-04",
     "first_year": 1403,
-    "last": "1405/09/11",
-    "last_at": "2026-12-02T03:25:28Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3tcrqf",
-    "last_title": "میدونی چیه؟ مهم نیست",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T22:42:58Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3v1uk6",
+    "last_title": "بازمانده‌ی روز",
     "max_length": 57,
-    "median_length": 25,
+    "median_length": 26,
     "min_length": 14,
     "play": [
+      {
+        "a": "https://anchor.fm/s/fd24950c/podcast/play/132233286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Ff79be3c2-d1e5-a61c-ea85-75d2171dae78.mp3",
+        "at": "2026-12-25T22:42:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1798238564454-f2b98a72b75ae.jpg",
+        "t": "بازمانده‌ی روز"
+      },
       {
         "a": "https://anchor.fm/s/fd24950c/podcast/play/130493711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F2d7cc83a-952c-c1f6-18c0-334e09c2abcb.mp3",
         "at": "2026-12-02T03:25:28Z",
@@ -43593,15 +43599,15 @@
         "at": "2026-09-08T01:01:41Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1788828607930-3bf92b0341fc5.jpg",
         "t": "بازگشت"
-      },
-      {
-        "a": "https://anchor.fm/s/fd24950c/podcast/play/110595675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-3%2F352dde25-8651-1bd2-0b21-f4f2b915769a.mp3",
-        "at": "2025-11-03T01:02:15Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1762131717881-838ef7e3403f8.jpg",
-        "t": "اختلال شخصیت نمایشی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T22:42:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1798238564454-f2b98a72b75ae.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3v1uk6",
+        "title": "بازمانده‌ی روز"
+      },
       {
         "at": "2026-12-02T03:25:28Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1796181062140-a79aa8ca5d6f98.jpg",
@@ -43613,12 +43619,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1794801845489-7906d9a09d494.jpg",
         "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3sf36e",
         "title": "در"
-      },
-      {
-        "at": "2026-11-01T22:37:23Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42370331/42370331-1793572585076-d838177b45fa9.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/bardia-doosti/episodes/ep-e3riheq",
-        "title": "تخصص"
       }
     ],
     "recent_30d": [
@@ -43633,7 +43633,7 @@
       2,
       2,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -53815,8 +53815,8 @@
       13,
       5,
       4,
-      3,
       4,
+      3,
       0,
       2,
       3,
@@ -114362,8 +114362,8 @@
       11,
       2,
       4,
-      2,
-      5,
+      3,
+      4,
       7
     ],
     "status": "active"
@@ -167535,7 +167535,7 @@
     "avg_gap_days": 0.2,
     "avg_length": 20,
     "episodes": 1293,
-    "eps_365": 1245,
+    "eps_365": 1238,
     "eps_90": 0,
     "first_at": "2025-12-21",
     "first_year": 1404,
