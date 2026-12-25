@@ -73545,8 +73545,8 @@
       0,
       0,
       0,
-      20,
-      14,
+      21,
+      13,
       0,
       0,
       0,
@@ -76910,8 +76910,8 @@
       0,
       0,
       0,
-      29,
-      26,
+      30,
+      25,
       7,
       0,
       0
@@ -149379,8 +149379,8 @@
       16,
       6,
       8,
-      2,
-      12,
+      3,
+      11,
       1,
       13,
       7,
@@ -156675,21 +156675,26 @@
     "status": "active"
   },
   "s-al-o-joab": {
-    "avg_gap_days": 1.0,
+    "avg_gap_days": 1.1,
     "avg_length": 7,
-    "episodes": 86,
-    "eps_365": 86,
-    "eps_90": 84,
+    "episodes": 87,
+    "eps_365": 87,
+    "eps_90": 85,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-XVoa11vJ-afl4Pb81",
-    "last_title": "چرا خدا ما را آزمایش می‌کند؟",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1",
+    "last_title": "چرا خدا ما را دوست دارد؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/c89a1d5b-2c2d-4247-85e5-8a020b8a9af9/group-item/61e741d0-6e96-48e0-af11-7efae6d03265/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-25T20:30:00Z",
+        "t": "چرا خدا ما را دوست دارد؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/52dece75-90da-4730-8f40-839ebfe02677/group-item/13a3e952-f03a-4b42-9aa1-6082bc81a5db/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-22T20:30:00Z",
@@ -156724,14 +156729,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/53bbad13-9eb8-43ff-99c1-d15eba2cff7a/group-item/60241bbd-9b1b-4c90-b859-1b6db368bc3e/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-14T20:30:00Z",
         "t": "احترام به خدا یعنی چه؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/3690386c-21a8-4e2a-a859-5e38018d1f07/group-item/017d26a5-2bc8-4108-ace2-172731af1276/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-13T20:30:00Z",
-        "t": "لطف خدا چیست؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1",
+        "title": "چرا خدا ما را دوست دارد؟"
+      },
       {
         "at": "2026-12-22T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-XVoa11vJ-afl4Pb81",
@@ -156741,11 +156746,6 @@
         "at": "2026-12-21T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-FGJf6b_5",
         "title": "چرا باید وجود خدا برای من اهمیت داشته باشد؟"
-      },
-      {
-        "at": "2026-12-20T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0084-R_k9qulQ",
-        "title": "خدا چیست؟"
       }
     ],
     "recent_30d": [
@@ -156760,7 +156760,7 @@
       2,
       31,
       30,
-      23
+      24
     ],
     "status": "active"
   },
@@ -178205,8 +178205,8 @@
       2,
       4,
       4,
-      4,
-      3,
+      5,
+      2,
       7,
       5,
       5,
