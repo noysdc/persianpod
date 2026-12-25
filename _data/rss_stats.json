@@ -28348,8 +28348,8 @@
       4,
       4,
       5,
-      3,
-      5
+      4,
+      4
     ],
     "status": "active"
   },
@@ -75182,8 +75182,8 @@
       0,
       0,
       0,
-      14,
-      37,
+      15,
+      36,
       0,
       0,
       0,
@@ -76910,8 +76910,8 @@
       0,
       0,
       0,
-      28,
-      27,
+      29,
+      26,
       7,
       0,
       0
@@ -91866,8 +91866,8 @@
       4,
       4,
       3,
-      4,
-      6
+      5,
+      5
     ],
     "status": "active"
   },
@@ -107263,32 +107263,38 @@
     "status": "inactive"
   },
   "podcast-bizins-astoriz": {
-    "avg_gap_days": 0.8,
-    "avg_length": 27,
-    "episodes": 88,
-    "eps_365": 88,
-    "eps_90": 88,
+    "avg_gap_days": 0.9,
+    "avg_length": 28,
+    "episodes": 89,
+    "eps_365": 89,
+    "eps_90": 89,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T17:52:15Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c0a4f5b1d8a99942d7945",
-    "last_title": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T18:02:13Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b2eafa56daa6281e8d8b6f7",
+    "last_title": "YouTube Project #3 | بیا جلوی دوربین؛ چطوری برای یوتوب ویدیو بگیریم؟",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
       {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2c0a4f5b1d8a99942d7945/media.mp3",
-        "at": "2026-12-23T17:52:15Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048245950-b127cd61-ed8b-43f2-b076-aa1834e867a4.jpeg",
-        "t": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست"
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2eafa56daa6281e8d8b6f7/media.mp3",
+        "at": "2026-12-25T18:02:13Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221703506-7fa4075f-2639-4eb6-96f3-a2d2c104dee1.jpeg",
+        "t": "YouTube Project #3 | بیا جلوی دوربین؛ چطوری برای یوتوب ویدیو بگیریم؟"
       },
       {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2c09be5b3ff3bf92c657d9/media.mp3",
-        "at": "2026-12-23T17:49:48Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048084724-abac99f1-6842-4f8f-8d24-3b731facd066.jpeg",
-        "t": "از «استودیو» بشنوید؛ چطور از تولید محتوا به یک رسانه محتوایی برسیم؟"
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2eaf7049f9b26458985354/media.mp3",
+        "at": "2026-12-25T18:01:20Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221624854-e31ca9fb-b8a1-4da9-99cd-3a61527ee3d3.jpeg",
+        "t": "YouTube Project #2 | ساختار یوتوب؛ از ایده و موضوع کانال تا ساختار محتوا در یوتوب"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b2eaf281780e242cb28a544/media.mp3",
+        "at": "2026-12-25T18:00:08Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221529634-99090f02-d1ef-4e26-a345-b7c2e0622d51.jpeg",
+        "t": "YouTube Project #1 | بریم کانال یوتوب بسازیم؛ از اهمیت و آمار تا الگوریتم یوتوب"
       },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b29fd5361fd82b08605b92f/media.mp3",
@@ -107319,32 +107325,26 @@
         "at": "2026-12-20T16:03:38Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797782472805-5754b767-bcbd-4541-bc9f-aee954e45384.jpeg",
         "t": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b26044f5407415f7371ecbd/media.mp3",
-        "at": "2026-12-20T08:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653368276-f6f0c076-225c-4268-b69f-55de66244fb3.jpeg",
-        "t": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-23T17:52:15Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048245950-b127cd61-ed8b-43f2-b076-aa1834e867a4.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c0a4f5b1d8a99942d7945",
-        "title": "از «استودیو» بشنوید؛  بازی استمرار | تولید محتوا هدف نیست"
+        "at": "2026-12-25T18:02:13Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221703506-7fa4075f-2639-4eb6-96f3-a2d2c104dee1.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2eafa56daa6281e8d8b6f7",
+        "title": "YouTube Project #3 | بیا جلوی دوربین؛ چطوری برای یوتوب ویدیو بگیریم؟"
       },
       {
-        "at": "2026-12-23T17:49:48Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798048084724-abac99f1-6842-4f8f-8d24-3b731facd066.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2c09be5b3ff3bf92c657d9",
-        "title": "از «استودیو» بشنوید؛ چطور از تولید محتوا به یک رسانه محتوایی برسیم؟"
+        "at": "2026-12-25T18:01:20Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221624854-e31ca9fb-b8a1-4da9-99cd-3a61527ee3d3.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2eaf7049f9b26458985354",
+        "title": "YouTube Project #2 | ساختار یوتوب؛ از ایده و موضوع کانال تا ساختار محتوا در یوتوب"
       },
       {
-        "at": "2026-12-23T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f",
-        "title": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
+        "at": "2026-12-25T18:00:08Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798221529634-99090f02-d1ef-4e26-a345-b7c2e0622d51.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b2eaf281780e242cb28a544",
+        "title": "YouTube Project #1 | بریم کانال یوتوب بسازیم؛ از اهمیت و آمار تا الگوریتم یوتوب"
       }
     ],
     "recent_30d": [
@@ -107359,7 +107359,7 @@
       0,
       25,
       30,
-      33
+      34
     ],
     "status": "active"
   },
@@ -167606,7 +167606,7 @@
       }
     ],
     "recent_30d": [
-      603,
+      599,
       88,
       0,
       0,
