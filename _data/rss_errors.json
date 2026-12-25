@@ -35,21 +35,37 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
+  "aapartaid-jnsiti": {
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
+  },
+  "adaih-o-ziarat": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/feed/"
+  },
   "adl-joian": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 113] No route to host>",
     "rss": "https://adljooyan.com/feed/podcast/"
   },
-  "ahsan-ashrfi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://shamsrumi.com/author/admin3/feed"
+  "ahl-bit-a": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa%d8%b9/feed/"
   },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
   },
+  "ajail-gp": {
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://api.substack.com/feed/podcast/4735624/s/219958.rss"
+  },
   "akhbar-o-mghalat": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://golbargmehr.com/category/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88-%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/feed/"
+  },
+  "amam-mosi-kazm-a": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa%d8%b9/%d8%a7%d9%85%d8%a7%d9%85-%d9%85%d9%88%d8%b3%db%8c-%da%a9%d8%a7%d8%b8%d9%85-%d8%b9/feed/"
   },
   "amr-bh-marof-o-nhi-az-mnkr": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -63,9 +79,17 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://loveziba.com/feed/"
   },
+  "aslam-mirzaii": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%d9%85%d8%af%d8%a7%d8%ad%db%8c/%d8%a7%d8%b3%d9%84%d8%a7%d9%85-%d9%85%db%8c%d8%b1%d8%b2%d8%a7%db%8c%db%8c/feed/"
+  },
   "astad-ali-akbr-rayfi-por": {
     "error": "ValueError: no items in feed",
     "rss": "https://i20.ir/fehrest/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%B1%D8%A7%D8%A6%D9%81%DB%8C-%D9%BE%D9%88%D8%B1/feed"
+  },
+  "astad-sid-hsin-momni": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C/%D8%B3%DB%8C%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D9%85%D9%88%D9%85%D9%86%DB%8C/feed/"
   },
   "atagh-ahia": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -123,6 +147,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://cpsmbroker.com/feed/podcast/bookbourseava"
   },
+  "daa": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/%d8%af%d8%b9%d8%a7/feed/"
+  },
   "dako": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://dakocast.ir/?feed=podcast"
@@ -176,7 +204,7 @@
     "rss": "https://mp3movies.ir/feed"
   },
   "filmhai-sinmaii-airani": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://mp3movies.ir/category/iranian-movies/feed"
   },
   "flsfidn": {
@@ -375,6 +403,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
   },
+  "podcast-farsi-hlghh-hai-mfghodh": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://missedlinkspodcast.com/?feed=podcast"
+  },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
@@ -542,6 +574,14 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shar-o-ghsh-khoani": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
+  },
+  "shlmchh": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3-%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%ac%d9%86%da%af%db%8c/%d8%b4%d9%84%d9%85%da%86%d9%87/feed/"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
