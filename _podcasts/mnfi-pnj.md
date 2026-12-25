@@ -26,10 +26,9 @@ published: true
 زیاد وقتتون رو نمی‌گیرم
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود هجدهم | کی داره می‌بینه؟ تو یا هنرمند؟](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e31sk2t){:target="_blank" rel="noopener"}
-- [اپیزود هفدهم | پرتکرار ترین موضوع نقاشی](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e2vl1sc){:target="_blank" rel="noopener"}
-- [اپیزود شانزدهم | پیش درآمد](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e2v9ug7){:target="_blank" rel="noopener"}
+- [اپیزود پایانی](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e3mlphc){:target="_blank" rel="noopener"}
+- [اپیزود بیست و یکم | تو کی هستی؟](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e3iqufr){:target="_blank" rel="noopener"}
+- [اپیزود بیستم | صلح کریسمس](https://podcasters.spotify.com/pod/show/minus5/episodes/ep-e3cq45l){:target="_blank" rel="noopener"}
 
 ---
 

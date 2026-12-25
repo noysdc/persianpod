@@ -26,7 +26,6 @@ published: true
 متن ادبی و کوتاه
 
 ## تازه‌ترین قسمت‌ها
-
 - [چه تقدیر میشود](https://podcasters.spotify.com/pod/show/mona-fallah25/episodes/ep-e1c5d6f){:target="_blank" rel="noopener"}
 - [زندگی همچنان ادامه دارد ...](https://podcasters.spotify.com/pod/show/mona-fallah25/episodes/ep-e19mo1r){:target="_blank" rel="noopener"}
 - [آدم خوب یا بد؟](https://podcasters.spotify.com/pod/show/mona-fallah25/episodes/ep-euk7cf){:target="_blank" rel="noopener"}

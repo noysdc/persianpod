@@ -26,10 +26,9 @@ published: true
 اولین مرجع شنیداری خانواده و دنیای کودک آوای والدگری
 
 ## تازه‌ترین قسمت‌ها
-
-- [کیدکست 18 - کمالگرایی](https://anchor.fm/kidcast.ir/episodes/18---e1m03or){:target="_blank" rel="noopener"}
-- [کیدکست 17 - خود مراقبتی بعد از تولد کودک](https://anchor.fm/kidcast.ir/episodes/17---e1j32db){:target="_blank" rel="noopener"}
-- [کیدکست 16 - تاب آوری کودکان](https://anchor.fm/kidcast.ir/episodes/16---e1hqhh2){:target="_blank" rel="noopener"}
+- [کیدکست 15 - ویژه نوروز](https://podcasters.spotify.com/pod/show/kidcast.ir/episodes/15---e1g96or){:target="_blank" rel="noopener"}
+- [کیدکست 10 - افسردگی پس از زایمان](https://podcasters.spotify.com/pod/show/kidcast.ir/episodes/10---e18b989){:target="_blank" rel="noopener"}
+- [کیدکست 09 - پایان فصل اول](https://podcasters.spotify.com/pod/show/kidcast.ir/episodes/09---e17rgp8){:target="_blank" rel="noopener"}
 
 ---
 

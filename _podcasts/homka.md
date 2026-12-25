@@ -26,10 +26,9 @@ published: true
 هومکا دستیار مراقبت، درمان و آزمایش در محل
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانستنی‌های ماه دوم بارداری](https://anchor.fm/64109/episodes/ep-e1c60n3){:target="_blank" rel="noopener"}
-- [درد دلتان چیست؟](https://anchor.fm/64109/episodes/ep-e1bv1jv){:target="_blank" rel="noopener"}
-- [ام اس; از پیشگیری تا تشخیص](https://anchor.fm/64109/episodes/ep-e1bv1fc){:target="_blank" rel="noopener"}
+- [دانستنی‌های ماه دوم بارداری](https://podcasters.spotify.com/pod/show/64109/episodes/ep-e1c60n3){:target="_blank" rel="noopener"}
+- [درد دلتان چیست؟](https://podcasters.spotify.com/pod/show/64109/episodes/ep-e1bv1jv){:target="_blank" rel="noopener"}
+- [ام اس; از پیشگیری تا تشخیص](https://podcasters.spotify.com/pod/show/64109/episodes/ep-e1bv1fc){:target="_blank" rel="noopener"}
 
 ---
 

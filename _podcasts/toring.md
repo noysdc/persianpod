@@ -27,10 +27,9 @@ published: true
 پادکست تورینگ اختصاص داره به معرفی علوم کامپیوتر. تو این پادکست در مورد مطالب مرتبط با این رشته صحبت میکنیم. اگر شما هم علاقه مند به این رشته هستید یا دوست دارید در مورد این رشته بدونید، حتما همراه ما باشید. این پادکست در گیک کادمی تولید میشه و میتونید ویدیوهای مرتبط با هر اپیزود رو از اینستاگرام و کانال یوتیوب گیک کادمی تماشا کنید. @geekcademy
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود۵ فصل۲: زیر شاخه‌های یادگیری ماشین](https://shenoto.com/album/podcast/71396/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%DB%B5%20%D9%81%D8%B5%D9%84%DB%B2:%20%D8%B2%DB%8C%D8%B1%20%D8%B4%D8%A7%D8%AE%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C%20%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C%20%D9%85%D8%A7%D8%B4%DB%8C%D9%86){:target="_blank" rel="noopener"}
-- [یادگیری ماشین چیست؟](https://shenoto.com/album/podcast/71032/%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C%20%D9%85%D8%A7%D8%B4%DB%8C%D9%86%20%DA%86%DB%8C%D8%B3%D8%AA%D8%9F){:target="_blank" rel="noopener"}
-- [اپیزود ویژه: رو‌ش‌های انتخاب رشته بعد از کنکور](https://shenoto.com/album/podcast/70766/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%D9%88%DB%8C%DA%98%D9%87:%20%D8%B1%D9%88%E2%80%8C%D8%B4%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%20%D8%B1%D8%B4%D8%AA%D9%87%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D8%B2%20%DA%A9%D9%86%DA%A9%D9%88%D8%B1){:target="_blank" rel="noopener"}
+- [درس کارگاه کامپیوتر | فصل ۳ اپیزود ۲۰](https://shenoto.com/album/podcast/317612/%D8%AF%D8%B1%D8%B3%20%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87%20%DA%A9%D8%A7%D9%85%D9%BE%DB%8C%D9%88%D8%AA%D8%B1%20%7C%20%D9%81%D8%B5%D9%84%20%DB%B3%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B2%DB%B0){:target="_blank" rel="noopener"}
+- [درس برنامه‌سازی پیشرفته | فصل ۳ اپیزود ۱۹](https://shenoto.com/album/podcast/314242/%D8%AF%D8%B1%D8%B3%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C%20%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%20%7C%20%D9%81%D8%B5%D9%84%20%DB%B3%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B1%DB%B9){:target="_blank" rel="noopener"}
+- [آشنایی با درس مبانی جبر | فصل ۳ اپیزود ۱۸](https://shenoto.com/album/podcast/313025/%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C%20%D8%A8%D8%A7%20%D8%AF%D8%B1%D8%B3%20%D9%85%D8%A8%D8%A7%D9%86%DB%8C%20%D8%AC%D8%A8%D8%B1%20%7C%20%D9%81%D8%B5%D9%84%20%DB%B3%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B1%DB%B8){:target="_blank" rel="noopener"}
 
 ---
 

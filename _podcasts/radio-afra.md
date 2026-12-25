@@ -27,10 +27,9 @@ published: true
 در رادیو افرا قصه‌های نیکوکاری را روایت‌ می‌کنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود نوزدهم: کودک و حق کودکی؛ قصه انجمن حمایت از حقوق کودکان (بخش اول)](https://anchor.fm/8109/episodes/ep-e1movro){:target="_blank" rel="noopener"}
-- [اپیزود هجدهم: روشنا؛ صدای بچه‌ های نامرئی (همراه با زهرا یاوری)](https://anchor.fm/8109/episodes/ep-e1lfoqu){:target="_blank" rel="noopener"}
-- [اپیزود هفدهم: از خاک سفید تا خانه امن؛ روایت زهرا افتخارزاده از آتنا](https://anchor.fm/8109/episodes/ep-e1k86fp){:target="_blank" rel="noopener"}
+- [نغمه شفافیت: ضرورت به کارگیری استاندارد در سازمان‌های مردم نهاد](https://podcasters.spotify.com/pod/show/8109/episodes/ep-e2hg0sh){:target="_blank" rel="noopener"}
+- [نغمه پویایی: مدیریت منابع انسانی در سازمان‌های نیکوکاری](https://podcasters.spotify.com/pod/show/8109/episodes/ep-e2hg10s){:target="_blank" rel="noopener"}
+- [نغمه اعتماد: نیکوکاران و گزارش‌های مالی موسسه‌های نیکوکاری](https://podcasters.spotify.com/pod/show/8109/episodes/ep-e2hg0vl){:target="_blank" rel="noopener"}
 
 ---
 

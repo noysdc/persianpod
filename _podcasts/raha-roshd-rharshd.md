@@ -26,10 +26,9 @@ published: true
 رهارشد پادکست در زمینه رشد و توسعه فردی
 
 ## تازه‌ترین قسمت‌ها
-
-- [Episode 18- تفکر نقادانه](https://anchor.fm/raha-roshd/episodes/Episode-18--e1cdqo3){:target="_blank" rel="noopener"}
-- [Episode 17-تفکر خلاق](https://anchor.fm/raha-roshd/episodes/Episode-17--e1c4g9d){:target="_blank" rel="noopener"}
-- [Episode 16- تصمیم گیری](https://anchor.fm/raha-roshd/episodes/Episode-16--e1bim4p){:target="_blank" rel="noopener"}
+- [Episode 18- تفکر نقادانه](https://podcasters.spotify.com/pod/show/raha-roshd/episodes/Episode-18--e1cdqo3){:target="_blank" rel="noopener"}
+- [Episode 17-تفکر خلاق](https://podcasters.spotify.com/pod/show/raha-roshd/episodes/Episode-17--e1c4g9d){:target="_blank" rel="noopener"}
+- [Episode 16- تصمیم گیری](https://podcasters.spotify.com/pod/show/raha-roshd/episodes/Episode-16--e1bim4p){:target="_blank" rel="noopener"}
 
 ---
 

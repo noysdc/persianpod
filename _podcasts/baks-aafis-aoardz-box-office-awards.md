@@ -26,10 +26,9 @@ published: true
 اگر گوش دادین، دوست داشتین و لذت بردین، می‌تونین از باکس آفیس اواردز حمایت کنین: https://bit.ly/3dC02eO نگاهی به موفقیت‌ها و شکست‌های مالی فیلم‌ها و سریال‌های مختلف همزمان با توجه به جوایزی که به چنگ میارن یا از دست می‌دن از معرفی و نقد فیلم و سریال تا بررسی مفصل بعضی از مهم‌ترین و بحث‌برانگیزترین اخبار سینمایی هالیوود Box Office? Awards!
 
 ## تازه‌ترین قسمت‌ها
-
-- [بررسی فیلم دکتر استرنج در مولتی‌ورس جنون](https://anchor.fm/boxofficeawards/episodes/ep-e1klgca){:target="_blank" rel="noopener"}
-- [بررسی فیلم آنچارتد](https://anchor.fm/boxofficeawards/episodes/ep-e1hruvj){:target="_blank" rel="noopener"}
-- [Severance - سریال جداسازی](https://anchor.fm/boxofficeawards/episodes/Severance---e1hoq53){:target="_blank" rel="noopener"}
+- [انیمیشن برادران سوپر ماریو](https://podcasters.spotify.com/pod/show/boxofficeawards/episodes/ep-e24cjgn){:target="_blank" rel="noopener"}
+- [سه‌گانه ترسناک فیر استریت و فیلم های اسلشر](https://podcasters.spotify.com/pod/show/boxofficeawards/episodes/ep-e14nujo){:target="_blank" rel="noopener"}
+- [بررسی فیلم دکتر استرنج در مولتی‌ورس جنون](https://podcasters.spotify.com/pod/show/boxofficeawards/episodes/ep-e1klgca){:target="_blank" rel="noopener"}
 
 ---
 

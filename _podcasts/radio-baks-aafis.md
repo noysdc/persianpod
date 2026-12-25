@@ -27,10 +27,9 @@ published: true
 سلام به دوستان گلم گروه ما قراره که فیلم ها و سریال های جدیدی که میاد رو براتون تحلیل و بررسی کنه و همچنین اخبار و حواشی پس به ما گوش بدید تا بیشتر لذت ببرید از فیلم دیدن
 
 ## تازه‌ترین قسمت‌ها
-
-- [EPISODE 12 ( ARCANE )](https://anchor.fm/hossein-pki/episodes/EPISODE-12--ARCANE-e1eka2a){:target="_blank" rel="noopener"}
-- [Popcorn 3](https://anchor.fm/hossein-pki/episodes/Popcorn-3-e1eiouk){:target="_blank" rel="noopener"}
-- [EPISODE 11 ( HOTEL TRANSYLVANIA 4 )](https://anchor.fm/hossein-pki/episodes/EPISODE-11--HOTEL-TRANSYLVANIA-4-e1eg0ka){:target="_blank" rel="noopener"}
+- [EPISODE 12 ( ARCANE )](https://podcasters.spotify.com/pod/show/hossein-pki/episodes/EPISODE-12--ARCANE-e1eka2a){:target="_blank" rel="noopener"}
+- [Popcorn 3](https://podcasters.spotify.com/pod/show/hossein-pki/episodes/Popcorn-3-e1eiouk){:target="_blank" rel="noopener"}
+- [EPISODE 11 ( HOTEL TRANSYLVANIA 4 )](https://podcasters.spotify.com/pod/show/hossein-pki/episodes/EPISODE-11--HOTEL-TRANSYLVANIA-4-e1eg0ka){:target="_blank" rel="noopener"}
 
 ---
 
