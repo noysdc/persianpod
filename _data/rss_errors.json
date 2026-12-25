@@ -39,10 +39,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
-  "aapartaid-jnsiti": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
-  },
   "adl-joian": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 113] No route to host>",
     "rss": "https://adljooyan.com/feed/podcast/"
@@ -303,6 +299,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://drdna.ir/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C/feed/"
   },
+  "mghz-rp": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.maqzrap.com/feed/"
+  },
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
@@ -320,7 +320,7 @@
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mnbr-aintrnti": {
