@@ -27,9 +27,9 @@ published: true
 در سایکوپاد به تحلیل روزمرگی ها و بدیهیات زندگی از دیدگاه روانشناسی تحلیلی و شناختی به زبان خودمانی می پردازم، محمد مهرگان هستم.تماس: 09022005021
 
 ## تازه‌ترین قسمت‌ها
+- [خشم کور | ویژگی ها و انواع آن](https://dotcast.org/p/lu8pm6lt/kze5yxlnj8/){:target="_blank" rel="noopener"}
 - [برق چشمِ تحسین | سایه «باید کافی باشم»](https://dotcast.org/p/lu8pm6lt/qgghnbtfid/){:target="_blank" rel="noopener"}
 - [بازی های روانی خانواده های ایرانی](https://dotcast.org/p/lu8pm6lt/1yxrgr42n0/){:target="_blank" rel="noopener"}
-- [فلج احوال | بعد از سلام چه می گویید؟](https://dotcast.org/p/lu8pm6lt/whpo1asler/){:target="_blank" rel="noopener"}
 
 ---
 
