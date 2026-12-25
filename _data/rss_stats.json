@@ -25203,7 +25203,7 @@
     "avg_length": 18,
     "episodes": 110,
     "eps_365": 110,
-    "eps_90": 53,
+    "eps_90": 52,
     "first_at": "2026-07-29",
     "first_year": 1405,
     "last": "1405/09/09",
@@ -25292,8 +25292,8 @@
       0,
       0,
       39,
-      18,
-      32,
+      19,
+      31,
       16,
       5
     ],
@@ -41703,8 +41703,8 @@
       0,
       0,
       0,
-      8,
-      12,
+      9,
+      11,
       0,
       0,
       0,
@@ -65588,8 +65588,8 @@
       0,
       0,
       0,
-      92,
-      102
+      93,
+      101
     ],
     "status": "active"
   },
@@ -103888,7 +103888,7 @@
   "podcast-af-si-360": {
     "avg_length": 105,
     "episodes": 493,
-    "eps_365": 1,
+    "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-06-02",
     "first_year": 1399,
@@ -132330,21 +132330,27 @@
     "status": "stopped"
   },
   "podcast-zban-zir-zrh-bin": {
-    "avg_gap_days": 90.8,
-    "avg_length": 10,
-    "episodes": 38,
-    "eps_365": 5,
-    "eps_90": 3,
+    "avg_gap_days": 72.8,
+    "avg_length": 11,
+    "episodes": 39,
+    "eps_365": 6,
+    "eps_90": 4,
     "first_at": "2024-11-10",
     "first_year": 1403,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T05:49:26Z",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T13:00:00Z",
     "last_link": "https://www.youtube.com/@GEUS",
-    "last_title": "General English Stories - Week 35 - هفته سی و پنجم",
+    "last_title": "General English Stories - Week 36 - هفته سی و ششم",
     "max_length": 26,
     "median_length": 10,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/6b2cb894526200ae1847317a/media.mp3",
+        "at": "2026-12-25T13:00:00Z",
+        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798092821995-85fb0f84-7a8a-4589-b317-1f21cac10244.jpeg",
+        "t": "General English Stories - Week 36 - هفته سی و ششم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/6b2cb26649f9b26458da7df9/media.mp3",
         "at": "2026-12-24T05:49:26Z",
@@ -132386,15 +132392,15 @@
         "at": "2025-12-12T02:41:23Z",
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1765507088854-da2a43e8-b4ff-4ce5-ac59-93d3c9e16143.jpeg",
         "t": "General English Stories - Week 29 - هفته بیست و نهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67304dcee745a302d3d23bc5/e/69325e4da63c6eaa5936b4e3/media.mp3",
-        "at": "2025-12-05T04:23:44Z",
-        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1764908485611-c14e398e-e2a5-47f1-9e23-f674d66ceb5a.jpeg",
-        "t": "General English Stories - Week 28 - هفته بیست و هشتم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T13:00:00Z",
+        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798092821995-85fb0f84-7a8a-4589-b317-1f21cac10244.jpeg",
+        "link": "https://www.youtube.com/@GEUS",
+        "title": "General English Stories - Week 36 - هفته سی و ششم"
+      },
       {
         "at": "2026-12-24T05:49:26Z",
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798091275614-c3d9c861-5049-4d1d-b515-646f3449098e.jpeg",
@@ -132406,12 +132412,6 @@
         "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798088966090-a437e487-0e33-43be-996d-7eef44caffe6.jpeg",
         "link": "https://www.youtube.com/@GEUS",
         "title": "General English Stories - Week 34 - هفته سی و چهارم"
-      },
-      {
-        "at": "2026-12-23T23:28:12Z",
-        "i": "https://assets.pippa.io/shows/67304dcee745a302d3d23bc5/1798068337296-62e63ede-33d4-4244-9186-b3067ffd1e0d.jpeg",
-        "link": "https://www.youtube.com/@GEUS",
-        "title": "General English Stories - Week 33 - هفته سی و سوم"
       }
     ],
     "recent_30d": [
@@ -132426,7 +132426,7 @@
       0,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
@@ -160445,7 +160445,7 @@
     "avg_length": 14,
     "episodes": 67,
     "eps_365": 23,
-    "eps_90": 13,
+    "eps_90": 12,
     "first_at": "2025-03-02",
     "first_year": 1403,
     "last": "1405/09/28",
@@ -160534,8 +160534,8 @@
       1,
       0,
       4,
-      3,
-      5,
+      4,
+      4,
       4,
       4
     ],
@@ -172369,8 +172369,8 @@
       93,
       96,
       93,
-      67,
-      77,
+      68,
+      76,
       84
     ],
     "status": "active"
