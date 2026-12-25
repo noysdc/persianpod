@@ -5115,8 +5115,8 @@
       0,
       0,
       0,
-      22,
-      31,
+      23,
+      30,
       20,
       8,
       4,
@@ -11354,21 +11354,27 @@
     "status": "stopped"
   },
   "alm-ba-ahsan": {
-    "avg_gap_days": 1.4,
+    "avg_gap_days": 1.5,
     "avg_length": 27,
-    "episodes": 55,
-    "eps_365": 55,
-    "eps_90": 55,
+    "episodes": 56,
+    "eps_365": 56,
+    "eps_90": 56,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T07:10:00Z",
-    "last_link": "https://s3.castbox.fm/04/ee/e2/5dd175459893accd03fac3fb08.mp3",
-    "last_title": "پارادوکس فرزندآوری",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T08:00:00Z",
+    "last_link": "https://s3.castbox.fm/03/06/fa/2126e246b6b2dfffaaec28cb72.mp3",
+    "last_title": "جرم کمتر یا مجرم بیشتر! چرا حکومت‌ها به مجازات اعتیاد پیدا می‌کنند؟",
     "max_length": 68,
     "median_length": 19,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/03/06/fa/2126e246b6b2dfffaaec28cb72.mp3",
+        "at": "2026-12-25T08:00:00Z",
+        "i": "https://s3.castbox.fm/ef/c9/36/5c98034233b1c55c7d536c93c6.jpg",
+        "t": "جرم کمتر یا مجرم بیشتر! چرا حکومت‌ها به مجازات اعتیاد پیدا می‌کنند؟"
+      },
       {
         "a": "https://s3.castbox.fm/04/ee/e2/5dd175459893accd03fac3fb08.mp3",
         "at": "2026-12-19T07:10:00Z",
@@ -11410,15 +11416,15 @@
         "at": "2026-11-06T17:00:00Z",
         "i": "https://s3.castbox.fm/72/05/0d/d1ffff469b961cb81fd92ebe76.jpg",
         "t": "مسئله‌ی خیر جمعی"
-      },
-      {
-        "a": "https://s3.castbox.fm/ac/6e/f0/b75141452fbfb4ae54008e52cc.mp3",
-        "at": "2026-10-30T16:00:00Z",
-        "i": "https://s3.castbox.fm/9a/62/59/cb417b47ae886ab241e8428573.jpg",
-        "t": "مغز اجتماعی: روان‌شناسی گروه‌های موفق"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T08:00:00Z",
+        "i": "https://s3.castbox.fm/ef/c9/36/5c98034233b1c55c7d536c93c6.jpg",
+        "link": "https://s3.castbox.fm/03/06/fa/2126e246b6b2dfffaaec28cb72.mp3",
+        "title": "جرم کمتر یا مجرم بیشتر! چرا حکومت‌ها به مجازات اعتیاد پیدا می‌کنند؟"
+      },
       {
         "at": "2026-12-19T07:10:00Z",
         "i": "https://s3.castbox.fm/72/48/06/9179344e6c99c309bc56f36d32.jpg",
@@ -11430,12 +11436,6 @@
         "i": "https://s3.castbox.fm/a3/77/2c/1c03c04dd78b56b4219b1f7bde.jpg",
         "link": "https://s3.castbox.fm/e1/3f/60/f93d8a4221a50d47caa9ad241f.mp3",
         "title": "چرا حتی وقتی گرسنه نیستیم، غذا می‌خوریم؟"
-      },
-      {
-        "at": "2026-12-04T12:00:00Z",
-        "i": "https://s3.castbox.fm/82/6a/8f/e074694733bd81a1d92bb110f6.jpg",
-        "link": "https://s3.castbox.fm/53/b1/6e/6f62fb4564891de32b69909de2.mp3",
-        "title": "آینده‌نگری! استعداد فردی یا امتیاز طبقاتی؟"
       }
     ],
     "recent_30d": [
@@ -11450,7 +11450,7 @@
       0,
       45,
       6,
-      4
+      5
     ],
     "status": "active"
   },
@@ -67661,11 +67661,11 @@
     "status": "stopped"
   },
   "knsro-hnr-canned-art": {
-    "avg_gap_days": 54.5,
+    "avg_gap_days": 61.3,
     "avg_length": 58,
     "episodes": 40,
-    "eps_365": 3,
-    "eps_90": 1,
+    "eps_365": 4,
+    "eps_90": 2,
     "first_at": "2023-09-28",
     "first_year": 1402,
     "last": "1405/10/04",
@@ -67757,7 +67757,7 @@
       0,
       1,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -130472,21 +130472,27 @@
     "status": "active"
   },
   "projectone": {
-    "avg_gap_days": 1.1,
+    "avg_gap_days": 1.2,
     "avg_length": 6,
-    "episodes": 20,
-    "eps_365": 20,
-    "eps_90": 20,
+    "episodes": 21,
+    "eps_365": 21,
+    "eps_90": 21,
     "first_at": "2026-11-30",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T16:32:09Z",
-    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/260dd10a-71e8-4d32-938c-0e04cf210d5c/play.mp3?v=1",
-    "last_title": "دزدیده شدن توسط کتاب های توسعه فردی",
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T08:06:24Z",
+    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6b619504-ed5b-4c6d-b189-9b6f81972d1a/play.mp3?v=1",
+    "last_title": "من کافی نیستم",
     "max_length": 30,
-    "median_length": 3,
+    "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6b619504-ed5b-4c6d-b189-9b6f81972d1a/play.mp3?v=1",
+        "at": "2026-12-25T08:06:24Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6b619504-ed5b-4c6d-b189-9b6f81972d1a/artwork.jpg?v=1",
+        "t": "من کافی نیستم"
+      },
       {
         "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/260dd10a-71e8-4d32-938c-0e04cf210d5c/play.mp3?v=1",
         "at": "2026-12-22T16:32:09Z",
@@ -130528,15 +130534,15 @@
         "at": "2026-12-15T21:23:06Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/72e986cf-7d7b-4a34-8754-f3ce8113dfd6/artwork.jpg?v=1",
         "t": "خداکجاست ؟"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/0a9e8745-fdcd-40fb-a7c0-76b0c87717e4/play.mp3?v=1",
-        "at": "2026-12-15T21:15:46Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/0a9e8745-fdcd-40fb-a7c0-76b0c87717e4/artwork.jpg?v=1",
-        "t": "عشق تجربه ای فراترازجسم ."
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T08:06:24Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6b619504-ed5b-4c6d-b189-9b6f81972d1a/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6b619504-ed5b-4c6d-b189-9b6f81972d1a/play.mp3?v=1",
+        "title": "من کافی نیستم"
+      },
       {
         "at": "2026-12-22T16:32:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/260dd10a-71e8-4d32-938c-0e04cf210d5c/artwork.jpg?v=1",
@@ -130548,12 +130554,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=7",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/9e55106b-ebde-4662-a029-ac165b44095a/play.mp3?v=1",
         "title": "بزرگترین دروغی که به ما گفتن"
-      },
-      {
-        "at": "2026-12-19T16:58:25Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/43fc892b-ea85-4e50-a0d3-2e26ce982003/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/43fc892b-ea85-4e50-a0d3-2e26ce982003/play.mp3?v=1",
-        "title": "یلدا🍉"
       }
     ],
     "recent_30d": [
@@ -130568,7 +130568,7 @@
       0,
       0,
       0,
-      20
+      21
     ],
     "status": "active"
   },
@@ -171156,8 +171156,8 @@
       0,
       0,
       29,
-      323,
-      29,
+      327,
+      25,
       12
     ],
     "status": "active"
@@ -174474,8 +174474,8 @@
       }
     ],
     "recent_30d": [
-      38,
-      16,
+      39,
+      15,
       4,
       2,
       0,
