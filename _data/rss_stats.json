@@ -692,21 +692,27 @@
     "status": "stopped"
   },
   "aadmizad": {
-    "avg_gap_days": 27.0,
-    "avg_length": 80,
-    "episodes": 22,
-    "eps_365": 7,
-    "eps_90": 3,
+    "avg_gap_days": 28.1,
+    "avg_length": 81,
+    "episodes": 23,
+    "eps_365": 8,
+    "eps_90": 4,
     "first_at": "2025-04-25",
     "first_year": 1404,
-    "last": "1405/08/30",
-    "last_at": "2026-11-21T07:30:44Z",
-    "last_link": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/0142e4e1-cfe4-4260-ae03-1bfafe939862/play.mp3?v=1",
-    "last_title": "مدوسا",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T08:38:57Z",
+    "last_link": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/8e1860ab-206b-4fb7-92c4-45b695d8ac71/play.mp3?v=1",
+    "last_title": "گندم",
     "max_length": 110,
-    "median_length": 82,
+    "median_length": 83,
     "min_length": 56,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/8e1860ab-206b-4fb7-92c4-45b695d8ac71/play.mp3?v=1",
+        "at": "2026-12-26T08:38:57Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/8e1860ab-206b-4fb7-92c4-45b695d8ac71/artwork.jpg?v=1",
+        "t": "گندم"
+      },
       {
         "a": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/0142e4e1-cfe4-4260-ae03-1bfafe939862/play.mp3?v=1",
         "at": "2026-11-21T07:30:44Z",
@@ -748,15 +754,15 @@
         "at": "2026-06-12T03:36:22Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/cc7a38b9-1174-4d34-b009-31bae82de4f1/artwork.jpg?v=1",
         "t": "شوهو"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/4c8da1c4-8033-45d0-ad02-eeefc32c9924/play.mp3?v=1",
-        "at": "2025-12-19T21:42:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/4c8da1c4-8033-45d0-ad02-eeefc32c9924/artwork.jpg?v=1",
-        "t": "نفس"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T08:38:57Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/8e1860ab-206b-4fb7-92c4-45b695d8ac71/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/8e1860ab-206b-4fb7-92c4-45b695d8ac71/play.mp3?v=1",
+        "title": "گندم"
+      },
       {
         "at": "2026-11-21T07:30:44Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/0142e4e1-cfe4-4260-ae03-1bfafe939862/artwork.jpg?v=1",
@@ -768,12 +774,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/f72c33f6-9006-4b24-95a5-ad154f69e2f6/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/f72c33f6-9006-4b24-95a5-ad154f69e2f6/play.mp3?v=1",
         "title": "لئو"
-      },
-      {
-        "at": "2026-10-04T07:00:12Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/d3227abd-0227-4ebd-a7d1-2616978ca68d/episodes/a5b31e08-17a2-4d0e-8362-6983c35617ad/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/d3227abd-0227-4ebd-a7d1-2616978ca68d/episode/a5b31e08-17a2-4d0e-8362-6983c35617ad/play.mp3?v=1",
-        "title": "ثمین"
       }
     ],
     "recent_30d": [
@@ -788,7 +788,7 @@
       0,
       2,
       1,
-      0
+      1
     ],
     "status": "active"
   },
@@ -19051,8 +19051,8 @@
       3,
       4,
       1,
-      1,
-      3,
+      2,
+      2,
       0,
       0,
       0,
@@ -114770,21 +114770,27 @@
     "status": "inactive"
   },
   "podcast-fraz-ghorchian": {
-    "avg_gap_days": 17.9,
+    "avg_gap_days": 17.1,
     "avg_length": 39,
-    "episodes": 29,
-    "eps_365": 21,
-    "eps_90": 18,
+    "episodes": 30,
+    "eps_365": 22,
+    "eps_90": 19,
     "first_at": "2025-09-15",
     "first_year": 1404,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T10:51:23Z",
-    "last_link": "https://tehranpodcast.ir/%d8%b4%d9%81%d8%a7%db%8c-%d9%81%d9%82%d8%b1-%d8%b0%d9%87%d9%86%db%8c-%d9%81%d8%b1%d8%a7%d8%b2-%d9%82%d9%88%d8%b1%da%86%db%8c%d8%a7%d9%86/",
-    "last_title": "شفای فقر ذهنی | فراز قورچیان",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T08:39:37Z",
+    "last_link": "https://tehranpodcast.ir/%da%86%d8%b1%d8%a7-%d8%a8%db%8c%d8%b2%db%8c%d9%86%d8%b3-%db%8c%da%a9-%d9%85%d8%b3%d8%a6%d9%88%d9%84%db%8c%d8%aa-%db%b2%db%b4-%d8%b3%d8%a7%d8%b9%d8%aa%d9%87-%d8%a7%d8%b3%d8%aa%d8%9f-%d9%81%d8%b1/",
+    "last_title": "چرا بیزینس یک مسئولیت ۲۴ ساعته است؟ | فراز قورچیان",
     "max_length": 55,
-    "median_length": 40,
+    "median_length": 38,
     "min_length": 16,
     "play": [
+      {
+        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/raze-roshde-10-barabariye-servat.mp3",
+        "at": "2026-12-26T08:39:37Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/بیزینس-کار-۲۴-ساعته_ست.png",
+        "t": "چرا بیزینس یک مسئولیت ۲۴ ساعته است؟ | فراز قورچیان"
+      },
       {
         "a": "https://tehranpodcast.ir/wp-content/uploads/2026/12/ba-ehsase-gonah-pool-kharj-nakon.mp3",
         "at": "2026-12-24T10:51:23Z",
@@ -114826,15 +114832,15 @@
         "at": "2026-11-30T07:26:15Z",
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/یه-شانس-دیگه،-به-خودت-بده.png",
         "t": "قرار نیست شاد باشی تا موفق بشی! | فراز قورچیان"
-      },
-      {
-        "a": "https://tehranpodcast.ir/wp-content/uploads/2026/11/raaze-estemrar.mp3",
-        "at": "2026-11-29T07:46:34Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/11/Why-Stop-Along-the-Way_.png",
-        "t": "چرا وسط راه جا می‌زنی؟ | فراز قورچیان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T08:39:37Z",
+        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/بیزینس-کار-۲۴-ساعته_ست.png",
+        "link": "https://tehranpodcast.ir/%da%86%d8%b1%d8%a7-%d8%a8%db%8c%d8%b2%db%8c%d9%86%d8%b3-%db%8c%da%a9-%d9%85%d8%b3%d8%a6%d9%88%d9%84%db%8c%d8%aa-%db%b2%db%b4-%d8%b3%d8%a7%d8%b9%d8%aa%d9%87-%d8%a7%d8%b3%d8%aa%d8%9f-%d9%81%d8%b1/",
+        "title": "چرا بیزینس یک مسئولیت ۲۴ ساعته است؟ | فراز قورچیان"
+      },
       {
         "at": "2026-12-24T10:51:23Z",
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/مبارزه-با-احساس-گناه-مالی.png",
@@ -114846,12 +114852,6 @@
         "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/فقر-از-جیبت-نیست،-از-ذهنته.png",
         "link": "https://tehranpodcast.ir/%d8%aa%d9%81%d8%a7%d9%88%d8%aa-%d8%b0%d9%87%d9%86-%d9%81%d9%82%db%8c%d8%b1-%d9%88-%d8%ab%d8%b1%d9%88%d8%aa%d9%85%d9%86%d8%af%d8%9b-%d8%a7%d8%b2-%d9%87%d9%88%d8%b4%db%8c%d8%a7%d8%b1%db%8c-%d9%85%d8%a7/",
         "title": "تفاوت ذهن فقیر و ثروتمند؛ از هوشیاری مالی تا ساخت ثروت پایدار | فراز قورچیان"
-      },
-      {
-        "at": "2026-12-14T11:24:48Z",
-        "i": "https://tehranpodcast.ir/wp-content/uploads/2026/12/The-Pleading-Pattern-Destroys-You.png",
-        "link": "https://tehranpodcast.ir/%da%86%d8%b1%d8%a7-%d9%87%d9%85%db%8c%d8%b4%d9%87-%d9%85%d8%ac%d8%a8%d9%88%d8%b1-%d9%85%db%8c%d8%b4%db%8c-%d8%a7%d9%84%d8%aa%d9%85%d8%a7%d8%b3-%da%a9%d9%86%db%8c%d8%9f-%d9%81%d8%b1%d8%a7/",
-        "title": "چرا همیشه مجبور می‌شی التماس کنی؟| فراز قورچیان"
       }
     ],
     "recent_30d": [
@@ -114866,7 +114866,7 @@
       1,
       0,
       10,
-      8
+      9
     ],
     "status": "active"
   },
@@ -146632,8 +146632,8 @@
       }
     ],
     "recent_30d": [
-      11,
-      13,
+      12,
+      12,
       7,
       13,
       12,
@@ -176191,7 +176191,7 @@
       }
     ],
     "recent_30d": [
-      22,
+      21,
       3,
       0,
       26,
