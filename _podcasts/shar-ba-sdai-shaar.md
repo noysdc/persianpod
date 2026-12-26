@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [داریوش | دکلمه‌ی بخش ابتدایی ترانه‌ی گلایه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [بهمن رافعی بروجنی | سلسله جنبان (گلایه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/3d0f8625-3447-4a11-a981-ae0c92358274/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [محمدعلی بهمنی | پر نقش‌تر از فرشِ دلم بافته‌ای نیست](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fb53c08e-a62b-4598-b55c-0d3f6a8548f4/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سیمین دانشور | در ستایش آزادی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/8d368f2f-f41c-445d-9000-5b46a0d964d1/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
