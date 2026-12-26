@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [شکار و تاریکی.قسمت ۹](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۱۰](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4133684a-86f4-4814-99a8-e2db6582096a/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۱۱](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d29d89a1-5b7e-4558-bfa4-5d7207b041b4/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=3){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۳](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/79c87de2-1f28-49c8-87b0-0b8af8e0c13c/play.mp3?v=3){:target="_blank" rel="noopener"}
+- [خاطرات یک آدمکش](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=3){:target="_blank" rel="noopener"}
 
 ---
 
