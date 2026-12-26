@@ -7,9 +7,9 @@ permalink: /learn/diy-pop-filter-at-home/
 source: "AKG / HARMAN؛ Pop Filters and Microphones"
 source_url: "https://help.harmanpro.com/en_US/microphone-accessories/what-is-a-pop-filter-for"
 tags: ["پاپ فیلتر", "میکروفون", "تجهیزات ضبط", "استودیوی خانگی", "ساخت وسایل"]
-image_alt: "پاپ فیلتر دست‌ساز یونس شجاعی در کنار میز کار و تجهیزات ضبط خانگی"
-image: "/assets/img/learn/diy-pop-filter/diy-pop-filter-younes-01.webp"
-image_credit: "نمونه‌ی دست‌ساز پاپ فیلتر؛ ساخته‌شده توسط یونس شجاعی در خانه."
+image_alt: "میکروفون استودیویی، هدفون و پاپ فیلتر در پس‌زمینه‌ای گرم؛ عکس از Pixabay"
+image: "https://cdn.pixabay.com/photo/2020/04/15/14/45/microphone-5046876_1280.jpg"
+image_credit: "عکس کاور: AndNowProjekt / Pixabay؛ https://pixabay.com/photos/microphone-headphones-music-mic-5046876/ (Pixabay Content License)."
 ---
 
 برای ضبط پادکست، لازم نیست از همان روز اول تمام تجهیزات یک استودیوی حرفه‌ای را بخرید. بعضی ابزارهای ساده را می‌توان با کمی دقت و خلاقیت در خانه ساخت؛ به شرط آنکه بدانیم هر وسیله دقیقاً چه کاری انجام می‌دهد و چطور باید از آن استفاده کنیم.
