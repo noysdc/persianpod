@@ -63269,21 +63269,26 @@
     "status": "stopped"
   },
   "kanal-roanshnas-zhra-rzaii-zoj-drmangr-o-drman-hai-frdi": {
-    "avg_gap_days": 9.3,
+    "avg_gap_days": 9.2,
     "avg_length": 15,
-    "episodes": 330,
-    "eps_365": 21,
-    "eps_90": 7,
+    "episodes": 331,
+    "eps_365": 22,
+    "eps_90": 8,
     "first_at": "2021-08-29",
     "first_year": 1400,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T18:11:23Z",
-    "last_link": "https://s3.castbox.fm/d9/08/8e/0a60e74f429b77589619187c73.m4a",
-    "last_title": "خلاصه ی کتاب قصه ی عشق استرنبرگ",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T12:36:41Z",
+    "last_link": "https://s3.castbox.fm/8b/94/78/c4f08d4dcd94db87e13f5bf34a.m4a",
+    "last_title": "هشدار!! تبلیغ انرژی زنانه یا نابودی روابط عاطفی!!",
     "max_length": 28,
     "median_length": 6,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/8b/94/78/c4f08d4dcd94db87e13f5bf34a.m4a",
+        "at": "2026-12-26T12:36:41Z",
+        "t": "هشدار!! تبلیغ انرژی زنانه یا نابودی روابط عاطفی!!"
+      },
       {
         "a": "https://s3.castbox.fm/d9/08/8e/0a60e74f429b77589619187c73.m4a",
         "at": "2026-12-19T18:11:23Z",
@@ -63318,14 +63323,14 @@
         "a": "https://s3.castbox.fm/fc/66/6d/3b1d3e4d76a47d4f55dc4ab61d.m4a",
         "at": "2026-12-06T14:44:11Z",
         "t": "از آدمها بت نساز ،تو دردسر میوفتی"
-      },
-      {
-        "a": "https://s3.castbox.fm/30/8c/62/131d784bc48816413e843dae15.m4a",
-        "at": "2026-07-28T05:33:07Z",
-        "t": "ناب‌ترین_تکنیک_های_ژورنال_نویسی_1"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T12:36:41Z",
+        "link": "https://s3.castbox.fm/8b/94/78/c4f08d4dcd94db87e13f5bf34a.m4a",
+        "title": "هشدار!! تبلیغ انرژی زنانه یا نابودی روابط عاطفی!!"
+      },
       {
         "at": "2026-12-19T18:11:23Z",
         "link": "https://s3.castbox.fm/d9/08/8e/0a60e74f429b77589619187c73.m4a",
@@ -63335,11 +63340,6 @@
         "at": "2026-12-09T04:53:58Z",
         "link": "https://s3.castbox.fm/ee/32/be/aa0198472992c27d6c057dcbfc.m4a",
         "title": "زندگی شخصی، مسیر مشخص دو اصل موفقیت"
-      },
-      {
-        "at": "2026-12-09T04:53:40Z",
-        "link": "https://s3.castbox.fm/6d/c5/3e/88e65e4aa387d74ee49722f1f4.m4a",
-        "title": "به آزادی و استقلال زن اعتقاد داریم یا ازش میترسیم"
       }
     ],
     "recent_30d": [
@@ -63354,7 +63354,7 @@
       0,
       0,
       0,
-      7
+      8
     ],
     "status": "active"
   },
@@ -155926,7 +155926,7 @@
     "avg_length": 31,
     "episodes": 164,
     "eps_365": 46,
-    "eps_90": 27,
+    "eps_90": 26,
     "first_at": "2025-02-05",
     "first_year": 1403,
     "last": "1405/10/02",
@@ -156015,8 +156015,8 @@
       0,
       0,
       10,
-      8,
       9,
+      8,
       8,
       10
     ],
