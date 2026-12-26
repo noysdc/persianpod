@@ -15945,21 +15945,27 @@
     "status": "stopped"
   },
   "atima": {
-    "avg_gap_days": 20.9,
+    "avg_gap_days": 20.2,
     "avg_length": 19,
-    "episodes": 29,
-    "eps_365": 18,
-    "eps_90": 5,
+    "episodes": 30,
+    "eps_365": 19,
+    "eps_90": 6,
     "first_at": "2022-11-03",
     "first_year": 1401,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T16:38:19Z",
-    "last_link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/dc866b78-9570-4dde-88a9-1863e9db493a/play.mp3?v=1",
-    "last_title": "برای قدردرانی",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T19:42:58Z",
+    "last_link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/a228a4a7-38f1-4545-841e-78637f622067/play.mp3?v=1",
+    "last_title": "سیستان و بلوچستان و طبیعتش",
     "max_length": 48,
-    "median_length": 16,
+    "median_length": 17,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/a228a4a7-38f1-4545-841e-78637f622067/play.mp3?v=1",
+        "at": "2026-12-26T19:42:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/a228a4a7-38f1-4545-841e-78637f622067/artwork.jpg?v=1",
+        "t": "سیستان و بلوچستان و طبیعتش"
+      },
       {
         "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/dc866b78-9570-4dde-88a9-1863e9db493a/play.mp3?v=1",
         "at": "2026-12-19T16:38:19Z",
@@ -16001,15 +16007,15 @@
         "at": "2026-08-29T17:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/bc38cba0-e895-4e21-8ebc-3a551eeab087/artwork.jpg?v=1",
         "t": "خراسان شمالی و شهرهاش"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/385e8c08-8423-4e30-8d7a-d22276b1794e/play.mp3?v=1",
-        "at": "2026-08-22T17:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/385e8c08-8423-4e30-8d7a-d22276b1794e/artwork.jpg?v=1",
-        "t": "خراسان شمالی و طبیعت و مردمش"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T19:42:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/a228a4a7-38f1-4545-841e-78637f622067/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/a228a4a7-38f1-4545-841e-78637f622067/play.mp3?v=1",
+        "title": "سیستان و بلوچستان و طبیعتش"
+      },
       {
         "at": "2026-12-19T16:38:19Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/dc866b78-9570-4dde-88a9-1863e9db493a/artwork.jpg?v=1",
@@ -16021,12 +16027,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/b29f9f05-0e92-4d04-ac85-2319aeeb52a5/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/b29f9f05-0e92-4d04-ac85-2319aeeb52a5/play.mp3?v=1",
         "title": "خراسان| از پاریس کوچولو تا شهر کاج ها"
-      },
-      {
-        "at": "2026-12-05T19:30:08Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episodes/7fab7d97-2724-4f7e-b02c-836cbe1f746b/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/969e1406-103b-49d1-8d33-b2b91eeaa1f9/episode/7fab7d97-2724-4f7e-b02c-836cbe1f746b/play.mp3?v=1",
-        "title": "خراسان جنوبی و شهرهاش"
       }
     ],
     "recent_30d": [
@@ -16041,7 +16041,7 @@
       2,
       0,
       1,
-      4
+      5
     ],
     "status": "active"
   },
@@ -24103,8 +24103,8 @@
       0,
       0,
       0,
-      6,
-      5,
+      7,
+      4,
       3,
       0,
       0
@@ -39402,21 +39402,27 @@
     "status": "active"
   },
   "error404": {
-    "avg_gap_days": 8.7,
-    "avg_length": 50,
-    "episodes": 57,
-    "eps_365": 23,
-    "eps_90": 6,
+    "avg_gap_days": 9.1,
+    "avg_length": 52,
+    "episodes": 58,
+    "eps_365": 24,
+    "eps_90": 7,
     "first_at": "2025-02-04",
     "first_year": 1403,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T07:15:58Z",
-    "last_link": "https://shenoto.com/album/podcast/1903468/دشمنان | آنتون چخوف",
-    "last_title": "دشمنان | آنتون چخوف",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T19:55:42Z",
+    "last_link": "https://shenoto.com/album/podcast/1907262/شرط بندی | آنتون چخوف",
+    "last_title": "شرط بندی | آنتون چخوف",
     "max_length": 161,
     "median_length": 26,
     "min_length": 10,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/54aa509e-0166-11f2-a280-5eee34e40018.mp3",
+        "at": "2026-12-26T19:55:42Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9728729/035aaa1d05e613ea75f32d84be3e8e12fff768aa09fc6ce3e7e7f9ffeed5a471/3000.png",
+        "t": "شرط بندی | آنتون چخوف"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/61e69f4d-f3a0-11f1-b8d5-96d58b5d871b.mp3",
         "at": "2026-12-09T07:15:58Z",
@@ -39458,15 +39464,15 @@
         "at": "2026-09-24T12:21:22Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/46eafe10-34ac-4174-81e9-3991868f5936/cover/3000.jpg",
         "t": "بازی وضعیت | ویل استور"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/7e557e8b-b1e1-11f1-afe3-fe131d34812e.mp3",
-        "at": "2026-09-16T15:15:47Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/cb117522-e5e1-40d6-9432-23466a8d933e/cover/3000.jpg",
-        "t": "پایان بازی | ساموئل بِکِت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T19:55:42Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9728729/035aaa1d05e613ea75f32d84be3e8e12fff768aa09fc6ce3e7e7f9ffeed5a471/3000.png",
+        "link": "https://shenoto.com/album/podcast/1907262/شرط بندی | آنتون چخوف",
+        "title": "شرط بندی | آنتون چخوف"
+      },
       {
         "at": "2026-12-09T07:15:58Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9462278/05607067f091b6a9f6822436c1b7022d81f18d606252b86f7f8fad71a8577695/3000.png",
@@ -39478,12 +39484,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/aa1136d2-8d1f-404e-8ff3-50b2f5ca43bc/cover/3000.jpg",
         "link": "https://shenoto.com/album/podcast/1898451/قدرت امید | کارول گراهام",
         "title": "قدرت امید | کارول گراهام"
-      },
-      {
-        "at": "2026-11-07T17:38:20Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/b7a6bdc6-c90d-4c1d-9d6e-d8c4ba622778/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1895240/گوشه‌نشینان آلتونا | ژان پل سارتر",
-        "title": "گوشه‌نشینان آلتونا | ژان پل سارتر"
       }
     ],
     "recent_30d": [
@@ -39498,7 +39498,7 @@
       4,
       3,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -60596,8 +60596,8 @@
     ],
     "recent_30d": [
       1,
-      4,
-      1,
+      5,
+      0,
       0,
       0,
       3,
@@ -66871,10 +66871,10 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 200,
-    "eps_365": 200,
-    "eps_90": 200,
-    "first_at": "2026-11-10",
+    "episodes": 199,
+    "eps_365": 199,
+    "eps_90": 199,
+    "first_at": "2026-11-11",
     "first_year": 1405,
     "last": "1405/10/05",
     "last_at": "2026-12-26T18:39:38Z",
@@ -66950,7 +66950,7 @@
       0,
       0,
       0,
-      92,
+      91,
       108
     ],
     "status": "active"
@@ -71970,7 +71970,7 @@
       }
     ],
     "recent_30d": [
-      41,
+      39,
       57,
       0,
       0,
@@ -75571,7 +75571,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       0,
       0,
       0,
@@ -78495,7 +78495,7 @@
     "avg_length": 14,
     "episodes": 62,
     "eps_365": 62,
-    "eps_90": 7,
+    "eps_90": 6,
     "first_at": "2026-08-07",
     "first_year": 1405,
     "last": "1405/07/18",
@@ -78573,8 +78573,8 @@
       0,
       0,
       30,
-      25,
-      7,
+      26,
+      6,
       0,
       0
     ],
@@ -115787,7 +115787,7 @@
   "podcast-farsi-paranoia": {
     "avg_gap_days": 2.3,
     "avg_length": 17,
-    "episodes": 25,
+    "episodes": 26,
     "eps_365": 4,
     "eps_90": 4,
     "first_at": "2021-01-10",
