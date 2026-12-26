@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
+- [معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=6){:target="_blank" rel="noopener"}
 - [دوزخ ثروتمندان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/26c4fafd-c377-4548-96e4-c99fa111c0da/play.mp3?v=6){:target="_blank" rel="noopener"}
-- [معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=5){:target="_blank" rel="noopener"}
-- [فصل اول](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f0413c4f-0e38-4b84-9553-a876116d00bb/play.mp3?v=5){:target="_blank" rel="noopener"}
+- [فصل اول](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f0413c4f-0e38-4b84-9553-a876116d00bb/play.mp3?v=6){:target="_blank" rel="noopener"}
 
 ---
 
