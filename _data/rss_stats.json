@@ -12240,8 +12240,8 @@
     "recent_30d": [
       1,
       1,
-      2,
-      6,
+      3,
+      5,
       2,
       1,
       0,
@@ -143132,7 +143132,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       1,
       0,
       0,
@@ -144983,21 +144983,26 @@
     "status": "active"
   },
   "radio-pzshki-fankshnal": {
-    "avg_gap_days": 1.4,
-    "avg_length": 73,
+    "avg_gap_days": 2.1,
+    "avg_length": 70,
     "episodes": 10,
     "eps_365": 10,
     "eps_90": 10,
-    "first_at": "2026-12-05",
+    "first_at": "2026-12-06",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T05:51:36Z",
-    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-93-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/",
-    "last_title": "قسمت 93 : مدیریت دیابت با متخصصین کتونیا:دکتر گوهری( متخصص تغذیه) 25 آذر",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T05:24:44Z",
+    "last_link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-94-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/",
+    "last_title": "قسمت 94 : مدیریت دیابت با متخصصین کتونیا:دکتر پورمحمدیان( فیزیلوژیست ورزشی) 3 دی ماه",
     "max_length": 103,
-    "median_length": 79,
+    "median_length": 75,
     "min_length": 21,
     "play": [
+      {
+        "a": "https://ketonia.life/functional-medicine/EPISODE0094-Mahfel-Dr-Pourmohamadian-3Dey.mp3",
+        "at": "2026-12-26T05:24:44Z",
+        "t": "قسمت 94 : مدیریت دیابت با متخصصین کتونیا:دکتر پورمحمدیان( فیزیلوژیست ورزشی) 3 دی ماه"
+      },
       {
         "a": "https://ketonia.life/functional-medicine/EPISODE0093-Mahfel-Dr-Gohari-25Azar.mp3",
         "at": "2026-12-19T05:51:36Z",
@@ -145032,14 +145037,14 @@
         "a": "https://ketonia.life/functional-medicine/EPISODE0087-Mahfel-Mr-Tghizadeh-7Aban.mp3",
         "at": "2026-12-08T09:32:36Z",
         "t": "قسمت 87:جلسه مدیریت دیابت با آقای تقی زاده متخصص تغذیه 9 ابان"
-      },
-      {
-        "a": "https://ketonia.life/functional-medicine/EPISODE0086-Mahfel-Pourmomeni-23mehr.mp3",
-        "at": "2026-12-07T09:32:29Z",
-        "t": "قسمت 86: مدیریت دیابت با متخصصین کتونیا: خانم پورمومنی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T05:24:44Z",
+        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-94-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/",
+        "title": "قسمت 94 : مدیریت دیابت با متخصصین کتونیا:دکتر پورمحمدیان( فیزیلوژیست ورزشی) 3 دی ماه"
+      },
       {
         "at": "2026-12-19T05:51:36Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-93-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/",
@@ -145049,11 +145054,6 @@
         "at": "2026-12-12T08:31:55Z",
         "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-92%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%ae%d8%a7/",
         "title": "قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر"
-      },
-      {
-        "at": "2026-12-12T08:29:57Z",
-        "link": "https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-91-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7-%d8%a2/",
-        "title": "قسمت 91: مدیریت دیابت با متخصصین کتونیا: آقای تقی زاده 5آذر"
       }
     ],
     "recent_30d": [
