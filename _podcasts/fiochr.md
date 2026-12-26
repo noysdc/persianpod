@@ -26,9 +26,9 @@ published: true
 پادکست «فیوچر» به تهیه‌کنندگی صابر خسروی و زیر مجموعه «آژانس تجربه‌نگاری، ترویج و آینده‌پژوهی فناوری در ایران» است که در هر اپیزود گفتگوهایی درباره آینده و فناوری با تمرکز بر فناوری‌های نوظهور مثل هوش مصنوعی، زیست فناوری، نئوبنکینگ و ... تهیه و تولید می‌شود www.futureof.ir
 
 ## تازه‌ترین قسمت‌ها
+- [انرژی‌تاک ۵ | مسئلهٔ برق ایران را چطور تعریف کنیم؟](https://Yellowpencil.podbean.com/e/%d8%a7%d9%86%d8%b1%da%98%db%8c%e2%80%8c%d8%aa%d8%a7%da%a9%db%b5-%d9%85%d8%b3%d8%a6%d9%84%d9%87%d9%94%d8%a8%d8%b1%d9%82%d8%a7%db%8c%d8%b1%d8%a7%d9%86/){:target="_blank" rel="noopener"}
 - [فیوتاک ۳۱ | پایان عصر مزیت‌های ارزان؛ بازتعریف آینده صنعتی ایران بر مدار نوآوری](https://Yellowpencil.podbean.com/e/%d9%81%db%8c%d9%88%d8%aa%d8%a7%da%a9-%db%b3%db%b1%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%b9%d8%b5%d8%b1-%d9%85%d8%b2%db%8c%d8%aa%e2%80%8c%d9%87%d8%a7%db%8c/){:target="_blank" rel="noopener"}
 - [تکنوژن ۰۳ | از فولادسازی تا تکنولوگ‌شدن؛ گفتگو با دکتر فرید نعیمی](https://Yellowpencil.podbean.com/e/%d8%aa%da%a9%d9%86%d9%88%da%98%d9%86-%db%b0%db%b3/){:target="_blank" rel="noopener"}
-- [فیوتاک ۳۰ | در تله دیروز؛ نوآوری و بازآفرینی سازمان‌های بزرگ](https://Yellowpencil.podbean.com/e/%d9%81%db%8c%d9%88%d8%aa%d8%a7%da%a9-%db%b3%db%b0%d8%af%d8%b1%d8%aa%d9%84%d9%87-%d8%af%db%8c%d8%b1%d9%88%d8%b2%d8%9b%d9%86%d9%88%d8%a2%d9%88/){:target="_blank" rel="noopener"}
 
 ---
 
