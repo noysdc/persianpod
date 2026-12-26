@@ -23816,8 +23816,8 @@
       4,
       4,
       3,
-      4,
-      4
+      5,
+      3
     ],
     "status": "active"
   },
@@ -71888,7 +71888,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 775,
-    "eps_365": 582,
+    "eps_365": 581,
     "eps_90": 219,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -77921,19 +77921,25 @@
   "ktab-soti-lbkhnd-kaghzi": {
     "avg_gap_days": 2.3,
     "avg_length": 13,
-    "episodes": 59,
-    "eps_365": 59,
-    "eps_90": 25,
+    "episodes": 60,
+    "eps_365": 60,
+    "eps_90": 26,
     "first_at": "2026-08-12",
     "first_year": 1405,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T07:21:26Z",
-    "last_link": "https://www.spreaker.com/episode/jst-w-jw--77241945",
-    "last_title": "جست و جو",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T12:00:15Z",
+    "last_link": "https://www.spreaker.com/episode/gaw-nr--77253639",
+    "last_title": "گاو نر",
     "max_length": 24,
     "median_length": 12,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77253639/fa262743b48dbc2cb3e6233bfd.mp3",
+        "at": "2026-12-26T12:00:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/749755f76acdfe2c5a1d20b036f46663.jpg",
+        "t": "گاو نر"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77241945/7689344f56a507a0d25ed8101a.mp3",
         "at": "2026-12-25T07:21:26Z",
@@ -77975,15 +77981,15 @@
         "at": "2026-11-11T15:22:07Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/29a3a15237db9cd8d8d1b1d23189a0f6.jpg",
         "t": "پس زمینه"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76179843/6d3f37467084e5f5f9641e36d4.mp3",
-        "at": "2026-11-04T19:28:33Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/52c23ab3f167cae8ec91146f15296802.jpg",
-        "t": "فیلبوید استاج"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T12:00:15Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/749755f76acdfe2c5a1d20b036f46663.jpg",
+        "link": "https://www.spreaker.com/episode/gaw-nr--77253639",
+        "title": "گاو نر"
+      },
       {
         "at": "2026-12-25T07:21:26Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2672958d555781c4e8b74937c883f7d5.jpg",
@@ -77995,12 +78001,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8289181760a8e944457bbfea6a79eb09.jpg",
         "link": "https://www.spreaker.com/episode/napdyd-shdn-kryspyna-ambrly--77146173",
         "title": "ناپدید شدن کریسپینا آمبرلی"
-      },
-      {
-        "at": "2026-12-18T06:00:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/daf6f51a0fa2e1a5fc9697e1a8d1f963.jpg",
-        "link": "https://www.spreaker.com/episode/amlt-byzansy--77126210",
-        "title": "املت بیزانسی"
       }
     ],
     "recent_30d": [
@@ -78015,7 +78015,7 @@
       19,
       15,
       6,
-      4
+      5
     ],
     "status": "active"
   },
@@ -88340,7 +88340,7 @@
     "avg_length": 28,
     "episodes": 186,
     "eps_365": 147,
-    "eps_90": 73,
+    "eps_90": 72,
     "first_at": "2025-08-07",
     "first_year": 1404,
     "last": "1405/10/05",
@@ -88429,8 +88429,8 @@
       14,
       17,
       18,
-      2,
-      32,
+      3,
+      31,
       17,
       24
     ],
@@ -93987,8 +93987,8 @@
     "recent_30d": [
       2,
       4,
-      1,
-      10,
+      2,
+      9,
       6,
       4,
       4,
@@ -129137,21 +129137,27 @@
     "status": "active"
   },
   "podcast-rkh": {
-    "avg_gap_days": 14.3,
-    "avg_length": 71,
-    "episodes": 153,
-    "eps_365": 26,
-    "eps_90": 7,
+    "avg_gap_days": 14.0,
+    "avg_length": 72,
+    "episodes": 154,
+    "eps_365": 27,
+    "eps_90": 8,
     "first_at": "2020-04-06",
     "first_year": 1399,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T01:29:00Z",
-    "last_link": "https://shows.acast.com/padkst-rkh/episodes/6b24f8d8fc957d9d5e121da1",
-    "last_title": "داستان زندگی مائو قسمت آخر",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T12:23:39Z",
+    "last_link": "https://shows.acast.com/padkst-rkh/episodes/6b2fb1d05079f14a4f44aa99",
+    "last_title": "داستان زندگی داروین",
     "max_length": 175,
     "median_length": 70,
     "min_length": 25,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/65e095ffbec0f30016047f7e/e/6b2fb1d05079f14a4f44aa99/media.mp3",
+        "at": "2026-12-26T12:23:39Z",
+        "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1798287057467-ccd93d5e-60f3-4b47-baa2-ee2297df6a51.jpeg",
+        "t": "داستان زندگی داروین"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/65e095ffbec0f30016047f7e/e/6b24f8d8fc957d9d5e121da1/media.mp3",
         "at": "2026-12-19T01:29:00Z",
@@ -129193,15 +129199,15 @@
         "at": "2026-10-10T01:29:00Z",
         "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1791384728747-2290f922-e731-4dde-adc1-b6f08a616deb.jpeg",
         "t": "داستان زندگی راسپوتین قسمت اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/65e095ffbec0f30016047f7e/e/6ab63d2a432e34fa4519347f/media.mp3",
-        "at": "2026-09-26T01:29:00Z",
-        "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1790327760319-331ff368-6505-4771-b73f-55ccc131971a.jpeg",
-        "t": "خاورمیانه جدید، پیمان ابراهیم و مکه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T12:23:39Z",
+        "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1798287057467-ccd93d5e-60f3-4b47-baa2-ee2297df6a51.jpeg",
+        "link": "https://shows.acast.com/padkst-rkh/episodes/6b2fb1d05079f14a4f44aa99",
+        "title": "داستان زندگی داروین"
+      },
       {
         "at": "2026-12-19T01:29:00Z",
         "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1797585213222-73c32d13-7a97-4839-a1f7-0722f0161851.jpeg",
@@ -129213,12 +129219,6 @@
         "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1796721754076-f36311c9-d0e6-4c69-b91a-ac51bca8bf67.jpeg",
         "link": "https://shows.acast.com/padkst-rkh/episodes/6b17cd6fd971414bd44857a2",
         "title": "داستان زندگی مائو قسمت دوم"
-      },
-      {
-        "at": "2026-12-05T01:29:00Z",
-        "i": "https://assets.pippa.io/shows/65e095ffbec0f30016047f7e/1796220918331-a5882e56-51b1-4f9a-9b04-97f0861c7efe.jpeg",
-        "link": "https://shows.acast.com/padkst-rkh/episodes/6b102cdf4d353a17b6afb2d1",
-        "title": "داستان زندگی مائو قسمت اول"
       }
     ],
     "recent_30d": [
@@ -129233,7 +129233,7 @@
       3,
       3,
       1,
-      3
+      4
     ],
     "status": "active"
   },
