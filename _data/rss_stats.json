@@ -24112,21 +24112,27 @@
     "status": "active"
   },
   "brd-brd": {
-    "avg_gap_days": 17.5,
+    "avg_gap_days": 18.3,
     "avg_length": 54,
-    "episodes": 61,
-    "eps_365": 18,
-    "eps_90": 7,
+    "episodes": 62,
+    "eps_365": 19,
+    "eps_90": 8,
     "first_at": "2024-10-31",
     "first_year": 1403,
-    "last": "1405/09/03",
-    "last_at": "2026-11-24T14:04:12Z",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T13:22:21Z",
     "last_link": "https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq",
-    "last_title": "گفت‌وگوی شرق با حسین مرعشی درباره ضرورت‌های ایران پس از جنگ | زمان خوشه‌چینی ایران است",
+    "last_title": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن",
     "max_length": 103,
     "median_length": 52,
     "min_length": 16,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/audio/cmy4lwcrd01s3jt08h1eqfvn5/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-26T13:22:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmy4lwcrd01s3jt08h1eqfvn5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/audio/42c68db2ccfdf79c/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-11-24T14:04:12Z",
@@ -24168,15 +24174,15 @@
         "at": "2026-10-09T13:38:09Z",
         "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmv1hs4jl02ixlb04853zlcl1/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "با ضعیف‌‌ترین نسخه مجلس مواجه‌ هستیم"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/audio/cmtfy5yg20001kz04iisjvxo5/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-08-30T15:20:21Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmtfy5yg20001kz04iisjvxo5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "فریدون مجلسی (دیپلمات پیشین) | شبیخون ترامپ به میراث آمریکا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T13:22:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmy4lwcrd01s3jt08h1eqfvn5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq",
+        "title": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن"
+      },
       {
         "at": "2026-11-24T14:04:12Z",
         "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/42c68db2ccfdf79c/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -24188,12 +24194,6 @@
         "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmwqopc4u00l7l2085cmvlc8w/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq",
         "title": "جنگ‌های اخیر از نوع تمدنی هستند"
-      },
-      {
-        "at": "2026-11-16T19:01:02Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwbiduk88tpfyydynzq/cover/cmwl81qvf004yjj08lonek2lz/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq",
-        "title": "جنگ تمام نشده است"
       }
     ],
     "recent_30d": [
@@ -24208,7 +24208,7 @@
       1,
       2,
       5,
-      0
+      1
     ],
     "status": "active"
   },
@@ -87163,8 +87163,8 @@
       0,
       0,
       1,
-      1,
       2,
+      1,
       0,
       2,
       2,
@@ -93426,8 +93426,8 @@
       5,
       4,
       4,
-      4,
-      5
+      5,
+      4
     ],
     "status": "active"
   },
@@ -131882,21 +131882,27 @@
     "status": "active"
   },
   "podcast-shrgh": {
-    "avg_gap_days": 10.6,
-    "avg_length": 66,
-    "episodes": 89,
-    "eps_365": 35,
-    "eps_90": 16,
+    "avg_gap_days": 10.4,
+    "avg_length": 65,
+    "episodes": 90,
+    "eps_365": 36,
+    "eps_90": 17,
     "first_at": "2020-06-22",
     "first_year": 1399,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T18:50:26Z",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T13:22:21Z",
     "last_link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-    "last_title": "آخرین نسل کراواتی تلویزیون",
+    "last_title": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن",
     "max_length": 135,
     "median_length": 29,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/cmy4lwm8v021bjt08ltgcfiwg/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-26T13:22:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmy4lwm8v021bjt08ltgcfiwg/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/cmy382mwi045rju0851jiqqj5/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-24T18:50:26Z",
@@ -131938,15 +131944,15 @@
         "at": "2026-11-26T14:08:54Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/e068dd6652bd0716/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "سعدی شیرازی نماد ایرانی بودن است"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/audio/0674a48766e1ec90/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-25T13:55:30Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/0674a48766e1ec90/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "فوتبال مسئله‌ی ملی است، نه سیاسی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T13:22:21Z",
+        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmy4lwm8v021bjt08ltgcfiwg/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
+        "title": "ناگفته‌های دیپلماسی، از مسقط تا واشینگتن"
+      },
       {
         "at": "2026-12-24T18:50:26Z",
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmy382mwi045rju0851jiqqj5/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -131958,12 +131964,6 @@
         "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmxz0yo1w032lk308q0ea8v64/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
         "title": "حمل‌ونقل تهران؛ اولویت‌های وارونه"
-      },
-      {
-        "at": "2026-12-17T18:22:34Z",
-        "i": "https://rss.audiyacreators.one/media/cmhwdczji8uh88pupi3tr/cover/cmxt36dsl01g0l30796rqnzah/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr",
-        "title": "می‌خواهم مطبوعاتی بمانم"
       }
     ],
     "recent_30d": [
@@ -131978,7 +131978,7 @@
       0,
       2,
       8,
-      6
+      7
     ],
     "status": "active"
   },

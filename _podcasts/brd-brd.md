@@ -26,9 +26,9 @@ published: true
 پادکستی برای گفت‌وگو در مورد اقتصاد-سیاسی
 
 ## تازه‌ترین قسمت‌ها
+- [ناگفته‌های دیپلماسی، از مسقط تا واشینگتن](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
 - [گفت‌وگوی شرق با حسین مرعشی درباره ضرورت‌های ایران پس از جنگ | زمان خوشه‌چینی ایران است](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
 - [جنگ‌های اخیر از نوع تمدنی هستند](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
-- [جنگ تمام نشده است](https://rss.audiyacreators.one/cmhwbiduk88tpfyydynzq){:target="_blank" rel="noopener"}
 
 ---
 
