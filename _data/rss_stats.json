@@ -33098,8 +33098,8 @@
       0,
       0,
       1,
-      1,
-      1,
+      2,
+      0,
       0,
       2,
       2
@@ -62012,20 +62012,26 @@
   },
   "kadi": {
     "avg_gap_days": 6.8,
-    "avg_length": 14,
-    "episodes": 9,
-    "eps_365": 9,
-    "eps_90": 9,
+    "avg_length": 13,
+    "episodes": 10,
+    "eps_365": 10,
+    "eps_90": 10,
     "first_at": "2026-10-26",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T20:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/481ceb75-b278-40d2-b8c1-bc2525b9d38b/play.mp3?v=1",
-    "last_title": "اپیزود نهم - خانه ارواح",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T20:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/d3443fd6-8e42-41b3-8a6b-2d493177a602/play.mp3?v=1",
+    "last_title": "اپیزود دهم - جوراب بلند زنانه",
     "max_length": 22,
     "median_length": 13,
-    "min_length": 10,
+    "min_length": 9,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/d3443fd6-8e42-41b3-8a6b-2d493177a602/play.mp3?v=1",
+        "at": "2026-12-26T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/d3443fd6-8e42-41b3-8a6b-2d493177a602/artwork.jpg?v=1",
+        "t": "اپیزود دهم - جوراب بلند زنانه"
+      },
       {
         "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/481ceb75-b278-40d2-b8c1-bc2525b9d38b/play.mp3?v=1",
         "at": "2026-12-19T20:30:00Z",
@@ -62067,15 +62073,15 @@
         "at": "2026-11-08T14:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/8bf8f9f6-3e50-4fcd-94b7-124d788479cc/artwork.jpg?v=1",
         "t": "اپیزود سوم - کفش های قرمز (پارت 2)"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/7201e98d-5519-441f-ba09-9dad1a89684f/play.mp3?v=1",
-        "at": "2026-11-01T14:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/7201e98d-5519-441f-ba09-9dad1a89684f/artwork.jpg?v=1",
-        "t": "اپیزود دوم - کفش های قرمز (پارت 1)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T20:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/d3443fd6-8e42-41b3-8a6b-2d493177a602/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/d3443fd6-8e42-41b3-8a6b-2d493177a602/play.mp3?v=1",
+        "title": "اپیزود دهم - جوراب بلند زنانه"
+      },
       {
         "at": "2026-12-19T20:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/481ceb75-b278-40d2-b8c1-bc2525b9d38b/artwork.jpg?v=1",
@@ -62087,12 +62093,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/81b353cc-f5b0-41b0-9b77-123cdd328e2b/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/81b353cc-f5b0-41b0-9b77-123cdd328e2b/play.mp3?v=1",
         "title": "اپیزود هشتم - The Story Of An Hour"
-      },
-      {
-        "at": "2026-12-06T14:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episodes/fe53bdbf-541b-4cf1-9d13-e438700d160d/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/5e10e1f2-695c-4fe4-8ed5-ec9303e19c92/episode/fe53bdbf-541b-4cf1-9d13-e438700d160d/play.mp3?v=2",
-        "title": "اپیزود هفتم - بانو"
       }
     ],
     "recent_30d": [
@@ -62107,7 +62107,7 @@
       0,
       1,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -71970,7 +71970,7 @@
       }
     ],
     "recent_30d": [
-      35,
+      33,
       57,
       0,
       0,
@@ -78966,8 +78966,8 @@
       0,
       0,
       0,
-      1,
-      9,
+      2,
+      8,
       0,
       0,
       0,
@@ -126948,8 +126948,8 @@
       }
     ],
     "recent_30d": [
-      0,
-      3,
+      1,
+      2,
       1,
       0,
       0,
@@ -160083,19 +160083,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.1,
     "avg_length": 7,
-    "episodes": 87,
-    "eps_365": 87,
-    "eps_90": 84,
+    "episodes": 88,
+    "eps_365": 88,
+    "eps_90": 85,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1",
-    "last_title": "چرا خدا ما را دوست دارد؟",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0088-LUkJVAAs",
+    "last_title": "آیا خدا می‌تواند گناه کند؟ اگر خدا توانایی گناه کردن ندارد پس آیا واقعا قادر مطلق است؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/cc2d383d-c010-47af-a996-a3aca3470807/group-item/0df49985-83f8-4ad2-8516-21c30af83a92/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-26T20:30:00Z",
+        "t": "آیا خدا می‌تواند گناه کند؟ اگر خدا توانایی گناه کردن ندارد پس آیا واقعا قادر مطلق است؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/c89a1d5b-2c2d-4247-85e5-8a020b8a9af9/group-item/61e741d0-6e96-48e0-af11-7efae6d03265/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-25T20:30:00Z",
@@ -160130,14 +160135,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/8e1f5b1b-4fb0-49f8-be9a-0d002495531e/group-item/1a92a5d4-2375-433c-b129-e50a32e0c378/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-15T20:30:00Z",
         "t": "آیا خدا یک شخص است؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/53bbad13-9eb8-43ff-99c1-d15eba2cff7a/group-item/60241bbd-9b1b-4c90-b859-1b6db368bc3e/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-14T20:30:00Z",
-        "t": "احترام به خدا یعنی چه؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0088-LUkJVAAs",
+        "title": "آیا خدا می‌تواند گناه کند؟ اگر خدا توانایی گناه کردن ندارد پس آیا واقعا قادر مطلق است؟"
+      },
       {
         "at": "2026-12-25T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1",
@@ -160147,11 +160152,6 @@
         "at": "2026-12-22T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-XVoa11vJ-afl4Pb81",
         "title": "چرا خدا ما را آزمایش می‌کند؟"
-      },
-      {
-        "at": "2026-12-21T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-FGJf6b_5",
-        "title": "چرا باید وجود خدا برای من اهمیت داشته باشد؟"
       }
     ],
     "recent_30d": [
@@ -160164,7 +160164,7 @@
       0,
       0,
       3,
-      30,
+      31,
       30,
       24
     ],
@@ -179511,7 +179511,7 @@
     "avg_length": 33,
     "episodes": 600,
     "eps_365": 260,
-    "eps_90": 65,
+    "eps_90": 64,
     "first_at": "2024-09-08",
     "first_year": 1403,
     "last": "1405/10/03",
@@ -179581,6 +179581,9 @@
       }
     ],
     "recent_30d": [
+      21,
+      21,
+      22,
       22,
       20,
       22,
@@ -179589,10 +179592,7 @@
       21,
       22,
       22,
-      20,
-      22,
-      22,
-      21
+      20
     ],
     "status": "active"
   },
