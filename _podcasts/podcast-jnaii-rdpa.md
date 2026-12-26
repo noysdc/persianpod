@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [خاطرات یک آدمکش](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4){:target="_blank" rel="noopener"}
-- [مارمولک سیاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4){:target="_blank" rel="noopener"}
-- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [عدالت،دادرسی](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/507d11d0-0c97-416b-bacf-72621fc863c5/play.mp3?v=5){:target="_blank" rel="noopener"}
+- [عدالت،فصل دوم/ شاهد برای اثبات بی گناهی](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f5b68602-4858-439a-968d-14d143d3633b/play.mp3?v=5){:target="_blank" rel="noopener"}
+- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=5){:target="_blank" rel="noopener"}
 
 ---
 

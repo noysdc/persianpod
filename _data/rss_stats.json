@@ -5213,8 +5213,8 @@
       0,
       0,
       24,
-      32,
-      18,
+      33,
+      17,
       8,
       3,
       1
@@ -51055,8 +51055,8 @@
       1,
       0,
       0,
-      4,
-      3,
+      5,
+      2,
       1,
       0,
       0,
@@ -88426,8 +88426,8 @@
       0,
       0,
       6,
-      14,
-      17,
+      15,
+      16,
       18,
       3,
       31,
@@ -110623,21 +110623,27 @@
     "status": "active"
   },
   "podcast-chapar": {
-    "avg_gap_days": 8.6,
+    "avg_gap_days": 20.0,
     "avg_length": 54,
-    "episodes": 111,
-    "eps_365": 18,
-    "eps_90": 0,
+    "episodes": 112,
+    "eps_365": 19,
+    "eps_90": 1,
     "first_at": "2024-02-05",
     "first_year": 1402,
-    "last": "1405/03/05",
-    "last_at": "2026-05-26T20:17:45Z",
-    "last_link": "https://rss.com/podcasts/chapar/2860108",
-    "last_title": "پیشینه‌ی شیر و خورشید ایران و فرّه شاهی",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T16:21:20Z",
+    "last_link": "https://rss.com/podcasts/chapar/3468987",
+    "last_title": "شب چله و زایش مهر - رازهای سر به مهر ایزد میترا",
     "max_length": 70,
     "median_length": 49,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/250785/3468987/chapar/2026_12_26_16_21_07_ceba73e2-88ee-438b-a1d9-d0aac10c7717.mp3",
+        "at": "2026-12-26T16:21:20Z",
+        "i": "https://media.rss.com/chapar/ep_cover_20261226_162010_75cff24681c62a34bcf65136aeca84de.png",
+        "t": "شب چله و زایش مهر - رازهای سر به مهر ایزد میترا"
+      },
       {
         "a": "https://content.rss.com/episodes/250785/2860108/chapar/2026_05_26_20_17_33_80e59d73-aed8-4dae-9f41-0e9e75cd474d.mp3",
         "at": "2026-05-26T20:17:45Z",
@@ -110679,15 +110685,15 @@
         "at": "2026-04-07T20:29:09Z",
         "i": "https://media.rss.com/chapar/ep_cover_20260407_080439_e318959bc010cf80875e78871275b65f.png",
         "t": "بن‌دستمایه پادشاهی - بخش یکم، مردم‌سالاری پیشاهنگام"
-      },
-      {
-        "a": "https://content.rss.com/episodes/250785/2678854/chapar/2026_03_31_22_03_51_56a62183-6cfa-4d79-8498-79ab2ec2ba26.mp3",
-        "at": "2026-03-31T22:03:58Z",
-        "i": "https://media.rss.com/chapar/ep_cover_20260331_100306_777c7e38596765f17ddf26d1393b7efa.jpg",
-        "t": "آیا ملی‌گرایی ابزار است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T16:21:20Z",
+        "i": "https://media.rss.com/chapar/ep_cover_20261226_162010_75cff24681c62a34bcf65136aeca84de.png",
+        "link": "https://rss.com/podcasts/chapar/3468987",
+        "title": "شب چله و زایش مهر - رازهای سر به مهر ایزد میترا"
+      },
       {
         "at": "2026-05-26T20:17:45Z",
         "i": "https://media.rss.com/chapar/ep_cover_20260526_080550_b1ecaee8dca701d7c899186d51124e77.jpg",
@@ -110699,12 +110705,6 @@
         "i": "https://media.rss.com/chapar/ep_cover_20260519_100548_70efe73a74c26f9451c8a238ae267c18.jpg",
         "link": "https://rss.com/podcasts/chapar/2841519",
         "title": "نقش پادشاهی در بستر فرهنگی پیشرفت‌گرا"
-      },
-      {
-        "at": "2026-05-12T22:03:25Z",
-        "i": "https://media.rss.com/chapar/ep_cover_20260512_100524_d9dbf8ae501b4fcb1e483d0fb5543e28.jpg",
-        "link": "https://rss.com/podcasts/chapar/2817959",
-        "title": "اگر امروز نه، پس کی؟ - گقتگوی بی‌پرده با خواهر منوچهر بختیاری"
       }
     ],
     "recent_30d": [
@@ -110719,7 +110719,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -121751,86 +121751,86 @@
   },
   "podcast-jnaii-rdpa": {
     "avg_gap_days": 3.6,
-    "avg_length": 17,
+    "avg_length": 14,
     "episodes": 188,
     "eps_365": 94,
     "eps_90": 72,
     "first_at": "2024-10-21",
     "first_year": 1403,
     "last": "1405/10/05",
-    "last_at": "2026-12-26T15:27:44Z",
-    "last_link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
-    "last_title": "خاطرات یک آدمکش",
+    "last_at": "2026-12-26T16:25:16Z",
+    "last_link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/507d11d0-0c97-416b-bacf-72621fc863c5/play.mp3?v=5",
+    "last_title": "عدالت،دادرسی",
     "max_length": 56,
     "median_length": 14,
     "min_length": 1,
     "play": [
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
-        "at": "2026-12-26T15:27:44Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/artwork.jpg?v=1",
-        "t": "خاطرات یک آدمکش"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/507d11d0-0c97-416b-bacf-72621fc863c5/play.mp3?v=5",
+        "at": "2026-12-26T16:25:16Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/507d11d0-0c97-416b-bacf-72621fc863c5/artwork.jpg?v=1",
+        "t": "عدالت،دادرسی"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4",
-        "at": "2026-12-26T15:27:15Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/5a617139-9aa3-4e59-b207-28c650748613/artwork.jpg?v=1",
-        "t": "مارمولک سیاه"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f5b68602-4858-439a-968d-14d143d3633b/play.mp3?v=5",
+        "at": "2026-12-26T16:25:07Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/f5b68602-4858-439a-968d-14d143d3633b/artwork.jpg?v=1",
+        "t": "عدالت،فصل دوم/ شاهد برای اثبات بی گناهی"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4",
-        "at": "2026-12-26T15:26:56Z",
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=5",
+        "at": "2026-12-26T16:25:05Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/artwork.jpg?v=1",
         "t": "عدالت،فصل سوم"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/26a1b5e1-7341-4996-b22e-e9a139207d1b/play.mp3?v=4",
-        "at": "2026-12-26T15:26:45Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/26a1b5e1-7341-4996-b22e-e9a139207d1b/artwork.jpg?v=1",
-        "t": "شکار و تاریکی.قسمت ۸"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/18cf2fcb-e1b6-476d-a2dc-fdc73d703889/play.mp3?v=5",
+        "at": "2026-12-26T16:24:56Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/18cf2fcb-e1b6-476d-a2dc-fdc73d703889/artwork.jpg?v=1",
+        "t": "شکار و تاریکی.قسمت آخر"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/6a4f8723-9c25-4dca-8ac7-ca53c09218bc/play.mp3?v=4",
-        "at": "2026-12-26T15:26:35Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/6a4f8723-9c25-4dca-8ac7-ca53c09218bc/artwork.jpg?v=1",
-        "t": "جواب معمای شهرت"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=5",
+        "at": "2026-12-26T16:24:51Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/5a617139-9aa3-4e59-b207-28c650748613/artwork.jpg?v=1",
+        "t": "مارمولک سیاه"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ff06915b-8744-4135-b79f-593dced47c7b/play.mp3?v=4",
-        "at": "2026-12-26T15:26:31Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ff06915b-8744-4135-b79f-593dced47c7b/artwork.jpg?v=1",
-        "t": "فصل سوم"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=5",
+        "at": "2026-12-26T16:24:37Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/artwork.jpg?v=1",
+        "t": "خاطرات یک آدمکش"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=4",
-        "at": "2026-12-26T15:26:30Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/182f0245-2d7a-459b-b4f8-ae04e67fb822/artwork.jpg?v=1",
-        "t": "شکار و تاریکی.قسمت ۹"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/27537fa5-bf37-4704-bea2-28909e133fb5/play.mp3?v=5",
+        "at": "2026-12-26T16:24:32Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/27537fa5-bf37-4704-bea2-28909e133fb5/artwork.jpg?v=1",
+        "t": "عدالت،فصل اول/پینوشت"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/703cbe0f-4e9f-42ab-bf06-925566d94f3c/play.mp3?v=4",
-        "at": "2026-12-26T15:26:24Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/703cbe0f-4e9f-42ab-bf06-925566d94f3c/artwork.jpg?v=1",
-        "t": "پرتگاه"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/7fcfcca8-7a93-4d32-ac14-01b19f2161e2/play.mp3?v=5",
+        "at": "2026-12-26T16:24:23Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/7fcfcca8-7a93-4d32-ac14-01b19f2161e2/artwork.jpg?v=1",
+        "t": "فصل دوم"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-26T15:27:44Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
-        "title": "خاطرات یک آدمکش"
+        "at": "2026-12-26T16:25:16Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/507d11d0-0c97-416b-bacf-72621fc863c5/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/507d11d0-0c97-416b-bacf-72621fc863c5/play.mp3?v=5",
+        "title": "عدالت،دادرسی"
       },
       {
-        "at": "2026-12-26T15:27:15Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/5a617139-9aa3-4e59-b207-28c650748613/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4",
-        "title": "مارمولک سیاه"
+        "at": "2026-12-26T16:25:07Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/f5b68602-4858-439a-968d-14d143d3633b/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f5b68602-4858-439a-968d-14d143d3633b/play.mp3?v=5",
+        "title": "عدالت،فصل دوم/ شاهد برای اثبات بی گناهی"
       },
       {
-        "at": "2026-12-26T15:26:56Z",
+        "at": "2026-12-26T16:25:05Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=5",
         "title": "عدالت،فصل سوم"
       }
     ],
@@ -180913,8 +180913,8 @@
       0,
       0,
       0,
-      3,
       4,
+      3,
       3,
       0,
       0,
