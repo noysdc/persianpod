@@ -26,9 +26,9 @@ published: true
 پادکستی که در آن در هر اپیزود آن بهناز شیربانی به گفت‌وگو با یکی از سینماگران می‌نشیند.
 
 ## تازه‌ترین قسمت‌ها
+- [گفت‌‌وگوی شرق با ستاره اسکندری | ما بیضایی را از دست نمی‌دهیم](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
 - [گفت‌وگوی شرق با حمید نعمت الله به بهانه اکران فیلم«بت» | نگران سینمای ایران هستم](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
 - [شبکه نمایش خانگی به کمیته انضباطی نیاز دارد!](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
-- [گفت‌وگو با یوسف حاتمی‌کیا | قهرمان خاکستری](https://rss.audiyacreators.one/cmirrrjhxfz4383wvag0f){:target="_blank" rel="noopener"}
 
 ---
 
