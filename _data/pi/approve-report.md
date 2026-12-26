@@ -5,18 +5,18 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **267**
 
 ### منتقل‌شده
-- `aadm-hai-oaghai.md`
-- `aazhirpadkst.md`
-- `amam-ali-a.md`
-- `bokifa.md`
-- `chirok.md`
-- `dialktik.md`
-- `frank-podcast-frnk-padkst.md`
-- `love-and-dreams-of-my-generationashgh-o-roia-hai-nsl-mn.md`
-- `mhdi-srgzi-s-show.md`
-- `nana-mshaikhi.md`
-- `podcast-flsfi-hirt.md`
-- `prbinndh-hai-nshrih-alktronik-ghdiri.md`
-- `radio-ajtmaai.md`
-- `saman-kst.md`
+- `astart-kst.md`
+- `bi-nghs.md`
+- `chi-shd-kh-ainjori-shd.md`
+- `chn-okh-ih-bar.md`
+- `klakt-mtaforkelaket-metaphor.md`
+- `maora-o-mtafizik.md`
+- `mhor.md`
+- `pl-tak.md`
+- `podcast-sazk-sazak-podcast.md`
+- `radio-prchin.md`
+- `rah-kar-sbz.md`
+- `rd-ma.md`
+- `sepanjgah-padkst-farsi-mosighi-spnj-gah.md`
+- `shms-lngrodi.md`
 
