@@ -22941,21 +22941,27 @@
     "status": "active"
   },
   "bookcast-ktab-soti": {
-    "avg_gap_days": 6.6,
-    "avg_length": 32,
-    "episodes": 467,
-    "eps_365": 54,
-    "eps_90": 16,
+    "avg_gap_days": 6.7,
+    "avg_length": 33,
+    "episodes": 468,
+    "eps_365": 55,
+    "eps_90": 17,
     "first_at": "2020-04-21",
     "first_year": 1399,
-    "last": "1405/09/25",
-    "last_at": "2026-12-16T08:57:12Z",
-    "last_link": "https://s3.castbox.fm/3b/81/02/41832c44a78413fa69ea74f39b.mp3",
-    "last_title": "در آغوش نور 2 - اپیزود 7 (بخش دوم) - مشکلی به نام نیروی شر",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T09:58:42Z",
+    "last_link": "https://s3.castbox.fm/44/8f/d5/564df04d3ba53ad32746f56552.mp3",
+    "last_title": "در آغوش نور 4 - اپیزود 7 (بخش سوم) - مشکلی به نام نیروی شر",
     "max_length": 50,
     "median_length": 23,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/44/8f/d5/564df04d3ba53ad32746f56552.mp3",
+        "at": "2026-12-26T09:58:42Z",
+        "i": "https://s3.castbox.fm/19/41/79/560daf46ef9ed1964552963d96.jpg",
+        "t": "در آغوش نور 4 - اپیزود 7 (بخش سوم) - مشکلی به نام نیروی شر"
+      },
       {
         "a": "https://s3.castbox.fm/3b/81/02/41832c44a78413fa69ea74f39b.mp3",
         "at": "2026-12-16T08:57:12Z",
@@ -22997,15 +23003,15 @@
         "at": "2026-11-02T18:38:17Z",
         "i": "https://s3.castbox.fm/19/fb/ef/d4499a4f3f8bcc44794f18569d.jpg",
         "t": "در آغوش نور 4 - اپیزود چهارم (بخش سوم) - گزند و آزار به کودکان"
-      },
-      {
-        "a": "https://s3.castbox.fm/43/9b/7c/71591941ccb088fe41c69f108e.mp3",
-        "at": "2026-10-28T17:12:03Z",
-        "i": "https://s3.castbox.fm/87/2a/09/d80708433881c03ced4936208e.jpg",
-        "t": "در آغوش نور 4 - اپیزود چهارم (بخش دوم) - گزند و آزار به کودکان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T09:58:42Z",
+        "i": "https://s3.castbox.fm/19/41/79/560daf46ef9ed1964552963d96.jpg",
+        "link": "https://s3.castbox.fm/44/8f/d5/564df04d3ba53ad32746f56552.mp3",
+        "title": "در آغوش نور 4 - اپیزود 7 (بخش سوم) - مشکلی به نام نیروی شر"
+      },
       {
         "at": "2026-12-16T08:57:12Z",
         "i": "https://s3.castbox.fm/48/ef/2c/d107c5470b92e3e2563e26797f.jpg",
@@ -23017,12 +23023,6 @@
         "i": "https://s3.castbox.fm/a1/8b/c4/5e704e47d7b2721b012f8cd672.jpg",
         "link": "https://s3.castbox.fm/63/61/82/7fed364052b4507be8976c2c59.mp3",
         "title": "در آغوش نور 4 - اپیزود 7 (بخش اول) - مشکلی به نام نیروی شر"
-      },
-      {
-        "at": "2026-12-01T20:53:37Z",
-        "i": "https://s3.castbox.fm/9c/2c/f6/6f39c1433e8b5d03ce88bfeec6.jpg",
-        "link": "https://s3.castbox.fm/d0/71/fc/b944de42c2821e68b47c4adca7.mp3",
-        "title": "در آغوش نور 4 - اپیزود 6 (بخش دوم) - انرژی مثبت و منفی"
       }
     ],
     "recent_30d": [
@@ -23037,7 +23037,7 @@
       7,
       8,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -25768,8 +25768,8 @@
       0,
       0,
       0,
-      0,
-      39,
+      1,
+      38,
       19,
       33,
       15,
@@ -62769,8 +62769,8 @@
       1,
       0,
       0,
-      0,
       1,
+      0,
       1,
       2,
       2,
@@ -106281,21 +106281,27 @@
     "status": "active"
   },
   "podcast-alf": {
-    "avg_gap_days": 63.0,
-    "avg_length": 81,
-    "episodes": 42,
-    "eps_365": 5,
-    "eps_90": 0,
+    "avg_gap_days": 72.2,
+    "avg_length": 78,
+    "episodes": 43,
+    "eps_365": 6,
+    "eps_90": 1,
     "first_at": "2019-12-17",
     "first_year": 1398,
-    "last": "1405/06/17",
-    "last_at": "2026-09-08T12:17:50Z",
-    "last_link": "https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6a9ffcf43559f17478978183",
-    "last_title": "الف 40 - ادیپ شهریار",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T10:04:30Z",
+    "last_link": "https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6b2f9132f313de9df713e764",
+    "last_title": "الف - ایرانی‌ترین؛ برای بهرام بیضایی (بازپخش به مناسبت اولین سالگرد درگذشت بهرام بیضایی)",
     "max_length": 118,
-    "median_length": 76,
+    "median_length": 74,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/625aee4922dee40012cfd01e/e/6b2f9132f313de9df713e764/media.mp3",
+        "at": "2026-12-26T10:04:30Z",
+        "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1798279363563-a1d99c11-467c-4586-a27e-d3680dfd7f1e.jpeg",
+        "t": "الف - ایرانی‌ترین؛ برای بهرام بیضایی (بازپخش به مناسبت اولین سالگرد درگذشت بهرام بیضایی)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/625aee4922dee40012cfd01e/e/6a9ffcf43559f17478978183/media.mp3",
         "at": "2026-09-08T12:17:50Z",
@@ -106337,15 +106343,15 @@
         "at": "2025-10-01T17:42:27Z",
         "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1759340258550-9135d4b6-1ea8-4a89-ba05-91b5ca8a9a6f.jpeg",
         "t": "الف 35 - ملودی شهر بارانی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/625aee4922dee40012cfd01e/e/688b7756fc150bcf7fd7531f/media.mp3",
-        "at": "2025-08-01T07:25:15Z",
-        "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1753969907898-fc36a235-95f4-4baf-90b5-f3d0282bc7cc.jpeg",
-        "t": "الف 34 - ملاقات بانوی سال‌خورده"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T10:04:30Z",
+        "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1798279363563-a1d99c11-467c-4586-a27e-d3680dfd7f1e.jpeg",
+        "link": "https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6b2f9132f313de9df713e764",
+        "title": "الف - ایرانی‌ترین؛ برای بهرام بیضایی (بازپخش به مناسبت اولین سالگرد درگذشت بهرام بیضایی)"
+      },
       {
         "at": "2026-09-08T12:17:50Z",
         "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1788869254690-2156a59b-c54b-4d27-be5e-368bd0b8764c.jpeg",
@@ -106357,12 +106363,6 @@
         "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1782896258111-bf9408cc-56c8-4ed1-a2c4-4b2b11161f4c.jpeg",
         "link": "https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6a44d8cb6771af4aa44343b8",
         "title": "الف 39 - تفنگ‌های خانم کارار"
-      },
-      {
-        "at": "2026-06-01T14:01:32Z",
-        "i": "https://assets.pippa.io/shows/625aee4922dee40012cfd01e/1780321920474-dfed6cdf-d655-42fe-9aa1-0f5ba592434b.jpeg",
-        "link": "https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6a1d8f8d893d35377df710d5",
-        "title": "الف 38 - اهمیت ارنست بودن"
       }
     ],
     "recent_30d": [
@@ -106377,7 +106377,7 @@
       1,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -145573,7 +145573,7 @@
     "avg_length": 8,
     "episodes": 35,
     "eps_365": 7,
-    "eps_90": 7,
+    "eps_90": 6,
     "first_at": "2019-11-06",
     "first_year": 1398,
     "last": "1405/09/30",
@@ -145662,8 +145662,8 @@
       0,
       0,
       0,
-      0,
-      6,
+      1,
+      5,
       0,
       1
     ],
