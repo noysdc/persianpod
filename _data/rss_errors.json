@@ -112,7 +112,7 @@
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ehsannasiri.com/category/podcast/feed/"
   },
   "baigani-ha-mdia": {
@@ -295,6 +295,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
   },
+  "lessons-from-imam-ali-s-nahjol-balaqeh-drshayi-az-nhj": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://bazargan.com/abdolali/MP3/nahjolbalaqeh.rss"
+  },
   "lili-o-kami": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
@@ -383,6 +387,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
   },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
+  },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
@@ -402,6 +410,10 @@
   "podcast-farsi-2435299": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
+  },
+  "podcast-farsi-hlghh-hai-mfghodh": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://missedlinkspodcast.com/?feed=podcast"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
@@ -583,6 +595,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
   },
+  "shar-o-ghsh-khoani": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
+  },
   "shlmchh": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3-%d8%b4%d9%87%d8%af%d8%a7-%d9%88-%d8%af%d9%81%d8%a7%d8%b9-%d9%85%d9%82%d8%af%d8%b3/%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%ac%d9%86%da%af%db%8c/%d8%b4%d9%84%d9%85%da%86%d9%87/feed/"
@@ -602,6 +618,10 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
+  },
+  "tsnif-hai-airani": {
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://musighar.com/category/%D8%AA%D8%B5%D9%86%DB%8C%D9%81-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C/feed/"
   },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
