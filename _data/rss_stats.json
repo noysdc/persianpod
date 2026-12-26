@@ -9921,8 +9921,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       0
@@ -51029,7 +51029,7 @@
       }
     ],
     "recent_30d": [
-      9,
+      8,
       0,
       0,
       0,
@@ -80600,8 +80600,8 @@
       24,
       1,
       16,
-      24,
-      14,
+      25,
+      13,
       7,
       0,
       0
@@ -128635,7 +128635,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       4,
       0,
       0,
@@ -134454,7 +134454,7 @@
     "avg_length": 23,
     "episodes": 24,
     "eps_365": 24,
-    "eps_90": 14,
+    "eps_90": 13,
     "first_at": "2026-09-25",
     "first_year": 1405,
     "last": "1405/07/22",
@@ -134543,8 +134543,8 @@
       0,
       0,
       0,
-      10,
-      14,
+      11,
+      13,
       0,
       0
     ],
@@ -172572,21 +172572,27 @@
     "status": "active"
   },
   "srot-khamosh-silent-wealth": {
-    "avg_gap_days": 5.8,
+    "avg_gap_days": 5.7,
     "avg_length": 15,
-    "episodes": 14,
-    "eps_365": 14,
-    "eps_90": 14,
+    "episodes": 15,
+    "eps_365": 15,
+    "eps_90": 15,
     "first_at": "2026-10-06",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T15:28:42Z",
-    "last_link": "https://shows.acast.com/silent-wealth/episodes/6b27e3c4c12752d94acc84a8",
-    "last_title": "نقشه ۸ مرحله‌ای ساخت کسب‌وکاری که شکست نمی‌خورد و به تو آزادی مالی می‌دهد!",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T09:36:05Z",
+    "last_link": "https://shows.acast.com/silent-wealth/episodes/6b2cda12b5c6cfcf8e5e1509",
+    "last_title": "ثروتمند شدن بدون نیاز به شانس؛ ۸ قانون ناوال راویکانت",
     "max_length": 20,
     "median_length": 16,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6ac4bf8be5a4bb3faec37212/e/6b2cda12b5c6cfcf8e5e1509/media.mp3",
+        "at": "2026-12-26T09:36:05Z",
+        "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1798103352591-d27831ef-d185-4b81-88b7-c6fddc563d2b.jpeg",
+        "t": "ثروتمند شدن بدون نیاز به شانس؛ ۸ قانون ناوال راویکانت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6ac4bf8be5a4bb3faec37212/e/6b27e3c4c12752d94acc84a8/media.mp3",
         "at": "2026-12-20T15:28:42Z",
@@ -172628,15 +172634,15 @@
         "at": "2026-11-04T08:29:14Z",
         "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1791874198686-72ced73d-7642-4684-8a59-c0bf7259866b.jpeg",
         "t": "آزمون خاموش؛ ثروتمندان چطور در سکوت عیار شما را می‌سنجند؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6ac4bf8be5a4bb3faec37212/e/6acdd41e39599f7c56f77a8d/media.mp3",
-        "at": "2026-11-02T13:26:48Z",
-        "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1791874047958-8e03866e-1277-4d2a-96cc-70e23b87ec82.jpeg",
-        "t": "ثروتمندان در ۱۰ ثانیه اول چه چیزی در شما می‌بینند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T09:36:05Z",
+        "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1798103352591-d27831ef-d185-4b81-88b7-c6fddc563d2b.jpeg",
+        "link": "https://shows.acast.com/silent-wealth/episodes/6b2cda12b5c6cfcf8e5e1509",
+        "title": "ثروتمند شدن بدون نیاز به شانس؛ ۸ قانون ناوال راویکانت"
+      },
       {
         "at": "2026-12-20T15:28:42Z",
         "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1797777474908-c3e54932-dce2-40b8-8d7d-8a6473aac7bf.jpeg",
@@ -172648,12 +172654,6 @@
         "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1795265731022-23119e15-8ff1-4832-a981-0bcb24d498db.jpeg",
         "link": "https://shows.acast.com/silent-wealth/episodes/6b0194cd8e8174f983eed7a1",
         "title": "۱۰ رفتار عجیب و ساکتی که نشان می‌دهد در آینده میلیونر می‌شوید!"
-      },
-      {
-        "at": "2026-11-30T06:52:59Z",
-        "i": "https://assets.pippa.io/shows/6ac4bf8be5a4bb3faec37212/1795266545721-e4090dca-e4f6-4d3a-b3b2-3f152598bc32.jpeg",
-        "link": "https://shows.acast.com/silent-wealth/episodes/6b0197fe8e8174f983f016c0",
-        "title": "۱۵ چیزی که ثروتمندان دیگر برایشان اهمیتی ندارد!"
       }
     ],
     "recent_30d": [
@@ -172668,7 +172668,7 @@
       0,
       6,
       5,
-      3
+      4
     ],
     "status": "active"
   },
