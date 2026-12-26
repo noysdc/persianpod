@@ -8,7 +8,7 @@ source: "AKG / HARMAN؛ Pop Filters and Microphones"
 source_url: "https://help.harmanpro.com/en_US/microphone-accessories/what-is-a-pop-filter-for"
 tags: ["پاپ فیلتر", "میکروفون", "تجهیزات ضبط", "استودیوی خانگی", "ساخت وسایل"]
 image_alt: "میکروفون استودیویی، هدفون و پاپ فیلتر در پس‌زمینه‌ای گرم؛ عکس از Pixabay"
-image: "https://cdn.pixabay.com/photo/2020/04/15/14/45/microphone-5046876_1280.jpg"
+image: "/assets/img/learn/diy-pop-filter/diy-pop-filter-cover.webp"
 image_credit: "عکس کاور: AndNowProjekt / Pixabay؛ https://pixabay.com/photos/microphone-headphones-music-mic-5046876/ (Pixabay Content License)."
 ---
 
