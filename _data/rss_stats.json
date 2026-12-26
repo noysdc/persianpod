@@ -8495,8 +8495,8 @@
       0,
       1,
       0,
-      1,
-      4
+      2,
+      3
     ],
     "status": "active"
   },
@@ -88338,19 +88338,25 @@
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.5,
     "avg_length": 28,
-    "episodes": 184,
-    "eps_365": 145,
-    "eps_90": 72,
+    "episodes": 185,
+    "eps_365": 146,
+    "eps_90": 73,
     "first_at": "2025-08-07",
     "first_year": 1404,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T09:19:02Z",
-    "last_link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dwazdh-payan--77230033",
-    "last_title": "خورشید نیمه شب-بخش دوازده-پایان",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T11:38:38Z",
+    "last_link": "https://www.spreaker.com/episode/rman-jnayy-raz-byn-dw-nfr-bkhsh-awl--77253118",
+    "last_title": "رمان جنایی راز بین دو نفر-بخش اول",
     "max_length": 59,
     "median_length": 36,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77253118/utf_8_q_d8_b1_d8_a7_d8_b2_db_b1_mp3.mp3",
+        "at": "2026-12-26T11:38:38Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/55e26444d92a92eb8c2c6f336afc7736.jpg",
+        "t": "رمان جنایی راز بین دو نفر-بخش اول"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77230033/utf_8_b_2k7zinix2ltbjnivinux27iubxaz.mp3",
         "at": "2026-12-24T09:19:02Z",
@@ -88392,15 +88398,15 @@
         "at": "2026-12-17T09:21:27Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "t": "خورشید نیمه شب-بخش ششم"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77092428/utf_8_b_2k7zinix2ltbjnivinu1lm1wmw.mp3",
-        "at": "2026-12-16T11:26:12Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
-        "t": "خورشید نیمه شب-بخش پنجم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T11:38:38Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/55e26444d92a92eb8c2c6f336afc7736.jpg",
+        "link": "https://www.spreaker.com/episode/rman-jnayy-raz-byn-dw-nfr-bkhsh-awl--77253118",
+        "title": "رمان جنایی راز بین دو نفر-بخش اول"
+      },
       {
         "at": "2026-12-24T09:19:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
@@ -88412,12 +88418,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-yazdhm--77213790",
         "title": "خورشید نیمه شب-بخش یازدهم"
-      },
-      {
-        "at": "2026-12-22T08:39:06Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
-        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dhm--77188219",
-        "title": "خورشید نیمه شب-بخش دهم"
       }
     ],
     "recent_30d": [
@@ -88432,7 +88432,7 @@
       1,
       33,
       17,
-      22
+      23
     ],
     "status": "active"
   },
@@ -164542,7 +164542,7 @@
     "avg_length": 23,
     "episodes": 150,
     "eps_365": 150,
-    "eps_90": 76,
+    "eps_90": 75,
     "first_at": "2026-06-29",
     "first_year": 1405,
     "last": "1405/10/05",
@@ -164631,8 +164631,8 @@
       0,
       38,
       18,
-      18,
-      25,
+      19,
+      24,
       24,
       27
     ],
