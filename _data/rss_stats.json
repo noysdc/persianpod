@@ -4529,21 +4529,27 @@
     "status": "stopped"
   },
   "aaoai-ktabk": {
-    "avg_gap_days": 6.9,
-    "avg_length": 9,
-    "episodes": 309,
-    "eps_365": 12,
-    "eps_90": 12,
+    "avg_gap_days": 7.2,
+    "avg_length": 10,
+    "episodes": 310,
+    "eps_365": 13,
+    "eps_90": 13,
     "first_at": "2020-01-21",
     "first_year": 1398,
-    "last": "1405/09/24",
-    "last_at": "2026-12-15T08:02:36Z",
-    "last_link": "https://s3.castbox.fm/89/27/6d/da93324709af286c5173c7f085.mp3",
-    "last_title": "داستان «دوشیزه مالین» اثر برادران گریم",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T06:19:28Z",
+    "last_link": "https://s3.castbox.fm/ab/78/16/09a8cc413fb5e616d8d4dc0979.mp3",
+    "last_title": "هوگو و ژوزفین - بخش یازدهم، بدون هوگو، زندگی خیلی سخت است…",
     "max_length": 23,
     "median_length": 6,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/ab/78/16/09a8cc413fb5e616d8d4dc0979.mp3",
+        "at": "2026-12-26T06:19:28Z",
+        "i": "https://s3.castbox.fm/4e/c8/cf/ce672d4b9d89158c6810b55927.jpg",
+        "t": "هوگو و ژوزفین - بخش یازدهم، بدون هوگو، زندگی خیلی سخت است…"
+      },
       {
         "a": "https://s3.castbox.fm/89/27/6d/da93324709af286c5173c7f085.mp3",
         "at": "2026-12-15T08:02:36Z",
@@ -4585,15 +4591,15 @@
         "at": "2026-10-28T10:48:35Z",
         "i": "https://s3.castbox.fm/50/b1/d2/3e58c44cc5baf857de80b36acc.jpg",
         "t": "هوگو و ژوزفین - بخش ششم، هوگو"
-      },
-      {
-        "a": "https://s3.castbox.fm/42/d0/40/1d903442679932227d0d729dfd.mp3",
-        "at": "2026-10-26T07:01:17Z",
-        "i": "https://s3.castbox.fm/53/35/f0/3a92624cb2b2d9355668a39cd8.jpg",
-        "t": "هوگو و ژوزفین - بخش پنجم، ژوزفین یک دوست پیدا می‌کند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T06:19:28Z",
+        "i": "https://s3.castbox.fm/4e/c8/cf/ce672d4b9d89158c6810b55927.jpg",
+        "link": "https://s3.castbox.fm/ab/78/16/09a8cc413fb5e616d8d4dc0979.mp3",
+        "title": "هوگو و ژوزفین - بخش یازدهم، بدون هوگو، زندگی خیلی سخت است…"
+      },
       {
         "at": "2026-12-15T08:02:36Z",
         "i": "https://s3.castbox.fm/8a/00/6d/eab5da4f4f83a0edd6fe97b670.jpg",
@@ -4605,12 +4611,6 @@
         "i": "https://s3.castbox.fm/3c/53/0a/29d4084fb2892d80f7304f4fd7.jpg",
         "link": "https://s3.castbox.fm/66/9c/8d/fcda2741cca712c07a65f7c2fd.mp3",
         "title": "هوگو و ژوزفین - بخش دهم، یک روز در شهر"
-      },
-      {
-        "at": "2026-12-06T08:52:16Z",
-        "i": "https://s3.castbox.fm/ff/de/80/7ce85749a58c2b6d2ee77d0868.jpg",
-        "link": "https://s3.castbox.fm/bc/89/9f/debd844a498e35146743fe2598.mp3",
-        "title": "داستان «کلاغ» اثر برادران گریم"
       }
     ],
     "recent_30d": [
@@ -4625,7 +4625,7 @@
       0,
       5,
       3,
-      4
+      5
     ],
     "status": "active"
   },
@@ -21662,20 +21662,26 @@
   },
   "bk-grand": {
     "avg_gap_days": 7.1,
-    "avg_length": 46,
-    "episodes": 16,
-    "eps_365": 16,
-    "eps_90": 4,
+    "avg_length": 49,
+    "episodes": 17,
+    "eps_365": 17,
+    "eps_90": 5,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/09/27",
-    "last_at": "2026-12-18T15:30:07Z",
-    "last_link": "https://www.spreaker.com/episode/bazy-pychydh-ly-af-pashynyan-w-tramp-dr-mrzhay-shmaly-ayran-bk-grand-18-ba-hamd-khsrwshahy--77140164",
-    "last_title": "بازی پیچیده علی‌اف، پاشینیان و ترامپ در مرزهای شمالی ایران | بک‌گراند ۱۸ با حامد خسروشاهی",
-    "max_length": 85,
+    "last": "1405/10/04",
+    "last_at": "2026-12-25T14:30:08Z",
+    "last_link": "https://www.spreaker.com/episode/ashtbah-mhasbaty-bzrg-hzb-allh-lbnan-chh-bwd-bk-grand-ba-mhmd-khwajwyy--77251248",
+    "last_title": "اشتباه محاسباتی بزرگ حزب‌الله لبنان چه بود؟ | بک‌گراند با محمد خواجویی",
+    "max_length": 102,
     "median_length": 38,
     "min_length": 22,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77251248/episode.mp3",
+        "at": "2026-12-25T14:30:08Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/05491fa4e166cd3b8144b1c4458292d3.jpg",
+        "t": "اشتباه محاسباتی بزرگ حزب‌الله لبنان چه بود؟ | بک‌گراند با محمد خواجویی"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77140164/episode.mp3",
         "at": "2026-12-18T15:30:07Z",
@@ -21717,15 +21723,15 @@
         "at": "2026-09-06T19:13:44Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e3f52072e3b5d25a75b3fc534c7c2230.jpg",
         "t": "آمریکا در تسخیر فرقه‌ها؛ از جنگ آخرالزمانی تا مذاهب یوفویی و فرقه‌های سری | بک‌گراند ۱۲"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74939924/episode.mp3",
-        "at": "2026-09-06T19:12:54Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/0a7324889717f9794e530ad761c85772.jpg",
-        "t": "ونس: از مرثیه هیلبیلی تا قلب قدرت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-25T14:30:08Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/05491fa4e166cd3b8144b1c4458292d3.jpg",
+        "link": "https://www.spreaker.com/episode/ashtbah-mhasbaty-bzrg-hzb-allh-lbnan-chh-bwd-bk-grand-ba-mhmd-khwajwyy--77251248",
+        "title": "اشتباه محاسباتی بزرگ حزب‌الله لبنان چه بود؟ | بک‌گراند با محمد خواجویی"
+      },
       {
         "at": "2026-12-18T15:30:07Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/a500ae41925d9be4af61ac9b36ae74ba.jpg",
@@ -21737,12 +21743,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e13b14bb0824c79e9b2196b0ffcc7492.jpg",
         "link": "https://www.spreaker.com/episode/rwsyh-mthd-astratzhyk-ya-khyantkar-tarykhy-afshagry-hshmt-allh-flaht-pyshh-dr-bk-grand-17--76871164",
         "title": "روسیه؛ متحد استراتژیک یا خیانتکار تاریخی؟ | افشاگری حشمت‌الله فلاحت‌پیشه در بک‌گراند ۱۷"
-      },
-      {
-        "at": "2026-10-26T16:54:27Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8f36fcbbae64e522c82ba3b56583607f.jpg",
-        "link": "https://www.spreaker.com/episode/bkgrand-antkhabat-asrayyl--76037410",
-        "title": "بکگراند انتخابات اسرائیل"
       }
     ],
     "recent_30d": [
@@ -21757,7 +21757,7 @@
       12,
       2,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -176987,8 +176987,8 @@
       0,
       0,
       1,
-      5,
-      17,
+      6,
+      16,
       0,
       0,
       0,

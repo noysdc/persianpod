@@ -26,9 +26,9 @@ published: true
 در برنامه بک‌گراند قرار است عمیق‌تر به داستان چهره‌ها، رسانه‌ها و اتفاقات خبری بپردازیم.
 
 ## تازه‌ترین قسمت‌ها
+- [اشتباه محاسباتی بزرگ حزب‌الله لبنان چه بود؟ | بک‌گراند با محمد خواجویی](https://www.spreaker.com/episode/ashtbah-mhasbaty-bzrg-hzb-allh-lbnan-chh-bwd-bk-grand-ba-mhmd-khwajwyy--77251248){:target="_blank" rel="noopener"}
 - [بازی پیچیده علی‌اف، پاشینیان و ترامپ در مرزهای شمالی ایران | بک‌گراند ۱۸ با حامد خسروشاهی](https://www.spreaker.com/episode/bazy-pychydh-ly-af-pashynyan-w-tramp-dr-mrzhay-shmaly-ayran-bk-grand-18-ba-hamd-khsrwshahy--77140164){:target="_blank" rel="noopener"}
 - [روسیه؛ متحد استراتژیک یا خیانتکار تاریخی؟ | افشاگری حشمت‌الله فلاحت‌پیشه در بک‌گراند ۱۷](https://www.spreaker.com/episode/rwsyh-mthd-astratzhyk-ya-khyantkar-tarykhy-afshagry-hshmt-allh-flaht-pyshh-dr-bk-grand-17--76871164){:target="_blank" rel="noopener"}
-- [بکگراند انتخابات اسرائیل](https://www.spreaker.com/episode/bkgrand-antkhabat-asrayyl--76037410){:target="_blank" rel="noopener"}
 
 ---
 
