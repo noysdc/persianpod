@@ -39096,8 +39096,8 @@
       1,
       0,
       0,
-      0,
-      5,
+      1,
+      4,
       4,
       2,
       2,
@@ -92742,19 +92742,25 @@
   "nashta": {
     "avg_gap_days": 1.8,
     "avg_length": 35,
-    "episodes": 406,
-    "eps_365": 205,
-    "eps_90": 89,
+    "episodes": 407,
+    "eps_365": 206,
+    "eps_90": 90,
     "first_at": "2025-04-16",
     "first_year": 1404,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T01:30:00Z",
-    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/31405",
-    "last_title": "پنجشنبه 3 دی 1405",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T01:30:00Z",
+    "last_link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/5101405",
+    "last_title": "شنبه 5 دی 1405- اپیزود ویژه: مُهر و اِمضا",
     "max_length": 124,
     "median_length": 21,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2edb146685b8be8d9a8400/media.mp3",
+        "at": "2026-12-26T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1798229994511-9a7e750d-182e-4a9c-a122-ce3786d5255d.jpeg",
+        "t": "شنبه 5 دی 1405- اپیزود ویژه: مُهر و اِمضا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b2c733a9c7c2acf24cf864b/media.mp3",
         "at": "2026-12-24T01:30:00Z",
@@ -92796,15 +92802,15 @@
         "at": "2026-12-19T01:32:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797629218431-3c5a9e21-cd5d-4452-83ee-5946d0378ec1.jpeg",
         "t": "شنبه 28 آذر 1405- اپیزود ویژه: رویای پرواز"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a677cf14207b2a601c12621/e/6b23009a0cfc0e8ec38c88dd/media.mp3",
-        "at": "2026-12-17T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797455964327-2b2fbd3c-9243-4e26-b420-bb80d6e064e8.jpeg",
-        "t": "پنجشنبه 26 آذر 1405"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T01:30:00Z",
+        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1798229994511-9a7e750d-182e-4a9c-a122-ce3786d5255d.jpeg",
+        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/5101405",
+        "title": "شنبه 5 دی 1405- اپیزود ویژه: مُهر و اِمضا"
+      },
       {
         "at": "2026-12-24T01:30:00Z",
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1798075130744-953bfeba-4972-4cb3-ab47-68c345690b3e.jpeg",
@@ -92816,27 +92822,21 @@
         "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797956042324-7b09c929-2c68-4998-81bf-443d0533557f.jpeg",
         "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/xas405",
         "title": "بازپخش اپیزود ویژه: کریسمس"
-      },
-      {
-        "at": "2026-12-22T01:30:00Z",
-        "i": "https://assets.pippa.io/shows/6a677cf14207b2a601c12621/1797875775244-aa32a8c5-c772-4097-8a99-a86e11896bd1.jpeg",
-        "link": "https://shows.acast.com/httpswwwspreakercomshow7164106episodesfeed/episodes/1-1405dey",
-        "title": "سه شنبه 1 دی 1405"
       }
     ],
     "recent_30d": [
-      7,
+      6,
       15,
       0,
       0,
       0,
-      17,
-      22,
+      18,
+      21,
       23,
       28,
-      29,
-      31,
-      29
+      30,
+      30,
+      30
     ],
     "status": "active"
   },
@@ -111180,7 +111180,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       1,
       0,
       0,
@@ -115373,21 +115373,27 @@
     "status": "active"
   },
   "podcast-ghsh-go-ghesegoo": {
-    "avg_gap_days": 17.5,
-    "avg_length": 41,
-    "episodes": 59,
-    "eps_365": 21,
-    "eps_90": 6,
+    "avg_gap_days": 17.3,
+    "avg_length": 43,
+    "episodes": 60,
+    "eps_365": 22,
+    "eps_90": 7,
     "first_at": "2024-11-10",
     "first_year": 1403,
-    "last": "1405/09/21",
-    "last_at": "2026-12-12T02:30:02Z",
-    "last_link": "https://www.youtube.com/watch?v=Mu2_QwxOit4",
-    "last_title": "فرامرزنامه",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T01:30:11Z",
+    "last_link": "https://youtu.be/PtPRh8qR6Ec",
+    "last_title": "کین سیاوش",
     "max_length": 84,
     "median_length": 30,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://audio3.redcircle.com/episodes/492a616a-076d-4aa3-806f-d950e3fda55d/stream.mp3",
+        "at": "2026-12-26T01:30:11Z",
+        "i": "https://media.redcircle.com/images/2026/12/25/9/4b278451-210e-4d25-9eb0-7adce656a516_60.jpg",
+        "t": "کین سیاوش"
+      },
       {
         "a": "https://audio3.redcircle.com/episodes/6104802c-d106-4e7b-94f5-c5810a763863/stream.mp3",
         "at": "2026-12-12T02:30:02Z",
@@ -115429,15 +115435,15 @@
         "at": "2026-09-26T01:30:41Z",
         "i": "https://media.redcircle.com/images/2026/9/25/12/53bed4b3-6515-4be3-b480-8349bb78b70b_53.jpg",
         "t": "مرگ رستم"
-      },
-      {
-        "a": "https://audio3.redcircle.com/episodes/0bfb6c3c-8da2-4cb3-aeab-9b16b4409438/stream.mp3",
-        "at": "2026-09-12T01:30:20Z",
-        "i": "https://media.redcircle.com/images/2026/9/10/13/06da7b33-4747-4daa-a5e6-d914ace7602c_52.jpg",
-        "t": "سیمرغ"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T01:30:11Z",
+        "i": "https://media.redcircle.com/images/2026/12/25/9/4b278451-210e-4d25-9eb0-7adce656a516_60.jpg",
+        "link": "https://youtu.be/PtPRh8qR6Ec",
+        "title": "کین سیاوش"
+      },
       {
         "at": "2026-12-12T02:30:02Z",
         "i": "https://media.redcircle.com/images/2026/11/26/10/275c6625-0c64-470f-ae38-e85eb4d69a9f_59.jpg",
@@ -115449,12 +115455,6 @@
         "i": "https://media.redcircle.com/images/2026/11/26/9/6bfc57a2-a329-4c57-9629-cdd12b798dc1_58.jpg",
         "link": "https://www.youtube.com/watch?v=g3lQYPViV1Y",
         "title": "دختر رستم"
-      },
-      {
-        "at": "2026-11-14T12:50:17Z",
-        "i": "https://media.redcircle.com/images/2026/11/14/12/a43bba2c-a5a5-410c-8aa8-f5323f0b3dcf_57.jpg",
-        "link": "https://www.youtube.com/watch?v=9cUcpiubcWA",
-        "title": "یزدگرد و بهرام"
       }
     ],
     "recent_30d": [
@@ -115469,7 +115469,7 @@
       3,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -118629,8 +118629,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      3,
+      3,
       0,
       5,
       4,
@@ -126517,8 +126517,8 @@
       1,
       0,
       0,
-      3,
-      5,
+      4,
+      4,
       2,
       2,
       3,
@@ -130973,7 +130973,7 @@
     "avg_length": 53,
     "episodes": 106,
     "eps_365": 19,
-    "eps_90": 7,
+    "eps_90": 6,
     "first_at": "2019-12-31",
     "first_year": 1398,
     "last": "1405/09/30",
@@ -131062,10 +131062,10 @@
       2,
       2,
       2,
-      2,
       3,
-      1,
-      3
+      2,
+      2,
+      2
     ],
     "status": "active"
   },
