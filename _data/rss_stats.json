@@ -9719,8 +9719,8 @@
       0,
       9,
       11,
-      18,
-      34,
+      20,
+      32,
       4,
       0,
       0,
@@ -71887,19 +71887,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 778,
-    "eps_365": 579,
-    "eps_90": 221,
+    "episodes": 779,
+    "eps_365": 580,
+    "eps_90": 222,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/05",
-    "last_at": "2026-12-26T17:33:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2fed286685b8be8d09398c",
-    "last_title": "عطشِ مهم بودن - بخش هفتم",
+    "last_at": "2026-12-26T18:06:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b2fee3a6685b8be8d09988c",
+    "last_title": "عطشِ مهم بودن - بخش هشتم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2fee3a6685b8be8d09988c/media.mp3",
+        "at": "2026-12-26T18:06:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798302979839-4a6aefdb-b1ca-413b-bc85-6bfe276c5a3e.jpeg",
+        "t": "عطشِ مهم بودن - بخش هشتم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2fed286685b8be8d09398c/media.mp3",
         "at": "2026-12-26T17:33:00Z",
@@ -71941,15 +71947,15 @@
         "at": "2026-12-25T16:51:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798199362540-6905c99d-b6aa-4cef-a667-bbb0c4506426.jpeg",
         "t": "عطشِ مهم بودن - بخش اول"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2e56461665a9e51641438c/media.mp3",
-        "at": "2026-12-25T16:15:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798198819885-bd697eea-a9ba-4dfa-89c9-21a0a24d3f1c.jpeg",
-        "t": "معرفی کتاب عطشِ مهم بودن 2026"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T18:06:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798302979839-4a6aefdb-b1ca-413b-bc85-6bfe276c5a3e.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b2fee3a6685b8be8d09988c",
+        "title": "عطشِ مهم بودن - بخش هشتم"
+      },
       {
         "at": "2026-12-26T17:33:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798302924084-4e3ba7fb-2de4-445a-a22f-3ef83fd04638.jpeg",
@@ -71961,12 +71967,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798302795409-3d517368-87c9-4dbd-b277-0de30a45acb4.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b2fecf1526200ae187e1a16",
         "title": "عطشِ مهم بودن - بخش ششم"
-      },
-      {
-        "at": "2026-12-26T16:33:01Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798302750792-bd02bf0e-5702-414e-9370-293b5cf5b33f.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b2fec3b526200ae187dd2e5",
-        "title": "عطشِ مهم بودن - بخش پنجم"
       }
     ],
     "recent_30d": [
@@ -71981,7 +71981,7 @@
       63,
       53,
       71,
-      97
+      98
     ],
     "status": "active"
   },
@@ -89584,7 +89584,7 @@
   "mnfi-bist": {
     "avg_length": 46,
     "episodes": 93,
-    "eps_365": 1,
+    "eps_365": 0,
     "eps_90": 0,
     "first_at": "2022-06-05",
     "first_year": 1401,
@@ -155920,21 +155920,33 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 7.8,
-    "avg_length": 31,
-    "episodes": 164,
-    "eps_365": 46,
-    "eps_90": 26,
+    "avg_gap_days": 7.6,
+    "avg_length": 32,
+    "episodes": 166,
+    "eps_365": 48,
+    "eps_90": 28,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T10:37:34Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100",
-    "last_title": "راز رازها فصل اخر",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T18:01:00Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344",
+    "last_title": "(رمان کلاسیک دشمن عزیز(فصل3-4-5",
     "max_length": 83,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2edfac6685b8be8d9d0344/media.mp3",
+        "at": "2026-12-26T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233807527-8ec939cb-0f52-4c24-b45e-d5a7aa4409cf.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل3-4-5"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2ede13f313de9df7cdc53e/media.mp3",
+        "at": "2026-12-26T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233444375-3577844a-7a79-4b5c-a273-311084482401.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(مقدمه-فصل 1 و 2"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2ba46c5b3ff3bf92927100/media.mp3",
         "at": "2026-12-23T10:37:34Z",
@@ -155970,38 +155982,26 @@
         "at": "2026-12-15T14:26:27Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797344736633-0eb96a6f-749e-4fb1-a6bf-174692cd53d1.jpeg",
         "t": "راز رازها (فصل صدوبیست و سه و صدوبیست وچهار)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b1f01dd418afd86e07d9753/media.mp3",
-        "at": "2026-12-13T20:36:36Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797193911225-07a72ecf-8e50-43cb-8106-5fb68171dc5e.jpeg",
-        "t": "راز رازها (فصل صدونوزده تا صدوبیست ودو)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b15a7a0211ae0db46cdb0ef/media.mp3",
-        "at": "2026-12-06T18:21:22Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1796581159852-96bdf647-cb32-4174-97c7-8773024cfc18.jpeg",
-        "t": "راز رازها (فصل صدوشانزده تا صدوهجده)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233807527-8ec939cb-0f52-4c24-b45e-d5a7aa4409cf.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل3-4-5"
+      },
+      {
+        "at": "2026-12-26T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233444375-3577844a-7a79-4b5c-a273-311084482401.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2ede13f313de9df7cdc53e",
+        "title": "(رمان کلاسیک دشمن عزیز(مقدمه-فصل 1 و 2"
+      },
       {
         "at": "2026-12-23T10:37:34Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798022161628-896026de-e588-42ab-903c-1411e0209bc5.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100",
         "title": "راز رازها فصل اخر"
-      },
-      {
-        "at": "2026-12-23T09:12:58Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798016883956-70a295f6-27bc-42cc-b200-eca36a72786b.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27",
-        "title": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)"
-      },
-      {
-        "at": "2026-12-22T08:27:28Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797927940835-152a1e85-834a-4d8e-9382-879e4f410413.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2a34703646ccb4976853ca",
-        "title": "راز رازها (فصل صدوسی و سه تا صدوسی وپنج)"
       }
     ],
     "recent_30d": [
@@ -156016,7 +156016,7 @@
       9,
       8,
       8,
-      10
+      12
     ],
     "status": "active"
   },
