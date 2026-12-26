@@ -92,6 +92,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "aadm-hai-oaghai": {
+   "attempts": 0,
+   "block_hash": "bdd73e8093adaa42",
+   "error": "",
+   "fp": "03c7077e96d5ea21",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: حضورشان، لحظاتمان، عناوینی، بازکاوی، خطاها، حضورش، شخصیت متفاوتی، شنیدنی وکیل",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "aadmizad": {
    "attempts": 0,
    "block_hash": "e51cc982693ee09d",
@@ -426,6 +437,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "aazhirpadkst": {
+   "attempts": 0,
+   "block_hash": "df9c5952d16f13eb",
+   "error": "",
+   "fp": "90996135a220262e",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مرجعی، امدادی، مجموعا، تروماها، غیرترومایی، زمان تسریع",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "adaih-arfani": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خطای موقت (HTTP 503)؛ gemini-3.8-flash: خطای موقت (TimeoutError: The read operation timed out)",
    "last_result": "fetch_error",
@@ -746,6 +768,17 @@
    "last_result": "fixed",
    "last_run": "2026-12-20T08:44:38Z",
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (عدد بدون پشتوانه (2018) در «فرصتی برای شنیدن متن تفسیر المیزان علامه طباطبایی»)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: عناوینی، آیات",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "amam-ali-a": {
+   "attempts": 0,
+   "block_hash": "e7bba64117a92427",
+   "error": "",
+   "fp": "7eecec3f3c21444a",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: فتوحات، اجتهادها، رحلت",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
@@ -1238,6 +1271,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "bokifa": {
+   "attempts": 0,
+   "block_hash": "ac187a6b7fd32a4b",
+   "error": "",
+   "fp": "49655e18bc60670c",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مطرحی، احساساتشان، رهاسازی، بارزی، اندوزی، اضطراب ساخت، مالی اختصاص",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "bokskraibr": {
    "attempts": 0,
    "error": "",
@@ -1367,6 +1411,17 @@
    "last_run": "2026-12-12T18:58:04Z",
    "last_why": "5 بخش | مدل: gemini-3.8-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ بازبینی 1: اعمال شد (موارد مشکوک 16 ← 4)؛ بازبینی 2: اعمال شد (موارد مشکوک 4 ← 2)؛ 🧹 حذف خود",
    "model": "gemini-3.8-flash",
+   "result": "fixed"
+  },
+  "chirok": {
+   "attempts": 0,
+   "block_hash": "64ecafbe3dee5b0e",
+   "error": "",
+   "fp": "39cb75c47434e56f",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: آغازگر",
+   "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
   "chjori-bizins-aanlain-khodtono-rah-bndazid": {
@@ -1664,6 +1719,17 @@
    "error": "",
    "last_run": "2026-12-11T20:09:01Z",
    "result": "skipped"
+  },
+  "dialktik": {
+   "attempts": 0,
+   "block_hash": "03c43a022bad62b2",
+   "error": "",
+   "fp": "1ecb6e01ef008d3d",
+   "last_result": "updated",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق",
+   "model": "gemini-3.5-flash-lite",
+   "result": "updated"
   },
   "dijital-markting": {
    "attempts": 0,
@@ -2025,6 +2091,17 @@
    "last_run": "2026-12-21T10:25:20Z",
    "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: سقف پر شد",
    "result": "fetch_error"
+  },
+  "frank-podcast-frnk-padkst": {
+   "attempts": 0,
+   "block_hash": "d7ce117c9c89ebff",
+   "error": "",
+   "fp": "ce184db0965a456b",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: تعارفات، مرسوم، مستقیما، سرکشی، صراحت",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "frdanamh": {
    "attempts": 0,
@@ -3796,6 +3873,17 @@
    "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: رد شد (ساختار غیرمجاز در ",
    "result": "held"
   },
+  "love-and-dreams-of-my-generationashgh-o-roia-hai-nsl-mn": {
+   "attempts": 0,
+   "block_hash": "a80feb6ee3562472",
+   "error": "",
+   "fp": "a092025882da0f30",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: آغازگر",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "ma-karaafrinim": {
    "attempts": 0,
    "block_hash": "ce80bee0b056384b",
@@ -3973,6 +4061,15 @@
    "last_run": "2026-12-23T10:56:32Z",
    "last_why": "HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
    "result": "fetch_error"
+  },
+  "mhdi-srgzi-s-show": {
+   "attempts": 0,
+   "error": "",
+   "fp": "28546f1dbaf6204d",
+   "last_result": "rejected",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "gemini-3.5-flash-lite: عدد بدون پشتوانه (2018) در «نگاهی به ساختار و فضای برنامه مهدی سرگزی»؛ آدرس/ایمیل/شماره/لینک در «مروری بر نام‌گذاری و عنوان قسمت‌ها»؛ gemini-3.6-flash: بخشی پیشنهاد نشد؛ gemini-",
+   "result": "rejected"
   },
   "mhmd-nbi-por": {
    "attempts": 0,
@@ -4396,6 +4493,17 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 3)؛ بازبینی 2: اعمال شد (موارد مشکوک 3 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: تناوب",
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
+  },
+  "nana-mshaikhi": {
+   "attempts": 0,
+   "block_hash": "3f6afba4f0e3e68e",
+   "error": "",
+   "fp": "3748c1e3a2ab9407",
+   "last_result": "updated",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 6 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 0)",
+   "model": "gemini-3.6-flash",
+   "result": "updated"
   },
   "naradio-naradio": {
    "attempts": 0,
@@ -5440,6 +5548,15 @@
    "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "result": "fetch_error"
   },
+  "podcast-flsfi-hirt": {
+   "attempts": 0,
+   "error": "",
+   "fp": "870ed2e38dd6ab65",
+   "last_result": "rejected",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: عنوان نامناسب: ",
+   "result": "rejected"
+  },
   "podcast-fotbali-fotimo": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "last_result": "fetch_error",
@@ -6305,6 +6422,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "prbinndh-hai-nshrih-alktronik-ghdiri": {
+   "attempts": 0,
+   "block_hash": "842622b61069947e",
+   "error": "",
+   "fp": "5a3b722371d551a5",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 1 ← 1)؛ بازبینی 2: اعمال شد (موارد مشکوک 1 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: فرمتی",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "prozhh-tarikh-shfahi-bniad-mtalaat-airan": {
    "attempts": 0,
    "block_hash": "7f9822e590658804",
@@ -6443,6 +6571,14 @@
    "error": "",
    "last_run": "2026-12-21T11:14:29Z",
    "result": "skipped"
+  },
+  "radio-ajtmaai": {
+   "attempts": 1,
+   "error": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+   "result": "fetch_error"
   },
   "radio-almp": {
    "attempts": 0,
@@ -7579,6 +7715,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "saman-kst": {
+   "attempts": 0,
+   "block_hash": "cb7ff23b25cfbbc8",
+   "error": "",
+   "fp": "77c5b782b0a9c3d0",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (ساختار غیرمجاز در «راهنمای وام‌ها و خدمات بانکی»؛ ساختار غیرمجاز در «آموزش سواد مالی و تربیت اقتصادی کودکان»؛ ساختار غیرمجاز در «مدیریت کس",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "saradioo": {
    "attempts": 0,
    "block_hash": "34841eb811068ff4",
@@ -8476,6 +8623,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "zaviyegap-zaoih-gp": {
+   "attempts": 0,
+   "block_hash": "48da58683edb9e01",
+   "error": "",
+   "fp": "7c83c36d217b0b71",
+   "last_result": "fixed",
+   "last_run": "2026-12-26T09:47:58Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 7 ← 3)؛ بازبینی 2 با gemini-3.6-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: امیدبخش، اختلالاتی، نمودهای",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "zhn-ngar": {
    "block_hash": "c7dc479ae4d61c25",
    "fp": "e12a912da8055aaa",
@@ -8530,7 +8688,6 @@
   }
  },
  "queue": [
-  "zaviyegap-zaoih-gp",
   "podcast-tngbar",
   "shlmchh",
   "aamozsh-frosh-dr-aamazon",
@@ -9887,6 +10044,7 @@
   "razhai-pilats",
   "adaih-khoani",
   "ob-sait-rsmi-kazm-bzrafkn",
-  "radio-lig"
+  "radio-lig",
+  "radio-ajtmaai"
  ]
 }
