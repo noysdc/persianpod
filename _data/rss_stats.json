@@ -6813,7 +6813,7 @@
     "avg_length": 7,
     "episodes": 41,
     "eps_365": 41,
-    "eps_90": 21,
+    "eps_90": 20,
     "first_at": "2026-08-21",
     "first_year": 1405,
     "last": "1405/09/28",
@@ -6902,8 +6902,8 @@
       0,
       0,
       9,
-      11,
-      6,
+      12,
+      5,
       10,
       5
     ],
@@ -80227,8 +80227,8 @@
       0,
       4,
       15,
-      13,
-      6,
+      14,
+      5,
       1,
       2,
       0,
@@ -88338,19 +88338,25 @@
   "mjmoah-i-rman-hai-jnaii-o-trsnak": {
     "avg_gap_days": 2.5,
     "avg_length": 28,
-    "episodes": 185,
-    "eps_365": 146,
-    "eps_90": 73,
+    "episodes": 186,
+    "eps_365": 147,
+    "eps_90": 74,
     "first_at": "2025-08-07",
     "first_year": 1404,
     "last": "1405/10/05",
-    "last_at": "2026-12-26T11:38:38Z",
-    "last_link": "https://www.spreaker.com/episode/rman-jnayy-raz-byn-dw-nfr-bkhsh-awl--77253118",
-    "last_title": "رمان جنایی راز بین دو نفر-بخش اول",
+    "last_at": "2026-12-26T11:42:53Z",
+    "last_link": "https://www.spreaker.com/episode/rman-jnayy-raz-byn-dw-nfr-bkhsh-dwm--77253133",
+    "last_title": "رمان جنایی راز بین دو نفر - بخش دوم",
     "max_length": 59,
     "median_length": 36,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77253133/utf_8_q_d8_b1_d8_a7_d8_b2_db_b2_mp3.mp3",
+        "at": "2026-12-26T11:42:53Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/55e26444d92a92eb8c2c6f336afc7736.jpg",
+        "t": "رمان جنایی راز بین دو نفر - بخش دوم"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77253118/utf_8_q_d8_b1_d8_a7_d8_b2_db_b1_mp3.mp3",
         "at": "2026-12-26T11:38:38Z",
@@ -88392,15 +88398,15 @@
         "at": "2026-12-18T14:58:24Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "t": "خورشید نیمه شب-بخش هفتم"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77111163/utf_8_b_2k7zinix2ltbjnivinu2lm1wmw.mp3",
-        "at": "2026-12-17T09:21:27Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
-        "t": "خورشید نیمه شب-بخش ششم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T11:42:53Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/55e26444d92a92eb8c2c6f336afc7736.jpg",
+        "link": "https://www.spreaker.com/episode/rman-jnayy-raz-byn-dw-nfr-bkhsh-dwm--77253133",
+        "title": "رمان جنایی راز بین دو نفر - بخش دوم"
+      },
       {
         "at": "2026-12-26T11:38:38Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/55e26444d92a92eb8c2c6f336afc7736.jpg",
@@ -88412,12 +88418,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
         "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-dwazdh-payan--77230033",
         "title": "خورشید نیمه شب-بخش دوازده-پایان"
-      },
-      {
-        "at": "2026-12-23T15:33:06Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/42d08a7231eb0bbdb399c41f5a4afcc7.jpg",
-        "link": "https://www.spreaker.com/episode/khwrshyd-nymh-shb-bkhsh-yazdhm--77213790",
-        "title": "خورشید نیمه شب-بخش یازدهم"
       }
     ],
     "recent_30d": [
@@ -88432,7 +88432,7 @@
       1,
       33,
       17,
-      23
+      24
     ],
     "status": "active"
   },
@@ -160174,21 +160174,26 @@
     "status": "active"
   },
   "saate-sefr": {
-    "avg_gap_days": 22.6,
-    "avg_length": 37,
-    "episodes": 98,
-    "eps_365": 6,
-    "eps_90": 3,
+    "avg_gap_days": 19.0,
+    "avg_length": 36,
+    "episodes": 99,
+    "eps_365": 7,
+    "eps_90": 4,
     "first_at": "2019-09-29",
     "first_year": 1398,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T12:31:30Z",
-    "last_link": "https://saatesefr.com/",
-    "last_title": "یلدای تنهایی |  قسمت 16 فصل4 ساعت صفر",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T11:42:55Z",
+    "last_link": "https://shows.acast.com/saatesefr/episodes/6b2fa83d5079f14a4f4124bf",
+    "last_title": "این یک گلایه است!",
     "max_length": 81,
     "median_length": 34,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6b2fa83d5079f14a4f4124bf/media.mp3",
+        "at": "2026-12-26T11:42:55Z",
+        "t": "این یک گلایه است!"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/6b2e62226f480ef751aeb4f6/media.mp3",
         "at": "2026-12-25T12:31:30Z",
@@ -160228,15 +160233,14 @@
         "at": "2025-10-13T01:42:00Z",
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1760298099804-5f742f19-40d6-44d2-a1bc-039590b2c905.jpeg",
         "t": "تیر آخر - قسمت12 فصل4 ساعت صفر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/64e7263458387d00112951af/e/68b7269fb4b4b9b3d293b104/media.mp3",
-        "at": "2025-09-02T17:40:00Z",
-        "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1756845615579-732a27ed-a91d-4b73-b7ef-61eb7f2627d9.jpeg",
-        "t": "الوعده وفا - قسمت11 فصل4 ساعت صفر"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T11:42:55Z",
+        "link": "https://shows.acast.com/saatesefr/episodes/6b2fa83d5079f14a4f4124bf",
+        "title": "این یک گلایه است!"
+      },
       {
         "at": "2026-12-25T12:31:30Z",
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1798201859773-a9fcb834-cfb8-4acd-bca6-16fd00dd5439.jpeg",
@@ -160248,11 +160252,6 @@
         "i": "https://assets.pippa.io/shows/64e7263458387d00112951af/1796218697649-32def9b0-5400-4107-bb20-8c6d292ba44a.jpeg",
         "link": "https://shows.acast.com/saatesefr/episodes/s4e15",
         "title": "تلفن قرمز | قسمت 15 فصل4 ساعت صفر"
-      },
-      {
-        "at": "2026-12-02T11:04:44Z",
-        "link": "https://shows.acast.com/saatesefr/episodes/tizriranname",
-        "title": "ساعت صفر، وب سایت، ایران نامه و باقی قضایا..."
       }
     ],
     "recent_30d": [
@@ -160267,7 +160266,7 @@
       3,
       0,
       0,
-      3
+      4
     ],
     "status": "active"
   },
