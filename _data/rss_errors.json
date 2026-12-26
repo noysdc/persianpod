@@ -611,6 +611,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
   },
+  "tozihat-kanal-bkhonid": {
+    "error": "ValueError: no items in feed",
+    "rss": "https://shenoto.net/service/api/feed/Ashura"
+  },
   "zban-o-adbiat": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/zaban-o-adabiyat/"
