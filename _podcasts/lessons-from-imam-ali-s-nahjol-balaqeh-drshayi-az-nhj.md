@@ -33,6 +33,35 @@ Audio Lectures on Imam Ali's Nahjol Balaqeh in Farsi (Persian) by Abdolali Bazar
 
 ---
 
+<!-- auto-profile:start -->
+## مروری بر درس‌های نهج‌البلاغه با صدای عبدالعلی بازرگان
+
+مجموعه صوتی Lessons from Imam Ali's Nahjol Balaqeh درسهائي از نهج‌البلاغه امام علي به ارائه سخنرانی‌ها و درس‌های صوتی به زبان فارسی پرداخته است. این برنامه در دسته‌بندی‌های Islam و Religion & Spirituality قرار دارد و فایل‌های آن با صدای عبدالعلی بازرگان منتشر شده‌اند.
+
+شنوندگان در این مجموعه‌ی صوتی با مباحث مختلف مطرح‌شده در متون اسلامی، از جمله خطبه‌ها و نامه‌ها آشنا می‌شوند که در قالب فایل‌های جداگانه ضبط شده‌اند.
+
+## نقشه‌ی موضوعی درس‌ها و نامه‌ها
+
+بخش قابل‌توجهی از این مجموعه به نامه‌ها و توصیه‌های اخلاقی اختصاص دارد. از جمله‌ی این مباحث می‌توان به توصیه‌های حکیمانه اشاره کرد که در بخش‌های متعددی مانند **Ethical Wisdom Advices to Imam Hasan Part 1**، **Ethical Wisdom Advices to Imam Hasan Part 2** و **Ethical Wisdom Advices to Imam Hasan Part 3** با محوریت نامه ۳۱ بررسی شده‌اند.
+
+موضوعات مربوط به شناخت صفات انسان‌های پرهیزکار نیز در قالب چند قسمت دنبال شده است. مباحثی نظیر **Pious Devotee Qualities Part 1**، **Pious Devotee Qualities Part 2** و **Pious Devotee Qualities Part 3** به خطبه متقین ۱۸۴ می‌پردازند.
+
+بررسی ساختار حکومتی و روابط اجتماعی از دیگر محورهای این برنامه است. عنوان‌هایی مثل **Imam Ali's Critique Letter to Basreh's Governor** و **People and Government Mutual Rights** به نامه‌ها و خطبه‌های مرتبط با وظایف دولتمردان و حقوق متقابل ملت و حکومت اختصاص دارند.
+
+مباحث اعتقادی و دینی نیز در درس‌های مختلف دیده می‌شود. قسمت‌هایی نظیر **Imam Ali's Supplication**، **Recourse, Quran, Righteous deed, Here and Hereafter** و **Imam Ali's Views on Hereafter in Nahjol Balqeh** به موضوعاتی همچون دعا، قرآن، عمل صالح، دنیا و آخرت می‌پردازند.
+
+## از کجا شروع کنیم؟
+
+برای شنوندگانی که می‌خواهند تازه با این مجموعه آشنا شوند، چند قسمت زیر نقطه‌ی مناسبی برای شروع است:
+
+- **Introduction to Nahjol Balaqeh** — خطبه‌هاي ۴۲ و ۱۴۰
+- **Imam Ali's Critique Letter to Basreh's Governor** — نامه انتقادي حضرت علي به استاندار بصره عثمان بن حنيف
+- **People and Government Mutual Rights** — حقوق دوطرفه ملت و دولت خطبه ۲۰۷
+
+#پادکست_فارسی #نهج_البلاغه #عبدالعلی_بازرگان #خطبه_های_امام_علی #درس_های_دینی
+
+<!-- auto-profile:end -->
+
 ## لینک‌های مرتبط و ارتباطات
 
 - [وب‌سایت Lessons from Imam Ali's Nahjol Balaqeh درسهائي از نهج‌البلاغه امام علي](http://www.bazargan.com/abdolali/main0.html){:target="_blank" rel="noopener"}
