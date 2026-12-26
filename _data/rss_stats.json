@@ -112914,21 +112914,27 @@
     "status": "active"
   },
   "podcast-farsi-fikshn-fiction-podcast": {
-    "avg_gap_days": 10.8,
-    "avg_length": 44,
-    "episodes": 249,
-    "eps_365": 34,
-    "eps_90": 23,
+    "avg_gap_days": 10.6,
+    "avg_length": 45,
+    "episodes": 250,
+    "eps_365": 35,
+    "eps_90": 24,
     "first_at": "2019-07-06",
     "first_year": 1398,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T22:46:49Z",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T09:34:30Z",
     "last_link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-    "last_title": "قتل در ساعت دوازده",
+    "last_title": "تعطیلات در جهنم",
     "max_length": 75,
     "median_length": 35,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmy48i7uj02jkle0853t97chs/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-26T09:34:30Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmy48i7uj02jkle0853t97chs/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "تعطیلات در جهنم"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmxxvpdux00esii08k6l7uswq/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-21T22:46:49Z",
@@ -112970,15 +112976,15 @@
         "at": "2026-12-01T01:30:00Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmx40trj600cajr08odp1mha6/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "تخت‌خواب خونی"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/audio/cmwzt6aqw00ccl208n4kh8y8g/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-28T02:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmwzt6aqw00ccl208n4kh8y8g/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "قاتلی که نباید آزاد شود"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T09:34:30Z",
+        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmy48i7uj02jkle0853t97chs/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
+        "title": "تعطیلات در جهنم"
+      },
       {
         "at": "2026-12-21T22:46:49Z",
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxxvpdux00esii08k6l7uswq/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -112990,12 +112996,6 @@
         "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxtj8ppc00egjt08i3equoyy/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
         "title": "هیولای سفید"
-      },
-      {
-        "at": "2026-12-15T02:30:00Z",
-        "i": "https://rss.audiyacreators.one/media/cmixamep27jzwlc48dr2j/cover/cmxo34hpy01mvl807bzsgsi4g/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmixamep27jzwlc48dr2j",
-        "title": "عقرب قاتل سریالی زنان"
       }
     ],
     "recent_30d": [
@@ -113010,7 +113010,7 @@
       2,
       6,
       9,
-      8
+      9
     ],
     "status": "active"
   },
