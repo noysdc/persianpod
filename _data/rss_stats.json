@@ -56646,8 +56646,8 @@
       3,
       4,
       5,
-      10,
-      7,
+      11,
+      6,
       8,
       6,
       4
@@ -119061,21 +119061,27 @@
     "status": "stopped"
   },
   "podcast-hai-ali-mirsadghi": {
-    "avg_gap_days": 44.9,
+    "avg_gap_days": 40.3,
     "avg_length": 34,
-    "episodes": 277,
-    "eps_365": 9,
-    "eps_90": 6,
+    "episodes": 278,
+    "eps_365": 10,
+    "eps_90": 7,
     "first_at": "2020-05-27",
     "first_year": 1399,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T06:30:00Z",
-    "last_link": "https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3",
-    "last_title": "اکت کست : قسمت ششم",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T12:09:43Z",
+    "last_link": "https://s3.castbox.fm/00/50/ec/481a074633be0d5bddf0cbc622.mp3",
+    "last_title": "اکت کست : قسمت هفتم",
     "max_length": 132,
     "median_length": 30,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/00/50/ec/481a074633be0d5bddf0cbc622.mp3",
+        "at": "2026-12-26T12:09:43Z",
+        "i": "https://s3.castbox.fm/74/93/40/5720a644afbf62bda482055508.jpg",
+        "t": "اکت کست : قسمت هفتم"
+      },
       {
         "a": "https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3",
         "at": "2026-12-23T06:30:00Z",
@@ -119117,15 +119123,15 @@
         "at": "2026-02-22T10:19:35Z",
         "i": "https://s3.castbox.fm/b5/e6/35/aa70af4e478e21282857ef84d8.jpg",
         "t": "زندگی در شرایط ابهام|قسمت نخست-مواجهه با هیجانات"
-      },
-      {
-        "a": "https://s3.castbox.fm/3a/39/6a/ff03194461b1b7e62e436f74c1.mp3",
-        "at": "2026-01-04T11:30:00Z",
-        "i": "https://s3.castbox.fm/8d/85/2f/1ee9fb462ca23c91505ce4e355.jpg",
-        "t": "ADHD|روان‌شناسی کسب و کار قسمت دهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T12:09:43Z",
+        "i": "https://s3.castbox.fm/74/93/40/5720a644afbf62bda482055508.jpg",
+        "link": "https://s3.castbox.fm/00/50/ec/481a074633be0d5bddf0cbc622.mp3",
+        "title": "اکت کست : قسمت هفتم"
+      },
       {
         "at": "2026-12-23T06:30:00Z",
         "i": "https://s3.castbox.fm/4f/b7/40/295ea9401fae15e18c99542fd3.jpg",
@@ -119137,12 +119143,6 @@
         "i": "https://s3.castbox.fm/bc/5d/4b/0f3823499ab0f1666da47b11e6.jpg",
         "link": "https://s3.castbox.fm/41/be/ee/d013204a869a5581b054a8af28.mp3",
         "title": "اکت کست : قسمت پنجم"
-      },
-      {
-        "at": "2026-12-16T06:30:00Z",
-        "i": "https://s3.castbox.fm/8f/a1/33/d01c074010b2ad701c27815edd.jpg",
-        "link": "https://s3.castbox.fm/0f/c2/e0/b16f1e42098c348313ce82588a.mp3",
-        "title": "اکت کست : قسمت چهارم"
       }
     ],
     "recent_30d": [
@@ -119157,7 +119157,7 @@
       0,
       0,
       0,
-      6
+      7
     ],
     "status": "active"
   },
@@ -162556,8 +162556,8 @@
       0,
       0,
       3,
-      19,
-      23,
+      20,
+      22,
       19
     ],
     "status": "active"
@@ -181795,8 +181795,8 @@
       }
     ],
     "recent_30d": [
-      41,
-      13,
+      42,
+      12,
       4,
       2,
       0,
