@@ -66871,9 +66871,9 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 199,
-    "eps_365": 199,
-    "eps_90": 199,
+    "episodes": 198,
+    "eps_365": 198,
+    "eps_90": 198,
     "first_at": "2026-11-09",
     "first_year": 1405,
     "last": "1405/10/05",
@@ -66950,7 +66950,7 @@
       0,
       0,
       0,
-      94,
+      93,
       105
     ],
     "status": "active"
@@ -110409,7 +110409,7 @@
       }
     ],
     "recent_30d": [
-      26,
+      25,
       32,
       0,
       0,
@@ -135925,19 +135925,24 @@
   "projectone": {
     "avg_gap_days": 1.2,
     "avg_length": 6,
-    "episodes": 21,
-    "eps_365": 21,
-    "eps_90": 21,
+    "episodes": 22,
+    "eps_365": 22,
+    "eps_90": 22,
     "first_at": "2026-11-30",
     "first_year": 1405,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T08:06:24Z",
-    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6b619504-ed5b-4c6d-b189-9b6f81972d1a/play.mp3?v=1",
-    "last_title": "من کافی نیستم",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T12:49:08Z",
+    "last_link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/dc095f72-b7c3-4c7d-b474-b9df91d19778/play.mp3?v=1",
+    "last_title": ": «تنهایی همیشه یعنی تنها بودن نیست؛",
     "max_length": 30,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/dc095f72-b7c3-4c7d-b474-b9df91d19778/play.mp3?v=1",
+        "at": "2026-12-26T12:49:08Z",
+        "t": ": «تنهایی همیشه یعنی تنها بودن نیست؛"
+      },
       {
         "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/6b619504-ed5b-4c6d-b189-9b6f81972d1a/play.mp3?v=1",
         "at": "2026-12-25T08:06:24Z",
@@ -135979,15 +135984,14 @@
         "at": "2026-12-15T21:25:16Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/3f2d6953-86cb-41a5-afc5-77fd2897f61a/artwork.jpg?v=1",
         "t": "عشق بازی عجیب خدا"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/72e986cf-7d7b-4a34-8754-f3ce8113dfd6/play.mp3?v=1",
-        "at": "2026-12-15T21:23:06Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/72e986cf-7d7b-4a34-8754-f3ce8113dfd6/artwork.jpg?v=1",
-        "t": "خداکجاست ؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T12:49:08Z",
+        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/dc095f72-b7c3-4c7d-b474-b9df91d19778/play.mp3?v=1",
+        "title": ": «تنهایی همیشه یعنی تنها بودن نیست؛"
+      },
       {
         "at": "2026-12-25T08:06:24Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/6b619504-ed5b-4c6d-b189-9b6f81972d1a/artwork.jpg?v=1",
@@ -135999,12 +136003,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/260dd10a-71e8-4d32-938c-0e04cf210d5c/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/260dd10a-71e8-4d32-938c-0e04cf210d5c/play.mp3?v=1",
         "title": "دزدیده شدن توسط کتاب های توسعه فردی"
-      },
-      {
-        "at": "2026-12-20T17:39:38Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b5af6e68-b4b1-4124-9fd8-00013b868105/episodes/9e55106b-ebde-4662-a029-ac165b44095a/artwork.jpg?v=7",
-        "link": "https://play.rabt.host/podcast/b5af6e68-b4b1-4124-9fd8-00013b868105/episode/9e55106b-ebde-4662-a029-ac165b44095a/play.mp3?v=1",
-        "title": "بزرگترین دروغی که به ما گفتن"
       }
     ],
     "recent_30d": [
@@ -136019,7 +136017,7 @@
       0,
       0,
       0,
-      21
+      22
     ],
     "status": "active"
   },
@@ -157507,8 +157505,8 @@
       8,
       2,
       3,
-      9,
-      16,
+      10,
+      15,
       15,
       15,
       15,
@@ -171303,7 +171301,7 @@
       }
     ],
     "recent_30d": [
-      532,
+      523,
       88,
       0,
       0,
