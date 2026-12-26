@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [شکار و تاریکی.قسمت ۹](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=3){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۱۱](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d29d89a1-5b7e-4558-bfa4-5d7207b041b4/play.mp3?v=3){:target="_blank" rel="noopener"}
-- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/2f11c171-3d24-431d-9fd2-4a6dd1a64b02/play.mp3?v=3){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۴](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/0f5c93e4-db28-4662-9757-64b56844202c/play.mp3?v=4){:target="_blank" rel="noopener"}
 
 ---
 
