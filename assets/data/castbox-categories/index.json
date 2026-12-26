@@ -3,6 +3,12 @@
   "retention_days": 30,
   "snapshots": [
     {
+      "date": "2026-12-26",
+      "category_count": 19,
+      "complete": false,
+      "status": "incomplete"
+    },
+    {
       "date": "2026-12-25",
       "category_count": 19,
       "complete": false,
