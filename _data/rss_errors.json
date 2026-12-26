@@ -35,6 +35,10 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
+  "adaih-arfani": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.komeily.com/category/%D8%A7%D8%AF%D8%B9%DB%8C%D9%87-%D8%B9%D8%B1%D9%81%D8%A7%D9%86%DB%8C/feed/"
+  },
   "adaih-o-ziarat": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
     "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/feed/"
@@ -476,7 +480,7 @@
     "rss": "https://tehranpodcast.ir/category/pejvakemahoor/feed/"
   },
   "radio-aapa": {
-    "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://nsec.ir/fa/radio-apa.xml"
   },
   "radio-ainlait": {
