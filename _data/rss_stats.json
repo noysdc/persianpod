@@ -26478,19 +26478,25 @@
   },
   "chrkh-o-sfr": {
     "avg_length": 53,
-    "episodes": 29,
-    "eps_365": 0,
-    "eps_90": 0,
+    "episodes": 30,
+    "eps_365": 1,
+    "eps_90": 1,
     "first_at": "2022-02-27",
     "first_year": 1400,
-    "last": "1404/03/13",
-    "last_at": "2025-06-03T22:00:45Z",
-    "last_link": "https://s3.castbox.fm/73/53/f8/2feefa4da58ee026d4d03586e2.mp3",
-    "last_title": "قسمت بیست و نهم - بن بست آنگکوروات",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T04:30:00Z",
+    "last_link": "https://s3.castbox.fm/44/91/c5/4de29249dea1c17302ccc43144.mp3",
+    "last_title": "قسمت سی‌ام - بر فراز دیوار چیـــــــــــــــــــــن",
     "max_length": 79,
     "median_length": 56,
     "min_length": 21,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/44/91/c5/4de29249dea1c17302ccc43144.mp3",
+        "at": "2026-12-26T04:30:00Z",
+        "i": "https://s3.castbox.fm/a5/b8/e9/2d9be84f08921ca6123ad8cc07.jpg",
+        "t": "قسمت سی‌ام - بر فراز دیوار چیـــــــــــــــــــــن"
+      },
       {
         "a": "https://s3.castbox.fm/73/53/f8/2feefa4da58ee026d4d03586e2.mp3",
         "at": "2025-06-03T22:00:45Z",
@@ -26532,15 +26538,15 @@
         "at": "2023-11-28T04:38:00Z",
         "i": "https://s3.castbox.fm/14/ff/5b/ba8fe74ceb83757f9eb7a935b1.jpg",
         "t": "قسمت بیست و سوم - در جزیره لنکاوی"
-      },
-      {
-        "a": "https://s3.castbox.fm/8e/a0/52/1dcbf1470480408241ed87680d.mp3",
-        "at": "2023-09-15T20:15:54Z",
-        "i": "https://s3.castbox.fm/7c/1e/c0/e6613b4a5a8c3d169faf9d4a1a.jpg",
-        "t": "قسمت بیست و دوم - ورود به مالزی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T04:30:00Z",
+        "i": "https://s3.castbox.fm/a5/b8/e9/2d9be84f08921ca6123ad8cc07.jpg",
+        "link": "https://s3.castbox.fm/44/91/c5/4de29249dea1c17302ccc43144.mp3",
+        "title": "قسمت سی‌ام - بر فراز دیوار چیـــــــــــــــــــــن"
+      },
       {
         "at": "2025-06-03T22:00:45Z",
         "i": "https://s3.castbox.fm/25/f0/ca/b243f54fb5b79a68f61502788c.jpg",
@@ -26552,12 +26558,6 @@
         "i": "https://s3.castbox.fm/65/fe/ea/9349dc483984f9641f980f2653.jpg",
         "link": "https://s3.castbox.fm/e1/9e/fa/f7ba9345a68b6492ae732d812a.mp3",
         "title": "قسمت بیست و هشتم - ورود به اندونــزی"
-      },
-      {
-        "at": "2024-10-29T01:12:56Z",
-        "i": "https://s3.castbox.fm/c5/43/12/9c710b4ca6bc4a37c3da589b94.jpg",
-        "link": "https://s3.castbox.fm/f3/92/cd/fd54e0445c8ae63bb4f20484f2.mp3",
-        "title": "قسمت بیست و هفتم - روزهای دور از جاده"
       }
     ],
     "recent_30d": [
@@ -26572,7 +26572,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -29011,8 +29011,8 @@
       0,
       3,
       3,
-      5,
-      5,
+      6,
+      4,
       4,
       0,
       0,
@@ -118139,8 +118139,8 @@
       }
     ],
     "recent_30d": [
-      2,
-      5,
+      3,
+      4,
       5,
       1,
       0,
@@ -125034,10 +125034,10 @@
     "status": "active"
   },
   "podcast-prchm-sfid": {
-    "avg_gap_days": 5.2,
+    "avg_gap_days": 5.1,
     "avg_length": 53,
     "episodes": 192,
-    "eps_365": 71,
+    "eps_365": 70,
     "eps_90": 25,
     "first_at": "2018-11-17",
     "first_year": 1397,
@@ -151644,14 +151644,14 @@
       }
     ],
     "recent_30d": [
+      0,
       1,
-      1,
       0,
       0,
       0,
-      2,
       2,
       3,
+      2,
       2,
       2,
       2,
@@ -161035,8 +161035,8 @@
       38,
       18,
       18,
-      24,
-      24,
+      25,
+      23,
       27
     ],
     "status": "active"
