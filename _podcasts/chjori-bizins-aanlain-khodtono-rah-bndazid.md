@@ -28,10 +28,9 @@ published: true
 این پادکست برای کسایی ساخته شده که شغل کارمندی رو میخوان برای همیشه از زندگیشون حذف کنن و بیزینس آنلاینشونو راه بندازن ولی نمیدونن چجوری و چیکار باید انجام بدن و مسیر درست چیه؟ من اینجا تمام تجربیاتمو در اختیارتون میذارم که کاملا آماده مسیر رو شروع کنید و ادامه بدید همچنین میتونید منو تو اینستاگرام: . . https://www.instagram.com/taraneh.ko یوتیوب: . . https://youtube.com/Taranehko فالو کنیدو همچنین تمام لینکهای من توی این لینک هستش: https://zil.ink/taranehko
 
 ## تازه‌ترین قسمت‌ها
-
+- [رهایی از منی که خودم نیستم اپیزود سوم](https://podcasters.spotify.com/pod/show/taranehko/episodes/ep-e3n18ia){:target="_blank" rel="noopener"}
 - [قدم اول چالش 30 روزه رهایی از منی که خودم نیستم برای راه اندازی بیزینس آنلاین ایده آل](https://podcasters.spotify.com/pod/show/taranehko/episodes/30-e31j28l){:target="_blank" rel="noopener"}
 - [چالش 30 روزه رهایی از منی که خودم نیستم برای ساخت بیزینس ایده آل](https://podcasters.spotify.com/pod/show/taranehko/episodes/30-e31aosv){:target="_blank" rel="noopener"}
-- [واقعیتی که تجربه میکنید وقتی کسب و کارتونو شروع میکنید(هیچکس به من نگفت)](https://podcasters.spotify.com/pod/show/taranehko/episodes/ep-e1706b5){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 سلام . قراره داخل این کانال کتاب های جذاب زیادی رو باهم بخونیم، امیدوارم شماهم لذت ببرید
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل 16 - کتاب جاده رستگاری](https://www.spreaker.com/episode/fsl-16-ktab-jadh-rstgary--65344846){:target="_blank" rel="noopener"}
 - [فصل 15 - کتاب جاده رستگاری](https://www.spreaker.com/episode/fsl-15-ktab-jadh-rstgary--65176004){:target="_blank" rel="noopener"}
 - [فصل 14 کتاب جاده رستگاری](https://www.spreaker.com/episode/fsl-14-ktab-jadh-rstgary--65033217){:target="_blank" rel="noopener"}

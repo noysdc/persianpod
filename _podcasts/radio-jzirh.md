@@ -26,7 +26,6 @@ published: true
 مجموعه ایی با تم روانشناسی
 
 ## تازه‌ترین قسمت‌ها
-
 - [بررسی رونشناختی مبحث امید. قسمت اول](https://podcasters.spotify.com/pod/show/jalal-khademi/episodes/ep-e1urjdp){:target="_blank" rel="noopener"}
 - [تمرکز و عوامل مزاحم قسمت ۱](https://podcasters.spotify.com/pod/show/jalal-khademi/episodes/ep-e1tqh1n){:target="_blank" rel="noopener"}
 - [جستجوی معنای زندگی قسمت اول](https://podcasters.spotify.com/pod/show/jalal-khademi/episodes/ep-e1tk171){:target="_blank" rel="noopener"}

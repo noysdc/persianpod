@@ -26,7 +26,6 @@ published: true
 پادکست والد پویا شمارو با رمز و راز های دوران نوجوانی فرزندتون آشنا می کنه. با ما توی این کشف این اسرار همراه باشین.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود هجدهم توانايي هاي 1انسان](https://www.spreaker.com/episode/apyzwd-hjdhm-twanayy-hay-1ansan--60984740){:target="_blank" rel="noopener"}
 - [اپیزود هفدهم خجالتی بودن](https://www.spreaker.com/episode/apyzwd-hfdhm-khjalty-bwdn--60984739){:target="_blank" rel="noopener"}
 - [اپیزود شانزدهم مهارت نه گفتن](https://www.spreaker.com/episode/apyzwd-shanzdhm-mhart-nh-gftn--60984737){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 درس‌هایی برای ساخت منبع نامحدود پول!💵
 
 ## تازه‌ترین قسمت‌ها
-
 - [ضرر 12 میلیون دلاری ناسا در جنگ سرد بین آمریکا و شوروی! | آیا همیشه ایده‌های خاص موفق هستند؟](https://www.spreaker.com/episode/drr-12-mylywn-dlary-nasa-dr-jng-srd-byn-amryka-w-shwrwy-aya-hmyshh-aydh-hay-khas-mwfq-hstnd--63496365){:target="_blank" rel="noopener"}
 - [چقد قراره طول بکشه تا موفق بشم؟ حقیقت زمان در مسیر رسیدن به موفقیت](https://www.spreaker.com/episode/chqd-qrarh-twl-bkshh-ta-mwfq-bshm-hqyqt-zman-dr-msyr-rsydn-bh-mwfqyt--63250975){:target="_blank" rel="noopener"}
 - [خیلی جرات می‌خواد که بپذیری نمیدونی! قدرت پذیرش نادانی و رشد شخصی](https://www.spreaker.com/episode/khyly-jrat-my-khwad-kh-bpdhyry-nmydwny-qdrt-pdhyrsh-nadany-w-rshd-shkhsy--63250974){:target="_blank" rel="noopener"}

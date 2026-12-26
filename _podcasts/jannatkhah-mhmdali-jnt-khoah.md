@@ -26,7 +26,6 @@ published: true
 در این پادکست، راجع به مسائل مختلفی که در شبکه های اجتماعی و سایت شخصی خودم می نویسم صحبت می کنم Mohammadali Jannatkhah محمدعلی جنت خواه
 
 ## تازه‌ترین قسمت‌ها
-
 - [تغییر گفتمان به نظریه آزادی و دین، تنها راه حل ایران در دوران ترامپ](https://podcasters.spotify.com/pod/show/jannatkhah/episodes/ep-e2rhq45){:target="_blank" rel="noopener"}
 - [معارفه کوتاهی از نظریه نو درباره آزادی و دین](https://podcasters.spotify.com/pod/show/jannatkhah/episodes/ep-e2rhprc){:target="_blank" rel="noopener"}
 - [متحدان بالقوه ایران، ضرورت تغییر گفتمانی و اصلاح تعریف شیطان بزرگ](https://podcasters.spotify.com/pod/show/jannatkhah/episodes/ep-e2rhpdh){:target="_blank" rel="noopener"}

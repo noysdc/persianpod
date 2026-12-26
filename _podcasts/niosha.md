@@ -26,10 +26,9 @@ published: true
 در نیوشا من برای خودم و شما کتاب میخونم و اگه حوصله داشتیم بعدش دربارش باهم صحبت میکنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [مرگ در ونیز - توماس من - ۵](https://podcasters.spotify.com/pod/show/sash10/episodes/------e30877a){:target="_blank" rel="noopener"}
 - [مرگ در ونیز - توماس مان - ۴](https://podcasters.spotify.com/pod/show/sash10/episodes/------e308755){:target="_blank" rel="noopener"}
 - [مرگ در ونیز - توماس مان - ۳](https://podcasters.spotify.com/pod/show/sash10/episodes/------e30870j){:target="_blank" rel="noopener"}
+- [مرگ در ونیز - توماس مان - ۱ و ۲](https://podcasters.spotify.com/pod/show/sash10/episodes/------e3086to){:target="_blank" rel="noopener"}
 
 ---
 
