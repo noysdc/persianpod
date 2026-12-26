@@ -283,6 +283,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
+  "ktab-asr-mrkb": {
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
+  },
   "ktab-rah-hnrmnd": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/20ee2f4312f346f3833e52dc32d406cf.xml"
