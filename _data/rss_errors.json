@@ -304,7 +304,7 @@
     "rss": "https://aliazad.ir/feed/"
   },
   "lessons-from-imam-ali-s-nahjol-balaqeh-drshayi-az-nhj": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: TimeoutError: timed out",
     "rss": "http://bazargan.com/abdolali/MP3/nahjolbalaqeh.rss"
   },
   "lili-o-kami": {
@@ -396,7 +396,7 @@
     "rss": "https://tehranpodcast.ir/category/hekmatekohan/feed/"
   },
   "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: TimeoutError: timed out",
     "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
