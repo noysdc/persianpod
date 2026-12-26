@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [شکار و تاریکی.قسمت ۴](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=4){:target="_blank" rel="noopener"}
-- [معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=4){:target="_blank" rel="noopener"}
-- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/0f5c93e4-db28-4662-9757-64b56844202c/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [خاطرات یک آدمکش](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [مارمولک سیاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4){:target="_blank" rel="noopener"}
+- [عدالت،فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4){:target="_blank" rel="noopener"}
 
 ---
 

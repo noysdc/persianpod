@@ -18091,10 +18091,10 @@
     "status": "active"
   },
   "bandar-e-tehran": {
-    "avg_gap_days": 21.4,
+    "avg_gap_days": 19.9,
     "avg_length": 91,
     "episodes": 189,
-    "eps_365": 18,
+    "eps_365": 17,
     "eps_90": 8,
     "first_at": "2018-08-17",
     "first_year": 1397,
@@ -71888,7 +71888,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 775,
-    "eps_365": 579,
+    "eps_365": 578,
     "eps_90": 219,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -80912,8 +80912,8 @@
       2,
       2,
       3,
-      7,
-      9
+      8,
+      8
     ],
     "status": "active"
   },
@@ -91661,8 +91661,8 @@
       5,
       4,
       3,
-      1,
-      6,
+      2,
+      5,
       0
     ],
     "status": "active"
@@ -97155,7 +97155,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -107259,19 +107259,25 @@
   "podcast-almi-nksos": {
     "avg_gap_days": 1.0,
     "avg_length": 13,
-    "episodes": 67,
-    "eps_365": 31,
-    "eps_90": 31,
+    "episodes": 68,
+    "eps_365": 32,
+    "eps_90": 32,
     "first_at": "2025-05-04",
     "first_year": 1404,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T15:30:02Z",
-    "last_link": "https://www.spreaker.com/episode/67-azmayshgah-khwdran-zhntyk-chalsh-nzart-ansany-w-aymny-zysty--77164260",
-    "last_title": "۶۷— آزمایشگاه خودران ژنتیک؛ چالش نظارت انسانی و ایمنی زیستی",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T15:30:02Z",
+    "last_link": "https://www.spreaker.com/episode/68-myrath-gwsfnd-daly-shbyh-sazy-slwl-hay-bnyady-w-wyraysh-zhn--77228651",
+    "last_title": "۶۸— میراث گوسفند دالی؛ شبیه‌سازی، سلول‌های بنیادی و ویرایش ژن",
     "max_length": 28,
     "median_length": 11,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77228651/68_cloning_to_gene_editing_dolly.mp3",
+        "at": "2026-12-26T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/80e9fce3405ab6f65dfe339dcaf97b5e.jpg",
+        "t": "۶۸— میراث گوسفند دالی؛ شبیه‌سازی، سلول‌های بنیادی و ویرایش ژن"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77164260/67_ai_agents_sequences_dna.mp3",
         "at": "2026-12-25T15:30:02Z",
@@ -107313,15 +107319,15 @@
         "at": "2026-12-19T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f280b2bd2939e11c3887d35dce9e5180.jpg",
         "t": "۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77009964/60_pharma_betting_psychedelics.mp3",
-        "at": "2026-12-18T15:30:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3e19b1edb330a933aa6c7da8287fa093.jpg",
-        "t": "۶۰— درمان افسردگی و اضطراب با داروهای روان‌گردان (سایکدلیک‌ها): شواهد علمی چیست؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/80e9fce3405ab6f65dfe339dcaf97b5e.jpg",
+        "link": "https://www.spreaker.com/episode/68-myrath-gwsfnd-daly-shbyh-sazy-slwl-hay-bnyady-w-wyraysh-zhn--77228651",
+        "title": "۶۸— میراث گوسفند دالی؛ شبیه‌سازی، سلول‌های بنیادی و ویرایش ژن"
+      },
       {
         "at": "2026-12-25T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8645ce7aefcde09eec3358fd0100c9f4.jpg",
@@ -107333,12 +107339,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/927b539dd8b164e6e058bae138ee2696.jpg",
         "link": "https://www.spreaker.com/episode/66-rwan-pzshky-dqyq-w-shkhsy-sazy-drman-slamt-rwan-ba-abzarha-w-hwsh-msnw-y--77151784",
         "title": "۶۶— روان‌پزشکی دقیق و شخصی‌سازی درمان سلامت روان با ابزارها و هوش مصنوعی"
-      },
-      {
-        "at": "2026-12-23T15:30:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/34bdef3eb2fc53e69367f29ad4442a4f.jpg",
-        "link": "https://www.spreaker.com/episode/65-slwl-hay-bnyady-chh-zmany-bh-drman-hmgany-my-rsnd--77150885",
-        "title": "۶۵— سلول‌های بنیادی چه زمانی به درمان همگانی می‌رسند؟"
       }
     ],
     "recent_30d": [
@@ -107352,7 +107352,7 @@
       0,
       0,
       0,
-      1,
+      2,
       30
     ],
     "status": "active"
@@ -121751,86 +121751,86 @@
   },
   "podcast-jnaii-rdpa": {
     "avg_gap_days": 3.6,
-    "avg_length": 10,
+    "avg_length": 17,
     "episodes": 188,
     "eps_365": 94,
     "eps_90": 72,
     "first_at": "2024-10-21",
     "first_year": 1403,
     "last": "1405/10/05",
-    "last_at": "2026-12-26T15:23:39Z",
-    "last_link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=4",
-    "last_title": "شکار و تاریکی.قسمت ۴",
+    "last_at": "2026-12-26T15:27:44Z",
+    "last_link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
+    "last_title": "خاطرات یک آدمکش",
     "max_length": 56,
     "median_length": 14,
     "min_length": 1,
     "play": [
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=4",
-        "at": "2026-12-26T15:23:39Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/55ff3511-5471-4399-863f-3b3885352e95/artwork.jpg?v=1",
-        "t": "شکار و تاریکی.قسمت ۴"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
+        "at": "2026-12-26T15:27:44Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/artwork.jpg?v=1",
+        "t": "خاطرات یک آدمکش"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=4",
-        "at": "2026-12-26T15:23:39Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ad876949-7da7-44c8-aebf-9a20acd7e70f/artwork.jpg?v=1",
-        "t": "معمای قفل معکوس"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4",
+        "at": "2026-12-26T15:27:15Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/5a617139-9aa3-4e59-b207-28c650748613/artwork.jpg?v=1",
+        "t": "مارمولک سیاه"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/0f5c93e4-db28-4662-9757-64b56844202c/play.mp3?v=4",
-        "at": "2026-12-26T15:23:25Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/0f5c93e4-db28-4662-9757-64b56844202c/artwork.jpg?v=1",
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4",
+        "at": "2026-12-26T15:26:56Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/artwork.jpg?v=1",
         "t": "عدالت،فصل سوم"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f4b992c7-4634-41e4-89f0-a41f27a51247/play.mp3?v=4",
-        "at": "2026-12-26T15:23:23Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/f4b992c7-4634-41e4-89f0-a41f27a51247/artwork.jpg?v=1",
-        "t": "شکار و تاریکی.قسمت ۵"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/26a1b5e1-7341-4996-b22e-e9a139207d1b/play.mp3?v=4",
+        "at": "2026-12-26T15:26:45Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/26a1b5e1-7341-4996-b22e-e9a139207d1b/artwork.jpg?v=1",
+        "t": "شکار و تاریکی.قسمت ۸"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/497ce5a8-1528-42f4-a31c-8a1f0074eeeb/play.mp3?v=4",
-        "at": "2026-12-26T15:23:22Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/497ce5a8-1528-42f4-a31c-8a1f0074eeeb/artwork.jpg?v=1",
-        "t": "قول،فاتحه ای بر رمان پلیسی.۱"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/6a4f8723-9c25-4dca-8ac7-ca53c09218bc/play.mp3?v=4",
+        "at": "2026-12-26T15:26:35Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/6a4f8723-9c25-4dca-8ac7-ca53c09218bc/artwork.jpg?v=1",
+        "t": "جواب معمای شهرت"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d48474c3-2d76-4667-9008-4a76da67fbec/play.mp3?v=4",
-        "at": "2026-12-26T15:23:21Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/d48474c3-2d76-4667-9008-4a76da67fbec/artwork.jpg?v=1",
-        "t": "انگشتر خونین"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ff06915b-8744-4135-b79f-593dced47c7b/play.mp3?v=4",
+        "at": "2026-12-26T15:26:31Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ff06915b-8744-4135-b79f-593dced47c7b/artwork.jpg?v=1",
+        "t": "فصل سوم"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/89058600-75ec-445b-bbc8-669390a4b829/play.mp3?v=4",
-        "at": "2026-12-26T15:23:21Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/89058600-75ec-445b-bbc8-669390a4b829/artwork.jpg?v=1",
-        "t": "فصل چهارم"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=4",
+        "at": "2026-12-26T15:26:30Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/182f0245-2d7a-459b-b4f8-ae04e67fb822/artwork.jpg?v=1",
+        "t": "شکار و تاریکی.قسمت ۹"
       },
       {
-        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/6dad2a1f-60cd-4bed-b51c-9f1ae95e94cc/play.mp3?v=4",
-        "at": "2026-12-26T15:23:16Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/6dad2a1f-60cd-4bed-b51c-9f1ae95e94cc/artwork.jpg?v=1",
-        "t": "مارمولک سیاه"
+        "a": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/703cbe0f-4e9f-42ab-bf06-925566d94f3c/play.mp3?v=4",
+        "at": "2026-12-26T15:26:24Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/703cbe0f-4e9f-42ab-bf06-925566d94f3c/artwork.jpg?v=1",
+        "t": "پرتگاه"
       }
     ],
     "recent": [
       {
-        "at": "2026-12-26T15:23:39Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/55ff3511-5471-4399-863f-3b3885352e95/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=4",
-        "title": "شکار و تاریکی.قسمت ۴"
+        "at": "2026-12-26T15:27:44Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ed05dfe2-16c2-417a-b3ac-7b3ecacb9577/play.mp3?v=4",
+        "title": "خاطرات یک آدمکش"
       },
       {
-        "at": "2026-12-26T15:23:39Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/ad876949-7da7-44c8-aebf-9a20acd7e70f/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=4",
-        "title": "معمای قفل معکوس"
+        "at": "2026-12-26T15:27:15Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/5a617139-9aa3-4e59-b207-28c650748613/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a617139-9aa3-4e59-b207-28c650748613/play.mp3?v=4",
+        "title": "مارمولک سیاه"
       },
       {
-        "at": "2026-12-26T15:23:25Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/0f5c93e4-db28-4662-9757-64b56844202c/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/0f5c93e4-db28-4662-9757-64b56844202c/play.mp3?v=4",
+        "at": "2026-12-26T15:26:56Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/c3732faf-89d7-4fd0-8d55-c8087ff72036/episodes/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d3c55f94-9b9b-47c1-8bc3-b3c5d63884bf/play.mp3?v=4",
         "title": "عدالت،فصل سوم"
       }
     ],
@@ -142337,7 +142337,7 @@
     "avg_length": 14,
     "episodes": 51,
     "eps_365": 51,
-    "eps_90": 35,
+    "eps_90": 34,
     "first_at": "2026-08-07",
     "first_year": 1405,
     "last": "1405/10/03",
@@ -142426,10 +142426,10 @@
       0,
       0,
       5,
-      11,
+      12,
       13,
       12,
-      10
+      9
     ],
     "status": "active"
   },
@@ -162455,7 +162455,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       0,
       0,
       0,
@@ -171301,7 +171301,7 @@
       }
     ],
     "recent_30d": [
-      523,
+      506,
       88,
       0,
       0,
@@ -184541,21 +184541,27 @@
     "status": "stopped"
   },
   "zistn-ba-adbiat": {
-    "avg_gap_days": 12.9,
-    "avg_length": 15,
-    "episodes": 57,
-    "eps_365": 29,
-    "eps_90": 11,
+    "avg_gap_days": 12.5,
+    "avg_length": 16,
+    "episodes": 58,
+    "eps_365": 30,
+    "eps_90": 12,
     "first_at": "2025-08-05",
     "first_year": 1404,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T15:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/92a1b25f-0f58-449b-8537-d02a4770e8d0/play.mp3?v=1",
-    "last_title": "ادعای شگفت بایزید بسطامی | مثنوی معنوی مولانا",
+    "last": "1405/10/05",
+    "last_at": "2026-12-26T15:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/db10ddfb-5b16-4cc4-a2c7-a999692ff740/play.mp3?v=1",
+    "last_title": "دو حکایت از بوستان سعدی",
     "max_length": 25,
-    "median_length": 14,
+    "median_length": 15,
     "min_length": 9,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/db10ddfb-5b16-4cc4-a2c7-a999692ff740/play.mp3?v=1",
+        "at": "2026-12-26T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/db10ddfb-5b16-4cc4-a2c7-a999692ff740/artwork.jpg?v=1",
+        "t": "دو حکایت از بوستان سعدی"
+      },
       {
         "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/92a1b25f-0f58-449b-8537-d02a4770e8d0/play.mp3?v=1",
         "at": "2026-12-24T15:30:00Z",
@@ -184597,15 +184603,15 @@
         "at": "2026-12-12T15:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/49c0aff5-9582-4868-b547-49ad96afac53/artwork.jpg?v=1",
         "t": "مرغان و پادشاه | حکایتی از مخزن‌الاسرار نظامی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/play.mp3?v=1",
-        "at": "2026-12-10T15:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/4e23c30a-26d3-44f3-b4dc-78c82dcb9836/artwork.jpg?v=2",
-        "t": "حکایت زاهد تبریزی | بوستان سعدی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-26T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/db10ddfb-5b16-4cc4-a2c7-a999692ff740/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/db10ddfb-5b16-4cc4-a2c7-a999692ff740/play.mp3?v=1",
+        "title": "دو حکایت از بوستان سعدی"
+      },
       {
         "at": "2026-12-24T15:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/92a1b25f-0f58-449b-8537-d02a4770e8d0/artwork.jpg?v=2",
@@ -184617,12 +184623,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/be4397f5-1a24-4742-906f-4c5558d8a386/artwork.jpg?v=3",
         "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/be4397f5-1a24-4742-906f-4c5558d8a386/play.mp3?v=1",
         "title": "غزل گفتی و در سفتی | شرح غزلیات حافظ | الا یا ایها الساقی"
-      },
-      {
-        "at": "2026-12-20T15:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/b1864d89-8695-43a9-8952-c69ada17ced3/episodes/689ad071-3301-4be8-a2f1-423fb764e8d0/artwork.jpg?v=3",
-        "link": "https://play.rabt.host/podcast/b1864d89-8695-43a9-8952-c69ada17ced3/episode/689ad071-3301-4be8-a2f1-423fb764e8d0/play.mp3?v=1",
-        "title": "گره گشای | پروین اعتصامی"
       }
     ],
     "recent_30d": [
@@ -184637,7 +184637,7 @@
       0,
       0,
       0,
-      11
+      12
     ],
     "status": "active"
   },
