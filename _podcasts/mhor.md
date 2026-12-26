@@ -27,7 +27,6 @@ published: true
 گفتگوهایی درباره چالش‌ها، رشد و موفقیت افراد در مسیر زندگی و کسب‌وکار
 
 ## تازه‌ترین قسمت‌ها
-
 - [راز توسعه پایدار کسب‌وکار؛ برندینگ یا مارکتینگ؟](https://podcasters.spotify.com/pod/show/kevanabbasi/episodes/ep-e319agh){:target="_blank" rel="noopener"}
 - [نقش منابع انسانی در موفقیت کسب‌وکار](https://podcasters.spotify.com/pod/show/kevanabbasi/episodes/ep-e308it7){:target="_blank" rel="noopener"}
 - [چطور باسلام به یکی از موفق‌ترین مارکت‌پلیس‌های ایران تبدیل شد؟ | علی محمدقاسمی](https://podcasters.spotify.com/pod/show/kevanabbasi/episodes/ep-e2vuo7v){:target="_blank" rel="noopener"}

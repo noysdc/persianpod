@@ -26,10 +26,9 @@ published: true
 آرش ثابتی (مترجم) و محسن حسینی (شاعر) در سری پادکست‌های ِ "کلاکت"، درباره‌ی فیلم‌هایی که از دیدن‌شان لذت برده‌اند حرف می‌زنند و در "متافور" از شعرهایی که دوست‌شان دارند.‌آن‌ها برداشت‌های ِ شخصی ِ خود را در مدیوم سینما و شعر به‌اشتراک می‌گذارند؛ شعر و سینمایی که به شخصیت فردی‌شان بسیار کمک کرده است و این‌روزها مهم‌ترین قله‌ها، برای لذت بردن از زندگی‌شان ا‌ست. این‌جا خبری از نقد، به‌معنای متداولش، نیست!
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود ویژه سه- ویژگی‌های شعر موج نو](https://anchor.fm/kelaketmetaphor/episodes/--e1b3m74){:target="_blank" rel="noopener"}
-- [کلاکت 6- Big Fish](https://anchor.fm/kelaketmetaphor/episodes/6--Big-Fish-e1aot50){:target="_blank" rel="noopener"}
-- [فیلم داستان 4- بن‌هور](https://anchor.fm/kelaketmetaphor/episodes/4--e178v07){:target="_blank" rel="noopener"}
+- [متافور 6- آندره شرپا](https://podcasters.spotify.com/pod/show/kelaketmetaphor/episodes/6--e2clqvl){:target="_blank" rel="noopener"}
+- [اپیزود ویژه سه- ویژگی‌های شعر موج نو](https://podcasters.spotify.com/pod/show/kelaketmetaphor/episodes/--e1b3m74){:target="_blank" rel="noopener"}
+- [کلاکت 6- Big Fish](https://podcasters.spotify.com/pod/show/kelaketmetaphor/episodes/6--Big-Fish-e1aot50){:target="_blank" rel="noopener"}
 
 ---
 

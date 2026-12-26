@@ -26,7 +26,6 @@ published: true
 کمالگرایی ؟ این قسمت برای تو ساخته شده ! از دستش نده ... با یه مثال موزیکی بهت ثابت میکنم که بی نقص بودن همیشه زیبا ن...
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست کوتاه : کوه](https://podcasters.spotify.com/pod/show/mehdi-rostami5/episodes/ep-ehqpss){:target="_blank" rel="noopener"}
 - [دکلمه کوتاه : قاصدک](https://podcasters.spotify.com/pod/show/mehdi-rostami5/episodes/ep-ehlpgm){:target="_blank" rel="noopener"}
 - [پادکست کوتاه : دوچرخه](https://podcasters.spotify.com/pod/show/mehdi-rostami5/episodes/ep-ehfl12){:target="_blank" rel="noopener"}

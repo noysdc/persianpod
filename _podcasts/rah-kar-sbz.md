@@ -26,7 +26,6 @@ published: true
 اینجا، ما جدیدترین شواهد علمی را برای پاسخ به سوالات درباره سلامت ارائه می‌دهیم مریم قادریان کارشناس تغذیه و متخصص اروماتراپی و دکتر مهشاد کلاهدوزان متخصص علوم مغز و اعصاب از دانشگاه تورنتو کانادا
 
 ## تازه‌ترین قسمت‌ها
-
 - [اثر فستینگ (روزه ی مداوم) روی مغز](https://podcasters.spotify.com/pod/show/maryam-ghaderian/episodes/ep-e2uk3vu){:target="_blank" rel="noopener"}
 - [نقش مهم آب در سلامت مغز و مه مغزی](https://podcasters.spotify.com/pod/show/maryam-ghaderian/episodes/ep-e2uk386){:target="_blank" rel="noopener"}
 - [توصیه های علمی برای مدیریت علائم بیش فعالی](https://podcasters.spotify.com/pod/show/maryam-ghaderian/episodes/ep-e2r83i1){:target="_blank" rel="noopener"}

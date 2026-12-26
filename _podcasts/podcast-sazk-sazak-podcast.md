@@ -27,10 +27,9 @@ published: true
 در این پادکست به دنیای موسیقی می‌پردازیم؛ از تحلیل آثار و زندگی هنرمندان تا بررسی تأثیر موسیقی بر مغز و روان انسان. همراه ما باشید تا با داستان‌ها، مقالات و تجربه‌های صوتی، موسیقی را بشنوید کانال تلگرام https://t.me/Sazakpodcast www.sazakpodcast.ir
 
 ## تازه‌ترین قسمت‌ها
-
-- [مهربان ترین اندوه](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3c63j7){:target="_blank" rel="noopener"}
-- [ترانه ای که دنیا را آرام می‌کند](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3bd496){:target="_blank" rel="noopener"}
-- [آخرین نت موتزارت (تجزیه و تحلیل رکوییم )](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3apuuq){:target="_blank" rel="noopener"}
+- [زندگی نامه بتهوون قسمت دوم](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3t5d0c){:target="_blank" rel="noopener"}
+- [زندگی‌ نامه بتهوون قسمت اول](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3re0i4){:target="_blank" rel="noopener"}
+- [زندگی نامه شوپن؛ شاعر پیانو](https://podcasters.spotify.com/pod/show/foad-mirzaie/episodes/ep-e3pbbag){:target="_blank" rel="noopener"}
 
 ---
 

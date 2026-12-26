@@ -26,7 +26,6 @@ published: true
 حالا ببینیم چی میشه twitter.com/nikzaaaaad instagram.com/nikzadp/ youtube.com/@nikzaaaaad tiktok.com/@nikzaaaaad
 
 ## تازه‌ترین قسمت‌ها
-
 - [بالای قله‌ها](https://podcasters.spotify.com/pod/show/chan-vakh-ye-bar/episodes/ep-e2gq3f9){:target="_blank" rel="noopener"}
 - [از ماشین لرنینگ تا جنگل‌های آمازون](https://podcasters.spotify.com/pod/show/chan-vakh-ye-bar/episodes/ep-e2gmvhu){:target="_blank" rel="noopener"}
 - [تجربه‌های سفر به ۳۳ کشور دنیا](https://podcasters.spotify.com/pod/show/chan-vakh-ye-bar/episodes/ep-e2f1dd9){:target="_blank" rel="noopener"}

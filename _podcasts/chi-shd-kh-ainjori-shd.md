@@ -27,10 +27,9 @@ published: true
 اینجا هر بار یکی از موضوعات مورد علاقه ام رو انتخاب میکنم و از دید خودم بررسیش میکنم که بخشی از جواب این سوال رو پیدا کنم که چی شد که اینجوری شد؟ فصل اول: چی شد که ایران اینجوری شد؟ تو فصل اول اتفاقات مرتبط با تاریخ 200-300 سال اخیر ایران رو بررسی میکنیم آدرس در پلتفرمهای مختلف: https://linktr.ee/what.is.the.story.of
 
 ## تازه‌ترین قسمت‌ها
-
+- [فصل ۱ - داستان نفت (۱۴): دولت اول قوام - وضعیت سیاسی و قدرت‌نمایی رضاخان](https://podcasters.spotify.com/pod/show/what-is-the-story-of/episodes/----------e3ug0eg){:target="_blank" rel="noopener"}
 - [فصل ۱ - داستان نفت (۱۳): سقوط دولت سید ضیا](https://podcasters.spotify.com/pod/show/what-is-the-story-of/episodes/--e3adb7g){:target="_blank" rel="noopener"}
 - [فصل ۱ - داستان نفت (۱۲): روزهای اول بعد از کودتای سوم اسفند ۱۲۹۹ و دولت سید ضیا](https://podcasters.spotify.com/pod/show/what-is-the-story-of/episodes/--e34rucb){:target="_blank" rel="noopener"}
-- [فصل ۱ - داستان نفت (۱۱): کودتای سوم اسفند ۱۲۹۹](https://podcasters.spotify.com/pod/show/what-is-the-story-of/episodes/--e3222j7){:target="_blank" rel="noopener"}
 
 ---
 

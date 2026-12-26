@@ -26,10 +26,9 @@ published: true
 رادیو پرچین؛ از والدین شنیدن، از کودکی اصیل گفتن به میزبانی زهرا محمدی، موسس مجموعه پرچین و فعال حوزه کودک
 
 ## تازه‌ترین قسمت‌ها
-
-- [یادگیری زبان دوم در کوکان](https://parcheenpodcast.podbean.com/e/%db%8c%d8%a7%d8%af%da%af%db%8c%d8%b1%db%8c-%d8%b2%d8%a8%d8%a7%d9%86-%d8%af%d9%88%d9%85-%d8%af%d8%b1-%da%a9%d9%88%da%a9%d8%a7%d9%86/){:target="_blank" rel="noopener"}
-- [بازیهای کودکی، ایده های بزرگسالی](https://parcheenpodcast.podbean.com/e/%d8%a8%d8%a7%d8%b2%db%8c%d9%87%d8%a7%db%8c-%da%a9%d9%88%d8%af%da%a9%db%8c%d8%8c%d8%a7%db%8c%d8%af%d9%87%d9%87%d8%a7%db%8c-%d8%a8/){:target="_blank" rel="noopener"}
-- [کودکی به یاد مانده (با حضور رضا کیانیان)](https://parcheenpodcast.podbean.com/e/%da%a9%d9%88%d8%af%da%a9%db%8c%d8%a8%d9%87-%db%8c%d8%a7%d8%af-%d9%85%d8%a7%d9%86%d8%af%d9%87%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d8%b1%d8%b6/){:target="_blank" rel="noopener"}
+- [کودکی به‌یادمانده | گفت‌وگو با استاد دکتر عین‌الدین صادق‌زاده، هنرمند خوش‌نویسی ایران](https://parcheenpodcast.podbean.com/e/%da%a9%d9%88%d8%af%da%a9%db%8c%d8%a8%d9%87%e2%80%8c%db%8c%d8%a7%d8%af%d9%85%d8%a7%d9%86%d8%af%d9%87%da%af%d9%81%d8%aa%e2%80%8c%d9%88/){:target="_blank" rel="noopener"}
+- [اپیزود جدید رادیو پرچین با حضور آقای ابوتراب](https://parcheenpodcast.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%ac%d8%af%db%8c%d8%af-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%be%d8%b1%da%86%db%8c%d9%86-%d8%a8/){:target="_blank" rel="noopener"}
+- [چرا کودکی، آینده را می سازد؟](https://parcheenpodcast.podbean.com/e/%da%86%d8%b1%d8%a7-%da%a9%d9%88%d8%af%da%a9%db%8c%d8%8c-%d8%a2%db%8c%d9%86%d8%af%d9%87-%d8%b1%d8%a7-%d9%85%db%8c-%d8%b3%d8%a7%d8%b2%d8%af%d8%9f/){:target="_blank" rel="noopener"}
 
 ---
 

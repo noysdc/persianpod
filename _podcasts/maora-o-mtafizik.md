@@ -26,10 +26,9 @@ published: true
 اینجا قراره بشنوید از دنیای فراماده و ارتباطش با جسم و دنیای فیزیکی...راههای خودشناسی و خودآگاهی و مراقبه و مدیتیشن به صورت صحیح و هرچیزی که همزمان روح و جسممون رو قویتر کنه و رشد بده....و اینکه دوست عزیزم روح و جسم با هم در ارتباطه ✌️برای لاغری ،بهبچد بیماری،روابط ،جذب ثروت و ...ما با هردوی اونها کار داریم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [جفت‌های روحی](https://anchor.fm/arezo-razmdideh/episodes/ep-e17bbdc){:target="_blank" rel="noopener"}
-- [هشدار علائم مسدود بودن چاکراها](https://anchor.fm/arezo-razmdideh/episodes/ep-e16urbl){:target="_blank" rel="noopener"}
-- [معجزه بخشش](https://anchor.fm/arezo-razmdideh/episodes/ep-e16tlvf){:target="_blank" rel="noopener"}
+- [جفت‌های روحی](https://podcasters.spotify.com/pod/show/arezo-razmdideh/episodes/ep-e17bbdc){:target="_blank" rel="noopener"}
+- [هشدار علائم مسدود بودن چاکراها](https://podcasters.spotify.com/pod/show/arezo-razmdideh/episodes/ep-e16urbl){:target="_blank" rel="noopener"}
+- [معجزه بخشش](https://podcasters.spotify.com/pod/show/arezo-razmdideh/episodes/ep-e16tlvf){:target="_blank" rel="noopener"}
 
 ---
 
