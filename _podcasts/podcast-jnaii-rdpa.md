@@ -26,8 +26,8 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [شکار و تاریکی.قسمت آخر](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/18cf2fcb-e1b6-476d-a2dc-fdc73d703889/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/2f11c171-3d24-431d-9fd2-4a6dd1a64b02/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۹](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۱۰](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4133684a-86f4-4814-99a8-e2db6582096a/play.mp3?v=2){:target="_blank" rel="noopener"}
 - [شکار و تاریکی.قسمت ۱۱](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d29d89a1-5b7e-4558-bfa4-5d7207b041b4/play.mp3?v=2){:target="_blank" rel="noopener"}
 
 ---
