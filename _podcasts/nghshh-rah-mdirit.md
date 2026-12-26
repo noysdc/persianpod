@@ -26,9 +26,9 @@ published: true
 نقشه راه مدیریت: جایی که اصول مدیریت از تئوری به عمل می‌رسد. هر هفته، یک بعد کلیدی مدیریت را عمیق اما فشرده کالبدشکافی می‌کنیم: از اصول بنیادین، تا ساختار و استراتژی سازمان‌ها، مدیریت منابع انسانی مبتنی بر استعداد و عملکرد، ارتباطات سازمانی، و خودمدیریتی رهبران. با نگاهی داده‌محور و تحلیلی، آنچه دیگران نمی‌بینند را می‌بینیم دانش استراتژیک و ابزار کاربردی برای تحول در رهبری شما. به یادگیری، رشد و رهبری در مسیر مدیریت ادامه بدید.
 
 ## تازه‌ترین قسمت‌ها
+- [Project Management | مدیریت پروژه](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/c6/b0/2d/d07b7743739ed5c53442f42f03.mp3){:target="_blank" rel="noopener"}
 - [Workplace Culture | فرهنگ سازمانی](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/2b/bb/4b/64f2e6477fbe1618d0d71c2e5d.mp3){:target="_blank" rel="noopener"}
 - [Building Support | جلب پشتیبانی](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/90/6f/51/f33d8b40829c3f45ce32a7232b.mp3){:target="_blank" rel="noopener"}
-- [Evolving Structures | ساختارهای در حال تحول](https://dts.podtrac.com/redirect.mp3/https://s3.castbox.fm/c0/2c/b6/112137469a929c1294d585a5ce.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
-- [-ماتاهاری؛ زیبایی، فریب و جاسوسی - بخش سوم](https://shows.acast.com/statusmarried/episodes/6b2be87783f1f99f64a1761c){:target="_blank" rel="noopener"}
-- [ماتاهاری؛ زیبایی، فریب و جاسوسی - بخش دوم](https://shows.acast.com/statusmarried/episodes/6b2be7df5b3ff3bf92b4db28){:target="_blank" rel="noopener"}
-- [-ماتاهاری؛ زیبایی، فریب و جاسوسی - بخش اول](https://shows.acast.com/statusmarried/episodes/6b2be71583f1f99f64a0904e){:target="_blank" rel="noopener"}
+- [عطشِ مهم بودن - بخش چهارم](https://shows.acast.com/statusmarried/episodes/6b2e5b73fb425084d842521d){:target="_blank" rel="noopener"}
+- [عطشِ مهم بودن - بخش سوم](https://shows.acast.com/statusmarried/episodes/6b2e59fe49f9b264587e11b0){:target="_blank" rel="noopener"}
+- [عطشِ مهم بودن - بخش دوم](https://shows.acast.com/statusmarried/episodes/6b2e598dfb425084d841e39f){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 کتاب‌هایی درباره‌ی پیچیدگی‌های دوست داشتن خوانش بهترین و پرفروشترین کتاب های 2026 نیویورک تایمز و آمازون 1. این کتاب منو یاد تو انداخت (This Book Made Me Think of You) | لیبی پیج | 2026 2. غریبه‌ها؛ داستان یک ازدواج | Strangers: A Memoir of Marriage | 2026 | Belle Burden 3. زنده ماندن بعد از باختن همه‌چیز | How to Survive Losing It All | 2026 | Lindsay Nicholson
 
 ## تازه‌ترین قسمت‌ها
+- [ین کتاب منو یاد تو انداخت - بخش بیست و ششم](https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/ff0df72d-0068-4d5d-bcb8-c2d371e998de/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [ین کتاب منو یاد تو انداخت - بخش بیست و پنجم](https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/b7e58afb-d6f2-4d62-a36b-819de6a51d06/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [این کتاب منو یاد تو انداخت - بخش بیست و چهارم](https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/0cb1ff77-5ab1-4078-b85d-8eb4e2b87b40/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [این کتاب منو یاد تو انداخت - بخش بیست و سوم](https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e175dd63-09d3-43f3-827f-406ff246b2d4/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [این کتاب منو یاد تو انداخت - بخش بیست ودوم](https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/d9f1fe40-06fc-4d16-a2fd-e06edf787ec9/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

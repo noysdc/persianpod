@@ -25,9 +25,9 @@ published: true
 سایت کودکان و مادران
 
 ## تازه‌ترین قسمت‌ها
+- [بازی آنلاین رنگ‌آمیزی و آموزش اعداد و رنگ‌ها به کودکان](https://www.istgahekoodak.ir/%d8%a8%d8%a7%d8%b2%db%8c-%d8%a2%d9%86%d9%84%d8%a7%db%8c%d9%86-%d8%b1%d9%86%da%af%d8%a2%d9%85%db%8c%d8%b2%db%8c-%d9%88-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%a7%d8%b9%d8%af%d8%a7%d8%af-%d9%88/){:target="_blank" rel="noopener"}
 - [زمستانِ مهربان؛ وقتی روزها سردتر می‌شوند و خانه‌ها گرم‌تر](https://www.istgahekoodak.ir/kind-winter-home-games-story-crafts/){:target="_blank" rel="noopener"}
 - [تاثیر قصه گفتن بر رشد کودک: چرا قصه‌گویی یکی از ارزشمندترین هدیه‌های والدین است؟](https://www.istgahekoodak.ir/impact-of-storytelling-on-child-development/){:target="_blank" rel="noopener"}
-- [خرس کوچولو و سایه‌های شب – داستانی درباره ترس از تاریکی](https://www.istgahekoodak.ir/child-afraid-of-darkness/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [هوشنگ ابتهاج | هرچند عمر در غم و حرمان گذاشتم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47ff9b76-721e-4cce-a5d8-a9af8a1eaad1/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [محمد صالح‌علا | امشب تمام عاشقان را دست به سر کن](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/179b94fc-f35f-4c0f-9550-1598b981db40/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [رضا براهنی | ستایش (دست‌هایی شبیه بوسه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/47672059-d191-4135-b6aa-1c1e3690d7a8/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [محمدعلی بهمنی | پر نقش‌تر از فرشِ دلم بافته‌ای نیست](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fb53c08e-a62b-4598-b55c-0d3f6a8548f4/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سیمین دانشور | در ستایش آزادی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/8d368f2f-f41c-445d-9000-5b46a0d964d1/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [یدالله رویایی | دریایی‌ها ۳۳](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/fa9f9498-5f79-4df2-8e1f-e39a74c140a5/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

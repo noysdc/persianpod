@@ -26,9 +26,9 @@ published: true
 آوای کتابک، بخشی از فعالیت‌های پایگاه ترویج خواندن کتابک است که کار خود را به مناسبت دوازده‌امین سالگرد راه‌اندازی این نهاد آغاز کرده است.
 
 ## تازه‌ترین قسمت‌ها
+- [هوگو و ژوزفین - بخش یازدهم، بدون هوگو، زندگی خیلی سخت است…](https://s3.castbox.fm/ab/78/16/09a8cc413fb5e616d8d4dc0979.mp3){:target="_blank" rel="noopener"}
 - [داستان «دوشیزه مالین» اثر برادران گریم](https://s3.castbox.fm/89/27/6d/da93324709af286c5173c7f085.mp3){:target="_blank" rel="noopener"}
 - [هوگو و ژوزفین - بخش دهم، یک روز در شهر](https://s3.castbox.fm/66/9c/8d/fcda2741cca712c07a65f7c2fd.mp3){:target="_blank" rel="noopener"}
-- [داستان «کلاغ» اثر برادران گریم](https://s3.castbox.fm/bc/89/9f/debd844a498e35146743fe2598.mp3){:target="_blank" rel="noopener"}
 
 ---
 

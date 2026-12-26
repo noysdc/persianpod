@@ -26,9 +26,9 @@ published: true
 آفتاب از شرق طلوع می‌کند این پادکست به مرور مطالب روزنامه پیرامون اتفاقات مهمی که در طول هفته گذشته منتشر شده می‌پردازد و با روزنامه‌نگارانی که این سوژه‌ها را پیگیری کرده‌اند مصاحبه می‌کند. با پادکست شرق شما از هیچ خبری جا نمی‌مانید.
 
 ## تازه‌ترین قسمت‌ها
+- [آخرین نسل کراواتی تلویزیون](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
 - [حمل‌ونقل تهران؛ اولویت‌های وارونه](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
 - [می‌خواهم مطبوعاتی بمانم](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
-- [کارهایم از «سقاخانه» جدا هستند](https://rss.audiyacreators.one/cmhwdczji8uh88pupi3tr){:target="_blank" rel="noopener"}
 
 ---
 
