@@ -27,7 +27,6 @@ published: true
 فلسفه به زبانی آشنا
 
 ## تازه‌ترین قسمت‌ها
-
 - [سه مغالطه - شماره 5](https://www.spreaker.com/episode/sh-mghalth-shmarh-5--74674822){:target="_blank" rel="noopener"}
 - [فلسفه اسلامی 2 - سهروردی](https://www.spreaker.com/episode/flsfh-aslamy-2-shrwrdy--72934351){:target="_blank" rel="noopener"}
 - [یک مقاله | آیا بچه دار شدن همیشه از نظر اخلاقی مجازه ؟](https://www.spreaker.com/episode/yk-mqalh-aya-bchh-dar-shdn-hmyshh-az-nzr-akhlaqy-mjazh--72934219){:target="_blank" rel="noopener"}

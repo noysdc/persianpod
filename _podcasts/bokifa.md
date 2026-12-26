@@ -26,8 +26,7 @@ published: true
 سلام به بوکی‌فا خوش اومدید -- جایی که با هم خلاصه‌ی بهترین کتاب‌های تاثیرگذار دنیا رو می‌شنویم -- به زبون ساده -- روان -- و کاربردی برای زندگی واقعی
 
 ## تازه‌ترین قسمت‌ها
-
-- [حال خوب: دیوید برنز](https://www.spreaker.com/episode/hal-khwb-dywyd-brnz--75009700){:target="_blank" rel="noopener"}
+- [حال خوب:  دیوید برنز](https://www.spreaker.com/episode/hal-khwb-dywyd-brnz--75009700){:target="_blank" rel="noopener"}
 - [کار عمیق: کارل نیوپورت](https://www.spreaker.com/episode/kar-myq-karl-nywpwrt--74831897){:target="_blank" rel="noopener"}
 - [هرگز سازش نکن: کریس واس](https://www.spreaker.com/episode/hrgz-sazsh-nkn-krys-was--71642753){:target="_blank" rel="noopener"}
 

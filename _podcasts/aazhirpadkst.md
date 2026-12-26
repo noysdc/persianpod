@@ -26,10 +26,9 @@ published: true
 آژیرپادکست مفتخر است با هدف تولید پادکست‌های آموزشی برای تکنسین‌های اورژانس پیش بیمارستانی گامی موثر در رشد و پویایی حوزه خط مقدم جبهه سلامت بردارد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پروتکل آفلاین مسمومیت با ارگانوفسفره](https://anchor.fm/azhirpodcast/episodes/ep-e19ntgd){:target="_blank" rel="noopener"}
-- [پروتکل آفلاین مسمومیت با اپیوم](https://anchor.fm/azhirpodcast/episodes/ep-e19ntaa){:target="_blank" rel="noopener"}
-- [پروتکل آفلاین هیپرترمی](https://anchor.fm/azhirpodcast/episodes/ep-e15jk95){:target="_blank" rel="noopener"}
+- [پروتکل آفلاین مسمومیت با ارگانوفسفره](https://podcasters.spotify.com/pod/show/azhirpodcast/episodes/ep-e19ntgd){:target="_blank" rel="noopener"}
+- [پروتکل آفلاین مسمومیت با اپیوم](https://podcasters.spotify.com/pod/show/azhirpodcast/episodes/ep-e19ntaa){:target="_blank" rel="noopener"}
+- [پروتکل آفلاین هیپرترمی](https://podcasters.spotify.com/pod/show/azhirpodcast/episodes/ep-e15jk95){:target="_blank" rel="noopener"}
 
 ---
 

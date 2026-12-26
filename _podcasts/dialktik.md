@@ -27,8 +27,7 @@ published: true
 هر هفته در قالب یک اپیزود حداکثر 15 دقیقه‌ای با من، رسول خردمندی همراه باشید تا به معرفی و بررسی کوتاه فیلم، سریال، کتاب و بازی‌های ویدیویی بپردازیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست دیالکتیک - فصل دوم قسمت ۵ (بررسی فصل سوم سریال پوست شیر)](https://shenoto.com/album/podcast/192578/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AF%DB%8C%D8%A7%D9%84%DA%A9%D8%AA%DB%8C%DA%A9%20-%20%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%82%D8%B3%D9%85%D8%AA%20%DB%B5%20(%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D9%81%D8%B5%D9%84%20%D8%B3%D9%88%D9%85%20%D8%B3%D8%B1%DB%8C%D8%A7%D9%84%20%D9%BE%D9%88%D8%B3%D8%AA%20%D8%B4%DB%8C%D8%B1)){:target="_blank" rel="noopener"}
+- [پادکست دیالکتیک - فصل دوم قسمت ۵ (بررسی فصل سوم سریال پوست شیر)](https://shenoto.com/album/podcast/192578/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AF%DB%8C%D8%A7%D9%84%DA%A9%D8%AA%DB%8C%DA%A9%20-%20%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%82%D8%B3%D9%85%D8%AA%20%DB%B5%20%28%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D9%81%D8%B5%D9%84%20%D8%B3%D9%88%D9%85%20%D8%B3%D8%B1%DB%8C%D8%A7%D9%84%20%D9%BE%D9%88%D8%B3%D8%AA%20%D8%B4%DB%8C%D8%B1%29){:target="_blank" rel="noopener"}
 - [پادکست دیالکتیک - فصل دوم قسمت چهارم](https://shenoto.com/album/podcast/166220/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AF%DB%8C%D8%A7%D9%84%DA%A9%D8%AA%DB%8C%DA%A9%20-%20%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%82%D8%B3%D9%85%D8%AA%20%DA%86%D9%87%D8%A7%D8%B1%D9%85){:target="_blank" rel="noopener"}
 - [پادکست دیالکتیک - فصل دوم قسمت سوم](https://shenoto.com/album/podcast/165410/%D9%BE%D8%A7%D8%AF%DA%A9%D8%B3%D8%AA%20%D8%AF%DB%8C%D8%A7%D9%84%DA%A9%D8%AA%DB%8C%DA%A9%20-%20%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%B3%D9%88%D9%85){:target="_blank" rel="noopener"}
 

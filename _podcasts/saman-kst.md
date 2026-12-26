@@ -26,7 +26,6 @@ published: true
 سامان کست پروژه‌ای برای ترویج سبک زندگی مالی است. پروژه‌ای که می‌کوشد اقتصاد و امورمالی روزمره را با زبانی ساده برای مخاطب بازگو کند
 
 ## تازه‌ترین قسمت‌ها
-
 - [مدیریت هزینه‌های زندگی در عصر تورم](https://podcasters.spotify.com/pod/show/jafar-takbiri/episodes/ep-e1dtkd9){:target="_blank" rel="noopener"}
 - [با تسهیلات، خانه خود را بساز...](https://podcasters.spotify.com/pod/show/jafar-takbiri/episodes/ep-e1cufpb){:target="_blank" rel="noopener"}
 - [با وام مسکن، تو فکر یک سقف باش](https://podcasters.spotify.com/pod/show/jafar-takbiri/episodes/ep-e1ckfdr){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 اینجا از فیزیک و اخترفیزیک میگویم و ارتباطش با انسان، عرفان، زمین و زندگی متن پادکست‌ها را در سایت nanaamashayekhi.ir بخوانید
 
 ## تازه‌ترین قسمت‌ها
-
 - [درتکاپوی انسان شدن: اپیزود ۱۲: جبر و اختیار (۲)](https://podcasters.spotify.com/pod/show/nanaa-mashayekhi/episodes/ep-e2d6fkt){:target="_blank" rel="noopener"}
 - [درتکاپوی انسان شدن/ اپیزود۱۱: جبر و اختیار(۱)](https://podcasters.spotify.com/pod/show/nanaa-mashayekhi/episodes/ep-e2bb92e){:target="_blank" rel="noopener"}
 - [درتکاپوی انسان شدن/ اپیزود ۱۰: رهایی از استرس و اضطراب با تئوری آشوب در فیزیک](https://podcasters.spotify.com/pod/show/nanaa-mashayekhi/episodes/ep-e27ioju){:target="_blank" rel="noopener"}

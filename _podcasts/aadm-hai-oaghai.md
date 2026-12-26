@@ -25,7 +25,6 @@ published: true
 داستان هایی واقعی از آدم های واقعی که هر روز از کنارمان، تیررس نگاه مان،و از میان افکارمان می گذرند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [داستان بخشش](https://podcasters.spotify.com/pod/show/mohsen-ghasemi3/episodes/ep-e1r6efo){:target="_blank" rel="noopener"}
 - [خماری شیرین](https://podcasters.spotify.com/pod/show/mohsen-ghasemi3/episodes/ep-e1kqqgf){:target="_blank" rel="noopener"}
 - [قسم](https://podcasters.spotify.com/pod/show/mohsen-ghasemi3/episodes/ep-e1j8e3e){:target="_blank" rel="noopener"}

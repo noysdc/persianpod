@@ -24,7 +24,6 @@ published: true
 # مهدی سرگزی's show
 
 ## تازه‌ترین قسمت‌ها
-
 - [تتتت](https://www.spreaker.com/user/10994876/8-AWJkys){:target="_blank" rel="noopener"}
 - [تشخ](https://www.spreaker.com/user/10994876/d){:target="_blank" rel="noopener"}
 - [هقالقلققلرقردقرقرقرقرقرقرررققررقدداادترت](https://www.spreaker.com/user/10994876/w){:target="_blank" rel="noopener"}

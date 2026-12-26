@@ -27,7 +27,6 @@ published: true
 هر هفته عناوین پربیننده ترین اخبار نشریه را بشنوید
 
 ## تازه‌ترین قسمت‌ها
-
 - [پربیننده ترین های 22 تا 29 آبان 1399](https://podcasters.spotify.com/pod/show/ghadirinews/episodes/22--29--1399-emohak){:target="_blank" rel="noopener"}
 - [پربیننده ترین های 1 تا 8 آبان 1399](https://podcasters.spotify.com/pod/show/ghadirinews/episodes/1--8--1399-elotal){:target="_blank" rel="noopener"}
 - [پربیننده ترین های 24 مهر تا 1 آبان 1399](https://podcasters.spotify.com/pod/show/ghadirinews/episodes/24---1--1399-elif2h){:target="_blank" rel="noopener"}

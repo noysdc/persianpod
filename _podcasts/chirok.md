@@ -27,10 +27,9 @@ published: true
 چیروک نقل دوباره داستان‌های عامیانه و شفاهی ایرانی است. چیروک در توییتر: https://twitter.com/chirook_podcast
 
 ## تازه‌ترین قسمت‌ها
-
-- [قصه دختر شهر هیچاهیچ](https://anchor.fm/chirook){:target="_blank" rel="noopener"}
-- [قصه آستر رویه رو نگه می‌داره](https://anchor.fm/chirook){:target="_blank" rel="noopener"}
-- قصه آستر رویه رو نگه می‌داره
+- [قصه دختر شهر هیچاهیچ](https://redcircle.com/shows/5db5c5e9-c508-4f5f-bbd1-a70a486d5321/episodes/84b9fe41-880a-4fde-baf8-e8e70589b538){:target="_blank" rel="noopener"}
+- [قصه آستر رویه رو نگه می‌داره](https://redcircle.com/shows/5db5c5e9-c508-4f5f-bbd1-a70a486d5321/episodes/820b6258-3584-48d0-8588-43122ffdb484){:target="_blank" rel="noopener"}
+- [قصه به دنبال بخت](https://anchor.fm/chirook/episodes/ep-ekicfg){:target="_blank" rel="noopener"}
 
 ---
 

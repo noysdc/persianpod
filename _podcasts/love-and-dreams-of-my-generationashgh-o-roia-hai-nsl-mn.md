@@ -27,7 +27,6 @@ published: true
 کتاب رمان نویسنده Sam Wishka Contact samwishka@gmail.com www.wishka.net
 
 ## تازه‌ترین قسمت‌ها
-
 - [عشق و رویاهای نسل من پاره آخر 17 از جلد اول](https://podcasters.spotify.com/pod/show/wishka-sam/episodes/17-e176k42){:target="_blank" rel="noopener"}
 - [عشق و رویاهای نسل من پاره ۱۶](https://podcasters.spotify.com/pod/show/wishka-sam/episodes/ep-e171bkq){:target="_blank" rel="noopener"}
 - [عشق و رویاهای نسل من پاره 15](https://podcasters.spotify.com/pod/show/wishka-sam/episodes/15-e16ti3i){:target="_blank" rel="noopener"}
