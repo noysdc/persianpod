@@ -27,9 +27,9 @@ published: true
 Welcome to Masty o Rasty "The Drunken Truth" podcast. In this show I tell some crazy, funny and tragic stories of my life as a nomadic artist and cultural miscreant. I sometimes even have guests who are brave enough to get as intoxicated as I am and delve into the taboo issues of our culture. Come on this ride as we shed light on the dark night of the soul.
 
 ## تازه‌ترین قسمت‌ها
+- [هنرمند به دنیا میای یا ساخته می‌شی؟](https://shows.acast.com/mastyorasty/episodes/6b300d036685b8be8d1749e2){:target="_blank" rel="noopener"}
 - [ونکوور، خوشبختی و همسر سنتی](https://shows.acast.com/mastyorasty/episodes/6b083407ae6c02a8688e80e0){:target="_blank" rel="noopener"}
 - [صبر، اعتیاد و انتخابات](https://shows.acast.com/mastyorasty/episodes/6aed6f243a774bc7317aedac){:target="_blank" rel="noopener"}
-- [کبوتر با کبوتر باز با باز](https://shows.acast.com/mastyorasty/episodes/6ac3cc736c844f245f879b6f){:target="_blank" rel="noopener"}
 
 ---
 
