@@ -12460,21 +12460,26 @@
     "status": "stopped"
   },
   "amroz-chh-rozih": {
-    "avg_gap_days": 20.9,
-    "avg_length": 98,
-    "episodes": 209,
-    "eps_365": 17,
-    "eps_90": 4,
+    "avg_gap_days": 21.1,
+    "avg_length": 102,
+    "episodes": 210,
+    "eps_365": 18,
+    "eps_90": 5,
     "first_at": "2023-06-16",
     "first_year": 1402,
-    "last": "1405/09/12",
-    "last_at": "2026-12-03T08:59:14Z",
-    "last_link": "https://pod.co/emroz-che-rozieh/2026-7",
-    "last_title": "روز جهانی زن 2026",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T07:40:49Z",
+    "last_link": "https://pod.co/emroz-che-rozieh/2026-8",
+    "last_title": "کریسمس 2026 - باتانگاس",
     "max_length": 293,
-    "median_length": 27,
+    "median_length": 29,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://downloads.pod.co/342612ba-c1ae-4001-98e8-170c47445009/ca333eaa-4fd6-4df3-aa7f-3ddc53b2c510.mp3",
+        "at": "2026-12-27T07:40:49Z",
+        "t": "کریسمس 2026 - باتانگاس"
+      },
       {
         "a": "https://downloads.pod.co/342612ba-c1ae-4001-98e8-170c47445009/0d8fcc3a-cf2c-455c-a953-4408f4dfd510.mp3",
         "at": "2026-12-03T08:59:14Z",
@@ -12511,14 +12516,14 @@
         "at": "2026-05-11T02:43:31Z",
         "i": "https://images.pod.co/WRgcXbHT8pS1xjpJIawXvL9OcoLfzUMBV73DQVDBlyo/resize:fill:1500:1500/plain/artwork/da878792-26a8-4806-883a-53169d5e4196/emroz-che-rozieh/2026-2-1778467414.jpg",
         "t": "روز جهانی مادر- 2026"
-      },
-      {
-        "a": "https://downloads.pod.co/342612ba-c1ae-4001-98e8-170c47445009/d9e822ae-0bf2-490d-acc6-b5416fa85531.mp3",
-        "at": "2026-04-07T21:51:49Z",
-        "t": "اعیاد مقدس 08- رستاخیز"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T07:40:49Z",
+        "link": "https://pod.co/emroz-che-rozieh/2026-8",
+        "title": "کریسمس 2026 - باتانگاس"
+      },
       {
         "at": "2026-12-03T08:59:14Z",
         "link": "https://pod.co/emroz-che-rozieh/2026-7",
@@ -12528,11 +12533,6 @@
         "at": "2026-11-19T03:33:32Z",
         "link": "https://persianworldradio.com/",
         "title": "روز جهانی کودک - بخش دوم 2026"
-      },
-      {
-        "at": "2026-11-19T03:15:13Z",
-        "link": "https://persianworldradio.com/",
-        "title": "روز جهانی کودک - بخش اول 2026"
       }
     ],
     "recent_30d": [
@@ -12547,7 +12547,7 @@
       0,
       0,
       3,
-      1
+      2
     ],
     "status": "active"
   },
@@ -153669,8 +153669,8 @@
       0,
       0,
       0,
-      12,
-      3
+      13,
+      2
     ],
     "status": "active"
   },
@@ -179782,7 +179782,7 @@
       }
     ],
     "recent_30d": [
-      14,
+      13,
       35,
       0,
       3,
