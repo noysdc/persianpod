@@ -327,3 +327,79 @@ status: تأییدشده
 در ارتفاعات یک کوه، نمی‌توانی چیزی جز خودِ واقعی‌ات باشی.
 <!-- /quote -->
 
+## ادامه‌ی گزیده‌های شکلتون از کتاب South
+
+<!-- quote
+id: shackleton-failed-object
+person: ارنست شکلتون
+category: شکست، تجربه، ماجراجویی، روایت
+kind: ترجمه
+source: South (1919)، پیشگفتار
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+در رسیدن به هدف اصلی ناکام ماندیم؛ اما داستان تلاش‌مان، داستانی از ماجراجویی و پایداری است.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-brotherhood-sea
+person: ارنست شکلتون
+category: دریا، همبستگی، انسانیت، سفر
+kind: ترجمه
+source: South (1919)، فصل یازدهم: نجات
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+در میان دریانوردان، برادری‌ای وجود دارد که در دل دریا شکل می‌گیرد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-ocean-mercy
+person: ارنست شکلتون
+category: دریا، طبیعت، بقا، ماجراجویی
+kind: ترجمه
+source: South (1919)، فصل نهم: سفر با قایق James Caird
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+اقیانوس راهش به روی همه باز است، اما به هیچ‌کس رحم نمی‌کند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-world-gone-mad
+person: ارنست شکلتون
+category: بازگشت، تجربه، جنگ، تاریخ
+kind: ترجمه
+source: South (1919)، فصل یازدهم: بازگشت به جهان پس از نزدیک به دو سال
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+ما به جهانی بازگشته بودیم که انگار از دل مرگ برخاسته و دیوانه شده بود.
+<!-- /quote -->
+
+## نویسندگان ایرانی؛ صداهای بیشتر
+
+<!-- quote
+id: simin-daneshvar-own-name
+person: سیمین دانشور
+category: هویت، استقلال، زنان، نویسندگی
+kind: متن اصلی
+source: گفت‌وگو با سیمین دانشور، رادیو زمانه (۲۰۱۲)
+source_url: https://www.radiozamaneh.com/41053/
+status: تأییدشده
+-->
+من همیشه سیمین دانشور باقی ماندم؛ هیچ‌گاه سیمین آل‌احمد نشدم.
+<!-- /quote -->
+
+<!-- quote
+id: shams-langroodi-daily-life
+person: شمس لنگرودی
+category: شعر، زندگی روزمره، هنر، جامعه
+kind: متن اصلی
+source: گفت‌وگو با شمس لنگرودی، رادیو زمانه (۲۰۲۲)
+source_url: https://www.radiozamaneh.com/747979/
+status: تأییدشده
+-->
+شعر با داشتن جوهر زندگی روزمره، می‌تواند نمایانگر زندگی واقعی ما باشد.
+<!-- /quote -->
+
