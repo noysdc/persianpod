@@ -18386,8 +18386,8 @@
       2,
       2,
       2,
-      2,
-      4
+      3,
+      3
     ],
     "status": "active"
   },
@@ -37614,12 +37614,12 @@
     "first_at": "2026-12-24",
     "first_year": 1405,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T14:34:00Z",
+    "last_at": "2026-12-27T15:11:00Z",
     "last_link": "https://www.dw.com/fa-ir/دادستان-بنگلادش-حسینه-در-صورت-بازگشت-فوراً-بازداشت-خواهد-شد/a-80301068?maca=per-rss-per-all_volltext-5613-xml-mrss",
     "last_title": "دادستان بنگلادش: حسینه در صورت بازگشت فوراً بازداشت خواهد شد",
     "recent": [
       {
-        "at": "2026-12-27T14:34:00Z",
+        "at": "2026-12-27T15:11:00Z",
         "link": "https://www.dw.com/fa-ir/دادستان-بنگلادش-حسینه-در-صورت-بازگشت-فوراً-بازداشت-خواهد-شد/a-80301068?maca=per-rss-per-all_volltext-5613-xml-mrss",
         "title": "دادستان بنگلادش: حسینه در صورت بازگشت فوراً بازداشت خواهد شد"
       },
@@ -61559,20 +61559,26 @@
   },
   "jnaii-khoani": {
     "avg_gap_days": 8.9,
-    "avg_length": 38,
-    "episodes": 72,
-    "eps_365": 41,
-    "eps_90": 4,
+    "avg_length": 37,
+    "episodes": 73,
+    "eps_365": 42,
+    "eps_90": 5,
     "first_at": "2025-02-22",
     "first_year": 1403,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T15:30:00Z",
-    "last_link": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/6f53d823-dc87-4c8b-a8d5-1670e7524c2a/play.mp3?v=1",
-    "last_title": "از مهدی سلحشور تا صلاح‌الدین جعفری | گفت‌وگو با سرباز زندان رجایی‌شهر",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T15:30:00Z",
+    "last_link": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/1394d2f8-0975-45c5-bf92-93e3063d49af/play.mp3?v=1",
+    "last_title": "شغال کرج | قاتل زنجیره‌ای زنان کرجی",
     "max_length": 72,
     "median_length": 27,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/1394d2f8-0975-45c5-bf92-93e3063d49af/play.mp3?v=1",
+        "at": "2026-12-27T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/1394d2f8-0975-45c5-bf92-93e3063d49af/artwork.jpg?v=2",
+        "t": "شغال کرج | قاتل زنجیره‌ای زنان کرجی"
+      },
       {
         "a": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/6f53d823-dc87-4c8b-a8d5-1670e7524c2a/play.mp3?v=1",
         "at": "2026-12-22T15:30:00Z",
@@ -61614,15 +61620,15 @@
         "at": "2026-08-29T12:58:10Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/e9ca1c94-bbee-4ae9-b13e-43ff0e4a0de3/artwork.jpg?v=2",
         "t": "ژن‌های ناجی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/4cadb0a2-36cf-4694-8fa2-3f76ec060f87/play.mp3?v=1",
-        "at": "2026-08-29T12:58:06Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/4cadb0a2-36cf-4694-8fa2-3f76ec060f87/artwork.jpg?v=2",
-        "t": "قتل شوهر برای لایک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T15:30:00Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/1394d2f8-0975-45c5-bf92-93e3063d49af/artwork.jpg?v=2",
+        "link": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/1394d2f8-0975-45c5-bf92-93e3063d49af/play.mp3?v=1",
+        "title": "شغال کرج | قاتل زنجیره‌ای زنان کرجی"
+      },
       {
         "at": "2026-12-22T15:30:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/6f53d823-dc87-4c8b-a8d5-1670e7524c2a/artwork.jpg?v=1",
@@ -61634,12 +61640,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/b1254b3b-c754-49c4-9344-c71fea03497a/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/b1254b3b-c754-49c4-9344-c71fea03497a/play.mp3?v=1",
         "title": "جنایتی هولناک در بانک کشاوزی همدان - قسمت دوم"
-      },
-      {
-        "at": "2026-12-15T15:30:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/07100f13-e369-4503-87c9-3749fb4fa28e/episodes/2ab9477e-bc91-4d91-bbc5-bc81a1cb8d1b/artwork.jpg?v=5",
-        "link": "https://play.rabt.host/podcast/07100f13-e369-4503-87c9-3749fb4fa28e/episode/2ab9477e-bc91-4d91-bbc5-bc81a1cb8d1b/play.mp3?v=3",
-        "title": "جنایتی هولناک در بانک کشاوزی همدان - قسمت اول"
       }
     ],
     "recent_30d": [
@@ -61654,7 +61654,7 @@
       0,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
@@ -109055,19 +109055,25 @@
   "podcast-almi-nksos": {
     "avg_gap_days": 1.0,
     "avg_length": 13,
-    "episodes": 68,
-    "eps_365": 32,
-    "eps_90": 32,
+    "episodes": 69,
+    "eps_365": 33,
+    "eps_90": 33,
     "first_at": "2025-05-04",
     "first_year": 1404,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T15:30:02Z",
-    "last_link": "https://www.spreaker.com/episode/68-myrath-gwsfnd-daly-shbyh-sazy-slwl-hay-bnyady-w-wyraysh-zhn--77228651",
-    "last_title": "۶۸— میراث گوسفند دالی؛ شبیه‌سازی، سلول‌های بنیادی و ویرایش ژن",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T15:30:02Z",
+    "last_link": "https://www.spreaker.com/episode/69-azmaysh-balyny-dstgah-hay-pzshky-hwsh-msnw-y-w-nzart-br-an--77230712",
+    "last_title": "۶۹— آزمایش بالینی دستگاه‌های پزشکی هوش مصنوعی و نظارت بر آن",
     "max_length": 28,
     "median_length": 11,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77230712/69_ai_medical_devices_real_world_test.mp3",
+        "at": "2026-12-27T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1957e9dad8ade768bde6be1980f00580.jpg",
+        "t": "۶۹— آزمایش بالینی دستگاه‌های پزشکی هوش مصنوعی و نظارت بر آن"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77228651/68_cloning_to_gene_editing_dolly.mp3",
         "at": "2026-12-26T15:30:02Z",
@@ -109109,15 +109115,15 @@
         "at": "2026-12-20T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8c046bc25598fe688c3961d150951827.jpg",
         "t": "۶۲— آیا هورمون‌درمانی یائسگی می‌تواند جلوی پیری مغز را بگیرد؟"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77011999/61_alphafold_claude_chatgpt_biology_skills.mp3",
-        "at": "2026-12-19T15:30:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f280b2bd2939e11c3887d35dce9e5180.jpg",
-        "t": "۶۱— آیا چت‌بات‌های عمومی واقعاً زیست‌شناسی پروتئین را می‌فهمند؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T15:30:02Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/1957e9dad8ade768bde6be1980f00580.jpg",
+        "link": "https://www.spreaker.com/episode/69-azmaysh-balyny-dstgah-hay-pzshky-hwsh-msnw-y-w-nzart-br-an--77230712",
+        "title": "۶۹— آزمایش بالینی دستگاه‌های پزشکی هوش مصنوعی و نظارت بر آن"
+      },
       {
         "at": "2026-12-26T15:30:02Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/80e9fce3405ab6f65dfe339dcaf97b5e.jpg",
@@ -109129,12 +109135,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8645ce7aefcde09eec3358fd0100c9f4.jpg",
         "link": "https://www.spreaker.com/episode/67-azmayshgah-khwdran-zhntyk-chalsh-nzart-ansany-w-aymny-zysty--77164260",
         "title": "۶۷— آزمایشگاه خودران ژنتیک؛ چالش نظارت انسانی و ایمنی زیستی"
-      },
-      {
-        "at": "2026-12-24T15:30:02Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/927b539dd8b164e6e058bae138ee2696.jpg",
-        "link": "https://www.spreaker.com/episode/66-rwan-pzshky-dqyq-w-shkhsy-sazy-drman-slamt-rwan-ba-abzarha-w-hwsh-msnw-y--77151784",
-        "title": "۶۶— روان‌پزشکی دقیق و شخصی‌سازی درمان سلامت روان با ابزارها و هوش مصنوعی"
       }
     ],
     "recent_30d": [
@@ -109148,7 +109148,7 @@
       0,
       0,
       0,
-      2,
+      3,
       30
     ],
     "status": "active"
@@ -137228,7 +137228,7 @@
     "avg_length": 23,
     "episodes": 24,
     "eps_365": 24,
-    "eps_90": 10,
+    "eps_90": 9,
     "first_at": "2026-09-25",
     "first_year": 1405,
     "last": "1405/07/22",
@@ -137317,8 +137317,8 @@
       0,
       0,
       0,
-      14,
-      10,
+      15,
+      9,
       0,
       0
     ],
@@ -164945,7 +164945,7 @@
     "avg_gap_days": 1.3,
     "avg_length": 11,
     "episodes": 87,
-    "eps_365": 8,
+    "eps_365": 7,
     "eps_90": 0,
     "first_at": "2025-09-05",
     "first_year": 1404,
@@ -171126,8 +171126,8 @@
       0,
       5,
       4,
-      4,
-      3
+      5,
+      2
     ],
     "status": "active"
   },
@@ -178548,7 +178548,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4382,
-    "eps_365": 747,
+    "eps_365": 746,
     "eps_90": 233,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -178624,8 +178624,8 @@
       0,
       0,
       8,
-      66,
-      92,
+      67,
+      91,
       99,
       90,
       70,
