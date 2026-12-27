@@ -182,15 +182,15 @@ status: تأییدشده
 <!-- /quote -->
 
 <!-- quote
-id: shackleton-sweeter-music
+id: shackleton-whistle-sweetest-music
 person: ارنست شکلتون
-category: امید، بازگشت، لحظه‌های سرنوشت‌ساز
+category: امید، بازگشت، سفر، لحظه‌های سرنوشت‌ساز
 kind: ترجمه
-source: South (1919)، فصل دهم: شنیدن سوت ایستگاه نهنگ‌گیری پس از عبور از کوهستان
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی؛ شنیدن سوت ایستگاه نهنگ‌گیری
 source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
 status: تأییدشده
 -->
-هیچ‌کدام از ما هرگز موسیقی‌ای شیرین‌تر از آن صدا نشنیده بود.
+هیچ‌کدام از ما هرگز موسیقی‌ای شیرین‌تر از آن سوت نشنیده بود.
 <!-- /quote -->
 
 <!-- quote
@@ -330,28 +330,17 @@ status: تأییدشده
 ## ادامه‌ی گزیده‌های شکلتون از کتاب South
 
 <!-- quote
-id: shackleton-failed-object
+id: shackleton-preface-failure-adventure
 person: ارنست شکلتون
-category: شکست، تجربه، ماجراجویی، روایت
+category: شکست، ماجراجویی، وفاداری، فداکاری
 kind: ترجمه
 source: South (1919)، پیشگفتار
 source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
 status: تأییدشده
 -->
-در رسیدن به هدف اصلی ناکام ماندیم؛ اما داستان تلاش‌مان، داستانی از ماجراجویی و پایداری است.
+در این کتاب، با وجود شکست در رسیدن به هدف، از روزهای دشوار، شب‌های تنهایی، تجربه‌های یگانه، عزم خلل‌ناپذیر، وفاداری و فداکاری سخن می‌گویم.
 <!-- /quote -->
 
-<!-- quote
-id: shackleton-brotherhood-sea
-person: ارنست شکلتون
-category: دریا، همبستگی، انسانیت، سفر
-kind: ترجمه
-source: South (1919)، فصل یازدهم: نجات
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-در میان دریانوردان، برادری‌ای وجود دارد که در دل دریا شکل می‌گیرد.
-<!-- /quote -->
 
 <!-- quote
 id: shackleton-ocean-mercy
@@ -365,115 +354,214 @@ status: تأییدشده
 اقیانوس راهش به روی همه باز است، اما به هیچ‌کس رحم نمی‌کند.
 <!-- /quote -->
 
-<!-- quote
-id: shackleton-world-gone-mad
-person: ارنست شکلتون
-category: بازگشت، تجربه، جنگ، تاریخ
-kind: ترجمه
-source: South (1919)، فصل یازدهم: بازگشت به جهان پس از نزدیک به دو سال
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-ما به جهانی بازگشته بودیم که انگار از دل مرگ برخاسته و دیوانه شده بود.
-<!-- /quote -->
 
 ## نویسندگان ایرانی؛ صداهای بیشتر
 
-<!-- quote
-id: simin-daneshvar-own-name
-person: سیمین دانشور
-category: هویت، استقلال، زنان، نویسندگی
-kind: متن اصلی
-source: گفت‌وگو با سیمین دانشور، رادیو زمانه (۲۰۱۲)
-source_url: https://www.radiozamaneh.com/41053/
-status: تأییدشده
--->
-من همیشه سیمین دانشور باقی ماندم؛ هیچ‌گاه سیمین آل‌احمد نشدم.
-<!-- /quote -->
 
-<!-- quote
-id: shams-langroodi-daily-life
-person: شمس لنگرودی
-category: شعر، زندگی روزمره، هنر، جامعه
-kind: متن اصلی
-source: گفت‌وگو با شمس لنگرودی، رادیو زمانه (۲۰۲۲)
-source_url: https://www.radiozamaneh.com/747979/
-status: تأییدشده
--->
-شعر با داشتن جوهر زندگی روزمره، می‌تواند نمایانگر زندگی واقعی ما باشد.
-<!-- /quote -->
 
 ## نویسندگان ایرانی معاصر؛ تجربه، تبعید و خیال
 
+## برتولت برشت
+
 <!-- quote
-id: goli-taraghi-born-storyteller
-person: گلی ترقی
-category: داستان‌نویسی، تخیل، زندگی، روایت
+id: brecht-dark-times-song
+person: برتولت برشت
+category: ادبیات، امید، تاریخ، مقاومت
 kind: ترجمه
-source: Between Two Worlds: An Interview with Goli Taraghi، Words Without Borders (2013)
-source_url: https://wordswithoutborders.org/read/article/2013-11/between-two-worlds-an-interview-with-goli-taraghi/
+source: To Those Born Later (An die Nachgeborenen)، بخش نخست؛ Svendborger Gedichte (1939)
+source_url: https://fphil.uniba.sk/fileadmin/fif/katedry_pracoviska/kgn/Bert_Brecht_An_die_Nachgeborenen.1939_01.pdf
 status: تأییدشده
 -->
-من قصه‌گو به دنیا آمده‌ام؛ اتفاق‌های معمولی و بی‌روح خسته‌ام می‌کنند، پس دوباره آن‌ها را می‌سازم.
+در روزگار تیره هم آواز خواهد بود؛ آوازی درباره‌ی خودِ روزگار تیره.
 <!-- /quote -->
 
 <!-- quote
-id: goli-taraghi-fantasy-dreams
-person: گلی ترقی
-category: تخیل، رؤیا، ادبیات، زندگی
+id: brecht-laughter-news
+person: برتولت برشت
+category: تاریخ، رنج انسانی، مسئولیت، ادبیات
 kind: ترجمه
-source: Between Two Worlds: An Interview with Goli Taraghi، Words Without Borders (2013)
-source_url: https://wordswithoutborders.org/read/article/2013-11/between-two-worlds-an-interview-with-goli-taraghi/
+source: To Those Born Later (An die Nachgeborenen)، بخش نخست (1939)
+source_url: https://fphil.uniba.sk/fileadmin/fif/katedry_pracoviska/kgn/Bert_Brecht_An_die_Nachgeborenen.1939_01.pdf
 status: تأییدشده
 -->
-ما به خیال و رؤیا نیاز داریم.
+آن‌که می‌خندد، هنوز خبر هولناک را نشنیده است.
 <!-- /quote -->
 
 <!-- quote
-id: boochani-literary-language
-person: بهروز بوچانی
-category: ادبیات، زبان، مقاومت، تجربه
+id: brecht-book-weapon
+person: برتولت برشت
+category: یادگیری، دانش، آگاهی، قدرت
 kind: ترجمه
-source: گفت‌وگوی بهروز بوچانی در مراسم انتشار No Friend but the Mountains، دانشگاه نیوساوث‌ولز (2018)
-source_url: https://www.unsw.edu.au/newsroom/news/2018/08/detainee-behrouz-boochani-s-book-defies-the-confines-of-manus-is
+source: In Praise of Learning (Lob des Lernens)، سروده برای نمایشنامه‌ی Mother (1935)
+source_url: https://briqjournal.com/en/articles/in-praise-of-learning/
 status: تأییدشده
 -->
-فکر می‌کنم فقط با زبان ادبی می‌توان زندگی و وضعیت ما را فهمید.
+ای گرسنه، دستت را به سوی کتاب دراز کن؛ کتاب یک سلاح است.
 <!-- /quote -->
 
+## بیل گیتس
+
 <!-- quote
-id: boochani-words-power
-person: بهروز بوچانی
-category: آزادی، نوشتن، مقاومت، امید
+id: gates-success-bad-teacher
+person: بیل گیتس
+category: یادگیری، شکست، موفقیت، کسب‌وکار
 kind: ترجمه
-source: گزارش ABC News درباره‌ی بهروز بوچانی (2019)، نقل از سخنرانی ضبط‌شده‌ی او
-source_url: https://www.abc.net.au/news/2019-04-01/behrouz-boochani-how-refugee-challenged-system-with-words/10799884
+source: The Road Ahead (1995)، فصل سوم
+source_url: https://www.gatesnotes.com/books/books-i-wrote/reader
 status: تأییدشده
 -->
-من واقعاً باور دارم کلمات از حصارهای اینجا قدرتمندترند.
+موفقیت معلم بدی است؛ آدم‌های باهوش را وسوسه می‌کند که فکر کنند شکست‌ناپذیرند.
 <!-- /quote -->
 
 <!-- quote
-id: golshiri-writing-raw-material
-person: هوشنگ گلشیری
-category: نویسندگی، یادداشت، خلاقیت، فرایند هنری
-kind: متن اصلی
-source: یادداشت هوشنگ گلشیری پس از قتل‌های سیاسی ۱۳۷۷، بازنشر آسو و رادیو زمانه
-source_url: https://www.aasoo.org/fa/articles/3683
+id: gates-unhappy-customers-learning
+person: بیل گیتس
+category: یادگیری، بازخورد، کار، پیشرفت
+kind: ترجمه
+source: Business @ the Speed of Thought (1999)، فصل «Embrace Bad News»
+source_url: https://quote.org/quote/your-most-unhappy-customers-are-your-greatest-130228
 status: تأییدشده
 -->
-این تنها یادداشتی است، ماده‌ی خامی که باید با همه‌ی آن اعماق ترکیب شود.
+ناراضی‌ترین مشتریان، بزرگ‌ترین منبع یادگیری شما هستند.
+<!-- /quote -->
+
+## یوال نوح هراری
+
+<!-- quote
+id: harari-storytelling-animals
+person: یوال نوح هراری
+category: تاریخ، روایت، انسان، تخیل
+kind: ترجمه
+source: TED Talk: What Explains the Rise of Humans? (2015)، متن پیاده‌شده‌ی سخنرانی
+source_url: https://www.ted.com/talks/yuval_noah_harari_what_explains_the_rise_of_humans?view=transcript
+status: تأییدشده
+-->
+انسان‌ها حیواناتی قصه‌گو هستند.
 <!-- /quote -->
 
 <!-- quote
-id: simin-daneshvar-literature-earth
-person: سیمین دانشور
-category: ادبیات، جامعه، نویسندگی، ریشه‌ها
-kind: متن اصلی
-source: گفت‌وگو با سیمین دانشور، رادیو زمانه (۲۰۱۲)
-source_url: https://www.radiozamaneh.com/41053/
+id: harari-shared-stories
+person: یوال نوح هراری
+category: تاریخ، جامعه، همکاری، باور
+kind: ترجمه
+source: گفت‌وگوی Harari با RUSI (2018)، متن کامل نشست
+source_url: https://www.ynharari.com/wp-content/uploads/2018/12/20181113-RUSI-Harari_Discussion_TRANSCRIPT.pdf
 status: تأییدشده
 -->
-ادبیات گلِ خاکی است که در آن می‌روید.
+پایه‌ی همکاری انسانی در مقیاس بزرگ، باور به داستان‌های مشترک است.
+<!-- /quote -->
+
+## ویکتور فرانکل
+
+<!-- quote
+id: frankl-meaning-suffering
+person: ویکتور فرانکل
+category: معنا، رنج، زندگی، تاب‌آوری
+kind: ترجمه
+source: Man's Search for Meaning (1946؛ ترجمه‌ی انگلیسی 1959)، بخش «The Meaning of Suffering»
+source_url: https://www.pbs.org/wgbh/questionofgod/voices/frankl.html
+status: تأییدشده
+-->
+اگر زندگی معنایی داشته باشد، رنج هم باید معنایی داشته باشد.
+<!-- /quote -->
+
+<!-- quote
+id: frankl-change-ourselves
+person: ویکتور فرانکل
+category: معنا، انتخاب، رنج، مسئولیت
+kind: ترجمه
+source: Man's Search for Meaning، بخش «The Meaning of Suffering»
+source_url: https://cpcglobal.org/publications/Man%20Search%20For%20Meaning.pdf
+status: تأییدشده
+-->
+وقتی دیگر نمی‌توانیم وضعیتی را تغییر دهیم، از ما خواسته می‌شود خودمان را تغییر دهیم.
+<!-- /quote -->
+
+## هانا آرنت
+
+<!-- quote
+id: arendt-writing-understanding
+person: هانا آرنت
+category: اندیشه، نوشتن، شناخت، فلسفه
+kind: ترجمه
+source: گفت‌وگوی تلویزیونی با گونتر گاوس، برنامه‌ی Zur Person (1964)
+source_url: https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-105
+status: تأییدشده
+-->
+نوشتن بخشی از فرایند فهمیدن است.
+<!-- /quote -->
+
+<!-- quote
+id: arendt-i-want-to-understand
+person: هانا آرنت
+category: اندیشه، شناخت، زندگی، نوشتن
+kind: ترجمه
+source: گفت‌وگوی تلویزیونی با گونتر گاوس، برنامه‌ی Zur Person (1964)
+source_url: https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-105
+status: تأییدشده
+-->
+من نمی‌خواهم تأثیرگذار باشم؛ می‌خواهم بفهمم.
+<!-- /quote -->
+
+## ادامه‌ی گزیده‌های دقیق از South شکلتون
+
+<!-- quote
+id: shackleton-ocean-open-mercy-none
+person: ارنست شکلتون
+category: دریا، طبیعت، بقا، ماجراجویی
+kind: ترجمه
+source: South (1919)، فصل نهم: سفر قایق James Caird، بند مربوط به روزهای میانی سفر
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+اقیانوس به روی همه گشوده است و به هیچ‌کس رحم نمی‌کند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-odds-winning-through
+person: ارنست شکلتون
+category: امید، استقامت، بقا، ماجراجویی
+kind: ترجمه
+source: South (1919)، فصل نهم: سفر قایق James Caird
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+احتمال‌ها علیه ما بود، اما داشتیم از دلشان عبور می‌کردیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-work-accomplished
+person: ارنست شکلتون
+category: تلاش، امید، موفقیت، سفر
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+درد و رنج و گرسنگی و خستگی، همه به گذشته‌ای دور تعلق داشتند؛ آنچه مانده بود، رضایت عمیقِ حاصل از به پایان رساندن کار بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-seen-god-nature
+person: ارنست شکلتون
+category: طبیعت، معنا، تجربه، ماجراجویی
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+خدا را در شکوهش دیده بودیم و به نغمه‌ای گوش سپرده بودیم که طبیعت می‌سراید.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-all-safe-all-well
+person: ارنست شکلتون
+category: رهبری، وفاداری، نجات، امید
+kind: ترجمه
+source: South (1919)، فصل دوازدهم: نجات گروه در جزیره‌ی فیل؛ نقل از فرانک وایلد
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+«همه سالم‌اند، همه حالشان خوب است.»
 <!-- /quote -->
 
