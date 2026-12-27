@@ -524,3 +524,45 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: اگر یکی از آن موج‌های غول‌آسا به عرشه می‌رسید، در یک لحظه همه‌چیز را با خود می‌برد؛ اما فرام اجازه‌ی چنین گستاخی‌ای را به دریا نمی‌داد.
 - منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
 - متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### فریتیوف نانسن — `nansen-last-step-resolution`
+- اصل انگلیسی: “The last step over the bridge of resolution has now been taken.”
+- ترجمه: آخرین قدم را از پلِ تصمیم و عزم هم برداشتیم.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-serious-matter-life-death`
+- اصل انگلیسی: “It was a serious matter—a matter of life or death—this one must not conceal from one’s self.”
+- ترجمه: موضوع جدی‌ای بود؛ مسئله‌ی مرگ و زندگی. آدم نباید این واقعیت را از خودش پنهان کند.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-only-one-road`
+- اصل انگلیسی: “But there is only one road, and that lies straight ahead, right through, be it land or sea, be it smooth or rough, be it mere ice or ice and water.”
+- ترجمه: اما فقط یک راه وجود دارد: مستقیم به جلو، از دل مسیر؛ چه خشکی باشد چه دریا، چه هموار باشد چه ناهموار، چه یخ باشد چه آب و یخ.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-believe-get-through`
+- اصل انگلیسی: “And I cannot but believe that we must get through, even if we should meet with the worst.”
+- ترجمه: با این همه، نمی‌توانم باور نداشته باشم که باید از این مسیر عبور کنیم؛ حتی اگر با بدترین شرایط روبه‌رو شویم.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-mile-by-mile`
+- اصل انگلیسی: “We press laboriously onward mile by mile; and meanwhile, perhaps, the drift of the ice is carrying us westward out to sea, beyond the land we are striving for.”
+- ترجمه: با زحمت، مایل به مایل پیش می‌رفتیم؛ و هم‌زمان شاید جریان یخ ما را به سوی غرب، به دل دریا و دور از خشکی‌ای می‌برد که برای رسیدن به آن تلاش می‌کردیم.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-slow-backward`
+- اصل انگلیسی: “The only thing that kept our spirits up was the knowledge that, if we were going backward, it was slowly, sometimes very slowly, indeed.”
+- ترجمه: تنها چیزی که روحیه‌مان را حفظ می‌کرد این بود که اگر هم عقب می‌رفتیم، دست‌کم آهسته عقب می‌رفتیم؛ گاهی بسیار آهسته.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-free-return`
+- اصل انگلیسی: “We were free! Behind us lay three years of work and hardships, with their burden of sad thought during the long nights, before us life and reunion with all those who were dear to us.”
+- ترجمه: آزاد شده بودیم! سه سال کار و سختی، با تمام اندوه شب‌های طولانی، پشت سرمان بود؛ و پیش رویمان زندگی و دیدار دوباره‌ی عزیزانمان.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
