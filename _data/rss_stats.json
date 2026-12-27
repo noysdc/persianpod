@@ -6909,21 +6909,27 @@
     "status": "active"
   },
   "afsanh-hai-khn-parsi": {
-    "avg_gap_days": 3.0,
+    "avg_gap_days": 3.1,
     "avg_length": 7,
-    "episodes": 41,
-    "eps_365": 41,
-    "eps_90": 19,
+    "episodes": 42,
+    "eps_365": 42,
+    "eps_90": 20,
     "first_at": "2026-08-21",
     "first_year": 1405,
-    "last": "1405/09/28",
-    "last_at": "2026-12-19T14:56:10Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3ujn1k",
-    "last_title": "شاهنامه کودکانه | قسمت شانزدهم | رُستَم و اَفراسیاب",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T19:54:58Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3v6781",
+    "last_title": "کلیله‌ودمنه کودکانه | قسمت هجدهم | گربه و موش",
     "max_length": 11,
     "median_length": 6,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/1165b1438/podcast/play/132373185/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F53b8b599-a7a5-94f7-97b6-a001a44215d9.mp3",
+        "at": "2026-12-27T19:54:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1798401304934-2454d643c9b2d.jpg",
+        "t": "کلیله‌ودمنه کودکانه | قسمت هجدهم | گربه و موش"
+      },
       {
         "a": "https://anchor.fm/s/1165b1438/podcast/play/131766772/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F1c988457-fb5d-9880-27f6-5e4a2ba2465c.mp3",
         "at": "2026-12-19T14:56:10Z",
@@ -6965,15 +6971,15 @@
         "at": "2026-11-21T16:20:25Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1795278033095-9398b599715b8.jpg",
         "t": "شاهنامه کودکانه | قسمت سیزدهم | تولد رستم"
-      },
-      {
-        "a": "https://anchor.fm/s/1165b1438/podcast/play/129539830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2F3831a313-2f54-f19d-dcbf-9f883a918a27.mp3",
-        "at": "2026-11-16T12:07:21Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1794830871271-16946b5ebe26d.jpg",
-        "t": "کلیله و دمنه کودکانه | قسمت چهاردهم | بوم و زاغ (۲)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T19:54:58Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1798401304934-2454d643c9b2d.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3v6781",
+        "title": "کلیله‌ودمنه کودکانه | قسمت هجدهم | گربه و موش"
+      },
       {
         "at": "2026-12-19T14:56:10Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1797692180996-eb5000eb24498.jpg",
@@ -6985,12 +6991,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1797691737483-4cbbea1ac02b5.jpg",
         "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3ujmp0",
         "title": "کلیله‌ودمنه کودکانه | قسمت هفدهم | بوزینه و لاک‌پشت"
-      },
-      {
-        "at": "2026-12-06T14:28:27Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46600350/46600350-1796567316523-1ca35c19d39be.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3tls74",
-        "title": "شاهنامه کودکانه | قسمت پانزدهم | رُستَم و کَی‌قُباد"
       }
     ],
     "recent_30d": [
@@ -7005,7 +7005,7 @@
       12,
       5,
       9,
-      5
+      6
     ],
     "status": "active"
   },
@@ -37718,10 +37718,15 @@
     "first_at": "2026-12-25",
     "first_year": 1405,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T18:11:00Z",
-    "last_link": "https://www.dw.com/fa-ir/کشتار-دی-ماه؛-شکایت-هرانا-از-مقامات-ایران-به-دستگاه-قضایی-آلمان/a-80301725?maca=per-rss-per-all_volltext-5613-xml-mrss",
-    "last_title": "کشتار دی ماه؛ شکایت هرانا از مقامات ایران به دستگاه قضایی آلمان",
+    "last_at": "2026-12-27T19:52:00Z",
+    "last_link": "https://www.dw.com/fa-ir/بسنت-ایران-در-سال-۲۰۲۷-نمی‌تواند-گروه‌های-نیابتی‌اش-را-تامین-مالی-کند/live-80299434?maca=per-rss-per-all_volltext-5613-xml-mrss",
+    "last_title": "بسنت: ایران در سال ۲۰۲۷ نمی‌تواند گروه‌های نیابتی‌اش را تامین مالی کند",
     "recent": [
+      {
+        "at": "2026-12-27T19:52:00Z",
+        "link": "https://www.dw.com/fa-ir/بسنت-ایران-در-سال-۲۰۲۷-نمی‌تواند-گروه‌های-نیابتی‌اش-را-تامین-مالی-کند/live-80299434?maca=per-rss-per-all_volltext-5613-xml-mrss",
+        "title": "بسنت: ایران در سال ۲۰۲۷ نمی‌تواند گروه‌های نیابتی‌اش را تامین مالی کند"
+      },
       {
         "at": "2026-12-27T18:11:00Z",
         "link": "https://www.dw.com/fa-ir/کشتار-دی-ماه؛-شکایت-هرانا-از-مقامات-ایران-به-دستگاه-قضایی-آلمان/a-80301725?maca=per-rss-per-all_volltext-5613-xml-mrss",
@@ -37731,11 +37736,6 @@
         "at": "2026-12-27T16:15:00Z",
         "link": "https://www.dw.com/fa-ir/هشدار-درباره-طرح‌های-مسکو-علیه-مدیران-صنایع-تسلیحاتی-اروپا/a-80301306?maca=per-rss-per-all_volltext-5613-xml-mrss",
         "title": "هشدار درباره طرح‌های مسکو علیه مدیران صنایع تسلیحاتی اروپا"
-      },
-      {
-        "at": "2026-12-27T15:11:00Z",
-        "link": "https://www.dw.com/fa-ir/دادستان-بنگلادش-حسینه-در-صورت-بازگشت-فوراً-بازداشت-خواهد-شد/a-80301068?maca=per-rss-per-all_volltext-5613-xml-mrss",
-        "title": "دادستان بنگلادش: حسینه در صورت بازگشت فوراً بازداشت خواهد شد"
       }
     ],
     "recent_30d": [
@@ -152121,8 +152121,8 @@
       9,
       6,
       0,
-      15,
-      20,
+      16,
+      19,
       6,
       8,
       0,
