@@ -1293,3 +1293,51 @@ status: تأییدشده
 -->
 مهربانی‌شان برای همیشه در خاطرم زنده می‌ماند. اگر کسی دلیلی داشته باشد که در روزهای تاریک سپاسگزار یاری دیگران باشد، آن شخص منم.
 <!-- /quote -->
+
+<!-- quote
+id: shackleton-always-lead-on-diary
+person: ارنست شکلتون
+category: رهبری، مسئولیت، خستگی، استقامت
+kind: ترجمه
+source: یادداشت روزانه‌ی ۲ ژانویه ۱۹۲۲ در سفر Quest؛ بازنشر در Shackleton's Last Voyage (1923)، نوشته‌ی Frank Wild؛ انتساب دفتر روزانه به شکلتون در فهرست Wellcome و نسخه‌ی تصویری دفتر نزد Scott Polar Research Institute تأیید شده است.
+source_url: https://www.gutenberg.org/files/58973/58973-h/58973-h.htm
+status: تأییدشده
+-->
+پیر و خسته می‌شوم، اما باید همچنان پیش بروم و رهبری کنم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-lone-star-diary
+person: ارنست شکلتون
+category: طبیعت، خاطره، سفر، پایان
+kind: ترجمه
+source: آخرین یادداشت روزانه‌ی شکلتون، ۴ ژانویه ۱۹۲۲، روی عرشه‌ی Quest در Grytviken؛ تصویر دست‌نوشته در Wellcome Collection، اصل دفتر نزد Scott Polar Research Institute.
+source_url: https://wellcomecollection.org/works/jy6fce6z
+status: تأییدشده
+-->
+در گرگ‌ومیشِ رو به تاریکی، دیدم ستاره‌ای تنها، چون گوهری، بالای خلیج شناور است.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-men-good-expedition-recording
+person: ارنست شکلتون
+category: کار گروهی، رهبری، فداکاری، اکتشاف
+kind: ترجمه
+source: سخنرانی ضبط‌شده‌ی My South Polar Expedition، دیکته‌شده در ۳۰ مارس؛ ضبط تجاری ادیسون، تاریخ‌گذاری NFSA به ۱۹۱۰. متن پیاده‌شده در آرشیو ملی فیلم و صدای استرالیا (NFSA/ASO).
+source_url: https://aso.gov.au/titles/spoken-word/my-south-polar-expedition/clip1/
+status: تأییدشده
+-->
+در تمام این مسیر، گروهی از مردان یاری‌ام کردند که به خودشان فکر نمی‌کردند و تنها خیرِ مأموریت برایشان مهم بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-returned-no-human-life-lost
+person: ارنست شکلتون
+category: بقا، اکتشاف، کار گروهی، دستاورد علمی
+kind: ترجمه
+source: سخنرانی ضبط‌شده‌ی My South Polar Expedition، دیکته‌شده در ۳۰ مارس؛ ضبط ادیسون، تاریخ‌گذاری NFSA به ۱۹۱۰. متن پیاده‌شده در آرشیو ملی فیلم و صدای استرالیا (NFSA/ASO).
+source_url: https://aso.gov.au/titles/spoken-word/my-south-polar-expedition/clip1/
+status: تأییدشده
+-->
+این‌گونه پیش رفتیم و بازگشتیم؛ کاری انجام داده بودیم که برای علم دستاوردهای بزرگی داشت و برای نخستین بار، بی‌آنکه حتی یک نفر از جان‌مان را از دست بدهیم، بازگشتیم.
+<!-- /quote -->
