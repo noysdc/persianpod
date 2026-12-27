@@ -1557,3 +1557,99 @@ status: تأییدشده
 -->
 آزاد شده بودیم! سه سال کار و سختی، با تمام اندوه شب‌های طولانی، پشت سرمان بود؛ و پیش رویمان زندگی و دیدار دوباره‌ی عزیزانمان.
 <!-- /quote -->
+
+<!-- quote
+id: scott-crevasse-steps
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+این‌ها را در چادر می‌نویسم و منتظرم مه کنار برود؛ انتظار طاقت‌فرسایی است، چون در خطرناک‌ترین منطقه‌ی شکاف‌های یخی هستیم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-which-step-gives-way
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+چون نفر اولم، اولین شانس هم با من است؛ و واقعاً هیجان‌انگیز است که ندانی کدام قدم زیر پایت خالی خواهد شد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-hardest-month
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+فکر نمی‌کنم انسانی تا به حال ماهی به سختی ماهی را که ما پشت سر گذاشتیم، از سر گذرانده باشد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-not-afraid-end
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+اصلاً از پایان نمی‌ترسم؛ فقط دلم می‌گیرد که دیگر فرصت آن لذت‌های ساده‌ای را نخواهم داشت که برای روزهای آینده، در راه‌پیمایی‌های طولانی‌مان، در ذهن داشتم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-songs-in-tent
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+در وضعیتی ناامیدکننده‌ایم؛ پاهایمان یخ زده، سوخت نداریم و تا آذوقه راه زیادی مانده است. بااین‌حال، اگر در چادرمان بودی دلت گرم می‌شد؛ آوازهایمان و گفت‌وگوی شادمانه‌مان را می‌شنیدی درباره‌ی کارهایی که وقتی به هات پوینت برسیم انجام خواهیم داد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-die-like-gentlemen
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+اما ما به قطب رسیده‌ایم و مثل جنتلمن‌ها خواهیم مرد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-face-it-like-men
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+در نهایت، اگر نه با گرفتارشدن در چنین وضعی، دست‌کم با مردانه روبه‌رو شدن با آن، برای هم‌وطنانمان الگوی خوبی به جا می‌گذاریم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-pleasure-good-men
+person: رابرت فالکن اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+بزرگ‌ترین مایه‌ی خوشحالی‌ام این است که در سفر جنوبی، مردانی چون باوِرز و افسر ارشد ایوانز را در کنار خود دارم.
+<!-- /quote -->
