@@ -722,3 +722,51 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: نباید اجازه می‌دادند بیش از توانشان کار کنند.
 - منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### ایزابلا برد — `bird-critical-day`
+- اصل انگلیسی: “It was the most critical day of my journey.”
+- ترجمه: آن روز، بحرانی‌ترین روز سفرم بود.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-frozen-hungry`
+- اصل انگلیسی: “To confess the truth, I was cold, for my boots and stockings had frozen on my feet, and I was hungry too, having eaten nothing but raisins for fourteen hours.”
+- ترجمه: راستش را بخواهی، سردم بود؛ چکمه و جوراب‌هایم به پاهایم یخ زده بودند و گرسنه هم بودم، چون چهارده ساعت جز کشمش چیزی نخورده بودم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-never-felt-like-it`
+- اصل انگلیسی: “I never saw or felt the like of it.”
+- ترجمه: هرگز چیزی شبیه آن ندیده و تجربه نکرده بودم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-footprints-in-snow`
+- اصل انگلیسی: “How I found my way I shall never know, for the only marks on the snow were occasional footprints of a man, and I had no means of knowing whether they led in the direction I ought to take.”
+- ترجمه: هیچ‌وقت نخواهم فهمید چطور راه را پیدا کردم؛ تنها نشانه‌ها روی برف، ردپاهای پراکنده‌ی یک مرد بود و هیچ راهی نداشتم بفهمم به همان سمتی می‌روند که باید بروم یا نه.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-shake-fears`
+- اصل انگلیسی: “I was mountaineer enough to shake these fears off and keep up my spirits, but I knew how many had perished on the prairie in similar storms.”
+- ترجمه: آن‌قدر کوه‌نورد بودم که این ترس‌ها را کنار بزنم و روحیه‌ام را حفظ کنم؛ اما می‌دانستم چه تعداد آدم در طوفان‌هایی مشابه، در دشت جان باخته‌اند.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-snow-blinding-storm`
+- اصل انگلیسی: “I could only see a very short distance anywhere; the drifts were often two feet deep, and only now and then, through the blinding whirl, I caught a glimpse of snow through which withered sunflowers did not protrude, and then I knew that I was on the track.”
+- ترجمه: هیچ‌جا را دورتر از چند قدم نمی‌دیدم؛ توده‌های برف گاهی تا زانو می‌رسیدند و فقط گاه‌به‌گاه، از میان گردباد کورکننده، برفی را می‌دیدم که گل‌های آفتابگردان خشک از آن بیرون نزده بودند؛ همان‌وقت می‌فهمیدم هنوز روی مسیرم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-suppose-fears`
+- اصل انگلیسی: “I often thought, 'Suppose I am going south instead of east? Suppose Birdie should fail? Suppose it should grow quite dark?'”
+- ترجمه: مدام با خودم فکر می‌کردم: اگر به‌جای شرق، به جنوب بروم چه؟ اگر بردی از پا بیفتد چه؟ اگر هوا کاملاً تاریک شود چه؟
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-hold-on-lights`
+- اصل انگلیسی: “Not a quarter of an hour after I had wondered how long I could hold on I saw, to my surprise, close to me, half-smothered in snow, the scattered houses and blessed lights of Longmount.”
+- ترجمه: کمتر از یک ربع ساعت از وقتی که با خودم فکر کرده بودم تا کی می‌توانم دوام بیاورم نگذشته بود که با شگفتی، خانه‌های پراکنده و چراغ‌های نجات‌بخش لانگ‌مانت را دیدم؛ نزدیکم بودند و نیمه‌زیر برف پنهان.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
