@@ -15,4 +15,5 @@ permalink: /words/
   </div>
   <p class="pp-words-archive-status" data-pp-words-results aria-live="polite">در حال بارگذاری جمله‌ها…</p>
   <div class="pp-words-list" data-pp-words-list></div>
+  <button class="pp-words-more" type="button" data-pp-words-more hidden>نمایش جمله‌های بیشتر</button>
 </section>
