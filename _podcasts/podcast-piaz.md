@@ -26,7 +26,6 @@ published: true
 پادکست پیاز؛ روایتی از لایه‌های پنهانِ ادبیات فارسی ارتباط با پادکست: piaz.fm@outlook.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [نقشه ی گنج (۲/۲)](https://podcasters.spotify.com/pod/show/piaz-fm/episodes/ep-e3oq8hv){:target="_blank" rel="noopener"}
 - [نقشه ی گنج (۱/۲)](https://podcasters.spotify.com/pod/show/piaz-fm/episodes/ep-e3oed4h){:target="_blank" rel="noopener"}
 - [داستان چهار شنبه (۳/۳)](https://podcasters.spotify.com/pod/show/piaz-fm/episodes/ep-e3ng4ml){:target="_blank" rel="noopener"}

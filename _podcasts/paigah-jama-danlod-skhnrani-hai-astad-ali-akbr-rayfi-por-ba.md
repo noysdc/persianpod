@@ -25,10 +25,9 @@ published: true
 پایگاه جامع دانلود سخنرانی های استاد علی اکبر رائفی پور با لینک مستقیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانلود سخنرانی های استاد رائفی پور – سال ۱۴۰۰](https://www.zahra-media.ir/raefipour/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3-4/){:target="_blank" rel="noopener"}
-- [دانلود سخنرانی های استاد رائفی پور – سال ۱۳۹۹](https://www.zahra-media.ir/raefipour/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3-3/){:target="_blank" rel="noopener"}
-- [دانلود سخنرانی های استاد رائفی پور – سال ۱۳۹۸](https://www.zahra-media.ir/raefipour/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3-2/){:target="_blank" rel="noopener"}
+- [استاد رائفی پور – سنت های الهی – ۲۵ جلسه](https://www.zahra-media.ir/raefipour/%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3%d9%86%d8%aa-%d9%87%d8%a7%db%8c-%d8%a7%d9%84%d9%87%db%8c-23-%d8%ac%d9%84%d8%b3%d9%87/){:target="_blank" rel="noopener"}
+- [دانلود سخنرانی های استاد رائفی پور – سال ۱۴۰۵](https://www.zahra-media.ir/raefipour/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3-9/){:target="_blank" rel="noopener"}
+- [دانلود سخنرانی های استاد رائفی پور – سال ۱۴۰۴](https://www.zahra-media.ir/raefipour/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b3%d8%ae%d9%86%d8%b1%d8%a7%d9%86%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b1%d8%a7%d8%a6%d9%81%db%8c-%d9%be%d9%88%d8%b1-%d8%b3-8/){:target="_blank" rel="noopener"}
 
 ---
 

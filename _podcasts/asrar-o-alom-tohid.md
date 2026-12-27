@@ -25,10 +25,9 @@ published: true
 تفسير كتاب توحيد نوشته سيد احمد الحسن دانلود کتاب به فارسی http://almahdyoon.co/10313/books/Tawhid.pdf دانلود کتاب به عربی http://almahdyoon.org/arabic/documents/books-saed/Tawhid.pdf
 
 ## تازه‌ترین قسمت‌ها
-
-- اسرار توحید - ۱۷ .
-- اسرار توحید - ۱۶ .
-- اسرار توحید - ۱۵ .
+- [اسرار توحید - ۱۷     .](https://s3.castbox.fm/a5/1e/c0/5a1ccf4d85af667c3d0a7b0136.mp3){:target="_blank" rel="noopener"}
+- [اسرار توحید - ۱۶     .](https://s3.castbox.fm/c5/d6/01/3a7dc1464c8c5638f77f30118f.mp3){:target="_blank" rel="noopener"}
+- [اسرار توحید - ۱۵    .](https://s3.castbox.fm/00/01/d6/8461dc4373946210208c44edc6.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 اینجا پادکست دیجیاتوعه! عمق تکنولوژی رو اینجا پیدا می‌کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [توزیع‌های لینوکس چی هستن و کاربرد هرکدوم چیه؟](https://podcasters.spotify.com/pod/show/digiato3/episodes/ep-e39mne8){:target="_blank" rel="noopener"}
 - [چه گوشی بخریم که تا سال‌ها برامون کافی باشه؟](https://podcasters.spotify.com/pod/show/digiato3/episodes/ep-e39mn8o){:target="_blank" rel="noopener"}
 - [کپی برند‌ها از هم کار بدی نیست! |](https://podcasters.spotify.com/pod/show/digiato3/episodes/ep-e39i8ur){:target="_blank" rel="noopener"}

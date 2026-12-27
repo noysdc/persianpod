@@ -26,10 +26,9 @@ published: true
 دیتاماینر، به توضیح اخبار فناوری و ترندهای داغ توییتر فارسی، می‌پردازد
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود ۱۰ دیتاماینر - اخبار تکنولوژی](https://anchor.fm/dataminer/episodes/--erlvlk){:target="_blank" rel="noopener"}
-- [اپیزود ۱۰ دیتاماینر - ترندها - دو هفته اول اسفند ۹۹](https://anchor.fm/dataminer/episodes/-----erlvag){:target="_blank" rel="noopener"}
-- [Episode 09 - technologic news](https://anchor.fm/dataminer/episodes/Episode-09---technologic-news-eqn5vh){:target="_blank" rel="noopener"}
+- [اپیزود ۱۰ دیتاماینر - اخبار تکنولوژی](https://podcasters.spotify.com/pod/show/dataminer/episodes/--erlvlk){:target="_blank" rel="noopener"}
+- [اپیزود ۱۰ دیتاماینر - ترندها - دو هفته اول اسفند ۹۹](https://podcasters.spotify.com/pod/show/dataminer/episodes/-----erlvag){:target="_blank" rel="noopener"}
+- [Episode 09 - technologic news](https://podcasters.spotify.com/pod/show/dataminer/episodes/Episode-09---technologic-news-eqn5vh){:target="_blank" rel="noopener"}
 
 ---
 
