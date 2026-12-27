@@ -814,3 +814,66 @@ status: تأییدشده
 -->
 در میان خاطره‌ی مهربانی‌هایی که در سرزمین‌های دور از هم دیده‌ام، مهمان‌نوازی و یاریِ دریانوردان نروژیِ جورجیای جنوبی جایگاه بلندی دارد.
 <!-- /quote -->
+
+
+### گزیده‌های بیشتر از روایت‌های قطبی شکلتون
+
+<!-- quote
+id: shackleton-unexplored-cheerfulness
+person: ارنست شکلتون
+category: اکتشاف، استقامت، امید، نگرش
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل بیست‌وسوم: Beyond All Former Footsteps
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+کسی که می‌خواهد به سرزمین‌های ناشناخته قدم بگذارد، باید خود را به رنج عادت دهد و حتی در دشوارترین شرایط، دلیلی برای شادمانی پیدا کند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-floe-became-home
+person: ارنست شکلتون
+category: بقا، سازگاری، خانه، تجربه
+kind: ترجمه
+source: South (1919)، فصل هفتم: Patience Camp
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+یخ‌پاره‌ای که روی آن زندگی می‌کردیم، کم‌کم برایمان حکم خانه را پیدا کرده بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-home-shattered
+person: ارنست شکلتون
+category: بقا، فقدان، تغییر، تجربه
+kind: ترجمه
+source: South (1919)، فصل هفتم: Patience Camp
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+حالا خانه‌مان زیر پایمان در حال فروپاشی بود و حس فقدان و ناتمامیِ وصف‌ناپذیری داشتیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-cheered-still-south
+person: ارنست شکلتون
+category: امید، استقامت، هدف، سفر
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل بیست‌وششم: On the Plateau to the Farthest South
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+با همه‌ی سردرد و گرسنگی و کمبود غذا، فکرِ اینکه هنوز به سوی جنوب پیش می‌رویم، دلگرممـان می‌کرد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-regret-leaving-hut
+person: ارنست شکلتون
+category: دوستی، خاطره، سفر، جدایی
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل بیست‌ویکم: The Start to the South Pole
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+وقتی کلبه را ترک می‌کردیم، با وجود ماه‌ها آسایش در آنجا، اندوهی واقعی داشتیم؛ می‌دانستیم دیگر هرگز همه‌مان کنار هم نخواهیم بود.
+<!-- /quote -->
