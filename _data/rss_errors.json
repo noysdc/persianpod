@@ -208,7 +208,7 @@
     "rss": "https://media.rss.com/hirbod/feed.xml"
   },
   "hnr-jng": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -316,7 +316,7 @@
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
   "mjlh-aintrnti-tnasb-andam": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://podcaster.namlik.me/rss/42"
   },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
@@ -428,7 +428,7 @@
     "rss": "https://webmasterplus.ir/feed/"
   },
   "podcast-radio-traolkst": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/118"
   },
   "podcast-rahbr": {
@@ -512,7 +512,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
