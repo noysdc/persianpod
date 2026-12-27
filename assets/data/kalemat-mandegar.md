@@ -1,44 +1,11 @@
-# کتابخانه‌ی «کلمات ماندگار» پرشین‌پاد
-
-این فایل، منبع اصلی محتوای بخش «کلمات ماندگار» است. جمله‌ها، اطلاعات گویندگان، دسته‌ها و منابع را همین‌جا ویرایش کن؛ برای افزودن جمله نیازی به تغییر کد نیست.
-
-## تنظیمات
-
-- چرخه‌ی نمایش: هر ۱۲ ساعت
-- منطقه‌ی زمانی: Asia/Tehran
-- ترتیب: در هر چرخه، جمله‌ها با ترتیب تصادفیِ ثابت نمایش داده می‌شوند.
-- تکرار: تا وقتی همه‌ی جمله‌های فعالِ چرخه نمایش داده نشده‌اند، جمله‌ای تکرار نمی‌شود.
-- وضعیت انتشار: فقط جمله‌هایی با وضعیت «تأییدشده» نمایش داده می‌شوند.
-- نکته: با اضافه یا حذف‌کردن جمله‌های تأییدشده، چرخه‌ی جاری از نو محاسبه می‌شود.
-
-## راهنمای افزودن جمله
-
-برای هر جمله یک بلوک مانند نمونه‌های زیر بساز. شناسه باید یکتا و انگلیسی باشد. متن فارسی را در خط‌های بعد از بخش اطلاعات بنویس.
-
-فیلدهای هر جمله:
-
-- id: شناسه‌ی یکتا و ثابت
-- person: نام فارسی گوینده
-- category: یک یا چند دسته؛ با «،» جدا شوند
-- kind: «ترجمه»، «متن اصلی» یا «بازنویسی»
-- source: نام کتاب، نامه، سخنرانی یا صفحه‌ی منبع
-- source_url: نشانی منبع؛ در صورت وجود
-- status: «تأییدشده»، «نیازمند بررسی» یا «غیرفعال»
-
-جمله‌های «نیازمند بررسی» و «غیرفعال» در سایت نمایش داده نمی‌شوند. اگر منبع دقیق را پیدا نکردی، وضعیت را «نیازمند بررسی» بگذار و انتساب قطعی نده.
-
----
-
-## جمله‌ها
-
 <!-- quote
 id: shackleton-optimism
 person: ارنست شکلتون
 category: رهبری، امید، مواجهه با بحران، استقامت
 kind: ترجمه
-source: PBS NOVA — Shackleton's Antarctic Odyssey
+source: نقل‌شده در PBS NOVA و برخی زندگی‌نامه‌ها؛ در متن کامل دو جلد The Heart of the Antarctic و South یافت نشد. برای انتساب قطعی، منبع اولیه هنوز لازم است.
 source_url: https://www.pbs.org/wgbh/nova/shackletonexped/1914/t_shackleton.html
-status: تأییدشده
+status: نیازمند منبع اولیه
 -->
 خوش‌بینی، شجاعت واقعی اخلاقی است.
 <!-- /quote -->
@@ -66,12 +33,6 @@ status: تأییدشده
 -->
 آیا بر دشمنی پیروز شده‌ایم؟ جز خودمان، نه.
 <!-- /quote -->
-
-## گزیده‌های تازه از نوشته‌های خود شکلتون
-
-منبع مشترک این بخش: Ernest Shackleton, *South: The Story of Shackleton’s Last Expedition, 1914–1917* (1919). متن کامل: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-
-این موارد ترجمه‌ی گزیده‌هایی از نثر خود شکلتون در کتاب هستند؛ لزوماً گفته‌ی شفاهی یا یادداشت روزانه‌ی مستقل نیستند. فصل و زمینه برای مراجعه‌ی دوباره ثبت شده است.
 
 <!-- quote
 id: shackleton-new-mark
@@ -138,35 +99,11 @@ id: shackleton-rich-in-memories
 person: ارنست شکلتون
 category: تجربه، معنا، خاطره، سفر
 kind: ترجمه
-source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+source: South (1919)، فصل دهم: Across South Georgia. جمله‌ی نخست از خود شکلتون است؛ عبارت‌های بعدی همین بند با اقتباس از شعر The Call of the Wild اثر رابرت سرویس آمده‌اند و به‌عنوان سخن اصیل شکلتون جداگانه ثبت نشده‌اند.
+source_url: https://gutenberg.net.au/ebooks/n00013.html
 status: تأییدشده
 -->
 از قطب جنوب تقریباً هیچ دارایی مادی با خود بیرون نیاوردیم؛ اما از خاطره‌ها غنی بودیم.
-<!-- /quote -->
-
-<!-- quote
-id: shackleton-beyond-appearances
-person: ارنست شکلتون
-category: خودشناسی، معنا، تجربه
-kind: ترجمه
-source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-از پوسته‌ی ظواهر بیرونی عبور کرده بودیم.
-<!-- /quote -->
-
-<!-- quote
-id: shackleton-naked-soul
-person: ارنست شکلتون
-category: خودشناسی، معنا، تجربه، استقامت
-kind: ترجمه
-source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-به ژرفای برهنه و بی‌پیرایه‌ی وجود انسان رسیده بودیم.
 <!-- /quote -->
 
 <!-- quote
@@ -204,20 +141,6 @@ status: تأییدشده
 -->
 لحظه‌هایی برای خندیدن هم داشتیم؛ کم بودند، اما خنده‌هایمان از ته دل بود.
 <!-- /quote -->
-
-## پیشنهاد برای دسته‌بندی
-
-رهبری، بقا، مواجهه با بحران، استقامت، امید، جسارت، تصمیم‌گیری، ماجراجویی، اکتشاف، کوهنوردی، سفر، دریا و قطب، خودشناسی، معنا، تجربه، علم و کنجکاوی، طبیعت، مسئولیت انسانی.
-
-## فهرست شخصیت‌های موردعلاقه برای گردآوری
-
-ارنست شکلتون، برتولت برشت، بیل گیتس، یوال نوح هراری، ویکتور فرانکل، هانا آرنت، محمود دولت‌آبادی، عباس معروفی، آملیا ارهارت، جورج مالوری، ادموند هیلاری، تور هایردال، جین گودال، روالد آموندسن، فریتیوف نانسن، ژاک-ایو کوستو، نلی بلی، الکساندر فون هومبولت و دیگر کاشفان، دریانوردان، کوهنوردان، دانشمندان، ماجراجویان و متفکران.
-
-> پیش از انتشار هر جمله، متن اصلی و منبع آن بررسی شود. ترجمه‌ها باید به‌عنوان ترجمه مشخص باشند و بازنویسی‌ها نباید داخل گیومه به‌عنوان نقل‌قول مستقیم نمایش داده شوند.
-
-## گزیده‌های مستند از نویسندگان و ماجراجویان معاصر
-
-این بخش از گفت‌وگوهای منتشرشده، نامه‌های آرشیوی و مصاحبه‌های قابل‌ردیابی گردآوری شده است. متن‌های ترجمه‌شده با عنوان «ترجمه» مشخص‌اند؛ متن فارسیِ مصاحبه‌ها با عنوان «متن اصلی» آمده‌اند.
 
 <!-- quote
 id: dowlatabadi-inner-freedom
@@ -327,8 +250,6 @@ status: تأییدشده
 در ارتفاعات یک کوه، نمی‌توانی چیزی جز خودِ واقعی‌ات باشی.
 <!-- /quote -->
 
-## ادامه‌ی گزیده‌های شکلتون از کتاب South
-
 <!-- quote
 id: shackleton-preface-failure-adventure
 person: ارنست شکلتون
@@ -341,27 +262,17 @@ status: تأییدشده
 در این کتاب، با وجود شکست در رسیدن به هدف، از روزهای دشوار، شب‌های تنهایی، تجربه‌های یگانه، عزم خلل‌ناپذیر، وفاداری و فداکاری سخن می‌گویم.
 <!-- /quote -->
 
-
 <!-- quote
 id: shackleton-ocean-mercy
 person: ارنست شکلتون
 category: دریا، طبیعت، بقا، ماجراجویی
 kind: ترجمه
-source: South (1919)، فصل نهم: سفر با قایق James Caird
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+source: South (1919)، فصل نهم: سفر قایق James Caird؛ توصیف اقیانوس در مسیر جورجیای جنوبی
+source_url: https://gutenberg.net.au/ebooks/n00013.html
 status: تأییدشده
 -->
-اقیانوس راهش به روی همه باز است، اما به هیچ‌کس رحم نمی‌کند.
+اقیانوس به روی همه گشوده است و به هیچ‌کس رحم نمی‌کند؛ حتی وقتی به نظر می‌رسد راه می‌دهد، تهدید می‌کند و در برابر ضعف، همیشه بی‌رحم است.
 <!-- /quote -->
-
-
-## نویسندگان ایرانی؛ صداهای بیشتر
-
-
-
-## نویسندگان ایرانی معاصر؛ تجربه، تبعید و خیال
-
-## برتولت برشت
 
 <!-- quote
 id: brecht-dark-times-song
@@ -399,8 +310,6 @@ status: تأییدشده
 ای گرسنه، دستت را به سوی کتاب دراز کن؛ کتاب یک سلاح است.
 <!-- /quote -->
 
-## بیل گیتس
-
 <!-- quote
 id: gates-success-bad-teacher
 person: بیل گیتس
@@ -424,8 +333,6 @@ status: تأییدشده
 -->
 ناراضی‌ترین مشتریان، بزرگ‌ترین منبع یادگیری شما هستند.
 <!-- /quote -->
-
-## یوال نوح هراری
 
 <!-- quote
 id: harari-storytelling-animals
@@ -451,8 +358,6 @@ status: تأییدشده
 پایه‌ی همکاری انسانی در مقیاس بزرگ، باور به داستان‌های مشترک است.
 <!-- /quote -->
 
-## ویکتور فرانکل
-
 <!-- quote
 id: frankl-meaning-suffering
 person: ویکتور فرانکل
@@ -477,8 +382,6 @@ status: تأییدشده
 وقتی دیگر نمی‌توانیم وضعیتی را تغییر دهیم، از ما خواسته می‌شود خودمان را تغییر دهیم.
 <!-- /quote -->
 
-## هانا آرنت
-
 <!-- quote
 id: arendt-writing-understanding
 person: هانا آرنت
@@ -501,20 +404,6 @@ source_url: https://germanhistory-intersections.org/en/knowledge-and-education/g
 status: تأییدشده
 -->
 من نمی‌خواهم تأثیرگذار باشم؛ می‌خواهم بفهمم.
-<!-- /quote -->
-
-## ادامه‌ی گزیده‌های دقیق از South شکلتون
-
-<!-- quote
-id: shackleton-ocean-open-mercy-none
-person: ارنست شکلتون
-category: دریا، طبیعت، بقا، ماجراجویی
-kind: ترجمه
-source: South (1919)، فصل نهم: سفر قایق James Caird، بند مربوط به روزهای میانی سفر
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-اقیانوس به روی همه گشوده است و به هیچ‌کس رحم نمی‌کند.
 <!-- /quote -->
 
 <!-- quote
@@ -542,18 +431,6 @@ status: تأییدشده
 <!-- /quote -->
 
 <!-- quote
-id: shackleton-seen-god-nature
-person: ارنست شکلتون
-category: طبیعت، معنا، تجربه، ماجراجویی
-kind: ترجمه
-source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
-source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
-status: تأییدشده
--->
-خدا را در شکوهش دیده بودیم و به نغمه‌ای گوش سپرده بودیم که طبیعت می‌سراید.
-<!-- /quote -->
-
-<!-- quote
 id: shackleton-all-safe-all-well
 person: فرانک وایلد
 category: رهبری، وفاداری، نجات، امید
@@ -565,24 +442,16 @@ status: تأییدشده
 «همه سالم‌اند، همه حالشان خوب است.»
 <!-- /quote -->
 
-
-
-## گزیده‌های تکمیلی شکلتون از دو سفر قطبی
-
-در این بخش، علاوه بر *South*، از روایت سفر *Nimrod* در کتاب *Shackleton in the Antarctic* (چاپ ۱۹۱۱، اقتباس‌شده از *The Heart of the Antarctic*، ۱۹۰۹) نیز استفاده شده است. همه‌ی متن‌های زیر ترجمه‌ی گزیده‌هایی از نثر خود شکلتون‌اند؛ نقل‌قول‌هایی که در متن اصلی به اعضای دیگر گروه نسبت داده شده‌اند، به نام شکلتون ثبت نشده‌اند.
-
-### از *Shackleton in the Antarctic*؛ سفر Nimrod، ۱۹۰۷ تا ۱۹۰۹
-
 <!-- quote
 id: shackleton-void-spaces-adventure
 person: ارنست شکلتون
 category: ماجراجویی، اکتشاف، کنجکاوی، علم
 kind: ترجمه
-source: Shackleton in the Antarctic (1911)، فصل اول: The Expedition؛ اقتباس از The Heart of the Antarctic (1909)
-source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+source: The Heart of the Antarctic (1909)، جلد اول، فصل اول: The Inception and Preparation of the Expedition
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
 status: تأییدشده
 -->
-آدم‌ها به دلِ فضاهای خالی جهان می‌زنند، هرکدام به دلیلی: یکی از عشق ماجراجویی، دیگری از تشنگی دانش، و آن یکی از افسون رازآلود ناشناخته‌ها.
+آدم‌ها به دلِ فضاهای ناشناخته‌ی جهان می‌زنند، هرکدام به دلیلی: یکی از عشق ماجراجویی، دیگری از تشنگی دانش و آن یکی از افسون رازآلود ناشناخته‌ها. فکر می‌کنم در مورد خودم، ترکیبی از همین انگیزه‌ها بود که مرا بار دیگر به جنوب یخ‌زده کشاند.
 <!-- /quote -->
 
 <!-- quote
@@ -590,8 +459,8 @@ id: shackleton-polar-lands-grip-heart
 person: ارنست شکلتون
 category: طبیعت، سفر، خاطره، اکتشاف
 kind: ترجمه
-source: Shackleton in the Antarctic (1911)، فصل اول: The Expedition
-source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+source: The Heart of the Antarctic (1909)، جلد اول، فصل اول: The Inception and Preparation of the Expedition
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
 status: تأییدشده
 -->
 سرزمین‌های خام و بی‌پیرایه‌ی قطب، دلِ کسانی را که در آن‌ها زندگی کرده‌اند چنان در چنگ می‌گیرند که برای کسانی بیرون از آن جهان، به‌سختی قابل فهم است.
@@ -602,8 +471,8 @@ id: shackleton-south-was-calling
 person: ارنست شکلتون
 category: ماجراجویی، اشتیاق، اکتشاف، تصمیم‌گیری
 kind: ترجمه
-source: Shackleton in the Antarctic (1911)، فصل پنجم: We Leave Lyttelton
-source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+source: The Heart of the Antarctic (1909)، جلد اول، فصل چهارم: Lyttelton to the Antarctic Circle
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
 status: تأییدشده
 -->
 افسون ناشناخته با ما بود و جنوب صدایمان می‌زد.
@@ -650,11 +519,11 @@ id: shackleton-do-best
 person: ارنست شکلتون
 category: تلاش، محدودیت، تصمیم‌گیری، مسئولیت
 kind: ترجمه
-source: Shackleton in the Antarctic (1911)، فصل بیست‌وهفتم: Farthest South
-source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+source: The Heart of the Antarctic (1909)، جلد اول، فصل بیست‌وسوم: On the Plateau to the Farthest South
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
 status: تأییدشده
 -->
-در نهایت، انسان فقط می‌تواند نهایت تلاش خودش را بکند.
+انسان فقط می‌تواند نهایت تلاشش را بکند؛ و ما با نیرومندترین نیروهای طبیعت روبه‌رو شده‌ایم.
 <!-- /quote -->
 
 <!-- quote
@@ -662,8 +531,8 @@ id: shackleton-limit-reached
 person: ارنست شکلتون
 category: استقامت، شناخت محدودیت، تصمیم‌گیری، بقا
 kind: ترجمه
-source: Shackleton in the Antarctic (1911)، فصل بیست‌وهفتم: Farthest South
-source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+source: The Heart of the Antarctic (1909)، جلد اول، فصل بیست‌وسوم: یادداشت روزانه‌ی ۴ ژانویه ۱۹۰۹
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
 status: تأییدشده
 -->
 آن شب فهمیدم ــ و ناچار شدم بپذیرم ــ که به مرز توانمان رسیده‌ایم.
@@ -692,8 +561,6 @@ status: تأییدشده
 -->
 کسی که مدتی از عمرش را در آن تنهایی‌های سرد و خاموشِ پاسدار قطب نگذرانده باشد، هرگز به‌تمامی نمی‌فهمد درخت و گل و جویبار روان برای روح انسان چه معنایی دارند.
 <!-- /quote -->
-
-### از *South*؛ روایت سفر Endurance، ۱۹۱۴ تا ۱۹۱۷
 
 <!-- quote
 id: shackleton-hope-another
@@ -815,9 +682,6 @@ status: تأییدشده
 در میان خاطره‌ی مهربانی‌هایی که در سرزمین‌های دور از هم دیده‌ام، مهمان‌نوازی و یاریِ دریانوردان نروژیِ جورجیای جنوبی جایگاه بلندی دارد.
 <!-- /quote -->
 
-
-### گزیده‌های بیشتر از روایت‌های قطبی شکلتون
-
 <!-- quote
 id: shackleton-unexplored-cheerfulness
 person: ارنست شکلتون
@@ -878,23 +742,17 @@ status: تأییدشده
 وقتی کلبه را ترک می‌کردیم، با وجود ماه‌ها آسایش در آنجا، اندوهی واقعی داشتیم؛ می‌دانستیم دیگر هرگز همه‌مان کنار هم نخواهیم بود.
 <!-- /quote -->
 
-### نیم‌رود و تصمیم بازگشت
-
 <!-- quote
 id: shackleton-live-donkey
 person: ارنست شکلتون
 category: بقا، تصمیم‌گیری، رهبری، سفرهای اکتشافی
 kind: نقل خاطره
-source: روایت امیلی شکلتون از پاسخ همسرش پس از بازگشت از سفر نیم‌رود (۱۹۰۹)؛ بازنشر در بنیاد شکلتون. این عبارت خاطره‌ای نقل‌شده از سوی همسر اوست، نه نقل‌قولی از نامه یا متن کتاب.
-source_url: https://www.shackletonfoundation.org/resources/
+source: خاطره‌ی امیلی شکلتون از گفت‌وگوی خصوصی پس از بازگشت از سفر نیم‌رود؛ نقل‌شده در زندگی‌نامه‌ها و گزارش‌های تاریخی. این جمله نامه‌ی مستقیم نیست.
+source_url: https://www.theguardian.com/lifeandstyle/2011/apr/30/ernest-shackleton-antarctic-expedition
 status: تأییدشده
 -->
-یک الاغ زنده بهتر از یک شیر مرده است.
+فکر کردم تو یک الاغ زنده را به یک شیر مرده ترجیح می‌دهی، مگر نه؟
 <!-- /quote -->
-
-## اکتشاف، بقا و مرز توان انسان
-
-در این بخش، گزیده‌هایی از سفرنامه‌ها، دفترهای روزانه و نامه‌های دست‌اولِ کاشفان، دریانوردان و کوهنوردان افزوده شده‌اند. ترجمه‌ها تا حد امکان به متن اصلی وفادارند و منبع هر مورد جداگانه ثبت شده است. در مواردی که جمله از نامه یا یادداشت شخصی آمده، همان زمینه در مشخصات منبع ذکر شده است.
 
 <!-- quote
 id: amundsen-winter-ready
@@ -1088,16 +946,13 @@ status: تأییدشده
 وقتی دیدم در آن آشفتگی، قضاوتم یا بخت نیکم هنوز وفادارانه کنارم مانده، حتی میان آن همه گرفتاری خنده‌ام گرفت.
 <!-- /quote -->
 
-
-## نامه‌ها و صدای خود شکلتون
-
 <!-- quote
 id: shackleton-not-a-life-lost-letter
 person: ارنست شکلتون
 category: بقا، رهبری، نجات، مسئولیت
 kind: ترجمه
-source: نامه‌ی شخصی شکلتون به همسرش امیلی، ۳ سپتامبر ۱۹۱۶؛ نوشته‌شده پس از رسیدن به پونتا آرناس و نجات‌یافتن گروه. متن نامه با تصویر نسخه‌ی اصلی در آرشیو Scott Polar Research Institute تطبیق داده شده است.
-source_url: https://www.spri.cam.ac.uk/library/archives/shackleton/images/p3312075.html
+source: نامه‌ی شخصی شکلتون به همسرش امیلی، پس از نجات گروه از جزیره‌ی فیل؛ نسخه‌ی منتشرشده تاریخ دقیق ندارد. متن با رونوشت نامه در ویکی‌سورس تطبیق داده شده است.
+source_url: https://en.wikisource.org/wiki/Shackleton%27s_letter_to_his_wife
 status: تأییدشده
 -->
 موفق شدم. حتی یک نفر جانش را از دست نداد و ما از جهنم گذشتیم.
@@ -1113,4 +968,136 @@ source_url: https://aso.gov.au/titles/spoken-word/my-south-polar-expedition/clip
 status: تأییدشده
 -->
 در تمام این مسیر، گروهی از مردان یاری‌ام کردند که به خود نمی‌اندیشیدند و تنها خیرِ مأموریت را در نظر داشتند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-sensible-lives-first
+person: ارنست شکلتون
+category: رهبری، مسئولیت، شناخت محدودیت، بقا، تصمیم‌گیری
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، فصل بیست‌وسوم: یادداشت روزانه‌ی ۲ ژانویه ۱۹۰۹
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+هنوز نمی‌توانم به شکست فکر کنم. باید منطقی به موضوع نگاه کنم و جان کسانی را که همراهم هستند در نظر بگیرم. انسان فقط می‌تواند نهایت تلاشش را بکند؛ ما با نیرومندترین نیروهای طبیعت روبه‌رو شده‌ایم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-faithful-service-cooperation
+person: ارنست شکلتون
+category: رهبری، قدردانی، کار گروهی، وفاداری
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، پیشگفتار؛ امضاشده در لندن، اکتبر ۱۹۰۹
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+کاملاً می‌دانم که بدون خدمت وفادارانه و همکاری صمیمانه‌ی اعضای گروه، در آن شرایط بسیار دشوار، موفقیت در هیچ‌یک از شاخه‌های کارمان ممکن نبود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-patience-in-equipment
+person: ارنست شکلتون
+category: صبر، بقا، سفر، استقامت
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، یادداشت روزانه‌ی ۸ نوامبر ۱۹۰۸، در توقف اجباری بر اثر کولاک
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+انکارشدنی نیست که یک کاشف قطبی باید در میان تجهیزاتش، ذخیره‌ی بزرگی از صبر و شکیبایی داشته باشد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-comradeship-no-limelight
+person: ارنست شکلتون
+category: رهبری، کار گروهی، فروتنی، وفاداری
+kind: ترجمه
+source: South (1919)، فصل هجدهم: The Final Phase
+source_url: https://gutenberg.net.au/ebooks/n00013.html
+status: تأییدشده
+-->
+برای من مایه‌ی افتخار بود که فرمانده‌ی مردانی باشم که در روزهای تاریک، زیر فشار خطرهای پیوسته، روحیه‌شان را حفظ کردند و بی‌اعتنا به نام و آوازه، کارشان را انجام دادند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-confidence-wild-letter
+person: ارنست شکلتون
+category: اعتماد، رهبری، دوستی، مسئولیت
+kind: ترجمه
+source: نامه‌ی شکلتون به فرانک وایلد، جزیره‌ی فیل، ۲۳ آوریل ۱۹۱۶؛ رونوشت منتشرشده از نامه‌ی همراه با دستور فرماندهی در صورت زنده‌نماندن شکلتون
+source_url: https://eshackleton.com/2016/04/23/in-the-event-of-my-not-surviving-2-2/
+status: تأییدشده
+-->
+به تو اعتماد کامل دارم و همیشه هم داشته‌ام. خداوند به کار و زندگی‌ات برکت دهد. می‌توانی به خانواده‌ام بگویی که تمام تلاشم را کردم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-grow-old-lead-on
+person: ارنست شکلتون
+category: رهبری، مسئولیت، گذر عمر، استقامت
+kind: ترجمه
+source: دفتر روزانه‌ی سفر Quest، ۲ ژانویه ۱۹۲۲؛ بازنشر در Shackleton's Last Voyage اثر فرانک وایلد و تأییدشده در آرشیو موزه‌ی جورجیای جنوبی
+source_url: https://www.gutenberg.org/cache/epub/58973/pg58973-images.html
+status: تأییدشده
+-->
+آه، سال‌هایی که از روزگار جوانی و غرورم گذشته‌اند؛ آن روزها که نخستین بار به میدان آمدم. پیر و خسته می‌شوم، اما باید همچنان پیش بروم و رهبری کنم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-quest-spirit-sound
+person: ارنست شکلتون
+category: رهبری، امید، روحیه، کار گروهی
+kind: ترجمه
+source: دفتر روزانه‌ی سفر Quest، ۱ ژانویه ۱۹۲۲؛ بازنشر در Shackleton's Last Voyage اثر فرانک وایلد
+source_url: https://www.gutenberg.org/cache/epub/58973/pg58973-images.html
+status: تأییدشده
+-->
+هر چیزی که از نظر جسمی ممکن بود خراب شود، خراب شده است؛ اما روحیه‌ی همه‌ی سرنشینان کشتی همچنان محکم و خوب است.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-last-evening-star
+person: ارنست شکلتون
+category: طبیعت، سفر، خاطره، تأمل
+kind: ترجمه
+source: آخرین یادداشت دفتر روزانه‌ی سفر Quest، ۴ ژانویه ۱۹۲۲، جورجیای جنوبی
+source_url: https://gov.gs/centenary-of-the-scott-polar-research-institute-stamp-release/
+status: تأییدشده
+-->
+چه غروب شگفت‌انگیزی بود. در گرگ‌ومیشِ رو به تاریکی، ستاره‌ای تنها را دیدم که همچون گوهری بر فراز خلیج شناور بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-aurora-poem
+person: ارنست شکلتون
+category: شعر، کوهنوردی، استقامت، اکتشاف
+kind: ترجمه‌ی شعر
+source: The Antarctic Book: Winter Quarters, 1907–1909 (1909)، شعر Aurora Australis، با امضای E. H. Shackleton
+source_url: https://www.gutenberg.net.au/ebooks13/1304521h.html
+status: تأییدشده
+-->
+دل و مغز، آنان را استوار نگه داشت تا آن کشاکش طولانی به پایان رسید؛ آنگاه پیروزمندانه بر فراز قله ایستادند و به ساحل غربی نگریستند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-erebus-poem
+person: ارنست شکلتون
+category: شعر، اکتشاف، شجاعت، کوهستان
+kind: ترجمه‌ی شعر
+source: The Antarctic Book: Winter Quarters, 1907–1909 (1909)، شعر Erebus، با امضای E. H. Shackleton
+source_url: https://www.gutenberg.net.au/ebooks13/1304521h.html
+status: تأییدشده
+-->
+مردانی که اشتیاقی نیرومند به پیش می‌راندشان، از سدهای یخی تو گذشتند؛ نبرد برای رسیدن به آن بلندی سخت بود، آنجا که قله‌ی سرسختت ستارگان را به چالش می‌کشد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-emily-quiet-life-letter
+person: ارنست شکلتون
+category: خانواده، عشق، نامه‌های شخصی، زندگی
+kind: ترجمه
+source: نامه‌ی شکلتون به همسرش امیلی، ۱۴ اوت ۱۹۰۷؛ رونوشت منتشرشده در The Shackleton Letters: Behind the Scenes of the Nimrod Expedition، ص. ۳۰۱
+source_url: https://www.shackletonendurance.ie/post/ernest-to-emily
+status: تأییدشده
+-->
+بعد از آن، عزیزم، با بچه‌هایمان زندگی آرامی را شروع خواهیم کرد.
 <!-- /quote -->
