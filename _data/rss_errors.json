@@ -167,10 +167,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
-  "dsht": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://ictbank.ir/dashtpodcast/feed/podcast/"
-  },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
     "rss": "https://www.pasokhkadeh.ir/category/audio/feed/"
