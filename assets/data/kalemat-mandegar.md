@@ -1089,3 +1089,111 @@ status: تأییدشده
 -->
 بعد از آن، عزیزم، با بچه‌هایمان زندگی آرامی را شروع خواهیم کرد.
 <!-- /quote -->
+
+<!-- quote
+id: shackleton-day-might-end-days
+person: ارنست شکلتون
+category: بقا، اضطراب، رهبری، خطر
+kind: ترجمه
+source: South (1919)، فصل هشتم: Escape from the Ice؛ روایت شکلتون از روزهای گرفتارشدن روی یخ‌پاره، ۱۱ آوریل ۱۹۱۶
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+برای ما، آن روز چنان می‌گذشت که گویی قرار نبود روز دیگری در پی داشته باشد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-christmas-tree-elephant-island
+person: ارنست شکلتون
+category: بقا، شادی، امید، تجربه‌ی انسانی
+kind: ترجمه
+source: South (1919)، فصل دوازدهم: Elephant Island؛ توصیف نخستین لحظات رسیدن گروه به ساحل جزیره‌ی فیل، ۱۵ آوریل ۱۹۱۶
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+لبخندها و خنده‌هایی که لب‌های ترک‌خورده را دوباره به خون می‌انداخت، و فریادهای شادی از دیدن دو فُک زنده روی ساحل، برای لحظه‌ای مرا به یاد آن ساعت درخشان کودکی انداخت؛ وقتی سرانجام دری باز می‌شود و درخت کریسمس با همه‌ی شگفتی‌اش پیش چشم آدم پدیدار می‌شود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-sunlight-memory-other-voyages
+person: ارنست شکلتون
+category: خاطره، سفر، دریا، فقدان
+kind: ترجمه
+source: South (1919)، فصل دهم: Across South Georgia؛ سفر دریایی James Caird، روز هفتم، خط ۱۴۷۸
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+نور و گرمای آفتاب، و نشانی از روزهای خوش‌تر، ما را به یاد سفرهای دیگری انداخت؛ روزهایی که عرشه‌های محکم زیر پا داشتیم، خوراکی بی‌پایان در اختیارمان بود و کابین‌هایی راحت در انتظارمان بودند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-fourth-companion-south-georgia
+person: ارنست شکلتون
+category: ماجراجویی، ایمان، تجربه‌ی مرزی، بقا
+kind: ترجمه
+source: South (1919)، فصل دهم: Across South Georgia؛ تأمل شکلتون درباره‌ی عبور ۳۶ ساعته از کوه‌ها و یخچال‌های جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+می‌دانم که در آن راه‌پیمایی طولانی و فرساینده‌ی سی‌وشش‌ساعته از میان کوه‌ها و یخچال‌های بی‌نام جورجیای جنوبی، بارها چنین به نظرم می‌رسید که چهار نفریم، نه سه نفر.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-indescribable-antarctic-freshness
+person: ارنست شکلتون
+category: اکتشاف، طبیعت، سفر، اشتیاق
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، فصل مربوط به سفر به سوی Barrier؛ یادداشت ۱۹ ژانویه ۱۹۰۸
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+اکنون از تازگی وصف‌ناپذیر قطب جنوب سرشار از شور بودیم؛ تازگی‌ای که گویی در وجود آدم نفوذ می‌کند و شاید همان چیزی باشد که هر کاوشگر بازگشته از مناطق قطبی را دوباره به آنجا می‌کشاند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-limited-horizon-at-sea
+person: ارنست شکلتون
+category: دریا، ادراک، اکتشاف، تجربه
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، روایت پیشروی Nimrod در میان یخ‌های فشرده، ۲۴ ژانویه ۱۹۰۸
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+شگفت‌آور است که افق دید آدم در دریا چقدر محدود است؛ از بالای دکل، پس از عبور از این کمربند یخ، آب‌های آزاد تا بی‌نهایت به نظر می‌رسید، اما تا ساعت دو دوباره به دیوار سخت یخ رسیده بودیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-clasp-hands-words
+person: ارنست شکلتون
+category: دوستی، قدردانی، جدایی، کار گروهی
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد اول، فصل نوزدهم: First Days of the Southern March؛ یادداشت روزانه‌ی ۲۹ اکتبر ۱۹۰۸
+source_url: https://gutenberg.net.au/ebooks12/1202361h.html
+status: تأییدشده
+-->
+فشردن دست‌ها گاهی بیش از بسیاری از واژه‌ها معنا دارد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-helpless-intruders-strange-world
+person: ارنست شکلتون
+category: بقا، طبیعت، فروتنی، مواجهه با ناشناخته
+kind: ترجمه
+source: South (1919)، فصل چهارم: Loss of the Endurance؛ روایت شکلتون در ۲۵ اکتبر ۱۹۱۵، هنگام فشار یخ بر کشتی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+ما در آن جهان غریب، بیگانگانی درمانده بودیم؛ جانمان به بازی نیروهای سهمگین و ابتدایی طبیعت وابسته بود، نیروهایی که تلاش‌های ناچیز ما را به هیچ می‌گرفتند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-ship-floating-home
+person: ارنست شکلتون
+category: دریا، دلبستگی، فقدان، خاطره
+kind: ترجمه
+source: South (1919)، فصل چهارم: Loss of the Endurance؛ یادداشت شکلتون در ۲۷ اکتبر ۱۹۱۵، روز ترک کشتی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+برای یک دریانورد، کشتی چیزی بیش از خانه‌ای شناور است؛ من همه‌ی آرزوها، امیدها و خواسته‌هایم را در Endurance گره زده بودم.
+<!-- /quote -->
