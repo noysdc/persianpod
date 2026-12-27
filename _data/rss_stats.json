@@ -4823,8 +4823,8 @@
       2,
       1,
       1,
-      0,
-      4
+      1,
+      3
     ],
     "status": "active"
   },
@@ -37557,8 +37557,8 @@
       3,
       1,
       2,
-      1,
       2,
+      1,
       2
     ],
     "status": "active"
@@ -127744,19 +127744,25 @@
   "podcast-prchm-sfid": {
     "avg_gap_days": 5.1,
     "avg_length": 53,
-    "episodes": 192,
-    "eps_365": 70,
-    "eps_90": 25,
+    "episodes": 193,
+    "eps_365": 71,
+    "eps_90": 26,
     "first_at": "2018-11-17",
     "first_year": 1397,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T04:00:00Z",
-    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b23a444101177f3eb8206dc",
-    "last_title": "راسپوتین - پرونده انقلاب روسیه - قسمت ۲",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T04:00:00Z",
+    "last_link": "https://shows.acast.com/white-flag-pdcst/episodes/6b23a5be101177f3eb82e907",
+    "last_title": "فوریه - پرونده انقلاب روسیه - قسمت ۳",
     "max_length": 102,
     "median_length": 42,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b23a5be101177f3eb82e907/media.mp3",
+        "at": "2026-12-27T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1797497965439-20f731ba-7e5a-49b5-a9ea-7b13b48af82a.jpeg",
+        "t": "فوریه - پرونده انقلاب روسیه - قسمت ۳"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b23a444101177f3eb8206dc/media.mp3",
         "at": "2026-12-23T04:00:00Z",
@@ -127798,15 +127804,15 @@
         "at": "2026-12-02T03:56:56Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295311122-9a9df521-a0fe-414d-8248-07408010326a.jpeg",
         "t": "خلیج خوک‌ها - پرونده انقلاب کوبا - قسمت ۱۰"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/69c78827b9917327710c49c5/e/6b0982e1becb6df492dee613/media.mp3",
-        "at": "2026-11-29T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796295281599-481e0519-c8f3-4f0a-b8c8-277b779aed6a.jpeg",
-        "t": "طلاق از واشنگتن - پرونده انقلاب کوبا - قسمت ۹"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1797497965439-20f731ba-7e5a-49b5-a9ea-7b13b48af82a.jpeg",
+        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b23a5be101177f3eb82e907",
+        "title": "فوریه - پرونده انقلاب روسیه - قسمت ۳"
+      },
       {
         "at": "2026-12-23T04:00:00Z",
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1797497742644-c128de9d-c425-4ebe-b53a-bd6fb9f222eb.jpeg",
@@ -127818,12 +127824,6 @@
         "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1797497490927-e20195a4-f29d-4d65-b048-f7cd6c205b64.jpeg",
         "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b23a36f33636db6fd01db48",
         "title": "یکشنبه‌ی خونین - پرونده انقلاب روسیه - قسمت ۱"
-      },
-      {
-        "at": "2026-12-16T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/69c78827b9917327710c49c5/1796900846977-97b67350-a8e8-4751-972e-26c26a90bc78.jpeg",
-        "link": "https://shows.acast.com/white-flag-pdcst/episodes/6b1a886947dc0591755e09fc",
-        "title": "پژواک، از لا ایگِرا تا سیاهکل - پرونده انقلاب کوبا - قسمت آخر"
       }
     ],
     "recent_30d": [
@@ -127838,7 +127838,7 @@
       7,
       9,
       8,
-      8
+      9
     ],
     "status": "active"
   },
