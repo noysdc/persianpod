@@ -1,0 +1,38 @@
+/* کلمات ماندگار — styles are scoped to this feature */
+.pp-words-widget{width:min(100%,760px);margin:16px auto 12px;padding:15px 18px 13px;border:1px solid var(--gl-edge,var(--line));border-radius:16px;background:var(--gl-flat,var(--card));box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.12)),0 8px 24px -22px rgba(0,0,0,.5);text-align:right}
+.pp-words-topline{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.pp-words-mark{display:grid;place-items:center;width:34px;height:34px;flex:none;border:1px solid rgba(8,203,0,.28);border-radius:11px;color:var(--acc);font:700 1.65rem/1 Georgia,serif}
+.pp-words-topline h2{margin:0;color:var(--ink);font-size:.98rem;font-weight:800;line-height:1.6}
+.pp-words-topline p{margin:0;color:var(--mut);font-size:.75rem;line-height:1.7}
+.pp-words-quote{margin:8px 0 7px;padding:0;border:0;color:var(--ink);font-size:.92rem;font-weight:600;line-height:2}
+.pp-words-byline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;color:var(--mut);font-size:.78rem}
+.pp-words-byline [data-pp-person]{font-weight:800;color:var(--ink)}
+.pp-words-byline a,.pp-words-controls a{color:var(--acc);text-decoration:none}
+.pp-words-byline a:hover,.pp-words-controls a:hover{text-decoration:underline;text-underline-offset:3px}
+.pp-words-controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:.75rem}
+.pp-words-controls button{border:1px solid var(--gl-edge,var(--line));border-radius:999px;background:transparent;color:var(--ink);padding:4px 12px;font:inherit;cursor:pointer}
+.pp-words-controls button:hover{border-color:rgba(8,203,0,.6);color:var(--acc)}
+.pp-words-countdown{margin-inline-start:auto;color:var(--mut);font-variant-numeric:tabular-nums}
+.pp-words-status{display:block;min-height:0;color:var(--mut);font-size:.72rem}
+.pp-words-status:empty{display:none}
+.pp-words-archive{max-width:980px;margin:0 auto;padding:24px 0 12px}
+.pp-words-archive-head{margin-bottom:20px}
+.pp-words-archive-head h1{margin:0 0 8px;font-size:clamp(1.45rem,3vw,2.1rem)}
+.pp-words-archive-head p{margin:0;color:var(--mut)}
+.pp-words-archive-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,240px);gap:10px;margin:18px 0}
+.pp-words-archive-tools input,.pp-words-archive-tools select{width:100%;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.pp-words-archive-tools input:focus,.pp-words-archive-tools select:focus{outline:2px solid rgba(8,203,0,.35);outline-offset:2px}
+.pp-words-archive-status{margin:8px 0 14px;color:var(--mut);font-size:.82rem}
+.pp-words-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pp-words-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.pp-words-card blockquote{margin:0 0 12px;padding:0;border:0;color:var(--ink);font-size:.94rem;font-weight:600;line-height:2}
+.pp-words-card-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--mut);font-size:.78rem}
+.pp-words-card-foot strong{color:var(--ink)}
+.pp-words-card-cats{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.pp-words-card-cats span{padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--mut);font-size:.7rem}
+.pp-words-card-actions{display:flex;align-items:center;gap:12px;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);font-size:.76rem}
+.pp-words-card-actions button{padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.pp-words-card-actions a{color:var(--acc);text-decoration:none}
+.pp-words-empty{grid-column:1/-1;padding:22px;border:1px dashed var(--line);border-radius:14px;color:var(--mut);text-align:center}
+@media(max-width:640px){.pp-words-widget{margin:13px auto 10px;padding:13px 13px 11px;border-radius:13px}.pp-words-quote{font-size:.86rem}.pp-words-controls{gap:9px}.pp-words-countdown{width:100%;margin:0}.pp-words-archive{padding-top:16px}.pp-words-archive-tools{grid-template-columns:1fr}.pp-words-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pp-words-widget *,.pp-words-archive *{scroll-behavior:auto!important;transition:none!important}}
