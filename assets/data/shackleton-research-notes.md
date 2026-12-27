@@ -674,3 +674,51 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: در حال آماده‌شدن برای حرکت بودم که ناگهان باد فروکش کرد؛ فرصت من رسیده بود.
 - منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
 - متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### اپسلی چری-گارد — `cherry-trouble-go-on`
+- اصل انگلیسی: “They talk of the heroism of the dying—they little know—it would be so easy to die, a dose of morphia, a friendly crevasse, and blissful sleep. The trouble is to go on....”
+- ترجمه: از قهرمانیِ مردن حرف می‌زنند؛ نمی‌دانند که مردن چقدر آسان است: کمی مورفین، شکافی مهربان در یخ، و خوابی آرام. دشواری، ادامه‌دادن است...
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-exploration-intellectual-passion`
+- اصل انگلیسی: “Exploration is the physical expression of the Intellectual Passion.”
+- ترجمه: اکتشاف، نمودِ جسمانیِ اشتیاقِ دانستن است.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-go-out-explore`
+- اصل انگلیسی: “And I tell you, if you have the desire for knowledge and the power to give it physical expression, go out and explore.”
+- ترجمه: و به تو می‌گویم: اگر میل دانستن داری و می‌توانی آن را در عمل به حرکت درآوری، بیرون برو و کشف کن.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-no-angry-word`
+- اصل انگلیسی: “I never heard an angry word: once only ... I heard an impatient one: and these groans were the nearest approach to complaint. Most men would have howled.”
+- ترجمه: هرگز کلمه‌ای از سر خشم نشنیدم؛ فقط یک بار صدایی بی‌حوصله شنیدم و همین ناله‌ها نزدیک‌ترین چیزی بود که به شکایت شباهت داشت. بیشتر آدم‌ها فریاد می‌کشیدند.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-helpless-survival`
+- اصل انگلیسی: “I cannot write how helpless I believed we were to help ourselves, and how we were brought out of a very terrible series of experiences.”
+- ترجمه: نمی‌توانم بنویسم که چقدر باور داشتم از نجات خودمان ناتوانیم، و چگونه از دل سلسله‌ای از تجربه‌های هولناک بیرون آمدیم.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-kindness-critical-time`
+- اصل انگلیسی: “I shall never forget the kindness bestowed on me at a critical time in our travels, but I think we could go to any length of trouble to assist one another; in such time and such a place we must trust in a higher power to pull us through.”
+- ترجمه: هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-proper-one-thing-at-time`
+- اصل انگلیسی: “I want to see this country tackle the job, and send enough men to do one thing at a time.”
+- ترجمه: می‌خواهم کشورم این کار را جدی بگیرد و به اندازه‌ای نیرو بفرستد که هر بار فقط یک مأموریت را به انجام برسانند.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-not-allowed-overwork`
+- اصل انگلیسی: “They should not have been allowed to do too much.”
+- ترجمه: نباید اجازه می‌دادند بیش از توانشان کار کنند.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
