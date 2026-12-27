@@ -1560,7 +1560,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-crevasse-steps
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1572,7 +1572,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-which-step-gives-way
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1584,7 +1584,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-hardest-month
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1596,7 +1596,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-not-afraid-end
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1608,7 +1608,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-songs-in-tent
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1620,7 +1620,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-die-like-gentlemen
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1632,7 +1632,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-face-it-like-men
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
@@ -1644,7 +1644,7 @@ status: تأییدشده
 
 <!-- quote
 id: scott-pleasure-good-men
-person: رابرت فالکن اسکات
+person: رابرت فالکون اسکات
 category: بقا، رهبری، رفاقت، شجاعت، استقامت
 kind: ترجمه
 source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
