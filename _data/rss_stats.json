@@ -14883,8 +14883,8 @@
       0,
       0,
       0,
-      2,
-      20,
+      3,
+      19,
       0,
       0,
       0
@@ -162760,19 +162760,24 @@
   "s-al-o-joab": {
     "avg_gap_days": 1.1,
     "avg_length": 7,
-    "episodes": 88,
-    "eps_365": 88,
-    "eps_90": 84,
+    "episodes": 89,
+    "eps_365": 89,
+    "eps_90": 85,
     "first_at": "2026-09-25",
     "first_year": 1405,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T20:30:00Z",
-    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0088-LUkJVAAs",
-    "last_title": "آیا خدا می‌تواند گناه کند؟ اگر خدا توانایی گناه کردن ندارد پس آیا واقعا قادر مطلق است؟",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T20:30:00Z",
+    "last_link": "https://swl-w-jwb.simplecast.com/episodes/gq-0089-BSsOy5dn",
+    "last_title": "خدا عادل است به چه معناست؟",
     "max_length": 15,
     "median_length": 7,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/0dfb467d-784b-4b05-9677-43a0cdf8bd85/group-item/5d928d4d-dd29-4846-8235-70c842263162/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
+        "at": "2026-12-27T20:30:00Z",
+        "t": "خدا عادل است به چه معناست؟"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/cc2d383d-c010-47af-a996-a3aca3470807/group-item/0df49985-83f8-4ad2-8516-21c30af83a92/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-26T20:30:00Z",
@@ -162807,14 +162812,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/b0db183b-69ff-4666-992a-45e8de6a7bef/group-item/c23f932e-48cf-45a0-a181-de41896927f4/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
         "at": "2026-12-18T20:30:00Z",
         "t": "ستایش کردن خدا یعنی چه؟"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/2aca8b0d-3222-452c-a3b9-924a872fb70f/episodes/audio/group/8e1f5b1b-4fb0-49f8-be9a-0d002495531e/group-item/1a92a5d4-2375-433c-b129-e50a32e0c378/128_default_tc.mp3?aid=rss_feed&feed=xJ0HFl0U",
-        "at": "2026-12-15T20:30:00Z",
-        "t": "آیا خدا یک شخص است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T20:30:00Z",
+        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0089-BSsOy5dn",
+        "title": "خدا عادل است به چه معناست؟"
+      },
       {
         "at": "2026-12-26T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0088-LUkJVAAs",
@@ -162824,11 +162829,6 @@
         "at": "2026-12-25T20:30:00Z",
         "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1",
         "title": "چرا خدا ما را دوست دارد؟"
-      },
-      {
-        "at": "2026-12-22T20:30:00Z",
-        "link": "https://swl-w-jwb.simplecast.com/episodes/gq-0085-XVoa11vJ-afl4Pb81",
-        "title": "چرا خدا ما را آزمایش می‌کند؟"
       }
     ],
     "recent_30d": [
@@ -162841,7 +162841,7 @@
       0,
       0,
       4,
-      30,
+      31,
       30,
       24
     ],
@@ -165639,10 +165639,10 @@
     "status": "active"
   },
   "sdai-noandishi-dini": {
-    "avg_gap_days": 46.3,
+    "avg_gap_days": 43.8,
     "avg_length": 67,
     "episodes": 90,
-    "eps_365": 7,
+    "eps_365": 6,
     "eps_90": 1,
     "first_at": "2023-05-26",
     "first_year": 1402,
@@ -182382,18 +182382,23 @@
     "avg_gap_days": 1.4,
     "avg_length": 33,
     "episodes": 600,
-    "eps_365": 260,
+    "eps_365": 261,
     "eps_90": 64,
-    "first_at": "2024-09-08",
+    "first_at": "2024-09-09",
     "first_year": 1403,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0035-_ccEzl8Y",
-    "last_title": "پیدایش ۱۶: ۱ تا ۱۶",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0036-7oqytgSq",
+    "last_title": "پیدایش ۱۷: ۱ تا ۲۷",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/153cd67b-b6a0-49ec-8a83-c0798d066521/group-item/2980baa3-41c3-4c5f-8ab5-2ce3bf873527/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-27T20:30:00Z",
+        "t": "پیدایش ۱۷: ۱ تا ۲۷"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/affe1eeb-94b1-4ec7-94e0-afeb50751eb6/group-item/cedacfc6-4468-444d-b379-e44457081ab4/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-24T20:30:00Z",
@@ -182428,14 +182433,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/8acb3999-aa9b-4784-89e1-11f2b1c162bf/group-item/c26a1a88-049c-4334-9dce-43942c2c6b7b/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-16T20:30:00Z",
         "t": "پیدایش ۱۱: ۱ تا ۳۲"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/5328998c-97c1-4fa2-807d-a7abca4146f2/group-item/48b334f4-6e1d-461f-8f38-992793145edd/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-12-15T20:30:00Z",
-        "t": "پیدایش ۹: ۱۸ تا ۲۹ و ۱۰: ۱ تا ۳۲"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0036-7oqytgSq",
+        "title": "پیدایش ۱۷: ۱ تا ۲۷"
+      },
       {
         "at": "2026-12-24T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0035-_ccEzl8Y",
@@ -182445,14 +182450,12 @@
         "at": "2026-12-23T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0034-bo9SVtYW",
         "title": "پیدایش ۱۵: ۱ تا ۱۷"
-      },
-      {
-        "at": "2026-12-22T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0033-g0xPMOU_",
-        "title": "پیدایش ۱۴: ۱ تا ۲۴"
       }
     ],
     "recent_30d": [
+      20,
+      22,
+      22,
       21,
       21,
       22,
@@ -182461,10 +182464,7 @@
       22,
       22,
       21,
-      21,
-      22,
-      22,
-      20
+      21
     ],
     "status": "active"
   },
@@ -182655,8 +182655,8 @@
       }
     ],
     "recent_30d": [
-      15,
-      33,
+      16,
+      32,
       0,
       3,
       15,
