@@ -40,7 +40,7 @@ source: PBS NOVA — Shackleton's Antarctic Odyssey
 source_url: https://www.pbs.org/wgbh/nova/shackletonexped/1914/t_shackleton.html
 status: تأییدشده
 -->
-آنچه بیش از هر چیز در دیگران می‌جویم، خوش‌بینی است؛ به‌ویژه خوش‌بینی در برابر ناکامی‌ها و شکست‌های ظاهری. خوش‌بینی، شجاعت واقعی اخلاقی است.
+خوش‌بینی، شجاعت واقعی اخلاقی است.
 <!-- /quote -->
 
 <!-- quote
