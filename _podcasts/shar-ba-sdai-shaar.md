@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [مسعود فردمنش | مرد خدا](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86c9fc49-4bb7-4196-a86a-64249723ac62/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [شهریار | دلی شکسته و چنگی گسسته گیسویم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d158014-9af8-4953-83b1-daaaa2f880a2/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [سعدی | دیدار می‌نمایی و پرهیز می‌کنی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c8b312f0-7ceb-46dc-80ce-ddf2fc30ff03/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [داریوش | دکلمه‌ی بخش ابتدایی ترانه‌ی گلایه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

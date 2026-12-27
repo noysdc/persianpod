@@ -168957,19 +168957,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 69,
-    "eps_365": 69,
-    "eps_90": 69,
+    "episodes": 70,
+    "eps_365": 70,
+    "eps_90": 70,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T06:21:50Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d158014-9af8-4953-83b1-daaaa2f880a2/play.mp3?v=1",
-    "last_title": "شهریار | دلی شکسته و چنگی گسسته گیسویم",
+    "last_at": "2026-12-27T11:20:36Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86c9fc49-4bb7-4196-a86a-64249723ac62/play.mp3?v=1",
+    "last_title": "مسعود فردمنش | مرد خدا",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86c9fc49-4bb7-4196-a86a-64249723ac62/play.mp3?v=1",
+        "at": "2026-12-27T11:20:36Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/86c9fc49-4bb7-4196-a86a-64249723ac62/artwork.jpg?v=1",
+        "t": "مسعود فردمنش | مرد خدا"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d158014-9af8-4953-83b1-daaaa2f880a2/play.mp3?v=1",
         "at": "2026-12-27T06:21:50Z",
@@ -169011,15 +169017,15 @@
         "at": "2026-12-25T18:42:49Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/fa9f9498-5f79-4df2-8e1f-e39a74c140a5/artwork.jpg?v=1",
         "t": "یدالله رویایی | دریایی‌ها ۳۳"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/04d53547-9ea1-47c9-915f-93df11823730/play.mp3?v=1",
-        "at": "2026-12-25T18:41:03Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/04d53547-9ea1-47c9-915f-93df11823730/artwork.jpg?v=1",
-        "t": "فریدون مشیری | ریشه در خاک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T11:20:36Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/86c9fc49-4bb7-4196-a86a-64249723ac62/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86c9fc49-4bb7-4196-a86a-64249723ac62/play.mp3?v=1",
+        "title": "مسعود فردمنش | مرد خدا"
+      },
       {
         "at": "2026-12-27T06:21:50Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6d158014-9af8-4953-83b1-daaaa2f880a2/artwork.jpg?v=1",
@@ -169031,12 +169037,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c8b312f0-7ceb-46dc-80ce-ddf2fc30ff03/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c8b312f0-7ceb-46dc-80ce-ddf2fc30ff03/play.mp3?v=1",
         "title": "سعدی | دیدار می‌نمایی و پرهیز می‌کنی"
-      },
-      {
-        "at": "2026-12-26T19:08:32Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/play.mp3?v=1",
-        "title": "داریوش | دکلمه‌ی بخش ابتدایی ترانه‌ی گلایه"
       }
     ],
     "recent_30d": [
@@ -169051,7 +169051,7 @@
       0,
       0,
       0,
-      69
+      70
     ],
     "status": "active"
   },
