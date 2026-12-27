@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [پایان "حکایت" مسعود فردمنش؛ ترانه‌سرای محبوب و خاطره‌ساز درگذشت](https://www.dw.com/fa-ir/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AD%DA%A9%D8%A7%DB%8C%D8%AA-%D9%85%D8%B3%D8%B9%D9%88%D8%AF-%D9%81%D8%B1%D8%AF%D9%85%D9%86%D8%B4%D8%9B-%D8%AA%D8%B1%D8%A7%D9%86%D9%87%E2%80%8C%D8%B3%D8%B1%D8%A7%DB%8C-%D9%85%D8%AD%D8%A8%D9%88%D8%A8-%D9%88-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA/a-80300674?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [انتقال ۲۰ هواپیمای سوخت‌رسان آمریکایی؛ هاوانا "تسلیم" را منتفی دانست](https://www.dw.com/fa-ir/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%DB%B2%DB%B0-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%DB%8C-%D8%B3%D9%88%D8%AE%D8%AA%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C%D8%9B-%D9%87%D8%A7%D9%88%D8%A7%D9%86%D8%A7-%D8%AA%D8%B3%D9%84%DB%8C%D9%85-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D9%81%DB%8C-%D8%AF%D8%A7%D9%86%D8%B3%D8%AA/a-80300441?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [چشم‌انداز رقابت چین و آمریکا در سال ۲۰۲۷](https://www.dw.com/fa-ir/%DA%86%D8%B4%D9%85%E2%80%8C%D8%A7%D9%86%D8%AF%D8%A7%D8%B2-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%DA%86%DB%8C%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B7/a-80297689?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [حزب‌الله کشته شدن رئیس ستاد نظامی خود در حمله اسرائیل را تأیید کرد](https://www.dw.com/fa-ir/%D8%AD%D8%B2%D8%A8%E2%80%8C%D8%A7%D9%84%D9%84%D9%87-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%AA%D8%A7%D8%AF-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D8%AE%D9%88%D8%AF-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B1%D8%A7-%D8%AA%D8%A3%DB%8C%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF/live-80299434?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 

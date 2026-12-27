@@ -4821,8 +4821,8 @@
       0,
       0,
       0,
-      5,
-      3,
+      6,
+      2,
       5
     ],
     "status": "active"
@@ -37614,10 +37614,15 @@
     "first_at": "2026-12-24",
     "first_year": 1405,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T10:02:00Z",
-    "last_link": "https://www.dw.com/fa-ir/انتقال-۲۰-هواپیمای-سوخت‌رسان-آمریکایی؛-هاوانا-تسلیم-را-منتفی-دانست/a-80300441?maca=per-rss-per-all_volltext-5613-xml-mrss",
-    "last_title": "انتقال ۲۰ هواپیمای سوخت‌رسان آمریکایی؛ هاوانا \"تسلیم\" را منتفی دانست",
+    "last_at": "2026-12-27T10:42:00Z",
+    "last_link": "https://www.dw.com/fa-ir/پایان-حکایت-مسعود-فردمنش؛-ترانه‌سرای-محبوب-و-خاطره‌ساز-درگذشت/a-80300674?maca=per-rss-per-all_volltext-5613-xml-mrss",
+    "last_title": "پایان \"حکایت\" مسعود فردمنش؛ ترانه‌سرای محبوب و خاطره‌ساز درگذشت",
     "recent": [
+      {
+        "at": "2026-12-27T10:42:00Z",
+        "link": "https://www.dw.com/fa-ir/پایان-حکایت-مسعود-فردمنش؛-ترانه‌سرای-محبوب-و-خاطره‌ساز-درگذشت/a-80300674?maca=per-rss-per-all_volltext-5613-xml-mrss",
+        "title": "پایان \"حکایت\" مسعود فردمنش؛ ترانه‌سرای محبوب و خاطره‌ساز درگذشت"
+      },
       {
         "at": "2026-12-27T10:02:00Z",
         "link": "https://www.dw.com/fa-ir/انتقال-۲۰-هواپیمای-سوخت‌رسان-آمریکایی؛-هاوانا-تسلیم-را-منتفی-دانست/a-80300441?maca=per-rss-per-all_volltext-5613-xml-mrss",
@@ -37627,11 +37632,6 @@
         "at": "2026-12-27T07:04:00Z",
         "link": "https://www.dw.com/fa-ir/چشم‌انداز-رقابت-چین-و-آمریکا-در-سال-۲۰۲۷/a-80297689?maca=per-rss-per-all_volltext-5613-xml-mrss",
         "title": "چشم‌انداز رقابت چین و آمریکا در سال ۲۰۲۷"
-      },
-      {
-        "at": "2026-12-27T06:40:00Z",
-        "link": "https://www.dw.com/fa-ir/حزب‌الله-کشته-شدن-رئیس-ستاد-نظامی-خود-در-حمله-اسرائیل-را-تأیید-کرد/live-80299434?maca=per-rss-per-all_volltext-5613-xml-mrss",
-        "title": "حزب‌الله کشته شدن رئیس ستاد نظامی خود در حمله اسرائیل را تأیید کرد"
       }
     ],
     "recent_30d": [
@@ -109455,21 +109455,27 @@
     "status": "stopped"
   },
   "podcast-aorsi": {
-    "avg_gap_days": 37.1,
+    "avg_gap_days": 36.4,
     "avg_length": 34,
-    "episodes": 59,
-    "eps_365": 10,
-    "eps_90": 3,
+    "episodes": 60,
+    "eps_365": 11,
+    "eps_90": 4,
     "first_at": "2020-04-23",
     "first_year": 1399,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T04:38:00Z",
-    "last_link": "https://shows.acast.com/owrsi/episodes/6b0704bff82f6a279cf733e5",
-    "last_title": "قسمت ۵۹ پادکست اورسی | سوی گنجم، جز خرابی رَه نبود",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T10:43:55Z",
+    "last_link": "https://ezdar.owrsi.com/",
+    "last_title": "قسمت ۶۰ پادکست اورسی | درخت آزاد (اِزدار)",
     "max_length": 55,
     "median_length": 27,
     "min_length": 20,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6262e549ad4010001329533a/e/6b30ddab70827df2111e2c94/media.mp3",
+        "at": "2026-12-27T10:43:55Z",
+        "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1798363453755-2f6581dc-16b7-4801-b931-62d247fc457e.jpeg",
+        "t": "قسمت ۶۰ پادکست اورسی | درخت آزاد (اِزدار)"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6262e549ad4010001329533a/e/6b0704bff82f6a279cf733e5/media.mp3",
         "at": "2026-11-27T04:38:00Z",
@@ -109511,15 +109517,15 @@
         "at": "2026-07-03T14:34:53Z",
         "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1783089207763-77939770-33d0-4da4-94a4-317fa4474363.jpeg",
         "t": "قسمت ۵۳ پادکست اورسی | روزها در راه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6262e549ad4010001329533a/e/69f4a5e0e1fad0f98a59c6ff/media.mp3",
-        "at": "2026-05-01T14:14:22Z",
-        "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1777644640934-68851db3-3ce8-41ec-8e84-b48c30314186.jpeg",
-        "t": "قسمت ۵۲ پادکست اورسی | زمینی نو"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T10:43:55Z",
+        "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1798363453755-2f6581dc-16b7-4801-b931-62d247fc457e.jpeg",
+        "link": "https://ezdar.owrsi.com/",
+        "title": "قسمت ۶۰ پادکست اورسی | درخت آزاد (اِزدار)"
+      },
       {
         "at": "2026-11-27T04:38:00Z",
         "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1795690965361-c6a5fee4-b24c-44eb-b51b-8b21ff3f00a8.jpeg",
@@ -109531,12 +109537,6 @@
         "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1793263732729-bd3e909b-fe3e-4b9b-b65d-6d74aad9fe72.jpeg",
         "link": "https://shows.acast.com/owrsi/episodes/chaos",
         "title": "قسمت ۵۸ پادکست اورسی | در میانۀ آشوب می‌‌رقصم"
-      },
-      {
-        "at": "2026-10-16T14:43:42Z",
-        "i": "https://assets.pippa.io/shows/6262e549ad4010001329533a/1792157125259-bf3fe290-f6c8-4752-8a8d-60d07a91b8f5.jpeg",
-        "link": "https://shows.acast.com/owrsi/episodes/remnants",
-        "title": "قسمت ۵۷ پادکست اورسی | رَدِ آنچه نیست"
       }
     ],
     "recent_30d": [
@@ -109551,7 +109551,7 @@
       1,
       1,
       2,
-      0
+      1
     ],
     "status": "active"
   },
@@ -178626,8 +178626,8 @@
       0,
       0,
       8,
-      64,
-      94,
+      65,
+      93,
       99,
       90,
       70,

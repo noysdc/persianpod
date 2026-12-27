@@ -27,9 +27,9 @@ published: true
 در پادکست اورسی به دنبال جوهر وجودی زندگی هستیمحمایت از پادکست:buymeacoffee.com/owrsii
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت ۶۰ پادکست اورسی | درخت آزاد (اِزدار)](https://ezdar.owrsi.com/){:target="_blank" rel="noopener"}
 - [قسمت ۵۹ پادکست اورسی | سوی گنجم، جز خرابی رَه نبود](https://shows.acast.com/owrsi/episodes/6b0704bff82f6a279cf733e5){:target="_blank" rel="noopener"}
 - [قسمت ۵۸ پادکست اورسی | در میانۀ آشوب می‌‌رقصم](https://shows.acast.com/owrsi/episodes/chaos){:target="_blank" rel="noopener"}
-- [قسمت ۵۷ پادکست اورسی | رَدِ آنچه نیست](https://shows.acast.com/owrsi/episodes/remnants){:target="_blank" rel="noopener"}
 
 ---
 
