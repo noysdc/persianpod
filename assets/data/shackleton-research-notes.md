@@ -944,3 +944,51 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: نمی‌توان بیش از اندازه بر مهربانی‌ای تأکید کرد که مسافران تقریباً در همه‌جای آمریکای جنوبی با آن روبه‌رو می‌شوند.
 - منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
 - متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### مری کینگزلی — `kingsley-first-discouraged`
+- اصل انگلیسی: “For the first time on this trip I felt discouraged; it seemed so impossible that we, with our small canoe and scanty crew, could force our way up through that gateway, when the whole Ogowé was rushing down through it.”
+- ترجمه: برای نخستین بار در این سفر دلسرد شدم؛ ناممکن به نظر می‌رسید که ما با آن قایق کوچک و خدمه‌ی اندک، بتوانیم از آن گذرگاه بالا برویم، درحالی‌که تمام رود اوگووه با شتاب از آن پایین می‌آمد.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-clung-and-did-it`
+- اصل انگلیسی: “But we clung to the bank and rocks with hands, poles, and paddle, and did it.”
+- ترجمه: اما با دست‌ها، چوب‌ها و پارو به ساحل و صخره‌ها چسبیدیم و از آن گذشتیم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-sound-principle`
+- اصل انگلیسی: “Feeling now as safe as only a human being can feel who is backed up by a sound principle, I was cautiously crawling to the tail-end of the canoe.”
+- ترجمه: حالا آن‌قدر احساس امنیت می‌کردم که فقط کسی می‌تواند تجربه‌اش کند که به اصلی درست و آزموده تکیه دارد؛ بااحتیاط به انتهای قایق می‌خزیدم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-river-canoe-pleasure`
+- اصل انگلیسی: “Ah me! give me a West African river and a canoe for sheer good pleasure.”
+- ترجمه: آه، یک رودخانه‌ی غرب آفریقایی و یک قایق به من بدهید؛ برای لذت ناب، همین کافی است.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-night-steering`
+- اصل انگلیسی: “I never roused the watch fortunately, but got her off the shadow gallantly single-handed every time, and called myself a fool instead of getting called one.”
+- ترجمه: خوشبختانه هیچ‌وقت نگهبان را بیدار نکردم؛ هر بار، به‌تنهایی و با مهارت قایق را از سایه بیرون کشیدم و به‌جای آنکه دیگران احمق خطابم کنند، خودم به خودم می‌گفتم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-nights-on-river`
+- اصل انگلیسی: “I do not think I ever enjoyed it to the full as I did on those nights dropping down the Rembwé.”
+- ترجمه: فکر نمی‌کنم هیچ‌وقت به اندازه‌ی آن شب‌هایی که در رود رمبوه پایین می‌رفتیم، از زندگی لذت برده باشم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-captain-johnson`
+- اصل انگلیسی: “If I should ever want to engage in a wild and awful career up a West African river I shall start on it by engaging Captain Johnson.”
+- ترجمه: اگر روزی بخواهم ماجراجویی خطرناک و هولناکی را در رودخانه‌ای در غرب آفریقا آغاز کنم، نخستین کارم این خواهد بود که کاپیتان جانسون را به گروه بیاورم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-one-come-out-alive`
+- اصل انگلیسی: “I could rely on, that if one of them and I went into the utter bush together, one of us at least would come out alive and have made something substantial by the venture.”
+- ترجمه: می‌توانستم به او اعتماد کنم؛ اگر من و او با هم به اعماق جنگل می‌رفتیم، دست‌کم یکی‌مان زنده بیرون می‌آمد و از آن ماجرا دستاوردی واقعی به دست می‌آورد.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
