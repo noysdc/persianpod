@@ -866,3 +866,45 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: رود به سوی جنوب می‌رود؛ رشته‌کوه‌ها درست در مسیرش از شرق به غرب کشیده شده‌اند، اما رود آرام از میانشان می‌گذرد؛ انگار کوهستان را مانعی جدی بر سر راهش نمی‌داند.
 - منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
 - متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### دیوید لیوینگستون — `livingstone-fresh-start`
+- اصل انگلیسی: “I determined to make a fresh start into the interior as soon as possible.”
+- ترجمه: تصمیم گرفتم در نخستین فرصت، سفر تازه‌ای را به سوی درون قاره آغاز کنم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-utmost-limits`
+- اصل انگلیسی: “I resolved, therefore, to go to the utmost limits of the Barotse country before coming to a final conclusion.”
+- ترجمه: پس تصمیم گرفتم پیش از رسیدن به نتیجه‌ای قطعی، تا دورترین مرزهای سرزمین باروتسه پیش بروم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-more-afraid-killing`
+- اصل انگلیسی: “I was now more afraid of killing any one than of being killed.”
+- ترجمه: حالا بیش از آنکه از کشته‌شدن بترسم، از این می‌ترسیدم که کسی را بکشم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-rational-beings`
+- اصل انگلیسی: “When I can get the natives to agree in the propriety of any step, they go to the end of the affair without a murmur. I speak to them and treat them as rational beings, and generally get on well with them in consequence.”
+- ترجمه: وقتی بتوانم مردم را به درستیِ یک تصمیم قانع کنم، آن را تا پایان بی‌اعتراض پیش می‌برند. با آن‌ها حرف می‌زنم و همچون انسان‌هایی خردمند رفتار می‌کنم؛ معمولاً نتیجه‌اش هم همکاری خوب آن‌هاست.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-angels-beauty`
+- اصل انگلیسی: “I have often thought, in traveling through their land, that it presents pictures of beauty which angels might enjoy.”
+- ترجمه: بارها در سفر از سرزمینشان با خود اندیشیده‌ام که چه چشم‌اندازهای زیبایی دارد؛ منظره‌هایی که فرشتگان هم از تماشایشان لذت می‌برند.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-six-months-ground`
+- اصل انگلیسی: “Never shall I forget the luxurious pleasure I enjoyed in feeling myself again on a good English couch, after six months' sleeping on the ground.”
+- ترجمه: هرگز لذت آسودن دوباره بر یک تخت راحت انگلیسی را فراموش نمی‌کنم؛ پس از شش ماه خوابیدن روی زمین.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-unseen-hand`
+- اصل انگلیسی: “I think that I see the operation of the unseen hand in all this, and I humbly hope that it will still guide me to do good in my day and generation in Africa.”
+- ترجمه: گمان می‌کنم در همه‌ی این اتفاق‌ها دست پنهانی را می‌بینم و فروتنانه امید دارم همچنان راهنمایم باشد تا در روزگار خودم، در آفریقا، کار نیکی انجام دهم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
