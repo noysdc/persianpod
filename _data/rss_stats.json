@@ -127836,8 +127836,8 @@
       8,
       8,
       7,
-      8,
       9,
+      8,
       8
     ],
     "status": "active"
@@ -145580,21 +145580,27 @@
     "status": "active"
   },
   "radio-mnahj": {
-    "avg_gap_days": 5.2,
-    "avg_length": 44,
-    "episodes": 261,
-    "eps_365": 68,
-    "eps_90": 20,
+    "avg_gap_days": 5.4,
+    "avg_length": 43,
+    "episodes": 262,
+    "eps_365": 69,
+    "eps_90": 21,
     "first_at": "2023-08-10",
     "first_year": 1402,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T04:00:00Z",
-    "last_link": "https://s3.castbox.fm/4f/79/fe/9f55ce4b63a4b815d8991063f4.mp3",
-    "last_title": "پادپخش سرگذشت عباس میرزا: قسمت ۲ | فرمانده نظامی جنگ‌های ایران و روس",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T04:00:00Z",
+    "last_link": "https://s3.castbox.fm/b9/f9/2b/3ac63c46278febfec103c132dd.mp3",
+    "last_title": "جنگ نامه: قسمت ۴ | جنگ ایران و روسیه ۲ - نقش اتفاقات اروپا در جنگ اول ایران و روس",
     "max_length": 109,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/b9/f9/2b/3ac63c46278febfec103c132dd.mp3",
+        "at": "2026-12-27T04:00:00Z",
+        "i": "https://s3.castbox.fm/a0/27/65/d62afb4941a80431d70b96bd57.jpg",
+        "t": "جنگ نامه: قسمت ۴ | جنگ ایران و روسیه ۲ - نقش اتفاقات اروپا در جنگ اول ایران و روس"
+      },
       {
         "a": "https://s3.castbox.fm/4f/79/fe/9f55ce4b63a4b815d8991063f4.mp3",
         "at": "2026-12-09T04:00:00Z",
@@ -145636,15 +145642,15 @@
         "at": "2026-11-15T05:45:36Z",
         "i": "https://s3.castbox.fm/e1/ab/ff/8dcfee46ab9674687d2265723e.jpg",
         "t": "جنگ‌نامه: قسمت ۲ | جنگ ایران و پرتغال ـ اخراج پرتغالی‌ها"
-      },
-      {
-        "a": "https://s3.castbox.fm/0b/7c/d1/14a1ce4c3db0017879bf977bb9.mp3",
-        "at": "2026-11-10T06:30:00Z",
-        "i": "https://s3.castbox.fm/f4/ef/32/524e23498089d6e22195d5ef6a.jpg",
-        "t": "دختر پیامبر: قسمت پنجم | ماجرای هجوم به خانه، وصیت و شهادت حضرت زهرا (س)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T04:00:00Z",
+        "i": "https://s3.castbox.fm/a0/27/65/d62afb4941a80431d70b96bd57.jpg",
+        "link": "https://s3.castbox.fm/b9/f9/2b/3ac63c46278febfec103c132dd.mp3",
+        "title": "جنگ نامه: قسمت ۴ | جنگ ایران و روسیه ۲ - نقش اتفاقات اروپا در جنگ اول ایران و روس"
+      },
       {
         "at": "2026-12-09T04:00:00Z",
         "i": "https://s3.castbox.fm/05/d3/b2/e4f04746f09a5beb40569c66c3.jpg",
@@ -145656,12 +145662,6 @@
         "i": "https://s3.castbox.fm/9f/4f/ba/bfa8ae435fac4efac27ea5c322.jpg",
         "link": "https://s3.castbox.fm/79/35/3c/a65987445a81559bfcf668a600.mp3",
         "title": "چهار سال «حرکت در مه» | روایت صمیمانه مدیر رسانه مناهج از مسیر ساخت رادیو مناهج"
-      },
-      {
-        "at": "2026-12-06T04:00:00Z",
-        "i": "https://s3.castbox.fm/eb/46/02/73b2404485a124f3b0dfd1e512.jpg",
-        "link": "https://s3.castbox.fm/9c/4b/3a/d38f714f8db9b0114e14713af7.mp3",
-        "title": "پادپخش سرگذشت عباس میرزا: قسمت ۱ | فرمانده نظامی جنگ‌های ایران و روس"
       }
     ],
     "recent_30d": [
@@ -145676,7 +145676,7 @@
       2,
       8,
       7,
-      5
+      6
     ],
     "status": "active"
   },
