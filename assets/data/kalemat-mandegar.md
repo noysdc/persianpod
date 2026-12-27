@@ -2157,3 +2157,87 @@ status: تأییدشده
 -->
 رود به سوی جنوب می‌رود؛ رشته‌کوه‌ها درست در مسیرش از شرق به غرب کشیده شده‌اند، اما رود آرام از میانشان می‌گذرد؛ انگار کوهستان را مانعی جدی بر سر راهش نمی‌داند.
 <!-- /quote -->
+
+<!-- quote
+id: livingstone-fresh-start
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+تصمیم گرفتم در نخستین فرصت، سفر تازه‌ای را به سوی درون قاره آغاز کنم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-utmost-limits
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+پس تصمیم گرفتم پیش از رسیدن به نتیجه‌ای قطعی، تا دورترین مرزهای سرزمین باروتسه پیش بروم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-more-afraid-killing
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+حالا بیش از آنکه از کشته‌شدن بترسم، از این می‌ترسیدم که کسی را بکشم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-rational-beings
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+وقتی بتوانم مردم را به درستیِ یک تصمیم قانع کنم، آن را تا پایان بی‌اعتراض پیش می‌برند. با آن‌ها حرف می‌زنم و همچون انسان‌هایی خردمند رفتار می‌کنم؛ معمولاً نتیجه‌اش هم همکاری خوب آن‌هاست.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-angels-beauty
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+بارها در سفر از سرزمینشان با خود اندیشیده‌ام که چه چشم‌اندازهای زیبایی دارد؛ منظره‌هایی که فرشتگان هم از تماشایشان لذت می‌برند.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-six-months-ground
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+هرگز لذت آسودن دوباره بر یک تخت راحت انگلیسی را فراموش نمی‌کنم؛ پس از شش ماه خوابیدن روی زمین.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-unseen-hand
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+گمان می‌کنم در همه‌ی این اتفاق‌ها دست پنهانی را می‌بینم و فروتنانه امید دارم همچنان راهنمایم باشد تا در روزگار خودم، در آفریقا، کار نیکی انجام دهم.
+<!-- /quote -->
