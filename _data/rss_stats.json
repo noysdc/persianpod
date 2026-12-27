@@ -3842,7 +3842,7 @@
     "avg_gap_days": 29.2,
     "episodes": 10,
     "eps_365": 10,
-    "eps_90": 3,
+    "eps_90": 2,
     "first_at": "2026-02-18",
     "first_year": 1404,
     "last": "1405/08/17",
@@ -3876,8 +3876,8 @@
       0,
       1,
       0,
-      1,
       2,
+      1,
       1,
       0
     ],
@@ -137107,7 +137107,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       0,
       0,
       0,
@@ -144618,21 +144618,27 @@
     "status": "active"
   },
   "radio-ghsh-kodk": {
-    "avg_gap_days": 7.7,
+    "avg_gap_days": 7.4,
     "avg_length": 9,
     "episodes": 260,
-    "eps_365": 25,
-    "eps_90": 23,
+    "eps_365": 26,
+    "eps_90": 24,
     "first_at": "2018-07-17",
     "first_year": 1397,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T17:00:10Z",
-    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4da47dc2-27de-4e87-afc7-b55be4e9d440/play.mp3?v=1",
-    "last_title": "خرسی کوچولو میخواد بخوابه",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T17:00:10Z",
+    "last_link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/play.mp3?v=1",
+    "last_title": "من و درّه لیقوان",
     "max_length": 17,
     "median_length": 9,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/play.mp3?v=1",
+        "at": "2026-12-27T17:00:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/artwork.jpg?v=1",
+        "t": "من و درّه لیقوان"
+      },
       {
         "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4da47dc2-27de-4e87-afc7-b55be4e9d440/play.mp3?v=1",
         "at": "2026-12-26T17:00:10Z",
@@ -144674,15 +144680,15 @@
         "at": "2026-12-21T17:00:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/f56621be-e67f-4702-acca-d83488791a6f/artwork.jpg?v=1",
         "t": "ماهی کوچولو وماه_قصه کودکانه صوتی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/2addea92-79cd-4a16-afb9-99899147dbab/play.mp3?v=1",
-        "at": "2026-12-20T17:00:08Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/2addea92-79cd-4a16-afb9-99899147dbab/artwork.jpg?v=1",
-        "t": "سنجاب کوچولوی بازیگوش"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T17:00:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/play.mp3?v=1",
+        "title": "من و درّه لیقوان"
+      },
       {
         "at": "2026-12-26T17:00:10Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/4da47dc2-27de-4e87-afc7-b55be4e9d440/artwork.jpg?v=1",
@@ -144694,12 +144700,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/75745de1-6865-4079-943d-3a1ae18f53e7/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/75745de1-6865-4079-943d-3a1ae18f53e7/play.mp3?v=1",
         "title": "ملکه آرزوها"
-      },
-      {
-        "at": "2026-12-24T18:08:42Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episodes/6b03c3a0-da63-42f9-8e7b-43451df704f0/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/6b03c3a0-da63-42f9-8e7b-43451df704f0/play.mp3?v=1",
-        "title": "راز قشنگ جنگل سبز"
       }
     ],
     "recent_30d": [
@@ -144714,7 +144714,7 @@
       0,
       0,
       0,
-      23
+      24
     ],
     "status": "active"
   },

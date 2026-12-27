@@ -25,9 +25,9 @@ published: true
 امیدواریم از قصه‌ها لذت ببرید. قبل اینکه قصه‌ای رو برای کودکتون پخش کنید به گروه سنی قصه دقت کنید. رادیو قصه کودک خاله سمینا قصه شب قصه کودک کانال اصلی رادیو قصه قصه‌های کودکانه صوتی شب لالایی شب
 
 ## تازه‌ترین قسمت‌ها
+- [من و درّه لیقوان](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/cfbb5cff-460e-48c6-a75e-0301ed51ad2f/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [خرسی کوچولو میخواد بخوابه](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/4da47dc2-27de-4e87-afc7-b55be4e9d440/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [ملکه آرزوها](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/75745de1-6865-4079-943d-3a1ae18f53e7/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [راز قشنگ جنگل سبز](https://play.rabt.host/podcast/a67ae3ee-8a31-4b06-934a-13f6ec364ed7/episode/6b03c3a0-da63-42f9-8e7b-43451df704f0/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
