@@ -1197,3 +1197,27 @@ status: تأییدشده
 -->
 برای یک دریانورد، کشتی چیزی بیش از خانه‌ای شناور است؛ من همه‌ی آرزوها، امیدها و خواسته‌هایم را در Endurance گره زده بودم.
 <!-- /quote -->
+
+<!-- quote
+id: shackleton-known-dangers-better
+person: ارنست شکلتون
+category: بقا، تصمیم‌گیری، ناشناخته، تجربه
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد دوم، فصل اول: Some Notes on the Southern Journey؛ تأمل شکلتون هنگام بازگشت از یخچال، خط ۴۶۲ نسخه‌ی دیجیتال
+source_url: https://mail.gutenberg.net.au/ebooks12/1202761h.html
+status: تأییدشده
+-->
+خطرهایی که می‌شناختیم، از خطرهایی که نمی‌شناختیم بهتر بودند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-hunger-primitive
+person: ارنست شکلتون
+category: بقا، گرسنگی، تجربه‌ی انسانی، سفر
+kind: ترجمه
+source: The Heart of the Antarctic (1909)، جلد دوم، فصل اول: Some Notes on the Southern Journey؛ شرح شکلتون از گرسنگی شدید گروه در مسیر قطب، خط ۳۷۸ نسخه‌ی دیجیتال
+source_url: https://mail.gutenberg.net.au/ebooks12/1202761h.html
+status: تأییدشده
+-->
+گرسنگی انسان را به موجودی بسیار ابتدایی بدل می‌کند؛ و ما فهمیدیم گرسنگیِ جان‌فرسا یعنی چه.
+<!-- /quote -->
