@@ -515,18 +515,6 @@ status: تأییدشده
 <!-- /quote -->
 
 <!-- quote
-id: shackleton-do-best
-person: ارنست شکلتون
-category: تلاش، محدودیت، تصمیم‌گیری، مسئولیت
-kind: ترجمه
-source: The Heart of the Antarctic (1909)، جلد اول، فصل بیست‌وسوم: On the Plateau to the Farthest South
-source_url: https://gutenberg.net.au/ebooks12/1202361h.html
-status: تأییدشده
--->
-انسان فقط می‌تواند نهایت تلاشش را بکند؛ و ما با نیرومندترین نیروهای طبیعت روبه‌رو شده‌ایم.
-<!-- /quote -->
-
-<!-- quote
 id: shackleton-limit-reached
 person: ارنست شکلتون
 category: استقامت، شناخت محدودیت، تصمیم‌گیری، بقا
