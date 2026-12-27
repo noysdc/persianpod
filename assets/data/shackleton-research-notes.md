@@ -616,9 +616,9 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
 ### داگلاس موسون — `mawson-this-is-the-end`
-- اصل انگلیسی: “Going up a long, fairly steep slope, deeply covered with soft snow, broke through lid of crevasse but caught myself at thighs, got out, turned fifty yards to the north, then attempted to cross trend of crevasse, there being no indication of it; a few moments later found myself dangling fourteen feet below on end of rope in crevasse—sledge creeping to mouth—had time to say to myself, 'so this is the end,' expecting the sledge every moment to crash on my head and all to go to the unseen bottom—then thought of the food uneaten on the sledge; but as the sledge pulled up without letting me down, thought of Providence giving me another chance.”
-- ترجمه: در شیبی نسبتاً تند و پوشیده از برف نرم، ناگهان سقف شکاف یخی شکست. چند لحظه بعد، چهارده فوت پایین‌تر، از طناب آویزان بودم و سورتمه هم به لبه‌ی شکاف نزدیک می‌شد. فرصت کردم با خودم بگویم: «پس پایان همین است»؛ انتظار داشتم سورتمه هر لحظه روی سرم سقوط کند. بعد به غذای نخورده‌ی روی سورتمه فکر کردم؛ اما سورتمه مرا پایین نکشید و با خودم گفتم تقدیر یک فرصت دیگر به من داده است.
-- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- اصل انگلیسی: “a few moments later found myself dangling fourteen feet below on end of rope in crevasse—sledge creeping to mouth—had time to say to myself, 'so this is the end,'”
+- ترجمه: چند لحظه بعد، خودم را دیدم که چهارده فوت پایین‌تر، از طنابی در شکاف یخی آویزانم... فرصت کردم با خودم بگویم: «پس پایان همین است.»
+- منبع: The Home of the Blizzard (1915)، یادداشت روزانه‌ی موسون در سفر انفرادی بازگشت، خط ۳۰۱۰.
 - متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
 
 ### داگلاس موسون — `mawson-faintness-camp`
@@ -663,10 +663,10 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
 - متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
 
-### داگلاس موسون — `mawson-within-sight-of-hut`
-- اصل انگلیسی: “In a couple of hours I was within one mile and a half of the Hut.”
-- ترجمه: دو ساعت بعد، تنها یک‌ونیم مایل با کلبه فاصله داشتم.
-- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+### داگلاس موسون — `mawson-terrible-chapter-finished`
+- اصل انگلیسی: “Well, what matter! the long journey was at an end—a terrible chapter of my life was finished!”
+- ترجمه: خب، چه اهمیتی داشت؟ سفر طولانی به پایان رسیده بود؛ فصلی هولناک از زندگی‌ام بسته شده بود!
+- منبع: The Home of the Blizzard (1915)، روایت موسون از رسیدن به نزدیکی قرارگاه پس از سفر انفرادی، خط ۳۰۶۸.
 - متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
 
 ### داگلاس موسون — `mawson-opportunity-came`
@@ -694,9 +694,9 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
 
 ### اپسلی چری-گارد — `cherry-angels-and-fools`
-- اصل انگلیسی: “I never heard an angry word: once only ... I heard an impatient one: and these groans were the nearest approach to complaint. Most men would have howled.”
-- ترجمه: هرگز کلمه‌ای از سر خشم نشنیدم؛ فقط یک بار صدایی بی‌حوصله شنیدم و همین ناله‌ها نزدیک‌ترین چیزی بود که به شکایت شباهت داشت. بیشتر آدم‌ها فریاد می‌کشیدند.
-- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- اصل انگلیسی: “It is extraordinary how often angels and fools do the same thing in this life, and I have never been able to settle which we were on this journey.”
+- ترجمه: شگفت‌انگیز است که در این زندگی، فرشته‌ها و احمق‌ها چقدر شبیه هم عمل می‌کنند؛ و من هنوز نتوانسته‌ام بفهمم در آن سفر کدام‌یک بودیم.
+- منبع: The Worst Journey in the World (1922)، تأمل شخصی چری-گارد درباره‌ی رفتار گروه در سفر زمستانی، خط ۲۹۷۹.
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
 
 ### اپسلی چری-گارد — `cherry-helpless-survival`
@@ -708,7 +708,7 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 ### ویلیام لشلی — `lashly-kindness-critical-time`
 - اصل انگلیسی: “I shall never forget the kindness bestowed on me at a critical time in our travels, but I think we could go to any length of trouble to assist one another; in such time and such a place we must trust in a higher power to pull us through.”
 - ترجمه: هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
-- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- منبع: یادداشت روزانه‌ی ویلیام لشلی، ۱۳ فوریه ۱۹۱۲؛ بازنشر در The Worst Journey in the World (1922)، خط ۴۳۵۰. این متن از دفتر لشلی است، نه نوشته‌ی چری-گارد.
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
 
 ### اپسلی چری-گارد — `cherry-proper-one-thing-at-time`
@@ -958,9 +958,9 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
 ### مری کینگزلی — `kingsley-sound-principle`
-- اصل انگلیسی: “Feeling now as safe as only a human being can feel who is backed up by a sound principle, I was cautiously crawling to the tail-end of the canoe.”
-- ترجمه: حالا آن‌قدر احساس امنیت می‌کردم که فقط کسی می‌تواند تجربه‌اش کند که به اصلی درست و آزموده تکیه دارد؛ بااحتیاط به انتهای قایق می‌خزیدم.
-- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- اصل انگلیسی: “Feeling now as safe as only a human being can feel who is backed up by a sound principle, I was cautiously crawling to the tail-end of the canoe, intent on kneeling in it to look after it, when I heard a dreadful outcry on the bank.”
+- ترجمه: با تکیه بر اصلی درست و آزموده، چنان احساس امنیت می‌کردم که بااحتیاط به انتهای قایق می‌خزیدم تا آن را بهتر هدایت کنم؛ درست همان لحظه صدای فریادی هولناک از ساحل شنیدم.
+- منبع: Travels in West Africa (1897)، روایت اول‌شخص کینگزلی از نخستین تلاش برای هدایت قایق در جریان رود اوگووه، خط ۴۰۷.
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
 ### مری کینگزلی — `kingsley-river-canoe-pleasure`
@@ -976,9 +976,9 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
 ### مری کینگزلی — `kingsley-nights-on-river`
-- اصل انگلیسی: “I do not think I ever enjoyed it to the full as I did on those nights dropping down the Rembwé.”
-- ترجمه: فکر نمی‌کنم هیچ‌وقت به اندازه‌ی آن شب‌هایی که در رود رمبوه پایین می‌رفتیم، از زندگی لذت برده باشم.
-- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- اصل انگلیسی: “Indeed, much as I have enjoyed life in Africa, I do not think I ever enjoyed it to the full as I did on those nights dropping down the Rembwé.”
+- ترجمه: با همه‌ی لذت‌هایی که در آفریقا برده‌ام، فکر نمی‌کنم هیچ‌وقت به اندازه‌ی آن شب‌هایی که در رود رمبوه پایین می‌رفتیم، از زندگی لذت برده باشم.
+- منبع: Travels in West Africa (1897)، توصیف کینگزلی از شب‌پیمایی با قایق در رود رمبوه، خط ۷۲۶.
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
 ### مری کینگزلی — `kingsley-captain-johnson`
@@ -988,7 +988,8 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
 ### مری کینگزلی — `kingsley-drawbacks-everywhere`
-- اصل انگلیسی: “I could rely on, that if one of them and I went into the utter bush together, one of us at least would come out alive and have made something substantial by the venture.”
-- ترجمه: می‌توانستم به او اعتماد کنم؛ اگر من و او با هم به اعماق جنگل می‌رفتیم، دست‌کم یکی‌مان زنده بیرون می‌آمد و از آن ماجرا دستاوردی واقعی به دست می‌آورد.
-- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- اصل انگلیسی: “Drawbacks, you say? Well, yes, but where are there not drawbacks?”
+- ترجمه: عیب‌ونقص می‌پرسید؟ بله، البته؛ اما کجا نیست؟
+- منبع: Travels in West Africa (1897)، تأمل کینگزلی درباره‌ی سفر شبانه با قایق در رود رمبوه، خط ۷۲۶.
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
