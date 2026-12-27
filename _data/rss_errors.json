@@ -220,7 +220,7 @@
     "rss": "https://apis.rfi.fr/products/get_product/rfi_getpodcast_by_nid?program.entrepriseId=WBMZ3107-RFI-FA-20200930&token_application=975d23b8-7a07-11e8-9f62-005056a90194"
   },
   "hnr-jng": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -336,7 +336,7 @@
     "rss": "https://sinasharifzadeh.com/category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%DB%8C/feed/"
   },
   "mjlh-aintrnti-tnasb-andam": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://podcaster.namlik.me/rss/42"
   },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
@@ -452,7 +452,7 @@
     "rss": "https://webmasterplus.ir/feed/"
   },
   "podcast-radio-traolkst": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/118"
   },
   "podcast-rahbr": {
@@ -536,7 +536,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
+    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
