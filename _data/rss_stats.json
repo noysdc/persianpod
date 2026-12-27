@@ -25968,8 +25968,8 @@
       0,
       0,
       0,
-      7,
-      33,
+      11,
+      29,
       19,
       34,
       13,
@@ -39494,8 +39494,8 @@
       1,
       4,
       5,
-      3,
       4,
+      3,
       3,
       2,
       2
@@ -103551,21 +103551,27 @@
     "status": "stopped"
   },
   "pishkhoan-ktab": {
-    "avg_gap_days": 27.6,
+    "avg_gap_days": 25.9,
     "avg_length": 23,
-    "episodes": 172,
-    "eps_365": 14,
-    "eps_90": 9,
+    "episodes": 173,
+    "eps_365": 15,
+    "eps_90": 10,
     "first_at": "2022-06-29",
     "first_year": 1401,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T14:11:17Z",
-    "last_link": "https://shows.acast.com/pishkhan/episodes/6b2bd6858a8d60a8b9a0d568",
-    "last_title": "ای دی اچ دی و اختلافات زناشویی",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T08:54:18Z",
+    "last_link": "https://shows.acast.com/pishkhan/episodes/6b30d2395079f14a4fb5cd9e",
+    "last_title": "ذهن‌های پراکنده: فراموش کردن یاد؛ آینده",
     "max_length": 328,
     "median_length": 24,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6b30d2395079f14a4fb5cd9e/media.mp3",
+        "at": "2026-12-27T08:54:18Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1798361638277-995e99d5-323b-4346-ba3c-333eda5440a7.jpeg",
+        "t": "ذهن‌های پراکنده: فراموش کردن یاد؛ آینده"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6b2bd6858a8d60a8b9a0d568/media.mp3",
         "at": "2026-12-23T14:11:17Z",
@@ -103607,15 +103613,15 @@
         "at": "2026-10-21T19:22:33Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1792610067377-f347ee2d-5767-4674-b021-24593c2112b8.jpeg",
         "t": "خاطرات گوگوش بخش سوم : نظم جدید"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/662f7b92e9f4880011bfb4d2/e/6ac3b9f65f53b6c30cf4c929/media.mp3",
-        "at": "2026-10-05T16:58:12Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1791209967215-056543ba-a32f-4f7f-8c6e-ba7409786b62.jpeg",
-        "t": "مهم ترین ارگان جنسی انسان مغزشه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T08:54:18Z",
+        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1798361638277-995e99d5-323b-4346-ba3c-333eda5440a7.jpeg",
+        "link": "https://shows.acast.com/pishkhan/episodes/6b30d2395079f14a4fb5cd9e",
+        "title": "ذهن‌های پراکنده: فراموش کردن یاد؛ آینده"
+      },
       {
         "at": "2026-12-23T14:11:17Z",
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1798034908107-b0d83394-1087-4182-959f-5b9bfc173a36.jpeg",
@@ -103627,12 +103633,6 @@
         "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1797750367621-dd69ed44-d129-4727-90d0-d4d9a98a52d9.jpeg",
         "link": "https://shows.acast.com/pishkhan/episodes/6b277f14c12752d94aa40cca",
         "title": "همه ما در معرض دیوانگی هستیم"
-      },
-      {
-        "at": "2026-12-12T18:43:28Z",
-        "i": "https://assets.pippa.io/shows/662f7b92e9f4880011bfb4d2/1797100894010-18615e4c-429d-404a-a0b6-bba1f5648710.jpeg",
-        "link": "https://shows.acast.com/pishkhan/episodes/6b1d35b28a6c47888daad5ec",
-        "title": "«هزاران مسیری که هرگز به مقصد نرسیده‌اند»"
       }
     ],
     "recent_30d": [
@@ -103647,7 +103647,7 @@
       2,
       3,
       2,
-      4
+      5
     ],
     "status": "active"
   },
@@ -169289,8 +169289,8 @@
       0,
       0,
       0,
-      3,
       4,
+      3,
       3,
       4,
       4,
@@ -171304,8 +171304,8 @@
       0,
       0,
       15,
-      193,
-      104,
+      205,
+      92,
       0,
       0,
       0,
@@ -179887,8 +179887,8 @@
       3,
       0,
       26,
-      68,
-      99,
+      69,
+      98,
       5,
       2,
       10,
