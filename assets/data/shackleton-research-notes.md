@@ -567,49 +567,49 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
 - متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
 
-### رابرت فالکن اسکات — `scott-crevasse-steps`
+### رابرت فالکون اسکات — `scott-crevasse-steps`
 - اصل انگلیسی: “I write this sitting in our tent waiting for the fog to clear—an exasperating position as we are in the worst crevassed region.”
 - ترجمه: این‌ها را در چادر می‌نویسم و منتظرم مه کنار برود؛ انتظار طاقت‌فرسایی است، چون در خطرناک‌ترین منطقه‌ی شکاف‌های یخی هستیم.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-which-step-gives-way`
+### رابرت فالکون اسکات — `scott-which-step-gives-way`
 - اصل انگلیسی: “As first man I get first chance, and it's decidedly exciting not knowing which step will give way.”
 - ترجمه: چون نفر اولم، اولین شانس هم با من است؛ و واقعاً هیجان‌انگیز است که ندانی کدام قدم زیر پایت خالی خواهد شد.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-hardest-month`
+### رابرت فالکون اسکات — `scott-hardest-month`
 - اصل انگلیسی: “I do not think human beings ever came through such a month as we have come through.”
 - ترجمه: فکر نمی‌کنم انسانی تا به حال ماهی به سختی ماهی را که ما پشت سر گذاشتیم، از سر گذرانده باشد.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-not-afraid-end`
+### رابرت فالکون اسکات — `scott-not-afraid-end`
 - اصل انگلیسی: “I am not at all afraid of the end, but sad to miss many a humble pleasure which I had planned for the future on our long marches.”
 - ترجمه: اصلاً از پایان نمی‌ترسم؛ فقط دلم می‌گیرد که دیگر فرصت آن لذت‌های ساده‌ای را نخواهم داشت که برای روزهای آینده، در راه‌پیمایی‌های طولانی‌مان، در ذهن داشتم.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-songs-in-tent`
+### رابرت فالکون اسکات — `scott-songs-in-tent`
 - اصل انگلیسی: “We are in a desperate state, feet frozen, &c. No fuel and a long way from food, but it would do your heart good to be in our tent, to hear our songs and the cheery conversation as to what we will do when we get to Hut Point.”
 - ترجمه: در وضعیتی ناامیدکننده‌ایم؛ پاهایمان یخ زده، سوخت نداریم و تا آذوقه راه زیادی مانده است. بااین‌حال، اگر در چادرمان بودی دلت گرم می‌شد؛ آوازهایمان و گفت‌وگوی شادمانه‌مان را می‌شنیدی درباره‌ی کارهایی که وقتی به هات پوینت برسیم انجام خواهیم داد.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-die-like-gentlemen`
+### رابرت فالکون اسکات — `scott-die-like-gentlemen`
 - اصل انگلیسی: “But we have been to the Pole and we shall die like gentlemen.”
 - ترجمه: اما ما به قطب رسیده‌ایم و مثل جنتلمن‌ها خواهیم مرد.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-face-it-like-men`
+### رابرت فالکون اسکات — `scott-face-it-like-men`
 - اصل انگلیسی: “After all we are setting a good example to our countrymen, if not by getting into a tight place, by facing it like men when we were there.”
 - ترجمه: در نهایت، اگر نه با گرفتارشدن در چنین وضعی، دست‌کم با مردانه روبه‌رو شدن با آن، برای هم‌وطنانمان الگوی خوبی به جا می‌گذاریم.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکن اسکات — `scott-pleasure-good-men`
+### رابرت فالکون اسکات — `scott-pleasure-good-men`
 - اصل انگلیسی: “The greatest source of pleasure to me is to realise that I have such men as Bowers and P.O. Evans for the Southern journey.”
 - ترجمه: بزرگ‌ترین مایه‌ی خوشحالی‌ام این است که در سفر جنوبی، مردانی چون باوِرز و افسر ارشد ایوانز را در کنار خود دارم.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
