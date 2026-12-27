@@ -57509,19 +57509,25 @@
   "hzar-o-ik-shb": {
     "avg_gap_days": 6.0,
     "avg_length": 32,
-    "episodes": 286,
-    "eps_365": 61,
-    "eps_90": 18,
+    "episodes": 287,
+    "eps_365": 62,
+    "eps_90": 19,
     "first_at": "2020-04-27",
     "first_year": 1399,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T20:28:42Z",
-    "last_link": "https://s3.castbox.fm/83/3f/d9/3f78a747c98837010a09821a84.mp3",
-    "last_title": "سرزمین جاوید 2- در پایتخت لیدی - اپیزود 9 (بخش اول)",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T14:27:30Z",
+    "last_link": "https://s3.castbox.fm/af/33/52/235edf4242b224e89b2b374818.mp3",
+    "last_title": "سرزمین جاوید 2 - در پایتخت لیدی - اپیزود 9 (بخش دوم)",
     "max_length": 48,
     "median_length": 32,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/af/33/52/235edf4242b224e89b2b374818.mp3",
+        "at": "2026-12-27T14:27:30Z",
+        "i": "https://s3.castbox.fm/41/a4/d2/9f97ab41af9107e6131d552b12.jpg",
+        "t": "سرزمین جاوید 2 - در پایتخت لیدی - اپیزود 9 (بخش دوم)"
+      },
       {
         "a": "https://s3.castbox.fm/83/3f/d9/3f78a747c98837010a09821a84.mp3",
         "at": "2026-12-22T20:28:42Z",
@@ -57563,15 +57569,15 @@
         "at": "2026-11-09T17:42:28Z",
         "i": "https://s3.castbox.fm/04/60/77/d18fac4d20b6ed32cdd82cbf8e.jpg",
         "t": "سرزمین جاوید 2 - محاصره بلخ - اپیزود 7 (بخش اول)"
-      },
-      {
-        "a": "https://s3.castbox.fm/2c/f1/68/790f6e4dababd675a96a1df668.mp3",
-        "at": "2026-11-05T16:51:44Z",
-        "i": "https://s3.castbox.fm/05/66/12/36525d495f9398c0b21f9742b7.jpg",
-        "t": "سرزمین جاوید2 -ماجرای بردیای جدید و سوء قصد به داریوش-اپیزود 6 (بخش دوم)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T14:27:30Z",
+        "i": "https://s3.castbox.fm/41/a4/d2/9f97ab41af9107e6131d552b12.jpg",
+        "link": "https://s3.castbox.fm/af/33/52/235edf4242b224e89b2b374818.mp3",
+        "title": "سرزمین جاوید 2 - در پایتخت لیدی - اپیزود 9 (بخش دوم)"
+      },
       {
         "at": "2026-12-22T20:28:42Z",
         "i": "https://s3.castbox.fm/31/42/a2/d15a9f4c3396f06ea450b45c18.jpg",
@@ -57583,12 +57589,6 @@
         "i": "https://s3.castbox.fm/8a/df/64/6f3de24c5f9733a2f13f708d29.jpg",
         "link": "https://s3.castbox.fm/ce/83/be/dc47794c14a6396fa9ff334214.mp3",
         "title": "سرزمین جاوید2- اولین جنگ ایرانیان با یونانیان- اپیزود 8 (بخش سوم)"
-      },
-      {
-        "at": "2026-12-07T15:58:58Z",
-        "i": "https://s3.castbox.fm/40/15/d1/5b0040466e8492c95d1a742247.jpg",
-        "link": "https://s3.castbox.fm/48/b9/46/2395b64f8392fd738404202a8c.mp3",
-        "title": "سرزمین جاوید 2 - اولین جنگ ایرانیان با یونانیان - اپیزود 8 (بخش دوم)"
       }
     ],
     "recent_30d": [
@@ -57603,7 +57603,7 @@
       6,
       8,
       6,
-      4
+      5
     ],
     "status": "active"
   },
@@ -103310,8 +103310,8 @@
       }
     ],
     "recent_30d": [
-      0,
-      3,
+      2,
+      1,
       0,
       1,
       0,
@@ -162066,21 +162066,27 @@
     "status": "stopped"
   },
   "rpap": {
-    "avg_gap_days": 34.8,
-    "avg_length": 73,
-    "episodes": 45,
-    "eps_365": 11,
-    "eps_90": 2,
+    "avg_gap_days": 32.3,
+    "avg_length": 72,
+    "episodes": 46,
+    "eps_365": 12,
+    "eps_90": 3,
     "first_at": "2022-05-07",
     "first_year": 1401,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T14:30:00Z",
-    "last_link": "https://shows.acast.com/wrapup-podcast/episodes/6b27c4b6baf5fbc0568fbf08",
-    "last_title": "دو قرن سکوت ( قسمت اول )",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T14:20:42Z",
+    "last_link": "https://shows.acast.com/wrapup-podcast/episodes/6b311ebad5a9b6a31c33aa68",
+    "last_title": "دو قرن سکوت ( قسمت پایانی )",
     "max_length": 90,
-    "median_length": 71,
+    "median_length": 72,
     "min_length": 52,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/6b311ebad5a9b6a31c33aa68/media.mp3",
+        "at": "2026-12-27T14:20:42Z",
+        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1798379371308-01dc4805-f6fb-4d12-beae-23fb54774185.jpeg",
+        "t": "دو قرن سکوت ( قسمت پایانی )"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/6b27c4b6baf5fbc0568fbf08/media.mp3",
         "at": "2026-12-20T14:30:00Z",
@@ -162122,15 +162128,15 @@
         "at": "2026-05-18T14:30:00Z",
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1778680275565-d7c3ae53-f4dc-4c08-9dd2-33dd4df8db52.jpeg",
         "t": "هنر شفاف اندیشیدن / قسمت پایانی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6254327779d35a00135d17c9/e/6a03058f92e9663a6fe655ad/media.mp3",
-        "at": "2026-05-12T10:48:47Z",
-        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1778582751721-7076fb5b-e52c-46c9-a23e-fa6eb9517b62.jpeg",
-        "t": "هنر شفاف اندیشیدن / قسمت اول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T14:20:42Z",
+        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1798379371308-01dc4805-f6fb-4d12-beae-23fb54774185.jpeg",
+        "link": "https://shows.acast.com/wrapup-podcast/episodes/6b311ebad5a9b6a31c33aa68",
+        "title": "دو قرن سکوت ( قسمت پایانی )"
+      },
       {
         "at": "2026-12-20T14:30:00Z",
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1797768219210-3ff97201-a4e4-4ce0-9ad0-9e7c44f1f3bb.jpeg",
@@ -162142,12 +162148,6 @@
         "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1792864233584-e7c34dae-02fb-40db-8348-94ca97b5e224.jpeg",
         "link": "https://shows.acast.com/wrapup-podcast/episodes/6adcf142d39b76001f540924",
         "title": "تاریخچه بلاهت"
-      },
-      {
-        "at": "2026-09-17T15:04:48Z",
-        "i": "https://assets.pippa.io/shows/6254327779d35a00135d17c9/1789657069184-95fb5854-36e2-4291-932c-2e514e6ea460.jpeg",
-        "link": "https://shows.acast.com/wrapup-podcast/episodes/6aac01914cef87591d880bc8",
-        "title": "شهر فرنگ اروپا"
       }
     ],
     "recent_30d": [
@@ -162162,7 +162162,7 @@
       1,
       1,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -169745,7 +169745,7 @@
       }
     ],
     "recent_30d": [
-      4,
+      3,
       0,
       0,
       0,
@@ -178629,8 +178629,8 @@
       99,
       90,
       70,
-      75,
-      88
+      76,
+      87
     ],
     "status": "active"
   },
@@ -182560,8 +182560,8 @@
       12,
       37,
       42,
-      36,
-      23,
+      37,
+      22,
       33
     ],
     "status": "active"
