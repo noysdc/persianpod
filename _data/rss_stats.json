@@ -56425,21 +56425,27 @@
     "status": "stopped"
   },
   "hra-hara": {
-    "avg_gap_days": 12.5,
-    "avg_length": 24,
-    "episodes": 33,
-    "eps_365": 14,
-    "eps_90": 9,
+    "avg_gap_days": 11.9,
+    "avg_length": 26,
+    "episodes": 34,
+    "eps_365": 15,
+    "eps_90": 10,
     "first_at": "2022-05-16",
     "first_year": 1401,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T09:22:48Z",
-    "last_link": "https://shenoto.com/album/podcast/1906486/اپیزود ۳۲: ۳ روز پریود، ۹ روز PMS",
-    "last_title": "اپیزود ۳۲: ۳ روز پریود، ۹ روز PMS",
-    "max_length": 61,
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T18:39:23Z",
+    "last_link": "https://shenoto.com/album/podcast/1908813/اپیزود ۳۳: دیابت و PMOS",
+    "last_title": "اپیزود ۳۳: دیابت و PMOS",
+    "max_length": 74,
     "median_length": 21,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/d61b7d88-0224-11f2-b2b1-0640c22faec6.mp3",
+        "at": "2026-12-27T18:39:23Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9741634/9818e3a130c0940bc7da3e8819bc0a995d5e54cae981509e69e149d2fab2f504/3000.png",
+        "t": "اپیزود ۳۳: دیابت و PMOS"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/6b5d7978-feb2-11f1-a280-5eee34e40018.mp3",
         "at": "2026-12-23T09:22:48Z",
@@ -56481,15 +56487,15 @@
         "at": "2026-10-27T05:04:58Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/784faa72-d794-4ab2-ad85-7eea37aa97e3/cover/3000.jpg",
         "t": "اپیزود ۲۶: بدن زن، ساعت کاری نمی‌شناسد!"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/3d29e642-c6dc-11f1-a689-fe48e7739e23.mp3",
-        "at": "2026-10-13T08:01:04Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/99547d88-aca7-4aa4-8fcc-e295c49c61dd/cover/3000.jpg",
-        "t": "اپیزود ۲۵: پرولاکتین و پریود؛ قصه یک رابطه هورمونی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T18:39:23Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9741634/9818e3a130c0940bc7da3e8819bc0a995d5e54cae981509e69e149d2fab2f504/3000.png",
+        "link": "https://shenoto.com/album/podcast/1908813/اپیزود ۳۳: دیابت و PMOS",
+        "title": "اپیزود ۳۳: دیابت و PMOS"
+      },
       {
         "at": "2026-12-23T09:22:48Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9672498/e637169bb2ee8a70e8ad35926f65483aef14c762ba9575caa7d7f34afc7c8fa6/3000.png",
@@ -56501,12 +56507,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9539707/8af59eb7f791f83cd89f5b6edc784529b8596486841fb0f3cd60481025f6b295/3000.png",
         "link": "https://shenoto.com/album/podcast/1904400/اپیزود ۳۱: مرخصی پریود",
         "title": "اپیزود ۳۱: مرخصی پریود"
-      },
-      {
-        "at": "2026-11-30T07:22:03Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/cef474ff-48a1-4078-95d7-9ca15717d8c7/cover/3000.jpg",
-        "link": "https://shenoto.com/album/podcast/1900485/اپیزود ۳۰: مامان بهت نگفتم ولی...",
-        "title": "اپیزود ۳۰: مامان بهت نگفتم ولی..."
       }
     ],
     "recent_30d": [
@@ -56521,7 +56521,7 @@
       1,
       3,
       3,
-      3
+      4
     ],
     "status": "active"
   },
@@ -73410,7 +73410,7 @@
       }
     ],
     "recent_30d": [
-      28,
+      27,
       56,
       0,
       0,
@@ -101513,8 +101513,8 @@
       0,
       0,
       0,
-      37,
-      15
+      38,
+      14
     ],
     "status": "active"
   },

@@ -515,10 +515,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/218"
   },
-  "radio-starh-radio-setare": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://www.radiosetare.com/feed/podcast/radiosetare/"
-  },
   "radio-tion": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/tune/feed/"

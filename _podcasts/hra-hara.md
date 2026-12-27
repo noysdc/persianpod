@@ -27,9 +27,9 @@ published: true
 اینجا، هیاهوی زمزمه‌های کمتر شنیده‌شده است. هیاهوی حقایقی که همیشه پشت ابر نگهشون داشتیم و به خودمون اجازۀ شفاف‌سازیش رو ندادیم. تو این پادکست دربارۀ موضوع‌هایی حرف می‌زنیم که دونستنشون بهتر از ندونستنشونه. موضوعات خیلی مهمی که بخاطر دلایل مختلف کمتر دربارش حرف زده شده. علاوه بر اون وارد دنیاهای ناشناخته هم می‌شیم و اون‌ها رو با هم کشفشون می‌کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [اپیزود ۳۳: دیابت و PMOS](https://shenoto.com/album/podcast/1908813/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B3%DB%B3:%20%D8%AF%DB%8C%D8%A7%D8%A8%D8%AA%20%D9%88%20PMOS){:target="_blank" rel="noopener"}
 - [اپیزود ۳۲: ۳ روز پریود، ۹ روز PMS](https://shenoto.com/album/podcast/1906486/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B3%DB%B2:%20%DB%B3%20%D8%B1%D9%88%D8%B2%20%D9%BE%D8%B1%DB%8C%D9%88%D8%AF%D8%8C%20%DB%B9%20%D8%B1%D9%88%D8%B2%20PMS){:target="_blank" rel="noopener"}
 - [اپیزود ۳۱: مرخصی پریود](https://shenoto.com/album/podcast/1904400/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B3%DB%B1:%20%D9%85%D8%B1%D8%AE%D8%B5%DB%8C%20%D9%BE%D8%B1%DB%8C%D9%88%D8%AF){:target="_blank" rel="noopener"}
-- [اپیزود ۳۰: مامان بهت نگفتم ولی...](https://shenoto.com/album/podcast/1900485/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%20%DB%B3%DB%B0:%20%D9%85%D8%A7%D9%85%D8%A7%D9%86%20%D8%A8%D9%87%D8%AA%20%D9%86%DA%AF%D9%81%D8%AA%D9%85%20%D9%88%D9%84%DB%8C...){:target="_blank" rel="noopener"}
 
 ---
 
