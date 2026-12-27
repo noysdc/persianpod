@@ -1221,3 +1221,75 @@ status: تأییدشده
 -->
 گرسنگی انسان را به موجودی بسیار ابتدایی بدل می‌کند؛ و ما فهمیدیم گرسنگیِ جان‌فرسا یعنی چه.
 <!-- /quote -->
+
+<!-- quote
+id: shackleton-last-link-civilization
+person: ارنست شکلتون
+category: سفر، جدایی، ماجراجویی، آغاز
+kind: ترجمه
+source: South (1919)، فصل اول: Into the Weddell Sea؛ لحظه‌ی ترک بندر Grytviken در ۵ دسامبر ۱۹۱۴، خط ۲۵۸ نسخه‌ی Project Gutenberg
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+صدای چرخِ لنگر، آخرین پیوند ما با تمدن را گسست.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-sleep-merges-into-death
+person: ارنست شکلتون
+category: بقا، هوشیاری، خطر، تصمیم‌گیری
+kind: ترجمه
+source: South (1919)، فصل دهم: Across South Georgia؛ بیدار نگه‌داشتن همراهان در عبور شبانه از یخچال، خط ۱۶۵۷ نسخه‌ی Project Gutenberg
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+فهمیدم اگر هر سه‌مان هم‌زمان به خواب برویم، فاجعه‌بار خواهد بود؛ در چنین شرایطی، خواب با مرگ یکی می‌شود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-friendly-moon-guide
+person: ارنست شکلتون
+category: بقا، طبیعت، سفر، امید
+kind: ترجمه
+source: South (1919)، فصل دهم: Across South Georgia؛ عبور شبانه از یخچال با راهنمایی نور ماه، خط ۱۶۴۴ نسخه‌ی Project Gutenberg
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+ماه مهربان، راهنمای قدم‌های خسته‌مان بود؛ راهنمایی بهتر از او نمی‌توانستیم داشته باشیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-laughter-in-hearts
+person: ارنست شکلتون
+category: بقا، رفاقت، امید، استقامت
+kind: ترجمه
+source: South (1919)، فصل دهم: Across South Georgia؛ توقف کوتاه گروه در نیمه‌شب و آماده‌کردن غذای گرم، خط ۱۶۴۶ نسخه‌ی Project Gutenberg
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+خنده در دل‌هایمان بود، هرچند بر لب‌های خشک و ترک‌خورده‌مان نه.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-remarkable-human-endeavour
+person: ارنست شکلتون
+category: بقا، استقامت، تلاش انسانی، کار گروهی
+kind: ترجمه
+source: South (1919)، فصل سیزدهم: The Ross Sea Party؛ ارزیابی شخصی شکلتون از راه‌پیمایی گروه دریای راس، پس از تصریح اینکه روایت را از دفترهای روزانه‌ی گوناگون گرد آورده است؛ خط ۱۹۸۲ نسخه‌ی دیجیتال
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+فکر نمی‌کنم داستانی از تلاش انسانی شگفت‌انگیزتر از ماجرای آن راه‌پیمایی طولانی روایت شده باشد؛ روایتی که آن را از دفترهای روزانه‌ی گوناگون گرد آورده‌ام.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-kindness-evergreen-memory
+person: ارنست شکلتون
+category: قدردانی، همدلی، دوستی، خاطره
+kind: ترجمه
+source: South (1919)، فصل سیزدهم: The Ross Sea Party؛ سپاس‌گزاری شکلتون از مردم نیوزیلند و دوستانی که در روزهای دشوار به گروه کمک کردند؛ خط ۱۹۸۶ نسخه‌ی دیجیتال
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+مهربانی‌شان برای همیشه در خاطرم زنده می‌ماند. اگر کسی دلیلی داشته باشد که در روزهای تاریک سپاسگزار یاری دیگران باشد، آن شخص منم.
+<!-- /quote -->
