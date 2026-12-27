@@ -26,10 +26,9 @@ published: true
 رادیو عظام؛ دریچه‌ای به تولید و کارآفرینی
 
 ## تازه‌ترین قسمت‌ها
-
-- [رادیو عظام؛ شماره چهارده: یک روز در تاراذوب](https://anchor.fm/radioezam/episodes/ep-e1e9mao){:target="_blank" rel="noopener"}
-- [رادیو عظام؛ شماره سیزده: توان‌یابان در خانواده عظام](https://anchor.fm/radioezam/episodes/ep-e1c1pd4){:target="_blank" rel="noopener"}
-- [رادیو عظام؛ شماره دوازده: یک روز در استام صنعت](https://anchor.fm/radioezam/episodes/ep-e196nl4){:target="_blank" rel="noopener"}
+- [رادیو عظام؛ شماره چهارده: یک روز در تاراذوب](https://podcasters.spotify.com/pod/show/radioezam/episodes/ep-e1e9mao){:target="_blank" rel="noopener"}
+- [رادیو عظام؛ شماره سیزده: توان‌یابان در خانواده عظام](https://podcasters.spotify.com/pod/show/radioezam/episodes/ep-e1c1pd4){:target="_blank" rel="noopener"}
+- [رادیو عظام؛ شماره دوازده: یک روز در استام صنعت](https://podcasters.spotify.com/pod/show/radioezam/episodes/ep-e196nl4){:target="_blank" rel="noopener"}
 
 ---
 

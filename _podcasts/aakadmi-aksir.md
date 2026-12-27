@@ -25,10 +25,9 @@ published: true
 پادکست آکادمی اکسیر. Exiracademy.org
 
 ## تازه‌ترین قسمت‌ها
-
-- [فرمول اثر مرکب در آیلتس - قسمت ششم (آخر)](https://anchor.fm/exir-academy/episodes/--e1dbclk){:target="_blank" rel="noopener"}
-- [فرمول اثر مرکب در آیلتس - قسمت پنجم](https://anchor.fm/exir-academy/episodes/--e1dbbp7){:target="_blank" rel="noopener"}
-- [فرمول اثر مرکب در آیلتس - قسمت چهارم](https://anchor.fm/exir-academy/episodes/--e1db7fb){:target="_blank" rel="noopener"}
+- [فرمول اثر مرکب در آیلتس - قسمت ششم (آخر)](https://podcasters.spotify.com/pod/show/exir-academy/episodes/--e1dbclk){:target="_blank" rel="noopener"}
+- [فرمول اثر مرکب در آیلتس - قسمت پنجم](https://podcasters.spotify.com/pod/show/exir-academy/episodes/--e1dbbp7){:target="_blank" rel="noopener"}
+- [فرمول اثر مرکب در آیلتس - قسمت چهارم](https://podcasters.spotify.com/pod/show/exir-academy/episodes/--e1db7fb){:target="_blank" rel="noopener"}
 
 ---
 

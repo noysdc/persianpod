@@ -26,10 +26,7 @@ published: true
 we would talk about anything we find interesting
 
 ## تازه‌ترین قسمت‌ها
-
-- [EP18 - I Feel Nothing - BETOCHET Podcast (پادکست به تو چت) - TAMUSICK & SEFDOYEK](https://anchor.fm/betochet/episodes/EP18---I-Feel-Nothing---BETOCHET-Podcast-------TAMUSICK--SEFDOYEK-e17hfn5){:target="_blank" rel="noopener"}
-- [EP17 - How to find happiness - BETOCHET Podcast (پادکست به تو چت) - TAMUSICK & SEFDOYEK](https://anchor.fm/betochet/episodes/EP17---How-to-find-happiness---BETOCHET-Podcast-------TAMUSICK--SEFDOYEK-e15jf9u){:target="_blank" rel="noopener"}
-- [EP16 - Arsa - BETOCHET Podcast (پادکست به تو چت) - TAMUSICK & SEFDOYEK](https://anchor.fm/betochet/episodes/EP16---Arsa---BETOCHET-Podcast-------TAMUSICK--SEFDOYEK-e10muem){:target="_blank" rel="noopener"}
+- [Episode 19 - Immigration to Vancouver so far - مهاجرت به ونکوور تاکنون](https://podcasters.spotify.com/pod/show/betochet/episodes/Episode-19---Immigration-to-Vancouver-so-far---e1i32vf){:target="_blank" rel="noopener"}
 
 ---
 

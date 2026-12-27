@@ -26,10 +26,9 @@ published: true
 خلاصه و نقد کتاب‌ها توسط لر خندان
 
 ## تازه‌ترین قسمت‌ها
-
-- [فیلم تومباد (tumbbad) - قسمت سوم](https://anchor.fm/khazidarmighat/episodes/tumbbad---e1en22k){:target="_blank" rel="noopener"}
-- [فیلم تومباد (tumbbad) - قسمت دوم](https://anchor.fm/khazidarmighat/episodes/tumbbad---e1edml5){:target="_blank" rel="noopener"}
-- [فیلم تومباد (tumbbad) - قسمت اول](https://anchor.fm/khazidarmighat/episodes/tumbbad---e1e6pvd){:target="_blank" rel="noopener"}
+- [سفر‌های علمی](https://podcasters.spotify.com/pod/show/khazidarmighat/episodes/ep-e2a7tps){:target="_blank" rel="noopener"}
+- [کرم گوش](https://podcasters.spotify.com/pod/show/khazidarmighat/episodes/ep-e29t3jr){:target="_blank" rel="noopener"}
+- [فیلم تومباد (tumbbad) - قسمت سوم](https://podcasters.spotify.com/pod/show/khazidarmighat/episodes/tumbbad---e1en22k){:target="_blank" rel="noopener"}
 
 ---
 

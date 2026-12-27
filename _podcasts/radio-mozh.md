@@ -26,10 +26,9 @@ published: true
 رادیو موزه در Anchor
 
 ## تازه‌ترین قسمت‌ها
-
-- [نوای شانزدهم](https://anchor.fm/radio-mooze/episodes/ep-e14q9ok){:target="_blank" rel="noopener"}
-- [نوای پانزدهم رادیو موزه_کاخ موزه سعدآباد](https://anchor.fm/radio-mooze/episodes/_-e14q9in){:target="_blank" rel="noopener"}
-- [بخش دوم از نوای چهاردهم رادیوموزه را بشنوید.](https://anchor.fm/radio-mooze/episodes/ep-e14q974){:target="_blank" rel="noopener"}
+- [نوای شانزدهم](https://podcasters.spotify.com/pod/show/radio-mooze/episodes/ep-e14q9ok){:target="_blank" rel="noopener"}
+- [نوای پانزدهم رادیو موزه_کاخ موزه سعدآباد](https://podcasters.spotify.com/pod/show/radio-mooze/episodes/_-e14q9in){:target="_blank" rel="noopener"}
+- [بخش دوم از نوای چهاردهم رادیوموزه را بشنوید.](https://podcasters.spotify.com/pod/show/radio-mooze/episodes/ep-e14q974){:target="_blank" rel="noopener"}
 
 ---
 

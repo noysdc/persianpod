@@ -26,7 +26,6 @@ published: true
 خرمگس جایی‌ست که ادبیات و فلسفه، تاریخ و اسطوره در آن فرصت بروز می‌یابندآنهم از سرمنشا‌های اصلی خوداینجا براتون کتاب و داستان زیاد خواهیم خوندشما هم میتونید برای ما و مخاطبای گل‌مون داستان‌های خودتون رو بخونید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [خواب گران- قسمت هشتم- اپیزود شانزدهم](https://shows.acast.com/kharmaga3zzz/episodes/678517da18c69df1bd12b62b){:target="_blank" rel="noopener"}
 - [داستان آقای فریدمان کوچک- توماس مان- ترجمه حسن افشار- اپیزود پانزدهم](https://shows.acast.com/kharmaga3zzz/episodes/classic-literature){:target="_blank" rel="noopener"}
 - [خواب گران- قسمت هفتم- اپیزود چهاردهم](https://shows.acast.com/kharmaga3zzz/episodes/67764b20623234e3261184dd){:target="_blank" rel="noopener"}

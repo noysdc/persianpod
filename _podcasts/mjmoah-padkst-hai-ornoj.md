@@ -26,10 +26,9 @@ published: true
 پادکست های گروه ورنوج
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل سوم-کوچه انارستون-اپیزود دوم](https://anchor.fm/raham3/episodes/----e1ib6ed){:target="_blank" rel="noopener"}
-- [فصل سوم-کوچه انارستون-اپیزود اول](https://anchor.fm/raham3/episodes/----e1hb7hb){:target="_blank" rel="noopener"}
-- [قسمت شانزدهم:کوچه سقاخونه-قسمت پنجم](https://anchor.fm/raham3/episodes/--e1f9d3e){:target="_blank" rel="noopener"}
+- [فصل سوم-کوچه انارستون-اپیزود دوم](https://podcasters.spotify.com/pod/show/raham3/episodes/----e1ib6ed){:target="_blank" rel="noopener"}
+- [فصل سوم-کوچه انارستون-اپیزود اول](https://podcasters.spotify.com/pod/show/raham3/episodes/----e1hb7hb){:target="_blank" rel="noopener"}
+- [قسمت شانزدهم:کوچه سقاخونه-قسمت پنجم](https://podcasters.spotify.com/pod/show/raham3/episodes/--e1f9d3e){:target="_blank" rel="noopener"}
 
 ---
 

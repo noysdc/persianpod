@@ -26,10 +26,9 @@ published: true
 ماکسومینی کست،روایت یک داستان مینیمال کوتاه
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت بیستم:نمایش صوتی روزشمار](https://podcasters.spotify.com/pod/show/maxominicast/episodes/ep-e1fvlr1){:target="_blank" rel="noopener"}
 - [قسمت نوزدهم:نمایش صوتی شاعر بزرگ](https://podcasters.spotify.com/pod/show/maxominicast/episodes/ep-e1f4hrt){:target="_blank" rel="noopener"}
 - [قسمت هجدهم:نمایش صوتی امریکایی وار](https://podcasters.spotify.com/pod/show/maxominicast/episodes/ep-e1ec7m3){:target="_blank" rel="noopener"}
+- [اپیزود شانزدهم:نمایش صوتی در آینه](https://podcasters.spotify.com/pod/show/maxominicast/episodes/ep-e1c76lm){:target="_blank" rel="noopener"}
 
 ---
 
