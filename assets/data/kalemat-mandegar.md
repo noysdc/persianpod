@@ -1087,3 +1087,30 @@ status: تأییدشده
 -->
 وقتی دیدم در آن آشفتگی، قضاوتم یا بخت نیکم هنوز وفادارانه کنارم مانده، حتی میان آن همه گرفتاری خنده‌ام گرفت.
 <!-- /quote -->
+
+
+## نامه‌ها و صدای خود شکلتون
+
+<!-- quote
+id: shackleton-not-a-life-lost-letter
+person: ارنست شکلتون
+category: بقا، رهبری، نجات، مسئولیت
+kind: ترجمه
+source: نامه‌ی شخصی شکلتون به همسرش امیلی، ۳ سپتامبر ۱۹۱۶؛ نوشته‌شده پس از رسیدن به پونتا آرناس و نجات‌یافتن گروه. متن نامه با تصویر نسخه‌ی اصلی در آرشیو Scott Polar Research Institute تطبیق داده شده است.
+source_url: https://www.spri.cam.ac.uk/library/archives/shackleton/images/p3312075.html
+status: تأییدشده
+-->
+موفق شدم. حتی یک نفر جانش را از دست نداد و ما از جهنم گذشتیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-men-good-of-expedition
+person: ارنست شکلتون
+category: رهبری، وفاداری، کار گروهی، فداکاری
+kind: ترجمه
+source: My South Polar Expedition؛ ضبط صدای شکلتون در ۳۰ مارس، ۱۹۱۰؛ متن پیاده‌شده‌ی ضبط در Australia's audio and visual heritage online (ASO)
+source_url: https://aso.gov.au/titles/spoken-word/my-south-polar-expedition/clip1/
+status: تأییدشده
+-->
+در تمام این مسیر، گروهی از مردان یاری‌ام کردند که به خود نمی‌اندیشیدند و تنها خیرِ مأموریت را در نظر داشتند.
+<!-- /quote -->
