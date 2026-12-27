@@ -693,7 +693,7 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
 
-### اپسلی چری-گارد — `cherry-no-angry-word`
+### اپسلی چری-گارد — `cherry-angels-and-fools`
 - اصل انگلیسی: “I never heard an angry word: once only ... I heard an impatient one: and these groans were the nearest approach to complaint. Most men would have howled.”
 - ترجمه: هرگز کلمه‌ای از سر خشم نشنیدم؛ فقط یک بار صدایی بی‌حوصله شنیدم و همین ناله‌ها نزدیک‌ترین چیزی بود که به شکایت شباهت داشت. بیشتر آدم‌ها فریاد می‌کشیدند.
 - منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
@@ -705,7 +705,7 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
 - متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
 
-### اپسلی چری-گارد — `cherry-kindness-critical-time`
+### ویلیام لشلی — `lashly-kindness-critical-time`
 - اصل انگلیسی: “I shall never forget the kindness bestowed on me at a critical time in our travels, but I think we could go to any length of trouble to assist one another; in such time and such a place we must trust in a higher power to pull us through.”
 - ترجمه: هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
 - منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
@@ -987,7 +987,7 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
 - متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
 
-### مری کینگزلی — `kingsley-one-come-out-alive`
+### مری کینگزلی — `kingsley-drawbacks-everywhere`
 - اصل انگلیسی: “I could rely on, that if one of them and I went into the utter bush together, one of us at least would come out alive and have made something substantial by the venture.”
 - ترجمه: می‌توانستم به او اعتماد کنم؛ اگر من و او با هم به اعماق جنگل می‌رفتیم، دست‌کم یکی‌مان زنده بیرون می‌آمد و از آن ماجرا دستاوردی واقعی به دست می‌آورد.
 - منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
