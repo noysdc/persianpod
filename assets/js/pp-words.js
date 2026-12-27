@@ -51,22 +51,28 @@
   }
   function archive(items){
     var list=document.querySelector("[data-pp-words-list]");if(!list)return;
-    var search=document.querySelector("[data-pp-words-search]"),select=document.querySelector("[data-pp-words-category]"),status=document.querySelector("[data-pp-words-results]"),cats=[];
+    var search=document.querySelector("[data-pp-words-search]"),select=document.querySelector("[data-pp-words-category]"),status=document.querySelector("[data-pp-words-results]"),more=document.querySelector("[data-pp-words-more]"),cats=[],filtered=items.slice(),page=1,PAGE_SIZE=40;
     items.forEach(function(q){q.categories.forEach(function(c){if(cats.indexOf(c)<0)cats.push(c);});});cats.sort(function(a,b){return a.localeCompare(b,"fa");});
     select.innerHTML='<option value="">همه‌ی دسته‌ها</option>'+cats.map(function(c){return '<option value="'+esc(c)+'">'+esc(c)+'</option>';}).join("");
-    function draw(){
-      var term=(search.value||"").trim().toLocaleLowerCase("fa"),cat=select.value;
-      var found=items.filter(function(q){var hay=(q.text+" "+q.person+" "+q.categories.join(" ")).toLocaleLowerCase("fa");return(!term||hay.indexOf(term)>=0)&&(!cat||q.categories.indexOf(cat)>=0);});
-      status.textContent=fa(found.length)+" جمله";
-      if(!found.length){list.innerHTML='<p class="pp-words-empty">جمله‌ای با این جست‌وجو پیدا نشد.</p>';return;}
-      list.innerHTML=found.map(function(q){
+    function render(){
+      var visible=filtered.slice(0,page*PAGE_SIZE);
+      status.textContent=fa(visible.length)+" از "+fa(filtered.length)+" جمله";
+      if(!filtered.length){list.innerHTML='<p class="pp-words-empty">جمله‌ای با این جست‌وجو پیدا نشد.</p>';more.hidden=true;return;}
+      list.innerHTML=visible.map(function(q){
         var url=safeUrl(q.sourceUrl);
         return '<article class="pp-words-card"><blockquote>'+esc(q.text)+'</blockquote><div class="pp-words-card-foot"><strong>— '+esc(q.person)+'</strong>'+(q.kind?'<span>'+esc(q.kind)+'</span>':'')+'</div>'+
           (q.categories.length?'<div class="pp-words-card-cats">'+q.categories.map(function(c){return '<span>'+esc(c)+'</span>';}).join("")+'</div>':'')+
           '<div class="pp-words-card-actions"><button type="button" data-pp-archive-copy="'+esc(q.id)+'">کپی جمله</button>'+(url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">دیدن منبع</a>':'')+'</div></article>';
       }).join("");
-      list.querySelectorAll("[data-pp-archive-copy]").forEach(function(b){b.addEventListener("click",function(){var q=items.find(function(x){return x.id===b.getAttribute("data-pp-archive-copy");});if(q)copy(q.text+"\n— "+q.person,status);});});
+      more.hidden=visible.length>=filtered.length;
+      list.querySelectorAll("[data-pp-archive-copy]").forEach(function(b){b.addEventListener("click",function(){var q=items.find(function(x){return x.id===b.getAttribute("data-pp-archive-copy");});if(q)copy(q.text+"\\n— "+q.person,status);});});
     }
+    function draw(){
+      var term=(search.value||"").trim().toLocaleLowerCase("fa"),cat=select.value;
+      filtered=items.filter(function(q){var hay=(q.text+" "+q.person+" "+q.categories.join(" ")).toLocaleLowerCase("fa");return(!term||hay.indexOf(term)>=0)&&(!cat||q.categories.indexOf(cat)>=0);});
+      page=1;render();
+    }
+    more.addEventListener("click",function(){page++;render();});
     search.addEventListener("input",draw);select.addEventListener("change",draw);draw();
   }
   function start(){
