@@ -555,7 +555,7 @@ status: تأییدشده
 
 <!-- quote
 id: shackleton-all-safe-all-well
-person: ارنست شکلتون
+person: فرانک وایلد
 category: رهبری، وفاداری، نجات، امید
 kind: ترجمه
 source: South (1919)، فصل دوازدهم: نجات گروه در جزیره‌ی فیل؛ نقل از فرانک وایلد
@@ -565,3 +565,252 @@ status: تأییدشده
 «همه سالم‌اند، همه حالشان خوب است.»
 <!-- /quote -->
 
+
+
+## گزیده‌های تکمیلی شکلتون از دو سفر قطبی
+
+در این بخش، علاوه بر *South*، از روایت سفر *Nimrod* در کتاب *Shackleton in the Antarctic* (چاپ ۱۹۱۱، اقتباس‌شده از *The Heart of the Antarctic*، ۱۹۰۹) نیز استفاده شده است. همه‌ی متن‌های زیر ترجمه‌ی گزیده‌هایی از نثر خود شکلتون‌اند؛ نقل‌قول‌هایی که در متن اصلی به اعضای دیگر گروه نسبت داده شده‌اند، به نام شکلتون ثبت نشده‌اند.
+
+### از *Shackleton in the Antarctic*؛ سفر Nimrod، ۱۹۰۷ تا ۱۹۰۹
+
+<!-- quote
+id: shackleton-void-spaces-adventure
+person: ارنست شکلتون
+category: ماجراجویی، اکتشاف، کنجکاوی، علم
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل اول: The Expedition؛ اقتباس از The Heart of the Antarctic (1909)
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+آدم‌ها به دلِ فضاهای خالی جهان می‌زنند، هرکدام به دلیلی: یکی از عشق ماجراجویی، دیگری از تشنگی دانش، و آن یکی از افسون رازآلود ناشناخته‌ها.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-polar-lands-grip-heart
+person: ارنست شکلتون
+category: طبیعت، سفر، خاطره، اکتشاف
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل اول: The Expedition
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+سرزمین‌های خام و بی‌پیرایه‌ی قطب، دلِ کسانی را که در آن‌ها زندگی کرده‌اند چنان در چنگ می‌گیرند که برای کسانی بیرون از آن جهان، به‌سختی قابل فهم است.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-south-was-calling
+person: ارنست شکلتون
+category: ماجراجویی، اشتیاق، اکتشاف، تصمیم‌گیری
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل پنجم: We Leave Lyttelton
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+افسون ناشناخته با ما بود و جنوب صدایمان می‌زد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-snowy-venice
+person: ارنست شکلتون
+category: طبیعت، زیبایی، سفر، اکتشاف
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل ششم: The Antarctic Circle
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+از میان کوه‌های یخی عظیم، در راهروهایی از آبِ آبیِ تیره می‌گذشتیم؛ انگار در ونیزی شگفت‌انگیز و برفی پیش می‌رفتیم. جادوی چنین منظره‌ای وصف‌کردنی نیست.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-tongue-pencil-fail
+person: ارنست شکلتون
+category: طبیعت، زیبایی، مشاهده، نوشتن
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل هجدهم: Still in the Hut
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+زبان و قلم از توصیف جادوی رنگ‌هایی که هنگام رفتن خورشید پدیدار می‌شدند، ناتوان می‌ماندند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-fascination-unknown
+person: ارنست شکلتون
+category: کنجکاوی، اکتشاف، اشتیاق، ماجراجویی
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل نوزدهم: Preliminary Journeys
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+افسون ناشناخته یک‌باره وجودم را فراگرفت؛ دلم می‌خواست هرچه زودتر راهی جنوب شوم و رازهای قطب را آشکار کنم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-do-best
+person: ارنست شکلتون
+category: تلاش، محدودیت، تصمیم‌گیری، مسئولیت
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل بیست‌وهفتم: Farthest South
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+در نهایت، انسان فقط می‌تواند نهایت تلاش خودش را بکند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-limit-reached
+person: ارنست شکلتون
+category: استقامت، شناخت محدودیت، تصمیم‌گیری، بقا
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل بیست‌وهفتم: Farthest South
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+آن شب فهمیدم ــ و ناچار شدم بپذیرم ــ که به مرز توانمان رسیده‌ایم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-joy-of-being-alive
+person: ارنست شکلتون
+category: زندگی، طبیعت، شادی، بازگشت
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل چهل‌وچهارم: The Return to New Zealand
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+در شادیِ زنده‌بودن، مثل بچه‌ها روی ساحل می‌دویدیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-trees-flowers-soul
+person: ارنست شکلتون
+category: طبیعت، زندگی، خاطره، تجربه
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل چهل‌وچهارم: The Return to New Zealand
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+کسی که مدتی از عمرش را در آن تنهایی‌های سرد و خاموشِ پاسدار قطب نگذرانده باشد، هرگز به‌تمامی نمی‌فهمد درخت و گل و جویبار روان برای روح انسان چه معنایی دارند.
+<!-- /quote -->
+
+### از *South*؛ روایت سفر Endurance، ۱۹۱۴ تا ۱۹۱۷
+
+<!-- quote
+id: shackleton-hope-another
+person: ارنست شکلتون
+category: امید، بقا، سازگاری، استقامت
+kind: ترجمه
+source: South (1919)، فصل هشتم: Escape from the Ice
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+هر بار که امیدی به نتیجه نمی‌رسید، چشم‌انتظاری‌مان را به امید دیگری می‌سپردیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-longing-solid-ground
+person: ارنست شکلتون
+category: امید، خانه، بقا، سفر
+kind: ترجمه
+source: South (1919)، فصل هشتم: Escape from the Ice
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+اشتیاقِ حس‌کردن زمینِ محکم زیر پاهایمان، تمام وجودمان را پر کرده بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-sea-freedom-magic
+person: ارنست شکلتون
+category: آزادی، دریا، طبیعت، سفر
+kind: ترجمه
+source: South (1919)، فصل هشتم: Escape from the Ice
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+برای چند ساعت، آزادی و جادوی دریا را حس کردیم؛ حسی که درد و دشواری روزهای گذشته را جبران می‌کرد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-thoughts-of-home
+person: ارنست شکلتون
+category: خانه، امید، رهایی، سفر
+kind: ترجمه
+source: South (1919)، فصل هشتم: Escape from the Ice
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+فکرِ خانه، که زیر سنگینی روزها و شب‌های اضطراب خاموش شده بود، دوباره در دلمان جان گرفت.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-brotherhood-of-sea
+person: ارنست شکلتون
+category: همبستگی، دریا، انسانیت، رفاقت
+kind: ترجمه
+source: South (1919)، فصل یازدهم: The Rescue
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+میان دریانوردان، برادری‌ای وجود دارد؛ کسانی که به دریا می‌زنند، رنج می‌کشند و با باد و اقیانوس می‌جنگند، خطرها و گرفتاری‌های هم‌سفران دریایی‌شان را خوب می‌شناسند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-world-gone-mad
+person: ارنست شکلتون
+category: تاریخ، تجربه، جنگ، بازگشت
+kind: ترجمه
+source: South (1919)، فصل یازدهم: The Rescue
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+ما به جهانی بازگشته بودیم که انگار از جنون به خود می‌پیچید؛ مثل مرده‌هایی که دوباره به زندگی برگشته باشند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-depression-no-foothold
+person: ارنست شکلتون
+category: رهبری، روحیه، کار گروهی، امید
+kind: ترجمه
+source: South (1919)، فصل دوازدهم: Elephant Island؛ توصیف نقش فرانک وایلد در حفظ روحیه‌ی گروه
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+وقتی او حضور داشت، ناامیدی جایی برای رخنه‌کردن پیدا نمی‌کرد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-homeward-memory
+person: ارنست شکلتون
+category: خاطره، خانه، دوستی، سفر
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل چهل‌وچهارم: The Return to New Zealand
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+آن کلبه، خانه‌ی ما برای یک سال بود؛ خانه‌ای که همیشه در خاطره‌مان زنده می‌ماند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-life-antarctic-solitude
+person: ارنست شکلتون
+category: طبیعت، زندگی، تنهایی، تجربه
+kind: ترجمه
+source: Shackleton in the Antarctic (1911)، فصل چهل‌وچهارم: The Return to New Zealand
+source_url: https://www.gutenberg.org/files/69138/69138-h/69138-h.htm
+status: تأییدشده
+-->
+بیش از یک سال چیزی جز سنگ و یخ و برف و دریا ندیده بودیم؛ نه سبزیِ گیاهی چشممان را روشن کرده بود و نه نوای پرنده‌ای به گوشمان رسیده بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-kindness-south-georgia
+person: ارنست شکلتون
+category: همدلی، انسانیت، قدردانی، همکاری
+kind: ترجمه
+source: South (1919)، فصل یازدهم: The Rescue
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+در میان خاطره‌ی مهربانی‌هایی که در سرزمین‌های دور از هم دیده‌ام، مهمان‌نوازی و یاریِ دریانوردان نروژیِ جورجیای جنوبی جایگاه بلندی دارد.
+<!-- /quote -->
