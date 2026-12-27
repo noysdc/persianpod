@@ -1773,3 +1773,99 @@ status: تأییدشده
 -->
 در حال آماده‌شدن برای حرکت بودم که ناگهان باد فروکش کرد؛ فرصت من رسیده بود.
 <!-- /quote -->
+
+<!-- quote
+id: cherry-trouble-go-on
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+از قهرمانیِ مردن حرف می‌زنند؛ نمی‌دانند که مردن چقدر آسان است: کمی مورفین، شکافی مهربان در یخ، و خوابی آرام. دشواری، ادامه‌دادن است...
+<!-- /quote -->
+
+<!-- quote
+id: cherry-exploration-intellectual-passion
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+اکتشاف، نمودِ جسمانیِ اشتیاقِ دانستن است.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-go-out-explore
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+و به تو می‌گویم: اگر میل دانستن داری و می‌توانی آن را در عمل به حرکت درآوری، بیرون برو و کشف کن.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-no-angry-word
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+هرگز کلمه‌ای از سر خشم نشنیدم؛ فقط یک بار صدایی بی‌حوصله شنیدم و همین ناله‌ها نزدیک‌ترین چیزی بود که به شکایت شباهت داشت. بیشتر آدم‌ها فریاد می‌کشیدند.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-helpless-survival
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+نمی‌توانم بنویسم که چقدر باور داشتم از نجات خودمان ناتوانیم، و چگونه از دل سلسله‌ای از تجربه‌های هولناک بیرون آمدیم.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-kindness-critical-time
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-proper-one-thing-at-time
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+می‌خواهم کشورم این کار را جدی بگیرد و به اندازه‌ای نیرو بفرستد که هر بار فقط یک مأموریت را به انجام برسانند.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-not-allowed-overwork
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+نباید اجازه می‌دادند بیش از توانشان کار کنند.
+<!-- /quote -->
