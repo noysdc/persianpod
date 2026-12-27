@@ -73307,7 +73307,7 @@
       }
     ],
     "recent_30d": [
-      33,
+      32,
       57,
       0,
       0,
@@ -79260,7 +79260,7 @@
     "avg_length": 13,
     "episodes": 60,
     "eps_365": 60,
-    "eps_90": 25,
+    "eps_90": 24,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/10/05",
@@ -79349,8 +79349,8 @@
       0,
       0,
       15,
-      20,
-      14,
+      21,
+      13,
       6,
       5
     ],
@@ -109455,10 +109455,10 @@
     "status": "stopped"
   },
   "podcast-aorsi": {
-    "avg_gap_days": 36.4,
+    "avg_gap_days": 35.2,
     "avg_length": 34,
     "episodes": 60,
-    "eps_365": 11,
+    "eps_365": 10,
     "eps_90": 4,
     "first_at": "2020-04-23",
     "first_year": 1399,
@@ -178547,19 +178547,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4383,
-    "eps_365": 747,
-    "eps_90": 234,
+    "episodes": 4384,
+    "eps_365": 748,
+    "eps_90": 235,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T16:04:06Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3136f51665a9e51656c0e3",
-    "last_title": "قسمت چهارهزار و سیصد و شصت و چهار",
+    "last_at": "2026-12-27T16:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b31381a6685b8be8d891bae",
+    "last_title": "قسمت چهارهزار و سیصد و شصت و پنج",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b31381a6685b8be8d891bae/media.mp3",
+        "at": "2026-12-27T16:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و شصت و پنج"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3136f51665a9e51656c0e3/media.mp3",
         "at": "2026-12-27T16:04:06Z",
@@ -178594,14 +178599,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3009d049f9b264581e0c11/media.mp3",
         "at": "2026-12-26T18:39:14Z",
         "t": "قسمت چهارهزار و سیصد و پنجاه و هشت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2e73e89ef57a6575f9a6c8/media.mp3",
-        "at": "2026-12-25T17:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و پنجاه و هفت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T16:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b31381a6685b8be8d891bae",
+        "title": "قسمت چهارهزار و سیصد و شصت و پنج"
+      },
       {
         "at": "2026-12-27T16:04:06Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3136f51665a9e51656c0e3",
@@ -178611,11 +178616,6 @@
         "at": "2026-12-27T05:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3014fe6685b8be8d1b218b",
         "title": "قسمت چهارهزار و سیصد و شصت و سه"
-      },
-      {
-        "at": "2026-12-27T02:30:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3013041665a9e516e7e7a3",
-        "title": "قسمت چهارهزار و سیصد و شصت و دو"
       }
     ],
     "recent_30d": [
