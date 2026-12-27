@@ -474,3 +474,53 @@ https://www.cambridge.org/core/terms (مرجع مرور کتاب؛ برای نق
 ### منبع اصلی این مرحله
 Anna Lucas, “Planning the Rescue of Shackleton’s Ross Sea Party: the Leadership Controversy,” *The James Caird Society Journal*, No. 8 (May 2016), pp. 38–55:
 https://jamescairdsociety.com/wp-content/uploads/No8.pdf
+
+# Explorer expansion — primary-source excerpts
+
+### روالد آموندسن — `amundsen-unknown-work-began`
+- اصل انگلیسی: “Now the unknown lay before us; now our work began in earnest.”
+- ترجمه: اکنون ناشناخته‌ها پیش رویمان بود؛ از اینجا بود که کار واقعی ما آغاز می‌شد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-plan-calculations`
+- اصل انگلیسی: “Our plan had now to be laid so that we might not only make the ascent as easily as possible, but also get through to the end. Our calculations had to be made carefully, and every possibility taken into account. As with every decision of importance, we discussed the matter jointly.”
+- ترجمه: حالا باید نقشه‌ای می‌چیدیم که نه‌فقط صعود را تا حد ممکن آسان کند، بلکه ما را تا پایان راه برساند. باید محاسبات را با دقت انجام می‌دادیم و همه‌ی احتمال‌ها را در نظر می‌گرفتیم. مثل هر تصمیم مهم دیگری، این موضوع را هم با هم بررسی کردیم.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-shortest-not-best`
+- اصل انگلیسی: “But it is not always the shortest way that is the best; here, in any case, it was to be hoped that another and longer one would offer better conditions.”
+- ترجمه: اما همیشه کوتاه‌ترین راه، بهترین راه نیست؛ اینجا دست‌کم امید داشتیم مسیر دیگری، هرچند طولانی‌تر، شرایط بهتری داشته باشد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-trust-nilsen`
+- اصل انگلیسی: “I knew the man I was giving orders to. A more capable and honourable second in command I could never have had.”
+- ترجمه: مردی را که به او دستور می‌دادم می‌شناختم؛ نمی‌توانستم معاون دوم شایسته‌تر و درستکاری داشته باشم.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-fram-safe`
+- اصل انگلیسی: “I knew that the Fram was safe in his hands.”
+- ترجمه: می‌دانستم کشتی فرام در دستان او امن است.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-caution-feet`
+- اصل انگلیسی: “An event of this kind may ruin the most elaborately prepared enterprise, and it is therefore advisable in the matter of feet to carry one's caution to lengths which may seem ridiculous.”
+- ترجمه: اتفاقی از این دست می‌تواند حساب‌شده‌ترین مأموریت‌ها را هم نابود کند؛ برای همین، در مراقبت از پاها باید آن‌قدر احتیاط کرد که شاید حتی افراطی به نظر برسد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-no-landmarks`
+- اصل انگلیسی: “It is no easy matter to go straight on a surface without landmarks.”
+- ترجمه: در سطحی که هیچ نشانه‌ای ندارد، مستقیم پیش رفتن اصلاً کار آسانی نیست.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-fram-seaworthiness`
+- اصل انگلیسی: “A single one of these gigantic waves would have cleared our decks in an instant if it had come on board, but the Fram did not permit any such impertinence.”
+- ترجمه: اگر یکی از آن موج‌های غول‌آسا به عرشه می‌رسید، در یک لحظه همه‌چیز را با خود می‌برد؛ اما فرام اجازه‌ی چنین گستاخی‌ای را به دریا نمی‌داد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
