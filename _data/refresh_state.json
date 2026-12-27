@@ -2314,6 +2314,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
   },
+  "driai-ashtbahat-kochk": {
+   "attempts": 0,
+   "block_hash": "ed07f22296f169e3",
+   "error": "",
+   "fp": "c92f31ba18c1e378",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "2 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: آغازها، المان، تداعی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "droish-namh": {
    "attempts": 0,
    "error": "",
@@ -2361,6 +2372,14 @@
    "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "fail-soti": {
+   "attempts": 1,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "last_result": "fetch_error",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "result": "fetch_error"
   },
   "fakhth": {
    "attempts": 0,
@@ -2766,6 +2785,17 @@
    "model": "gemini-3.6-flash",
    "result": "fixed"
   },
+  "ghsh-i-hfth": {
+   "attempts": 0,
+   "block_hash": "34fd9883257ceb26",
+   "error": "",
+   "fp": "f0c4270aab9fed44",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: درهمان، طبعانه، روحیه، عناوینی، کنایه، چوپان که",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "ghsh-klidr": {
    "block_hash": "f03345832f1d4dce",
    "fp": "7e52c73c22ce8cdd",
@@ -2980,6 +3010,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "hkim-abas-zadh": {
+   "attempts": 0,
+   "block_hash": "5ccf755bb36b7b91",
+   "error": "",
+   "fp": "41f5bae1906d2240",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: جزنگر",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "hogl": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "last_result": "fetch_error",
@@ -3018,6 +3059,17 @@
    "last_run": "2026-12-09T17:24:32Z",
    "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1: اعمال شد (موارد مشکوک 7 ← 7)؛ بازبینی 2: رد شد (طول نامناسب (2172) در «نقشه راه موضوعی پادکست؛ از ناوگان ",
    "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
+  "hpluspadkst-farsi": {
+   "attempts": 0,
+   "block_hash": "b83876b8fdd38813",
+   "error": "",
+   "fp": "09865a5d5678c4e9",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "2 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: دوانده، hplus شکل",
+   "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
   "hra-hara": {
@@ -3773,6 +3825,17 @@
    "last_run": "2026-12-12T18:01:11Z",
    "last_why": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "result": "fetch_error"
+  },
+  "koching-ba-alias-mhmodi": {
+   "attempts": 0,
+   "block_hash": "32c5ad2820695e47",
+   "error": "",
+   "fp": "cd0f9fb775472f5d",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: تحکیم، دادنشان",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "kohankooy-khn-koi": {
    "attempts": 0,
@@ -4837,6 +4900,17 @@
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 1 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "mrd-aghianos-pima": {
+   "attempts": 0,
+   "block_hash": "ac8a79dfb03318ef",
+   "error": "",
+   "fp": "0dc0a175ef861da1",
+   "last_result": "fixed",
+   "last_run": "2026-12-27T10:07:51Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: عناوینی، مستحکم، تغزلی",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "mrkz-zrtshtian-kalifrnia": {
    "attempts": 0,
@@ -9203,6 +9277,10 @@
   }
  },
  "queue": [
+  "nghdino-naqdino",
+  "prham-mhdian",
+  "roznh-mhbt",
+  "shhr-aaoa",
   "khzi-dr-mighat",
   "maxominicast-maksomini-padkst",
   "mjmoah-padkst-hai-ornoj",
@@ -10540,6 +10618,7 @@
   "shlmchh",
   "aamozsh-hai-soti-ajrai-ahkam-kifri-asatid-hghogh-ghzat-okla",
   "aamozsh-zban-anglisi-nsrt-bh-hmrah-mtn",
-  "aamozsh-zban-anglisi-talk-stop"
+  "aamozsh-zban-anglisi-talk-stop",
+  "fail-soti"
  ]
 }
