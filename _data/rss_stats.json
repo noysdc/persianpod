@@ -68045,16 +68045,21 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 199,
-    "eps_365": 199,
-    "eps_90": 199,
+    "episodes": 200,
+    "eps_365": 200,
+    "eps_90": 200,
     "first_at": "2026-11-12",
     "first_year": 1405,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T12:13:15Z",
-    "last_link": "http://ava.ganjoor.net/#/37933",
-    "last_title": "ایرج میرزا » ابیات پراکنده » شمارهٔ  ۸ با خوانش سبحان گنجی",
+    "last_at": "2026-12-27T22:45:42Z",
+    "last_link": "http://ava.ganjoor.net/#/37936",
+    "last_title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۱۴۴۷ با خوانش فاطمه زندی",
     "play": [
+      {
+        "a": "https://i.ganjoor.net/ap/4071-fz-302.mp3",
+        "at": "2026-12-27T22:45:42Z",
+        "t": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۱۴۴۷ با خوانش فاطمه زندی"
+      },
       {
         "a": "https://i.ganjoor.net/ap/86585-sa-964.mp3",
         "at": "2026-12-27T12:13:15Z",
@@ -68089,14 +68094,14 @@
         "a": "https://i.ganjoor.net/ap/4961-nb-831.mp3",
         "at": "2026-12-26T22:14:25Z",
         "t": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۳۳۷ با خوانش نازنین بازیان"
-      },
-      {
-        "a": "https://i.ganjoor.net/ap/45619-sa-541.mp3",
-        "at": "2026-12-26T18:39:38Z",
-        "t": "قاآنی » مسمطات » شمارهٔ ۳ - وله ایضاً با خوانش سبحان گنجی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T22:45:42Z",
+        "link": "http://ava.ganjoor.net/#/37936",
+        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۱۴۴۷ با خوانش فاطمه زندی"
+      },
       {
         "at": "2026-12-27T12:13:15Z",
         "link": "http://ava.ganjoor.net/#/37933",
@@ -68106,11 +68111,6 @@
         "at": "2026-12-27T12:13:15Z",
         "link": "http://ava.ganjoor.net/#/37935",
         "title": "ایرج میرزا » اشعار دیگر » شمارهٔ  ۵ - خنده با خوانش سبحان گنجی"
-      },
-      {
-        "at": "2026-12-27T12:09:37Z",
-        "link": "http://ava.ganjoor.net/#/37934",
-        "title": "مولانا » دیوان شمس » غزلیات » غزل شمارهٔ ۲۳۴۴ با خوانش نازنین بازیان"
       }
     ],
     "recent_30d": [
@@ -68125,7 +68125,7 @@
       0,
       0,
       84,
-      115
+      116
     ],
     "status": "active"
   },
@@ -124657,21 +124657,26 @@
     "status": "active"
   },
   "podcast-khoab-kodkanh": {
-    "avg_gap_days": 9.7,
+    "avg_gap_days": 9.8,
     "avg_length": 9,
-    "episodes": 173,
-    "eps_365": 37,
-    "eps_90": 9,
+    "episodes": 174,
+    "eps_365": 38,
+    "eps_90": 10,
     "first_at": "2022-02-16",
     "first_year": 1400,
-    "last": "1405/09/22",
-    "last_at": "2026-12-13T22:43:49Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3u66b3",
-    "last_title": "لاکی دوست پیدا می کند",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T22:31:53Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3v6erj",
+    "last_title": "جورج و همبازی جدید",
     "max_length": 34,
     "median_length": 10,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/51d21800/podcast/play/132380979/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440733154-44100-2-f2a3f611bc0d4.m4a",
+        "at": "2026-12-27T22:31:53Z",
+        "t": "جورج و همبازی جدید"
+      },
       {
         "a": "https://anchor.fm/s/51d21800/podcast/play/131323683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439300734-44100-2-15de5df6b164d8.m4a",
         "at": "2026-12-13T22:43:49Z",
@@ -124706,14 +124711,14 @@
         "a": "https://anchor.fm/s/51d21800/podcast/play/127689837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-18%2F434457489-44100-2-53556cc7c24d7.m4a",
         "at": "2026-10-18T22:25:38Z",
         "t": "پپا و مهمانی پر ماجرا"
-      },
-      {
-        "a": "https://anchor.fm/s/51d21800/podcast/play/127309613/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2F433946292-44100-2-ab05fe91d3cea.m4a",
-        "at": "2026-10-11T22:15:34Z",
-        "t": "روز بازیافت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T22:31:53Z",
+        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3v6erj",
+        "title": "جورج و همبازی جدید"
+      },
       {
         "at": "2026-12-13T22:43:49Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3u66b3",
@@ -124723,11 +124728,6 @@
         "at": "2026-12-06T22:14:15Z",
         "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3tmk83",
         "title": "فرانکلین به اردو می رود"
-      },
-      {
-        "at": "2026-11-29T21:55:14Z",
-        "link": "https://podcasters.spotify.com/pod/show/jila-hashemian/episodes/ep-e3t7tod",
-        "title": "دایناسور جدید جرج"
       }
     ],
     "recent_30d": [
@@ -124742,7 +124742,7 @@
       4,
       3,
       3,
-      3
+      4
     ],
     "status": "active"
   },
