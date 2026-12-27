@@ -403,3 +403,77 @@ status: تأییدشده
 شعر با داشتن جوهر زندگی روزمره، می‌تواند نمایانگر زندگی واقعی ما باشد.
 <!-- /quote -->
 
+## نویسندگان ایرانی معاصر؛ تجربه، تبعید و خیال
+
+<!-- quote
+id: goli-taraghi-born-storyteller
+person: گلی ترقی
+category: داستان‌نویسی، تخیل، زندگی، روایت
+kind: ترجمه
+source: Between Two Worlds: An Interview with Goli Taraghi، Words Without Borders (2013)
+source_url: https://wordswithoutborders.org/read/article/2013-11/between-two-worlds-an-interview-with-goli-taraghi/
+status: تأییدشده
+-->
+من قصه‌گو به دنیا آمده‌ام؛ اتفاق‌های معمولی و بی‌روح خسته‌ام می‌کنند، پس دوباره آن‌ها را می‌سازم.
+<!-- /quote -->
+
+<!-- quote
+id: goli-taraghi-fantasy-dreams
+person: گلی ترقی
+category: تخیل، رؤیا، ادبیات، زندگی
+kind: ترجمه
+source: Between Two Worlds: An Interview with Goli Taraghi، Words Without Borders (2013)
+source_url: https://wordswithoutborders.org/read/article/2013-11/between-two-worlds-an-interview-with-goli-taraghi/
+status: تأییدشده
+-->
+ما به خیال و رؤیا نیاز داریم.
+<!-- /quote -->
+
+<!-- quote
+id: boochani-literary-language
+person: بهروز بوچانی
+category: ادبیات، زبان، مقاومت، تجربه
+kind: ترجمه
+source: گفت‌وگوی بهروز بوچانی در مراسم انتشار No Friend but the Mountains، دانشگاه نیوساوث‌ولز (2018)
+source_url: https://www.unsw.edu.au/newsroom/news/2018/08/detainee-behrouz-boochani-s-book-defies-the-confines-of-manus-is
+status: تأییدشده
+-->
+فکر می‌کنم فقط با زبان ادبی می‌توان زندگی و وضعیت ما را فهمید.
+<!-- /quote -->
+
+<!-- quote
+id: boochani-words-power
+person: بهروز بوچانی
+category: آزادی، نوشتن، مقاومت، امید
+kind: ترجمه
+source: گزارش ABC News درباره‌ی بهروز بوچانی (2019)، نقل از سخنرانی ضبط‌شده‌ی او
+source_url: https://www.abc.net.au/news/2019-04-01/behrouz-boochani-how-refugee-challenged-system-with-words/10799884
+status: تأییدشده
+-->
+من واقعاً باور دارم کلمات از حصارهای اینجا قدرتمندترند.
+<!-- /quote -->
+
+<!-- quote
+id: golshiri-writing-raw-material
+person: هوشنگ گلشیری
+category: نویسندگی، یادداشت، خلاقیت، فرایند هنری
+kind: متن اصلی
+source: یادداشت هوشنگ گلشیری پس از قتل‌های سیاسی ۱۳۷۷، بازنشر آسو و رادیو زمانه
+source_url: https://www.aasoo.org/fa/articles/3683
+status: تأییدشده
+-->
+این تنها یادداشتی است، ماده‌ی خامی که باید با همه‌ی آن اعماق ترکیب شود.
+<!-- /quote -->
+
+<!-- quote
+id: simin-daneshvar-literature-earth
+person: سیمین دانشور
+category: ادبیات، جامعه، نویسندگی، ریشه‌ها
+kind: متن اصلی
+source: گفت‌وگو با سیمین دانشور، رادیو زمانه (۲۰۱۲)
+source_url: https://www.radiozamaneh.com/41053/
+status: تأییدشده
+-->
+ادبیات گلِ خاکی است که در آن می‌روید.
+<!-- /quote -->
+
