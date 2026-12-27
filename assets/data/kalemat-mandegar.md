@@ -214,3 +214,116 @@ status: تأییدشده
 ارنست شکلتون، ویکتور فرانکل، آملیا ارهارت، جورج مالوری، ادموند هیلاری، تور هایردال، جین گودال، روالد آموندسن، فریتیوف نانسن، ژاک-ایو کوستو، نلی بلی، الکساندر فون هومبولت و دیگر کاشفان، دریانوردان، کوهنوردان، دانشمندان، ماجراجویان و بازماندگان.
 
 > پیش از انتشار هر جمله، متن اصلی و منبع آن بررسی شود. ترجمه‌ها باید به‌عنوان ترجمه مشخص باشند و بازنویسی‌ها نباید داخل گیومه به‌عنوان نقل‌قول مستقیم نمایش داده شوند.
+
+## گزیده‌های مستند از نویسندگان و ماجراجویان معاصر
+
+این بخش از گفت‌وگوهای منتشرشده، نامه‌های آرشیوی و مصاحبه‌های قابل‌ردیابی گردآوری شده است. متن‌های ترجمه‌شده با عنوان «ترجمه» مشخص‌اند؛ متن فارسیِ مصاحبه‌ها با عنوان «متن اصلی» آمده‌اند.
+
+<!-- quote
+id: dowlatabadi-inner-freedom
+person: محمود دولت‌آبادی
+category: نویسندگی، آزادی، اندیشه، تاب‌آوری
+kind: ترجمه
+source: PEN Atlas Q&A with Mahmoud Dowlatabadi (2013)، ترجمه از فارسی به انگلیسی
+source_url: https://www.englishpen.org/pen-transmissions/pen-atlas-qa-mahmoud-dowlatabadi-winner-of-the-jan-michalski-prize-2013-2/
+status: تأییدشده
+-->
+مهم این است که نگذاریم نبودِ آزادی بیان بر آزادی درونی‌مان چیره شود.
+<!-- /quote -->
+
+<!-- quote
+id: dowlatabadi-earth
+person: محمود دولت‌آبادی
+category: تجربه، طبیعت، مشاهده، نویسندگی
+kind: ترجمه
+source: گفت‌وگو با محمود دولت‌آبادی، Der Standard (2013)
+source_url: https://www.derstandard.at/story/1381374089670/mahmoud-doulatabadi
+status: تأییدشده
+-->
+من مثل خاکم؛ همه‌چیز را در خود می‌گیرم: آفتاب، باران و حتی لرزه‌هایی که بر زمین می‌افتد.
+<!-- /quote -->
+
+<!-- quote
+id: dowlatabadi-literature-others
+person: محمود دولت‌آبادی
+category: ادبیات، همدلی، جامعه، نویسندگی
+kind: متن اصلی
+source: سخنان محمود دولت‌آبادی در نخستین دوره جایزه ادبی ما، گزارش هنرآنلاین
+source_url: https://www.honaronline.ir/بخش-فرهنگ-ادبیات-8/172631-معرفی-برندگان-اولین-دوره-جایزه-ادبی-ما
+status: تأییدشده
+-->
+ادبیات جدی از من آغاز نمی‌شود؛ ادبیات جدی از دیگری آغاز می‌شود.
+<!-- /quote -->
+
+<!-- quote
+id: maroufi-self-censorship
+person: عباس معروفی
+category: نویسندگی، آزادی، خلاقیت، سانسور
+kind: ترجمه
+source: Interview with Abbas Maroufi, Qantara (2016)
+source_url: https://qantara.de/en/article/interview-iranian-writer-abbas-maroufi-%E2%80%B3self-censorship-worst%E2%80%B3
+status: تأییدشده
+-->
+خودسانسوری از همه بدتر است؛ چون خلاقیت نویسنده را از حرکت بازمی‌دارد.
+<!-- /quote -->
+
+<!-- quote
+id: maroufi-writer-sees-human
+person: عباس معروفی
+category: نویسندگی، انسان، مشاهده، حافظه
+kind: متن اصلی
+source: گفت‌وگوی عباس معروفی با نشریه Esthetic Pure، بازنشر در وب‌سایت نشر گردون (2016)
+source_url: https://gardoon.de/de/یک-گفتگوی-تبآلود/
+status: تأییدشده
+-->
+من یک دوربین پر از چشمم، با حافظه‌ای دسته‌بندی‌شده؛ باید همه‌چیز را درباره‌ی انسان ببینم و بشنوم.
+<!-- /quote -->
+
+<!-- quote
+id: maroufi-plant-trees
+person: عباس معروفی
+category: امید، فرهنگ، مسئولیت، ساختن
+kind: متن اصلی
+source: گفت‌وگوی عباس معروفی با نشریه Esthetic Pure، بازنشر در وب‌سایت نشر گردون (2016)
+source_url: https://gardoon.de/de/یک-گفتگوی-تبآلود/
+status: تأییدشده
+-->
+ما نویسنده‌ها اهل صاف‌کردن نیستیم؛ با همین دو دست باید درخت بکاریم، یکی‌یکی.
+<!-- /quote -->
+
+<!-- quote
+id: maroufi-spend-for-culture
+person: عباس معروفی
+category: فرهنگ، انسان، تعهد، زندگی
+kind: متن اصلی
+source: گفت‌وگوی تصویری عباس معروفی در نمایشگاه کتاب بدون سانسور (2018)، بازنشر آسو
+source_url: https://www.aasoo.org/index.php/fa/multimedia/videos/4021
+status: تأییدشده
+-->
+می‌خواهم خودم را خرج کتاب و کلمه و فرهنگ و انسان کنم.
+<!-- /quote -->
+
+<!-- quote
+id: earhart-show-what-women-can-do
+person: آملیا ارهارت
+category: جسارت، برابری، پرواز، الهام‌بخشی
+kind: ترجمه
+source: نامه‌ی آملیا ارهارت به فرانکلین روزولت (۱۰ نوامبر ۱۹۳۶)، آرشیو ملی آمریکا
+source_url: https://prologue.blogs.archives.gov/2019/03/20/amelia-earhart-showing-what-women-can-do/
+status: تأییدشده
+-->
+این پرواز را فقط به این دلیل انجام می‌دهم که خودم می‌خواهم؛ و چون زنان باید نشان دهند که چه کارهایی از عهده‌شان برمی‌آید.
+<!-- /quote -->
+
+<!-- quote
+id: messner-be-yourself
+person: رینهولد مسنر
+category: کوهنوردی، خودشناسی، تجربه، طبیعت
+kind: ترجمه
+source: Interview with Reinhold Messner, The Guardian (2003)
+source_url: https://www.theguardian.com/world/2003/mar/30/everest.magazine
+status: تأییدشده
+-->
+در ارتفاعات یک کوه، نمی‌توانی چیزی جز خودِ واقعی‌ات باشی.
+<!-- /quote -->
+
