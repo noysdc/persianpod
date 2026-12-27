@@ -5,15 +5,15 @@
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **267**
 
 ### منتقل‌شده
-- `aakadmi-aksir.md`
-- `bh-to-cht.md`
-- `chhl-o-pnj-dghighh.md`
-- `jam-firozh-ai.md`
-- `khrmgs.md`
-- `khzi-dr-mighat.md`
-- `maxominicast-maksomini-padkst.md`
-- `mjmoah-padkst-hai-ornoj.md`
-- `padnamh.md`
-- `radio-azam.md`
-- `radio-mozh.md`
+- `driai-ashtbahat-kochk.md`
+- `fail-soti.md`
+- `ghsh-i-hfth.md`
+- `hkim-abas-zadh.md`
+- `hpluspadkst-farsi.md`
+- `koching-ba-alias-mhmodi.md`
+- `mrd-aghianos-pima.md`
+- `nghdino-naqdino.md`
+- `prham-mhdian.md`
+- `roznh-mhbt.md`
+- `shhr-aaoa.md`
 
