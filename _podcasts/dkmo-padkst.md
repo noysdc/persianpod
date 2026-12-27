@@ -25,9 +25,9 @@ published: true
 چشماتونو ببندید، گوشاتونو باز کنید و حالا دکمو رو تماشا کنید
 
 ## تازه‌ترین قسمت‌ها
+- [از خواب برگشته](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [ایستگاه تئاتر شهر](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/2fa89df3-db06-4384-9cc1-13df48c63228/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [هم‌غصه بخون با من...](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1f3c77a8-bb4a-4135-8cf5-99b2781a151c/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [آخرین سنگر سکوته](https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1925b6b9-e685-4e67-ad7c-1bdf807717fa/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

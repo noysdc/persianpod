@@ -36487,20 +36487,27 @@
     "status": "stopped"
   },
   "dkmo-padkst": {
+    "avg_gap_days": 86.0,
     "avg_length": 40,
-    "episodes": 24,
-    "eps_365": 1,
-    "eps_90": 1,
+    "episodes": 25,
+    "eps_365": 2,
+    "eps_90": 2,
     "first_at": "2020-10-11",
     "first_year": 1399,
-    "last": "1405/07/10",
-    "last_at": "2026-10-02T16:24:41Z",
-    "last_link": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/2fa89df3-db06-4384-9cc1-13df48c63228/play.mp3?v=1",
-    "last_title": "ایستگاه تئاتر شهر",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T19:48:58Z",
+    "last_link": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/play.mp3?v=1",
+    "last_title": "از خواب برگشته",
     "max_length": 56,
     "median_length": 42,
     "min_length": 27,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/play.mp3?v=1",
+        "at": "2026-12-27T19:48:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/artwork.jpg?v=1",
+        "t": "از خواب برگشته"
+      },
       {
         "a": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/2fa89df3-db06-4384-9cc1-13df48c63228/play.mp3?v=1",
         "at": "2026-10-02T16:24:41Z",
@@ -36542,15 +36549,15 @@
         "at": "2024-06-28T18:24:16Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/bedea768-6813-42ce-bdce-3d8ab925f9f6/cover.webp?v=1",
         "t": "پشت کنکوری‌ها"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/c3fbd21d-1cd6-4cdc-b600-e0feb0e901e2/play.mp3?v=1",
-        "at": "2024-04-29T12:43:07Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/c3fbd21d-1cd6-4cdc-b600-e0feb0e901e2/cover.webp?v=1",
-        "t": "رخ دیوانه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T19:48:58Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/24c3d04c-00fe-4c33-b6b7-47384a6b3c6d/play.mp3?v=1",
+        "title": "از خواب برگشته"
+      },
       {
         "at": "2026-10-02T16:24:41Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/2fa89df3-db06-4384-9cc1-13df48c63228/artwork.jpg?v=1",
@@ -36562,12 +36569,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/1f3c77a8-bb4a-4135-8cf5-99b2781a151c/cover.webp?v=1",
         "link": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1f3c77a8-bb4a-4135-8cf5-99b2781a151c/play.mp3?v=1",
         "title": "هم‌غصه بخون با من..."
-      },
-      {
-        "at": "2025-07-02T13:38:58Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/50fabbd3-8012-4d48-9efb-d6b9f6069849/episodes/1925b6b9-e685-4e67-ad7c-1bdf807717fa/cover.webp?v=1",
-        "link": "https://play.rabt.host/podcast/50fabbd3-8012-4d48-9efb-d6b9f6069849/episode/1925b6b9-e685-4e67-ad7c-1bdf807717fa/play.mp3?v=1",
-        "title": "آخرین سنگر سکوته"
       }
     ],
     "recent_30d": [
@@ -36582,7 +36583,7 @@
       0,
       1,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -74384,8 +74385,8 @@
       0,
       0,
       3,
-      18,
-      8,
+      19,
+      7,
       1,
       3,
       6,
@@ -141059,19 +141060,24 @@
   },
   "radio-almp": {
     "avg_length": 30,
-    "episodes": 29,
-    "eps_365": 0,
-    "eps_90": 0,
+    "episodes": 30,
+    "eps_365": 1,
+    "eps_90": 1,
     "first_at": "2022-01-10",
     "first_year": 1400,
-    "last": "1404/04/07",
-    "last_at": "2025-06-28T11:49:53Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e34rcfl",
-    "last_title": "نیکس، الهه‌ای که زئوس هم از او می‌ترسید",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T19:43:32Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e3v669s",
+    "last_title": "مرگ در اساطیر چین؛ جهنمی از کارهای اداری و کمی پارتی بازی",
     "max_length": 55,
-    "median_length": 32,
+    "median_length": 30,
     "min_length": 13,
     "play": [
+      {
+        "a": "https://anchor.fm/s/f9c58164/podcast/play/132372220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F4442fad3-d3e3-5fbf-f208-92e9e8612ed7.mp3",
+        "at": "2026-12-27T19:43:32Z",
+        "t": "مرگ در اساطیر چین؛ جهنمی از کارهای اداری و کمی پارتی بازی"
+      },
       {
         "a": "https://anchor.fm/s/f9c58164/podcast/play/104755125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-28%2F9e9d3fae-7c13-f47d-3431-ed6fbe7cadae.mp3",
         "at": "2025-06-28T11:49:53Z",
@@ -141106,14 +141112,14 @@
         "a": "https://anchor.fm/s/f9c58164/podcast/play/92285342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-27%2F4392125f-33f6-999b-1836-1a17774d10e2.mp3",
         "at": "2024-09-27T16:29:13Z",
         "t": "موریگان خدابانوی نحس اساطیر سلت"
-      },
-      {
-        "a": "https://anchor.fm/s/f9c58164/podcast/play/90834637/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-24%2Fb8c5182c-880f-6b53-1bd1-cb4d50eb7c0a.mp3",
-        "at": "2024-08-24T16:16:30Z",
-        "t": "دیدار با اساطیر آزتک؛ پایان جهان چگونه است؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T19:43:32Z",
+        "link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e3v669s",
+        "title": "مرگ در اساطیر چین؛ جهنمی از کارهای اداری و کمی پارتی بازی"
+      },
       {
         "at": "2025-06-28T11:49:53Z",
         "link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e34rcfl",
@@ -141123,11 +141129,6 @@
         "at": "2025-03-13T17:58:20Z",
         "link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e304ht4",
         "title": "آشیل، جنگجویی که به مرگ خندید"
-      },
-      {
-        "at": "2025-01-30T15:35:41Z",
-        "link": "https://podcasters.spotify.com/pod/show/remodabo/episodes/ep-e2u6kv9",
-        "title": "وقتی آپولو عاشق یک فانی شد"
       }
     ],
     "recent_30d": [
@@ -141142,7 +141143,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -178058,8 +178059,8 @@
       3,
       0,
       0,
-      1,
       2,
+      1,
       1,
       0,
       1,
