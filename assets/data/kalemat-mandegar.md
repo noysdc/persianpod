@@ -877,3 +877,199 @@ status: تأییدشده
 -->
 وقتی کلبه را ترک می‌کردیم، با وجود ماه‌ها آسایش در آنجا، اندوهی واقعی داشتیم؛ می‌دانستیم دیگر هرگز همه‌مان کنار هم نخواهیم بود.
 <!-- /quote -->
+
+## اکتشاف، بقا و مرز توان انسان
+
+در این بخش، گزیده‌هایی از سفرنامه‌ها، دفترهای روزانه و نامه‌های دست‌اولِ کاشفان، دریانوردان و کوهنوردان افزوده شده‌اند. ترجمه‌ها تا حد امکان به متن اصلی وفادارند و منبع هر مورد جداگانه ثبت شده است. در مواردی که جمله از نامه یا یادداشت شخصی آمده، همان زمینه در مشخصات منبع ذکر شده است.
+
+<!-- quote
+id: amundsen-winter-ready
+person: روالد آموندسن
+category: اکتشاف، بقا، آمادگی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، گزارش نخستین سفر به قطب جنوب؛ شرح پایان زمستان در Framheim
+source_url: https://www.gutenberg.org/cache/epub/3414/pg3414-images.html
+status: تأییدشده
+-->
+وقتی خورشید پس از چهار ماه بازگشت، مردانی را روشن کرد که از نظر جسم و ذهن سالم بودند و برای کاری که پیش رو داشتند آماده بودند.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-decision-promptitude
+person: روالد آموندسن
+category: اکتشاف، رهبری، تصمیم‌گیری، آمادگی
+kind: ترجمه
+source: The South Pole (1912)، فصل دوم: Plan and Preparations
+source_url: https://www.gutenberg.org/cache/epub/3414/pg3414-images.html
+status: تأییدشده
+-->
+اگر می‌خواستم همه‌چیز را به‌موقع آماده کنم، باید با قاطعیت تصمیم می‌گرفتم و بی‌درنگ دست به کار می‌شدم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-no-regret-journey
+person: رابرت فالکون اسکات
+category: بقا، استقامت، رفاقت، مواجهه با مرگ
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ پیام پایانی اسکات به مردم
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+با وجود همه‌چیز، از این سفر پشیمان نیستم؛ سفری که نشان داد انسان‌ها می‌توانند سختی را تاب بیاورند، به یکدیگر یاری برسانند و با استواری با مرگ روبه‌رو شوند.
+<!-- /quote -->
+
+<!-- quote
+id: scott-companions-courage
+person: رابرت فالکون اسکات
+category: بقا، رفاقت، شجاعت، خاطره
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ یادداشت‌های پایانی اسکات
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+اگر زنده می‌ماندیم، داستانی از سخت‌جانی، پایداری و شجاعت همراهانم برای گفتن داشتم؛ داستانی که دل هر شنونده‌ای را به حرکت درمی‌آورد.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-child-unknown
+person: فریتیوف نانسن
+category: اکتشاف، ماجراجویی، کنجکاوی، ناشناخته‌ها
+kind: ترجمه
+source: Farthest North (1897)، جلد دوم؛ یادداشت شخصی در سالگرد دو سالگی کشتی Fram
+source_url: https://www.gutenberg.org/cache/epub/34120/pg34120-images.html
+status: تأییدشده
+-->
+من فقط کودکی بودم که در آرزوی ماجراجویی بزرگی در سرزمین ناشناخته می‌سوخت؛ آن‌قدر رؤیایش را در سر پرورانده بودم که سرانجام باور کردم واقعاً در انتظارم است.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-beyond-known
+person: فریتیوف نانسن
+category: اکتشاف، جسارت، کنجکاوی، پیشروی
+kind: ترجمه
+source: Farthest North (1897)، جلد دوم؛ تأمل درباره انگیزه سفرهای اکتشافی
+source_url: https://www.gutenberg.org/cache/epub/34120/pg34120-images.html
+status: تأییدشده
+-->
+همان عطشِ دستاورد و همان میلِ عبور از مرزهای شناخته‌شده بود که مردان را به راه می‌انداخت.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-face-to-face-nature
+person: فریتیوف نانسن
+category: طبیعت، تنهایی، اکتشاف، تأمل
+kind: ترجمه
+source: Farthest North (1897)، جلد دوم؛ یادداشت‌های سفر در شب قطبی
+source_url: https://www.gutenberg.org/cache/epub/34120/pg34120-images.html
+status: تأییدشده
+-->
+در دل آن شب بزرگ، با تمام کوچکیِ وجودت، رو‌به‌روی طبیعت می‌ایستی و خاموش در پای ابدیت می‌نشینی.
+<!-- /quote -->
+
+<!-- quote
+id: mallory-fifty-to-one
+person: جورج مالوری
+category: کوهنوردی، خطر، جسارت، اراده
+kind: ترجمه
+source: نامه‌ی جورج مالوری به همسرش راث، پیش از آخرین تلاش برای صعود اورست (۱۹۲۴)، بازنشر آرشیو Magdalene College, Cambridge
+source_url: https://www.cam.ac.uk/stories/mallory-letters-digitised
+status: تأییدشده
+-->
+احتمال موفقیت فقط یک به پنجاه است؛ اما هنوز یک بار دیگر تلاش می‌کنیم و سربلند از پسش برمی‌آییم.
+<!-- /quote -->
+
+<!-- quote
+id: mallory-efficiency-not-god
+person: جورج مالوری
+category: زندگی، تعادل، تجربه، رابطه
+kind: ترجمه
+source: نامه‌ی جورج مالوری به راث مالوری، ۳۰ مارس ۱۹۲۴؛ آرشیو Magdalene College, Cambridge
+source_url: https://magdalene.maxarchiveservices.co.uk/index.php/informationobject/browse?names=573&onlyMedia=1&sf_culture=nl&showAdvanced=1&sort=endDate&sortDir=desc&topLod=0
+status: تأییدشده
+-->
+می‌کوشم دیگر این‌قدر درگیر کارآمدی نباشم؛ کارآمدی مفید است، اما نباید آن را بتی کرد.
+<!-- /quote -->
+
+<!-- quote
+id: hillary-confidence-summit
+person: ادموند هیلاری
+category: کوهنوردی، استقامت، اعتمادبه‌نفس، خطر
+kind: ترجمه
+source: View from the Summit؛ روایت صعود نهایی اورست در ۱۹۵۳، فصل اول؛ گزیده‌ی ناشر Simon & Schuster
+source_url: https://www.simonandschuster.com/books/View-from-the-Summit/Sir-Edmund-Hillary/9780743400671
+status: تأییدشده
+-->
+برای نخستین بار در تمام آن سفر، احساس کردم می‌توانیم به قله برسیم.
+<!-- /quote -->
+
+<!-- quote
+id: hillary-only-way-find-out
+person: ادموند هیلاری
+category: کوهنوردی، خطر، تصمیم‌گیری، جسارت
+kind: ترجمه
+source: View from the Summit؛ روایت عبور از مانع سنگی نزدیک قله اورست، فصل اول
+source_url: https://www.simonandschuster.com/books/View-from-the-Summit/Sir-Edmund-Hillary/9780743400671
+status: تأییدشده
+-->
+فقط یک راه برای فهمیدنش وجود داشت: باید امتحانش می‌کردم.
+<!-- /quote -->
+
+<!-- quote
+id: tenzing-pull-everest
+person: تنزینگ نورگِی
+category: کوهنوردی، اشتیاق، هدف، استقامت
+kind: ترجمه
+source: Tiger of the Snows: The Autobiography of Tenzing of Everest؛ نقل از تنزینگ در معرفی بنیاد Tenzing Norgay Sherpa Foundation
+source_url: https://tenzingsherpafoundation.com/about-tenzing/
+status: تأییدشده
+-->
+در دل خودم نیازی عمیق به رفتن احساس می‌کردم؛ کشش اورست برایم از هر نیروی دیگری در جهان نیرومندتر بود.
+<!-- /quote -->
+
+<!-- quote
+id: messner-border-crossing-survival
+person: رینهولد مسنر
+category: بقا، کوهنوردی، مرز زندگی و مرگ، تجربه زیسته
+kind: ترجمه
+source: یادداشت شخصی Reinhold Messner درباره تجربه نانگاپاربات در ۱۹۷۰، وب‌سایت رسمی او
+source_url: https://www.reinholdmessner.com/en/messner-panorama/the-mountaineer/
+status: تأییدشده
+-->
+برای من، عبور از آن سوی کوه فقط گذشتن از یک مسیر جغرافیایی نبود؛ عبور از مرز میان این جهان و جهان دیگر، میان زندگی و مرگ بود.
+<!-- /quote -->
+
+<!-- quote
+id: slocum-born-in-breezes
+person: جاشوا اسلوکام
+category: دریانوردی، ماجراجویی، تجربه، دریا
+kind: ترجمه
+source: Sailing Alone Around the World (1900)، فصل اول؛ پیشینه و انگیزه سفر
+source_url: https://www.gutenberg.org/cache/epub/6317/pg6317-images.html
+status: تأییدشده
+-->
+من در میان نسیم‌های دریا به دنیا آمده بودم و چنان دریا را مطالعه کرده بودم که گویی همه‌چیز دیگر را به فراموشی سپرده‌ام.
+<!-- /quote -->
+
+<!-- quote
+id: slocum-sailing-in-hope
+person: جاشوا اسلوکام
+category: بقا، دریانوردی، امید، استقامت
+kind: ترجمه
+source: Sailing Alone Around the World (1900)، فصل مربوط به گذر از تنگه ماژلان
+source_url: https://www.gutenberg.org/cache/epub/6317/pg6317-images.html
+status: تأییدشده
+-->
+با امید به راه خود ادامه دادم؛ چون چاره‌ای جز پیش‌رفتن نداشتم.
+<!-- /quote -->
+
+<!-- quote
+id: slocum-judgment-stood-by
+person: جاشوا اسلوکام
+category: بقا، تصمیم‌گیری، تجربه، خوداتکایی
+kind: ترجمه
+source: Sailing Alone Around the World (1900)، فصل مربوط به واژگونی قایق کوچک و نجات Spray
+source_url: https://www.gutenberg.org/cache/epub/6317/pg6317-images.html
+status: تأییدشده
+-->
+وقتی دیدم در میان آن آشفتگی، قضاوتم یا بخت نیکم هنوز کنارم مانده، بالای همه‌ی اندوه‌هایم خندیدم.
+<!-- /quote -->
