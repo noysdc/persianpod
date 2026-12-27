@@ -28,8 +28,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [شهریار | دلی شکسته و چنگی گسسته گیسویم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d158014-9af8-4953-83b1-daaaa2f880a2/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سعدی | دیدار می‌نمایی و پرهیز می‌کنی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c8b312f0-7ceb-46dc-80ce-ddf2fc30ff03/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [داریوش | دکلمه‌ی بخش ابتدایی ترانه‌ی گلایه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [بهمن رافعی بروجنی | سلسله جنبان (گلایه)](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/3d0f8625-3447-4a11-a981-ae0c92358274/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
