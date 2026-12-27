@@ -26,9 +26,9 @@ published: true
 داستان های کوتاه طنز از نویسندگان مشهور جهان
 
 ## تازه‌ترین قسمت‌ها
+- [گاو نر](https://www.spreaker.com/episode/gaw-nr--77253639){:target="_blank" rel="noopener"}
 - [جست و جو](https://www.spreaker.com/episode/jst-w-jw--77241945){:target="_blank" rel="noopener"}
 - [ناپدید شدن کریسپینا آمبرلی](https://www.spreaker.com/episode/napdyd-shdn-kryspyna-ambrly--77146173){:target="_blank" rel="noopener"}
-- [املت بیزانسی](https://www.spreaker.com/episode/amlt-byzansy--77126210){:target="_blank" rel="noopener"}
 
 ---
 

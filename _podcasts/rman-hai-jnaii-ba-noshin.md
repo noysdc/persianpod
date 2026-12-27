@@ -25,9 +25,9 @@ published: true
 اینجا با هم کتاب می خونیم و لذت می بریم
 
 ## تازه‌ترین قسمت‌ها
+- [(رمان کلاسیک دشمن عزیز(فصل3-4-5](https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344){:target="_blank" rel="noopener"}
+- [(رمان کلاسیک دشمن عزیز(مقدمه-فصل 1 و 2](https://shows.acast.com/nooshin/episodes/6b2ede13f313de9df7cdc53e){:target="_blank" rel="noopener"}
 - [راز رازها فصل اخر](https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100){:target="_blank" rel="noopener"}
-- [راز رازها (فصل صدوسی وشش تا صدوسی وهشت)](https://shows.acast.com/nooshin/episodes/6b2b90995b3ff3bf92871d27){:target="_blank" rel="noopener"}
-- [راز رازها (فصل صدوسی و سه تا صدوسی وپنج)](https://shows.acast.com/nooshin/episodes/6b2a34703646ccb4976853ca){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨خلاصه کتاب کمال ذهن / مشهورترین ایده های دکتر جو دیسپنزا در یک کتاب ⁩](https://www.spreaker.com/episode/khlash-ktab-kmal-dhhn-mshhwrtryn-aydh-hay-dktr-jw-dyspnza-dr-yk-ktab--77168132){:target="_blank" rel="noopener"}
+- [‎کتاب شفای زندگی اثر لوئیز هی /همه چی خوبه پس چرا من خوب نیستم؟⁩](https://www.spreaker.com/episode/ktab-shfay-zndgy-athr-lwyyz-hy-hmh-chy-khwbh-ps-chra-mn-khwb-nystm--77168105){:target="_blank" rel="noopener"}
 - [‎⁨خلاصه کتاب رهایی⁩](https://www.spreaker.com/episode/khlash-ktab-rhayy--77168094){:target="_blank" rel="noopener"}
-- [‎⁨کتاب وضعیت آخر، کتابی که نگاهت به خودت و رابطه هات رو عوض میکنه⁩](https://www.spreaker.com/episode/ktab-wd-yt-akhr-ktaby-kh-ngaht-bh-khwdt-w-rabth-hat-rw-wd-myknh--77168561){:target="_blank" rel="noopener"}
-- [کتاب کیمیاگر/ از کجا بفهمیم کدام رویا ارزش دنبال کردن دارد⁩](https://www.spreaker.com/episode/ktab-kymyagr-az-kja-bfhmym-kdam-rwya-arzsh-dnbal-krdn-dard--77168559){:target="_blank" rel="noopener"}
 
 ---
 

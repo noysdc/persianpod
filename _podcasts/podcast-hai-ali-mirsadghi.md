@@ -25,9 +25,9 @@ published: true
 روانشناس و برنده مقام دوم کتاب های خودیاری جهان
 
 ## تازه‌ترین قسمت‌ها
+- [اکت کست : قسمت هفتم](https://s3.castbox.fm/00/50/ec/481a074633be0d5bddf0cbc622.mp3){:target="_blank" rel="noopener"}
 - [اکت کست : قسمت ششم](https://s3.castbox.fm/5e/cd/59/30fd73415d9658843b5b1a0133.mp3){:target="_blank" rel="noopener"}
 - [اکت کست : قسمت پنجم](https://s3.castbox.fm/41/be/ee/d013204a869a5581b054a8af28.mp3){:target="_blank" rel="noopener"}
-- [اکت کست : قسمت چهارم](https://s3.castbox.fm/0f/c2/e0/b16f1e42098c348313ce82588a.mp3){:target="_blank" rel="noopener"}
 
 ---
 

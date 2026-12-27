@@ -26,9 +26,9 @@ published: true
 تاریخ تمدن، هنر، انسان تکامل و خشونت و سکس و همه آنچه انسان ها از پیدایش و خلقت در هستی تا امروز در میان این دنیای پر از ابرقهرمان و رویای سینمایی و فانتزی های موسیقی و شعر و مجسمه سازی و ساعت ها و صفر های حساب بانکی میگذرد... از کجا شروع شده است؟ پادکست فارسی چنل بی کتاب صوتی+18روانشانسیصدای پرسپولیسموسیقیچهرازی علی بندری ناوکست ساعت صفرراوکسترخ هلی تاک چنل بی
 
 ## تازه‌ترین قسمت‌ها
-- [قسمت چهارهزار و سیصد و پنجاه و هفت](https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73e89ef57a6575f9a6c8){:target="_blank" rel="noopener"}
-- [قسمت چهارهزار و سیصد و پنجاه و شش](https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73ae1780e242cb16e99c){:target="_blank" rel="noopener"}
-- [قسمت چهارهزار و سیصد و پنجاه و پنج](https://shows.acast.com/tarikh-tmdn-1/episodes/6b2e73589ef57a6575f97db3){:target="_blank" rel="noopener"}
+- [قسمت چهارهزار و سیصد و شصت و سه](https://shows.acast.com/tarikh-tmdn-1/episodes/6b3014fe6685b8be8d1b218b){:target="_blank" rel="noopener"}
+- [قسمت چهارهزار و سیصد و شصت و دو](https://shows.acast.com/tarikh-tmdn-1/episodes/6b3013041665a9e516e7e7a3){:target="_blank" rel="noopener"}
+- [قسمت چهارهزار و سیصد و شصت و یک](https://shows.acast.com/tarikh-tmdn-1/episodes/6b3012246685b8be8d1997c4){:target="_blank" rel="noopener"}
 
 ---
 

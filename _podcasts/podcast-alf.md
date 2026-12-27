@@ -27,7 +27,7 @@ published: true
 هر قسمت از پادکست فارسی الف داستان یک نمایشنامه را برای علاقه‌مندان به تئاتر و نمایشنامه‌خوانی روایت می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-- [الف - ایرانی‌ترین؛ برای بهرام بیضایی (بازپخش به مناسبت اولین سالگرد درگذشت بهرام بیضایی)](https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6b2f9132f313de9df713e764){:target="_blank" rel="noopener"}
+- [الف - ایرانی‌ترین؛ برای بهرام بیضایی (بازپخش به مناسبت اولین سالگرد درگذشت)](https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6b2f9132f313de9df713e764){:target="_blank" rel="noopener"}
 - [الف 40 - ادیپ شهریار](https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6a9ffcf43559f17478978183){:target="_blank" rel="noopener"}
 - [الف 39 - تفنگ‌های خانم کارار](https://shows.acast.com/alef-podcast-or-dst-lf/episodes/6a44d8cb6771af4aa44343b8){:target="_blank" rel="noopener"}
 
