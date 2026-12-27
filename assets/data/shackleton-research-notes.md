@@ -277,3 +277,77 @@ https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
 ### منبع اولیه
 *South: The Story of Shackleton’s Last Expedition 1914–1917*, Sir Ernest Shackleton, Project Gutenberg, eBook #5199:
 https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+
+## اسناد شخصی شکلتون: دفتر Quest و صدای ضبط‌شده — مرحله‌ی نخست (۲۷ دسامبر ۲۰۲۶)
+
+### دامنه‌ی این مرحله
+این مرحله از کتاب‌های روایی جداست و دو نوع سند مستقیم را بررسی می‌کند:
+1. یادداشت‌های روزانه‌ی شکلتون در سفر Quest در ژانویه‌ی ۱۹۲۲.
+2. سخنرانی ضبط‌شده‌ی او با عنوان *My South Polar Expedition* درباره‌ی سفر Nimrod.
+
+چهار گزیده‌ی تازه افزوده شد؛ دو مورد از دفتر روزانه و دو مورد از صدای ضبط‌شده‌ی خود شکلتون. هیچ جمله‌ای از خاطرات دیگران به‌عنوان سخن مستقیم او وارد نشده است.
+
+### الف) دفتر روزانه‌ی Quest
+
+**۱. یادداشت ۲ ژانویه ۱۹۲۲**
+- متن اصلی: “I grow old and tired, but must always lead on.”
+- ترجمه‌ی آرشیو: «پیر و خسته می‌شوم، اما باید همچنان پیش بروم و رهبری کنم.»
+- محل انتشار قابل‌دسترسی: *Shackleton’s Last Voyage: The Story of the Quest*، نوشته‌ی Frank Wild، بخش یادداشت‌های روزانه‌ی شکلتون، ۲ ژانویه ۱۹۲۲.
+- انتساب: کتاب Wild این متن را به‌عنوان یادداشت روزانه‌ی شکلتون بازنشر می‌کند. فهرست Wellcome نیز نسخه‌ی تصویری یادداشت‌های ۳ و ۴ ژانویه را صریحاً نوشته‌ی شکلتون می‌داند و محل نگهداری اصل دفتر را Scott Polar Research Institute با شناسه‌ی 1537/3/9;BJ ثبت می‌کند. برای این جمله‌ی ۲ ژانویه، نسخه‌ی چاپی Wild منبع متن است؛ تصویر بازِ ۳ و ۴ ژانویه فقط اصالت دفتر و انتساب نویسنده را به‌طور کلی پشتیبانی می‌کند.
+
+**۲. آخرین یادداشت، ۴ ژانویه ۱۹۲۲**
+- متن اصلی: “In the darkening twilight I saw a lone star hover Gem-like above the bay.”
+- ترجمه‌ی آرشیو: «در گرگ‌ومیشِ رو به تاریکی، دیدم ستاره‌ای تنها، چون گوهری، بالای خلیج شناور است.»
+- سند تصویری: تصویر صفحه‌ی ۴ ژانویه در Wellcome Collection، شناسه‌ی M0000971؛ اصل دفتر نزد Scott Polar Research Institute.
+- این جمله در دست‌نوشته‌ی تصویری قابل‌مشاهده است و در نسخه‌ی Frank Wild نیز بازنشر شده است. این آخرین یادداشت ثبت‌شده‌ی دفتر است؛ نباید آن را «آخرین کلمات بر زبان آمده‌ی شکلتون» نامید.
+
+**منابع دفتر Quest**
+- Wellcome Collection، بازتولید تصویر دو صفحه‌ی دفتر روزانه‌ی ۳ و ۴ ژانویه ۱۹۲۲، با تصریح نام نویسنده و محل نگهداری اصل:
+  https://wellcomecollection.org/works/jy6fce6z
+- Frank Wild، *Shackleton’s Last Voyage* (1923)، متن دیجیتال Project Gutenberg:
+  https://www.gutenberg.org/files/58973/58973-h/58973-h.htm
+- صفحه‌ی موزه‌ی South Georgia درباره‌ی یادداشت پایانی و دفتر امانت‌داده‌شده از SPRI:
+  https://vectorsubspace.sgmuseum.gs/death-of-shackleton/
+
+**احتیاط انتسابی درباره‌ی شعر ۳ ژانویه**
+در یادداشت ۳ ژانویه، عبارت “Thankful that I can / Be crossed and thwarted as a man” در دفتر شکلتون آمده، اما این سطر از شعر رابرت براونینگ است که او نقل کرده؛ بنابراین تألیف آن به شکلتون نسبت داده نمی‌شود و به‌عنوان نقل‌قول مستقل او وارد آرشیو نشد.
+
+### ب) صدای ضبط‌شده‌ی *My South Polar Expedition*
+
+- عنوان: *My South Polar Expedition*.
+- گوینده: Ernest Shackleton؛ سخنرانی/روایت گفتاری ضبط‌شده روی سیلندر ادیسون.
+- متن قابل‌بررسی: پیاده‌سازی متن در آرشیو ملی فیلم و صدای استرالیا (NFSA/ASO)، همراه با توضیح کیوریتور Paul Byrnes.
+- دو گزیده‌ی تازه از متن ضبط‌شده:
+  1. “And throughout all this, I was helped by a party of men who were regardless of themselves and only thinking of the good of the expedition.”
+  2. “And thus we went along, and thus we returned, having done a work that has resulted with great advantage to science, and for the first time returning without the loss of a single human life.”
+- هر دو جمله در متن پیاده‌شده‌ی ASO آمده‌اند و به صدای خود شکلتون تعلق دارند؛ بنابراین از نظر انتساب از خاطرات پسینی دیگران متمایزند.
+- NFSA تاریخ اثر را ۱۹۱۰ می‌زند و توضیح می‌دهد شکلتون تاریخ ۳۰ مارس را در خود ضبط اعلام می‌کند. رکورد کتابخانه‌ی ملی نیوزیلند نسخه‌ی سیلندر را با تاریخ [۱۹۰۹] فهرست کرده است؛ چون اختلاف در سال وجود دارد، آرشیو نقل‌قول‌ها سال را قطعی و بی‌اختلاف نمی‌داند و آن را «۳۰ مارس؛ تاریخ‌گذاری NFSA به ۱۹۱۰» ثبت کرده است.
+
+**منابع ضبط**
+- National Film and Sound Archive of Australia، رکورد و یادداشت کیوریتور:
+  https://www.nfsa.gov.au/collection/item/my-south-polar-expedition-ernest-shackleton
+- Australian Screen، کلیپ و متن پیاده‌شده:
+  https://aso.gov.au/titles/spoken-word/my-south-polar-expedition/clip1/
+- Project Gutenberg، *My South Polar Expedition*، ضبط ۳۰ مارس ۱۹۱۰:
+  https://www.gutenberg.org/ebooks/10229
+- National Library of New Zealand، رکورد سیلندر صوتی با تاریخ فهرست‌شده‌ی [۱۹۰۹]:
+  https://natlib.govt.nz/records/20898692
+
+### ج) سرنخ‌های آرشیوی برای مرحله‌ی نامه‌ها
+فهرست‌های آرشیوی چند مجموعه‌ی مهم را نشان می‌دهند، اما وجود یک رکورد فهرست به معنی دسترسی عمومی به تصویر یا متن کامل نامه نیست:
+- سه نامه‌ی شکلتون به Shaler T. Weston در سال‌های ۱۹۱۶–۱۹۱۷، شامل نامه‌ی ۲۲ ژانویه ۱۹۱۷ از عرشه‌ی Aurora درباره‌ی مرگ Mackintosh، Hayward و Smith؛ رکورد در National Library of New Zealand:
+  https://natlib.govt.nz/records/22358640
+- نامه‌ی شکلتون به J. F. Paton در ۱۹۱۴ برای درخواست پشتیبانی مالی از سفر؛ فهرست National Library of Scotland:
+  https://manuscripts.nls.uk/agents/people/33567
+- نامه‌ی ۱۶ مه ۱۹۱۶ به Harry McNish در South Georgia در انتهای دفتر McNish ثبت شده است؛ این نامه درون دفتر شخص دیگری نگهداری/ثبت شده و نباید با دفتر خاطرات خود شکلتون اشتباه شود:
+  https://natlib.govt.nz/records/22363683
+
+این سه مورد برای مرحله‌ی بعدی «سرنخ آرشیوی» هستند، نه نقل‌قول آماده. تا زمانی که تصویر، نسخه‌ی خطی یا پیاده‌سازی قابل‌اعتماد متن در دسترس نباشد، هیچ جمله‌ای از آن‌ها به آرشیو عمومی افزوده نمی‌شود.
+
+### وضعیت آرشیو پس از مرحله‌ی نخست اسناد شخصی
+- ۱۱۲ بلوک نقل‌قول با ۱۱۲ شناسه‌ی یکتا.
+- ۷۳ مدخل منتسب به ارنست شکلتون.
+- ۱۱۱ مدخل تأییدشده؛ یک مدخل قدیمی همچنان نیازمند منبع اولیه است.
+- چهار مدخل تازه در این مرحله: دو یادداشت روزانه و دو گزیده از ضبط صوتی.
+- تغییرات فقط در `assets/data/kalemat-mandegar.md` و `assets/data/shackleton-research-notes.md` انجام شده است.
+- این مرحله به معنی بررسی جامع تمام نامه‌ها و دست‌نوشته‌های موجود در آرشیوهای فیزیکی نیست؛ برخی از آن‌ها فقط در سطح رکورد فهرست‌شناختی شناسایی شده‌اند.
