@@ -36,3 +36,6 @@
 .pp-words-empty{grid-column:1/-1;padding:22px;border:1px dashed var(--line);border-radius:14px;color:var(--mut);text-align:center}
 @media(max-width:640px){.pp-words-widget{margin:13px auto 10px;padding:13px 13px 11px;border-radius:13px}.pp-words-quote{font-size:.86rem}.pp-words-controls{gap:9px}.pp-words-countdown{width:100%;margin:0}.pp-words-archive{padding-top:16px}.pp-words-archive-tools{grid-template-columns:1fr}.pp-words-list{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.pp-words-widget *,.pp-words-archive *{scroll-behavior:auto!important;transition:none!important}}
+
+.pp-words-more{display:block;margin:18px auto 8px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:.82rem;cursor:pointer}
+.pp-words-more:hover{border-color:rgba(8,203,0,.6);color:var(--acc)}
