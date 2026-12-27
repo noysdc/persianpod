@@ -73328,7 +73328,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 785,
-    "eps_365": 582,
+    "eps_365": 581,
     "eps_90": 224,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -78284,8 +78284,8 @@
       0,
       0,
       0,
-      16,
-      35,
+      17,
+      34,
       0,
       0,
       0,
@@ -158495,21 +158495,33 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 7.6,
-    "avg_length": 32,
-    "episodes": 166,
-    "eps_365": 48,
-    "eps_90": 28,
+    "avg_gap_days": 7.3,
+    "avg_length": 33,
+    "episodes": 168,
+    "eps_365": 50,
+    "eps_90": 30,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T18:01:00Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344",
-    "last_title": "(رمان کلاسیک دشمن عزیز(فصل3-4-5",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T18:01:00Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2f2f731665a9e5168c14c0",
+    "last_title": "(رمان کلاسیک دشمن عزیز(فصل8-9",
     "max_length": 83,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f2f731665a9e5168c14c0/media.mp3",
+        "at": "2026-12-27T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254153190-1166ad36-e034-48a2-87c8-fc5f1c717ec2.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل8-9"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2ee082526200ae1814186a/media.mp3",
+        "at": "2026-12-27T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798234079651-d17828f1-06d3-41d6-be66-8013cdb47db0.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل6-7"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2edfac6685b8be8d9d0344/media.mp3",
         "at": "2026-12-26T18:01:00Z",
@@ -158545,38 +158557,26 @@
         "at": "2026-12-21T19:56:15Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797882652229-cf372c49-3bdf-4339-bacc-8a820e1843d0.jpeg",
         "t": "راز رازها (فصل صدوبیست و هشت تا صدوسی ودو)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b22e3a398415c879067b51c/media.mp3",
-        "at": "2026-12-16T19:16:51Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797447926146-4a11c0c0-233f-4877-b961-6b761d7c6b68.jpeg",
-        "t": "راز رازها (فصل صدوبیست و پنج تا صدوبیست وهفت)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b214e10fa006b310716a63b/media.mp3",
-        "at": "2026-12-15T14:26:27Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797344736633-0eb96a6f-749e-4fb1-a6bf-174692cd53d1.jpeg",
-        "t": "راز رازها (فصل صدوبیست و سه و صدوبیست وچهار)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254153190-1166ad36-e034-48a2-87c8-fc5f1c717ec2.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2f2f731665a9e5168c14c0",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل8-9"
+      },
+      {
+        "at": "2026-12-27T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798234079651-d17828f1-06d3-41d6-be66-8013cdb47db0.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2ee082526200ae1814186a",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل6-7"
+      },
       {
         "at": "2026-12-26T18:01:00Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233807527-8ec939cb-0f52-4c24-b45e-d5a7aa4409cf.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344",
         "title": "(رمان کلاسیک دشمن عزیز(فصل3-4-5"
-      },
-      {
-        "at": "2026-12-26T18:00:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233444375-3577844a-7a79-4b5c-a273-311084482401.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2ede13f313de9df7cdc53e",
-        "title": "(رمان کلاسیک دشمن عزیز(مقدمه-فصل 1 و 2"
-      },
-      {
-        "at": "2026-12-23T10:37:34Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798022161628-896026de-e588-42ab-903c-1411e0209bc5.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2ba46c5b3ff3bf92927100",
-        "title": "راز رازها فصل اخر"
       }
     ],
     "recent_30d": [
@@ -158591,7 +158591,7 @@
       8,
       8,
       9,
-      11
+      13
     ],
     "status": "active"
   },
@@ -165130,7 +165130,7 @@
       }
     ],
     "recent_30d": [
-      3,
+      2,
       0,
       0,
       0,
