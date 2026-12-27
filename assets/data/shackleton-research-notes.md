@@ -908,3 +908,39 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: گمان می‌کنم در همه‌ی این اتفاق‌ها دست پنهانی را می‌بینم و فروتنانه امید دارم همچنان راهنمایم باشد تا در روزگار خودم، در آفریقا، کار نیکی انجام دهم.
 - منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
 - متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### چارلز داروین — `darwin-still-night-after-storm`
+- اصل انگلیسی: “How delightful was that still night, after having been so long involved in the din of the warring elements!”
+- ترجمه: آن شب آرام چه دل‌انگیز بود؛ پس از آن همه مدت که در غوغای عناصرِ خشمگین گرفتار بودیم!
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-habit-endurance`
+- اصل انگلیسی: “This appears to me a wonderful instance of the amount of labour which habit, for it can be nothing else, will enable a man to endure.”
+- ترجمه: به نظرم این نمونه‌ی شگفت‌انگیزی است از اینکه عادت، و جز عادت چه می‌تواند باشد، تا چه اندازه به انسان توان تحمل کار و رنج می‌دهد.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-glaciers-surprise`
+- اصل انگلیسی: “Nevertheless I was astonished when I first saw a range, only from 3000 to 4000 feet in height, in the latitude of Cumberland, with every valley filled with streams of ice descending to the sea-coast.”
+- ترجمه: بااین‌حال، وقتی برای نخستین بار رشته‌کوهی به ارتفاع تنها سه تا چهار هزار پا را در عرض جغرافیایی کامبرلند دیدم که تمام دره‌هایش از رودهای یخیِ سرازیر به ساحل دریا پر شده بود، شگفت‌زده شدم.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-cheerless-prospect`
+- اصل انگلیسی: “I never saw a more cheerless prospect; the dusky woods, piebald with snow, could be only seen indistinctly through a drizzling hazy atmosphere.”
+- ترجمه: هرگز چشم‌اندازی دلگیرتر از این ندیده بودم؛ جنگل‌های تیره که برف لکه‌لکه پوشانده بود، به‌سختی از میان هوای مه‌آلود و نم‌نم باران دیده می‌شدند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-travel-pleasure-and-cost`
+- اصل انگلیسی: “No doubt it is a high satisfaction to behold various countries and the many races of mankind, but the pleasures gained at the time do not counterbalance the evils.”
+- ترجمه: بی‌تردید دیدن سرزمین‌های گوناگون و مردمان بسیار، رضایتی بزرگ به همراه دارد؛ اما لذت‌هایی که همان لحظه به دست می‌آیند، همیشه با دشواری‌ها و رنج‌ها برابری نمی‌کنند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-hospitable-travellers`
+- اصل انگلیسی: “It is impossible to bear too strong testimony to the kindness with which travellers are received in almost every part of South America.”
+- ترجمه: نمی‌توان بیش از اندازه بر مهربانی‌ای تأکید کرد که مسافران تقریباً در همه‌جای آمریکای جنوبی با آن روبه‌رو می‌شوند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
