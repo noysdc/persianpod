@@ -26,7 +26,6 @@ published: true
 طب کلنگر شامل بر طب اسلامی و طب سنتی ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [16-نحوه خوردن و خوابیدن](https://attarisalam.podbean.com/e/16-%d9%86%d8%ad%d9%88%d9%87-%d8%ae%d9%88%d8%b1%d8%af%d9%86-%d9%88-%d8%ae%d9%88%d8%a7%d8%a8%db%8c%d8%af%d9%86/){:target="_blank" rel="noopener"}
 - [15-خوردنی ها - نوشیدنی و تنقلات](https://attarisalam.podbean.com/e/15-%d8%ae%d9%88%d8%b1%d8%af%d9%86%db%8c-%d9%87%d8%a7-%d9%86%d9%88%d8%b4%db%8c%d8%af%d9%86%db%8c-%d9%88-%d8%aa%d9%86%d9%82%d9%84%d8%a7%d8%aa/){:target="_blank" rel="noopener"}
 - [19-روزه داری و اعمال یداوی](https://attarisalam.podbean.com/e/19-%d8%b1%d9%88%d8%b2%d9%87-%d8%af%d8%a7%d8%b1%db%8c-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d9%84-%db%8c%d8%af%d8%a7%d9%88%db%8c/){:target="_blank" rel="noopener"}

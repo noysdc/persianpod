@@ -26,10 +26,9 @@ published: true
 به وقت غروب سه شنبه. این پادکست فقط به انتشار یک فایل صوتی محدود نمی‌شود، پس ما را در شبکه‌های اجتماعی دنبال کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [ساحل](https://podcasters.spotify.com/pod/show/daryayeeshtebahatekoochak/episodes/ep-e16c2ac){:target="_blank" rel="noopener"}
 - [غروب سه‌شنبه](https://podcasters.spotify.com/pod/show/daryayeeshtebahatekoochak/episodes/ep-e15d921){:target="_blank" rel="noopener"}
-- [عشق، نرسیدن، شکست](https://anchor.fm/daryayeeshtebahatekoochak/episodes/ep-e14cjph){:target="_blank" rel="noopener"}
+- [تردید](https://podcasters.spotify.com/pod/show/daryayeeshtebahatekoochak/episodes/ep-e12npqc){:target="_blank" rel="noopener"}
 
 ---
 

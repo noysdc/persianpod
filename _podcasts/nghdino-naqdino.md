@@ -26,7 +26,6 @@ published: true
 نقد و بررسی فیلم های برتر دنیا کلیپ تصویری هر قسمت رو میتونین در پیج اینستاگرام من ببینین: _mustafahasanpoor@
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت هفدهم: تماس](https://podcasters.spotify.com/pod/show/mostafa2020/episodes/ep-e13s3n5){:target="_blank" rel="noopener"}
 - [قسمت شانزدهم: خشم انسان](https://podcasters.spotify.com/pod/show/mostafa2020/episodes/ep-e13f82u){:target="_blank" rel="noopener"}
 - [قسمت پانزدهم: لوگان](https://podcasters.spotify.com/pod/show/mostafa2020/episodes/ep-e132ss5){:target="_blank" rel="noopener"}

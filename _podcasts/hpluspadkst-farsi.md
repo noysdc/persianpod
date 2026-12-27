@@ -26,10 +26,9 @@ published: true
 پادكست فارسي HPlus
 
 ## تازه‌ترین قسمت‌ها
-
-- [قرارداد ١٩١٩ در ايران](https://anchor.fm/hossein668/episodes/ep-e1n1imo){:target="_blank" rel="noopener"}
-- [ايران در جنگ جهاني اول](https://anchor.fm/hossein668/episodes/ep-e1k3aju){:target="_blank" rel="noopener"}
-- [شاهان قاجار و اتفاقاي مهم هر دوره](https://anchor.fm/hossein668/episodes/ep-e1fvon6){:target="_blank" rel="noopener"}
+- [قرارداد ١٩١٩ در ايران](https://podcasters.spotify.com/pod/show/hossein668/episodes/ep-e1n1imo){:target="_blank" rel="noopener"}
+- [ايران در جنگ جهاني اول](https://podcasters.spotify.com/pod/show/hossein668/episodes/ep-e1k3aju){:target="_blank" rel="noopener"}
+- [شاهان قاجار و اتفاقاي مهم هر دوره](https://podcasters.spotify.com/pod/show/hossein668/episodes/ep-e1fvon6){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,6 @@ published: true
 Parhammehdian چگونه در مسیر فردایی بهتر موثر و مسئولانه تر گام بر داریم پرهام مهدیان کارشناس ارشد فلسفه-منطق. مربی زندگی دانش آموخته موسسه ویلیام گلسر، رای مانا و Academy of Choice(USA) ???? www.parhammehdian.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [معنا و ماموریت دکتر علی صاحبی](https://shenoto.com/album/podcast/65100/%D9%85%D8%B9%D9%86%D8%A7%20%D9%88%20%D9%85%D8%A7%D9%85%D9%88%D8%B1%DB%8C%D8%AA%20%D8%AF%DA%A9%D8%AA%D8%B1%20%D8%B9%D9%84%DB%8C%20%D8%B5%D8%A7%D8%AD%D8%A8%DB%8C){:target="_blank" rel="noopener"}
 - [معنا و ماموریت زندگی من - گفتگو با دکتر حسین محمودی](https://shenoto.com/album/podcast/64327/%D9%85%D8%B9%D9%86%D8%A7%20%D9%88%20%D9%85%D8%A7%D9%85%D9%88%D8%B1%DB%8C%D8%AA%20%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D9%85%D9%86%20-%20%DA%AF%D9%81%D8%AA%DA%AF%D9%88%20%D8%A8%D8%A7%20%D8%AF%DA%A9%D8%AA%D8%B1%20%D8%AD%D8%B3%DB%8C%D9%86%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%DB%8C){:target="_blank" rel="noopener"}
 - [معنا و ماموریت زندگی من - گفتگو با دکتر سروش دباغ](https://shenoto.com/album/podcast/64146/%D9%85%D8%B9%D9%86%D8%A7%20%D9%88%20%D9%85%D8%A7%D9%85%D9%88%D8%B1%DB%8C%D8%AA%20%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D9%85%D9%86%20-%20%DA%AF%D9%81%D8%AA%DA%AF%D9%88%20%D8%A8%D8%A7%20%D8%AF%DA%A9%D8%AA%D8%B1%20%D8%B3%D8%B1%D9%88%D8%B4%20%D8%AF%D8%A8%D8%A7%D8%BA){:target="_blank" rel="noopener"}

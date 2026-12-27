@@ -25,10 +25,9 @@ published: true
 همراه با الیاس محمودی کوچ حرفه ای و نویسنده ی کتاب کوچ ناب
 
 ## تازه‌ترین قسمت‌ها
-
-- [خلق روابط شگفت انگیز - فکر کن و تشکر کن](https://anchor.fm/elias-mahmoodi/episodes/--e19l7sq){:target="_blank" rel="noopener"}
-- [خلق روابط شگفت انگیز - قدرشناسی](https://anchor.fm/elias-mahmoodi/episodes/--e19l7qt){:target="_blank" rel="noopener"}
-- [خلق روابط شگفت انگیز - کمبود اراده ی خود را درمان کنیم](https://anchor.fm/elias-mahmoodi/episodes/--e19h6g3){:target="_blank" rel="noopener"}
+- [خلق روابط شگفت انگیز - فکر کن و تشکر کن](https://podcasters.spotify.com/pod/show/elias-mahmoodi/episodes/--e19l7sq){:target="_blank" rel="noopener"}
+- [خلق روابط شگفت انگیز - قدرشناسی](https://podcasters.spotify.com/pod/show/elias-mahmoodi/episodes/--e19l7qt){:target="_blank" rel="noopener"}
+- [خلق روابط شگفت انگیز - کمبود اراده ی خود را درمان کنیم](https://podcasters.spotify.com/pod/show/elias-mahmoodi/episodes/--e19h6g3){:target="_blank" rel="noopener"}
 
 ---
 

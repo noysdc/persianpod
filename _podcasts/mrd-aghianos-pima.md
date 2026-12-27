@@ -26,10 +26,9 @@ published: true
 اسفار شاعرانهٔ مرد اقیانوس پیما - یک داستان هیبرید
 
 ## تازه‌ترین قسمت‌ها
-
-- [مرد اقیانوس پیما-قسمت هجدهم-تاکسی باران](https://anchor.fm/saeed-tavanaee/episodes/----edpu6n){:target="_blank" rel="noopener"}
 - [مرد اقیانوس پیما-قسمت هفدهم-موتورسیکلت نئونی](https://podcasters.spotify.com/pod/show/saeed-tavanaee/episodes/----edmreu){:target="_blank" rel="noopener"}
-- [مرد اقیانوس پیما- قسمت شانزدهم- دختر انار](https://podcasters.spotify.com/pod/show/saeed-tavanaee/episodes/-----edinsm){:target="_blank" rel="noopener"}
+- [مرد اقیانوس پیما-قسمت پانزدهم-زخم برگ](https://podcasters.spotify.com/pod/show/saeed-tavanaee/episodes/----edgbt5){:target="_blank" rel="noopener"}
+- [مرد اقیانوس پیما - قسمت چهاردهم- من ،او، تلفن](https://podcasters.spotify.com/pod/show/saeed-tavanaee/episodes/-----eddco2){:target="_blank" rel="noopener"}
 
 ---
 

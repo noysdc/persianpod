@@ -26,10 +26,9 @@ published: true
 کلام خدا برای اطفال
 
 ## تازه‌ترین قسمت‌ها
-
-- [برنامه شانزدهم: ما چگونه میتوانیم نجات پیدا کنیم بخش دوم](https://anchor.fm/pro-pro42/episodes/ep-e17355n){:target="_blank" rel="noopener"}
-- [برنامه پانزدهم: محبت عیسی به یک زن سامری](https://anchor.fm/pro-pro42/episodes/ep-e173507){:target="_blank" rel="noopener"}
-- [برنامه چهاردهم: ما چگونه میتوانیم نجات پیدا کنیم](https://anchor.fm/pro-pro42/episodes/ep-e1734oq){:target="_blank" rel="noopener"}
+- [برنامه شانزدهم: ما چگونه میتوانیم نجات پیدا کنیم بخش دوم](https://podcasters.spotify.com/pod/show/pro-pro42/episodes/ep-e17355n){:target="_blank" rel="noopener"}
+- [برنامه پانزدهم: محبت عیسی به یک زن سامری](https://podcasters.spotify.com/pod/show/pro-pro42/episodes/ep-e173507){:target="_blank" rel="noopener"}
+- [برنامه چهاردهم: ما چگونه میتوانیم نجات پیدا کنیم](https://podcasters.spotify.com/pod/show/pro-pro42/episodes/ep-e1734oq){:target="_blank" rel="noopener"}
 
 ---
 

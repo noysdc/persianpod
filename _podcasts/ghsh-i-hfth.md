@@ -27,7 +27,6 @@ published: true
 قصه‌ی هفته، نام مجموعه‌ای بود که سال 87 از طریق صفحه‌ام در شبکه‌ی اجتماعی Yahoo! 360° برای دوستان نزدیکم به اشتراک می‌گذاشتم.این اپیزودها همان موقع منتشر شده بودند و الان فقط مجددا روی پادگیرها بارگذاری و پخش شده‌اند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قصه‌ی بیستم - پیانیست دوره‌گرد](https://www.spreaker.com/episode/qsh-y-bystm-pyanyst-dwrh-grd--16745464){:target="_blank" rel="noopener"}
 - [قصه‌ی نوزدهم - موش و ببر - قسمت اول و دوم](https://www.spreaker.com/episode/qsh-y-nwzdhm-mwsh-w-bbr-qsmt-awl-w-dwm--16730533){:target="_blank" rel="noopener"}
 - [قصه‌ی هجدهم: این به هیچ‌وجه یک قصه نمی‌باشد ها](https://www.spreaker.com/episode/qsh-y-hjdhm-ayn-bh-hych-wjh-yk-qsh-nmy-bashd-ha--16715168){:target="_blank" rel="noopener"}

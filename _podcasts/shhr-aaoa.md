@@ -27,10 +27,9 @@ published: true
 پادکست شهرآوا اینجا به صدای شهر گوش کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [شماره سی و پنجم - صدای نوازنده خیابانی ویلون در چهارراه ولیعصر - تهران](https://podcasters.spotify.com/pod/show/shahravaa/episodes/-----------eu1569){:target="_blank" rel="noopener"}
 - [شماره سی و چهارم - صدای ساز دهل سنتی - قزوین](https://podcasters.spotify.com/pod/show/shahravaa/episodes/--------eu151k){:target="_blank" rel="noopener"}
-- [شماره سی و سوم - صدای ساز نوازنده آکاردئون - تهران](https://anchor.fm/shahravaa/episodes/--------eu14sg){:target="_blank" rel="noopener"}
+- [شماره بیست و نهم - صدای رستوران شرف الاسلام - بازار تهران](https://podcasters.spotify.com/pod/show/shahravaa/episodes/--------etl6d7){:target="_blank" rel="noopener"}
 
 ---
 
