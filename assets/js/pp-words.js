@@ -15,13 +15,14 @@
     return items;
   }
   function load(){if(cached)return cached;cached=fetch(DATA_URL,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data");return r.text();}).then(parseData);return cached;}
-  function clock(date){
-    var parts=new Intl.DateTimeFormat("en-US",{timeZone:TEHRAN,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(date),o={};
-    parts.forEach(function(p){if(p.type!=="literal")o[p.type]=Number(p.value);});return o;
-  }
+  // Iran uses fixed UTC+03:30. All visitors share the same slots,
+  // beginning at Tehran midnight and noon.
+  var TEHRAN_OFFSET_MS = 210 * 60 * 1000;
   function slotInfo(now){
-    var p=clock(now),start=p.hour<12?0:12,slot=Math.floor(Date.UTC(p.year,p.month-1,p.day,start)/43200000);
-    var left=((p.hour<12?12:24)-p.hour)*3600-p.minute*60-p.second;return {slot:slot,remaining:Math.max(0,left)};
+    var tehranMs=now.getTime()+TEHRAN_OFFSET_MS;
+    var slot=Math.floor(tehranMs/43200000);
+    var remaining=Math.ceil(((slot+1)*43200000-tehranMs)/1000);
+    return {slot:slot,remaining:Math.max(0,remaining)};
   }
   function seed(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
   function shuffled(items,n){
@@ -29,7 +30,7 @@
     function rnd(){x^=x<<13;x^=x>>>17;x^=x<<5;return(x>>>0)/4294967296;}
     for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;
   }
-  function current(items,now){if(!items.length)return null;var s=slotInfo(now),cycle=Math.floor(s.slot/items.length),pos=s.slot%items.length;return {quote:shuffled(items,cycle)[pos],remaining:s.remaining};}
+  function current(items,now){if(!items.length)return null;var s=slotInfo(now),cycle=Math.floor(s.slot/items.length),pos=s.slot%items.length;return {quote:shuffled(items,cycle)[pos],remaining:s.remaining,slot:s.slot};}
   function fa(s){return String(s).replace(/\d/g,function(d){return "۰۱۲۳۴۵۶۷۸۹"[Number(d)];});}
   function countdown(n){var h=Math.floor(n/3600),m=Math.floor(n%3600/60);return fa(h?h+" ساعت و "+m+" دقیقه تا جمله‌ی بعدی":m+" دقیقه تا جمله‌ی بعدی");}
   function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"";}
@@ -40,10 +41,11 @@
   function widget(items){
     var root=document.querySelector("[data-pp-words-widget]");if(!root)return;
     if(!items.length){root.hidden=true;return;}
-    var q=root.querySelector("[data-pp-quote]"),person=root.querySelector("[data-pp-person]"),source=root.querySelector("[data-pp-source]"),timer=root.querySelector("[data-pp-countdown]"),status=root.querySelector("[data-pp-status]"),btn=root.querySelector("[data-pp-copy]"),active=null;
+    var q=root.querySelector("[data-pp-quote]"),person=root.querySelector("[data-pp-person]"),source=root.querySelector("[data-pp-source]"),timer=root.querySelector("[data-pp-countdown]"),status=root.querySelector("[data-pp-status]"),btn=root.querySelector("[data-pp-copy]"),active=null,activeSlot=null;
     function update(){
       var r=current(items,new Date());if(!r)return;
-      if(!active||active.id!==r.quote.id){active=r.quote;q.textContent=active.text;person.textContent="— "+active.person;var url=safeUrl(active.sourceUrl);source.hidden=!url;if(url){source.href=url;source.textContent=active.source||"منبع";}}
+      // Keep the displayed quote unchanged throughout this 12-hour slot.
+      if(activeSlot!==r.slot){activeSlot=r.slot;active=r.quote;q.textContent=active.text;person.textContent="— "+active.person;var url=safeUrl(active.sourceUrl);source.hidden=!url;if(url){source.href=url;source.textContent=active.source||"منبع";}}
       timer.textContent=countdown(r.remaining);
     }
     btn.addEventListener("click",function(){if(active)copy(active.text+"\n— "+active.person,status);});
