@@ -106450,21 +106450,27 @@
     "status": "stopped"
   },
   "podcast-aadmhai-mamoli": {
-    "avg_gap_days": 2.7,
+    "avg_gap_days": 2.5,
     "avg_length": 144,
-    "episodes": 118,
-    "eps_365": 4,
-    "eps_90": 4,
+    "episodes": 119,
+    "eps_365": 5,
+    "eps_90": 5,
     "first_at": "2022-06-24",
     "first_year": 1401,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T14:59:03Z",
-    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b2d3338b5c6cfcf8e8494a2",
-    "last_title": "اپیزود صدوشانزدهم | فرزاد فروغی، استادیار دانشگاه پسیفیک و فاندر بیومدیسکا| فعالیت هم‌زمان در صنعت و دانشگاه",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T11:49:42Z",
+    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b30fb5649f9b264587c8679",
+    "last_title": "اپیزود صدوهفدهم | رسول سِیری، مکانیک خودروهای سنگین در ایرلند | ساخت مسیر شغلی شخصی موفق",
     "max_length": 236,
     "median_length": 130,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b30fb5649f9b264587c8679/media.mp3",
+        "at": "2026-12-27T11:49:42Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798371963081-44409828-851e-4c53-acdf-475016d76c50.jpeg",
+        "t": "اپیزود صدوهفدهم | رسول سِیری، مکانیک خودروهای سنگین در ایرلند | ساخت مسیر شغلی شخصی موفق"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b2d3338b5c6cfcf8e8494a2/media.mp3",
         "at": "2026-12-24T14:59:03Z",
@@ -106506,15 +106512,15 @@
         "at": "2025-02-02T08:07:55Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/419b9e734e57046f3eb20d52f242dec1.jpg",
         "t": "اپیزود صدودوازدهم | مریم افتخاری،‌ دکترای برق، سرپرست فنی پروژه در آلمان | مسیر شغلی رهبری فنی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-77009d39a846406793f0ac457bf9602b/media.mp3",
-        "at": "2025-01-26T09:04:03Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/d5ac739ec4c6760bbd732a4c880675e8.jpg",
-        "t": "اپیزود صدویازدهم |  ناصر اسماعیلی، دکترای مهندسی پلیمر، شیمی‌دان تحقیق و توسعه | مسیر شغلی از علوم پایه تا صنعت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T11:49:42Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798371963081-44409828-851e-4c53-acdf-475016d76c50.jpeg",
+        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b30fb5649f9b264587c8679",
+        "title": "اپیزود صدوهفدهم | رسول سِیری، مکانیک خودروهای سنگین در ایرلند | ساخت مسیر شغلی شخصی موفق"
+      },
       {
         "at": "2026-12-24T14:59:03Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798123996623-aec99906-d446-4707-bd0f-9fcc242863cb.jpeg",
@@ -106526,12 +106532,6 @@
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797939076461-3f199900-2f28-4f93-b800-f998e2bb57ba.jpeg",
         "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2a6106b2ecd50f712a2c54",
         "title": "اپیزود صدوپانزدهم | بهزاد ولی‌پور، دکتری اپیدمیالوژی،‌ دانشمند داده‌های جغرافیایی | دیتاساینس در علوم طبیعی"
-      },
-      {
-        "at": "2026-12-19T17:18:23Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797700261790-f556d54a-69b5-4d76-a1ee-607a26389096.jpeg",
-        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b26bc6018da88b9f5a4f1dc",
-        "title": "اپیزود صدوچهاردهم | امیر هاشمی، افسر امنیت اطلاعات | مسیر شغلی امنیت اطلاعات و حریم خصوصی"
       }
     ],
     "recent_30d": [
@@ -106546,7 +106546,7 @@
       0,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
@@ -124902,8 +124902,8 @@
       0,
       0,
       0,
-      7,
       8,
+      7,
       6,
       5,
       2,
