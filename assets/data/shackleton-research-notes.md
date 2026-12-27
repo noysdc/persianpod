@@ -543,10 +543,10 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
 - متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
 
-### فریتیوف نانسن — `nansen-believe-get-through`
-- اصل انگلیسی: “And I cannot but believe that we must get through, even if we should meet with the worst.”
-- ترجمه: با این همه، نمی‌توانم باور نداشته باشم که باید از این مسیر عبور کنیم؛ حتی اگر با بدترین شرایط روبه‌رو شویم.
-- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+### فریتیوف نانسن — `nansen-overcome-obstacles`
+- اصل انگلیسی: “I think we have been fortunate. I think we are all of the opinion that there is no imaginable difficulty or obstacle before us that we ought not to be able to overcome with the means and resources we possess on board, and be thus enabled to return at last to Norway safe and sound, with a rich harvest.”
+- ترجمه: فکر می‌کنم خوش‌اقبال بوده‌ایم. گمان می‌کنم همه هم‌عقیده‌ایم که هیچ دشواری یا مانعی نیست که با امکانات و تجهیزاتی که در کشتی داریم نتوانیم از پسش برآییم و سرانجام سالم و سلامت، با دستاوردی پربار، به نروژ بازگردیم.
+- منبع: Farthest North (1897)، سخن نانسن در آغاز سفر فرام، درباره‌ی آمادگی گروه و توان عبور از دشواری‌ها؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۳۳۰.
 - متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
 
 ### فریتیوف نانسن — `nansen-mile-by-mile`
@@ -573,10 +573,10 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
-### رابرت فالکون اسکات — `scott-which-step-gives-way`
-- اصل انگلیسی: “As first man I get first chance, and it's decidedly exciting not knowing which step will give way.”
-- ترجمه: چون نفر اولم، اولین شانس هم با من است؛ و واقعاً هیجان‌انگیز است که ندانی کدام قدم زیر پایت خالی خواهد شد.
-- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+### رابرت فالکون اسکات — `scott-greatest-march-humble`
+- اصل انگلیسی: “I may not have proved a great explorer, but we have done the greatest march ever made and come very near to great success.”
+- ترجمه: شاید کاشف بزرگی از کار درنیامده باشم، اما طولانی‌ترین راه‌پیمایی تاریخ را انجام داده‌ایم و تا آستانه‌ی موفقیتی بزرگ پیش رفته‌ایم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ نامه‌ی اسکات به جِی. ام. بَری، در واپسین روزهای سفر، خط ۴۶۶۰.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
 
 ### رابرت فالکون اسکات — `scott-hardest-month`
