@@ -167,6 +167,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
+  "dsht": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://ictbank.ir/dashtpodcast/feed/podcast/"
+  },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
     "rss": "https://www.pasokhkadeh.ir/category/audio/feed/"
@@ -311,10 +315,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://drdna.ir/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C/feed/"
   },
-  "mghz-rp": {
-    "error": "RuntimeError: HTTP 521 (<none>) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://www.maqzrap.com/feed/"
-  },
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
@@ -328,7 +328,7 @@
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
-    "error": "RuntimeError: HTTP 525 (<none>) با UA «PersianPodBot/1.0 (+…»",
+    "error": "ValueError: no items in feed",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mnbr-aintrnti": {
