@@ -159,3 +159,15 @@
 - 7 گزیده‌ی تازه از متن‌های اصلی به آرشیو اضافه شد.
 - متن انگلیسی و محل دقیق هر گزیده در این گزارش ثبت شد تا ترجمه و انتساب قابل ممیزی بماند.
 - این نوبت، گزارش پیشین را از ادعای «استخراج کامل» فراتر نمی‌برد؛ بررسی کامل جلد دوم، همه‌ی فصل‌های *South* با ثبت پوشش فصل‌به‌فصل، نامه‌های آرشیوی و دفترهای روزانه همچنان کار باز است.
+
+
+### ادامه‌ی استخراج از *South* — نابودی Endurance
+
+در بازخوانی فصل چهارم، دو جمله‌ی اول‌شخص دیگر از خود شکلتون شناسایی و به فایل اصلی اضافه شد. این دو گزیده درباره‌ی مواجهه‌ی انسان با نیروهای طبیعت و دلبستگی دریانورد به کشتی‌اند:
+
+| شناسه | محل | متن اصلی انگلیسی |
+|---|---|---|
+| `shackleton-helpless-intruders-strange-world` | South، فصل IV، ۲۵ اکتبر ۱۹۱۵، خط ۷۴۴. | “We were helpless intruders in a strange world, our lives dependent upon the play of grim elementary forces that made a mock of our puny efforts.” |
+| `shackleton-ship-floating-home` | South، فصل IV، یادداشت ۲۷ اکتبر ۱۹۱۵، خطوط ۷۵۲–۷۵۳. | “To a sailor his ship is more than a floating home, and in the Endurance I had centred ambitions, hopes, and desires.” |
+
+این دو مورد از متن روایی خود شکلتون‌اند، نه از دفتر یا نقل‌قول اعضای گروه.
