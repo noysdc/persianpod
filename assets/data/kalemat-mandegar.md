@@ -1173,3 +1173,27 @@ status: تأییدشده
 -->
 فشردن دست‌ها گاهی بیش از بسیاری از واژه‌ها معنا دارد.
 <!-- /quote -->
+
+<!-- quote
+id: shackleton-helpless-intruders-strange-world
+person: ارنست شکلتون
+category: بقا، طبیعت، فروتنی، مواجهه با ناشناخته
+kind: ترجمه
+source: South (1919)، فصل چهارم: Loss of the Endurance؛ روایت شکلتون در ۲۵ اکتبر ۱۹۱۵، هنگام فشار یخ بر کشتی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+ما در آن جهان غریب، بیگانگانی درمانده بودیم؛ جانمان به بازی نیروهای سهمگین و ابتدایی طبیعت وابسته بود، نیروهایی که تلاش‌های ناچیز ما را به هیچ می‌گرفتند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-ship-floating-home
+person: ارنست شکلتون
+category: دریا، دلبستگی، فقدان، خاطره
+kind: ترجمه
+source: South (1919)، فصل چهارم: Loss of the Endurance؛ یادداشت شکلتون در ۲۷ اکتبر ۱۹۱۵، روز ترک کشتی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+برای یک دریانورد، کشتی چیزی بیش از خانه‌ای شناور است؛ من همه‌ی آرزوها، امیدها و خواسته‌هایم را در Endurance گره زده بودم.
+<!-- /quote -->
