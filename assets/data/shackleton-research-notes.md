@@ -474,3 +474,522 @@ https://www.cambridge.org/core/terms (مرجع مرور کتاب؛ برای نق
 ### منبع اصلی این مرحله
 Anna Lucas, “Planning the Rescue of Shackleton’s Ross Sea Party: the Leadership Controversy,” *The James Caird Society Journal*, No. 8 (May 2016), pp. 38–55:
 https://jamescairdsociety.com/wp-content/uploads/No8.pdf
+
+# Explorer expansion — primary-source excerpts
+
+### روالد آموندسن — `amundsen-unknown-work-began`
+- اصل انگلیسی: “Now the unknown lay before us; now our work began in earnest.”
+- ترجمه: اکنون ناشناخته‌ها پیش رویمان بود؛ از اینجا بود که کار واقعی ما آغاز می‌شد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-plan-calculations`
+- اصل انگلیسی: “Our plan had now to be laid so that we might not only make the ascent as easily as possible, but also get through to the end. Our calculations had to be made carefully, and every possibility taken into account. As with every decision of importance, we discussed the matter jointly.”
+- ترجمه: حالا باید نقشه‌ای می‌چیدیم که نه‌فقط صعود را تا حد ممکن آسان کند، بلکه ما را تا پایان راه برساند. باید محاسبات را با دقت انجام می‌دادیم و همه‌ی احتمال‌ها را در نظر می‌گرفتیم. مثل هر تصمیم مهم دیگری، این موضوع را هم با هم بررسی کردیم.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-shortest-not-best`
+- اصل انگلیسی: “But it is not always the shortest way that is the best; here, in any case, it was to be hoped that another and longer one would offer better conditions.”
+- ترجمه: اما همیشه کوتاه‌ترین راه، بهترین راه نیست؛ اینجا دست‌کم امید داشتیم مسیر دیگری، هرچند طولانی‌تر، شرایط بهتری داشته باشد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-trust-nilsen`
+- اصل انگلیسی: “I knew the man I was giving orders to. A more capable and honourable second in command I could never have had.”
+- ترجمه: مردی را که به او دستور می‌دادم می‌شناختم؛ نمی‌توانستم معاون دوم شایسته‌تر و درستکاری داشته باشم.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-fram-safe`
+- اصل انگلیسی: “I knew that the Fram was safe in his hands.”
+- ترجمه: می‌دانستم کشتی فرام در دستان او امن است.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-caution-feet`
+- اصل انگلیسی: “An event of this kind may ruin the most elaborately prepared enterprise, and it is therefore advisable in the matter of feet to carry one's caution to lengths which may seem ridiculous.”
+- ترجمه: اتفاقی از این دست می‌تواند حساب‌شده‌ترین مأموریت‌ها را هم نابود کند؛ برای همین، در مراقبت از پاها باید آن‌قدر احتیاط کرد که شاید حتی افراطی به نظر برسد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-no-landmarks`
+- اصل انگلیسی: “It is no easy matter to go straight on a surface without landmarks.”
+- ترجمه: در سطحی که هیچ نشانه‌ای ندارد، مستقیم پیش رفتن اصلاً کار آسانی نیست.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### روالد آموندسن — `amundsen-fram-seaworthiness`
+- اصل انگلیسی: “A single one of these gigantic waves would have cleared our decks in an instant if it had come on board, but the Fram did not permit any such impertinence.”
+- ترجمه: اگر یکی از آن موج‌های غول‌آسا به عرشه می‌رسید، در یک لحظه همه‌چیز را با خود می‌برد؛ اما فرام اجازه‌ی چنین گستاخی‌ای را به دریا نمی‌داد.
+- منبع: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+- متن: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+
+### فریتیوف نانسن — `nansen-last-step-resolution`
+- اصل انگلیسی: “The last step over the bridge of resolution has now been taken.”
+- ترجمه: آخرین قدم را از پلِ تصمیم و عزم هم برداشتیم.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-serious-matter-life-death`
+- اصل انگلیسی: “It was a serious matter—a matter of life or death—this one must not conceal from one’s self.”
+- ترجمه: موضوع جدی‌ای بود؛ مسئله‌ی مرگ و زندگی. آدم نباید این واقعیت را از خودش پنهان کند.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-only-one-road`
+- اصل انگلیسی: “But there is only one road, and that lies straight ahead, right through, be it land or sea, be it smooth or rough, be it mere ice or ice and water.”
+- ترجمه: اما فقط یک راه وجود دارد: مستقیم به جلو، از دل مسیر؛ چه خشکی باشد چه دریا، چه هموار باشد چه ناهموار، چه یخ باشد چه آب و یخ.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-overcome-obstacles`
+- اصل انگلیسی: “I think we have been fortunate. I think we are all of the opinion that there is no imaginable difficulty or obstacle before us that we ought not to be able to overcome with the means and resources we possess on board, and be thus enabled to return at last to Norway safe and sound, with a rich harvest.”
+- ترجمه: فکر می‌کنم خوش‌اقبال بوده‌ایم. گمان می‌کنم همه هم‌عقیده‌ایم که هیچ دشواری یا مانعی نیست که با امکانات و تجهیزاتی که در کشتی داریم نتوانیم از پسش برآییم و سرانجام سالم و سلامت، با دستاوردی پربار، به نروژ بازگردیم.
+- منبع: Farthest North (1897)، سخن نانسن در آغاز سفر فرام، درباره‌ی آمادگی گروه و توان عبور از دشواری‌ها؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۳۳۰.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-mile-by-mile`
+- اصل انگلیسی: “We press laboriously onward mile by mile; and meanwhile, perhaps, the drift of the ice is carrying us westward out to sea, beyond the land we are striving for.”
+- ترجمه: با زحمت، مایل به مایل پیش می‌رفتیم؛ و هم‌زمان شاید جریان یخ ما را به سوی غرب، به دل دریا و دور از خشکی‌ای می‌برد که برای رسیدن به آن تلاش می‌کردیم.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-slow-backward`
+- اصل انگلیسی: “The only thing that kept our spirits up was the knowledge that, if we were going backward, it was slowly, sometimes very slowly, indeed.”
+- ترجمه: تنها چیزی که روحیه‌مان را حفظ می‌کرد این بود که اگر هم عقب می‌رفتیم، دست‌کم آهسته عقب می‌رفتیم؛ گاهی بسیار آهسته.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### فریتیوف نانسن — `nansen-free-return`
+- اصل انگلیسی: “We were free! Behind us lay three years of work and hardships, with their burden of sad thought during the long nights, before us life and reunion with all those who were dear to us.”
+- ترجمه: آزاد شده بودیم! سه سال کار و سختی، با تمام اندوه شب‌های طولانی، پشت سرمان بود؛ و پیش رویمان زندگی و دیدار دوباره‌ی عزیزانمان.
+- منبع: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+- متن: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+
+### رابرت فالکون اسکات — `scott-crevasse-steps`
+- اصل انگلیسی: “I write this sitting in our tent waiting for the fog to clear—an exasperating position as we are in the worst crevassed region.”
+- ترجمه: این‌ها را در چادر می‌نویسم و منتظرم مه کنار برود؛ انتظار طاقت‌فرسایی است، چون در خطرناک‌ترین منطقه‌ی شکاف‌های یخی هستیم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-greatest-march-humble`
+- اصل انگلیسی: “I may not have proved a great explorer, but we have done the greatest march ever made and come very near to great success.”
+- ترجمه: شاید کاشف بزرگی از کار درنیامده باشم، اما طولانی‌ترین راه‌پیمایی تاریخ را انجام داده‌ایم و تا آستانه‌ی موفقیتی بزرگ پیش رفته‌ایم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ نامه‌ی اسکات به جِی. ام. بَری، در واپسین روزهای سفر، خط ۴۶۶۰.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-hardest-month`
+- اصل انگلیسی: “I do not think human beings ever came through such a month as we have come through.”
+- ترجمه: فکر نمی‌کنم انسانی تا به حال ماهی به سختی ماهی را که ما پشت سر گذاشتیم، از سر گذرانده باشد.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-not-afraid-end`
+- اصل انگلیسی: “I am not at all afraid of the end, but sad to miss many a humble pleasure which I had planned for the future on our long marches.”
+- ترجمه: اصلاً از پایان نمی‌ترسم؛ فقط دلم می‌گیرد که دیگر فرصت آن لذت‌های ساده‌ای را نخواهم داشت که برای روزهای آینده، در راه‌پیمایی‌های طولانی‌مان، در ذهن داشتم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-songs-in-tent`
+- اصل انگلیسی: “We are in a desperate state, feet frozen, &c. No fuel and a long way from food, but it would do your heart good to be in our tent, to hear our songs and the cheery conversation as to what we will do when we get to Hut Point.”
+- ترجمه: در وضعیتی ناامیدکننده‌ایم؛ پاهایمان یخ زده، سوخت نداریم و تا آذوقه راه زیادی مانده است. بااین‌حال، اگر در چادرمان بودی دلت گرم می‌شد؛ آوازهایمان و گفت‌وگوی شادمانه‌مان را می‌شنیدی درباره‌ی کارهایی که وقتی به هات پوینت برسیم انجام خواهیم داد.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-die-like-gentlemen`
+- اصل انگلیسی: “But we have been to the Pole and we shall die like gentlemen.”
+- ترجمه: اما ما به قطب رسیده‌ایم و مثل جنتلمن‌ها خواهیم مرد.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-face-it-like-men`
+- اصل انگلیسی: “After all we are setting a good example to our countrymen, if not by getting into a tight place, by facing it like men when we were there.”
+- ترجمه: در نهایت، اگر نه با گرفتارشدن در چنین وضعی، دست‌کم با مردانه روبه‌رو شدن با آن، برای هم‌وطنانمان الگوی خوبی به جا می‌گذاریم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### رابرت فالکون اسکات — `scott-pleasure-good-men`
+- اصل انگلیسی: “The greatest source of pleasure to me is to realise that I have such men as Bowers and P.O. Evans for the Southern journey.”
+- ترجمه: بزرگ‌ترین مایه‌ی خوشحالی‌ام این است که در سفر جنوبی، مردانی چون باوِرز و افسر ارشد ایوانز را در کنار خود دارم.
+- منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+- متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### داگلاس موسون — `mawson-this-is-the-end`
+- اصل انگلیسی: “a few moments later found myself dangling fourteen feet below on end of rope in crevasse—sledge creeping to mouth—had time to say to myself, 'so this is the end,'”
+- ترجمه: چند لحظه بعد، خودم را دیدم که چهارده فوت پایین‌تر، از طنابی در شکاف یخی آویزانم... فرصت کردم با خودم بگویم: «پس پایان همین است.»
+- منبع: The Home of the Blizzard (1915)، یادداشت روزانه‌ی موسون در سفر انفرادی بازگشت، خط ۳۰۱۰.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-faintness-camp`
+- اصل انگلیسی: “Faintness overcame me and I stopped to camp, though only a short distance had been covered.”
+- ترجمه: ضعف بر من غلبه کرد و اردو زدم، با اینکه مسافت بسیار کمی را پشت سر گذاشته بودم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-sun-life-giving`
+- اصل انگلیسی: “The sun had not shown up for some days and I was eager to see it once more, not only that it might show up the landscape, but for its cheerful influence and life-giving energy.”
+- ترجمه: چند روزی بود که خورشید پیدا نشده بود و مشتاق بودم دوباره ببینمش؛ نه فقط برای روشن‌شدن منظره، بلکه برای تأثیر شادی‌بخش و نیروی زندگی‌بخشش.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-last-food-search`
+- اصل انگلیسی: “I was travelling along on an even down grade and was wondering how long the two pounds of food which remained would last, when something dark loomed through the drift a short distance away to the right.”
+- ترجمه: در سراشیبی همواری پیش می‌رفتم و با خودم فکر می‌کردم آن دو پوند غذای باقی‌مانده تا کی دوام می‌آورد؛ که ناگهان چیزی تیره، کمی دورتر در سمت راست، از میان برف و بوران پدیدار شد.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-cairn-searchers`
+- اصل انگلیسی: “The unexpected happened—it was a cairn of snow erected by McLean, Hodgeman and Hurley, who had been out searching for us.”
+- ترجمه: اتفاقی غیرمنتظره افتاده بود: آنچه می‌دیدم توده‌ای برفی بود که مک‌لین، هاجمن و هرلی ساخته بودند؛ همان‌هایی که برای پیدا کردن ما بیرون آمده بودند.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-human-figures-dream`
+- اصل انگلیسی: “Then the rocks around Winter Quarters began to come into view, part of the basin of the boat harbour appeared, and lo! there were human figures! They almost seemed unreal—I was in a dream.”
+- ترجمه: بعد صخره‌های اطراف قرارگاه زمستانی نمایان شدند، بخشی از حوضچه‌ی بندر قایق پیدا شد و ناگهان... آدم‌هایی را دیدم! تقریباً واقعی به نظر نمی‌رسیدند؛ انگار در خواب بودم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-down-in-blizzard`
+- اصل انگلیسی: “At length I resolved to go down in the blizzard, sitting on the sledge as long as possible, blown along by the wind.”
+- ترجمه: سرانجام تصمیم گرفتم در دل بوران پایین بروم؛ تا جایی که می‌توانم روی سورتمه بنشینم و بگذارم باد مرا با خود ببرد.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-nibbling-food`
+- اصل انگلیسی: “The result was that I sat on the sledge and ran along with the wind, nibbling at the food as I went.”
+- ترجمه: نتیجه این شد که روی سورتمه نشستم و همراه باد به راه افتادم و در همان حال، ذره‌ذره غذا می‌خوردم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-terrible-chapter-finished`
+- اصل انگلیسی: “Well, what matter! the long journey was at an end—a terrible chapter of my life was finished!”
+- ترجمه: خب، چه اهمیتی داشت؟ سفر طولانی به پایان رسیده بود؛ فصلی هولناک از زندگی‌ام بسته شده بود!
+- منبع: The Home of the Blizzard (1915)، روایت موسون از رسیدن به نزدیکی قرارگاه پس از سفر انفرادی، خط ۳۰۶۸.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-opportunity-came`
+- اصل انگلیسی: “I was making preparations for a start when the wind suddenly decreased and my opportunity had come.”
+- ترجمه: در حال آماده‌شدن برای حرکت بودم که ناگهان باد فروکش کرد؛ فرصت من رسیده بود.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### اپسلی چری-گارد — `cherry-trouble-go-on`
+- اصل انگلیسی: “They talk of the heroism of the dying—they little know—it would be so easy to die, a dose of morphia, a friendly crevasse, and blissful sleep. The trouble is to go on....”
+- ترجمه: از قهرمانیِ مردن حرف می‌زنند؛ نمی‌دانند که مردن چقدر آسان است: کمی مورفین، شکافی مهربان در یخ، و خوابی آرام. دشواری، ادامه‌دادن است...
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-exploration-intellectual-passion`
+- اصل انگلیسی: “Exploration is the physical expression of the Intellectual Passion.”
+- ترجمه: اکتشاف، نمودِ جسمانیِ اشتیاقِ دانستن است.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-go-out-explore`
+- اصل انگلیسی: “And I tell you, if you have the desire for knowledge and the power to give it physical expression, go out and explore.”
+- ترجمه: و به تو می‌گویم: اگر میل دانستن داری و می‌توانی آن را در عمل به حرکت درآوری، بیرون برو و کشف کن.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-angels-and-fools`
+- اصل انگلیسی: “It is extraordinary how often angels and fools do the same thing in this life, and I have never been able to settle which we were on this journey.”
+- ترجمه: شگفت‌انگیز است که در این زندگی، فرشته‌ها و احمق‌ها چقدر شبیه هم عمل می‌کنند؛ و من هنوز نتوانسته‌ام بفهمم در آن سفر کدام‌یک بودیم.
+- منبع: The Worst Journey in the World (1922)، تأمل شخصی چری-گارد درباره‌ی رفتار گروه در سفر زمستانی، خط ۲۹۷۹.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-helpless-survival`
+- اصل انگلیسی: “I cannot write how helpless I believed we were to help ourselves, and how we were brought out of a very terrible series of experiences.”
+- ترجمه: نمی‌توانم بنویسم که چقدر باور داشتم از نجات خودمان ناتوانیم، و چگونه از دل سلسله‌ای از تجربه‌های هولناک بیرون آمدیم.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### ویلیام لشلی — `lashly-kindness-critical-time`
+- اصل انگلیسی: “I shall never forget the kindness bestowed on me at a critical time in our travels, but I think we could go to any length of trouble to assist one another; in such time and such a place we must trust in a higher power to pull us through.”
+- ترجمه: هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
+- منبع: یادداشت روزانه‌ی ویلیام لشلی، ۱۳ فوریه ۱۹۱۲؛ بازنشر در The Worst Journey in the World (1922)، خط ۴۳۵۰. این متن از دفتر لشلی است، نه نوشته‌ی چری-گارد.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-proper-one-thing-at-time`
+- اصل انگلیسی: “I want to see this country tackle the job, and send enough men to do one thing at a time.”
+- ترجمه: می‌خواهم کشورم این کار را جدی بگیرد و به اندازه‌ای نیرو بفرستد که هر بار فقط یک مأموریت را به انجام برسانند.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### اپسلی چری-گارد — `cherry-not-allowed-overwork`
+- اصل انگلیسی: “They should not have been allowed to do too much.”
+- ترجمه: نباید اجازه می‌دادند بیش از توانشان کار کنند.
+- منبع: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+- متن: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+
+### ایزابلا برد — `bird-critical-day`
+- اصل انگلیسی: “It was the most critical day of my journey.”
+- ترجمه: آن روز، بحرانی‌ترین روز سفرم بود.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-frozen-hungry`
+- اصل انگلیسی: “To confess the truth, I was cold, for my boots and stockings had frozen on my feet, and I was hungry too, having eaten nothing but raisins for fourteen hours.”
+- ترجمه: راستش را بخواهی، سردم بود؛ چکمه و جوراب‌هایم به پاهایم یخ زده بودند و گرسنه هم بودم، چون چهارده ساعت جز کشمش چیزی نخورده بودم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-never-felt-like-it`
+- اصل انگلیسی: “I never saw or felt the like of it.”
+- ترجمه: هرگز چیزی شبیه آن ندیده و تجربه نکرده بودم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-footprints-in-snow`
+- اصل انگلیسی: “How I found my way I shall never know, for the only marks on the snow were occasional footprints of a man, and I had no means of knowing whether they led in the direction I ought to take.”
+- ترجمه: هیچ‌وقت نخواهم فهمید چطور راه را پیدا کردم؛ تنها نشانه‌ها روی برف، ردپاهای پراکنده‌ی یک مرد بود و هیچ راهی نداشتم بفهمم به همان سمتی می‌روند که باید بروم یا نه.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-shake-fears`
+- اصل انگلیسی: “I was mountaineer enough to shake these fears off and keep up my spirits, but I knew how many had perished on the prairie in similar storms.”
+- ترجمه: آن‌قدر کوه‌نورد بودم که این ترس‌ها را کنار بزنم و روحیه‌ام را حفظ کنم؛ اما می‌دانستم چه تعداد آدم در طوفان‌هایی مشابه، در دشت جان باخته‌اند.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-snow-blinding-storm`
+- اصل انگلیسی: “I could only see a very short distance anywhere; the drifts were often two feet deep, and only now and then, through the blinding whirl, I caught a glimpse of snow through which withered sunflowers did not protrude, and then I knew that I was on the track.”
+- ترجمه: هیچ‌جا را دورتر از چند قدم نمی‌دیدم؛ توده‌های برف گاهی تا زانو می‌رسیدند و فقط گاه‌به‌گاه، از میان گردباد کورکننده، برفی را می‌دیدم که گل‌های آفتابگردان خشک از آن بیرون نزده بودند؛ همان‌وقت می‌فهمیدم هنوز روی مسیرم.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-suppose-fears`
+- اصل انگلیسی: “I often thought, 'Suppose I am going south instead of east? Suppose Birdie should fail? Suppose it should grow quite dark?'”
+- ترجمه: مدام با خودم فکر می‌کردم: اگر به‌جای شرق، به جنوب بروم چه؟ اگر بردی از پا بیفتد چه؟ اگر هوا کاملاً تاریک شود چه؟
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### ایزابلا برد — `bird-hold-on-lights`
+- اصل انگلیسی: “Not a quarter of an hour after I had wondered how long I could hold on I saw, to my surprise, close to me, half-smothered in snow, the scattered houses and blessed lights of Longmount.”
+- ترجمه: کمتر از یک ربع ساعت از وقتی که با خودم فکر کرده بودم تا کی می‌توانم دوام بیاورم نگذشته بود که با شگفتی، خانه‌های پراکنده و چراغ‌های نجات‌بخش لانگ‌مانت را دیدم؛ نزدیکم بودند و نیمه‌زیر برف پنهان.
+- منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+- متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### جان مویر — `muir-mountain-sleep`
+- اصل انگلیسی: “How deep our sleep last night in the mountain’s heart, beneath the trees and stars, hushed by solemn-sounding waterfalls and many small soothing voices in sweet accord whispering peace!”
+- ترجمه: دیشب چه عمیق خوابیدیم؛ در قلب کوهستان، زیر درختان و ستارگان، آرام‌گرفته با صدای باشکوه آبشارها و هزاران صدای کوچک و دلنشین که هماهنگ با هم، زمزمه‌ی آرامش می‌کردند.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-true-freedom`
+- اصل انگلیسی: “Life seems neither long nor short, and we take no more heed to save time or make haste than do the trees and stars. This is true freedom, a good practical sort of immortality.”
+- ترجمه: زندگی نه طولانی به نظر می‌رسد و نه کوتاه؛ همان‌قدر به گذر زمان و شتاب اهمیت می‌دهیم که درختان و ستارگان. این آزادی واقعی است؛ نوعی جاودانگیِ ملموس و دست‌یافتنی.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-fall-smothers-fear`
+- اصل انگلیسی: “While perched on that narrow niche I was not distinctly conscious of danger. The tremendous grandeur of the fall in form and sound and motion, acting at close range, smothered the sense of fear.”
+- ترجمه: وقتی روی آن طاقچه‌ی باریک نشسته بودم، خطر را به‌روشنی حس نمی‌کردم. عظمت خیره‌کننده‌ی آبشار، در شکل و صدا و حرکتش، آن‌قدر نزدیک بود که احساس ترس را در خود محو می‌کرد.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-everything-connected`
+- اصل انگلیسی: “When we try to pick out anything by itself, we find it hitched to everything else in the universe.”
+- ترجمه: وقتی می‌کوشیم چیزی را جدا از بقیه ببینیم، درمی‌یابیم که به همه‌چیز در جهان پیوند خورده است.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-all-world-church`
+- اصل انگلیسی: “In our best times everything turns into religion, all the world seems a church and the mountains altars.”
+- ترجمه: در بهترین لحظه‌ها، همه‌چیز رنگی از نیایش می‌گیرد؛ تمام جهان به کلیسا می‌ماند و کوه‌ها محراب‌های آن‌اند.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-cathedral-forever`
+- اصل انگلیسی: “Every feature already seems familiar as if I had lived here always. I never weary gazing at the wonderful Cathedral.”
+- ترجمه: همه‌چیز چنان آشنا به نظر می‌رسد که انگار همیشه اینجا زندگی کرده‌ام. از تماشای کلیسای شگفت‌انگیزِ طبیعت، هرگز خسته نمی‌شوم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-dwell-with-them`
+- اصل انگلیسی: “The forests, too, seem kindly familiar, and the lakes and meadows and glad singing streams. I should like to dwell with them forever.”
+- ترجمه: جنگل‌ها هم آشنا و مهربان به نظر می‌رسند؛ همین‌طور دریاچه‌ها، چمنزارها و جویبارهای آوازخوان. دلم می‌خواهد برای همیشه کنارشان زندگی کنم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-range-of-light`
+- اصل انگلیسی: “I have crossed the Range of Light, surely the brightest and best of all the Lord has built; and rejoicing in its glory, I gladly, gratefully, hopefully pray I may see it again.”
+- ترجمه: از رشته‌کوه روشنایی گذشتم؛ بی‌تردید روشن‌ترین و زیباترین چیزی که پروردگار آفریده است. در شکوهش شادمانم و با شادی و سپاس و امید دعا می‌کنم که دوباره آن را ببینم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان وسلی پاول — `powell-great-unknown`
+- اصل انگلیسی: “We are now ready to start on our way down the Great Unknown.”
+- ترجمه: حالا آماده‌ایم سفرمان را به دل ناشناخته‌ی بزرگ آغاز کنیم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-unknown-river`
+- اصل انگلیسی: “We have an unknown distance yet to run; an unknown river yet to explore. What falls there are, we know not; what rocks beset the channel, we know not; what walls rise over the river, we know not.”
+- ترجمه: هنوز مسافتی ناشناخته در پیش داریم و رودخانه‌ای ناشناخته برای کشف‌کردن. نمی‌دانیم چه آبشارهایی در انتظارمان است، چه صخره‌هایی مسیر را بسته‌اند و چه دیواره‌هایی بر فراز رود سر برآورده‌اند.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-determine-go-on`
+- اصل انگلیسی: “To leave the exploration unfinished, to say that there is a part of the cañon which I cannot explore, having already almost accomplished it, is more than I am willing to acknowledge, and I determine to go on.”
+- ترجمه: ناتمام گذاشتن اکتشاف و پذیرفتن اینکه بخشی از دره را نمی‌توانم کشف کنم، آن هم وقتی تقریباً به پایانش رسیده‌ام، چیزی نیست که حاضر به قبولش باشم؛ تصمیم گرفتم ادامه بدهم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-no-sleep-decision`
+- اصل انگلیسی: “All night long, I pace up and down a little path, on a few yards of sand beach, along by the river. Is it wise to go on?”
+- ترجمه: تمام شب در مسیر باریکی، روی چند یارد ساحل شنی کنار رودخانه، بالا و پایین رفتم. آیا ادامه‌دادن عاقلانه بود؟
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-exhilaration-ride`
+- اصل انگلیسی: “I am soon filled with exhilaration only experienced before in riding a fleet horse over the outstretched prairie.”
+- ترجمه: خیلی زود سرشار از شور و هیجانی شدم که پیش‌تر فقط هنگام تاختن با اسبی تیزپا در دشت‌های باز تجربه کرده بودم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-headlong-ride`
+- اصل انگلیسی: “What a headlong ride it is! shooting past rocks and islands!”
+- ترجمه: چه سفر دیوانه‌واری است! با شتاب از کنار صخره‌ها و جزیره‌ها می‌گذریم!
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-danger-toil-over`
+- اصل انگلیسی: “Now the danger is over; now the toil has ceased; now the gloom has disappeared; now the firmament is bounded only by the horizon; and what a vast expanse of constellations can be seen!”
+- ترجمه: حالا خطر گذشته است؛ تلاش سخت پایان گرفته؛ تاریکی کنار رفته؛ اکنون آسمان فقط به افق محدود می‌شود و چه گستره‌ی عظیمی از صورت‌های فلکی پیش چشم است!
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-river-no-obstacle`
+- اصل انگلیسی: “The river is running to the south; the mountains have an easterly and westerly trend directly athwart its course, yet it glides on in a quiet way as if it thought a mountain range no formidable obstruction to its course.”
+- ترجمه: رود به سوی جنوب می‌رود؛ رشته‌کوه‌ها درست در مسیرش از شرق به غرب کشیده شده‌اند، اما رود آرام از میانشان می‌گذرد؛ انگار کوهستان را مانعی جدی بر سر راهش نمی‌داند.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### دیوید لیوینگستون — `livingstone-fresh-start`
+- اصل انگلیسی: “I determined to make a fresh start into the interior as soon as possible.”
+- ترجمه: تصمیم گرفتم در نخستین فرصت، سفر تازه‌ای را به سوی درون قاره آغاز کنم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-utmost-limits`
+- اصل انگلیسی: “I resolved, therefore, to go to the utmost limits of the Barotse country before coming to a final conclusion.”
+- ترجمه: پس تصمیم گرفتم پیش از رسیدن به نتیجه‌ای قطعی، تا دورترین مرزهای سرزمین باروتسه پیش بروم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-more-afraid-killing`
+- اصل انگلیسی: “I was now more afraid of killing any one than of being killed.”
+- ترجمه: حالا بیش از آنکه از کشته‌شدن بترسم، از این می‌ترسیدم که کسی را بکشم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-rational-beings`
+- اصل انگلیسی: “When I can get the natives to agree in the propriety of any step, they go to the end of the affair without a murmur. I speak to them and treat them as rational beings, and generally get on well with them in consequence.”
+- ترجمه: وقتی بتوانم مردم را به درستیِ یک تصمیم قانع کنم، آن را تا پایان بی‌اعتراض پیش می‌برند. با آن‌ها حرف می‌زنم و همچون انسان‌هایی خردمند رفتار می‌کنم؛ معمولاً نتیجه‌اش هم همکاری خوب آن‌هاست.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-angels-beauty`
+- اصل انگلیسی: “I have often thought, in traveling through their land, that it presents pictures of beauty which angels might enjoy.”
+- ترجمه: بارها در سفر از سرزمینشان با خود اندیشیده‌ام که چه چشم‌اندازهای زیبایی دارد؛ منظره‌هایی که فرشتگان هم از تماشایشان لذت می‌برند.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-six-months-ground`
+- اصل انگلیسی: “Never shall I forget the luxurious pleasure I enjoyed in feeling myself again on a good English couch, after six months' sleeping on the ground.”
+- ترجمه: هرگز لذت آسودن دوباره بر یک تخت راحت انگلیسی را فراموش نمی‌کنم؛ پس از شش ماه خوابیدن روی زمین.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### دیوید لیوینگستون — `livingstone-unseen-hand`
+- اصل انگلیسی: “I think that I see the operation of the unseen hand in all this, and I humbly hope that it will still guide me to do good in my day and generation in Africa.”
+- ترجمه: گمان می‌کنم در همه‌ی این اتفاق‌ها دست پنهانی را می‌بینم و فروتنانه امید دارم همچنان راهنمایم باشد تا در روزگار خودم، در آفریقا، کار نیکی انجام دهم.
+- منبع: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+- متن: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+
+### چارلز داروین — `darwin-still-night-after-storm`
+- اصل انگلیسی: “How delightful was that still night, after having been so long involved in the din of the warring elements!”
+- ترجمه: آن شب آرام چه دل‌انگیز بود؛ پس از آن همه مدت که در غوغای عناصرِ خشمگین گرفتار بودیم!
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-habit-endurance`
+- اصل انگلیسی: “This appears to me a wonderful instance of the amount of labour which habit, for it can be nothing else, will enable a man to endure.”
+- ترجمه: به نظرم این نمونه‌ی شگفت‌انگیزی است از اینکه عادت، و جز عادت چه می‌تواند باشد، تا چه اندازه به انسان توان تحمل کار و رنج می‌دهد.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-glaciers-surprise`
+- اصل انگلیسی: “Nevertheless I was astonished when I first saw a range, only from 3000 to 4000 feet in height, in the latitude of Cumberland, with every valley filled with streams of ice descending to the sea-coast.”
+- ترجمه: بااین‌حال، وقتی برای نخستین بار رشته‌کوهی به ارتفاع تنها سه تا چهار هزار پا را در عرض جغرافیایی کامبرلند دیدم که تمام دره‌هایش از رودهای یخیِ سرازیر به ساحل دریا پر شده بود، شگفت‌زده شدم.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-cheerless-prospect`
+- اصل انگلیسی: “I never saw a more cheerless prospect; the dusky woods, piebald with snow, could be only seen indistinctly through a drizzling hazy atmosphere.”
+- ترجمه: هرگز چشم‌اندازی دلگیرتر از این ندیده بودم؛ جنگل‌های تیره که برف لکه‌لکه پوشانده بود، به‌سختی از میان هوای مه‌آلود و نم‌نم باران دیده می‌شدند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-travel-pleasure-and-cost`
+- اصل انگلیسی: “No doubt it is a high satisfaction to behold various countries and the many races of mankind, but the pleasures gained at the time do not counterbalance the evils.”
+- ترجمه: بی‌تردید دیدن سرزمین‌های گوناگون و مردمان بسیار، رضایتی بزرگ به همراه دارد؛ اما لذت‌هایی که همان لحظه به دست می‌آیند، همیشه با دشواری‌ها و رنج‌ها برابری نمی‌کنند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### چارلز داروین — `darwin-hospitable-travellers`
+- اصل انگلیسی: “It is impossible to bear too strong testimony to the kindness with which travellers are received in almost every part of South America.”
+- ترجمه: نمی‌توان بیش از اندازه بر مهربانی‌ای تأکید کرد که مسافران تقریباً در همه‌جای آمریکای جنوبی با آن روبه‌رو می‌شوند.
+- منبع: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+- متن: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+
+### مری کینگزلی — `kingsley-first-discouraged`
+- اصل انگلیسی: “For the first time on this trip I felt discouraged; it seemed so impossible that we, with our small canoe and scanty crew, could force our way up through that gateway, when the whole Ogowé was rushing down through it.”
+- ترجمه: برای نخستین بار در این سفر دلسرد شدم؛ ناممکن به نظر می‌رسید که ما با آن قایق کوچک و خدمه‌ی اندک، بتوانیم از آن گذرگاه بالا برویم، درحالی‌که تمام رود اوگووه با شتاب از آن پایین می‌آمد.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-clung-and-did-it`
+- اصل انگلیسی: “But we clung to the bank and rocks with hands, poles, and paddle, and did it.”
+- ترجمه: اما با دست‌ها، چوب‌ها و پارو به ساحل و صخره‌ها چسبیدیم و از آن گذشتیم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-sound-principle`
+- اصل انگلیسی: “Feeling now as safe as only a human being can feel who is backed up by a sound principle, I was cautiously crawling to the tail-end of the canoe, intent on kneeling in it to look after it, when I heard a dreadful outcry on the bank.”
+- ترجمه: با تکیه بر اصلی درست و آزموده، چنان احساس امنیت می‌کردم که بااحتیاط به انتهای قایق می‌خزیدم تا آن را بهتر هدایت کنم؛ درست همان لحظه صدای فریادی هولناک از ساحل شنیدم.
+- منبع: Travels in West Africa (1897)، روایت اول‌شخص کینگزلی از نخستین تلاش برای هدایت قایق در جریان رود اوگووه، خط ۴۰۷.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-river-canoe-pleasure`
+- اصل انگلیسی: “Ah me! give me a West African river and a canoe for sheer good pleasure.”
+- ترجمه: آه، یک رودخانه‌ی غرب آفریقایی و یک قایق به من بدهید؛ برای لذت ناب، همین کافی است.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-night-steering`
+- اصل انگلیسی: “I never roused the watch fortunately, but got her off the shadow gallantly single-handed every time, and called myself a fool instead of getting called one.”
+- ترجمه: خوشبختانه هیچ‌وقت نگهبان را بیدار نکردم؛ هر بار، به‌تنهایی و با مهارت قایق را از سایه بیرون کشیدم و به‌جای آنکه دیگران احمق خطابم کنند، خودم به خودم می‌گفتم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-nights-on-river`
+- اصل انگلیسی: “Indeed, much as I have enjoyed life in Africa, I do not think I ever enjoyed it to the full as I did on those nights dropping down the Rembwé.”
+- ترجمه: با همه‌ی لذت‌هایی که در آفریقا برده‌ام، فکر نمی‌کنم هیچ‌وقت به اندازه‌ی آن شب‌هایی که در رود رمبوه پایین می‌رفتیم، از زندگی لذت برده باشم.
+- منبع: Travels in West Africa (1897)، توصیف کینگزلی از شب‌پیمایی با قایق در رود رمبوه، خط ۷۲۶.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-captain-johnson`
+- اصل انگلیسی: “If I should ever want to engage in a wild and awful career up a West African river I shall start on it by engaging Captain Johnson.”
+- ترجمه: اگر روزی بخواهم ماجراجویی خطرناک و هولناکی را در رودخانه‌ای در غرب آفریقا آغاز کنم، نخستین کارم این خواهد بود که کاپیتان جانسون را به گروه بیاورم.
+- منبع: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+
+### مری کینگزلی — `kingsley-drawbacks-everywhere`
+- اصل انگلیسی: “Drawbacks, you say? Well, yes, but where are there not drawbacks?”
+- ترجمه: عیب‌ونقص می‌پرسید؟ بله، البته؛ اما کجا نیست؟
+- منبع: Travels in West Africa (1897)، تأمل کینگزلی درباره‌ی سفر شبانه با قایق در رود رمبوه، خط ۷۲۶.
+- متن: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+

@@ -1378,3 +1378,1034 @@ status: تأییدشده
 این سطرها در تمام سفر اندورنس در کابینم آویخته بودند و روی توده‌ی شناور یخ همراهم بودند.
 <!-- /quote -->
 
+<!-- quote
+id: amundsen-unknown-work-began
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+اکنون ناشناخته‌ها پیش رویمان بود؛ از اینجا بود که کار واقعی ما آغاز می‌شد.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-plan-calculations
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+حالا باید نقشه‌ای می‌چیدیم که نه‌فقط صعود را تا حد ممکن آسان کند، بلکه ما را تا پایان راه برساند. باید محاسبات را با دقت انجام می‌دادیم و همه‌ی احتمال‌ها را در نظر می‌گرفتیم. مثل هر تصمیم مهم دیگری، این موضوع را هم با هم بررسی کردیم.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-shortest-not-best
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+اما همیشه کوتاه‌ترین راه، بهترین راه نیست؛ اینجا دست‌کم امید داشتیم مسیر دیگری، هرچند طولانی‌تر، شرایط بهتری داشته باشد.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-trust-nilsen
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+مردی را که به او دستور می‌دادم می‌شناختم؛ نمی‌توانستم معاون دوم شایسته‌تر و درستکاری داشته باشم.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-fram-safe
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+می‌دانستم کشتی فرام در دستان او امن است.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-caution-feet
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+اتفاقی از این دست می‌تواند حساب‌شده‌ترین مأموریت‌ها را هم نابود کند؛ برای همین، در مراقبت از پاها باید آن‌قدر احتیاط کرد که شاید حتی افراطی به نظر برسد.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-no-landmarks
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+در سطحی که هیچ نشانه‌ای ندارد، مستقیم پیش رفتن اصلاً کار آسانی نیست.
+<!-- /quote -->
+
+<!-- quote
+id: amundsen-fram-seaworthiness
+person: روالد آموندسن
+category: اکتشاف، تصمیم‌گیری، برنامه‌ریزی، استقامت
+kind: ترجمه
+source: The South Pole (1912)، روایت آموندسن از آماده‌سازی و سفر به قطب جنوب؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 795، 1272–1273، 1319، 2090، 2117–2118، 2174، 2543–2544 و 1061–1063.
+source_url: https://www.gutenberg.org/cache/epub/4229/pg4229-images.html
+status: تأییدشده
+-->
+اگر یکی از آن موج‌های غول‌آسا به عرشه می‌رسید، در یک لحظه همه‌چیز را با خود می‌برد؛ اما فرام اجازه‌ی چنین گستاخی‌ای را به دریا نمی‌داد.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-last-step-resolution
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+آخرین قدم را از پلِ تصمیم و عزم هم برداشتیم.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-serious-matter-life-death
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+موضوع جدی‌ای بود؛ مسئله‌ی مرگ و زندگی. آدم نباید این واقعیت را از خودش پنهان کند.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-only-one-road
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+اما فقط یک راه وجود دارد: مستقیم به جلو، از دل مسیر؛ چه خشکی باشد چه دریا، چه هموار باشد چه ناهموار، چه یخ باشد چه آب و یخ.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-overcome-obstacles
+person: فریتیوف نانسن
+category: آمادگی، اعتمادبه‌نفس، اکتشاف، استقامت
+kind: ترجمه
+source: Farthest North (1897)، سخن نانسن در آغاز سفر فرام، درباره‌ی آمادگی گروه و توان عبور از دشواری‌ها؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۳۳۰.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+فکر می‌کنم خوش‌اقبال بوده‌ایم. گمان می‌کنم همه هم‌عقیده‌ایم که هیچ دشواری یا مانعی نیست که با امکانات و تجهیزاتی که در کشتی داریم نتوانیم از پسش برآییم و سرانجام سالم و سلامت، با دستاوردی پربار، به نروژ بازگردیم.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-mile-by-mile
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+با زحمت، مایل به مایل پیش می‌رفتیم؛ و هم‌زمان شاید جریان یخ ما را به سوی غرب، به دل دریا و دور از خشکی‌ای می‌برد که برای رسیدن به آن تلاش می‌کردیم.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-slow-backward
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+تنها چیزی که روحیه‌مان را حفظ می‌کرد این بود که اگر هم عقب می‌رفتیم، دست‌کم آهسته عقب می‌رفتیم؛ گاهی بسیار آهسته.
+<!-- /quote -->
+
+<!-- quote
+id: nansen-free-return
+person: فریتیوف نانسن
+category: اکتشاف، اراده، بقا، مواجهه با ناشناخته
+kind: ترجمه
+source: Farthest North (1897)، دفترهای سفر نانسن در سفر فرام؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 252–254، 257، 589، 616، 1275–1276، 1774–1775 و 3621.
+source_url: https://www.gutenberg.org/files/34120/34120-h/34120-h.htm
+status: تأییدشده
+-->
+آزاد شده بودیم! سه سال کار و سختی، با تمام اندوه شب‌های طولانی، پشت سرمان بود؛ و پیش رویمان زندگی و دیدار دوباره‌ی عزیزانمان.
+<!-- /quote -->
+
+<!-- quote
+id: scott-crevasse-steps
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+این‌ها را در چادر می‌نویسم و منتظرم مه کنار برود؛ انتظار طاقت‌فرسایی است، چون در خطرناک‌ترین منطقه‌ی شکاف‌های یخی هستیم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-greatest-march-humble
+person: رابرت فالکون اسکات
+category: فروتنی، اکتشاف، تلاش انسانی، موفقیت و شکست
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ نامه‌ی اسکات به جِی. ام. بَری، در واپسین روزهای سفر؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۴۶۶۰.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+شاید کاشف بزرگی از کار درنیامده باشم، اما طولانی‌ترین راه‌پیمایی تاریخ را انجام داده‌ایم و تا آستانه‌ی موفقیتی بزرگ پیش رفته‌ایم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-hardest-month
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+فکر نمی‌کنم انسانی تا به حال ماهی به سختی ماهی را که ما پشت سر گذاشتیم، از سر گذرانده باشد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-not-afraid-end
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+اصلاً از پایان نمی‌ترسم؛ فقط دلم می‌گیرد که دیگر فرصت آن لذت‌های ساده‌ای را نخواهم داشت که برای روزهای آینده، در راه‌پیمایی‌های طولانی‌مان، در ذهن داشتم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-songs-in-tent
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+در وضعیتی ناامیدکننده‌ایم؛ پاهایمان یخ زده، سوخت نداریم و تا آذوقه راه زیادی مانده است. بااین‌حال، اگر در چادرمان بودی دلت گرم می‌شد؛ آوازهایمان و گفت‌وگوی شادمانه‌مان را می‌شنیدی درباره‌ی کارهایی که وقتی به هات پوینت برسیم انجام خواهیم داد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-die-like-gentlemen
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+اما ما به قطب رسیده‌ایم و مثل جنتلمن‌ها خواهیم مرد.
+<!-- /quote -->
+
+<!-- quote
+id: scott-face-it-like-men
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+در نهایت، اگر نه با گرفتارشدن در چنین وضعی، دست‌کم با مردانه روبه‌رو شدن با آن، برای هم‌وطنانمان الگوی خوبی به جا می‌گذاریم.
+<!-- /quote -->
+
+<!-- quote
+id: scott-pleasure-good-men
+person: رابرت فالکون اسکات
+category: بقا، رهبری، رفاقت، شجاعت، استقامت
+kind: ترجمه
+source: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
+source_url: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+status: تأییدشده
+-->
+بزرگ‌ترین مایه‌ی خوشحالی‌ام این است که در سفر جنوبی، مردانی چون باوِرز و افسر ارشد ایوانز را در کنار خود دارم.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-this-is-the-end
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، یادداشت روزانه‌ی موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۳۰۱۰.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+چند لحظه بعد، خودم را دیدم که چهارده فوت پایین‌تر، از طنابی در شکاف یخی آویزانم... فرصت کردم با خودم بگویم: «پس پایان همین است.»
+<!-- /quote -->
+
+<!-- quote
+id: mawson-faintness-camp
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+ضعف بر من غلبه کرد و اردو زدم، با اینکه مسافت بسیار کمی را پشت سر گذاشته بودم.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-sun-life-giving
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+چند روزی بود که خورشید پیدا نشده بود و مشتاق بودم دوباره ببینمش؛ نه فقط برای روشن‌شدن منظره، بلکه برای تأثیر شادی‌بخش و نیروی زندگی‌بخشش.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-last-food-search
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+در سراشیبی همواری پیش می‌رفتم و با خودم فکر می‌کردم آن دو پوند غذای باقی‌مانده تا کی دوام می‌آورد؛ که ناگهان چیزی تیره، کمی دورتر در سمت راست، از میان برف و بوران پدیدار شد.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-cairn-searchers
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+اتفاقی غیرمنتظره افتاده بود: آنچه می‌دیدم توده‌ای برفی بود که مک‌لین، هاجمن و هرلی ساخته بودند؛ همان‌هایی که برای پیدا کردن ما بیرون آمده بودند.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-human-figures-dream
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+بعد صخره‌های اطراف قرارگاه زمستانی نمایان شدند، بخشی از حوضچه‌ی بندر قایق پیدا شد و ناگهان... آدم‌هایی را دیدم! تقریباً واقعی به نظر نمی‌رسیدند؛ انگار در خواب بودم.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-down-in-blizzard
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+سرانجام تصمیم گرفتم در دل بوران پایین بروم؛ تا جایی که می‌توانم روی سورتمه بنشینم و بگذارم باد مرا با خود ببرد.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-nibbling-food
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+نتیجه این شد که روی سورتمه نشستم و همراه باد به راه افتادم و در همان حال، ذره‌ذره غذا می‌خوردم.
+<!-- /quote -->
+
+<!-- quote
+id: mawson-terrible-chapter-finished
+person: داگلاس موسون
+category: بقا، تنهایی، پایان سفر، امید
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت موسون از رسیدن به نزدیکی قرارگاه پس از سفر انفرادی؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۳۰۶۸.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+خب، چه اهمیتی داشت؟ سفر طولانی به پایان رسیده بود؛ فصلی هولناک از زندگی‌ام بسته شده بود!
+<!-- /quote -->
+
+<!-- quote
+id: mawson-opportunity-came
+person: داگلاس موسون
+category: بقا، تنهایی، استقامت، امید، نجات
+kind: ترجمه
+source: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+source_url: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+status: تأییدشده
+-->
+در حال آماده‌شدن برای حرکت بودم که ناگهان باد فروکش کرد؛ فرصت من رسیده بود.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-trouble-go-on
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+از قهرمانیِ مردن حرف می‌زنند؛ نمی‌دانند که مردن چقدر آسان است: کمی مورفین، شکافی مهربان در یخ، و خوابی آرام. دشواری، ادامه‌دادن است...
+<!-- /quote -->
+
+<!-- quote
+id: cherry-exploration-intellectual-passion
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+اکتشاف، نمودِ جسمانیِ اشتیاقِ دانستن است.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-go-out-explore
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+و به تو می‌گویم: اگر میل دانستن داری و می‌توانی آن را در عمل به حرکت درآوری، بیرون برو و کشف کن.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-angels-and-fools
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، خودشناسی، طنز
+kind: ترجمه
+source: The Worst Journey in the World (1922)، تأمل شخصی چری-گارد درباره‌ی رفتار گروه در سفر زمستانی؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۲۹۷۹.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+شگفت‌انگیز است که در این زندگی، فرشته‌ها و احمق‌ها چقدر شبیه هم عمل می‌کنند؛ و من هنوز نتوانسته‌ام بفهمم در آن سفر کدام‌یک بودیم.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-helpless-survival
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+نمی‌توانم بنویسم که چقدر باور داشتم از نجات خودمان ناتوانیم، و چگونه از دل سلسله‌ای از تجربه‌های هولناک بیرون آمدیم.
+<!-- /quote -->
+
+<!-- quote
+id: lashly-kindness-critical-time
+person: ویلیام لشلی
+category: بقا، رفاقت، همبستگی، قدردانی، استقامت
+kind: ترجمه
+source: یادداشت روزانه‌ی ویلیام لشلی، ۱۳ فوریه ۱۹۱۲، در مسیر بازگشت گروه از قطب جنوب؛ بازنشر در The Worst Journey in the World (1922)، نسخه‌ی دیجیتال Project Gutenberg، خط ۴۳۵۰.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+هرگز مهربانی‌ای را که در لحظه‌ای بحرانی از سفرمان نثارم شد فراموش نمی‌کنم؛ اما فکر می‌کنم ما هم برای کمک به یکدیگر تا هر اندازه‌ای از دشواری پیش می‌رفتیم. در چنان زمان و مکانی، باید به نیرویی برتر اعتماد می‌کردیم تا ما را از آن وضعیت عبور دهد.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-proper-one-thing-at-time
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+می‌خواهم کشورم این کار را جدی بگیرد و به اندازه‌ای نیرو بفرستد که هر بار فقط یک مأموریت را به انجام برسانند.
+<!-- /quote -->
+
+<!-- quote
+id: cherry-not-allowed-overwork
+person: اپسلی چری-گارد
+category: اکتشاف، بقا، پژوهش، رفاقت، استقامت
+kind: ترجمه
+source: The Worst Journey in the World (1922)، روایت شخصی چری-گارد از سفر زمستانی به دماغه کروزیه و ارزیابی پایانی او؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 2732، 2979، 3090، 4350، 5687، 5865–5866 و 5674–5676.
+source_url: https://www.gutenberg.org/cache/epub/14363/pg14363-images.html
+status: تأییدشده
+-->
+نباید اجازه می‌دادند بیش از توانشان کار کنند.
+<!-- /quote -->
+
+<!-- quote
+id: bird-critical-day
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+آن روز، بحرانی‌ترین روز سفرم بود.
+<!-- /quote -->
+
+<!-- quote
+id: bird-frozen-hungry
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+راستش را بخواهی، سردم بود؛ چکمه و جوراب‌هایم به پاهایم یخ زده بودند و گرسنه هم بودم، چون چهارده ساعت جز کشمش چیزی نخورده بودم.
+<!-- /quote -->
+
+<!-- quote
+id: bird-never-felt-like-it
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+هرگز چیزی شبیه آن ندیده و تجربه نکرده بودم.
+<!-- /quote -->
+
+<!-- quote
+id: bird-footprints-in-snow
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+هیچ‌وقت نخواهم فهمید چطور راه را پیدا کردم؛ تنها نشانه‌ها روی برف، ردپاهای پراکنده‌ی یک مرد بود و هیچ راهی نداشتم بفهمم به همان سمتی می‌روند که باید بروم یا نه.
+<!-- /quote -->
+
+<!-- quote
+id: bird-shake-fears
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+آن‌قدر کوه‌نورد بودم که این ترس‌ها را کنار بزنم و روحیه‌ام را حفظ کنم؛ اما می‌دانستم چه تعداد آدم در طوفان‌هایی مشابه، در دشت جان باخته‌اند.
+<!-- /quote -->
+
+<!-- quote
+id: bird-snow-blinding-storm
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+هیچ‌جا را دورتر از چند قدم نمی‌دیدم؛ توده‌های برف گاهی تا زانو می‌رسیدند و فقط گاه‌به‌گاه، از میان گردباد کورکننده، برفی را می‌دیدم که گل‌های آفتابگردان خشک از آن بیرون نزده بودند؛ همان‌وقت می‌فهمیدم هنوز روی مسیرم.
+<!-- /quote -->
+
+<!-- quote
+id: bird-suppose-fears
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+مدام با خودم فکر می‌کردم: اگر به‌جای شرق، به جنوب بروم چه؟ اگر بردی از پا بیفتد چه؟ اگر هوا کاملاً تاریک شود چه؟
+<!-- /quote -->
+
+<!-- quote
+id: bird-hold-on-lights
+person: ایزابلا برد
+category: اکتشاف، کوهنوردی، تنهایی، استقامت، بقا
+kind: ترجمه
+source: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
+source_url: https://www.gutenberg.org/files/755/755-h/755-h.htm
+status: تأییدشده
+-->
+کمتر از یک ربع ساعت از وقتی که با خودم فکر کرده بودم تا کی می‌توانم دوام بیاورم نگذشته بود که با شگفتی، خانه‌های پراکنده و چراغ‌های نجات‌بخش لانگ‌مانت را دیدم؛ نزدیکم بودند و نیمه‌زیر برف پنهان.
+<!-- /quote -->
+
+<!-- quote
+id: muir-mountain-sleep
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+دیشب چه عمیق خوابیدیم؛ در قلب کوهستان، زیر درختان و ستارگان، آرام‌گرفته با صدای باشکوه آبشارها و هزاران صدای کوچک و دلنشین که هماهنگ با هم، زمزمه‌ی آرامش می‌کردند.
+<!-- /quote -->
+
+<!-- quote
+id: muir-true-freedom
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+زندگی نه طولانی به نظر می‌رسد و نه کوتاه؛ همان‌قدر به گذر زمان و شتاب اهمیت می‌دهیم که درختان و ستارگان. این آزادی واقعی است؛ نوعی جاودانگیِ ملموس و دست‌یافتنی.
+<!-- /quote -->
+
+<!-- quote
+id: muir-fall-smothers-fear
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+وقتی روی آن طاقچه‌ی باریک نشسته بودم، خطر را به‌روشنی حس نمی‌کردم. عظمت خیره‌کننده‌ی آبشار، در شکل و صدا و حرکتش، آن‌قدر نزدیک بود که احساس ترس را در خود محو می‌کرد.
+<!-- /quote -->
+
+<!-- quote
+id: muir-everything-connected
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+وقتی می‌کوشیم چیزی را جدا از بقیه ببینیم، درمی‌یابیم که به همه‌چیز در جهان پیوند خورده است.
+<!-- /quote -->
+
+<!-- quote
+id: muir-all-world-church
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+در بهترین لحظه‌ها، همه‌چیز رنگی از نیایش می‌گیرد؛ تمام جهان به کلیسا می‌ماند و کوه‌ها محراب‌های آن‌اند.
+<!-- /quote -->
+
+<!-- quote
+id: muir-cathedral-forever
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+همه‌چیز چنان آشنا به نظر می‌رسد که انگار همیشه اینجا زندگی کرده‌ام. از تماشای کلیسای شگفت‌انگیزِ طبیعت، هرگز خسته نمی‌شوم.
+<!-- /quote -->
+
+<!-- quote
+id: muir-dwell-with-them
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+جنگل‌ها هم آشنا و مهربان به نظر می‌رسند؛ همین‌طور دریاچه‌ها، چمنزارها و جویبارهای آوازخوان. دلم می‌خواهد برای همیشه کنارشان زندگی کنم.
+<!-- /quote -->
+
+<!-- quote
+id: muir-range-of-light
+person: جان مویر
+category: طبیعت‌گردی، کوهستان، آزادی، شگفتی، طبیعت
+kind: ترجمه
+source: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+source_url: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+status: تأییدشده
+-->
+از رشته‌کوه روشنایی گذشتم؛ بی‌تردید روشن‌ترین و زیباترین چیزی که پروردگار آفریده است. در شکوهش شادمانم و با شادی و سپاس و امید دعا می‌کنم که دوباره آن را ببینم.
+<!-- /quote -->
+
+<!-- quote
+id: powell-great-unknown
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+حالا آماده‌ایم سفرمان را به دل ناشناخته‌ی بزرگ آغاز کنیم.
+<!-- /quote -->
+
+<!-- quote
+id: powell-unknown-river
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+هنوز مسافتی ناشناخته در پیش داریم و رودخانه‌ای ناشناخته برای کشف‌کردن. نمی‌دانیم چه آبشارهایی در انتظارمان است، چه صخره‌هایی مسیر را بسته‌اند و چه دیواره‌هایی بر فراز رود سر برآورده‌اند.
+<!-- /quote -->
+
+<!-- quote
+id: powell-determine-go-on
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+ناتمام گذاشتن اکتشاف و پذیرفتن اینکه بخشی از دره را نمی‌توانم کشف کنم، آن هم وقتی تقریباً به پایانش رسیده‌ام، چیزی نیست که حاضر به قبولش باشم؛ تصمیم گرفتم ادامه بدهم.
+<!-- /quote -->
+
+<!-- quote
+id: powell-no-sleep-decision
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+تمام شب در مسیر باریکی، روی چند یارد ساحل شنی کنار رودخانه، بالا و پایین رفتم. آیا ادامه‌دادن عاقلانه بود؟
+<!-- /quote -->
+
+<!-- quote
+id: powell-exhilaration-ride
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+خیلی زود سرشار از شور و هیجانی شدم که پیش‌تر فقط هنگام تاختن با اسبی تیزپا در دشت‌های باز تجربه کرده بودم.
+<!-- /quote -->
+
+<!-- quote
+id: powell-headlong-ride
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+چه سفر دیوانه‌واری است! با شتاب از کنار صخره‌ها و جزیره‌ها می‌گذریم!
+<!-- /quote -->
+
+<!-- quote
+id: powell-danger-toil-over
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+حالا خطر گذشته است؛ تلاش سخت پایان گرفته؛ تاریکی کنار رفته؛ اکنون آسمان فقط به افق محدود می‌شود و چه گستره‌ی عظیمی از صورت‌های فلکی پیش چشم است!
+<!-- /quote -->
+
+<!-- quote
+id: powell-river-no-obstacle
+person: جان وسلی پاول
+category: اکتشاف، خطر، تصمیم‌گیری، ماجراجویی، طبیعت
+kind: ترجمه
+source: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+source_url: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+status: تأییدشده
+-->
+رود به سوی جنوب می‌رود؛ رشته‌کوه‌ها درست در مسیرش از شرق به غرب کشیده شده‌اند، اما رود آرام از میانشان می‌گذرد؛ انگار کوهستان را مانعی جدی بر سر راهش نمی‌داند.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-fresh-start
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+تصمیم گرفتم در نخستین فرصت، سفر تازه‌ای را به سوی درون قاره آغاز کنم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-utmost-limits
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+پس تصمیم گرفتم پیش از رسیدن به نتیجه‌ای قطعی، تا دورترین مرزهای سرزمین باروتسه پیش بروم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-more-afraid-killing
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+حالا بیش از آنکه از کشته‌شدن بترسم، از این می‌ترسیدم که کسی را بکشم.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-rational-beings
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+وقتی بتوانم مردم را به درستیِ یک تصمیم قانع کنم، آن را تا پایان بی‌اعتراض پیش می‌برند. با آن‌ها حرف می‌زنم و همچون انسان‌هایی خردمند رفتار می‌کنم؛ معمولاً نتیجه‌اش هم همکاری خوب آن‌هاست.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-angels-beauty
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+بارها در سفر از سرزمینشان با خود اندیشیده‌ام که چه چشم‌اندازهای زیبایی دارد؛ منظره‌هایی که فرشتگان هم از تماشایشان لذت می‌برند.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-six-months-ground
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+هرگز لذت آسودن دوباره بر یک تخت راحت انگلیسی را فراموش نمی‌کنم؛ پس از شش ماه خوابیدن روی زمین.
+<!-- /quote -->
+
+<!-- quote
+id: livingstone-unseen-hand
+person: دیوید لیوینگستون
+category: اکتشاف، شجاعت، تصمیم‌گیری، انسانیت، سفر
+kind: ترجمه
+source: Missionary Travels and Researches in South Africa (1857)، روایت شخصی سفرهای اکتشافی لیوینگستون در آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 908، 2491، 2831، 3901، 4017، 3549 و 5924.
+source_url: https://www.gutenberg.org/files/1039/1039-h/1039-h.htm
+status: تأییدشده
+-->
+گمان می‌کنم در همه‌ی این اتفاق‌ها دست پنهانی را می‌بینم و فروتنانه امید دارم همچنان راهنمایم باشد تا در روزگار خودم، در آفریقا، کار نیکی انجام دهم.
+<!-- /quote -->
+
+<!-- quote
+id: darwin-still-night-after-storm
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+آن شب آرام چه دل‌انگیز بود؛ پس از آن همه مدت که در غوغای عناصرِ خشمگین گرفتار بودیم!
+<!-- /quote -->
+
+<!-- quote
+id: darwin-habit-endurance
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+به نظرم این نمونه‌ی شگفت‌انگیزی است از اینکه عادت، و جز عادت چه می‌تواند باشد، تا چه اندازه به انسان توان تحمل کار و رنج می‌دهد.
+<!-- /quote -->
+
+<!-- quote
+id: darwin-glaciers-surprise
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+بااین‌حال، وقتی برای نخستین بار رشته‌کوهی به ارتفاع تنها سه تا چهار هزار پا را در عرض جغرافیایی کامبرلند دیدم که تمام دره‌هایش از رودهای یخیِ سرازیر به ساحل دریا پر شده بود، شگفت‌زده شدم.
+<!-- /quote -->
+
+<!-- quote
+id: darwin-cheerless-prospect
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+هرگز چشم‌اندازی دلگیرتر از این ندیده بودم؛ جنگل‌های تیره که برف لکه‌لکه پوشانده بود، به‌سختی از میان هوای مه‌آلود و نم‌نم باران دیده می‌شدند.
+<!-- /quote -->
+
+<!-- quote
+id: darwin-travel-pleasure-and-cost
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+بی‌تردید دیدن سرزمین‌های گوناگون و مردمان بسیار، رضایتی بزرگ به همراه دارد؛ اما لذت‌هایی که همان لحظه به دست می‌آیند، همیشه با دشواری‌ها و رنج‌ها برابری نمی‌کنند.
+<!-- /quote -->
+
+<!-- quote
+id: darwin-hospitable-travellers
+person: چارلز داروین
+category: طبیعت‌پژوهی، سفر، شگفتی، پایداری، مشاهده
+kind: ترجمه
+source: Journal of Researches / The Voyage of the Beagle (1839)، یادداشت‌های سفر داروین با کشتی بیگل؛ نسخه‌ی دیجیتال Project Gutenberg؛ فصل‌های سفر دریایی، پاتاگونیا، تیرا دل فوئگو و یادداشت‌های ساحلی؛ خطوط 1648، 1753، 1858، 2495، 3578 و 2557.
+source_url: https://www.gutenberg.org/files/3704/3704-h/3704-h.htm
+status: تأییدشده
+-->
+نمی‌توان بیش از اندازه بر مهربانی‌ای تأکید کرد که مسافران تقریباً در همه‌جای آمریکای جنوبی با آن روبه‌رو می‌شوند.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-first-discouraged
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+برای نخستین بار در این سفر دلسرد شدم؛ ناممکن به نظر می‌رسید که ما با آن قایق کوچک و خدمه‌ی اندک، بتوانیم از آن گذرگاه بالا برویم، درحالی‌که تمام رود اوگووه با شتاب از آن پایین می‌آمد.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-clung-and-did-it
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+اما با دست‌ها، چوب‌ها و پارو به ساحل و صخره‌ها چسبیدیم و از آن گذشتیم.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-sound-principle
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت اول‌شخص کینگزلی از نخستین تلاش برای هدایت قایق در جریان رود اوگووه؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۴۰۷.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+با تکیه بر اصلی درست و آزموده، چنان احساس امنیت می‌کردم که بااحتیاط به انتهای قایق می‌خزیدم تا آن را بهتر هدایت کنم؛ درست همان لحظه صدای فریادی هولناک از ساحل شنیدم.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-river-canoe-pleasure
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+آه، یک رودخانه‌ی غرب آفریقایی و یک قایق به من بدهید؛ برای لذت ناب، همین کافی است.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-night-steering
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+خوشبختانه هیچ‌وقت نگهبان را بیدار نکردم؛ هر بار، به‌تنهایی و با مهارت قایق را از سایه بیرون کشیدم و به‌جای آنکه دیگران احمق خطابم کنند، خودم به خودم می‌گفتم.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-nights-on-river
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، توصیف کینگزلی از شب‌پیمایی با قایق در رود رمبوه؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۷۲۶.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+با همه‌ی لذت‌هایی که در آفریقا برده‌ام، فکر نمی‌کنم هیچ‌وقت به اندازه‌ی آن شب‌هایی که در رود رمبوه پایین می‌رفتیم، از زندگی لذت برده باشم.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-captain-johnson
+person: مری کینگزلی
+category: اکتشاف، سفر، خطر، جسارت، بقا
+kind: ترجمه
+source: Travels in West Africa (1897)، روایت سفرهای مری کینگزلی در رودخانه‌ها و جنگل‌های غرب آفریقا؛ نسخه‌ی دیجیتال Project Gutenberg؛ بخش‌های سفر با قایق در رود اوگووه و رمبوه؛ خطوط 378، 407، 412، 535، 726 و 718.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+اگر روزی بخواهم ماجراجویی خطرناک و هولناکی را در رودخانه‌ای در غرب آفریقا آغاز کنم، نخستین کارم این خواهد بود که کاپیتان جانسون را به گروه بیاورم.
+<!-- /quote -->
+
+<!-- quote
+id: kingsley-drawbacks-everywhere
+person: مری کینگزلی
+category: سفر، تجربه، طنز، ماجراجویی
+kind: ترجمه
+source: Travels in West Africa (1897)، تأمل کینگزلی درباره‌ی سفر شبانه با قایق در رود رمبوه؛ نسخه‌ی دیجیتال Project Gutenberg، خط ۷۲۶.
+source_url: https://www.gutenberg.org/cache/epub/5891/pg5891-images.html
+status: تأییدشده
+-->
+عیب‌ونقص می‌پرسید؟ بله، البته؛ اما کجا نیست؟
+<!-- /quote -->
