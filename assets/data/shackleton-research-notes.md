@@ -770,3 +770,51 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: کمتر از یک ربع ساعت از وقتی که با خودم فکر کرده بودم تا کی می‌توانم دوام بیاورم نگذشته بود که با شگفتی، خانه‌های پراکنده و چراغ‌های نجات‌بخش لانگ‌مانت را دیدم؛ نزدیکم بودند و نیمه‌زیر برف پنهان.
 - منبع: A Lady's Life in the Rocky Mountains (1879)، نامه‌های سفر ایزابلا برد در کوه‌های راکی؛ نامه‌های پنجم، هفتم و دوازدهم؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 906، 910–913 و 1227–1232.
 - متن: https://www.gutenberg.org/files/755/755-h/755-h.htm
+
+### جان مویر — `muir-mountain-sleep`
+- اصل انگلیسی: “How deep our sleep last night in the mountain’s heart, beneath the trees and stars, hushed by solemn-sounding waterfalls and many small soothing voices in sweet accord whispering peace!”
+- ترجمه: دیشب چه عمیق خوابیدیم؛ در قلب کوهستان، زیر درختان و ستارگان، آرام‌گرفته با صدای باشکوه آبشارها و هزاران صدای کوچک و دلنشین که هماهنگ با هم، زمزمه‌ی آرامش می‌کردند.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-true-freedom`
+- اصل انگلیسی: “Life seems neither long nor short, and we take no more heed to save time or make haste than do the trees and stars. This is true freedom, a good practical sort of immortality.”
+- ترجمه: زندگی نه طولانی به نظر می‌رسد و نه کوتاه؛ همان‌قدر به گذر زمان و شتاب اهمیت می‌دهیم که درختان و ستارگان. این آزادی واقعی است؛ نوعی جاودانگیِ ملموس و دست‌یافتنی.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-fall-smothers-fear`
+- اصل انگلیسی: “While perched on that narrow niche I was not distinctly conscious of danger. The tremendous grandeur of the fall in form and sound and motion, acting at close range, smothered the sense of fear.”
+- ترجمه: وقتی روی آن طاقچه‌ی باریک نشسته بودم، خطر را به‌روشنی حس نمی‌کردم. عظمت خیره‌کننده‌ی آبشار، در شکل و صدا و حرکتش، آن‌قدر نزدیک بود که احساس ترس را در خود محو می‌کرد.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-everything-connected`
+- اصل انگلیسی: “When we try to pick out anything by itself, we find it hitched to everything else in the universe.”
+- ترجمه: وقتی می‌کوشیم چیزی را جدا از بقیه ببینیم، درمی‌یابیم که به همه‌چیز در جهان پیوند خورده است.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-all-world-church`
+- اصل انگلیسی: “In our best times everything turns into religion, all the world seems a church and the mountains altars.”
+- ترجمه: در بهترین لحظه‌ها، همه‌چیز رنگی از نیایش می‌گیرد؛ تمام جهان به کلیسا می‌ماند و کوه‌ها محراب‌های آن‌اند.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-cathedral-forever`
+- اصل انگلیسی: “Every feature already seems familiar as if I had lived here always. I never weary gazing at the wonderful Cathedral.”
+- ترجمه: همه‌چیز چنان آشنا به نظر می‌رسد که انگار همیشه اینجا زندگی کرده‌ام. از تماشای کلیسای شگفت‌انگیزِ طبیعت، هرگز خسته نمی‌شوم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-dwell-with-them`
+- اصل انگلیسی: “The forests, too, seem kindly familiar, and the lakes and meadows and glad singing streams. I should like to dwell with them forever.”
+- ترجمه: جنگل‌ها هم آشنا و مهربان به نظر می‌رسند؛ همین‌طور دریاچه‌ها، چمنزارها و جویبارهای آوازخوان. دلم می‌خواهد برای همیشه کنارشان زندگی کنم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان مویر — `muir-range-of-light`
+- اصل انگلیسی: “I have crossed the Range of Light, surely the brightest and best of all the Lord has built; and rejoicing in its glory, I gladly, gratefully, hopefully pray I may see it again.”
+- ترجمه: از رشته‌کوه روشنایی گذشتم؛ بی‌تردید روشن‌ترین و زیباترین چیزی که پروردگار آفریده است. در شکوهش شادمانم و با شادی و سپاس و امید دعا می‌کنم که دوباره آن را ببینم.
+- منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
+- متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
