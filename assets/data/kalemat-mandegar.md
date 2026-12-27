@@ -67,6 +67,144 @@ status: تأییدشده
 آیا بر دشمنی پیروز شده‌ایم؟ جز خودمان، نه.
 <!-- /quote -->
 
+## گزیده‌های تازه از نوشته‌های خود شکلتون
+
+منبع مشترک این بخش: Ernest Shackleton, *South: The Story of Shackleton’s Last Expedition, 1914–1917* (1919). متن کامل: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+
+این موارد ترجمه‌ی گزیده‌هایی از نثر خود شکلتون در کتاب هستند؛ لزوماً گفته‌ی شفاهی یا یادداشت روزانه‌ی مستقل نیستند. فصل و زمینه برای مراجعه‌ی دوباره ثبت شده است.
+
+<!-- quote
+id: shackleton-new-mark
+person: ارنست شکلتون
+category: مواجهه با بحران، سازگاری، تصمیم‌گیری، استقامت
+kind: ترجمه
+source: South (1919)، فصل چهارم: نابودی Endurance
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+وقتی هدفی از دست می‌رود، انسان باید بی‌درنگ خودش را با هدف تازه‌ای سازگار کند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-duty-safety
+person: ارنست شکلتون
+category: رهبری، مسئولیت، مواجهه با بحران
+kind: ترجمه
+source: South (1919)، فصل چهارم: نابودی Endurance
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+وظیفه‌ی من حالا نجات جان افراد گروه بود؛ باید تمام توان ذهنی‌ام و هرآنچه از تجربه‌ی قطب جنوب آموخته بودم، برای این کار به میدان می‌آوردم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-trust-and-work
+person: ارنست شکلتون
+category: رهبری، اعتماد، کار گروهی، امید
+kind: ترجمه
+source: South (1919)، فصل چهارم: سخنان شکلتون به خدمه پس از ترک کشتی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+به آن‌ها گفتم تردیدی ندارم که اگر با تمام توان به کار ادامه دهند و به من اعتماد کنند، سرانجام همه‌مان به جای امنی خواهیم رسید.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-face-difficulties
+person: ارنست شکلتون
+category: امید، استقامت، مواجهه با بحران
+kind: ترجمه
+source: South (1919)، فصل ششم: حرکت میان یخ‌ها
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+اگر خطرها و دشواری‌ها در انتظارمان بودند، می‌توانستیم با آن‌ها روبه‌رو شویم و از پسشان بربیاییم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-thin-line
+person: ارنست شکلتون
+category: شکست، موفقیت، امید، تجربه
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+بارها از آن مرز باریک میان موفقیت و شکست در شگفت مانده‌ام؛ از چرخش ناگهانی‌ای که آدمی را از فاجعه‌ای ظاهراً قطعی به امنیتی نسبی می‌رساند.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-rich-in-memories
+person: ارنست شکلتون
+category: تجربه، معنا، خاطره، سفر
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+از قطب جنوب تقریباً هیچ دارایی مادی با خود بیرون نیاوردیم؛ اما از خاطره‌ها غنی بودیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-beyond-appearances
+person: ارنست شکلتون
+category: خودشناسی، معنا، تجربه
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+از پوسته‌ی ظواهر بیرونی عبور کرده بودیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-naked-soul
+person: ارنست شکلتون
+category: خودشناسی، معنا، تجربه، استقامت
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+به ژرفای برهنه و بی‌پیرایه‌ی وجود انسان رسیده بودیم.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-revived-spirits
+person: ارنست شکلتون
+category: امید، استقامت، ماجراجویی
+kind: ترجمه
+source: South (1919)، فصل دهم: عبور از جورجیای جنوبی
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+روحیه‌ای که دوباره به دست آورده بودیم، قرار نبود با دشواری‌های آخرین مرحله‌ی سفر از پا بیفتد.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-sweeter-music
+person: ارنست شکلتون
+category: امید، بازگشت، لحظه‌های سرنوشت‌ساز
+kind: ترجمه
+source: South (1919)، فصل دهم: شنیدن سوت ایستگاه نهنگ‌گیری پس از عبور از کوهستان
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+هیچ‌کدام از ما هرگز موسیقی‌ای شیرین‌تر از آن صدا نشنیده بود.
+<!-- /quote -->
+
+<!-- quote
+id: shackleton-laughter-hardship
+person: ارنست شکلتون
+category: امید، تاب‌آوری، زندگی در بحران
+kind: ترجمه
+source: South (1919)، فصل نهم: سفر دریایی با قایق James Caird
+source_url: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+status: تأییدشده
+-->
+لحظه‌هایی برای خندیدن هم داشتیم؛ کم بودند، اما خنده‌هایمان از ته دل بود.
+<!-- /quote -->
+
 ## پیشنهاد برای دسته‌بندی
 
 رهبری، بقا، مواجهه با بحران، استقامت، امید، جسارت، تصمیم‌گیری، ماجراجویی، اکتشاف، کوهنوردی، سفر، دریا و قطب، خودشناسی، معنا، تجربه، علم و کنجکاوی، طبیعت، مسئولیت انسانی.
