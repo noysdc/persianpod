@@ -47,10 +47,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
   },
-  "ajail-gp": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://api.substack.com/feed/podcast/4735624/s/219958.rss"
-  },
   "akhbar-o-mghalat": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://golbargmehr.com/category/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88-%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/feed/"
@@ -339,6 +335,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://www.aharri.ir/category/%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C/feed/"
   },
+  "nh-tfsir-dr-mord-hzb-kmonist": {
+    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://stateofmankind.net/nahtafsirpdf.xml"
+  },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
@@ -568,7 +568,7 @@
     "rss": "https://taajvar.ir/category/%D8%B5%D8%AF%D8%A7%D9%87%D8%A7%DB%8C-%D9%85%D9%86/feed/"
   },
   "sfrnamh-nasr-khsro": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
   },
   "sot-o-film": {
@@ -604,7 +604,7 @@
     "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/zaban-o-adabiyat/"
   },
   "zhn-hai-nahshiar": {
