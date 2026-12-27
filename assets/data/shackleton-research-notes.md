@@ -127,3 +127,35 @@
 - مجموعه‌ی اصلی پس از این بازبینی: ۹۱ گزیده‌ی شکلتون‌محور در کل کتابخانه، با ۵۲ مدخل منتسب به خود شکلتون.
 - موارد تکراری و انتساب‌های مسئله‌دارِ شناسایی‌شده اصلاح شدند.
 - این گزارش، پایان بررسی منابع عمومیِ قابل دسترس در این نوبت است؛ نه ادعای دسترسی به تمام دست‌نوشته‌های غیررقومی یا اسناد محدودشده‌ی آرشیوی.
+
+## پیوست بازبینی تکمیلی — استخراج عمیق از متن‌های اصلی (۲۷ دسامبر ۲۰۲۶)
+
+این نوبت با هدف اصلاح کم‌استخراجی مرحله‌ی قبل انجام شد. متن قابل جست‌وجوی *South* در Project Gutenberg (۳۳۹۷ خط) و جلد اول *The Heart of the Antarctic* در Project Gutenberg Australia (۲۹۴۷ خط) دوباره با جست‌وجوی موضوعی و بازخوانی بندهای منتخب بررسی شدند. این کار یک نوبت استخراج تکمیلی است و هنوز به‌معنای ممیزی نهایی تمام فصل‌ها و اسناد شخصی نیست.
+
+### گزیده‌های تازه‌ای که به فایل اصلی افزوده شدند
+
+| شناسه | منبع/جایگاه | متن اصلی انگلیسی |
+|---|---|---|
+| `shackleton-day-might-end-days` | South، فصل VIII، بند روز ۱۱ آوریل ۱۹۱۶، خط ۱۱۶۸ نسخه‌ی دیجیتال. | “To us it was a day that seemed likely to lead to no more days.” |
+| `shackleton-christmas-tree-elephant-island` | South، فصل XII، بند فرود بر جزیره‌ی فیل، خط ۱۲۷۴. | “The smiles and laughter, which caused cracked lips to bleed afresh, and the gleeful exclamations at the sight of two live seals on the beach made me think for a moment of that glittering hour of childhood when the door is open at last and the Christmas-tree in all its wonder bursts upon the vision.” |
+| `shackleton-sunlight-memory-other-voyages` | South، فصل X، بند روز هفتم سفر قایق، خط ۱۴۷۸. | “There was some influence in the light and warmth, some hint of happier days, that made us revive memories of other voyages, when we had stout decks beneath our feet, unlimited food at our command, and pleasant cabins for our ease.” |
+| `shackleton-fourth-companion-south-georgia` | South، فصل X، پس از رسیدن به ایستگاه نهنگ‌گیری، خط ۱۷۲۳. جمله‌ی بعدی می‌گوید وایلد و کرین نیز تجربه‌ای مشابه را بیان کردند. | “I know that during that long and racking march of thirty-six hours over the unnamed mountains and glaciers of South Georgia it seemed to me often that we were four, not three.” |
+| `shackleton-indescribable-antarctic-freshness` | The Heart of the Antarctic، جلد I، خط ۱۰۳۸؛ روایت روز ۱۹ ژانویه. | “We were now revelling in the indescribable freshness of the Antarctic that seems to permeate one's being, and which must be responsible for that longing to go again which assails each returned explorer from polar regions.” |
+| `shackleton-limited-horizon-at-sea` | The Heart of the Antarctic، جلد I، خط ۱۰۹۵. | “It is remarkable how limited one's horizon is at sea, for from the crow's-nest, after passing this belt of pack, there appeared to be open water for an indefinite distance, yet by two o'clock we were up against the rigid ice again.” |
+| `shackleton-clasp-hands-words` | The Heart of the Antarctic، جلد I، یادداشت روزانه‌ی ۲۹ اکتبر ۱۹۰۸، خط ۲۳۳۰. | “A clasp of the hands means more than many words.” |
+
+### نکات انتساب و روش
+- جمله‌ی مربوط به «چهار نفر، نه سه نفر» تأمل شخصی شکلتون است؛ در جمله‌ی بعدی می‌گوید فرانک وایلد و تام کرین نیز احساس مشابهی را گزارش کردند. متن به‌عنوان تجربه‌ی خود شکلتون ثبت شده، نه اثبات وجود شخص چهارم.
+- بند مربوط به رسیدن به جزیره‌ی فیل، توصیف ادبی خود شکلتون از واکنش گروه است؛ نقل‌قول مستقیم از یکی از همراهان نیست.
+- جمله‌های مربوط به افق محدود در دریا و تازگی قطب جنوب از روایت اول‌شخص شکلتون‌اند.
+- در *South* بخش‌هایی از فصل‌های جزیره‌ی فیل و گروه دریای راس بر پایه‌ی دفترهای دیگران بازسازی شده‌اند؛ در این نوبت از نقل‌قول‌های داخل گیومه که به وایلد یا اعضای دیگر نسبت داده شده‌اند، به‌عنوان کلام شکلتون استفاده نشد.
+
+### منابع اولیه‌ی بررسی‌شده در این نوبت
+- *South*، متن کامل: https://www.gutenberg.org/files/5199/5199-h/5199-h.htm
+- *The Heart of the Antarctic*، جلد اول: https://gutenberg.net.au/ebooks12/1202361h.html
+- جلد دوم همچنان در فهرست بررسی بعدی است؛ نسخه‌ی دیجیتال آن در زمان این نوبت از سوی میزبان با صفحه‌ی تأیید دسترسی روبه‌رو شد و متن کامل آن در این نشست قابل بازخوانی نبود: https://www.gutenberg.net.au/ebooks12/1202761h.html
+
+### وضعیت این نوبت
+- 7 گزیده‌ی تازه از متن‌های اصلی به آرشیو اضافه شد.
+- متن انگلیسی و محل دقیق هر گزیده در این گزارش ثبت شد تا ترجمه و انتساب قابل ممیزی بماند.
+- این نوبت، گزارش پیشین را از ادعای «استخراج کامل» فراتر نمی‌برد؛ بررسی کامل جلد دوم، همه‌ی فصل‌های *South* با ثبت پوشش فصل‌به‌فصل، نامه‌های آرشیوی و دفترهای روزانه همچنان کار باز است.
