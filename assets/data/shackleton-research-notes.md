@@ -818,3 +818,51 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: از رشته‌کوه روشنایی گذشتم؛ بی‌تردید روشن‌ترین و زیباترین چیزی که پروردگار آفریده است. در شکوهش شادمانم و با شادی و سپاس و امید دعا می‌کنم که دوباره آن را ببینم.
 - منبع: My First Summer in the Sierra (1911)، یادداشت‌های روزانه‌ی جان مویر در سیرا نوادا؛ یادداشت‌های ۹ و ۱۳ ژوئن، ۲۹ اوت، و فصل‌های Yosemite و Tuolumne؛ نسخه‌ی دیجیتال Project Gutenberg، خطوط 282، 318، 636، 798، 1028–1029، 1192 و 1253.
 - متن: https://www.gutenberg.org/files/32540/32540-h/32540-h.htm
+
+### جان وسلی پاول — `powell-great-unknown`
+- اصل انگلیسی: “We are now ready to start on our way down the Great Unknown.”
+- ترجمه: حالا آماده‌ایم سفرمان را به دل ناشناخته‌ی بزرگ آغاز کنیم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-unknown-river`
+- اصل انگلیسی: “We have an unknown distance yet to run; an unknown river yet to explore. What falls there are, we know not; what rocks beset the channel, we know not; what walls rise over the river, we know not.”
+- ترجمه: هنوز مسافتی ناشناخته در پیش داریم و رودخانه‌ای ناشناخته برای کشف‌کردن. نمی‌دانیم چه آبشارهایی در انتظارمان است، چه صخره‌هایی مسیر را بسته‌اند و چه دیواره‌هایی بر فراز رود سر برآورده‌اند.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-determine-go-on`
+- اصل انگلیسی: “To leave the exploration unfinished, to say that there is a part of the cañon which I cannot explore, having already almost accomplished it, is more than I am willing to acknowledge, and I determine to go on.”
+- ترجمه: ناتمام گذاشتن اکتشاف و پذیرفتن اینکه بخشی از دره را نمی‌توانم کشف کنم، آن هم وقتی تقریباً به پایانش رسیده‌ام، چیزی نیست که حاضر به قبولش باشم؛ تصمیم گرفتم ادامه بدهم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-no-sleep-decision`
+- اصل انگلیسی: “All night long, I pace up and down a little path, on a few yards of sand beach, along by the river. Is it wise to go on?”
+- ترجمه: تمام شب در مسیر باریکی، روی چند یارد ساحل شنی کنار رودخانه، بالا و پایین رفتم. آیا ادامه‌دادن عاقلانه بود؟
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-exhilaration-ride`
+- اصل انگلیسی: “I am soon filled with exhilaration only experienced before in riding a fleet horse over the outstretched prairie.”
+- ترجمه: خیلی زود سرشار از شور و هیجانی شدم که پیش‌تر فقط هنگام تاختن با اسبی تیزپا در دشت‌های باز تجربه کرده بودم.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-headlong-ride`
+- اصل انگلیسی: “What a headlong ride it is! shooting past rocks and islands!”
+- ترجمه: چه سفر دیوانه‌واری است! با شتاب از کنار صخره‌ها و جزیره‌ها می‌گذریم!
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-danger-toil-over`
+- اصل انگلیسی: “Now the danger is over; now the toil has ceased; now the gloom has disappeared; now the firmament is bounded only by the horizon; and what a vast expanse of constellations can be seen!”
+- ترجمه: حالا خطر گذشته است؛ تلاش سخت پایان گرفته؛ تاریکی کنار رفته؛ اکنون آسمان فقط به افق محدود می‌شود و چه گستره‌ی عظیمی از صورت‌های فلکی پیش چشم است!
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
+
+### جان وسلی پاول — `powell-river-no-obstacle`
+- اصل انگلیسی: “The river is running to the south; the mountains have an easterly and westerly trend directly athwart its course, yet it glides on in a quiet way as if it thought a mountain range no formidable obstruction to its course.”
+- ترجمه: رود به سوی جنوب می‌رود؛ رشته‌کوه‌ها درست در مسیرش از شرق به غرب کشیده شده‌اند، اما رود آرام از میانشان می‌گذرد؛ انگار کوهستان را مانعی جدی بر سر راهش نمی‌داند.
+- منبع: First Through the Grand Canyon (1915)، روایت سفر اکتشافی پاول در رود کلرادو، بر پایه‌ی گزارش سفر و ویرایش هوراس کِفارْت؛ نسخه‌ی دیجیتال Project Gutenberg؛ یادداشت‌های ۱۳ و ۲۸ اوت، خطوط 763، 766، 912–914، 179، 405 و 944–945.
+- متن: https://www.gutenberg.org/files/74466/74466-h/74466-h.htm
