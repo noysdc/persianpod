@@ -35174,20 +35174,26 @@
   },
   "dili-mod": {
     "avg_gap_days": 1.0,
-    "avg_length": 17,
-    "episodes": 86,
-    "eps_365": 86,
-    "eps_90": 86,
+    "avg_length": 15,
+    "episodes": 87,
+    "eps_365": 87,
+    "eps_90": 87,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep83",
-    "last_title": "اپیزود ۸۳: یکی رسید، یکی جا ماند",
+    "last": "1405/10/06",
+    "last_at": "2026-12-27T05:36:48Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep84",
+    "last_title": "اپیزود ۸۴: نه اینجا راضی، نه آن‌جا",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30a357d24845a19b2975cc/media.mp3",
+        "at": "2026-12-27T05:36:48Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798349678059-8ee5d0bc-fe89-4505-a8c9-d0d7a2a4fbab.jpeg",
+        "t": "اپیزود ۸۴: نه اینجا راضی، نه آن‌جا"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b18dfebd48bf441c380eb9c/media.mp3",
         "at": "2026-12-26T02:30:00Z",
@@ -35229,15 +35235,15 @@
         "at": "2026-12-20T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
         "t": "اپیزود ۷۷: مهاجرت، آزمون رابطه"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b14d48bf441c380eb95/media.mp3",
-        "at": "2026-12-19T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792076141-ed4bfdc8-b7c0-4dda-8b5b-6adc7c19e4e3.jpeg",
-        "t": "اپیزود ۷۶: شادی‌هایی که با عذاب وجدان می‌آیند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T05:36:48Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798349678059-8ee5d0bc-fe89-4505-a8c9-d0d7a2a4fbab.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep84",
+        "title": "اپیزود ۸۴: نه اینجا راضی، نه آن‌جا"
+      },
       {
         "at": "2026-12-26T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792308488-4c845a69-ccef-4770-b331-35f0d0315c3a.jpeg",
@@ -35249,12 +35255,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792243276-3fb9cbbb-88ea-4151-93bd-b39aea042543.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep82",
         "title": "اپیزود ۸۲: فاصله‌ای که فقط جغرافیایی نیست"
-      },
-      {
-        "at": "2026-12-24T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792161491-9531fc31-8b8f-49e5-8ff2-4a0bcd5fc416.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep81",
-        "title": "اپیزود ۸۱: «خوش به حالت»؟ کوفت!"
       }
     ],
     "recent_30d": [
@@ -35269,7 +35269,7 @@
       0,
       27,
       30,
-      29
+      30
     ],
     "status": "active"
   },
@@ -175879,19 +175879,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4381,
-    "eps_365": 746,
-    "eps_90": 232,
+    "episodes": 4382,
+    "eps_365": 747,
+    "eps_90": 233,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/06",
-    "last_at": "2026-12-27T02:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3013041665a9e516e7e7a3",
-    "last_title": "قسمت چهارهزار و سیصد و شصت و دو",
+    "last_at": "2026-12-27T05:30:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3014fe6685b8be8d1b218b",
+    "last_title": "قسمت چهارهزار و سیصد و شصت و سه",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3014fe6685b8be8d1b218b/media.mp3",
+        "at": "2026-12-27T05:30:00Z",
+        "t": "قسمت چهارهزار و سیصد و شصت و سه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3013041665a9e516e7e7a3/media.mp3",
         "at": "2026-12-27T02:30:00Z",
@@ -175926,14 +175931,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2e73ae1780e242cb16e99c/media.mp3",
         "at": "2026-12-25T14:30:00Z",
         "t": "قسمت چهارهزار و سیصد و پنجاه و شش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b2e73589ef57a6575f97db3/media.mp3",
-        "at": "2026-12-25T13:55:00Z",
-        "t": "قسمت چهارهزار و سیصد و پنجاه و پنج"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-27T05:30:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3014fe6685b8be8d1b218b",
+        "title": "قسمت چهارهزار و سیصد و شصت و سه"
+      },
       {
         "at": "2026-12-27T02:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3013041665a9e516e7e7a3",
@@ -175943,11 +175948,6 @@
         "at": "2026-12-26T19:36:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3012246685b8be8d1997c4",
         "title": "قسمت چهارهزار و سیصد و شصت و یک"
-      },
-      {
-        "at": "2026-12-26T19:17:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b30115fd5a9b6a31ccc7c2d",
-        "title": "قسمت چهارهزار و سیصد و شصت"
       }
     ],
     "recent_30d": [
@@ -175962,7 +175962,7 @@
       91,
       70,
       73,
-      89
+      90
     ],
     "status": "active"
   },
