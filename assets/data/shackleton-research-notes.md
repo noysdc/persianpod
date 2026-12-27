@@ -614,3 +614,63 @@ https://jamescairdsociety.com/wp-content/uploads/No8.pdf
 - ترجمه: بزرگ‌ترین مایه‌ی خوشحالی‌ام این است که در سفر جنوبی، مردانی چون باوِرز و افسر ارشد ایوانز را در کنار خود دارم.
 - منبع: Scott's Last Expedition (1913)، جلد اول؛ دفتر روزانه و نامه‌های پایانی اسکات؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3719، 4228، 4381، 4620، 4659، 4664، 4686 و 4766.
 - متن: https://www.gutenberg.org/cache/epub/11579/pg11579-images.html
+
+### داگلاس موسون — `mawson-this-is-the-end`
+- اصل انگلیسی: “Going up a long, fairly steep slope, deeply covered with soft snow, broke through lid of crevasse but caught myself at thighs, got out, turned fifty yards to the north, then attempted to cross trend of crevasse, there being no indication of it; a few moments later found myself dangling fourteen feet below on end of rope in crevasse—sledge creeping to mouth—had time to say to myself, 'so this is the end,' expecting the sledge every moment to crash on my head and all to go to the unseen bottom—then thought of the food uneaten on the sledge; but as the sledge pulled up without letting me down, thought of Providence giving me another chance.”
+- ترجمه: در شیبی نسبتاً تند و پوشیده از برف نرم، ناگهان سقف شکاف یخی شکست. چند لحظه بعد، چهارده فوت پایین‌تر، از طناب آویزان بودم و سورتمه هم به لبه‌ی شکاف نزدیک می‌شد. فرصت کردم با خودم بگویم: «پس پایان همین است»؛ انتظار داشتم سورتمه هر لحظه روی سرم سقوط کند. بعد به غذای نخورده‌ی روی سورتمه فکر کردم؛ اما سورتمه مرا پایین نکشید و با خودم گفتم تقدیر یک فرصت دیگر به من داده است.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-faintness-camp`
+- اصل انگلیسی: “Faintness overcame me and I stopped to camp, though only a short distance had been covered.”
+- ترجمه: ضعف بر من غلبه کرد و اردو زدم، با اینکه مسافت بسیار کمی را پشت سر گذاشته بودم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-sun-life-giving`
+- اصل انگلیسی: “The sun had not shown up for some days and I was eager to see it once more, not only that it might show up the landscape, but for its cheerful influence and life-giving energy.”
+- ترجمه: چند روزی بود که خورشید پیدا نشده بود و مشتاق بودم دوباره ببینمش؛ نه فقط برای روشن‌شدن منظره، بلکه برای تأثیر شادی‌بخش و نیروی زندگی‌بخشش.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-last-food-search`
+- اصل انگلیسی: “I was travelling along on an even down grade and was wondering how long the two pounds of food which remained would last, when something dark loomed through the drift a short distance away to the right.”
+- ترجمه: در سراشیبی همواری پیش می‌رفتم و با خودم فکر می‌کردم آن دو پوند غذای باقی‌مانده تا کی دوام می‌آورد؛ که ناگهان چیزی تیره، کمی دورتر در سمت راست، از میان برف و بوران پدیدار شد.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-cairn-searchers`
+- اصل انگلیسی: “The unexpected happened—it was a cairn of snow erected by McLean, Hodgeman and Hurley, who had been out searching for us.”
+- ترجمه: اتفاقی غیرمنتظره افتاده بود: آنچه می‌دیدم توده‌ای برفی بود که مک‌لین، هاجمن و هرلی ساخته بودند؛ همان‌هایی که برای پیدا کردن ما بیرون آمده بودند.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-human-figures-dream`
+- اصل انگلیسی: “Then the rocks around Winter Quarters began to come into view, part of the basin of the boat harbour appeared, and lo! there were human figures! They almost seemed unreal—I was in a dream.”
+- ترجمه: بعد صخره‌های اطراف قرارگاه زمستانی نمایان شدند، بخشی از حوضچه‌ی بندر قایق پیدا شد و ناگهان... آدم‌هایی را دیدم! تقریباً واقعی به نظر نمی‌رسیدند؛ انگار در خواب بودم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-down-in-blizzard`
+- اصل انگلیسی: “At length I resolved to go down in the blizzard, sitting on the sledge as long as possible, blown along by the wind.”
+- ترجمه: سرانجام تصمیم گرفتم در دل بوران پایین بروم؛ تا جایی که می‌توانم روی سورتمه بنشینم و بگذارم باد مرا با خود ببرد.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-nibbling-food`
+- اصل انگلیسی: “The result was that I sat on the sledge and ran along with the wind, nibbling at the food as I went.”
+- ترجمه: نتیجه این شد که روی سورتمه نشستم و همراه باد به راه افتادم و در همان حال، ذره‌ذره غذا می‌خوردم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-within-sight-of-hut`
+- اصل انگلیسی: “In a couple of hours I was within one mile and a half of the Hut.”
+- ترجمه: دو ساعت بعد، تنها یک‌ونیم مایل با کلبه فاصله داشتم.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
+
+### داگلاس موسون — `mawson-opportunity-came`
+- اصل انگلیسی: “I was making preparations for a start when the wind suddenly decreased and my opportunity had come.”
+- ترجمه: در حال آماده‌شدن برای حرکت بودم که ناگهان باد فروکش کرد؛ فرصت من رسیده بود.
+- منبع: The Home of the Blizzard (1915)، روایت و یادداشت‌های روزانه‌ی داگلاس موسون در سفر انفرادی بازگشت؛ نسخه‌ی دیجیتال Project Gutenberg؛ خطوط 3010، 3025–3026، 3053، 3056، 3066–3069 و بخش روایت سفر انفرادی.
+- متن: https://www.gutenberg.org/cache/epub/6137/pg6137-images.html
