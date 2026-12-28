@@ -35716,9 +35716,9 @@
       0,
       0,
       0,
-      27,
+      28,
       30,
-      30
+      29
     ],
     "status": "active"
   },
@@ -108501,19 +108501,25 @@
   "podcast-ain-rozha": {
     "avg_gap_days": 8.3,
     "avg_length": 9,
-    "episodes": 212,
-    "eps_365": 44,
-    "eps_90": 9,
+    "episodes": 213,
+    "eps_365": 45,
+    "eps_90": 10,
     "first_at": "2019-02-11",
     "first_year": 1397,
-    "last": "1405/09/30",
-    "last_at": "2026-12-21T02:18:58Z",
-    "last_link": "https://share.transistor.fm/s/61b4122a",
-    "last_title": "شب یلدا و روز جهانی مدیتیشن",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T02:30:00Z",
+    "last_link": "https://share.transistor.fm/s/4e406c64",
+    "last_title": "در آستانه سال نو ۲۰۲۷ میلادی",
     "max_length": 45,
     "median_length": 6,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://media.transistor.fm/4e406c64/3b57fe16.mp3",
+        "at": "2026-12-28T02:30:00Z",
+        "i": "https://img.transistorcdn.com/uA6s93Y0ueR7CDPUVps4S9MBdlU-9EYEOGsBhu7PTZ8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81ODll/ZDk3ZjRlYjRmMzhk/NjJhNjU2OWUwMWY5/NjA2NC5qcGc.jpg",
+        "t": "در آستانه سال نو ۲۰۲۷ میلادی"
+      },
       {
         "a": "https://media.transistor.fm/61b4122a/af91dbd4.mp3",
         "at": "2026-12-21T02:18:58Z",
@@ -108555,15 +108561,15 @@
         "at": "2026-11-09T02:30:00Z",
         "i": "https://img.transistorcdn.com/JMlf973Vd02tM_bE8xauEyvZScNnewt-adb0mpDZ_WQ/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zODc0/NGVkMDc3MmY0YWZk/YzRiNjI3ZDI4YjU0/Y2VlOS5qcGc.jpg",
         "t": "هفته جهانی علم و صلح"
-      },
-      {
-        "a": "https://media.transistor.fm/56990c56/60c8d661.mp3",
-        "at": "2026-11-02T02:30:00Z",
-        "i": "https://img.transistorcdn.com/3gNkCFT1nANkJxJr_FImNUxaX3DbMFODrvCmeMqCHfM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mY2Vm/MTBhNTY4ZWQ2ZjY1/NmM2NDA0MzU5MDE4/MDFiMS5qcGc.jpg",
-        "t": "روز جهانی پایان دادن به مصونیت از مجازات برای جرائم علیه روزنامه‌نگاران"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T02:30:00Z",
+        "i": "https://img.transistorcdn.com/uA6s93Y0ueR7CDPUVps4S9MBdlU-9EYEOGsBhu7PTZ8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81ODll/ZDk3ZjRlYjRmMzhk/NjJhNjU2OWUwMWY5/NjA2NC5qcGc.jpg",
+        "link": "https://share.transistor.fm/s/4e406c64",
+        "title": "در آستانه سال نو ۲۰۲۷ میلادی"
+      },
       {
         "at": "2026-12-21T02:18:58Z",
         "i": "https://img.transistorcdn.com/qN23dbbU9F6Pw-xMt03y2jLCNAqZ7drcW1voChacyuU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NjYx/NTE1MTkyOTZiOWE3/YTA3YmZmMWU2MTcy/ODZjYi5qcGc.jpg",
@@ -108575,12 +108581,6 @@
         "i": "https://img.transistorcdn.com/9BrwBX_hO4BrKQCwZMyD1jdYZa-zk6prY3iuEWeoSXA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9mOTYz/ZDVhNmIzMTUyZTUw/Mjc2YmFlMGZiZTJh/ZWFmZi5qcGc.jpg",
         "link": "https://share.transistor.fm/s/fd9ac81d",
         "title": "گفتمان اجتماعی - کنفرانس اقلیمی"
-      },
-      {
-        "at": "2026-12-07T02:30:00Z",
-        "i": "https://img.transistorcdn.com/6nC7nWD2gFwB0ApIjmr94VXHplm-yKm7xelSNEt7D4E/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wN2Nj/MWFlM2YyZGQxOGJi/Mjk1ZTYyMjQ0MjU2/MDQ1Zi5qcGc.jpg",
-        "link": "https://share.transistor.fm/s/6c39e3b9",
-        "title": "در آستانه روز جهانی حقوق بشر"
       }
     ],
     "recent_30d": [
@@ -108588,14 +108588,14 @@
       3,
       4,
       4,
-      4,
       5,
+      4,
       4,
       4,
       5,
       1,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -114617,8 +114617,8 @@
       }
     ],
     "recent_30d": [
-      3,
-      2,
+      4,
+      1,
       0,
       0,
       0,
@@ -115619,8 +115619,8 @@
       1,
       2,
       7,
-      8,
-      9
+      9,
+      8
     ],
     "status": "active"
   },
@@ -119689,8 +119689,8 @@
       0,
       0,
       0,
-      8,
-      8,
+      9,
+      7,
       0,
       0,
       0,
@@ -120199,8 +120199,8 @@
       3,
       2,
       2,
-      2,
-      3
+      3,
+      2
     ],
     "status": "active"
   },
@@ -129749,15 +129749,15 @@
       }
     ],
     "recent_30d": [
-      4,
-      4,
+      5,
+      3,
       3,
       1,
       0,
       3,
       4,
-      4,
-      2,
+      5,
+      1,
       0,
       0,
       0
@@ -137056,8 +137056,8 @@
     "recent_30d": [
       4,
       4,
-      4,
       5,
+      4,
       1,
       0,
       0,
@@ -137653,8 +137653,8 @@
       0,
       0,
       2,
-      4,
-      2,
+      5,
+      1,
       2,
       1,
       1,
@@ -137753,8 +137753,8 @@
       1,
       2,
       5,
-      7,
-      4,
+      8,
+      3,
       1,
       5,
       5,
@@ -149077,21 +149077,27 @@
     "status": "active"
   },
   "radio-nim-faslh": {
-    "avg_gap_days": 21.0,
-    "avg_length": 31,
-    "episodes": 57,
-    "eps_365": 11,
-    "eps_90": 0,
+    "avg_gap_days": 33.1,
+    "avg_length": 32,
+    "episodes": 58,
+    "eps_365": 12,
+    "eps_90": 1,
     "first_at": "2025-01-12",
     "first_year": 1403,
-    "last": "1405/05/05",
-    "last_at": "2026-07-27T02:00:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3misks",
-    "last_title": "استیون کینگ | شهربازی | قسمت هفدهم و پایانی",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T02:00:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3v3cc7",
+    "last_title": "بی. ای. پاریس | فروپاشی | قسمت اول",
     "max_length": 54,
     "median_length": 24,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://anchor.fm/s/ffd8a4a0/podcast/play/132280135/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F1d151394-5c69-9a4b-f4bb-29002674611e.mp3",
+        "at": "2026-12-28T02:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1798311464057-2ee7d07b5f9b5.jpg",
+        "t": "بی. ای. پاریس | فروپاشی | قسمت اول"
+      },
       {
         "a": "https://anchor.fm/s/ffd8a4a0/podcast/play/123351132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-26%2F6bf75e89-6c87-4669-6cd0-d08848fafc44.mp3",
         "at": "2026-07-27T02:00:00Z",
@@ -149133,15 +149139,15 @@
         "at": "2026-06-15T02:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1781440715008-e0d4df446c0c7.jpg",
         "t": "استیون کینگ | شهربازی | قسمت یازدهم"
-      },
-      {
-        "a": "https://anchor.fm/s/ffd8a4a0/podcast/play/116178101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-28%2Fb6bbf27a-19f6-9025-79eb-faa7bf2934a3.mp3",
-        "at": "2026-03-01T02:03:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1772280224352-e6c8bd3f9de46.jpg",
-        "t": "استیون کینگ | شهربازی | قسمت دهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T02:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1798311464057-2ee7d07b5f9b5.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3v3cc7",
+        "title": "بی. ای. پاریس | فروپاشی | قسمت اول"
+      },
       {
         "at": "2026-07-27T02:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1785091730260-c6354df34b3f9.jpg",
@@ -149153,12 +149159,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1784546040909-b428a5e31778f.jpg",
         "link": "https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3ma6to",
         "title": "استیون کینگ | شهربازی | قسمت شانزدهم"
-      },
-      {
-        "at": "2026-07-13T02:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42823880/42823880-1783885993766-cabe3a60a3046.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/mohamad-mirzadeh/episodes/ep-e3m05ta",
-        "title": "استیون کینگ | شهربازی | قسمت پانزدهم"
       }
     ],
     "recent_30d": [
@@ -149173,7 +149173,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -182607,7 +182607,7 @@
     "avg_length": 21,
     "episodes": 468,
     "eps_365": 260,
-    "eps_90": 92,
+    "eps_90": 91,
     "first_at": "2024-08-22",
     "first_year": 1403,
     "last": "1405/10/04",
@@ -182696,8 +182696,8 @@
       8,
       12,
       37,
-      42,
-      37,
+      43,
+      36,
       23,
       32
     ],
@@ -184803,8 +184803,8 @@
       1,
       2,
       4,
-      4,
       5,
+      4,
       3,
       6,
       6,
