@@ -24443,8 +24443,8 @@
     "recent_30d": [
       3,
       1,
-      4,
-      11,
+      5,
+      10,
       9,
       4,
       5,
@@ -26496,7 +26496,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -55956,7 +55956,6 @@
     "recent": [
       {
         "at": "2026-12-28T15:44:51Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47483440/47483440-1798478825723-bc77fd0252df.jpg",
         "link": "https://podcasters.spotify.com/pod/show/metaluxe6/episodes/ep-e3v87ko",
         "title": "اپیزود ۲۰ — کُلدی: پیشگامِ استریوسکوپیکِ سه‌بُعدی، سازنده‌ی دیسِنترال آیز"
       },
@@ -74806,19 +74805,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 788,
-    "eps_365": 576,
-    "eps_90": 224,
+    "episodes": 789,
+    "eps_365": 577,
+    "eps_90": 225,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/07",
-    "last_at": "2026-12-28T17:16:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b326c901d1638a408f30048",
-    "last_title": "عطشِ مهم بودن - بخش شانزدهم",
+    "last_at": "2026-12-28T17:51:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b326ca670827df211bbf284",
+    "last_title": "عطشِ مهم بودن - بخش هفدهم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b326ca670827df211bbf284/media.mp3",
+        "at": "2026-12-28T17:51:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466677789-b9b2b8b8-2e99-4305-8a1f-e9916d00e8cf.jpeg",
+        "t": "عطشِ مهم بودن - بخش هفدهم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b326c901d1638a408f30048/media.mp3",
         "at": "2026-12-28T17:16:00Z",
@@ -74860,15 +74865,15 @@
         "at": "2026-12-27T16:19:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798358604932-3c551df1-64cd-4169-b8cb-d4419b7973ab.jpeg",
         "t": "عطشِ مهم بودن - بخش دهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2ff7c45079f14a4f630e12/media.mp3",
-        "at": "2026-12-26T19:00:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798305478558-c0bdd5f0-58dd-4b20-bcee-5331f124f089.jpeg",
-        "t": "وضعیت متاهل - بهتر از من پیدا نمی کنی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T17:51:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466677789-b9b2b8b8-2e99-4305-8a1f-e9916d00e8cf.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b326ca670827df211bbf284",
+        "title": "عطشِ مهم بودن - بخش هفدهم"
+      },
       {
         "at": "2026-12-28T17:16:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466650633-99d4d24e-7803-493f-9b21-59bb1031e026.jpeg",
@@ -74880,12 +74885,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466556742-79e1d994-2d4b-4ea1-9d1b-43acc646d1bb.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b326c39112fc83e7f4dea69",
         "title": "عطشِ مهم بودن - بخش پانزدهم"
-      },
-      {
-        "at": "2026-12-27T18:20:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798359292167-aadc2ef5-d2da-4838-8f6b-baf972a3006f.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b30c98b1665a9e5162deacb",
-        "title": "عطشِ مهم بودن - بخش چهاردهم"
       }
     ],
     "recent_30d": [
@@ -74895,12 +74894,12 @@
       0,
       1,
       63,
-      61,
-      48,
+      62,
+      47,
       67,
       46,
       74,
-      104
+      105
     ],
     "status": "active"
   },
@@ -79763,8 +79762,8 @@
       0,
       0,
       0,
-      17,
-      34,
+      18,
+      33,
       0,
       0,
       0,
@@ -81885,8 +81884,8 @@
       0,
       0,
       0,
-      2,
-      8,
+      3,
+      7,
       0,
       0,
       0,
@@ -107300,8 +107299,8 @@
       0,
       0,
       0,
-      0,
-      3,
+      1,
+      2,
       1,
       0,
       0,
@@ -162505,21 +162504,33 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 7.3,
+    "avg_gap_days": 7.0,
     "avg_length": 33,
-    "episodes": 168,
-    "eps_365": 50,
-    "eps_90": 30,
+    "episodes": 170,
+    "eps_365": 52,
+    "eps_90": 32,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T18:01:00Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2f2f731665a9e5168c14c0",
-    "last_title": "(رمان کلاسیک دشمن عزیز(فصل8-9",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T18:01:00Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2f3142526200ae18325a3a",
+    "last_title": "(رمان کلاسیک دشمن عزیز(فصل11-12-13",
     "max_length": 83,
     "median_length": 38,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3142526200ae18325a3a/media.mp3",
+        "at": "2026-12-28T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254854752-818f5a6e-bd96-4535-ac43-a80beab0f915.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل11-12-13"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3084526200ae18320c93/media.mp3",
+        "at": "2026-12-28T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254637682-00ada9e7-7e2b-4d1b-8780-eb6d64694fcb.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل10"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f2f731665a9e5168c14c0/media.mp3",
         "at": "2026-12-27T18:01:00Z",
@@ -162555,38 +162566,26 @@
         "at": "2026-12-23T09:12:58Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798016883956-70a295f6-27bc-42cc-b200-eca36a72786b.jpeg",
         "t": "راز رازها (فصل صدوسی وشش تا صدوسی وهشت)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2a34703646ccb4976853ca/media.mp3",
-        "at": "2026-12-22T08:27:28Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797927940835-152a1e85-834a-4d8e-9382-879e4f410413.jpeg",
-        "t": "راز رازها (فصل صدوسی و سه تا صدوسی وپنج)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b29845db4c7c9720139a2d4/media.mp3",
-        "at": "2026-12-21T19:56:15Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1797882652229-cf372c49-3bdf-4339-bacc-8a820e1843d0.jpeg",
-        "t": "راز رازها (فصل صدوبیست و هشت تا صدوسی ودو)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254854752-818f5a6e-bd96-4535-ac43-a80beab0f915.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2f3142526200ae18325a3a",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل11-12-13"
+      },
+      {
+        "at": "2026-12-28T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254637682-00ada9e7-7e2b-4d1b-8780-eb6d64694fcb.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2f3084526200ae18320c93",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل10"
+      },
       {
         "at": "2026-12-27T18:01:00Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254153190-1166ad36-e034-48a2-87c8-fc5f1c717ec2.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b2f2f731665a9e5168c14c0",
         "title": "(رمان کلاسیک دشمن عزیز(فصل8-9"
-      },
-      {
-        "at": "2026-12-27T18:00:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798234079651-d17828f1-06d3-41d6-be66-8013cdb47db0.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2ee082526200ae1814186a",
-        "title": "(رمان کلاسیک دشمن عزیز(فصل6-7"
-      },
-      {
-        "at": "2026-12-26T18:01:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798233807527-8ec939cb-0f52-4c24-b45e-d5a7aa4409cf.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2edfac6685b8be8d9d0344",
-        "title": "(رمان کلاسیک دشمن عزیز(فصل3-4-5"
       }
     ],
     "recent_30d": [
@@ -162601,7 +162600,7 @@
       8,
       8,
       9,
-      13
+      15
     ],
     "status": "active"
   },
@@ -173168,19 +173167,31 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 73,
-    "eps_365": 73,
-    "eps_90": 73,
+    "episodes": 75,
+    "eps_365": 75,
+    "eps_90": 75,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/10/07",
-    "last_at": "2026-12-28T06:52:53Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/56ed2485-38c2-4c34-8311-94b5dde6cae1/play.mp3?v=1",
-    "last_title": "احمد شاملو | گذراید این وطن دوباره وطن شود | ترجمه",
+    "last_at": "2026-12-28T17:57:21Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1",
+    "last_title": "حسین منزوی | زنی که صاعقه‌وار آنک",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1",
+        "at": "2026-12-28T17:57:21Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c931387c-890d-48e6-8007-dfa4b9637bc7/artwork.jpg?v=1",
+        "t": "حسین منزوی | زنی که صاعقه‌وار آنک"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/1ef0b12e-d075-4e66-aa91-9ae7a59720a2/play.mp3?v=1",
+        "at": "2026-12-28T17:56:18Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/1ef0b12e-d075-4e66-aa91-9ae7a59720a2/artwork.jpg?v=1",
+        "t": "محمد صالح علا |  تو بگو ماه کجاست"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/56ed2485-38c2-4c34-8311-94b5dde6cae1/play.mp3?v=1",
         "at": "2026-12-28T06:52:53Z",
@@ -173216,38 +173227,26 @@
         "at": "2026-12-27T06:20:16Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c8b312f0-7ceb-46dc-80ce-ddf2fc30ff03/artwork.jpg?v=1",
         "t": "سعدی | دیدار می‌نمایی و پرهیز می‌کنی"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/play.mp3?v=1",
-        "at": "2026-12-26T19:08:32Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c09e53a9-e25e-4cf5-9070-1cb0496e44f6/artwork.jpg?v=1",
-        "t": "داریوش | دکلمه‌ی بخش ابتدایی ترانه‌ی گلایه"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/3d0f8625-3447-4a11-a981-ae0c92358274/play.mp3?v=1",
-        "at": "2026-12-26T18:32:09Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/3d0f8625-3447-4a11-a981-ae0c92358274/artwork.jpg?v=1",
-        "t": "بهمن رافعی بروجنی | سلسله جنبان (گلایه)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T17:57:21Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c931387c-890d-48e6-8007-dfa4b9637bc7/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1",
+        "title": "حسین منزوی | زنی که صاعقه‌وار آنک"
+      },
+      {
+        "at": "2026-12-28T17:56:18Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/1ef0b12e-d075-4e66-aa91-9ae7a59720a2/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/1ef0b12e-d075-4e66-aa91-9ae7a59720a2/play.mp3?v=1",
+        "title": "محمد صالح علا |  تو بگو ماه کجاست"
+      },
       {
         "at": "2026-12-28T06:52:53Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/56ed2485-38c2-4c34-8311-94b5dde6cae1/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/56ed2485-38c2-4c34-8311-94b5dde6cae1/play.mp3?v=1",
         "title": "احمد شاملو | گذراید این وطن دوباره وطن شود | ترجمه"
-      },
-      {
-        "at": "2026-12-28T06:52:14Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/05c06d09-324a-435f-9a8a-1806d0530173/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/05c06d09-324a-435f-9a8a-1806d0530173/play.mp3?v=1",
-        "title": "سیمین بهبهانی |  ای با تو درآمیخته چون جان تنم امشب"
-      },
-      {
-        "at": "2026-12-27T16:45:14Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6ae26e34-0c2b-4d89-aa7c-fbd3c9ef880f/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6ae26e34-0c2b-4d89-aa7c-fbd3c9ef880f/play.mp3?v=1",
-        "title": "لایق شیرعلی | من و دریا"
       }
     ],
     "recent_30d": [
@@ -173262,7 +173261,7 @@
       0,
       0,
       0,
-      73
+      75
     ],
     "status": "active"
   },
@@ -183140,8 +183139,8 @@
       86,
       103,
       90,
-      71,
       72,
+      71,
       92
     ],
     "status": "active"
@@ -187166,8 +187165,8 @@
     "recent_30d": [
       18,
       3,
-      0,
-      26,
+      3,
+      23,
       72,
       95,
       5,
