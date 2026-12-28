@@ -26,9 +26,9 @@ published: true
 در این پادکست با سفرنامه های متفاوتی از آدمهایی با انتخاب های جذاب و هیجان انگیز در سفرهایی نچندان عادی مواجه می شویم. الهی که سفرتون بی خطر باشه.
 
 ## تازه‌ترین قسمت‌ها
+- [متولد راجنیش پورام : شیوا | قسمت سوم و پایانی](https://s3.castbox.fm/17/75/a5/8725b7497cb6f83460a8e35ce8.mp3){:target="_blank" rel="noopener"}
 - [متولد راجنیش پورام : شیوا](https://s3.castbox.fm/c3/e3/78/e80069403abd1a9006cee45890.mp3){:target="_blank" rel="noopener"}
 - [متولد راجنیش پورام : سارا](https://s3.castbox.fm/77/fe/31/98cf354ca18436ad3f9bc501f3.mp3){:target="_blank" rel="noopener"}
-- [آستانه-باکو-تهران](https://s3.castbox.fm/35/f5/02/d0b4ee4d34a34d3692b4f3ffdb.mp3){:target="_blank" rel="noopener"}
 
 ---
 
