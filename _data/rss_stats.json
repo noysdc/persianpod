@@ -44244,8 +44244,8 @@
       0,
       0,
       0,
-      2,
-      7
+      3,
+      6
     ],
     "status": "active"
   },
@@ -74805,19 +74805,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 787,
+    "episodes": 788,
     "eps_365": 576,
-    "eps_90": 224,
+    "eps_90": 225,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/07",
-    "last_at": "2026-12-28T16:41:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b326c39112fc83e7f4dea69",
-    "last_title": "عطشِ مهم بودن - بخش پانزدهم",
+    "last_at": "2026-12-28T17:16:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b326c901d1638a408f30048",
+    "last_title": "عطشِ مهم بودن - بخش شانزدهم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b326c901d1638a408f30048/media.mp3",
+        "at": "2026-12-28T17:16:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466650633-99d4d24e-7803-493f-9b21-59bb1031e026.jpeg",
+        "t": "عطشِ مهم بودن - بخش شانزدهم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b326c39112fc83e7f4dea69/media.mp3",
         "at": "2026-12-28T16:41:00Z",
@@ -74859,15 +74865,15 @@
         "at": "2026-12-26T19:00:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798305478558-c0bdd5f0-58dd-4b20-bcee-5331f124f089.jpeg",
         "t": "وضعیت متاهل - بهتر از من پیدا نمی کنی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b2fedd2526200ae187e6b8e/media.mp3",
-        "at": "2026-12-26T18:32:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798303076579-28d240a1-cd82-4b59-8df7-15a6972640d4.jpeg",
-        "t": "عطشِ مهم بودن - بخش نهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T17:16:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466650633-99d4d24e-7803-493f-9b21-59bb1031e026.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b326c901d1638a408f30048",
+        "title": "عطشِ مهم بودن - بخش شانزدهم"
+      },
       {
         "at": "2026-12-28T16:41:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466556742-79e1d994-2d4b-4ea1-9d1b-43acc646d1bb.jpeg",
@@ -74879,12 +74885,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798359292167-aadc2ef5-d2da-4838-8f6b-baf972a3006f.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b30c98b1665a9e5162deacb",
         "title": "عطشِ مهم بودن - بخش چهاردهم"
-      },
-      {
-        "at": "2026-12-27T17:52:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798359183709-bedcd31c-2c7a-420c-a101-6a6f057df671.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b30c917d5a9b6a31c127688",
-        "title": "عطشِ مهم بودن - بخش سیزدهم"
       }
     ],
     "recent_30d": [
@@ -74894,12 +74894,12 @@
       0,
       0,
       64,
-      59,
-      49,
+      60,
+      48,
       67,
       47,
       74,
-      103
+      104
     ],
     "status": "active"
   },
