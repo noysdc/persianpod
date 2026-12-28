@@ -35624,19 +35624,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 15,
-    "episodes": 87,
-    "eps_365": 87,
-    "eps_90": 87,
+    "episodes": 88,
+    "eps_365": 88,
+    "eps_90": 88,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T05:36:48Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep84",
-    "last_title": "اپیزود ۸۴: نه اینجا راضی، نه آن‌جا",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep85",
+    "last_title": "اپیزود ۸۵: غریبه در خانه‌ی خود",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30e9eecf5003bb48f9c868/media.mp3",
+        "at": "2026-12-28T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367797796-97fd3a96-80f9-4a0f-8853-fc1eea2446bd.jpeg",
+        "t": "اپیزود ۸۵: غریبه در خانه‌ی خود"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30a357d24845a19b2975cc/media.mp3",
         "at": "2026-12-27T05:36:48Z",
@@ -35678,15 +35684,15 @@
         "at": "2026-12-21T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
         "t": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b32d48bf441c380eb96/media.mp3",
-        "at": "2026-12-20T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792059775-e6e73d40-af1b-4167-8857-438990c52a2a.jpeg",
-        "t": "اپیزود ۷۷: مهاجرت، آزمون رابطه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367797796-97fd3a96-80f9-4a0f-8853-fc1eea2446bd.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep85",
+        "title": "اپیزود ۸۵: غریبه در خانه‌ی خود"
+      },
       {
         "at": "2026-12-27T05:36:48Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798349678059-8ee5d0bc-fe89-4505-a8c9-d0d7a2a4fbab.jpeg",
@@ -35698,12 +35704,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792308488-4c845a69-ccef-4770-b331-35f0d0315c3a.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep83",
         "title": "اپیزود ۸۳: یکی رسید، یکی جا ماند"
-      },
-      {
-        "at": "2026-12-25T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792243276-3fb9cbbb-88ea-4151-93bd-b39aea042543.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep82",
-        "title": "اپیزود ۸۲: فاصله‌ای که فقط جغرافیایی نیست"
       }
     ],
     "recent_30d": [
@@ -87611,7 +87611,7 @@
       }
     ],
     "recent_30d": [
-      28,
+      27,
       27,
       31,
       27,
