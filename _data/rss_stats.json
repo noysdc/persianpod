@@ -166062,21 +166062,27 @@
     "status": "stopped"
   },
   "sdai-slamt": {
-    "avg_gap_days": 12.5,
+    "avg_gap_days": 12.1,
     "avg_length": 15,
-    "episodes": 108,
-    "eps_365": 30,
-    "eps_90": 12,
+    "episodes": 109,
+    "eps_365": 31,
+    "eps_90": 13,
     "first_at": "2023-02-04",
     "first_year": 1401,
     "last": "1405/10/07",
-    "last_at": "2026-12-28T00:18:00Z",
-    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/cancer-research-early-detection-and-better-treatments/x34gjekix",
-    "last_title": "تحقیقات سرطان؛ از امید به درمان تا نجات جان بیماران",
+    "last_at": "2026-12-28T03:07:00Z",
+    "last_link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/airport-invites-travellers-to-check-in-emotional-baggage/e8ef1k4d6",
+    "last_title": "«محل تحویل بار عاطفی»؛ ابتکار جالب یک فرودگاه در زمان تعطیلات",
     "max_length": 37,
     "median_length": 9,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261228140736_345845-persian-09fd2542-2cf1-48bd-82a7-12f9f229a65e.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a2-ba50-dd71-a1ae-fbfc59e70000&dur_cat=3",
+        "at": "2026-12-28T03:07:00Z",
+        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261228140808_825131-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
+        "t": "«محل تحویل بار عاطفی»؛ ابتکار جالب یک فرودگاه در زمان تعطیلات"
+      },
       {
         "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261228111814_726859-persian-6d3db56a-e1cf-41d2-87ef-1a035ba19e8f.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a2-b9ef-d839-abff-b9efa3930000&dur_cat=3",
         "at": "2026-12-28T00:18:00Z",
@@ -166118,15 +166124,15 @@
         "at": "2026-10-26T04:41:00Z",
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261027162241_294432-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
         "t": "«پناه» به قمار؛ علائم اعتیاد چیست؟ و از کجا کمک بگیریم؟"
-      },
-      {
-        "a": "https://sbs-podcast.streamguys1.com/voice-of-health/20261019171754_387137-persian-ee983939-dfd4-44d9-9c0b-d88ffdc37cda.mp3?awCollectionId=voice-of-health&awGenre=Health&awEpisodeId=000001a1-52a5-d2b3-adad-73bd13630000&dur_cat=4",
-        "at": "2026-10-19T06:17:00Z",
-        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261020102752_073267-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
-        "t": "مراجعه به روان‌کاو؛ از کجا شروع کنیم؟ و چه انتظاراتی داشته باشیم؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T03:07:00Z",
+        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261228140808_825131-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
+        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/airport-invites-travellers-to-check-in-emotional-baggage/e8ef1k4d6",
+        "title": "«محل تحویل بار عاطفی»؛ ابتکار جالب یک فرودگاه در زمان تعطیلات"
+      },
       {
         "at": "2026-12-28T00:18:00Z",
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261228135235_803863-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
@@ -166138,12 +166144,6 @@
         "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261215191235_700766-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
         "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/a-test-that-could-save-your-life-why-cervical-cancer-screening-matters/uov30s01j",
         "title": "آزمایشی که می‌تواند جان شما را نجات دهد؛ چرا غربالگری سرطان دهانه رحم اهمیت دارد؟"
-      },
-      {
-        "at": "2026-12-07T00:02:00Z",
-        "i": "https://sbs-rss.streamguys1.com/voice-of-health/20261207110326_306506-sbs-podcasts-persian-health-3000x3000px-rtl.jpg",
-        "link": "https://www.sbs.com.au/language/persian/fa/podcast-episode/new-guidelines-to-help-australians-live-better-and-longer/pizq47se2",
-        "title": "دستورالعمل‌های جدید رژیم غذایی برای کمک به استرالیایی‌ها برای زندگی بهتر و طولانی‌تر"
       }
     ],
     "recent_30d": [
@@ -166158,7 +166158,7 @@
       4,
       6,
       3,
-      3
+      4
     ],
     "status": "active"
   },
