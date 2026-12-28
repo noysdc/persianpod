@@ -25,7 +25,6 @@ published: true
 .مهم‌ترین اخبار و اتفاقات بورسی هفته رو با رادیو آگاه دنبال کنید . . t.me/Agah_Yar
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت شانزدهم- افزایش سرمایه](https://podcasters.spotify.com/pod/show/radio-agah/episodes/--e1bko4o){:target="_blank" rel="noopener"}
 - [قسمت پانزدهم- صندوق زمرد](https://podcasters.spotify.com/pod/show/radio-agah/episodes/--e1bko23){:target="_blank" rel="noopener"}
 - [قسمت چهاردهم- پذیره نویسی تجلیح](https://podcasters.spotify.com/pod/show/radio-agah/episodes/--e1bko0b){:target="_blank" rel="noopener"}

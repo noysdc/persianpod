@@ -211,6 +211,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
   },
+  "hiat-slh": {
+    "error": "ValueError: no items in feed",
+    "rss": "https://rss.castbox.fm/everest/a25cc138dab341c591b93a34164460a4.xml"
+  },
   "hnr-jng": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/318"

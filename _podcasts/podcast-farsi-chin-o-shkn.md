@@ -26,10 +26,9 @@ published: true
 چین شکن زلفت چون نافه چین خوشبو
 
 ## تازه‌ترین قسمت‌ها
-
-- [عاشقی های سعدی](https://anchor.fm/e-a85/episodes/ep-e1jc93u){:target="_blank" rel="noopener"}
-- [بهار آرزو](https://anchor.fm/e-a85/episodes/ep-e1g0bhe){:target="_blank" rel="noopener"}
-- [عشق ما را دوست می دارد](https://anchor.fm/e-a85/episodes/ep-e1f374e){:target="_blank" rel="noopener"}
+- [عاشقی های سعدی](https://podcasters.spotify.com/pod/show/e-a85/episodes/ep-e1jc93u){:target="_blank" rel="noopener"}
+- [بهار آرزو](https://podcasters.spotify.com/pod/show/e-a85/episodes/ep-e1g0bhe){:target="_blank" rel="noopener"}
+- [بهارِ دل…کَش](https://podcasters.spotify.com/pod/show/e-a85/episodes/ep-e1ehtk6){:target="_blank" rel="noopener"}
 
 ---
 

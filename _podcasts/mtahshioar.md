@@ -27,10 +27,12 @@ published: true
 در پادکست متاهُشیوار به مفهوم و کاربردهای ذهن‌آگاهی یا مایندفولنس، شفقت‌ورزی، زندگی ارزش‌مدار و نکات خودمراقبتی می‌پردازیم. تهمتن چنین گفت کای بخردان هُشیوار و‌بیداردل موبدان الهه اکبری |کوچ ذهن‌آگاهی و توسعه فردی| آدرس صفحه اینستاگرام : https://instagram.com/metahoshivar آدرس ایمیل من: Akbari.coach@gmail.com #روانشناسی #کوچینگ #ذهن_آگاهی #توسعه_فردی
 
 ## تازه‌ترین قسمت‌ها
-
-- [‎افکارِ ما درست هستند یاغلط؟ قسمت دوازدهم Are our thoughts right or wrong?](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Are-our-thoughts-right-or-wrong-eqonid){:target="_blank" rel="noopener"}
-- [دهش و شفقت قسمت پانزدهم Donation and compassion](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Donation-and-compassion-e16aigj){:target="_blank" rel="noopener"}
-- [مواجه با شرایط چالش برانگیز قسمت چهاردهم Facing challenging situations](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Facing-challenging-situations-e13moa2){:target="_blank" rel="noopener"}
+- [‎افکارِ ما درست هستند یاغلط؟ \[قسمت دوازدهم\]
+ Are our thoughts right or wrong?](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Are-our-thoughts-right-or-wrong-eqonid){:target="_blank" rel="noopener"}
+- [دهش و شفقت \[قسمت پانزدهم\]
+Donation and compassion](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Donation-and-compassion-e16aigj){:target="_blank" rel="noopener"}
+- [مواجه با شرایط چالش برانگیز \[قسمت چهاردهم\]
+Facing challenging situations](https://podcasters.spotify.com/pod/show/ela-akbari/episodes/Facing-challenging-situations-e13moa2){:target="_blank" rel="noopener"}
 
 ---
 

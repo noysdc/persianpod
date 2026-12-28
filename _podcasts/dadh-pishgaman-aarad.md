@@ -27,7 +27,6 @@ published: true
 داده پیشگامان آراد
 
 ## تازه‌ترین قسمت‌ها
-
 - [داده پیشگامان اراد](https://shenoto.com/album/podcast/44428/%D8%AF%D8%A7%D8%AF%D9%87%20%D9%BE%DB%8C%D8%B4%DA%AF%D8%A7%D9%85%D8%A7%D9%86%20%D8%A7%D8%B1%D8%A7%D8%AF){:target="_blank" rel="noopener"}
 - [داده پیشگامان اراد](https://shenoto.com/album/podcast/44104/%D8%AF%D8%A7%D8%AF%D9%87%20%D9%BE%DB%8C%D8%B4%DA%AF%D8%A7%D9%85%D8%A7%D9%86%20%D8%A7%D8%B1%D8%A7%D8%AF){:target="_blank" rel="noopener"}
 - [داده پیشگامان اراد](https://shenoto.com/album/podcast/43656/%D8%AF%D8%A7%D8%AF%D9%87%20%D9%BE%DB%8C%D8%B4%DA%AF%D8%A7%D9%85%D8%A7%D9%86%20%D8%A7%D8%B1%D8%A7%D8%AF){:target="_blank" rel="noopener"}

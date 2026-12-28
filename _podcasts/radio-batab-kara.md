@@ -26,7 +26,6 @@ published: true
 در مجموعه اول از سری پادکست های رادیو باتاب کارا، قصد داریم ارکان و مولفه های اقتصاد ایران را به نحوی جذاب و البته کمی خودمانی شرح و آموزش دهیم. پس در هر قسمت از این مجموعه منتظر مطالب آموزشی و جذاب ما باشید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [!چالش های صادرات | اقتصاد در ایران](https://podcasters.spotify.com/pod/show/batabkara/episodes/ep-ehkdtb){:target="_blank" rel="noopener"}
 - [!اقتصاد بین‌االملل | اقتصاد در ایران](https://podcasters.spotify.com/pod/show/batabkara/episodes/ep-egmm2t){:target="_blank" rel="noopener"}
 - [!بخش کشاورزی | اقتصاد در ایران](https://podcasters.spotify.com/pod/show/batabkara/episodes/ep-efp4an){:target="_blank" rel="noopener"}

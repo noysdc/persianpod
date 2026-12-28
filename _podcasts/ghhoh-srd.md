@@ -26,10 +26,9 @@ published: true
 در ساعت 05:01 عصر یک روز زمستانی قصه ای شروع شد. لذتش مزه ی مربای انجیر مامان میداد، کم ولی‌عالی و رنجش به برندگی سوز زمستانی ساعت 05:01 عصر بی شال و دستکش بود .
 
 ## تازه‌ترین قسمت‌ها
-
-- [دکلمه خواب نویس -بابک دلیوند "Dream Writer "](https://anchor.fm/coldcafee/episodes/---Dream-Writer-e1ls1ne){:target="_blank" rel="noopener"}
-- [دکلمه : لذت ابتلا " کافر"- بابک دلیوند](https://anchor.fm/coldcafee/episodes/--e1j7krl){:target="_blank" rel="noopener"}
-- [I wanted be your Wale - میخواستم نهنگ تو باشم](https://anchor.fm/coldcafee/episodes/I-wanted-be-your-Wale---e1glkij){:target="_blank" rel="noopener"}
+- [درخت بوسه ها -بابک دلیوند](https://podcasters.spotify.com/pod/show/coldcafee/episodes/--e3aig9k){:target="_blank" rel="noopener"}
+- [بابک دلیوند - می ترسم](https://podcasters.spotify.com/pod/show/coldcafee/episodes/--e2iltuj){:target="_blank" rel="noopener"}
+- [وای اگر - بابک دلیوند](https://podcasters.spotify.com/pod/show/coldcafee/episodes/--e2hg5ul){:target="_blank" rel="noopener"}
 
 ---
 

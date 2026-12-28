@@ -25,10 +25,9 @@ published: true
 حضرت رسول الله (صلی الله علیه و آله): فرزند صالح گلی از گلهای بهشت است. إنّ الوَلدَ الصّالِحَ رَیحانَةٌ مِن رَیاحِینِ الجَنَّةِ
 
 ## تازه‌ترین قسمت‌ها
-
-- [دانلود کل قرآن کریم با صدای حنانه خلفی- تفکیک جزء جزء](https://reihaneha.ir/10511/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%da%a9%d9%84-%d9%82%d8%b1%d8%a2%d9%86-%da%a9%d8%b1%db%8c%d9%85-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d8%ad%d9%86%d8%a7%d9%86%d9%87-%d8%ae%d9%84%d9%81%db%8c/){:target="_blank" rel="noopener"}
-- [دانلود جزء ۳۰ قرآن کریم با صدای حنانه خلفی- تفکیک سوره به سوره](https://reihaneha.ir/8804/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%ac%d8%b2%d8%a1-30-%d9%82%d8%b1%d8%a2%d9%86-%da%a9%d8%b1%db%8c%d9%85-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d8%ad%d9%86%d8%a7%d9%86%d9%87-%d8%ae%d9%84%d9%81/){:target="_blank" rel="noopener"}
-- [دانلود صوت mp3 جزء ۳۰ با صدای احمد الطائی قاری نرم افزار اطفال قرآن](https://reihaneha.ir/8478/%d8%af%d8%a7%d9%86%d9%84%d9%88%d8%af-%d8%b5%d9%88%d8%aa-mp3-%d8%ac%d8%b2%d8%a1-30-%d8%a8%d8%a7-%d8%b5%d8%af%d8%a7%db%8c-%d8%a7%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%db%8c-%d9%82%d8%a7%d8%b1/){:target="_blank" rel="noopener"}
+- [ایجاد محبت اهل بیت علیهم السلام در قلب کودکان و نوجوانان](https://reihaneha.ir/8371/%d8%a7%db%8c%d8%ac%d8%a7%d8%af-%d9%85%d8%ad%d8%a8%d8%aa-%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa-%d8%b9%d9%84%db%8c%d9%87%d9%85-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85-%d8%af%d8%b1-%d9%82%d9%84%d8%a8-%da%a9/){:target="_blank" rel="noopener"}
+- [قواعد کلی حفظ قرآن کریم](https://reihaneha.ir/8362/%d9%82%d9%88%d8%a7%d8%b9%d8%af-%da%a9%d9%84%db%8c-%d8%ad%d9%81%d8%b8-%d9%82%d8%b1%d8%a2%d9%86-%da%a9%d8%b1%d9%8a%d9%85/){:target="_blank" rel="noopener"}
+- [نکاتی در رابطه با افزایش شیر مادر](https://reihaneha.ir/8259/%d9%86%da%a9%d8%a7%d8%aa%db%8c-%d8%af%d8%b1-%d8%b1%d8%a7%d8%a8%d8%b7%d9%87-%d8%a8%d8%a7-%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d8%b4%db%8c%d8%b1-%d9%85%d8%a7%d8%af%d8%b1/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 مدیر پادکست رسانه ای است که به موضوعات متنوع حوزه مدیریت سازمان ها می پردازد، ما را بشنوید و به دیگران توصیه کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست۱۴- هوش هیجانی، مزیتی رقابتی](https://podcasters.spotify.com/pod/show/modirpodcast/episodes/--e1csanl){:target="_blank" rel="noopener"}
 - [قسمت سیزدهم مدیرپادکست : قانون پارکینسون](https://podcasters.spotify.com/pod/show/modirpodcast/episodes/ep-e1bljcs){:target="_blank" rel="noopener"}
 - [قسمت 12 مدیرپادکست- اصل پیتر- Peter principle](https://podcasters.spotify.com/pod/show/modirpodcast/episodes/12------Peter-principle-e1a7v2c){:target="_blank" rel="noopener"}

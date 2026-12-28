@@ -27,7 +27,6 @@ published: true
 دنیای شاد، دنیای آگاهیِ، دنیای دوستیِ، دنیای سلامت روانِ؛ دنیای یاد گرفتنِ مهارتهای جدیدِ؛ دنیای شاد دنیای قصه است. عمیقاً باور دارم، وقتی دنیامون شاد و بدون جنگ میشه که بچه ها و بزرگترهامون شاد باشند و آگاه. یکی از بهترین راه های شادی و آگاهی هم قصه گفتن و قصه شنیدن هست. Instagram: @happy.child.happy.world YouTube: @happychildhappyworld
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل۲-قسمت۸: پنجَواسی](https://podcasters.spotify.com/pod/show/roja-andi/episodes/--e2tuk7g){:target="_blank" rel="noopener"}
 - [فصل۲-قسمت۷: قهرمان قدردانی](https://podcasters.spotify.com/pod/show/roja-andi/episodes/--e2s09ji){:target="_blank" rel="noopener"}
 - [فصل۲-قسمت۷: قهرمان قدردانی](https://podcasters.spotify.com/pod/show/roja-andi/episodes/--e2s09q6){:target="_blank" rel="noopener"}
