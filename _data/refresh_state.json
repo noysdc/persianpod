@@ -1484,6 +1484,12 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "behesht-startup-ha": {
+   "attempts": 0,
+   "error": "",
+   "last_run": "2026-12-28T10:22:19Z",
+   "result": "skipped"
+  },
   "bh-to-cht": {
    "attempts": 0,
    "block_hash": "45180fafe452bbd2",
@@ -3063,6 +3069,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "hnr-aintrnt": {
+   "attempts": 0,
+   "block_hash": "ea623b492d3f3ff6",
+   "error": "",
+   "fp": "3bbdc90ee00c4444",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "3 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: الگوریتمی، کدهای، سوزاندن، دستورالعملی",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "hogl": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "last_result": "fetch_error",
@@ -3923,6 +3940,17 @@
    "model": "gemini-3.5-flash-lite",
    "result": "fixed"
   },
+  "kpi-khor": {
+   "attempts": 0,
+   "block_hash": "26163bca0956ef4b",
+   "error": "",
+   "fp": "e2062f5a770f4c22",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "5 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: مقاطعی، استودیویی، کدها، این برنامه",
+   "model": "gemini-3.6-flash",
+   "result": "fixed"
+  },
   "krnr": {
    "attempts": 0,
    "block_hash": "2feea099ba153cfe",
@@ -4244,6 +4272,17 @@
    "last_run": "2026-12-23T10:56:32Z",
    "result": "skipped"
   },
+  "ktabhai-hmishh-baz": {
+   "attempts": 0,
+   "block_hash": "43a28aa2841612fb",
+   "error": "",
+   "fp": "da4443be6acf1d88",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: نبردها، رویارویی عشاق، این پادکست، درگیری و",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
   "ktabkhanh-i-saman": {
    "attempts": 0,
    "block_hash": "c46067df50a70a5d",
@@ -4338,6 +4377,15 @@
    "last_run": "2026-12-23T09:51:37Z",
    "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "result": "fetch_error"
+  },
+  "lbokst": {
+   "attempts": 0,
+   "error": "",
+   "fp": "7679c28098e7c48d",
+   "last_result": "held",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: خطای موقت (HTTP 503)؛ بازبینی 1 با gemini-3.8-flash: نا",
+   "result": "held"
   },
   "lern-deutsch-aalmani-iad-bgir": {
    "attempts": 0,
@@ -5060,6 +5108,17 @@
    "last_why": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
    "result": "fetch_error"
   },
+  "namh-hai-ji-aar-aar-talkin": {
+   "attempts": 0,
+   "block_hash": "5e09f99367eade0a",
+   "error": "",
+   "fp": "060c1798e48040fc",
+   "last_result": "updated",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "3 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1 با gemini-3.8-flash: ناموفق",
+   "model": "gemini-3.5-flash-lite",
+   "result": "updated"
+  },
   "nan-rozanh": {
    "attempts": 0,
    "block_hash": "424ffbf90b130469",
@@ -5280,6 +5339,17 @@
    "last_run": "2026-12-21T10:25:20Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 6 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 1)؛ 🧹 حذف خودکار جمله‌های دارای: دربیاورند",
    "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "nshr-al-khbar-alaghtsadi-aljzayri-alarbi": {
+   "attempts": 0,
+   "block_hash": "51913ebc481e3e6e",
+   "error": "",
+   "fp": "2330ac387b9ab073",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "4 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌های دارای: ازجمله، نزاع، واردکننده، منعکس، انتقادهای، هرروزه",
+   "model": "gemini-3.6-flash",
    "result": "fixed"
   },
   "nsim-ghsh-ha": {
@@ -5514,6 +5584,17 @@
    "last_run": "2026-12-19T08:33:02Z",
    "last_why": "5 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 8 ← 7)؛ بازبینی 2: رد شد (کوتاه‌تر یا بدتر از پیش‌نویس)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: بنشینیم، بیندیشند، دلس",
    "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
+  },
+  "papli": {
+   "attempts": 0,
+   "block_hash": "29fb5c76203b76b2",
+   "error": "",
+   "fp": "367b61de4e681fc6",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "2 بخش | مدل: gemini-3.6-flash | مراحل: gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد؛ بازبینی 1: رد شد (ساختار غیرمجاز در «از ماجراهای لپه و ",
+   "model": "gemini-3.6-flash",
    "result": "fixed"
   },
   "phzharh": {
@@ -6352,6 +6433,17 @@
    "last_why": "6 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: اعمال شد (موارد مشکوک 3 ← 2)؛ بازبینی 2: اعمال شد (موارد مشکوک 2 ← 0)",
    "model": "gemini-3.5-flash-lite",
    "result": "updated"
+  },
+  "podcast-hmrah": {
+   "attempts": 0,
+   "block_hash": "c0ed7a41bacb8ed2",
+   "error": "",
+   "fp": "66be45a0c64b409d",
+   "last_result": "fixed",
+   "last_run": "2026-12-28T10:22:19Z",
+   "last_why": "4 بخش | مدل: gemini-3.5-flash-lite | مراحل: بازبینی 1: رد شد (ساختار غیرمجاز در «جست‌وجوی مفهوم یگانگی در میان فرهنگ‌های جهان»)؛ پیش‌نویس ماند؛ 🧹 حذف خودکار جمله‌های دارای: وکنار، ورسوم، اقیانوسیه، مق",
+   "model": "gemini-3.5-flash-lite",
+   "result": "fixed"
   },
   "podcast-hsht-ktab-shrab-sphri": {
    "error": "پاسخی از مدل دریافت نشد؛ gemini-3.5-flash-lite: خطای موقت (HTTP 503)",
@@ -9451,6 +9543,12 @@
   }
  },
  "queue": [
+  "podcast-mstrmaind",
+  "podcast-trokazh",
+  "radio-bkt",
+  "s-sh-nghth",
+  "shhrdid",
+  "sndli",
   "mjmoah-padkst-hai-ornoj",
   "padnamh",
   "radio-azam",
