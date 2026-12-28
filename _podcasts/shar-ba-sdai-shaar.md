@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [احمد شاملو | گذراید این وطن دوباره وطن شود | ترجمه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/56ed2485-38c2-4c34-8311-94b5dde6cae1/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سیمین بهبهانی |  ای با تو درآمیخته چون جان تنم امشب](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/05c06d09-324a-435f-9a8a-1806d0530173/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [لایق شیرعلی | من و دریا](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6ae26e34-0c2b-4d89-aa7c-fbd3c9ef880f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مسعود فردمنش | مرد خدا](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/86c9fc49-4bb7-4196-a86a-64249723ac62/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شهریار | دلی شکسته و چنگی گسسته گیسویم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6d158014-9af8-4953-83b1-daaaa2f880a2/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
