@@ -33956,21 +33956,27 @@
     "status": "active"
   },
   "dastan-trsnak": {
-    "avg_gap_days": 45.0,
+    "avg_gap_days": 40.4,
     "avg_length": 22,
-    "episodes": 19,
-    "eps_365": 9,
-    "eps_90": 4,
+    "episodes": 20,
+    "eps_365": 10,
+    "eps_90": 5,
     "first_at": "2025-09-18",
     "first_year": 1404,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T11:48:22Z",
-    "last_link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/361b5f28-6196-411c-a522-ffccba7b9b7b",
-    "last_title": "EPISODE 18 – ROOM 404: LIVE STREAM",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T20:03:39Z",
+    "last_link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/60270592-f69b-4448-9725-0bc84e99162b",
+    "last_title": "EPISODE 19 – The Fourth Child 6",
     "max_length": 39,
-    "median_length": 18,
+    "median_length": 19,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://audio2.redcircle.com/episodes/60270592-f69b-4448-9725-0bc84e99162b/stream.mp3",
+        "at": "2026-12-28T20:03:39Z",
+        "i": "https://media.redcircle.com/images/2026/12/28/19/d04bd1c1-d45e-4260-80b8-6b3b7de81314_creepy_zone_ep19_cover_2000x2000.jpg",
+        "t": "EPISODE 19 – The Fourth Child 6"
+      },
       {
         "a": "https://audio2.redcircle.com/episodes/361b5f28-6196-411c-a522-ffccba7b9b7b/stream.mp3",
         "at": "2026-12-24T11:48:22Z",
@@ -34012,15 +34018,15 @@
         "at": "2026-07-20T20:37:12Z",
         "i": "https://media.redcircle.com/images/2026/9/15/11/8e84b02a-4900-4aa4-a8c9-b4051e2d67de_e12-childKiller.png",
         "t": "اپیزود 12 - Child Killer"
-      },
-      {
-        "a": "https://audio2.redcircle.com/episodes/c186e3bd-e508-4295-953d-0331ebf93ccd/stream.mp3",
-        "at": "2026-01-01T14:31:06Z",
-        "i": "https://media.redcircle.com/images/2026/9/15/11/3bf922bb-5ef2-4d42-8d85-d2f29b6ca030_e11.png",
-        "t": "اپیزود 11 - The Fourth Child 5"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T20:03:39Z",
+        "i": "https://media.redcircle.com/images/2026/12/28/19/d04bd1c1-d45e-4260-80b8-6b3b7de81314_creepy_zone_ep19_cover_2000x2000.jpg",
+        "link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/60270592-f69b-4448-9725-0bc84e99162b",
+        "title": "EPISODE 19 – The Fourth Child 6"
+      },
       {
         "at": "2026-12-24T11:48:22Z",
         "i": "https://media.redcircle.com/images/2026/12/24/11/a1bf348f-f403-4e46-89f7-3ad9da9ff2ed_episode_18-room_404__live_stream.jpg",
@@ -34032,12 +34038,6 @@
         "i": "https://media.redcircle.com/images/2026/11/30/14/c696322f-03ba-4516-bbc0-f6bcf5f79b59_17_creepy_zone__anniversary_at_the_hangout.jpg",
         "link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/5dd9ddc7-acc0-4ddd-a7eb-c9c19528d7c2",
         "title": "EPISODE 17 – Anniversary at the Hangout"
-      },
-      {
-        "at": "2026-11-25T18:45:24Z",
-        "i": "https://media.redcircle.com/images/2026/11/25/18/e40fe4f0-3196-4514-b8a0-29a35fe206d1_creepy_zone__dan_s_apologies.jpg",
-        "link": "https://redcircle.com/shows/3388813b-bb45-448b-9541-e9f7c4e63c2f/episodes/905da4b0-f4f5-4a91-be04-67f2258b42e3",
-        "title": "EPISODE 16 – Dan's Apologies"
       }
     ],
     "recent_30d": [
@@ -34052,7 +34052,7 @@
       0,
       0,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -183136,8 +183136,8 @@
       0,
       8,
       72,
-      89,
-      100,
+      90,
+      99,
       90,
       74,
       69,
