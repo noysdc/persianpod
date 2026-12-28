@@ -35,9 +35,17 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
+  "adaih-o-ziarat": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "https://www.zahra-media.ir/category/%d8%a7%d8%af%d8%b9%db%8c%d9%87-%d9%88-%d8%b2%db%8c%d8%a7%d8%b1%d8%a7%d8%aa/feed/"
+  },
   "adl-joian": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'adljooyan.com'. (_ssl.c:1011)>",
     "rss": "https://adljooyan.com/feed/podcast/"
+  },
+  "ahl-bit-a": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "https://www.zahra-media.ir/category/%da%a9%d9%84%db%8c%d9%be-%d9%88-%d9%85%d8%b3%d8%aa%d9%86%d8%af/%d8%a7%d9%87%d9%84-%d8%a8%db%8c%d8%aa%d8%b9/feed/"
   },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -199,17 +207,9 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/10b878fa0/podcast/rss"
   },
-  "ghsh-hai-fsghli-ha-archives": {
-    "error": "ParseError: junk after document element: line 2, column 0",
-    "rss": "https://someina.com/category/serial5/feed/"
-  },
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "ghsh-kodkanh-mtn-archives": {
-    "error": "ParseError: junk after document element: line 2, column 0",
-    "rss": "https://someina.com/category/%D9%82%D8%B5%D9%87-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87/feed/"
   },
   "hiat-slh": {
     "error": "ValueError: no items in feed",
@@ -395,6 +395,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
   },
+  "podcast-farsi-hlghh-hai-mfghodh": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://missedlinkspodcast.com/?feed=podcast"
+  },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
@@ -578,6 +582,10 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shar-o-ghsh-khoani": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
