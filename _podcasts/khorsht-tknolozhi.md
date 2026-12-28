@@ -27,9 +27,9 @@ published: true
 Khoresht-e Tech is a podcast in Persian about the world of tech. We discuss recently introduced gadgets or devices, the latest technical innovations, even the top viral videos hitting social media. Presented by Peyman Jamali, Executive Producer of SBS Persian and longtime tech nerd. - "خورشت تکنولوژی" یک پادکست هفتگی به زبان فارسی است. پادکستی که در آن از گجت ها یا ابزار تکنولوژیکی جدید گرفته تا نوآوری های جدید در جهان فن آوری و یا حتی ویدئوها و اخبار داغ در شبکه های اجتماعی می پردازیم.
 
 ## تازه‌ترین قسمت‌ها
+- [سم آلتمن در حال آماده کردن خانه‌اش برای روزهای بحرانی است؛ آیا ما باید نگران باشیم؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/sam-altman-is-adding-survival-features-to-his-home-should-that-worry-us/qyv3yqtu0){:target="_blank" rel="noopener"}
 - [از حمله هکرهای مجهز به هوش مصنوعی تا خداحافظی مدارس با عینک هوشمند؛ هفته پرخبر فناوری و دانش در استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/ai-fuelled-cyber-siege-a-year-of-the-teen-social-media-ban-smart-glasses-out-of-schools-australias-big-tech-and-science-week/splxxc49c){:target="_blank" rel="noopener"}
 - [شکست انسان از ربات؛ واقعا چه چیزی پشت موج حملات سایبری در استرالیاست؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/cheaper-faster-and-more-frequent-whats-really-behind-the-surge-in-cyberattacks-in-australia/3b1rizknh){:target="_blank" rel="noopener"}
-- [به کمک هوش مصنوعی، یک «آخرالزمان سایبری» در راه است؛ چطور آماده شویم؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/the-ai-cyber-apocalypse-is-coming-how-can-we-prepare/mpvootbt6){:target="_blank" rel="noopener"}
 
 ---
 
