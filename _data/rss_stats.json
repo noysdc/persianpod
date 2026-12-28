@@ -68637,10 +68637,10 @@
   },
   "khoansh-hai-gnjor": {
     "avg_gap_days": 0.2,
-    "episodes": 200,
-    "eps_365": 200,
-    "eps_90": 200,
-    "first_at": "2026-11-13",
+    "episodes": 199,
+    "eps_365": 199,
+    "eps_90": 199,
+    "first_at": "2026-11-14",
     "first_year": 1405,
     "last": "1405/10/07",
     "last_at": "2026-12-28T10:44:24Z",
@@ -68716,7 +68716,7 @@
       0,
       0,
       0,
-      82,
+      81,
       118
     ],
     "status": "active"
@@ -102879,8 +102879,8 @@
       0,
       0,
       0,
-      1,
-      1,
+      2,
+      0,
       0,
       0,
       0
@@ -177786,10 +177786,10 @@
     "status": "stopped"
   },
   "slh-dron": {
-    "avg_gap_days": 7.1,
+    "avg_gap_days": 7.2,
     "avg_length": 29,
     "episodes": 200,
-    "eps_365": 51,
+    "eps_365": 50,
     "eps_90": 8,
     "first_at": "2020-03-25",
     "first_year": 1399,
