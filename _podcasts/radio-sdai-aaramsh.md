@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨کتاب قلعه مالویل یکی از عمیقترین رمانهای آخرالزمانی جهان ⁩](https://www.spreaker.com/episode/ktab-ql-h-malwyl-yky-az-myqtryn-rmanhay-akhralzmany-jhan--77168558){:target="_blank" rel="noopener"}
 - [‎⁨رمانی که از چند خط کتاب مقدس، یک شاهکار جهانی ساخت / خیمه سرخ](https://www.spreaker.com/episode/rmany-kh-az-chnd-kht-ktab-mqds-yk-shahkar-jhany-sakht-khymh-srkh--77168158){:target="_blank" rel="noopener"}
 - [‎⁨خلاصه کتاب کمال ذهن / مشهورترین ایده های دکتر جو دیسپنزا در یک کتاب ⁩](https://www.spreaker.com/episode/khlash-ktab-kmal-dhhn-mshhwrtryn-aydh-hay-dktr-jw-dyspnza-dr-yk-ktab--77168132){:target="_blank" rel="noopener"}
-- [‎کتاب شفای زندگی اثر لوئیز هی /همه چی خوبه پس چرا من خوب نیستم؟⁩](https://www.spreaker.com/episode/ktab-shfay-zndgy-athr-lwyyz-hy-hmh-chy-khwbh-ps-chra-mn-khwb-nystm--77168105){:target="_blank" rel="noopener"}
 
 ---
 
