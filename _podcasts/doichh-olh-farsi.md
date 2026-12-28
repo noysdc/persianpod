@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [حملات به حقوق زنان در سراسر جهان شدت بی‌سابقه‌ای یافته است](https://www.dw.com/fa-ir/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%87-%D8%AD%D9%82%D9%88%D9%82-%D8%B2%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%D8%AC%D9%87%D8%A7%D9%86-%D8%B4%D8%AF%D8%AA-%D8%A8%DB%8C%E2%80%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87%E2%80%8C%D8%A7%DB%8C-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA/a-80308684?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [رکورد جدید صادرات تسلیحات آلمان؛ اسرائیل در میان ۱۰ خریدار اصلی](https://www.dw.com/fa-ir/%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A2%D9%84%D9%85%D8%A7%D9%86%D8%9B-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%DB%B1%DB%B0-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C/a-80305876?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [بقایی: مقام‌های آمریکایی حدود سه هفته پیش به ایران پیام فرستادند](https://www.dw.com/fa-ir/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%85%D9%82%D8%A7%D9%85%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%AD%D8%AF%D9%88%D8%AF-%D8%B3%D9%87-%D9%87%D9%81%D8%AA%D9%87-%D9%BE%DB%8C%D8%B4-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%BE%DB%8C%D8%A7%D9%85-%D9%81%D8%B1%D8%B3%D8%AA%D8%A7%D8%AF%D9%86%D8%AF/a-80305564?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [واکنش‌ها به حمله آمریکا به کوبا؛ ترامپ: فعلا حملات بیشتری در کار نیست](https://www.dw.com/fa-ir/%D9%88%D8%A7%DA%A9%D9%86%D8%B4%E2%80%8C%D9%87%D8%A7-%D8%A8%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7%D8%9B-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D9%81%D8%B9%D9%84%D8%A7-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA/a-80303918?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 
