@@ -29,7 +29,7 @@ published: true
 ## تازه‌ترین قسمت‌ها
 - [AMERIACAN SOCCER | داستان بطری آب دویست‌وپنجاه میلیون دلاری](https://shows.acast.com/business-stories-podcast/episodes/6b31691c6685b8be8d9d0334){:target="_blank" rel="noopener"}
 - [SHOT ON IPHONE | داستان کمپین شات آن آیفون اپل](https://shows.acast.com/business-stories-podcast/episodes/6b30c7f170827df2111455b5){:target="_blank" rel="noopener"}
-- [YouTube Project #3 | بیا جلوی دوربین؛ چطوری برای یوتوب ویدیو بگیریم؟](https://shows.acast.com/business-stories-podcast/episodes/6b2eafa56daa6281e8d8b6f7){:target="_blank" rel="noopener"}
+- [TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی](https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f){:target="_blank" rel="noopener"}
 
 ---
 
