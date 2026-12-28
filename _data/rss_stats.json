@@ -30639,21 +30639,27 @@
     "status": "active"
   },
   "darma-motioishn": {
-    "avg_gap_days": 9.0,
+    "avg_gap_days": 103.0,
     "avg_length": 3,
-    "episodes": 2,
-    "eps_365": 2,
-    "eps_90": 0,
+    "episodes": 3,
+    "eps_365": 3,
+    "eps_90": 1,
     "first_at": "2026-06-05",
     "first_year": 1405,
-    "last": "1405/03/24",
-    "last_at": "2026-06-14T10:35:42Z",
-    "last_link": "https://s3.castbox.fm/27/a0/b1/00de6e4f2abfdefacfc40733f8.mp3",
-    "last_title": "سخنی با مخاطبین دارما",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T10:15:29Z",
+    "last_link": "https://s3.castbox.fm/14/80/5a/9fbbac49a89a84c8a65d19cecf.mp3",
+    "last_title": "کتابخانه ی دارما",
     "max_length": 4,
     "median_length": 3,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/14/80/5a/9fbbac49a89a84c8a65d19cecf.mp3",
+        "at": "2026-12-28T10:15:29Z",
+        "i": "https://s3.castbox.fm/d8/ec/bf/3b020445138e48b2794d1eb776.jpg",
+        "t": "کتابخانه ی دارما"
+      },
       {
         "a": "https://s3.castbox.fm/27/a0/b1/00de6e4f2abfdefacfc40733f8.mp3",
         "at": "2026-06-14T10:35:42Z",
@@ -30668,6 +30674,12 @@
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T10:15:29Z",
+        "i": "https://s3.castbox.fm/d8/ec/bf/3b020445138e48b2794d1eb776.jpg",
+        "link": "https://s3.castbox.fm/14/80/5a/9fbbac49a89a84c8a65d19cecf.mp3",
+        "title": "کتابخانه ی دارما"
+      },
       {
         "at": "2026-06-14T10:35:42Z",
         "i": "https://s3.castbox.fm/ab/9d/58/b202f04f44ae3727ee1f925066.jpg",
@@ -30693,7 +30705,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "status": "active"
   },
@@ -124239,8 +124251,8 @@
       0,
       0,
       3,
-      5,
-      5,
+      6,
+      4,
       4,
       4,
       5,
@@ -140812,7 +140824,7 @@
     "last": "1405/09/28",
     "last_at": "2026-12-19T12:11:58Z",
     "last_link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3ujfkj",
-    "last_title": "رادیکال میم | ۱۶ | خواستگاری ( چخوف )",
+    "last_title": "نمایشنامه خواستگاری ( چخوف )",
     "max_length": 115,
     "median_length": 63,
     "min_length": 25,
@@ -140821,7 +140833,7 @@
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/131759187/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fdd560fea-e621-2238-f996-c8c906ec753f.mp3",
         "at": "2026-12-19T12:11:58Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1797682325989-73dd07f09a67c8.jpg",
-        "t": "رادیکال میم | ۱۶ | خواستگاری ( چخوف )"
+        "t": "نمایشنامه خواستگاری ( چخوف )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/131081790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F51599830-17ae-348b-7c7d-26c411fa8d16.mp3",
@@ -140833,37 +140845,37 @@
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/130258516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F310b7dff-2820-8ef1-7b2d-5d62cbce9346.mp3",
         "at": "2026-11-28T11:24:25Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1795864981986-fcaf3c8cbede68.jpg",
-        "t": "رادیکال میم | ۱۵ | آرامش از نوعی دیگر"
+        "t": "نمایشنامه آرامش از نوعی دیگر ( تام استوپارد )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/129174937/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F7c503900-0a95-8a5a-74c7-fd57fdc601cc.mp3",
         "at": "2026-11-10T08:08:52Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1794298137737-8ea4b9bbb1c13.jpg",
-        "t": "رادیکال میم | ۱۴ | قوی تر"
+        "t": "نمایشنامه قوی تر ( آگوست استریندبرگ )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/127658902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F260ca9d5-f40c-6b56-017f-f2929c88edad.mp3",
         "at": "2026-10-18T10:57:28Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1792321053874-0a902312dc227.jpg",
-        "t": "رادیکال میم | ۱۳ | در حضور باد"
+        "t": "نمایشنامه در حضور باد ( بهرام بیضایی )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/126784936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F8fb8270e-1e4e-e176-202a-4fd0ba3bc35f.mp3",
         "at": "2026-10-04T07:39:45Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1791099590378-fd34eee442378.jpg",
-        "t": "رادیکال میم | ۱۲ | کلفت ها"
+        "t": "نمایشنامه کلفت ها ( ژان ژنه )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/126019359/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-20%2F88d724da-4daf-4a06-cb7a-3e77f99f9adc.mp3",
         "at": "2026-09-20T07:29:24Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1789889332387-1c2a1c1ea6a64.jpg",
-        "t": "رادیکال میم | ۱۱ | بالابر غذا"
+        "t": "نمایشنامه بالابر غذا ( هارولد پینتر )"
       },
       {
         "a": "https://anchor.fm/s/10c1c09c8/podcast/play/125233210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-5%2F07811a11-daef-40ab-6195-0c4d32801a55.mp3",
         "at": "2026-09-05T06:55:18Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1788591509425-7df86e8186cd6.jpg",
-        "t": "رادیکال میم | 10 | تابوت عهد"
+        "t": "نمایشنامه تابوت عهد ( نیل لبیوت )"
       }
     ],
     "recent": [
@@ -140871,7 +140883,7 @@
         "at": "2026-12-19T12:11:58Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1797682325989-73dd07f09a67c8.jpg",
         "link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3ujfkj",
-        "title": "رادیکال میم | ۱۶ | خواستگاری ( چخوف )"
+        "title": "نمایشنامه خواستگاری ( چخوف )"
       },
       {
         "at": "2026-12-10T13:14:32Z",
@@ -140883,7 +140895,7 @@
         "at": "2026-11-28T11:24:25Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44881314/44881314-1795864981986-fcaf3c8cbede68.jpg",
         "link": "https://podcasters.spotify.com/pod/show/-39696/episodes/ep-e3t5m4k",
-        "title": "رادیکال میم | ۱۵ | آرامش از نوعی دیگر"
+        "title": "نمایشنامه آرامش از نوعی دیگر ( تام استوپارد )"
       }
     ],
     "recent_30d": [
