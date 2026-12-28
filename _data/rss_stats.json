@@ -114002,20 +114002,26 @@
   },
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
-    "avg_length": 27,
-    "episodes": 88,
-    "eps_365": 88,
-    "eps_90": 88,
+    "avg_length": 28,
+    "episodes": 89,
+    "eps_365": 89,
+    "eps_90": 89,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T19:38:04Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b31691c6685b8be8d9d0334",
-    "last_title": "AMERIACAN SOCCER | داستان بطری آب دویست‌وپنجاه میلیون دلاری",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T16:17:43Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b328ba7c96cb92e48079087",
+    "last_title": "VERIFIED CHECKMARK | داستان تیک آبی",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b328ba7c96cb92e48079087/media.mp3",
+        "at": "2026-12-28T16:17:43Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798474590089-5a2bedeb-5257-484a-abbf-1fc97038206a.jpeg",
+        "t": "VERIFIED CHECKMARK | داستان تیک آبی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b31691c6685b8be8d9d0334/media.mp3",
         "at": "2026-12-27T19:38:04Z",
@@ -114057,15 +114063,15 @@
         "at": "2026-12-20T16:03:38Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797782472805-5754b767-bcbd-4541-bc9f-aee954e45384.jpeg",
         "t": "DISNEY: 9 ACTS | نه پرده از والت دیزنی؛ میراث یک موش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b26044f5407415f7371ecbd/media.mp3",
-        "at": "2026-12-20T08:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797653368276-f6f0c076-225c-4268-b69f-55de66244fb3.jpeg",
-        "t": "TOYOTA | داستان کامل تویوتا؛ از ماشین بافندگی تا مهندسی یک امپراتوری"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T16:17:43Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798474590089-5a2bedeb-5257-484a-abbf-1fc97038206a.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b328ba7c96cb92e48079087",
+        "title": "VERIFIED CHECKMARK | داستان تیک آبی"
+      },
       {
         "at": "2026-12-27T19:38:04Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798400237301-e57073cb-8ca1-4ad3-b1f3-e31e423d3044.jpeg",
@@ -114077,12 +114083,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798358924512-a4cce3ee-69af-431f-b82e-dd5752669d77.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b30c7f170827df2111455b5",
         "title": "SHOT ON IPHONE | داستان کمپین شات آن آیفون اپل"
-      },
-      {
-        "at": "2026-12-23T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b29fd5361fd82b08605b92f",
-        "title": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
       }
     ],
     "recent_30d": [
@@ -114097,7 +114097,7 @@
       0,
       26,
       32,
-      30
+      31
     ],
     "status": "active"
   },
@@ -162700,8 +162700,8 @@
       18,
       30,
       18,
-      21,
-      36
+      22,
+      35
     ],
     "status": "active"
   },
@@ -178379,7 +178379,7 @@
       }
     ],
     "recent_30d": [
-      324,
+      308,
       88,
       0,
       0,
