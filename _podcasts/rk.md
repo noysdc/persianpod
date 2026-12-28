@@ -26,10 +26,9 @@ published: true
 تاک‌شوی «رک» گفت‌وگوهای صریح و بی‌تعارف یک روزنامه‌نگار از شخصیت‌های مختلف هنری تا سیاسی-اجتماعی است. در این پادکست محمدرضا یزدان‌پرست به گفت‌وگوی رک با چهره‌ها می‌نشیند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [گفت‌وگو با مهدی فخیم‌زاده | از آسمان سنگ هم ببارد، از ایران نمی‌روم!](https://forthright.podbean.com){:target="_blank" rel="noopener"}
-- [محمد معتمدی: در این سال‌ها بارها روح و روانم ترور شد](https://forthright.podbean.com){:target="_blank" rel="noopener"}
-- [ابتذال، ملیت خاصی نمی‌شناسد](https://forthright.podbean.com){:target="_blank" rel="noopener"}
+- [گفت‌وگو با مهدی فخیم‌زاده | از آسمان سنگ هم ببارد، از ایران نمی‌روم!](https://www.audiya.pub/episode/cmhw5rh3w0091afyu7pqou353){:target="_blank" rel="noopener"}
+- [محمد معتمدی: در این سال‌ها بارها روح و روانم ترور شد](https://www.audiya.pub/episode/cmhw5rt2v0095afyum92hsint){:target="_blank" rel="noopener"}
+- [ابتذال، ملیت خاصی نمی‌شناسد](https://www.audiya.pub/episode/cmhw5riw80093afyutgd3rqwj){:target="_blank" rel="noopener"}
 
 ---
 

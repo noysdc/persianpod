@@ -26,7 +26,6 @@ published: true
 اگه همینو پادکست کنی میدونی چقدر گوش میدن...؟
 
 ## تازه‌ترین قسمت‌ها
-
 - [Episode 14 - آدما نامرد شدن؟](https://podcasters.spotify.com/pod/show/agehamino/episodes/Episode-14---e30sh6j){:target="_blank" rel="noopener"}
 - [Episode 13 - ایران چقدر عوض شده؟](https://podcasters.spotify.com/pod/show/agehamino/episodes/Episode-13---e30sh4d){:target="_blank" rel="noopener"}
 - [Episode 12 - پول مهم ترین چیزه؟](https://podcasters.spotify.com/pod/show/agehamino/episodes/Episode-12---e30sh0f){:target="_blank" rel="noopener"}

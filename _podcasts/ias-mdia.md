@@ -25,7 +25,6 @@ published: true
 مرجع سخنرانی مذهبی
 
 ## تازه‌ترین قسمت‌ها
-
 - [رفیعی – راه های یافتن عیوب نفس](https://yme.ir/2018/07/27/rafiei-rah-haye-yaftane-oyube-nafs.html){:target="_blank" rel="noopener"}
 - [رفیعی – خود شناسی](https://yme.ir/2018/07/27/rafiei-khod-shenasi.html){:target="_blank" rel="noopener"}
 - [رفیعی – اصلاح گری](https://yme.ir/2018/07/27/rafiei-eslah-gari.html){:target="_blank" rel="noopener"}

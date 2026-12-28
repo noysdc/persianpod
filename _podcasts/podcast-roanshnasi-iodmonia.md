@@ -27,7 +27,6 @@ published: true
 یودمونیا، در مسیر شکوفایی پادکست یودمونیا، پادکستی با درون مایه روانشناسی، فلسفه و توسعه فردیه که به دنبال بهتر کردن تدریجی زندگی و رسیدن به نقطه شکوفایی تمام پتانسیل هاست. آیدی کانال ما در تلگرام: @Eudemoniapodcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [یودمونیا - پادزهری برای ناامیدی](https://podcasters.spotify.com/pod/show/arash101/episodes/--e32uph3){:target="_blank" rel="noopener"}
 - [یودمونیا - تنها مسئله فلسفی](https://podcasters.spotify.com/pod/show/arash101/episodes/--e32jpuc){:target="_blank" rel="noopener"}
 - [یودمونیا- پلی به آینده](https://podcasters.spotify.com/pod/show/arash101/episodes/--e328s0r){:target="_blank" rel="noopener"}

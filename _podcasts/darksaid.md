@@ -28,10 +28,9 @@ published: true
 ..به دارکساید خوش اومدید..توی این پادکست ما سعی داریم هر بار یه ماجرای واقعی رو از منابع معتبر به فارسی ترجمه و برای شما تعریف کنیم..پس اگه طرفدار داستان های واقعی و هیجان انگیز هستین دارکساید رو دنبال کنید..دارکساید کاری است از انجمن کلاغ ها..سپاس از همراهی شما.www.darksidep.com ......https://instagram.com/darksidepdcast
 
 ## تازه‌ترین قسمت‌ها
-
-- [غیر ممکن - قسمت دوم - هرج و مرج](https://shows.acast.com/darksidepodcast/episodes/695d932e64fe6d212789ea8c){:target="_blank" rel="noopener"}
-- [غیر ممکن - قسمت اول - گاو صندوق](https://shows.acast.com/darksidepodcast/episodes/69544955a340b61dd666f8b0){:target="_blank" rel="noopener"}
-- [بانی و کلاید - قسمت دوم - تا پای جان](https://shows.acast.com/darksidepodcast/episodes/69420a8a80257c9e3578df86){:target="_blank" rel="noopener"}
+- [چت روم - قسمت دوم - MI6](https://shows.acast.com/darksidepodcast/episodes/chatroom02){:target="_blank" rel="noopener"}
+- [چت روم - قسمت اول - ASL plz](https://shows.acast.com/darksidepodcast/episodes/asl-plz){:target="_blank" rel="noopener"}
+- [اتاق شماره 348 - قسمت دوم - احضار](https://shows.acast.com/darksidepodcast/episodes/room348p02){:target="_blank" rel="noopener"}
 
 ---
 

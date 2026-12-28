@@ -26,7 +26,6 @@ published: true
 تلاشی برای فراموش نکردن، برای روایت قصه‌های کمتر شنیده شده، برای شنیدن ماجراهای پرفراز و نشیب فرزندان ایران؛ با تاکید بر سرگذشت گروه‌ها، انجمن‌ها و سازمان‌های ایرانی
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت پانزدهم- که ره تاریک و لغزان است؛ جبهه ملی اول](https://shows.acast.com/radio-nesyan-or-rdo-nsn/episodes/6a85e2175c9c346c638c4985){:target="_blank" rel="noopener"}
 - [قسمت چهاردهم - تن می‌زنی از تسلیم؛ مروری بر آنچه گذشت](https://shows.acast.com/radio-nesyan-or-rdo-nsn/episodes/69a04d72d15b2c2a129bff13){:target="_blank" rel="noopener"}
 - [قسمت سیزدهم- ای جوانان مگذارید که ایران برود؛ انجمن مخدرات وطن](https://shows.acast.com/radio-nesyan-or-rdo-nsn/episodes/67cb04bb22c74795c3537880){:target="_blank" rel="noopener"}

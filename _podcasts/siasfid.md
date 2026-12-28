@@ -26,7 +26,6 @@ published: true
 ما در این پادکست روی فرکانسی سیاه با طول موجی سفید راجع به مسائل مختلف حرف می‌زنیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۷ - رفاقت](https://podcasters.spotify.com/pod/show/siasefidpodcast/episodes/--e1l459q){:target="_blank" rel="noopener"}
 - [اپیزود ۱۶ - دهه ی بیست سالگی](https://podcasters.spotify.com/pod/show/siasefidpodcast/episodes/--e1hll8l){:target="_blank" rel="noopener"}
 - [اپیزود ۱۵ - دو سال با کرونا](https://podcasters.spotify.com/pod/show/siasefidpodcast/episodes/--e1drprj){:target="_blank" rel="noopener"}

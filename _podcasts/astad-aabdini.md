@@ -25,10 +25,9 @@ published: true
 مجموعه سخنرانی استاد عابدینی
 
 ## تازه‌ترین قسمت‌ها
-
-- 15-حمد جلسه ششم
-- 14-حمد جلسه پنجم
-- 13-حمد جلسه چهارم
+- [15-حمد جلسه ششم](https://s3.castbox.fm/28/f8/d4/e5ffe944d7a4806c69eb9ff483.mp3){:target="_blank" rel="noopener"}
+- [14-حمد جلسه پنجم](https://s3.castbox.fm/f4/21/13/808c9e4276a427283a56ce7b66.mp3){:target="_blank" rel="noopener"}
+- [13-حمد جلسه چهارم](https://s3.castbox.fm/37/d2/e3/7201184c398ef929cf2d1e4bc5.mp3){:target="_blank" rel="noopener"}
 
 ---
 

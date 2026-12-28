@@ -25,10 +25,9 @@ published: true
 سلام. پادکست رفتار جایی هست که باهم در مورد مطالب علمی در زمینه روانشناسی، توسعه فردی و کسب و کار صحبت می کنم.من در پادکست صحبت می کنم و شما در کامنت ها !امیدوارم این پادکست بتونه به شما در افزایش عملکردتون کمک کنه.میدونم دنیای شلوغی شده و سرتون هم حسابی شلوغ! ولی پیام شما باعث میشه بتونیم پادکست رو ادامه بدیم. پس یه پیام مهمونم کنید!سایت: پادکست رفتار با محمدجواد راشدی
 
 ## تازه‌ترین قسمت‌ها
-
-- [14- تقویت حافظه ی واقعی](https://shows.acast.com/raftar/episodes/14){:target="_blank" rel="noopener"}
-- [13- حسادت کن! قدرت پنهان حسادت](https://shows.acast.com/raftar/episodes/13){:target="_blank" rel="noopener"}
-- [12- احساس جا موندن از بقیه (مصاحبه با همسر)](https://shows.acast.com/raftar/episodes/12){:target="_blank" rel="noopener"}
+- [موقت فوری! سه ماه آخر سال رو از دست نده](https://shows.acast.com/raftar/episodes/tempwintersummit){:target="_blank" rel="noopener"}
+- [18- چطور هفته‌ای یک کتاب بخونیم؟](https://shows.acast.com/raftar/episodes/18){:target="_blank" rel="noopener"}
+- [17 - چطور حرفه‌ای پادکست گوش بدیم؟](https://shows.acast.com/raftar/episodes/17){:target="_blank" rel="noopener"}
 
 ---
 

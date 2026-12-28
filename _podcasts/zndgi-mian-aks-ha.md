@@ -26,7 +26,6 @@ published: true
 مهشید مهاجر از تجربه‌های عکاسی و ویدیوگرافی با شما حرف می‌زنه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [مخصوص عکاس‌ها 📸](https://podcasters.spotify.com/pod/show/mahshid-mohajer/episodes/ep-e1qnpt3){:target="_blank" rel="noopener"}
 - [اصول موفقیت در یوتیوب](https://podcasters.spotify.com/pod/show/mahshid-mohajer/episodes/ep-e1qek4g){:target="_blank" rel="noopener"}
 - [تلگرام برای بیزنس شما](https://podcasters.spotify.com/pod/show/mahshid-mohajer/episodes/ep-e1q62dm){:target="_blank" rel="noopener"}
