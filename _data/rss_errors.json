@@ -100,7 +100,7 @@
     "rss": "https://doodoops.com/category/beats/feed/"
   },
   "baigani-ha-fail-hai-soti": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://ehsannasiri.com/category/podcast/feed/"
   },
   "baigani-ha-mdia": {
@@ -534,6 +534,10 @@
   "radio-pln-zi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/218"
+  },
+  "radio-starh-radio-setare": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.radiosetare.com/feed/podcast/radiosetare/"
   },
   "radio-tion": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
