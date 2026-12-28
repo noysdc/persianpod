@@ -26,7 +26,6 @@ published: true
 اعضا و روند کار پادکست صندلی گوینده بخش هنر بصری : مائده نعمت زاده طراحی هویت بصری: آرمینا مافی، مائده نعمت زاده اینستاگرام : @chair_podcast توییتر : @chair_podcast
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود شانزدهم / مینی مالیسم](https://www.spreaker.com/episode/apyzwd-shanzdhm-myny-malysm--66114436){:target="_blank" rel="noopener"}
 - [اپیزود پانزدهم / پاپ آرت](https://www.spreaker.com/episode/apyzwd-panzdhm-pap-art--65782716){:target="_blank" rel="noopener"}
 - [اپیزود چهاردهم / اکسپرسیونیسم انتزاعی](https://www.spreaker.com/episode/apyzwd-chhardhm-aksprsywnysm-antza-y--65260921){:target="_blank" rel="noopener"}

@@ -25,7 +25,6 @@ published: true
 پادکست انجمن علمی علوم آزمایشگاهی علوم پزشکی وارستگان
 
 ## تازه‌ترین قسمت‌ها
-
 - [اهدای خون](https://podcasters.spotify.com/pod/show/labocast/episodes/ep-e27dg2j){:target="_blank" rel="noopener"}
 - [Men's health | سلامت مردان](https://podcasters.spotify.com/pod/show/labocast/episodes/Mens-health-e21ummo){:target="_blank" rel="noopener"}
 - [Autism](https://podcasters.spotify.com/pod/show/labocast/episodes/Autism-e21uj0o){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 إحاطتك اليومية عن الاقتصاد الجزائري صوتياً. أخبار وتحليلات واتجاهات في 5-10 دقائق.
 
 ## تازه‌ترین قسمت‌ها
-
 - [ترامب يهاجم الاحتياطي الفيدرالي ويهدد كوبا](https://tinhinan.net/podcast.html?episode=6b32181c150f3e6081642c8a){:target="_blank" rel="noopener"}
 - [أحمد عطاف يتصادم مع طوغو على صفقات سونلغاز](https://tinhinan.net/podcast.html?episode=6b30c683150f3e608163f7af){:target="_blank" rel="noopener"}
 - [الجزائر تواجه فقاعة طاقة بسبب حرب إيران والصراع الأوكراني](https://tinhinan.net/podcast.html?episode=6b2f74fd150f3e608163bda2){:target="_blank" rel="noopener"}

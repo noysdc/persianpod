@@ -26,10 +26,9 @@ published: true
 در پادکست تروکاژ به بررسی مسائل مربوط به سینما، فیلم و سریال و انیمیشن میپردازیم 📽️ در تمامی اپلیکیشن‌های پادکچر میتونید به ما گوش بدید 🎙️
 
 ## تازه‌ترین قسمت‌ها
-
 - [بررسی زندگی و آثار تیم برتون(قسمت اول)](https://podcasters.spotify.com/pod/show/trucagepodcast/episodes/ep-e28v06b){:target="_blank" rel="noopener"}
-- [فرندز، خنده‌دار یا بی‌مزه؟ (بررسی ۴ سیتکام محبوب)](https://podcasters.spotify.com/pod/show/trucagepodcast/episodes/ep-e27mpl9){:target="_blank" rel="noopener"}
-- [بررسی انیمیشن پینوکیو اثر گیرمو دل تورو](https://podcasters.spotify.com/pod/show/trucage-film/episodes/ep-e268rm6){:target="_blank" rel="noopener"}
+- [بررسی انیمیشن پینوکیو اثر گیرمو دل تورو](https://podcasters.spotify.com/pod/show/trucagepodcast/episodes/ep-e268rm6){:target="_blank" rel="noopener"}
+- [لطفاً دستامو بگیر!](https://podcasters.spotify.com/pod/show/trucagepodcast/episodes/ep-e261f87){:target="_blank" rel="noopener"}
 
 ---
 

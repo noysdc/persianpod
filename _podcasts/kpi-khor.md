@@ -27,10 +27,9 @@ published: true
 بازی‌ها میان و میرن، بعضیاشون جاودانه میشن، سال‌ها درموردشون صحبت میشه، طرفدارهایی پیدا می‌کنن که اونا رو بخشی از هویت خودشون می‌دونن و واقعا عاشقشن؛ بعضی وقت‌ها ولی، صرفا فراموش می‌شن، اسم‌هایی از گذشته که تو یه متن به چشمتون خوردن، یا بازی‌هایی اونقدر معمولی، که بین بهترین‌ها و بدترین‌ها گم می‌شن! بچه‌های کپی‌خور به این گروه دومی علاقه‌مندن. هر هفته بردیا و آرین ضمن بررسی مهم‌ترین خبرهای روز، یک بازی فراموش‌شده رو هم انتخاب، بازی، و درموردش بحث و گفتگو می‌کنن. پس، اگر دوست دارید هم از اخبار روز باخبر باشین و هم پلی به گذشته بزنین، باهاشون همراه باشید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [سقوط عظیم ویدئوگیم در 1983](https://shenoto.com/album/podcast/265857/%D8%B3%D9%82%D9%88%D8%B7%20%D8%B9%D8%B8%DB%8C%D9%85%20%D9%88%DB%8C%D8%AF%D8%A6%D9%88%DA%AF%DB%8C%D9%85%20%D8%AF%D8%B1%201983){:target="_blank" rel="noopener"}
-- [ماجرای شکست کانکورد از زبان کارمندان سونی](https://shenoto.com/album/podcast/263194/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%20%D8%B4%DA%A9%D8%B3%D8%AA%20%DA%A9%D8%A7%D9%86%DA%A9%D9%88%D8%B1%D8%AF%20%D8%A7%D8%B2%20%D8%B2%D8%A8%D8%A7%D9%86%20%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86%20%D8%B3%D9%88%D9%86%DB%8C){:target="_blank" rel="noopener"}
-- [کنسول‌های شکست‌خورده](https://shenoto.com/album/podcast/262718/%DA%A9%D9%86%D8%B3%D9%88%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%B4%DA%A9%D8%B3%D8%AA%E2%80%8C%D8%AE%D9%88%D8%B1%D8%AF%D9%87){:target="_blank" rel="noopener"}
+- [Lego Batman: Legacy of the Dark Knight](https://shenoto.com/album/podcast/1790946/Lego%20Batman:%20Legacy%20of%20the%20Dark%20Knight){:target="_blank" rel="noopener"}
+- [استودیوی تل‌تیل: پدیده‌ای که بخاطر غرور یک مرد نابود شد](https://shenoto.com/album/podcast/1790945/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C%20%D8%AA%D9%84%E2%80%8C%D8%AA%DB%8C%D9%84:%20%D9%BE%D8%AF%DB%8C%D8%AF%D9%87%E2%80%8C%D8%A7%DB%8C%20%DA%A9%D9%87%20%D8%A8%D8%AE%D8%A7%D8%B7%D8%B1%20%D8%BA%D8%B1%D9%88%D8%B1%20%DB%8C%DA%A9%20%D9%85%D8%B1%D8%AF%20%D9%86%D8%A7%D8%A8%D9%88%D8%AF%20%D8%B4%D8%AF){:target="_blank" rel="noopener"}
+- [Mixtape](https://shenoto.com/album/podcast/1790944/Mixtape){:target="_blank" rel="noopener"}
 
 ---
 

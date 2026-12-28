@@ -26,7 +26,6 @@ published: true
 مطالبی مفید برای افزایش دانش ما از زبان کسب و کارها
 
 ## تازه‌ترین قسمت‌ها
-
 - [دلایل اهمیت نصب سایبان تبلیغاتی](https://shahrdid.com/){:target="_blank" rel="noopener"}
 - [معرفی سایبان های پنجره](https://shahrdid.com/){:target="_blank" rel="noopener"}
 - [انواع سایبان برای استخر رو باز](https://shahrdid.com/){:target="_blank" rel="noopener"}

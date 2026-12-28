@@ -26,7 +26,6 @@ published: true
 پاپَلی دنیایی از قصه‌ها، لالایی‌ها و روایت‌هاست؛ از داستان‌های کودکانه تا افسانه‌ها و روایت‌های زندگی. جایی برای شنیدن، خیال‌پردازی و لذت بردن، چه کودک باشید چه بزرگسال. (پاپَلی در گویش جنوبی به معنای بادبادک است.) - Papali is a world of stories, lullabies, and tales — from children’s stories to timeless legends and life narratives. A place to listen, imagine, and enjoy — whether you’re a child or an adult. (Papali means “kite” in the southern dialect.)
 
 ## تازه‌ترین قسمت‌ها
-
 - [سیزده به در](https://podcasters.spotify.com/pod/show/mojtaba-bahmani3/episodes/ep-e377jpg){:target="_blank" rel="noopener"}
 - [عیدی گرفتن](https://podcasters.spotify.com/pod/show/mojtaba-bahmani3/episodes/ep-e377jnr){:target="_blank" rel="noopener"}
 - [هفت سین](https://podcasters.spotify.com/pod/show/mojtaba-bahmani3/episodes/ep-e377j5t){:target="_blank" rel="noopener"}

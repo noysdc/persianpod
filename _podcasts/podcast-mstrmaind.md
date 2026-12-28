@@ -26,7 +26,6 @@ published: true
 تو مسترمایند اطلاعاتمون رو بالا میبریم
 
 ## تازه‌ترین قسمت‌ها
-
 - [سلطان موز](https://podcasters.spotify.com/pod/show/aysan3/episodes/ep-e2cphlt){:target="_blank" rel="noopener"}
 - [فرار از زندان با سوپ](https://podcasters.spotify.com/pod/show/aysan3/episodes/ep-e2bg0an){:target="_blank" rel="noopener"}
 - [منطقه خواب](https://podcasters.spotify.com/pod/show/aysan3/episodes/ep-e258ife){:target="_blank" rel="noopener"}

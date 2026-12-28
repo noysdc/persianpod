@@ -26,7 +26,6 @@ published: true
 پادکست کتاب‌های همیشه‌باز قصد دارد تجربه خواندن کتابهای کلاسیک را با شما به اشتراک بگذارد. کتاب‌های همیشه‌باز سه‌شنبه‌ها یک هفته درمیان منتشر می شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود شانزدهم: سرود سیزدهم - خیز ترواییان به سوی کشتی ها](https://everlastingbooks.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b4%d8%a7%d9%86%d8%b2%d8%af%d9%87%d9%85/){:target="_blank" rel="noopener"}
 - [اپیزود پانزدهم: سرود دوازدهم - فتح دروازه](https://everlastingbooks.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d9%be%d8%a7%d9%86%d8%b2%d8%af%d9%87%d9%85%d8%b3%d8%b1%d9%88%d8%af%d8%af%d9%88%d8%a7%d8%b2%d8%af%d9%87%d9%85/){:target="_blank" rel="noopener"}
 - [اپیزود چهاردهم: سرود یازدهم - افول قهرمانان](https://everlastingbooks.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%da%86%d9%87%d8%a7%d8%b1%d8%af%d9%87%d9%85%d8%b3%d8%b1%d9%88%d8%af%d8%af%d9%88%d8%a7%d8%b2%d8%af%d9%87%d9%85/){:target="_blank" rel="noopener"}
