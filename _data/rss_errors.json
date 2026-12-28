@@ -39,6 +39,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'adljooyan.com'. (_ssl.c:1011)>",
     "rss": "https://adljooyan.com/feed/podcast/"
   },
+  "ahsan-ashrfi": {
+    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
+    "rss": "http://shamsrumi.com/author/admin3/feed"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -279,6 +283,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
   },
+  "lessons-from-imam-ali-s-nahjol-balaqeh-drshayi-az-nhj": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "http://bazargan.com/abdolali/MP3/nahjolbalaqeh.rss"
+  },
   "lili-o-kami": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
@@ -366,6 +374,10 @@
   "padnamh": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/podnameh/feed/"
+  },
+  "partovee-az-quran-with-abdolali-bazargan-prtoi-az-ghraan-ba": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "http://bazargan.com/abdolali/MP3/podcast.rss"
   },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
