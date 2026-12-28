@@ -162609,19 +162609,25 @@
   "rman-tik": {
     "avg_gap_days": 1.1,
     "avg_length": 21,
-    "episodes": 122,
-    "eps_365": 122,
-    "eps_90": 74,
+    "episodes": 123,
+    "eps_365": 123,
+    "eps_90": 75,
     "first_at": "2026-08-20",
     "first_year": 1405,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T13:24:00Z",
-    "last_link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/99139926-de07-414f-b96d-968f3cf8f8d1/play.mp3?v=1",
-    "last_title": "این کتاب منو یاد تو انداخت بخش بیست و هشتم",
+    "last": "1405/10/07",
+    "last_at": "2026-12-28T13:55:40Z",
+    "last_link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/4a7321aa-3817-4610-8529-c5f25898deee/play.mp3?v=1",
+    "last_title": "این کتاب منو یاد تو انداخت بخش بیست و نهم",
     "max_length": 32,
     "median_length": 21,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/4a7321aa-3817-4610-8529-c5f25898deee/play.mp3?v=1",
+        "at": "2026-12-28T13:55:40Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/4a7321aa-3817-4610-8529-c5f25898deee/artwork.jpg?v=1",
+        "t": "این کتاب منو یاد تو انداخت بخش بیست و نهم"
+      },
       {
         "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/99139926-de07-414f-b96d-968f3cf8f8d1/play.mp3?v=1",
         "at": "2026-12-27T13:24:00Z",
@@ -162663,15 +162669,15 @@
         "at": "2026-12-22T13:01:52Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/d9f1fe40-06fc-4d16-a2fd-e06edf787ec9/artwork.jpg?v=1",
         "t": "این کتاب منو یاد تو انداخت - بخش بیست ودوم"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/dbd2e350-d348-4928-b431-86904d6f54d2/play.mp3?v=1",
-        "at": "2026-12-22T11:09:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/dbd2e350-d348-4928-b431-86904d6f54d2/artwork.jpg?v=1",
-        "t": "این کتاب منو یاد تو می ندازه - بخش بیست و یکم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-28T13:55:40Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/4a7321aa-3817-4610-8529-c5f25898deee/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/4a7321aa-3817-4610-8529-c5f25898deee/play.mp3?v=1",
+        "title": "این کتاب منو یاد تو انداخت بخش بیست و نهم"
+      },
       {
         "at": "2026-12-27T13:24:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/99139926-de07-414f-b96d-968f3cf8f8d1/artwork.jpg?v=1",
@@ -162683,12 +162689,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/e37d1d3c-a2c7-45e2-a061-24733f963016/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/e37d1d3c-a2c7-45e2-a061-24733f963016/play.mp3?v=1",
         "title": "این کتاب منو یاد تو انداخت - بخش بیست و هفتم"
-      },
-      {
-        "at": "2026-12-25T16:05:00Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/dc728eff-6594-4b4f-a52b-e81a7032db65/episodes/ff0df72d-0068-4d5d-bcb8-c2d371e998de/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/dc728eff-6594-4b4f-a52b-e81a7032db65/episode/ff0df72d-0068-4d5d-bcb8-c2d371e998de/play.mp3?v=1",
-        "title": "ین کتاب منو یاد تو انداخت - بخش بیست و ششم"
       }
     ],
     "recent_30d": [
@@ -162703,7 +162703,7 @@
       30,
       18,
       21,
-      35
+      36
     ],
     "status": "active"
   },
@@ -171411,8 +171411,8 @@
       0,
       0,
       0,
-      5,
-      33,
+      6,
+      32,
       19,
       19,
       25,
@@ -172868,8 +172868,8 @@
       0,
       2,
       1,
-      1,
       2,
+      1,
       1,
       2,
       2,
@@ -178381,7 +178381,7 @@
       }
     ],
     "recent_30d": [
-      385,
+      360,
       88,
       0,
       0,
