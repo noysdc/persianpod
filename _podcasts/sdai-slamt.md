@@ -27,9 +27,9 @@ published: true
 «صدای سلامت» سری پادکست های جدید اس بی اس فارسی است. در این مجموعه ما با پزشکان عمومی و متخصصان پزشکی در مورد موضوعات مختلف بهداشتی و سلامت گفتگو می کنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [«محل تحویل بار عاطفی»؛ ابتکار جالب یک فرودگاه در زمان تعطیلات](https://www.sbs.com.au/language/persian/fa/podcast-episode/airport-invites-travellers-to-check-in-emotional-baggage/e8ef1k4d6){:target="_blank" rel="noopener"}
+- [تحقیقات سرطان؛ از امید به درمان تا نجات جان بیماران](https://www.sbs.com.au/language/persian/fa/podcast-episode/cancer-research-early-detection-and-better-treatments/x34gjekix){:target="_blank" rel="noopener"}
 - [آزمایشی که می‌تواند جان شما را نجات دهد؛ چرا غربالگری سرطان دهانه رحم اهمیت دارد؟](https://www.sbs.com.au/language/persian/fa/podcast-episode/a-test-that-could-save-your-life-why-cervical-cancer-screening-matters/uov30s01j){:target="_blank" rel="noopener"}
-- [دستورالعمل‌های جدید رژیم غذایی برای کمک به استرالیایی‌ها برای زندگی بهتر و طولانی‌تر](https://www.sbs.com.au/language/persian/fa/podcast-episode/new-guidelines-to-help-australians-live-better-and-longer/pizq47se2){:target="_blank" rel="noopener"}
-- [بهروزآقاجانلو با نوآوری در فناوری شنوایی، جایزه فلوری را از آن خود کرد](https://www.sbs.com.au/language/persian/fa/podcast-episode/behrouz-aghajanloo-won-the-flory-award-for-her-innovation-in-hearing-technology/h1nwt38cp){:target="_blank" rel="noopener"}
 
 ---
 

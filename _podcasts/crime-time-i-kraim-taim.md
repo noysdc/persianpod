@@ -26,9 +26,9 @@ published: true
 اینجا پادکست کرایم تایم هستش و ما در هر اپیزود یک ماجرای جنایی واقعی رو بازگو میکنیم
 
 ## تازه‌ترین قسمت‌ها
-- [اطلاعیه کرایم تایم](https://www.spreaker.com/episode/atla-yh-kraym-taym--72152633){:target="_blank" rel="noopener"}
-- [مرد وسواسی](https://www.spreaker.com/episode/mrd-wswasy--71886553){:target="_blank" rel="noopener"}
-- [ملکه زیبایی استرالیا](https://www.spreaker.com/episode/mlkh-zybayy-astralya--71886555){:target="_blank" rel="noopener"}
+- [حیوان](https://www.spreaker.com/episode/hywan--77268032){:target="_blank" rel="noopener"}
+- [سورپرایز شب تولد](https://www.spreaker.com/episode/swrprayz-shb-twld--77268031){:target="_blank" rel="noopener"}
+- [شکارچی دختران کوله گرد](https://www.spreaker.com/episode/shkarchy-dkhtran-kwlh-grd--77268028){:target="_blank" rel="noopener"}
 
 ---
 

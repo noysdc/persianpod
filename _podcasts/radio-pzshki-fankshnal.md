@@ -27,9 +27,9 @@ published: true
 رویکردی علمی که به جای سرکوب علائم، به دنبال کشف و رفع عدم تعادل‌های اصلی در بدن است
 
 ## تازه‌ترین قسمت‌ها
+- [🎙️ قسمت ۹۵ رادیو پزشکی فانکشنال:  معکوس‌پذیری دیابت و بازطراحی رفتار](https://ketonia.life/%f0%9f%8e%99%ef%b8%8f-%d9%82%d8%b3%d9%85%d8%aa-%db%b9%db%b5-%d8%b1%d8%a7%d8%af%db%8c%d9%88-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d9%81%d8%a7%d9%86%da%a9%d8%b4%d9%86%d8%a7%d9%84-%d9%85%d8%b9%da%a9%d9%88/){:target="_blank" rel="noopener"}
 - [قسمت 94 : مدیریت دیابت با متخصصین کتونیا:دکتر پورمحمدیان( فیزیلوژیست ورزشی) 3 دی ماه](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-94-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/){:target="_blank" rel="noopener"}
 - [قسمت 93 : مدیریت دیابت با متخصصین کتونیا:دکتر گوهری( متخصص تغذیه) 25 آذر](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-93-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%af/){:target="_blank" rel="noopener"}
-- [قسمت 92مدیریت دیابت با متخصصین کتونیا:خانم پیران( روانشناس) 19 آذر](https://ketonia.life/%d9%82%d8%b3%d9%85%d8%aa-92%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d8%af%db%8c%d8%a7%d8%a8%d8%aa-%d8%a8%d8%a7-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%da%a9%d8%aa%d9%88%d9%86%db%8c%d8%a7%d8%ae%d8%a7/){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 مجموعه سخنرانی های دکتر هلاکویی
 
 ## تازه‌ترین قسمت‌ها
+- [نمیدانم چرا با خودم و زندگیم چنین کردم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/sdltxi3xhctm){:target="_blank" rel="noopener"}
 - [بخاطر سربازی در کانادا گرفتار شدیم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/9hf3j775z3ot){:target="_blank" rel="noopener"}
 - [صداها مرا اذیت میکنند](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/dyp0118hkk0w){:target="_blank" rel="noopener"}
-- [انتخاب همسر برای دختری متفاوت](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/rrd965rhmz63){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,7 +27,7 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [ثروتمند شدن بدون نیاز به شانس؛ ۸ قانون ناوال راویکانت](https://shows.acast.com/silent-wealth/episodes/6b2cda12b5c6cfcf8e5e1509){:target="_blank" rel="noopener"}
-- [نقشه ۸ مرحله‌ای ساخت کسب‌وکاری که شکست نمی‌خورد و به تو آزادی مالی می‌دهد!](https://shows.acast.com/silent-wealth/episodes/6b27e3c4c12752d94acc84a8){:target="_blank" rel="noopener"}
+- [نقشه ۸ مرحله‌ای ساخت کسب‌وکاری که شکست نمی‌خورد و به تو آزادی مالی می‌دهد!](https://youtu.be/rMOhZ0j_lOU){:target="_blank" rel="noopener"}
 - [۱۰ رفتار عجیب و ساکتی که نشان می‌دهد در آینده میلیونر می‌شوید!](https://shows.acast.com/silent-wealth/episodes/6b0194cd8e8174f983eed7a1){:target="_blank" rel="noopener"}
 
 ---

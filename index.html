@@ -41,6 +41,8 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
     </section>
     {% endfor %}
   </div>
+  <hr class="pp-divider pp-divider-tight pp-divider-words pp-words-divider" aria-hidden="true">
+  {% include pp-words-widget.html %}
   <section id="pd-eps-wrap" class="pd-eps-wrap" aria-label="قسمت‌های مطابق جست‌وجو" hidden>
     <h2 class="pd-h2" id="pd-eps-title">قسمت‌ها</h2>
     <div id="pd-eps" class="pd-eps" role="status" aria-live="polite"></div>
@@ -52,4 +54,3 @@ scripts: [/assets/js/pp-order.js, /assets/js/pp-ep-search.js, /assets/js/pp-dire
   </section>
   {% include pp-map.html %}
 </section>
-
