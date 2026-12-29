@@ -107,6 +107,7 @@ function regSafeUrl(raw){
   if(host==="localhost"||host.endsWith(".localhost")||host.endsWith(".local")||host==="::1"||host.startsWith("[")||host.includes(":")||/^[0-9.]+$/.test(host)||/^127\./.test(host)||/^10\./.test(host)||/^192\.168\./.test(host)||/^169\.254\./.test(host)||/^172\.(1[6-9]|2\d|3[01])\./.test(host))throw new Error("این میزبان برای دریافت امن مجاز نیست.");
   return u;
 }
+// Normalize HTML, entities and block boundaries before RSS text reaches Markdown.
 function regDecode(s){
  return String(s||"")
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1")
