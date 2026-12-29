@@ -26,15 +26,26 @@ async function loadEnrichment(page=enrichmentPage){
    const method=x.enrichment_method||x.model||"روش ثبت نشده";
    const reason=x.reason||"توضیحی ثبت نشده";
    const url="https://persianpod.ir"+(x.permalink||("/podcasts/"+x.slug+"/"));
-   return '<article class="item enrichment-card"><div class="enrichment-card-main"><div class="enrichment-card-heading"><b>'+esc(x.title||x.slug)+'</b><span class="enrich-label '+(statusClass[x.status]||"unknown")+'">'+esc(label)+'</span>'+(x.manual_enriched?'<span class="enrich-label manual">ساخته‌شده در پنل</span>':"")+'</div><div class="enrichment-meta">'+esc(details)+'</div><p class="enrichment-reason">'+esc(reason)+'</p><div class="enrichment-details"><span><strong>آخرین پردازش:</strong> '+esc(when)+'</span><span><strong>روش:</strong> '+esc(method)+'</span>'+(x.enriched_at?'<span><strong>ذخیره در پنل:</strong> '+esc(new Date(x.enriched_at).toLocaleString("fa-IR"))+'</span>':"")+'</div></div><div class="item-actions enrichment-actions"><a class="btn" href="'+esc(url)+'" target="_blank" rel="noopener">مشاهده صفحه</a><button class="btn" type="button" data-enrich-edit="'+esc(x.slug)+'">ویرایش متن</button><button class="btn primary" type="button" data-enrich-run="'+esc(x.slug)+'">غنی‌کردن از RSS</button></div></article>';
+   const queueControl=x.auto_refresh_disabled?'<button class="btn" type="button" data-enrich-queue="include" data-slug="'+esc(x.slug)+'">بازگرداندن به صف</button>':(x.status==="pending"?'<button class="btn" type="button" data-enrich-queue="exclude" data-slug="'+esc(x.slug)+'">خارج کردن از صف</button>':"");
+   return '<article class="item enrichment-card"><div class="enrichment-card-main"><div class="enrichment-card-heading"><b>'+esc(x.title||x.slug)+'</b><span class="enrich-label '+(statusClass[x.status]||"unknown")+'">'+esc(label)+'</span>'+(x.manual_enriched?'<span class="enrich-label manual">ساخته‌شده در پنل</span>':"")+'</div><div class="enrichment-meta">'+esc(details)+'</div><p class="enrichment-reason">'+esc(reason)+'</p><div class="enrichment-details"><span><strong>آخرین پردازش:</strong> '+esc(when)+'</span><span><strong>روش:</strong> '+esc(method)+'</span>'+(x.enriched_at?'<span><strong>ذخیره در پنل:</strong> '+esc(new Date(x.enriched_at).toLocaleString("fa-IR"))+'</span>':"")+'</div></div><div class="item-actions enrichment-actions"><a class="btn" href="'+esc(url)+'" target="_blank" rel="noopener">مشاهده صفحه</a><button class="btn" type="button" data-enrich-edit="'+esc(x.slug)+'">ویرایش متن</button><button class="btn primary" type="button" data-enrich-run="'+esc(x.slug)+'">غنی‌کردن از RSS</button>'+queueControl+'</div></article>';
   }).join("")||'<p class="muted">صفحه‌ای با این فیلتر پیدا نشد.</p>';
   list.querySelectorAll("[data-enrich-edit]").forEach(b=>b.onclick=()=>openEnrichmentEditor(b.dataset.enrichEdit,false));
   list.querySelectorAll("[data-enrich-run]").forEach(b=>b.onclick=()=>openEnrichmentEditor(b.dataset.enrichRun,true));
+  list.querySelectorAll("[data-enrich-queue]").forEach(b=>b.onclick=()=>setEnrichmentQueue(b.dataset.slug,b.dataset.enrichQueue));
   $("#enrichment-pagination").innerHTML='<button class="btn" data-enrich-page="'+Math.max(1,d.page-1)+'" '+(d.page<=1?'disabled':'')+'>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' صفحه</span><button class="btn" data-enrich-page="'+Math.min(d.pages,d.page+1)+'" '+(d.page>=d.pages?'disabled':'')+'>بعدی</button>';
   $("#enrichment-updated").textContent=d.generated_at?"آخرین به‌روزرسانی نمای وضعیت: "+new Date(d.generated_at).toLocaleString("fa-IR"):(d.fallback?"نمای اولیه از صف و سوابق اکشن ساخته شده؛ جزئیات کامل با اجرای بعدی اکشن به‌روز می‌شود.":"");
  }catch(e){list.innerHTML='<div class="notice">بارگذاری وضعیت غنی‌سازی انجام نشد: '+esc(e.message)+'</div>';toast(e.message)}
 }
 
+async function setEnrichmentQueue(slug,action){
+ const message=action==="exclude"?"این صفحه از صف ساخت خودکار خارج می‌شود و در چرخه‌های بعدی هم خودکار بازنمی‌گردد. متن فعلی صفحه تغییر نمی‌کند.":"این صفحه دوباره به انتهای صف ساخت خودکار اضافه می‌شود. ادامه می‌دهی؟";
+ if(!confirm(message))return;
+ try{
+  await api("enrichment",{method:"POST",body:JSON.stringify({slug,action})});
+  toast(action==="exclude"?"صفحه از صف ساخت خودکار خارج شد.":"صفحه دوباره به صف اضافه شد.");
+  await loadEnrichment(enrichmentPage);
+ }catch(e){toast("تغییر صف انجام نشد: "+e.message);}
+}
 let selectedEnrichmentDoc=null,enrichmentDraftPending=false;
 async function openEnrichmentEditor(slug,generate){
  if(!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(String(slug||""))){toast("شناسه صفحه معتبر نیست.");return;}
