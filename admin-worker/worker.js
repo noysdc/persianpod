@@ -389,7 +389,14 @@ async function api(req,env,url){
     const requestedSize=Number(url.searchParams.get("pageSize")||30),pageSize=Number.isFinite(requestedSize)?Math.max(10,Math.min(100,Math.floor(requestedSize))):30;
     const filtered=(data.items||[]).filter(x=>(!status||x.status===status)&&(!creator||String(x.creator||"").toLowerCase()===creator)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
     const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),safePage=Math.min(page,pages);
-    return json({items:filtered.slice((safePage-1)*pageSize,safePage*pageSize),page:safePage,pageSize,total:filtered.length,pages,totals:data.totals||{},generated_at:data.generated_at||"",cycle:data.cycle||{},fallback:!!data.fallback});
+    const pageItems=filtered.slice((safePage-1)*pageSize,safePage*pageSize);
+    const liveItems=await Promise.all(pageItems.map(async item=>{
+      const slug=String(item.slug||"");if(!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(slug))return item;
+      const file=await readText(env,"_podcasts/"+slug+".md").catch(()=>null);if(!file)return item;
+      const meta=fm(file.text),manual=meta.enriched==="true"||!!meta.enrichment_method;
+      return manual?{...item,status:"done",manual_enriched:true,enrichment_method:meta.enrichment_method||"RSS · بدون هوش مصنوعی",enriched_at:meta.enriched_at||"",reason:"معرفی بر اساس اطلاعات RSS در پنل ساخته و ذخیره شده است"}:item;
+    }));
+    return json({items:liveItems,page:safePage,pageSize,total:filtered.length,pages,totals:data.totals||{},generated_at:data.generated_at||"",cycle:data.cycle||{},fallback:!!data.fallback});
   }
   if(url.pathname==="/api/overview")return json(await overview(env));
   if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
