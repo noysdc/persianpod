@@ -74,7 +74,7 @@ async function regInspect(){
 }
 async function regPreviewLogo(blob){
  if(!blob||!String(blob.type||"").startsWith("image/"))throw Error("فایل انتخابی تصویر معتبر نیست.");
- if(blob.size>10*1024*1024)throw Error("حجم تصویر اصلی نباید بیشتر از ۱۰ مگابایت باشد.");
+ if(blob.size>2*1024*1024)throw Error("حجم فایل تصویر نباید بیشتر از ۲ مگابایت باشد.");
  let img;try{img=await createImageBitmap(blob);}catch{throw Error("تصویر باز نشد؛ لطفاً فایل سالم با فرمت PNG، JPG یا WebP انتخاب کن.");}
  let width=Math.min(1400,img.width),height=Math.max(1,Math.round(img.height*width/img.width)),webp=null;
  for(let attempt=0;attempt<4;attempt++){
@@ -90,13 +90,13 @@ async function regPreviewLogo(blob){
  if(webp.size>2*1024*1024)throw Error("حجم تصویر پس از فشرده‌سازی هنوز بیشتر از ۲ مگابایت است؛ تصویر کوچک‌تری انتخاب کن.");
  regImageBlob=webp;
  const preview=reg$("#reg-logo-preview");if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
- preview.dataset.objectUrl=URL.createObjectURL(webp);preview.src=preview.dataset.objectUrl;
+ preview.dataset.objectUrl=URL.createObjectURL(webp);preview.src=preview.dataset.objectUrl;const removeButton=reg$("#reg-logo-remove");if(removeButton)removeButton.hidden=false;
  const info=reg$("#reg-logo-upload-status");if(info)info.textContent="آماده‌ی ثبت · WebP · "+(webp.size/1024).toFixed(0)+" کیلوبایت";
 }
 function regRemoveLogo(){
  regImageBlob=null;const preview=reg$("#reg-logo-preview");
  if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
- delete preview.dataset.objectUrl;preview.removeAttribute("src");
+ delete preview.dataset.objectUrl;preview.removeAttribute("src");const removeButton=reg$("#reg-logo-remove");if(removeButton)removeButton.hidden=true;
  const file=reg$("#reg-logo-file");if(file)file.value="";
  const info=reg$("#reg-logo-upload-status");if(info)info.textContent="لوگو حذف شد؛ صفحه بدون تصویر ثبت خواهد شد.";
 }
