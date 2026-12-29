@@ -241,7 +241,7 @@ async function regGenerateFromRss(form,feed,categories){
  if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
  const category=categories.some(x=>x.name===front.category)?front.category:(categories[0]?.name||"");
  const publicFields=["tags","status","language","creator","country","city","start_year","episode_count","frequency","duration","audience","logo","castbox_id","castbox_channel","apple_podcasts","spotify","website","youtube","instagram","telegram","threads","collab","collab_types"];
- const values={title:title||feed.title||"پادکست",title_en:english,slug,category,subcategories:Array.isArray(front.subcategories)?front.subcategories:[],description:String(front.description||feed.description||"").slice(0,200),rss:feed.url};
+ const values={title:title||feed.title||"پادکست",title_en:english,slug,category,subcategories:Array.isArray(front.subcategories)?front.subcategories:[],tags:Array.isArray(front.tags)?front.tags:[],status:front.status||"active",language:front.language||feed.language||"fa",creator:front.creator||feed.author||"",episode_count:Number(front.episode_count)||feed.episodeCount,description:String(front.description||feed.description||"").slice(0,200),rss:feed.url};
  for(const key of publicFields){
   const value=front[key];const visibility=front[key+"_vis"];
   if(visibility===false||String(visibility).toLowerCase()==="false"||value===undefined||value===null||value==="")continue;
