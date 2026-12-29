@@ -26,7 +26,6 @@ published: true
 چپتر شاید فصل های زندگی نویسنده ی این داستان ها باشه… شاید هم فقط تخیلاتش!با من و داستان هام همراه باشید. کمربند هاتون رو محکم ببندید که قراره به جاهایی سفر کنیم که تا به حال نرفتید!اینجا، چپتره: خونه ی داستان های ذهن من!
 
 ## تازه‌ترین قسمت‌ها
-
 - [میز نیم‌گرد، قسمت پایانی](https://shows.acast.com/httpsfeedsacastcompublicshows6563b5923902ec001258f191/episodes/6737a10996b35bc459e661ba){:target="_blank" rel="noopener"}
 - [میز نیم‌گرد، قسمت دوم](https://shows.acast.com/httpsfeedsacastcompublicshows6563b5923902ec001258f191/episodes/672e0c3b61e4ef810f36c59c){:target="_blank" rel="noopener"}
 - [میز نیم‌گرد، قسمت اول](https://shows.acast.com/httpsfeedsacastcompublicshows6563b5923902ec001258f191/episodes/67291a5cdc854c95771476f6){:target="_blank" rel="noopener"}

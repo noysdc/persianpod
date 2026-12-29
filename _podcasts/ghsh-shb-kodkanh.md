@@ -26,10 +26,9 @@ published: true
 داستان خوانی از کنابهای زیبا و دوست داشتنی
 
 ## تازه‌ترین قسمت‌ها
-
-- [داستان چاه و ماه / قسمت دوم : خواب شیرین / راوی آراد لطفی](https://anchor.fm/nightstoryone/episodes/ep-e1g4bae){:target="_blank" rel="noopener"}
-- [قصه هاي مامان و آراد /- قسمت ٤ : دیوانه چو دیوانه ببیند خوشش آید .](https://anchor.fm/nightstoryone/episodes/--e1fummb){:target="_blank" rel="noopener"}
-- [آدم بايد خودش شانس داشته باشه !](https://anchor.fm/nightstoryone/episodes/ep-e1fuif2){:target="_blank" rel="noopener"}
+- [داستان چاه و ماه / قسمت دوم : خواب شیرین / راوی آراد لطفی](https://podcasters.spotify.com/pod/show/nightstoryone/episodes/ep-e1g4bae){:target="_blank" rel="noopener"}
+- [قصه هاي مامان و آراد /- قسمت ٤ : دیوانه چو دیوانه ببیند خوشش آید .](https://podcasters.spotify.com/pod/show/nightstoryone/episodes/--e1fummb){:target="_blank" rel="noopener"}
+- [آدم بايد خودش شانس داشته باشه !](https://podcasters.spotify.com/pod/show/nightstoryone/episodes/ep-e1fuif2){:target="_blank" rel="noopener"}
 
 ---
 

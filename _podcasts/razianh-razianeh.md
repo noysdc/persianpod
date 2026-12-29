@@ -26,10 +26,9 @@ published: true
 معرفی و بررسی ادبیات داستانی ما اینجا در داستان ها بیدار می شویم
 
 ## تازه‌ترین قسمت‌ها
-
-- [مخوف و ترسناک ترین شخصیت های داستانی ( قسمت دوم )](https://anchor.fm/razi-rg/episodes/ep-e1m7beb){:target="_blank" rel="noopener"}
-- [مخوف ترین شخصیت های داستانی ( ترسناک ترین شخصیت های داستانی ) قسمت اول](https://anchor.fm/razi-rg/episodes/ep-e1m7at2){:target="_blank" rel="noopener"}
-- [انتخاب بهترین ترجمه ( چطور بهترین ترجمه رو پیدا کنیم ؟)](https://anchor.fm/razi-rg/episodes/ep-e1m74la){:target="_blank" rel="noopener"}
+- [نویسنده اوتیسم](https://s3.castbox.fm/17/27/35/8e5eec429380577e6dd2ff8923.mp3){:target="_blank" rel="noopener"}
+- [روایت مرده کشی (کتاب آنای خون آلود )](https://s3.castbox.fm/64/e5/0f/a8e1764c9bbb3e7eed85d448ca.mp3){:target="_blank" rel="noopener"}
+- [قصه های جهان شماره ۱ (سه طلسم از ژاپن )](https://s3.castbox.fm/e9/c4/cf/03c302443582c927eb07831491.mp3){:target="_blank" rel="noopener"}
 
 ---
 

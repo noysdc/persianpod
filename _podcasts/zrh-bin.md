@@ -27,7 +27,6 @@ published: true
 ذره بین، می کوشد شکفت انگیز ترین و پیچیده ترین مفاهیم و پدیده های دنیای علم و فناوری را به ساده ترین زبان برای شما شرح دهد، شما را با شخصیت های نام آور تاریخ آشنا کند، و اگر روزمرگی شما را از مطالعه دور کرده است، اندکی جای خالی کتاب را برای شما پر کند.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قوم ماد](https://shenoto.com/album/podcast/64433/%D9%82%D9%88%D9%85%20%D9%85%D8%A7%D8%AF){:target="_blank" rel="noopener"}
 - [قهوه](https://shenoto.com/album/podcast/57300/%D9%82%D9%87%D9%88%D9%87){:target="_blank" rel="noopener"}
 - [شکل گیری ایران](https://shenoto.com/album/podcast/57234/%D8%B4%DA%A9%D9%84%20%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86){:target="_blank" rel="noopener"}

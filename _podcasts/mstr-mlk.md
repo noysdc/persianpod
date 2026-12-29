@@ -27,10 +27,9 @@ published: true
 قصد سرمایه گذاری داری؟ نظرت در مورد یه ملک جذاب تو شمال چیه؟ با مستر ملک، ایمن خرید کن.
 
 ## تازه‌ترین قسمت‌ها
-
-- [برای خرید زمین در چمستان به چه نکاتی توجه کنیم](https://anchor.fm/mestermelk/episodes/ep-e1f9p4b){:target="_blank" rel="noopener"}
-- [راهکار هایی برای تشخیص یک زمین در بافت مسکونی](https://anchor.fm/mestermelk/episodes/ep-e1f9oap){:target="_blank" rel="noopener"}
-- [ویژگیها و خصوصیات زمین بافت باغی](https://anchor.fm/mestermelk/episodes/ep-e1f9ni9){:target="_blank" rel="noopener"}
+- [برای خرید زمین در چمستان به چه نکاتی توجه کنیم](https://podcasters.spotify.com/pod/show/mestermelk/episodes/ep-e1f9p4b){:target="_blank" rel="noopener"}
+- [راهکار هایی برای تشخیص یک زمین در بافت مسکونی](https://podcasters.spotify.com/pod/show/mestermelk/episodes/ep-e1f9oap){:target="_blank" rel="noopener"}
+- [ویژگیها و خصوصیات زمین بافت باغی](https://podcasters.spotify.com/pod/show/mestermelk/episodes/ep-e1f9ni9){:target="_blank" rel="noopener"}
 
 ---
 

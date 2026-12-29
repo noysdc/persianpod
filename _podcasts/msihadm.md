@@ -26,7 +26,6 @@ published: true
 در این کانال محتوا در رابطه با اردو های جهادی پزشکی،آموزش سلامت و ... تقدیم شما می شود.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست کتاب داستان رویان - فصل سوم](https://podcasters.spotify.com/pod/show/masihadam/episodes/--e1n609l){:target="_blank" rel="noopener"}
 - [پادکست کتاب داستان رویان - فصل دوم](https://podcasters.spotify.com/pod/show/masihadam/episodes/--e1n602u){:target="_blank" rel="noopener"}
 - [پادکست کتاب داستان رویان - فصل اول](https://podcasters.spotify.com/pod/show/masihadam/episodes/--e1n5vvu){:target="_blank" rel="noopener"}

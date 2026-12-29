@@ -27,10 +27,9 @@ published: true
 پادکست "کمی بهتر" با هدفِ کمی‌بهتر شدن، درمورد نظریه‌ها، مهارت‌ها و موضوعاتی برای رشد و توسعه فردی با چاشنی موسیقی ساخته می‌شه؛ توصیه می‌کنیم از اپیزود اول و به ترتیب به پادکست‌ها گوش بدید؛ :آدرس وب‌سایت www.MoheBBiDesign.com
 
 ## تازه‌ترین قسمت‌ها
-
-- [S02E06 ماشین تجربه](https://anchor.fm/littlebetter/episodes/S02E06-e1jadnm){:target="_blank" rel="noopener"}
-- [S02E05 تکامل](https://anchor.fm/littlebetter/episodes/S02E05-e1hqj5v){:target="_blank" rel="noopener"}
-- [S02E04 نسبیت](https://anchor.fm/littlebetter/episodes/S02E04-e1fbgnv){:target="_blank" rel="noopener"}
+- [S02E06 ماشین تجربه](https://podcasters.spotify.com/pod/show/littlebetter/episodes/S02E06-e1jadnm){:target="_blank" rel="noopener"}
+- [S02E03 اوقات فراغت](https://podcasters.spotify.com/pod/show/littlebetter/episodes/S02E03-e1f9bt6){:target="_blank" rel="noopener"}
+- [S02E02 میکرو اکشن](https://podcasters.spotify.com/pod/show/littlebetter/episodes/S02E02-e1f6ic1){:target="_blank" rel="noopener"}
 
 ---
 

@@ -23,10 +23,9 @@ published: true
 # ورزشی
 
 ## تازه‌ترین قسمت‌ها
-
-- [اخبار ورزشى در هفته اى که گذشت از رادیو فرهنگ تهیه و اجرا یعقوب نجارى کارشناس و پیشکسوت جودو](https://www.radiofarhang.nu/archive/38164.htm){:target="_blank" rel="noopener"}
-- [اخبار ورزشى در هفته اى که گذشت از رادیو فرهنگ تهیه و اجرا یعقوب نجارى کارشناس و پیشکسوت جودو](https://www.radiofarhang.nu/archive/38102.htm){:target="_blank" rel="noopener"}
-- [اخبار ورزشى در هفته اى که گذشت از رادیو فرهنگ تهیه و اجرا یعقوب نجارى کارشناس و پیشکسوت جودو](https://www.radiofarhang.nu/archive/38027.htm){:target="_blank" rel="noopener"}
+- [اخبار ورزشى در هفته اى که گذشت از رادیو فرهنگ تهیه و اجرا یعقوب نجارى کارشناس و پیشکسوت جودو](https://www.radiofarhang.nu/archive/40912.htm){:target="_blank" rel="noopener"}
+- [اخبار ورزشى در هفته اى که گذشت از رادیو فرهنگ تهیه و اجرا یعقوب نجارى کارشناس و پیشکسوت جودو](https://www.radiofarhang.nu/archive/40870.htm){:target="_blank" rel="noopener"}
+- [بمناسبت ٢۴ فروردین زادروز عطاءالله بهمنش ورزشکار، مدیر ورزشى، گرارشگر و روزنامه نگار ورزشى](https://www.radiofarhang.nu/archive/38324.htm){:target="_blank" rel="noopener"}
 
 ---
 
