@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [خاطرات یک آدمکش](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/10ca2279-d0e8-47d8-9363-09650d1c76c1/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [قول،فاتحه ای بر رمان پلیسی.‌۷](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/b4ba3ac6-2289-47d5-b2bd-0dc8fec561d4/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [فصل سیزدهم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5dd5200a-7785-49bc-9807-a757c3b90fbe/play.mp3?v=7){:target="_blank" rel="noopener"}
+- [فصل سوم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ff06915b-8744-4135-b79f-593dced47c7b/play.mp3?v=7){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۴](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/55ff3511-5471-4399-863f-3b3885352e95/play.mp3?v=7){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۷](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/74781083-7f45-4818-9c36-a66181b63b80/play.mp3?v=7){:target="_blank" rel="noopener"}
 
 ---
 
