@@ -54,9 +54,9 @@
       .replace(/[\u064B-\u065F\u0670]/g, "")
       .replace(/[\u200c\u200f\u200e\s_-]+/g, "");
     if (s === "active" || s === "فعال") return "active";
-    if (s === "inactive" || s === "paused" || s === "غیرفعال") return "inactive";
+    if (s === "inactive" || s === "paused" || s === "غیرفعال" || s === "تعلیق" || s === "معلق") return "inactive";
     if (s === "stopped" || s === "ended" || s === "متوقف" || s === "متوقفشده" ||
-        s === "تمامشده" || s === "پایانیافته") return "stopped";
+        s === "تمامشده" || s === "پایانیافته" || s === "پایان‌یافته") return "stopped";
     return "unknown";
   }
 
