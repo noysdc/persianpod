@@ -77227,8 +77227,8 @@
       0,
       0,
       1,
-      6,
-      2,
+      7,
+      1,
       0,
       0,
       0,
@@ -174026,20 +174026,26 @@
   },
   "sfrnamh-hai-soti-lst-sknd": {
     "avg_gap_days": 1.2,
-    "avg_length": 23,
-    "episodes": 152,
-    "eps_365": 152,
-    "eps_90": 75,
+    "avg_length": 22,
+    "episodes": 153,
+    "eps_365": 153,
+    "eps_90": 76,
     "first_at": "2026-06-29",
     "first_year": 1405,
-    "last": "1405/10/07",
-    "last_at": "2026-12-28T11:30:00Z",
-    "last_link": "https://bavexa.com/e/61566-ferovaal-nostalgia-club-07",
-    "last_title": "Ferovaal - NOSTALGIA CLUB Ep.07",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T13:57:00Z",
+    "last_link": "https://bavexa.com/e/61720-ehsan-ramsy-chill-night-09",
+    "last_title": "Ehsan Ramsy - Chill Night Ep.09",
     "max_length": 110,
     "median_length": 19,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://media-cdn.bavexa.com/episodes/61720/source.mp3",
+        "at": "2026-12-29T13:57:00Z",
+        "i": "https://cdn.bavexa.com/episodes/qRooz5Ct0QbadzZG8sCf3aE9DbYvrOu6jWisfz8N.jpg",
+        "t": "Ehsan Ramsy - Chill Night Ep.09"
+      },
       {
         "a": "https://media-cdn.bavexa.com/episodes/61566/source.mp3",
         "at": "2026-12-28T11:30:00Z",
@@ -174081,15 +174087,15 @@
         "at": "2026-12-21T08:43:00Z",
         "i": "https://cdn.bavexa.com/episodes/IlpiP6q57GiSwyWh8qnni8AZAzRFzyF0md5jAPm7.jpg",
         "t": "Deejay Al - Yalda Mix 2026"
-      },
-      {
-        "a": "https://media-cdn.bavexa.com/episodes/60321/source.mp3",
-        "at": "2026-12-20T15:30:00Z",
-        "i": "https://cdn.bavexa.com/episodes/aqOWiiAwy23BNHpUGBO7szk8TVTY2Zaa8B2B12J4.jpg",
-        "t": "Sajjad Gholipour - Yalda Night 2026"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T13:57:00Z",
+        "i": "https://cdn.bavexa.com/episodes/qRooz5Ct0QbadzZG8sCf3aE9DbYvrOu6jWisfz8N.jpg",
+        "link": "https://bavexa.com/e/61720-ehsan-ramsy-chill-night-09",
+        "title": "Ehsan Ramsy - Chill Night Ep.09"
+      },
       {
         "at": "2026-12-28T11:30:00Z",
         "i": "https://cdn.bavexa.com/episodes/EesIjHof83bRXjVqmQwLvFqdsBe4tx8XBQ7EAlXr.jpg",
@@ -174101,12 +174107,6 @@
         "i": "https://cdn.bavexa.com/episodes/4pWbjxcc15sw3WR4QnZFx9ZZp7uDAQdeLPawv2GO.jpg",
         "link": "https://bavexa.com/e/61512-dj-mrd-ft-dj-k-f-mrdix-10",
         "title": "DJ MRD ft. DJ K-F - MRDix Ep.10"
-      },
-      {
-        "at": "2026-12-26T06:10:00Z",
-        "i": "https://cdn.bavexa.com/episodes/sR2WsHpOtCedm55sjWf6Zjb6F8tFxDeB1OF5gDt4.jpg",
-        "link": "https://bavexa.com/e/61274-best-of-haydeh-1",
-        "title": "بهترین موزیک‌های هایده (قسمت اول)"
       }
     ],
     "recent_30d": [
@@ -174121,7 +174121,7 @@
       20,
       24,
       24,
-      27
+      28
     ],
     "status": "active"
   },
