@@ -48,6 +48,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/login"&&req.method==="POST"){
     const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
     const ip=req.headers.get("CF-Connecting-IP")||"unknown";const digest=await crypto.subtle.digest("SHA-256",enc.encode(ip));const ipHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");
+    await env.DB.prepare("DELETE FROM login_attempts WHERE created_at<?").bind(Date.now()-15*60*1000).run();
     const since=Date.now()-15*60*1000;const attempts=await env.DB.prepare("SELECT COUNT(*) n FROM login_attempts WHERE ip_hash=? AND created_at>?").bind(ipHash,since).first();
     if((attempts?.n||0)>=10)return json({error:"تعداد تلاش‌های ورود زیاد است؛ ۱۵ دقیقه دیگر دوباره تلاش کن."},429);
     if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
