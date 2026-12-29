@@ -200,7 +200,8 @@ function bootAdmin(){
   $("#days")?.addEventListener("change",loadAnalytics);
   $("#tg-search")?.addEventListener("input",loadTelegram);
   $("#tg-detail-close")?.addEventListener("click",()=>{$("#tg-detail").hidden=true;$("#tg-html-preview").srcdoc="";$("#tg-html-source").value="";});
-  $("#analytics-export")?.addEventListener("click",exportAnalytics);\n  $("#rss-check")?.addEventListener("click",()=>loadRssHealth(rssHealthPage,true));$("#rss-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-rss-page]");if(b)loadRssHealth(Number(b.dataset.rssPage),false)});$("#quality-refresh")?.addEventListener("click",()=>loadQuality(qualityPage));$("#quality-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-quality-page]");if(b)loadQuality(Number(b.dataset.qualityPage))});
+  $("#analytics-export")?.addEventListener("click",exportAnalytics);
+  $("#rss-check")?.addEventListener("click",()=>loadRssHealth(rssHealthPage,true));$("#rss-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-rss-page]");if(b)loadRssHealth(Number(b.dataset.rssPage),false)});$("#quality-refresh")?.addEventListener("click",()=>loadQuality(qualityPage));$("#quality-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-quality-page]");if(b)loadQuality(Number(b.dataset.qualityPage))});
   $("#theme-toggle")?.addEventListener("click",()=>setAdminTheme(document.documentElement.dataset.theme==="light"?"dark":"light"));
   showLogin();
   api("overview").then(()=>showApp()).catch(()=>showLogin());
