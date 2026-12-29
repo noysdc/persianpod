@@ -37,18 +37,19 @@ async function movePath(env,from,to,content,message){
   const next=await gh(env,`/repos/${OWNER}/${REPO}/git/commits`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message,tree:tree.sha,parents:[parent]})});
   await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
 }
-function allowedContentPath(path){return /^(_podcasts|_blocked|_learn)\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
-async function listCollection(env,folder){const arr=await listDir(env,folder);return (Array.isArray(arr)?arr:[]).filter(x=>x.type==="file"&&x.name.endsWith(".md")).map(x=>({name:x.name,path:x.path,sha:x.sha,url:x.html_url}));}
+function allowedContentPath(path){return /^(_podcasts|_blocked|_learn|_posts)\/[a-z0-9][a-z0-9_-]{0,110}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
+async function listCollection(env,folder){const commit=await gh(env,`/repos/${OWNER}/${REPO}/commits/${BRANCH}`);const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.commit.tree.sha}?recursive=1`);if(tree.truncated)throw new Error("Git tree is truncated; cannot safely list all files");return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.startsWith(folder+"/")&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:x.path,sha:x.sha}));}
 async function overview(env){
-  const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
+  const [pods,blocked,learn,blog,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),listCollection(env,"_posts"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
-  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
+  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,blog:blog.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
 }
 async function api(req,env,url){
   if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
     const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
     const ip=req.headers.get("CF-Connecting-IP")||"unknown";const digest=await crypto.subtle.digest("SHA-256",enc.encode(ip));const ipHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");
+    await env.DB.prepare("DELETE FROM login_attempts WHERE created_at<?").bind(Date.now()-15*60*1000).run();
     const since=Date.now()-15*60*1000;const attempts=await env.DB.prepare("SELECT COUNT(*) n FROM login_attempts WHERE ip_hash=? AND created_at>?").bind(ipHash,since).first();
     if((attempts?.n||0)>=10)return json({error:"تعداد تلاش‌های ورود زیاد است؛ ۱۵ دقیقه دیگر دوباره تلاش کن."},429);
     if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
@@ -78,10 +79,10 @@ async function api(req,env,url){
   }
   if(url.pathname==="/api/podcasts"){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
-    const q=(url.searchParams.get("q")||"").toLowerCase();const items=await Promise.all(files.filter(x=>!q||x.name.toLowerCase().includes(q)).slice(0,250).map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
-    return json({items,total:files.length,limited:items.length<files.length});
+    const q=(url.searchParams.get("q")||"").toLowerCase();const filtered=files.filter(x=>!q||x.name.toLowerCase().includes(q));const page=Math.max(1,Number(url.searchParams.get("page")||1));const pageSize=60;const slice=filtered.slice((page-1)*pageSize,page*pageSize);const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
+    return json({items,total:filtered.length,page,pages:Math.max(1,Math.ceil(filtered.length/pageSize)),pageSize});
   }
-  if(url.pathname==="/api/content-list"){const collection=url.searchParams.get("collection")==="pages"?"pages":"_learn";const files=collection==="pages"?(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name)) : await listCollection(env,"_learn");return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
+  if(url.pathname==="/api/content-list"){const kind=url.searchParams.get("collection")||"learn";const folder=kind==="podcasts"?"_podcasts":kind==="blog"?"_posts":kind==="learn"?"_learn":null;const files=folder?await listCollection(env,folder):(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name));return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
   if(url.pathname==="/api/content"&&req.method==="GET"){
     const path=url.searchParams.get("path")||"";if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
   }
@@ -145,4 +146,3 @@ export default {
   return env.ASSETS.fetch(req);
  }
 };
-    await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
