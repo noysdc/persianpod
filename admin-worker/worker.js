@@ -192,7 +192,8 @@ function regBuildEnrichedBody(feed,meta){
   duration:clean(x.duration,30),
   link:String(x.link||"").trim()
  })).filter(x=>x.title);
- const useful=episodes.filter(x=>x.description.length>=45);
+ const episodeScore=ep=>/^درس\\s*\\d+/i.test(ep.title)?2:(/تمرین کوتاه|تمرین\\s+کوتاه/i.test(ep.title)?-1:0);
+ const useful=episodes.filter(x=>x.description.length>=45).sort((a,b)=>episodeScore(b)-episodeScore(a));
  const selected=[];
  for(const ep of useful){
   if(selected.length>=4)break;
