@@ -27,9 +27,8 @@ published: true
 آناليست يك پادكست روانپزشكي است كه زير نظر روانپزشك مجرب به مشكلات روحي جوانان مي پردازد
 
 ## تازه‌ترین قسمت‌ها
-
-- [آنالیست، اپیزود 15، افسردگی (تعریف افسردگی، انواع افسردگی)](https://shenoto.com/album/podcast/209498/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%D8%8C%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%2015%D8%8C%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C%20(%D8%AA%D8%B9%D8%B1%DB%8C%D9%81%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C%D8%8C%20%D8%A7%D9%86%D9%88%D8%A7%D8%B9%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C)){:target="_blank" rel="noopener"}
-- [آنالیست (Analyst) - Analyst episode 14، سوء مصرف هروئین، مورفین، ترامادول، تمجیزک](https://shenoto.com/album/podcast/194314/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%20(Analyst)%20-%20Analyst%20episode%2014%D8%8C%20%D8%B3%D9%88%D8%A1%20%D9%85%D8%B5%D8%B1%D9%81%20%D9%87%D8%B1%D9%88%D8%A6%DB%8C%D9%86%D8%8C%20%D9%85%D9%88%D8%B1%D9%81%DB%8C%D9%86%D8%8C%20%D8%AA%D8%B1%D8%A7%D9%85%D8%A7%D8%AF%D9%88%D9%84%D8%8C%20%D8%AA%D9%85%D8%AC%DB%8C%D8%B2%DA%A9){:target="_blank" rel="noopener"}
+- [آنالیست، اپیزود 15، افسردگی (تعریف افسردگی، انواع افسردگی)](https://shenoto.com/album/podcast/209498/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%D8%8C%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%2015%D8%8C%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C%20%28%D8%AA%D8%B9%D8%B1%DB%8C%D9%81%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C%D8%8C%20%D8%A7%D9%86%D9%88%D8%A7%D8%B9%20%D8%A7%D9%81%D8%B3%D8%B1%D8%AF%DA%AF%DB%8C%29){:target="_blank" rel="noopener"}
+- [آنالیست (Analyst) - Analyst episode 14، سوء مصرف هروئین، مورفین، ترامادول، تمجیزک](https://shenoto.com/album/podcast/194314/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%20%28Analyst%29%20-%20Analyst%20episode%2014%D8%8C%20%D8%B3%D9%88%D8%A1%20%D9%85%D8%B5%D8%B1%D9%81%20%D9%87%D8%B1%D9%88%D8%A6%DB%8C%D9%86%D8%8C%20%D9%85%D9%88%D8%B1%D9%81%DB%8C%D9%86%D8%8C%20%D8%AA%D8%B1%D8%A7%D9%85%D8%A7%D8%AF%D9%88%D9%84%D8%8C%20%D8%AA%D9%85%D8%AC%DB%8C%D8%B2%DA%A9){:target="_blank" rel="noopener"}
 - [آنالیست، اپیزود 13، مخدرها، تریاک](https://shenoto.com/album/podcast/192273/%D8%A2%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA%D8%8C%20%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%2013%D8%8C%20%D9%85%D8%AE%D8%AF%D8%B1%D9%87%D8%A7%D8%8C%20%D8%AA%D8%B1%DB%8C%D8%A7%DA%A9){:target="_blank" rel="noopener"}
 
 ---

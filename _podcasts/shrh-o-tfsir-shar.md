@@ -25,7 +25,6 @@ published: true
 تفسیر اشعار مثنوی معنوی مولوی ، دیوان حافظ و سعدی
 
 ## تازه‌ترین قسمت‌ها
-
 - [غزل شماره 14 دیوان غزلیات شمس تبریزی / شرح و تفسیر](https://didarejan.com/%d8%ba%d8%b2%d9%84-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-14-%d8%af%db%8c%d9%88%d8%a7%d9%86-%d8%ba%d8%b2%d9%84%db%8c%d8%a7%d8%aa-%d8%b4%d9%85%d8%b3-%d8%aa%d8%a8%d8%b1%db%8c%d8%b2%db%8c/){:target="_blank" rel="noopener"}
 - [غزل شماره 172 دیوان غزلیات سعدی شیرازی / شرح و تفسیر](https://didarejan.com/%d8%ba%d8%b2%d9%84-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-172-%d8%af%db%8c%d9%88%d8%a7%d9%86-%d8%ba%d8%b2%d9%84%db%8c%d8%a7%d8%aa-%d8%b3%d8%b9%d8%af%db%8c-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2%db%8c/){:target="_blank" rel="noopener"}
 - [غزل شماره 13 دیوان غزلیات شمس تبریزی / شرح و تفسیر](https://didarejan.com/%d8%ba%d8%b2%d9%84-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-13-%d8%af%db%8c%d9%88%d8%a7%d9%86-%d8%ba%d8%b2%d9%84%db%8c%d8%a7%d8%aa-%d8%b4%d9%85%d8%b3-%d8%aa%d8%a8%d8%b1%db%8c%d8%b2%db%8c/){:target="_blank" rel="noopener"}

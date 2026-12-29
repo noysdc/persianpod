@@ -27,7 +27,6 @@ published: true
 در مجموعه پادکست‌های آوام آفرین قراره با هم در زمینه‌های مدیریت کسب‌وکارها، توسعه‌ی فردی و موفقیت صحبت کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
 - [جبر جغرافیایی عامل موفقیت یا شکست؟](https://avamafarin.ir/post/65){:target="_blank" rel="noopener"}
 - [راز ذخیره اطلاعات در جهان هستی](https://avamafarin.ir/post/57){:target="_blank" rel="noopener"}
 - [خطاهای شناختی و فروش‌های میلیاردی](https://avamafarin.ir/post/47){:target="_blank" rel="noopener"}

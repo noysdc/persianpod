@@ -1,0 +1,23 @@
+name = "persianpod-admin"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "../admin"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "persianpod-admin"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[routes]]
+pattern = "desk.persianpod.ir/*"
+zone_name = "persianpod.ir"
+
+[vars]
+GITHUB_OWNER = "noysdc"
+GITHUB_REPO = "persianpod"

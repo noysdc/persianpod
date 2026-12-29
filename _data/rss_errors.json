@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mkalmh-anglisi": {
-    "error": "RuntimeError: HTTP 418 (reauthentication required) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://languagedownload.ir/category/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%DA%A9%D8%A7%D9%84%D9%85%D9%87-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/feed/"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -43,9 +39,9 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'adljooyan.com'. (_ssl.c:1011)>",
     "rss": "https://adljooyan.com/feed/podcast/"
   },
-  "ahsan-ashrfi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "http://shamsrumi.com/author/admin3/feed"
+  "adm": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -203,21 +199,17 @@
     "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://podkadeh.com/podcastxml/ghabcast.xml"
   },
+  "ghdrt-namhdod": {
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://unlimitedpower.ir/?feed=rss2"
+  },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/10b878fa0/podcast/rss"
   },
-  "ghsh-hai-fsghli-ha-archives": {
-    "error": "ParseError: junk after document element: line 2, column 0",
-    "rss": "https://someina.com/category/serial5/feed/"
-  },
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
-  },
-  "ghsh-kodkanh-mtn-archives": {
-    "error": "ParseError: junk after document element: line 2, column 0",
-    "rss": "https://someina.com/category/%D9%82%D8%B5%D9%87-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86%D9%87/feed/"
   },
   "ghsh-o-tranh-kodkanh": {
     "error": "RuntimeError: HTTP 503 (Service Unavailable) با UA «PersianPodBot/1.0 (+…»",
@@ -235,9 +227,17 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.pod.co/hese-khob"
   },
+  "hsinih-mjazi-hiyt-aashghan-amam-hsin-alih-alslam-aslamshhr": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "https://heiatasheghan.ir/feed/"
+  },
   "hzar-o-sd-oazhh-ro-hzm-kn-ba-jimz-gobble-down-1100-with": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/496b86b0/podcast/rss"
+  },
+  "iar-dbstani": {
+    "error": "ValueError: no items in feed",
+    "rss": "http://rss.castbox.fm/everest/a51d3d7c95284fc3be0d919963e63b60.xml"
   },
   "interpretation-of-quran-with-ali-behzadnia-tfsir-soti": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.alibehzadnia.com'. (_ssl.c:1011)>",
@@ -258,6 +258,10 @@
   "khodm-o-khodt": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/b8d9e834/podcast/rss"
+  },
+  "kht-sfid": {
+    "error": "ValueError: no items in feed",
+    "rss": "https://shenoto.net/service/api/feed/khatesefid"
   },
   "kit-aahng": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
@@ -423,6 +427,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.acast.com/public/shows/6722758777f0e7cbfba1f7a2"
   },
+  "podcast-farsi-radioalghdir": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "http://radioalqadir.podineh.com/feed.xml"
+  },
   "podcast-gzar": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/c6c31a9c/podcast/rss"
@@ -506,6 +514,10 @@
   "radio-ajtmaai": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/radioejtemaei/feed/"
+  },
+  "radio-dolopr": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://radiodeveloper.com/podcast.xml"
   },
   "radio-drkht": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",

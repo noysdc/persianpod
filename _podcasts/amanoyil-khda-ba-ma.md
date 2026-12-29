@@ -26,7 +26,6 @@ published: true
 خدا با ما است و هیچ چیز نمیتواند ما را از عشق او جدا کند دروس و راه و روش هم قدم شدن با خدا در این برنامه شما میتوانید بیاموزید چگونه همانند ابراهیم با خداوند گام بردارید
 
 ## تازه‌ترین قسمت‌ها
-
 - [دوره متوسطه الهیات-6](https://pod.co/khoda-ba-ma/doreh-motevaseteh-elahiat-006){:target="_blank" rel="noopener"}
 - [دوره متوسطه الهیات-5](https://pod.co/khoda-ba-ma/doreh-motevaseteh-elahiat-005){:target="_blank" rel="noopener"}
 - [دوره متوسطه الهیات-4](https://pod.co/khoda-ba-ma/doreh-motevaseteh-elahiat-004){:target="_blank" rel="noopener"}
