@@ -225,24 +225,24 @@ async function regStage(label,work){try{return await work();}catch(e){const mess
 
 function regSetFrontMatter(markdown,key,value){
  const safe=JSON.stringify(value??"");
- const re=new RegExp("^"+key+"\\s*:.*$","m");
+ const re=new RegExp("^"+key+"\s*:.*$","m");
  if(re.test(markdown))return markdown.replace(re,key+": "+safe);
- return markdown.replace(/^(---\\s*\\r?\\n)/,"$1"+key+": "+safe+"\\n");
+ return markdown.replace(/^(---\s*\r?\n)/,"$1"+key+": "+safe+"\n");
 }
 async function regGenerateFromRss(form,feed,categories){
  const front={...(form.front||{})};
  const title=String(front.name_fa||front.title||feed.title||"").trim();
  const english=String(front.name_en||front.title_en||"").trim();
  const base=english.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
- const host=new URL(feed.url).hostname.replace(/^www\\./,"").split(".")[0];
+ const host=new URL(feed.url).hostname.replace(/^www\./,"").split(".")[0];
  const slug=String(front.slug||base||host||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-|-+$/g,"").slice(0,90);
  if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
  const category=categories.some(x=>x.name===front.category)?front.category:(categories[0]?.name||"");
  let markdown=String(form.body||"").trim();
  const raw=String(form.raw||"");
- const hasFront=/^---\\s*\\r?\\n[\\s\\S]*?\\r?\\n---/m.test(raw);
+ const hasFront=/^---\s*\r?\n[\s\S]*?\r?\n---/m.test(raw);
  if(hasFront)markdown=raw;
- else markdown="---\\n---\\n";
+ else markdown="---\n---\n";
  markdown=regSetFrontMatter(markdown,"title",title||feed.title||"پادکست");
  markdown=regSetFrontMatter(markdown,"title_en",english||feed.title||"");
  markdown=regSetFrontMatter(markdown,"slug",slug);
