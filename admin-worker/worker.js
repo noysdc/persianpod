@@ -153,7 +153,24 @@ async function regSaveAtomic(env,slug,markdown,imageBase64){
  return {commit:next.sha,path,imagePath:imageBase64?imagePath:null};
 }
 
-async function api(req,env,url){
+
+async function ensureRegistrationInbox(env){
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    received_at INTEGER NOT NULL,
+    status TEXT NOT NULL DEFAULT 'pending',
+    title TEXT NOT NULL DEFAULT '',
+    rss TEXT NOT NULL DEFAULT '',
+    email TEXT NOT NULL DEFAULT '',
+    markdown TEXT NOT NULL,
+    logo BLOB,
+    logo_mime TEXT NOT NULL DEFAULT '',
+    email_status TEXT NOT NULL DEFAULT 'pending'
+  )`).run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
+}
+\nasync function api(req,env,url){
   if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
     const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
@@ -176,7 +193,7 @@ async function api(req,env,url){
     await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
-  if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
+  if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);\n  // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.\n  if(url.pathname.startsWith("/api/registration/inbox"))await ensureRegistrationInbox(env);
 
   if(url.pathname==="/api/registration/config"&&req.method==="GET")return json(await regConfig(env));
   if(url.pathname==="/api/registration/inbox"&&req.method==="GET"){
