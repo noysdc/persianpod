@@ -22,10 +22,10 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           const path = '_worker/wrangler.jsonc';
-          const raw = fs.readFileSync(path, 'utf8').replace(/^\s*\/\/.*\\n/, '');
+          const raw = fs.readFileSync(path, 'utf8').replace(/^\s*\/\/.*\n/, '');
           const config = JSON.parse(raw);
           const recipient = process.env.PERSIANPOD_FORM_TO || '';
-          if (!/^\\S+@\\S+\\.\\S+$/.test(recipient)) throw new Error('PERSIANPOD_FORM_TO is not a valid email address.');
+          if (!/^\S+@\S+\.\S+$/.test(recipient)) throw new Error('PERSIANPOD_FORM_TO is not a valid email address.');
           config.send_email = [{ name: 'EMAIL', destination_address: recipient }];
           fs.writeFileSync('_worker/wrangler.deploy.jsonc', JSON.stringify(config, null, 2));
           NODE
