@@ -620,10 +620,10 @@
       .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json().catch(function () { return {}; }); })
       .then(function (result) {
         submitted = true; form.reset(); clearDraft(); resetRows();
-        if (result && result.inboxStored === false) {
-          var modalText = $("#pf-m-d");
-          if (modalText) modalText.textContent = "فرم شما دریافت شد و ایمیل پشتیبان ارسال شده است، اما ذخیره‌سازی در صندوق پنل تأیید نشد. لطفاً فرم را دوباره ارسال نکنید.";
-        }
+        var modalText = $("#pf-m-d");
+        if (modalText) modalText.textContent = result && result.inboxStored === false
+          ? "فرم شما دریافت شد و ایمیل پشتیبان ارسال شده است، اما ذخیره‌سازی در صندوق پنل تأیید نشد. لطفاً فرم را دوباره ارسال نکنید."
+          : "از اینکه پادکستتان را به پرشین‌پاد معرفی کردید، سپاسگزاریم. پاسخ‌های شما به دست ما رسید و بررسی می‌شود. اگر به اطلاعات بیشتری نیاز باشد یا صفحه‌ی پادکست شما آماده شود، از طریق ایمیلی که ثبت کرده‌اید با شما در تماس خواهیم بود.";
         var prev = $(".pf-prev", drop || document); if (prev) prev.hidden = true;
         var fn = $(".pf-fn", drop || document); if (fn) fn.textContent = "";
         if (shortEl) shortEl.dispatchEvent(new Event("input"));
