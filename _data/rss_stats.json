@@ -67475,8 +67475,8 @@
       5,
       4,
       4,
-      4,
-      6
+      5,
+      5
     ],
     "status": "active"
   },
@@ -102173,19 +102173,24 @@
   "nshr-al-khbar-alaghtsadi-aljzayri-alarbi": {
     "avg_gap_days": 1.9,
     "avg_length": 4,
-    "episodes": 40,
-    "eps_365": 40,
-    "eps_90": 40,
+    "episodes": 41,
+    "eps_365": 41,
+    "eps_90": 41,
     "first_at": "2026-10-15",
     "first_year": 1405,
-    "last": "1405/10/07",
-    "last_at": "2026-12-28T08:04:55Z",
-    "last_link": "https://tinhinan.net/podcast.html?episode=6b32181c150f3e6081642c8a",
-    "last_title": "ترامب يهاجم الاحتياطي الفيدرالي ويهدد كوبا",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T08:04:00Z",
+    "last_link": "https://tinhinan.net/podcast.html?episode=6b33696b2078fcb517153e77",
+    "last_title": "ترامب يتصاعد مع كوبا: صراع تجاري وعسكري يهدد الجزائر",
     "max_length": 7,
-    "median_length": 5,
+    "median_length": 4,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://tinhinan.net/podcasts/6b33696b2078fcb517153e77.mp3",
+        "at": "2026-12-29T08:04:00Z",
+        "t": "ترامب يتصاعد مع كوبا: صراع تجاري وعسكري يهدد الجزائر"
+      },
       {
         "a": "https://tinhinan.net/podcasts/6b32181c150f3e6081642c8a.mp3",
         "at": "2026-12-28T08:04:55Z",
@@ -102220,14 +102225,14 @@
         "a": "https://tinhinan.net/podcasts/6b2a2f1c44dd99a8e9dbb46e.mp3",
         "at": "2026-12-22T08:04:51Z",
         "t": "محسن رضائي يهدد بانتقام موجع وسط تصاعد الصراعات"
-      },
-      {
-        "a": "https://tinhinan.net/podcasts/6b28dd8144dd99a8e9db7755.mp3",
-        "at": "2026-12-21T08:04:26Z",
-        "t": "سيرغي لافروف يتصدى للعرقلة في معرض الإنتاج الجزائري"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T08:04:00Z",
+        "link": "https://tinhinan.net/podcast.html?episode=6b33696b2078fcb517153e77",
+        "title": "ترامب يتصاعد مع كوبا: صراع تجاري وعسكري يهدد الجزائر"
+      },
       {
         "at": "2026-12-28T08:04:55Z",
         "link": "https://tinhinan.net/podcast.html?episode=6b32181c150f3e6081642c8a",
@@ -102237,11 +102242,6 @@
         "at": "2026-12-27T08:04:25Z",
         "link": "https://tinhinan.net/podcast.html?episode=6b30c683150f3e608163f7af",
         "title": "أحمد عطاف يتصادم مع طوغو على صفقات سونلغاز"
-      },
-      {
-        "at": "2026-12-26T08:04:22Z",
-        "link": "https://tinhinan.net/podcast.html?episode=6b2f74fd150f3e608163bda2",
-        "title": "الجزائر تواجه فقاعة طاقة بسبب حرب إيران والصراع الأوكراني"
       }
     ],
     "recent_30d": [
@@ -102256,7 +102256,7 @@
       0,
       15,
       17,
-      8
+      9
     ],
     "status": "active"
   },
@@ -156143,8 +156143,8 @@
     ],
     "recent_30d": [
       12,
-      12,
-      7,
+      13,
+      6,
       12,
       13,
       12,
@@ -187166,8 +187166,8 @@
       3,
       3,
       23,
-      74,
-      93,
+      75,
+      92,
       5,
       4,
       8,
