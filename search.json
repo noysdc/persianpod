@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-[{% for p in site.podcasts %}{% assign st = site.data.rss_stats[p.slug] %}{%- assign sy_md = p.start_year | plus: 0 -%}{%- assign sy = st.first_year | default: 0 -%}{%- if sy_md > 0 and sy_md < 1700 and sy == 0 or sy_md > 0 and sy_md < 1700 and sy_md < sy -%}{%- assign sy = sy_md -%}{%- endif -%}{%- assign ap = p.apple_podcasts | split: "/id" | last | plus: 0 -%}{%- assign stv = p.status_override | default: p.status | default: st.status | default: "unknown" -%}
+[{% for p in site.podcasts %}{% assign st = site.data.rss_stats[p.slug] %}{%- assign sy_md = p.start_year | plus: 0 -%}{%- assign sy = st.first_year | default: 0 -%}{%- if sy_md > 0 and sy_md < 1700 and sy == 0 or sy_md > 0 and sy_md < 1700 and sy_md < sy -%}{%- assign sy = sy_md -%}{%- endif -%}{%- assign ap = p.apple_podcasts | split: "/id" | last | plus: 0 -%}{%- assign stv = p.status_override | default: p.status | default: st.status | default: "unknown" -%}{%- if st.rss_reactivated -%}{%- if stv == "inactive" or stv == "paused" or stv == "غیرفعال" or stv == "تعلیق" or stv == "معلق" -%}{%- assign stv = "active" -%}{%- endif -%}{%- endif -%}
 {%- if stv contains "متوقف" or stv == "stopped" or stv == "ended" or stv == "تمام‌شده" or stv == "تمام شده" or stv == "پایانیافته" or stv == "پایان‌یافته" or stv == "پایان یافته" -%}{%- assign stv = "stopped" -%}
 {%- elsif stv == "paused" or stv == "inactive" or stv == "غیرفعال" or stv == "تعلیق" or stv == "معلق" -%}{%- assign stv = "inactive" -%}
 {%- elsif stv == "فعال" or stv == "active" -%}{%- assign stv = "active" -%}

@@ -482,6 +482,41 @@ def sync_recent_episodes(path, recent, limit=3):
     path.write_text(updated, encoding="utf-8")
     return True
 
+
+def apply_rss_reactivation(result, previous, front_matter_data):
+    """Reactivate a manually inactive podcast only when RSS gains a genuinely newer episode.
+    Explicitly stopped podcasts remain stopped; the reactivation flag persists across later RSS runs.
+    """
+    previous = previous or {}
+    front_matter_data = front_matter_data or {}
+    manual = str(front_matter_data.get("status_override") or front_matter_data.get("status") or "").strip().lower()
+    stopped = {"stopped", "ended", "متوقف", "تمام‌شده", "تمام شده", "پایانیافته", "پایان‌یافته", "پایان یافته"}
+    inactive = {"inactive", "paused", "غیرفعال", "تعلیق", "معلق"}
+
+    if manual in stopped:
+        result.pop("rss_reactivated", None)
+        return result
+    if manual not in inactive:
+        result.pop("rss_reactivated", None)
+        return result
+
+    old_at = parse_date(previous.get("last_at"))
+    new_at = parse_date(result.get("last_at"))
+    if old_at and new_at:
+        old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
+        new_utc = new_at.replace(tzinfo=dt.timezone.utc) if new_at.tzinfo is None else new_at.astimezone(dt.timezone.utc)
+        if new_utc > old_utc and result.get("status") == "active":
+            result["rss_reactivated"] = True
+            return result
+
+    # Keep the override only while RSS itself still classifies the latest episode as active.
+    if previous.get("rss_reactivated") and result.get("status") == "active":
+        result["rss_reactivated"] = True
+    else:
+        result.pop("rss_reactivated", None)
+    return result
+
+
 def main():
     previous = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     prev_errors = json.loads(ERRORS.read_text(encoding="utf-8")) if ERRORS.exists() else {}
@@ -490,6 +525,7 @@ def main():
     errors = {}
     jobs = []
     podcast_paths = {}
+    podcast_meta = {}
     all_slugs = set()
     for path in sorted(PODCASTS.glob("*.md")):
         fm = front_matter(path)
@@ -498,6 +534,7 @@ def main():
         # کلید همان slug داخل فایل است (که سایت و صفحه‌ی «تازه‌ها» با آن می‌خوانند)؛ اگر نبود، نام فایل
         slug = str(fm.get("slug") or path.stem)
         podcast_paths[slug] = path
+        podcast_meta[slug] = fm
         if not feed:
             continue
         if slug in prev_errors and prev_errors[slug].get("rss") == feed and not retry_all and not retry_due(slug):
@@ -543,6 +580,7 @@ def main():
                     incoming = new_utc.isoformat() if new_utc else "no valid publication date"
                     print(f"STALE {slug}: RSS snapshot {incoming} older/incomplete than saved {old_utc.isoformat()}; keeping previous data", file=sys.stderr)
                     continue
+            apply_rss_reactivation(res, old, podcast_meta.get(slug))
             stats[slug] = res
             sync_recent_episodes(podcast_paths.get(slug), stats[slug].get("recent"))
             all_eps = stats[slug].pop("_all", None)

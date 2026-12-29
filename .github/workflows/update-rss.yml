@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "scripts/update_rss.py"
+      - "scripts/test_update_rss_status.py"
       - ".github/workflows/update-rss.yml"
   schedule:
     - cron: "*/10 * * * *"   # هر ۱۰ دقیقه (گیت‌هاب ممکن است چند دقیقه دیرتر اجرا کند)
@@ -26,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - name: Test RSS status reactivation
+        run: python -m unittest test_update_rss_status -v
+        working-directory: scripts
       - name: Update RSS stats
         env:
           RSS_RETRY_ALL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}   # اجرای دستی، فیدهای خراب را هم دوباره امتحان می‌کند
