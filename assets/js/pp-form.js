@@ -282,7 +282,7 @@
       var f = logoIn.files[0], prev = $(".pf-prev", drop), fn = $(".pf-fn", drop);
       msg(""); clearErr(logoIn);
       if (!f) { prev.hidden = true; fn.textContent = ""; progress(); return; }
-      if (!/^image\/(png|jpeg)$/.test(f.type) || f.size > 2 * 1024 * 1024) {
+      if (!/^image\\/(png|jpeg|webp)$/.test(f.type) || f.size > 1200 * 1024) {
         logoIn.value = ""; prev.hidden = true; fn.textContent = ""; progress();
         return showErr(logoIn, "کاور باید PNG، JPG یا WebP و حداکثر ۱٫۲ مگابایت باشد.");
       }
