@@ -17,12 +17,14 @@
 فقط با کتابخانه‌ی استاندارد پایتون + PyYAML.
 """
 import argparse, base64, html, json, mimetypes, os, re, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, uuid
+from datetime import datetime, timezone
 from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 PODCASTS = ROOT / "_podcasts"
 STATE = ROOT / "_data" / "tg_posts.json"
+HISTORY = ROOT / "_data" / "tg_post_history.json"
 TEMPLATE = Path(__file__).resolve().parent / "tg_card_template.html"
 SITE = "https://persianpod.ir"
 API = os.environ.get("TELEGRAM_API_BASE", "https://api.telegram.org")
@@ -286,6 +288,19 @@ def save_state(d):
     STATE.write_text(json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def load_history():
+    try:
+        data = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_history(d):
+    HISTORY.parent.mkdir(exist_ok=True)
+    HISTORY.write_text(json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def all_podcasts():
     for path in sorted(PODCASTS.glob("*.md")):
         fm, body = read_podcast(path)
@@ -345,6 +360,7 @@ def main():
         return 0
     sent = 0
     fails = []
+    history = load_history()
     for slug, fm, body in todo[: a.max]:
         caption = build_caption(fm, body, slug)
         card = build_card(fm, slug, caption).encode("utf-8")
@@ -367,6 +383,8 @@ def main():
             continue
         state[slug] = mid
         save_state(state)                         # بعد از هر پست ذخیره می‌شود تا با خطای بعدی دوباره‌پست نشود
+        history[slug] = {"message_id": mid, "sent_at": datetime.now(timezone.utc).isoformat(), "chat_id": chat}
+        save_history(history)
         sent += 1
         print(f"ok {slug}: message_id={mid}")
         time.sleep(3)

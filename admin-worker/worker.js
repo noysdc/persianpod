@@ -111,10 +111,10 @@ async function api(req,env,url){
     return json({ok:true,path:to});
   }
   if(url.pathname==="/api/telegram"){
-    const [tg,pods]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts")]);const state=JSON.parse(tg.text||"{}");
-    const items=pods.map(p=>{const slug=p.name.replace(/\.md$/,"");const val=state[slug];return {slug,status:val===undefined?"pending":Number(val)>0?"sent":"registered",messageId:Number(val)||null};});
+    const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);const state=JSON.parse(tg.text||"{}");const history=JSON.parse(hist.text||"{}");
+    const items=pods.map(p=>{const slug=p.name.replace(/\.md$/,"");const val=state[slug];const h=history[slug]||{};return {slug,status:val===undefined?"pending":Number(val)>0?"sent":"registered",messageId:Number(val)||null,sentAt:h.sent_at||null};});
     const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length};
-    return json({items,counts,warning:"فایل فعلی tg_posts.json فقط شناسه پیام یا مقدار صفر را نگه می‌دارد؛ تاریخچه و زمان دقیق ارسال برای پست‌های قدیمی در آن موجود نیست."});
+    return json({items,counts,warning:"زمان ارسال برای پست‌های قدیمی در داده‌های قبلی ثبت نشده بود؛ ارسال‌های جدید از این پس با تاریخ و ساعت دقیق ثبت می‌شوند."});
   }
   if(url.pathname==="/api/analytics"){
     const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));

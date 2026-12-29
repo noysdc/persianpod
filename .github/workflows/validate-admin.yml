@@ -4,6 +4,8 @@ on:
     paths:
       - "admin/**"
       - "admin-worker/**"
+      - "scripts/telegram_post.py"
+      - ".github/workflows/telegram-post.yml"
       - "assets/js/pp-analytics.js"
       - "_data/nav.yml"
       - "_includes/pp-nav-items.html"
@@ -29,3 +31,8 @@ jobs:
         run: node --check admin-worker/worker.js
       - name: Check dashboard JavaScript syntax
         run: node --check admin/assets/admin.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Telegram publisher syntax
+        run: python -m py_compile scripts/telegram_post.py
