@@ -127,6 +127,7 @@ async function regSave(){
  }catch(e){regStatus(e.message);toast(e.message);}finally{reg$("#reg-save").disabled=false;}
 }
 document.addEventListener("DOMContentLoaded",()=>{
+ reg$("#reg-use-gemini")?.addEventListener("change",e=>{const enabled=e.target.checked;const options=reg$("#reg-gemini-options");if(options)options.hidden=!enabled;});
  reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",()=>regLoadInbox(1));
  reg$("#reg-inbox-search")?.addEventListener("input",e=>{regInboxQuery=e.target.value.trim();clearTimeout(window.regInboxSearchTimer);window.regInboxSearchTimer=setTimeout(()=>regLoadInbox(1),250);});
  reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});
