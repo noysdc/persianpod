@@ -79,7 +79,7 @@ async function api(req,env,url){
   }
   if(url.pathname==="/api/podcasts"){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
-    const q=(url.searchParams.get("q")||"").toLowerCase();const filtered=files.filter(x=>!q||x.name.toLowerCase().includes(q));const page=Math.max(1,Number(url.searchParams.get("page")||1));const pageSize=60;const slice=filtered.slice((page-1)*pageSize,page*pageSize);const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
+    const q=(url.searchParams.get("q")||"").toLowerCase();const filtered=files.filter(x=>!q||x.name.toLowerCase().includes(q));const page=Math.max(1,Number(url.searchParams.get("page")||1));const pageSize=30;const slice=filtered.slice((page-1)*pageSize,page*pageSize);const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
     return json({items,total:filtered.length,page,pages:Math.max(1,Math.ceil(filtered.length/pageSize)),pageSize});
   }
   if(url.pathname==="/api/content-list"){const kind=url.searchParams.get("collection")||"learn";const folder=kind==="podcasts"?"_podcasts":kind==="blog"?"_posts":kind==="learn"?"_learn":null;const files=folder?await listCollection(env,folder):(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name));return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
@@ -120,10 +120,12 @@ async function api(req,env,url){
   }
   if(url.pathname==="/api/analytics"){
     const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));
-    const rows=await env.DB.prepare("SELECT day,SUM(views) views FROM pageviews WHERE day>=date('now',?) GROUP BY day ORDER BY day").bind("-"+days+" days").all();
-    const top=await env.DB.prepare("SELECT path,SUM(views) views FROM pageviews WHERE day>=date('now',?) GROUP BY path ORDER BY views DESC LIMIT 12").bind("-"+days+" days").all();
-    const unique=await env.DB.prepare("SELECT COUNT(*) n FROM visitors WHERE day>=date('now',?)").bind("-"+days+" days").first();
-    const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date('now',?)").bind("-"+days+" days").first();
+    const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tehran",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+    const offset="-"+days+" days";
+    const rows=await env.DB.prepare("SELECT day,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY day ORDER BY day").bind(today,offset).all();
+    const top=await env.DB.prepare("SELECT path,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY path ORDER BY views DESC LIMIT 12").bind(today,offset).all();
+    const unique=await env.DB.prepare("SELECT COUNT(*) n FROM visitors WHERE day>=date(?,?)").bind(today,offset).first();
+    const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date(?,?)").bind(today,offset).first();
     return json({days,series:rows.results||[],top:top.results||[],unique:unique?.n||0,total:total?.n||0});
   }
 
