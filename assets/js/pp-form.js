@@ -79,7 +79,7 @@
 
     if (ty === "file")
       return '<div class="pf pf-wide"><span class="pf-l">' + esc(l) + star + "</span>" + hint +
-        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg"' + rq + dsc + ">" +
+        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg,image/webp"' + rq + dsc + ">" +
         '<span class="pf-drop-t">انتخاب تصویر</span><img class="pf-prev" alt="" hidden><span class="pf-fn"></span></label>' + errSlot(k) + "</div>";
 
     if (x && x.list)                                  // برچسب‌ها: تایپ + اینتر => چیپ
