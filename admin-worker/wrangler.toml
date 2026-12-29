@@ -18,6 +18,9 @@ migrations_dir = "migrations"
 pattern = "desk.persianpod.ir/*"
 zone_name = "persianpod.ir"
 
+[triggers]
+crons = ["0 */6 * * *", "*/15 * * * *"]
+
 [vars]
 GITHUB_OWNER = "noysdc"
 GITHUB_REPO = "persianpod"
