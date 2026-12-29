@@ -11,7 +11,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "persianpod-admin"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "f9452715-96de-420b-ac95-9041b18286b6"
 migrations_dir = "migrations"
 
 [[routes]]
