@@ -4,20 +4,25 @@ const reg$=s=>document.querySelector(s);
 function regStatus(t){reg$("#reg-status").textContent=t||"";}
 function regTextCard(title,value){return '<div class="stat"><b>'+esc(title)+'</b><p>'+esc(value||"در منبع موجود نیست")+'</p></div>';}
 async function loadRegistration(){try{const c=await api("registration/config");regCategories=c.categories||[];const sel=reg$("#reg-model");if(sel){sel.innerHTML=(c.models||[{id:c.model,label:c.model}]).map(m=>'<option value="'+esc(m.id)+'">'+esc(m.label)+'</option>').join("");sel.value=c.model||"gemini-3.8-flash";}regStatus(c.geminiConfigured?"Gemini آماده است؛ مدل پیش‌فرض: "+c.model:"برای فعال شدن تولید، Secret با نام GEMINI_API_KEY به Worker اضافه شود.");await regLoadInbox();}catch(e){regStatus(e.message);}}
-async function regLoadInbox(){
+let regInboxPage=1,regInboxQuery="";
+async function regLoadInbox(page=regInboxPage){
  const box=reg$("#reg-inbox-list");if(!box)return;
+ regInboxPage=Math.max(1,page);
  reg$("#reg-inbox-status").textContent="در حال دریافت…";
  try{
-  const d=await api("registration/inbox");const items=d.items||[];
+  const d=await api("registration/inbox?page="+regInboxPage+"&pageSize=30&q="+encodeURIComponent(regInboxQuery));
+  const items=d.items||[];
   box.innerHTML=items.length?items.map(x=>{
    const done=x.status==="registered";
    return '<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+
    (x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+
    '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"بایگانی‌شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+'</p>'+
    '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label></div></div>';
-  }).join(""):'<p class="muted">هنوز درخواستی در صندوق ثبت نشده است.</p>';
+  }).join(""):'<p class="muted">درخواستی با این جست‌وجو پیدا نشد.</p>';
   const doneCount=items.filter(x=>x.status==="registered").length;
-  reg$("#reg-inbox-status").textContent="تعداد درخواست‌ها: "+items.length+" · ساخته‌شده: "+doneCount+" · باقی‌مانده: "+(items.length-doneCount);
+  reg$("#reg-inbox-status").textContent="نمایش "+items.length+" مورد از "+(d.total||0)+" درخواست · صفحه "+(d.page||1)+" از "+(d.pages||1)+" · ساخته‌شده در این صفحه: "+doneCount;
+  const pager=reg$("#reg-inbox-pagination");
+  if(pager)pager.innerHTML='<button class="btn" type="button" data-reg-page="'+Math.max(1,(d.page||1)-1)+'" '+((d.page||1)<=1?"disabled":"")+'>قبلی</button><span class="muted">صفحه '+(d.page||1)+' / '+(d.pages||1)+'</span><button class="btn" type="button" data-reg-page="'+Math.min(d.pages||1,(d.page||1)+1)+'" '+((d.page||1)>=(d.pages||1)?"disabled":"")+'>بعدی</button>';
  }catch(e){box.innerHTML='<p class="muted">دریافت فهرست ممکن نشد: '+esc(e.message)+'</p>';reg$("#reg-inbox-status").textContent="";}
 }
 async function regSetDone(id,done,control){
@@ -32,6 +37,30 @@ async function regSetDone(id,done,control){
  finally{control.disabled=false;}
 }
 async function regSelectSubmission(id){try{const d=await api("registration/inbox/item?id="+encodeURIComponent(id));const x=d.item;regSubmissionId=x.id;reg$("#reg-review").hidden=true;reg$("#reg-form").value=x.markdown||"";reg$("#reg-rss").value=x.rss||((x.markdown.match(/^rss:\s*[\"']?([^\"'\\n]+)/m)||[])[1]||"");regImageBlob=null;reg$("#reg-logo-preview").removeAttribute("src");if(x.logo_bytes){const r=await fetch("/api/registration/inbox/logo?id="+encodeURIComponent(id),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);reg$("#reg-logo-area").hidden=false;}}await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status:"processing"})});regStatus("درخواست شماره "+id+" انتخاب شد؛ فرم و "+(x.logo_bytes?"لوگو":"بدون لوگو")+" بارگذاری شدند.");reg$("#reg-inbox-status").textContent="درخواست انتخاب‌شده: "+(x.title||id);reg$("#reg-generate").disabled=true;await regInspect();}catch(e){toast(e.message);}}
+
+
+function regRssCandidates(text){
+ const s=String(text||"");const found=[];
+ const add=v=>{try{const u=new URL(String(v||"").trim());if(["https:","http:"].includes(u.protocol)&&!found.includes(u.href))found.push(u.href);}catch{}};
+ for(const m of s.matchAll(/\bxmlUrl\s*=\s*["']([^"']+)["']/gi))add(m[1]);
+ for(const m of s.matchAll(/<link\b[^>]*\brel=["'](?:self|alternate)["'][^>]*\bhref=["']([^"']+)["']/gi))add(m[1]);
+ for(const m of s.matchAll(/\b(?:rss|feed|feed_url|feedUrl|xml_url|xmlUrl)\b\s*[:=]\s*["']?(https?:\/\/[^\s"'<>]+)/gi))add(m[1].replace(/[),;]+$/,""));
+ for(const m of s.matchAll(/https?:\/\/[^\s"'<>]+/gi)){const raw=m[0].replace(/[),;\]}]+$/,"");if(/(?:rss|feed|\.xml|\.atom|\.json|podcast)/i.test(raw))add(raw);}
+ return found;
+}
+async function regHandleIncomingFile(file){
+ if(!file)return;
+ if(file.type.startsWith("image/")){reg$("#reg-logo-area").hidden=false;await regPreviewLogo(file);regStatus("تصویر انتخاب شد و برای تبدیل به WebP آماده است.");return;}
+ if(file.size>2*1024*1024)throw Error("حجم فایل متنی نباید بیشتر از ۲ مگابایت باشد.");
+ const text=await file.text();reg$("#reg-form").value=text;regDetectRss(text);
+}
+function regDetectRss(text){
+ const urls=regRssCandidates(text);
+ const host=reg$("#reg-rss-detected");if(!host)return;
+ if(!urls.length){host.textContent="آدرس RSS در محتوای واردشده پیدا نشد؛ می‌توانی آن را دستی وارد کنی.";return;}
+ if(urls.length===1){reg$("#reg-rss").value=urls[0];host.textContent="فید شناسایی شد؛ در حال بررسی و استخراج لوگو…";regInspect();return;}
+ host.innerHTML="<span class='muted'>چند آدرس احتمالی پیدا شد؛ فید درست را انتخاب کن:</span> "+urls.map((u,i)=>'<button class="btn" type="button" data-reg-rss-choice="'+i+'" data-url="'+esc(u)+'">'+(i+1)+". "+esc(u)+'</button>').join("");
+}
 
 async function regInspect(){
  regStatus("در حال دریافت فرم و RSS…");reg$("#reg-generate").disabled=true;reg$("#reg-review").hidden=true;reg$("#reg-logo-area").hidden=false;if(!regSubmissionId)regImageBlob=null;
@@ -72,6 +101,24 @@ async function regSave(){
  }catch(e){regStatus(e.message);toast(e.message);}finally{reg$("#reg-save").disabled=false;}
 }
 document.addEventListener("DOMContentLoaded",()=>{
- reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",regLoadInbox);reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});reg$("#reg-inbox-list")?.addEventListener("change",e=>{const cb=e.target.closest("[data-reg-done]");if(cb)regSetDone(Number(cb.dataset.regDone),cb.checked,cb);});reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
+ reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",()=>regLoadInbox(1));
+ reg$("#reg-inbox-search")?.addEventListener("input",e=>{regInboxQuery=e.target.value.trim();clearTimeout(window.regInboxSearchTimer);window.regInboxSearchTimer=setTimeout(()=>regLoadInbox(1),250);});
+ reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});
+ reg$("#reg-inbox-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-page]");if(b)regLoadInbox(Number(b.dataset.regPage));});
+ reg$("#reg-inbox-list")?.addEventListener("change",e=>{const cb=e.target.closest("[data-reg-done]");if(cb)regSetDone(Number(cb.dataset.regDone),cb.checked,cb);});
+ reg$("#reg-rss-detected")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-rss-choice]");if(!b)return;reg$("#reg-rss").value=b.dataset.url;reg$("#reg-rss-detected").textContent="فید انتخاب شد؛ در حال بررسی…";regInspect();});
+ reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
  reg$("#reg-logo-file")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{reg$("#reg-logo-area").hidden=false;await regPreviewLogo(f);regStatus("لوگوی انتخابی آماده‌ی تبدیل به WebP است.");}catch(x){toast(x.message);}});
+ const drop=reg$("#reg-dropzone"),fileInput=reg$("#reg-source-file");
+ fileInput?.addEventListener("change",async e=>{try{await regHandleIncomingFile(e.target.files?.[0]);}catch(x){toast(x.message);}});
+ if(drop){
+  ["dragenter","dragover"].forEach(n=>drop.addEventListener(n,e=>{e.preventDefault();drop.classList.add("drag-over");}));
+  ["dragleave","dragend"].forEach(n=>drop.addEventListener(n,()=>drop.classList.remove("drag-over")));
+  drop.addEventListener("drop",async e=>{e.preventDefault();drop.classList.remove("drag-over");const file=e.dataTransfer?.files?.[0];try{await regHandleIncomingFile(file);}catch(x){toast(x.message);}});
+ }
+ reg$("#reg-form")?.addEventListener("paste",e=>{
+  const image=[...(e.clipboardData?.items||[])].find(x=>x.type.startsWith("image/"));
+  if(image){const file=image.getAsFile();if(file){e.preventDefault();regHandleIncomingFile(file).catch(x=>toast(x.message));}return;}
+  setTimeout(()=>regDetectRss(reg$("#reg-form").value),0);
+ });
 });
