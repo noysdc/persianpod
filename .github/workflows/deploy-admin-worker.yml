@@ -1,5 +1,10 @@
 name: Deploy PersianPod admin Worker
 on:
+  push:
+    branches: [master]
+    paths:
+      - "admin-worker/**"
+      - ".github/workflows/deploy-admin-worker.yml"
   workflow_dispatch:
     inputs:
       confirm:
