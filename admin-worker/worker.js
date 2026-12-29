@@ -63,9 +63,9 @@ async function listCollection(env,folder){
   return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:folder+"/"+x.path,sha:x.sha}));
 }
 async function overview(env){
-  const [pods,blocked,learn,blog,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),listCollection(env,"_posts"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
+  const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
-  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,blog:blog.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
+  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
 }
 
 function regSafeUrl(raw){
