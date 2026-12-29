@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/ad876949-7da7-44c8-aebf-9a20acd7e70f/play.mp3?v=6){:target="_blank" rel="noopener"}
-- [دوزخ ثروتمندان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/26c4fafd-c377-4548-96e4-c99fa111c0da/play.mp3?v=6){:target="_blank" rel="noopener"}
-- [فصل اول](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f0413c4f-0e38-4b84-9553-a876116d00bb/play.mp3?v=6){:target="_blank" rel="noopener"}
+- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/6f63ad8b-e8f1-4007-8786-6762ce90b653/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/e093ec07-af60-4638-98c8-f3b516d1fcdc/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [مارمولک سیاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4ac283f2-a28b-4b9b-85a2-9b93d7783641/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
