@@ -23,6 +23,7 @@ async function gh(env,path,opts={}) {
 function decode64(s){const bin=atob(s.replace(/\n/g,""));const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes);}
 function encode64(s){const bytes=enc.encode(s);let bin="";for(let i=0;i<bytes.length;i+=0x8000)bin+=String.fromCharCode(...bytes.subarray(i,i+0x8000));return btoa(bin);}
 function fm(text){const m=text.match(/^---\s*\r?\n([\s\S]*?)\r?\n---/);const v={};if(!m)return v;for(const line of m[1].split(/\r?\n/)){const x=line.match(/^([\w-]+):\s*(.*)$/);if(x)v[x[1]]=x[2].replace(/^["']|["']$/g,"");}return v;}
+function setFrontMatterValue(text,key,value){const m=text.match(/^(---\s*\r?\n)([\s\S]*?)(\r?\n---[\s\S]*)$/);if(!m)return text;const re=new RegExp("^"+key+":.*$","m");const line=key+": "+(value?"true":"false");const body=re.test(m[2])?m[2].replace(re,line):m[2]+"\n"+line;return m[1]+body+m[3];}
 const safeSlug=s=>String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9\u0600-\u06ff]+/g,"-").replace(/^-|-$/g,"").slice(0,90);
 async function contents(env,path,ref=BRANCH){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}?ref=${encodeURIComponent(ref)}`);}
 async function listDir(env,path){try{return await gh(env,`/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}&per_page=1000`)}catch(e){if(String(e).includes("404"))return [];throw e;}}
@@ -92,7 +93,7 @@ async function api(req,env,url){
     const q=(url.searchParams.get("q")||"").toLowerCase();const filtered=files.filter(x=>!q||x.name.toLowerCase().includes(q));const page=Math.max(1,Number(url.searchParams.get("page")||1));const pageSize=30;const slice=filtered.slice((page-1)*pageSize,page*pageSize);const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);const slug=m.slug||f.name.replace(/\.md$/,"");return {path:f.path,sha:v.sha,slug,title:m.title||f.name.replace(/\.md$/,""),category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||("/assets/img/podcasts/"+slug+".webp"),rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
     return json({items,total:filtered.length,page,pages:Math.max(1,Math.ceil(filtered.length/pageSize)),pageSize});
   }
-  if(url.pathname==="/api/content-list"){const kind=url.searchParams.get("collection")||"learn";const folder=kind==="podcasts"?"_podcasts":kind==="blog"?"_posts":kind==="learn"?"_learn":null;const files=folder?await listCollection(env,folder):(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name));return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
+  if(url.pathname==="/api/content-list"){const kind=url.searchParams.get("collection")||"learn";const folder=kind==="podcasts"?"_podcasts":kind==="blog"?"_posts":kind==="learn"?"_learn":null;const files=folder?await listCollection(env,folder):(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name));if(kind==="learn"){const items=await Promise.all(files.map(async x=>{try{const f=await readText(env,x.path);const m=fm(f.text);const slug=x.name.replace(/\.md$/,"");return {name:x.name,path:x.path,sha:f.sha,title:m.title||slug,description:m.description||"",image:m.image||"",date:m.date||"",permalink:m.permalink||("/learn/"+slug+"/")};}catch{return {name:x.name,path:x.path,sha:x.sha,title:x.name.replace(/\.md$/,"")};}}));return json({items});}return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
   if(url.pathname==="/api/content"&&req.method==="GET"){
     const path=url.searchParams.get("path")||"";if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
   }
@@ -110,7 +111,8 @@ async function api(req,env,url){
     const d=await req.json();const from=String(d.path||"");if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_podcasts\//,"_blocked/");
-    const movedSha=await movePath(env,from,to,f.text,"admin: block "+to);
+    const blockedText=setFrontMatterValue(setFrontMatterValue(f.text,"published",false),"reviewed",false);
+    const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
