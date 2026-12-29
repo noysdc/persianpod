@@ -202,5 +202,6 @@
 <script src="{{ '/assets/js/pp-suggest.js' | relative_url }}?v={{ site.asset_v }}" defer></script>
 <script src="{{ '/assets/js/pp-url-search.js' | relative_url }}?v={{ site.asset_v }}" defer></script>
 {% for s in page.scripts %}<script src="{{ s | relative_url }}?v={{ site.asset_v }}" defer></script>
-{% endfor %}</body>
+{% endfor %}<script src="{{ '/assets/js/pp-analytics.js' | relative_url }}?v={{ site.asset_v }}" defer></script>
+</body>
 </html>
