@@ -238,18 +238,14 @@ async function regGenerateFromRss(form,feed,categories){
  const slug=String(front.slug||base||host||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-|-+$/g,"").slice(0,90);
  if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
  const category=categories.some(x=>x.name===front.category)?front.category:(categories[0]?.name||"");
- let markdown=String(form.body||"").trim();
- const raw=String(form.raw||"");
- const hasFront=/^---\s*\r?\n[\s\S]*?\r?\n---/m.test(raw);
- if(hasFront)markdown=raw;
- else markdown="---\n---\n";
- markdown=regSetFrontMatter(markdown,"title",title||feed.title||"پادکست");
- markdown=regSetFrontMatter(markdown,"title_en",english||feed.title||"");
- markdown=regSetFrontMatter(markdown,"slug",slug);
- markdown=regSetFrontMatter(markdown,"category",category);
- markdown=regSetFrontMatter(markdown,"subcategories",Array.isArray(front.subcategories)?front.subcategories:[]);
- markdown=regSetFrontMatter(markdown,"description",String(front.description||feed.description||"").slice(0,500));
- markdown=regSetFrontMatter(markdown,"rss",feed.url);
+ const publicFields=["tags","status","language","creator","country","city","start_year","episode_count","frequency","duration","audience","logo","castbox_id","castbox_channel","apple_podcasts","spotify","website","youtube","instagram","telegram","threads","collab","collab_types"];
+ const values={title:title||feed.title||"پادکست",title_en:english,slug,category,subcategories:Array.isArray(front.subcategories)?front.subcategories:[],description:String(front.description||feed.description||"").slice(0,200),rss:feed.url};
+ for(const key of publicFields){
+  const value=front[key];const visibility=front[key+"_vis"];
+  if(visibility===false||String(visibility).toLowerCase()==="false"||value===undefined||value===null||value==="")continue;
+  values[key]=value;
+ }
+ let markdown="---\n"+Object.entries(values).map(([key,value])=>key+": "+JSON.stringify(value)).join("\n")+"\n---\n";
  const merged=regMergeEnrichedMarkdown(markdown,feed);
  return {generated:{slug,category,subcategories:Array.isArray(front.subcategories)?front.subcategories:[],markdown:merged.markdown,review_notes:["این پیش‌نویس مستقیماً از اطلاعات RSS ساخته شده و از Gemini استفاده نشده است.",...merged.notes]},feed,categories,modelUsed:"RSS · بدون هوش مصنوعی",modelAttempts:[]};
 }
