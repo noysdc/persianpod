@@ -981,6 +981,7 @@ def write_dashboard_index(now=None):
     """Write a compact status index for the admin panel using the refresh queue classifier."""
     st = load_state()
     groups = {k: 0 for k in ("done", "pending", "error", "protected", "manual", "reverted")}
+    groups["created_by_admin"] = 0
     items = []
     for path in sorted(PODS.glob("*.md")):
         page = parse_page(path)
@@ -991,6 +992,9 @@ def write_dashboard_index(now=None):
         status, reason = classify(slug, st)
         groups[status] = groups.get(status, 0) + 1
         ps = st["podcasts"].get(slug, {})
+        creator = str(meta.get("created_by") or "")
+        if creator.strip().lower() in {"admin", "manual", "owner"}:
+            groups["created_by_admin"] += 1
         items.append({
             "slug": slug,
             "title": str(meta.get("title") or slug),
@@ -1001,7 +1005,7 @@ def write_dashboard_index(now=None):
             "last_run": str(ps.get("last_run") or ps.get("last_attempt_at") or ""),
             "last_result": str(ps.get("last_result") or ps.get("result") or ""),
             "model": str(ps.get("model") or ""),
-            "creator": str(meta.get("created_by") or ""),
+            "creator": creator,
             "episode_count": meta.get("episode_count") or "",
         })
     items.sort(key=lambda x: (x["status"], x["title"].casefold(), x["slug"]))
