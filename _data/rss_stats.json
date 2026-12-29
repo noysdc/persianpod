@@ -20521,8 +20521,8 @@
     "recent_30d": [
       3,
       4,
-      1,
       2,
+      1,
       2,
       0,
       0,
@@ -75864,8 +75864,8 @@
       49,
       0,
       0,
-      3,
-      61,
+      4,
+      60,
       62,
       49,
       65,
@@ -110623,21 +110623,27 @@
     "status": "stopped"
   },
   "podcast-aadmhai-mamoli": {
-    "avg_gap_days": 2.5,
-    "avg_length": 144,
-    "episodes": 119,
-    "eps_365": 5,
-    "eps_90": 5,
+    "avg_gap_days": 2.6,
+    "avg_length": 145,
+    "episodes": 120,
+    "eps_365": 6,
+    "eps_90": 6,
     "first_at": "2022-06-24",
     "first_year": 1401,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T11:49:42Z",
-    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b30fb5649f9b264587c8679",
-    "last_title": "اپیزود صدوهفدهم | رسول سِیری، مکانیک خودروهای سنگین در ایرلند | ساخت مسیر شغلی شخصی موفق",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T16:38:29Z",
+    "last_link": "https://shows.acast.com/ordmen-podcast/episodes/6b33e204595653532b2d6c4c",
+    "last_title": "اپیزود صدوهجدهم | فرید معینی‌فر، کارشناس سرمایه‌گذاری و دارایی‌های خصوصی | رشد حرفه‌ای در دنیای سرمایه‌گذاری",
     "max_length": 236,
     "median_length": 130,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b33e204595653532b2d6c4c/media.mp3",
+        "at": "2026-12-29T16:38:29Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798561862212-36c878a0-0002-4e0f-88e7-a25a8942ae27.jpeg",
+        "t": "اپیزود صدوهجدهم | فرید معینی‌فر، کارشناس سرمایه‌گذاری و دارایی‌های خصوصی | رشد حرفه‌ای در دنیای سرمایه‌گذاری"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/6b30fb5649f9b264587c8679/media.mp3",
         "at": "2026-12-27T11:49:42Z",
@@ -110679,15 +110685,15 @@
         "at": "2025-08-13T14:11:16Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/56e576ecab04c3cc521298473cc1dd0c.jpg",
         "t": "توقف کست‌باکس و تغییر پلتفرم اپیزودهای صوتی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2274af5da54aea565ef86f/e/album-5bd7380e52354a9ea851cb48a4c8e9ee-f09caf21166746fe915e7f6646793957/media.mp3",
-        "at": "2025-02-02T08:07:55Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/419b9e734e57046f3eb20d52f242dec1.jpg",
-        "t": "اپیزود صدودوازدهم | مریم افتخاری،‌ دکترای برق، سرپرست فنی پروژه در آلمان | مسیر شغلی رهبری فنی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T16:38:29Z",
+        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798561862212-36c878a0-0002-4e0f-88e7-a25a8942ae27.jpeg",
+        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b33e204595653532b2d6c4c",
+        "title": "اپیزود صدوهجدهم | فرید معینی‌فر، کارشناس سرمایه‌گذاری و دارایی‌های خصوصی | رشد حرفه‌ای در دنیای سرمایه‌گذاری"
+      },
       {
         "at": "2026-12-27T11:49:42Z",
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798371963081-44409828-851e-4c53-acdf-475016d76c50.jpeg",
@@ -110699,12 +110705,6 @@
         "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1798123996623-aec99906-d446-4707-bd0f-9fcc242863cb.jpeg",
         "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2d3338b5c6cfcf8e8494a2",
         "title": "اپیزود صدوشانزدهم | فرزاد فروغی، استادیار دانشگاه پسیفیک و فاندر بیومدیسکا| فعالیت هم‌زمان در صنعت و دانشگاه"
-      },
-      {
-        "at": "2026-12-22T11:37:41Z",
-        "i": "https://assets.pippa.io/shows/6b2274af5da54aea565ef86f/1797939076461-3f199900-2f28-4f93-b800-f998e2bb57ba.jpeg",
-        "link": "https://shows.acast.com/ordmen-podcast/episodes/6b2a6106b2ecd50f712a2c54",
-        "title": "اپیزود صدوپانزدهم | بهزاد ولی‌پور، دکتری اپیدمیالوژی،‌ دانشمند داده‌های جغرافیایی | دیتاساینس در علوم طبیعی"
       }
     ],
     "recent_30d": [
@@ -110719,7 +110719,7 @@
       0,
       0,
       0,
-      5
+      6
     ],
     "status": "active"
   },
@@ -185837,8 +185837,8 @@
       8,
       74,
       89,
-      101,
-      87,
+      102,
+      86,
       78,
       65,
       92
