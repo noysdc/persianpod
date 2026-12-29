@@ -15,7 +15,7 @@ async function session(req,env) { const c=req.headers.get("Cookie")||"", m=c.mat
 const cookie = v => `pp_admin=${v}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${SESSION_TTL}`;
 const clearCookie = "pp_admin=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0";
 async function gh(env,path,opts={}) {
-  const r=await fetch("https://api.github.com"+path,{...opts,headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+env.GITHUB_TOKEN,"X-GitHub-Api-Version":"2022-11-28",...(opts.headers||{})}});
+  const r=await fetch("https://api.github.com"+path,{...opts,headers:{"User-Agent":"PersianPod-Admin-Worker",Accept:"application/vnd.github+json",Authorization:"Bearer "+env.GITHUB_TOKEN,"X-GitHub-Api-Version":"2022-11-28",...(opts.headers||{})}});
   const body=await r.text();let data;try{data=JSON.parse(body)}catch{data={message:body.slice(0,500)}}
   if(!r.ok)throw new Error("GitHub "+r.status+": "+(data.message||"request failed"));
   return data;
