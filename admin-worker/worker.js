@@ -136,7 +136,7 @@ function regReuseFeed(candidate,rss){
  return {url:rss,title:clip(candidate.title,500),description:clip(candidate.description,2500),author:clip(candidate.author,300),language:clip(candidate.language,40),image:clip(candidate.image,1200),episodeCount:Math.max(0,Math.min(100000,Number(candidate.episodeCount)||0)),latest,episodes,contentType:clip(candidate.contentType,120)};
 }
 function regBuildEnrichedBody(feed,meta){
- const clean=v=>String(v||"").replace(/<[^>]*>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,"<").replace(/&gt;/gi,">").replace(/\s+/g," ").trim();
+ const clean=v=>String(v||"").replace(/<[^>]*>/g," ").replace(/Hosted on Acast\.\s*/gi," ").replace(/See\s+acast\.com\/privacy\s+for\s+more\s+information\.?/gi," ").replace(/(?:https?:\/\/|www\.)[^\s]+(?=\s*$)/gi," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,"<").replace(/&gt;/gi,">").replace(/\s+/g," ").replace(/[\s،؛:|—-]+$/g,"").trim();
  const title=clean(meta.title||feed.title||"این پادکست");
  const description=clean(feed.description||meta.description||"");
  const episodes=(feed.episodes||[]).filter(x=>clean(x.title)).slice(0,100).map(x=>({...x,title:clean(x.title),description:clean(x.description)}));
