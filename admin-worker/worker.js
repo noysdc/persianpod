@@ -207,7 +207,7 @@ function regBuildEnrichedBody(feed,meta){
   :(selected.length
     ?"اطلاعات توضیحی فید کوتاه است؛ عنوان و شرح قسمت‌های منتشرشده نشان می‌دهد که این برنامه محتوای خود را در قالب قسمت‌های موضوعی و مستقل ارائه می‌کند."
     :"در فید فعلی اطلاعات متنی کافی برای معرفی موضوعی این پادکست ثبت نشده است.");
- const sections=["# "+title+"\n\n"+intro];
+ const sections=[intro];
  if(selected.length){
   const paragraphs=selected.map(ep=>{
    const summary=clean(ep.description,340);
