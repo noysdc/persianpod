@@ -317,6 +317,14 @@ class DashboardIndex(Base):
         self.assertEqual(data["items"][0]["status"], "manual")
         self.assertEqual(data["items"][0]["permalink"], "/podcasts/demo/")
 
+    def test_admin_created_page_is_not_auto_enriched(self):
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\\ncreated_by: admin')
+        self.page.write_text(content, encoding="utf-8")
+        self.go()
+        self.assertEqual(self.calls, 0)
+        self.assertNotIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+        self.assertEqual(R.load_state()["podcasts"]["demo"]["last_result"], "skipped")
+
     def test_queue_page_is_reported_as_pending(self):
         data = R.write_dashboard_index()
         self.assertEqual(data["totals"]["pending"], 1)
