@@ -126,7 +126,26 @@ async function api(req,env,url){
     const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date('now',?)").bind("-"+days+" days").first();
     return json({days,series:rows.results||[],top:top.results||[],unique:unique?.n||0,total:total?.n||0});
   }
-  if(url.pathname==="/api/events"){
+
+  if(url.pathname==="/api/site-data"&&req.method==="GET"){
+    const path=url.searchParams.get("file")||"";
+    const allowed=["_data/categories.yml","_data/cities.yml","_data/links.yml","_data/fields.yml","_data/learn.yml","_data/nav.yml"];
+    if(!allowed.includes(path))return json({error:"این فایل برای ویرایش از پنل مجاز نیست."},400);
+    const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
+  }
+  if(url.pathname==="/api/site-data"&&req.method==="POST"){
+    const d=await req.json();const path=String(d.path||"");
+    const allowed=["_data/categories.yml","_data/cities.yml","_data/links.yml","_data/fields.yml","_data/learn.yml","_data/nav.yml"];
+    if(!allowed.includes(path))return json({error:"این فایل برای ویرایش از پنل مجاز نیست."},400);
+    const content=String(d.content||"");
+    if(!content.trim()||content.length>300000)return json({error:"محتوا خالی یا بیش از حد مجاز است."},400);
+    const old=await readText(env,path);
+    if(d.sha!==old.sha)return json({error:"این فایل در مخزن تغییر کرده؛ دوباره بارگذاری کن."},409);
+    const saved=await saveText(env,path,content,"admin: update "+path,old.sha);
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('site_data_saved',?,?)").bind(path,Date.now()).run();
+    return json({ok:true,path,sha:saved.content?.sha||null});
+  }
+\n  if(url.pathname==="/api/events"){
     const rows=await env.DB.prepare("SELECT kind,detail,created_at FROM admin_events ORDER BY id DESC LIMIT 50").all();return json({items:rows.results||[]});
   }
   if(url.pathname==="/api/upload"&&req.method==="POST"){
