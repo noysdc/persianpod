@@ -1,0 +1,125 @@
+/**
+ * PersianPod Admin API — isolated Cloudflare Worker.
+ * Required secrets: ADMIN_PASSWORD, SESSION_SECRET, GITHUB_TOKEN.
+ * Required binding: DB (D1). Never expose GITHUB_TOKEN to the browser.
+ */
+const OWNER = "noysdc", REPO = "persianpod", BRANCH = "master";
+const SESSION_TTL = 60 * 60 * 8;
+const enc = new TextEncoder();
+const json = (data, status=200, headers={}) => new Response(JSON.stringify(data), {status, headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store",...headers}});
+const b64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_");
+const unb64u = s => Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
+async function hmac(secret, value) { const k=await crypto.subtle.importKey("raw",enc.encode(secret),{name:"HMAC",hash:"SHA-256"},false,["sign","verify"]); return new Uint8Array(await crypto.subtle.sign("HMAC",k,enc.encode(value))); }
+async function issue(env, ua="") { const p=b64u(enc.encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_TTL,nonce:crypto.randomUUID(),ua:ua.slice(0,80)}))); return p+"."+b64u(await hmac(env.SESSION_SECRET,p)); }
+async function session(req,env) { const c=req.headers.get("Cookie")||"", m=c.match(/(?:^|; )pp_admin=([^;]+)/); if(!m)return false; const [p,s]=m[1].split("."); if(!p||!s)return false; try {const sig=await hmac(env.SESSION_SECRET,p);const got=unb64u(s);if(got.length!==sig.length||!got.every((v,i)=>v===sig[i]))return false;const data=JSON.parse(new TextDecoder().decode(unb64u(p)));return data.exp>Math.floor(Date.now()/1000);}catch{return false;} }
+const cookie = v => `pp_admin=${v}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${SESSION_TTL}`;
+const clearCookie = "pp_admin=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0";
+async function gh(env,path,opts={}) {
+  const r=await fetch("https://api.github.com"+path,{...opts,headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+env.GITHUB_TOKEN,"X-GitHub-Api-Version":"2022-11-28",...(opts.headers||{})}});
+  const body=await r.text();let data;try{data=JSON.parse(body)}catch{data={message:body.slice(0,500)}}
+  if(!r.ok)throw new Error("GitHub "+r.status+": "+(data.message||"request failed"));
+  return data;
+}
+function decode64(s){const bin=atob(s.replace(/\n/g,""));const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes);}
+function encode64(s){const bytes=enc.encode(s);let bin="";for(let i=0;i<bytes.length;i+=0x8000)bin+=String.fromCharCode(...bytes.subarray(i,i+0x8000));return btoa(bin);}
+function fm(text){const m=text.match(/^---\s*\r?\n([\s\S]*?)\r?\n---/);const v={};if(!m)return v;for(const line of m[1].split(/\r?\n/)){const x=line.match(/^([\w-]+):\s*(.*)$/);if(x)v[x[1]]=x[2].replace(/^["']|["']$/g,"");}return v;}
+const safeSlug=s=>String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9\u0600-\u06ff]+/g,"-").replace(/^-|-$/g,"").slice(0,90);
+async function contents(env,path,ref=BRANCH){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}?ref=${encodeURIComponent(ref)}`);}
+async function listDir(env,path){try{return await gh(env,`/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}&per_page=1000`)}catch(e){if(String(e).includes("404"))return [];throw e;}}
+async function readText(env,path){const f=await contents(env,path);return {text:decode64(f.content),sha:f.sha};}
+async function saveText(env,path,content,message,sha=null){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message,content:encode64(content),branch:BRANCH,...(sha?{sha}:{})})});}
+async function deletePath(env,path,sha,message){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"DELETE",headers:{"content-type":"application/json"},body:JSON.stringify({message,sha,branch:BRANCH})});}
+function allowedContentPath(path){return /^(_podcasts|_blocked|_learn)\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
+async function listCollection(env,folder){const arr=await listDir(env,folder);return (Array.isArray(arr)?arr:[]).filter(x=>x.type==="file"&&x.name.endsWith(".md")).map(x=>({name:x.name,path:x.path,sha:x.sha,url:x.html_url}));}
+async function overview(env){
+  const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
+  const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
+  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
+}
+async function api(req,env,url){
+  if(url.pathname==="/api/login"&&req.method==="POST"){
+    const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
+    if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
+    const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);
+    if(diff!==0){await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid password',?)").bind(Date.now()).run().catch(()=>{});return json({error:"رمز عبور درست نیست."},401);}
+    const token=await issue(env,req.headers.get("user-agent")||"");return json({ok:true},{status:200,headers:{"set-cookie":cookie(token)}});
+  }
+  if(url.pathname==="/api/logout"&&req.method==="POST")return json({ok:true},{status:200,headers:{"set-cookie":clearCookie}});
+  if(url.pathname==="/api/track"&&req.method==="POST"){
+    const d=await req.json().catch(()=>({}));const path=String(d.path||"/").slice(0,300);const sid=String(d.sid||"").slice(0,80);
+    if(!/^\/[\w\-\u0600-\u06ff/%?=&.]*$/.test(path)||!sid)return json({ok:false},400);
+    const day=new Date().toISOString().slice(0,10);
+    await env.DB.prepare("INSERT INTO pageviews(day,path,views,unique_sessions) VALUES(?,?,1,1) ON CONFLICT(day,path) DO UPDATE SET views=views+1").bind(day,path).run();
+    await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('pageview',?,?)").bind(path,Date.now()).run().catch(()=>{});
+    return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
+  }
+  if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
+  if(url.pathname==="/api/overview")return json(await overview(env));
+  if(url.pathname==="/api/podcasts"){
+    const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
+    const q=(url.searchParams.get("q")||"").toLowerCase();const items=await Promise.all(files.filter(x=>!q||x.name.toLowerCase().includes(q)).slice(0,250).map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
+    return json({items,total:files.length,limited:items.length<files.length});
+  }
+  if(url.pathname==="/api/content"&&req.method==="GET"){
+    const path=url.searchParams.get("path")||"";if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
+  }
+  if(url.pathname==="/api/content"&&req.method==="POST"){
+    const d=await req.json();const path=String(d.path||"");if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);
+    const content=String(d.content||"");if(content.length>500000)return json({error:"حجم متن بیش از حد مجاز است."},413);
+    if(!/^---\s*\r?\n/.test(content))return json({error:"فایل Markdown باید Front Matter داشته باشد."},400);
+    const exists=await readText(env,path).catch(()=>null);if(exists&&d.sha!==exists.sha)return json({error:"فایل در مخزن تغییر کرده؛ صفحه را تازه‌سازی کن."},409);
+    if(!exists&&d.sha)return json({error:"فایل پیدا نشد یا تغییر کرده است."},409);
+    const r=await saveText(env,path,content,"admin: update "+path,exists?.sha||null);
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('content_saved',?,?)").bind(path,Date.now()).run();
+    return json({ok:true,commit:r.commit?.sha||null});
+  }
+  if(url.pathname==="/api/block"&&req.method==="POST"){
+    const d=await req.json();const from=String(d.path||"");if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
+    const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
+    const to="_blocked/"+from.split("/").pop();await saveText(env,to,f.text,"admin: block "+to);const verify=await readText(env,to);await deletePath(env,from,f.sha,"admin: move to blocked "+from);
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
+    return json({ok:true,path:to,sha:verify.sha});
+  }
+  if(url.pathname==="/api/unblock"&&req.method==="POST"){
+    const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
+    const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
+    const to="_podcasts/"+from.split("/").pop();await saveText(env,to,f.text,"admin: restore "+to);await deletePath(env,from,f.sha,"admin: unblock "+from);
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
+    return json({ok:true,path:to});
+  }
+  if(url.pathname==="/api/telegram"){
+    const [tg,pods]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts")]);const state=JSON.parse(tg.text||"{}");
+    const items=pods.map(p=>{const slug=p.name.replace(/\.md$/,"");const val=state[slug];return {slug,status:val===undefined?"pending":Number(val)>0?"sent":"registered",messageId:Number(val)||null};});
+    const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length};
+    return json({items,counts,warning:"فایل فعلی tg_posts.json فقط شناسه پیام یا مقدار صفر را نگه می‌دارد؛ تاریخچه و زمان دقیق ارسال برای پست‌های قدیمی در آن موجود نیست."});
+  }
+  if(url.pathname==="/api/analytics"){
+    const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));
+    const rows=await env.DB.prepare("SELECT day,SUM(views) views FROM pageviews WHERE day>=date('now',?) GROUP BY day ORDER BY day").bind("-"+days+" days").all();
+    const top=await env.DB.prepare("SELECT path,SUM(views) views FROM pageviews WHERE day>=date('now',?) GROUP BY path ORDER BY views DESC LIMIT 12").bind("-"+days+" days").all();
+    const unique=await env.DB.prepare("SELECT COUNT(*) n FROM visitors WHERE day>=date('now',?)").bind("-"+days+" days").first();
+    const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date('now',?)").bind("-"+days+" days").first();
+    return json({days,series:rows.results||[],top:top.results||[],unique:unique?.n||0,total:total?.n||0});
+  }
+  if(url.pathname==="/api/events"){
+    const rows=await env.DB.prepare("SELECT kind,detail,created_at FROM admin_events ORDER BY id DESC LIMIT 50").all();return json({items:rows.results||[]});
+  }
+  if(url.pathname==="/api/upload"&&req.method==="POST"){
+    const d=await req.json();const path=String(d.path||"");const data=String(d.base64||"");if(!/^assets\/img\/(podcasts|learn|uploads)\/[a-z0-9][a-z0-9_-]{0,100}\.webp$/.test(path))return json({error:"مسیر تصویر مجاز نیست."},400);
+    if(data.length>5_000_000)return json({error:"تصویر بیش از 3.5 مگابایت است."},413);
+    const raw=data.replace(/^data:image\/webp;base64,/,"");const r=await gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message:"admin: upload "+path,content:raw,branch:BRANCH})});
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('image_uploaded',?,?)").bind(path,Date.now()).run();return json({ok:true,path,sha:r.content?.sha});
+  }
+  return json({error:"مسیر پیدا نشد."},404);
+}
+export default {
+ async fetch(req,env){
+  const url=new URL(req.url);
+  if(req.method==="OPTIONS")return new Response(null,{status:204,headers:{ "access-control-allow-origin":"https://desk.persianpod.ir","access-control-allow-credentials":"true","access-control-allow-methods":"GET,POST,OPTIONS","access-control-allow-headers":"Content-Type" }});
+  if(url.pathname.startsWith("/api/")){
+   try{return await api(req,env,url);}catch(e){return json({error:"خطای سرویس: "+String(e.message||e).slice(0,350)},500);}
+  }
+  return env.ASSETS.fetch(req);
+ }
+};
