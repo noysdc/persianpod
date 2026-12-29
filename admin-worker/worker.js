@@ -128,7 +128,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/upload"&&req.method==="POST"){
     const d=await req.json();const path=String(d.path||"");const data=String(d.base64||"");if(!/^assets\/img\/(podcasts|learn|uploads)\/[a-z0-9][a-z0-9_-]{0,100}\.webp$/.test(path))return json({error:"مسیر تصویر مجاز نیست."},400);
     if(data.length>5_000_000)return json({error:"تصویر بیش از 3.5 مگابایت است."},413);
-    const raw=data.replace(/^data:image\\/webp;base64,/,"");const old=await contents(env,path).catch(()=>null);const r=await gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message:"admin: upload "+path,content:raw,branch:BRANCH,...(old?{sha:old.sha}:{})})});
+    const raw=data.replace("data:image/webp;base64,","");const old=await contents(env,path).catch(()=>null);const r=await gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message:"admin: upload "+path,content:raw,branch:BRANCH,...(old?{sha:old.sha}:{})})});
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('image_uploaded',?,?)").bind(path,Date.now()).run();return json({ok:true,path,sha:r.content?.sha});
   }
   return json({error:"مسیر پیدا نشد."},404);
