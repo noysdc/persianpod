@@ -699,18 +699,19 @@ def save_state(st):
 def plan(st, pages, now, interval_days, force_new=False):
     """صف را به‌روز می‌کند. pages: {slug: (has_block, body_len)}"""
     q, known = st["queue"], st["podcasts"]
-    q[:] = [s for s in q if s in pages]
+    excluded = {s for s, p in known.items() if p.get("auto_refresh_disabled")}
+    q[:] = [s for s in q if s in pages and s not in excluded]
     started = parse_iso(st["cycle"].get("started", ""))
     due = started is None or (now - started).days >= interval_days
     if not q and (force_new or due):
         # اول پادکست‌های فعال، بعد متوقف‌شده‌ها؛ در هر گروه: بدون بلوک اول، صفحه‌ی لاغرتر اول
         def stopped(s):
             return pages[s][2] if len(pages[s]) > 2 else 0
-        order = sorted((s for s in pages if REGENERATE or not pages[s][0]), key=lambda s: (stopped(s), pages[s][0], pages[s][1] if not pages[s][0] else 0,
+        order = sorted((s for s in pages if s not in excluded and (REGENERATE or not pages[s][0])), key=lambda s: (stopped(s), pages[s][0], pages[s][1] if not pages[s][0] else 0,
                                              known.get(s, {}).get("last_run", ""), s))
         q.extend(order)
         st["cycle"] = {"started": stamp(now), "id": now.date().isoformat(), "total": len(order)}
-    fresh = [s for s in sorted(pages) if s not in known and s not in q]
+    fresh = [s for s in sorted(pages) if s not in known and s not in q and s not in excluded]
     q[:0] = fresh          # پادکست تازه‌اضافه‌شده منتظر چرخه‌ی بعد نمی‌ماند
     return st
 
@@ -956,6 +957,8 @@ def classify(slug, st):
         return "protected", "Front Matter نامعتبر"
     raw, meta, body, _ = page
     ps = st["podcasts"].get(slug, {})
+    if ps.get("auto_refresh_disabled"):
+        return "protected", "به درخواست مدیر از صف ساخت خودکار خارج شده است"
     if meta.get("published") is False:
         return "protected", "پیش‌نویس (published: false)"
     if meta.get("auto_refresh") is False:
