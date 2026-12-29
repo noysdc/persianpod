@@ -38,7 +38,7 @@ async function movePath(env,from,to,content,message){
   await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
 }
 function allowedContentPath(path){return /^(_podcasts|_blocked|_learn)\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
-async function listCollection(env,folder){const arr=await listDir(env,folder);return (Array.isArray(arr)?arr:[]).filter(x=>x.type==="file"&&x.name.endsWith(".md")).map(x=>({name:x.name,path:x.path,sha:x.sha,url:x.html_url}));}
+async function listCollection(env,folder){const commit=await gh(env,`/repos/${OWNER}/${REPO}/commits/${BRANCH}`);const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.commit.tree.sha}?recursive=1`);if(tree.truncated)throw new Error("Git tree is truncated; cannot safely list all files");return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.startsWith(folder+"/")&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:x.path,sha:x.sha}));}
 async function overview(env){
   const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
@@ -77,8 +77,8 @@ async function api(req,env,url){
   }
   if(url.pathname==="/api/podcasts"){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
-    const q=(url.searchParams.get("q")||"").toLowerCase();const items=await Promise.all(files.filter(x=>!q||x.name.toLowerCase().includes(q)).slice(0,250).map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
-    return json({items,total:files.length,limited:items.length<files.length});
+    const q=(url.searchParams.get("q")||"").toLowerCase();const filtered=files.filter(x=>!q||x.name.toLowerCase().includes(q));const page=Math.max(1,Number(url.searchParams.get("page")||1));const pageSize=60;const slice=filtered.slice((page-1)*pageSize,page*pageSize);const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
+    return json({items,total:filtered.length,page,pages:Math.max(1,Math.ceil(filtered.length/pageSize)),pageSize});
   }
   if(url.pathname==="/api/content-list"){const collection=url.searchParams.get("collection")==="pages"?"pages":"_learn";const files=collection==="pages"?(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name)) : await listCollection(env,"_learn");return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
   if(url.pathname==="/api/content"&&req.method==="GET"){
