@@ -82,6 +82,20 @@ export default {
     // Additive inbox copy: failure here must never block the existing email/Telegram notifications.
     if (env.DB) {
       try {
+        await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          received_at INTEGER NOT NULL,
+          status TEXT NOT NULL DEFAULT 'pending',
+          title TEXT NOT NULL DEFAULT '',
+          rss TEXT NOT NULL DEFAULT '',
+          email TEXT NOT NULL DEFAULT '',
+          markdown TEXT NOT NULL,
+          logo BLOB,
+          logo_mime TEXT NOT NULL DEFAULT '',
+          email_status TEXT NOT NULL DEFAULT 'pending'
+        )`).run();
+        await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
+        await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
         await env.DB.prepare("INSERT INTO registration_submissions(received_at,status,title,rss,email,markdown,logo,logo_mime,email_status) VALUES(?,?,?,?,?,?,?,?,?)")
           .bind(Date.now(), "pending", title.slice(0,300), rss.slice(0,1000), replyTo.slice(0,320), body.slice(0,190000), logoBytes, logoMime, "pending").run();
       } catch (e) { /* preserve the existing notification route even if inbox storage is unavailable */ }
