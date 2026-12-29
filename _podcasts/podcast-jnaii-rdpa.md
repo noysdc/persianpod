@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [آمدن اوسئی](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5a0fd79b-427b-4ce9-ab83-1dc77a2e3518/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [شکار و تاریکی.قسمت ۹](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/182f0245-2d7a-459b-b4f8-ae04e67fb822/play.mp3?v=7){:target="_blank" rel="noopener"}
-- [قول،فاتحه ای بر رمان پلیسی.‌۲](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/e8f06c86-ce3f-4c54-97b3-2027b57d41f3/play.mp3?v=7){:target="_blank" rel="noopener"}
+- [پرتگاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/703cbe0f-4e9f-42ab-bf06-925566d94f3c/play.mp3?v=8){:target="_blank" rel="noopener"}
+- [جواب معمای قفل معکوس](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/60243304-2e58-407a-a554-d558376e536d/play.mp3?v=8){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۱۰](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4133684a-86f4-4814-99a8-e2db6582096a/play.mp3?v=8){:target="_blank" rel="noopener"}
 
 ---
 
