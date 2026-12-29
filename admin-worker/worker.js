@@ -51,7 +51,6 @@ async function api(req,env,url){
     const day=new Date().toISOString().slice(0,10);
     await env.DB.prepare("INSERT INTO pageviews(day,path,views,unique_sessions) VALUES(?,?,1,1) ON CONFLICT(day,path) DO UPDATE SET views=views+1").bind(day,path).run();
     await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
-    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('pageview',?,?)").bind(path,Date.now()).run().catch(()=>{});
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
   if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
