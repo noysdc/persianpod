@@ -223,6 +223,37 @@ async function regGemini(env,prompt,model){
 }
 async function regStage(label,work){try{return await work();}catch(e){const message=String(e?.message||e);if(/timeout|timed out|aborted/i.test(message))throw new Error(label+" با وقفه‌ی زمانی مواجه شد؛ لطفاً دوباره تلاش کن. جزئیات: "+message.slice(0,120));throw new Error(label+" ناموفق بود: "+message.slice(0,220));}}
 
+function regSetFrontMatter(markdown,key,value){
+ const safe=JSON.stringify(value??"");
+ const re=new RegExp("^"+key+"\\s*:.*$","m");
+ if(re.test(markdown))return markdown.replace(re,key+": "+safe);
+ return markdown.replace(/^(---\\s*\\r?\\n)/,"$1"+key+": "+safe+"\\n");
+}
+async function regGenerateFromRss(form,feed,categories){
+ const front={...(form.front||{})};
+ const title=String(front.name_fa||front.title||feed.title||"").trim();
+ const english=String(front.name_en||front.title_en||"").trim();
+ const base=english.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+ const host=new URL(feed.url).hostname.replace(/^www\\./,"").split(".")[0];
+ const slug=String(front.slug||base||host||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-|-+$/g,"").slice(0,90);
+ if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
+ const category=categories.some(x=>x.name===front.category)?front.category:(categories[0]?.name||"");
+ let markdown=String(form.body||"").trim();
+ const raw=String(form.raw||"");
+ const hasFront=/^---\\s*\\r?\\n[\\s\\S]*?\\r?\\n---/m.test(raw);
+ if(hasFront)markdown=raw;
+ else markdown="---\\n---\\n";
+ markdown=regSetFrontMatter(markdown,"title",title||feed.title||"پادکست");
+ markdown=regSetFrontMatter(markdown,"title_en",english||feed.title||"");
+ markdown=regSetFrontMatter(markdown,"slug",slug);
+ markdown=regSetFrontMatter(markdown,"category",category);
+ markdown=regSetFrontMatter(markdown,"subcategories",Array.isArray(front.subcategories)?front.subcategories:[]);
+ markdown=regSetFrontMatter(markdown,"description",String(front.description||feed.description||"").slice(0,500));
+ markdown=regSetFrontMatter(markdown,"rss",feed.url);
+ const merged=regMergeEnrichedMarkdown(markdown,feed);
+ return {generated:{slug,category,subcategories:Array.isArray(front.subcategories)?front.subcategories:[],markdown:merged.markdown,review_notes:["این پیش‌نویس مستقیماً از اطلاعات RSS ساخته شده و از Gemini استفاده نشده است.",...merged.notes]},feed,categories,modelUsed:"RSS · بدون هوش مصنوعی",modelAttempts:[]};
+}
+
 async function regSaveAtomic(env,slug,markdown,imageBase64){
  const path="_podcasts/"+slug+".md",imagePath="assets/img/podcasts/"+slug+".webp";
  const existing=await contents(env,path).then(()=>true).catch(e=>String(e).includes("404")?false:Promise.reject(e));
@@ -333,6 +364,13 @@ async function api(req,env,url){
     const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();
     let feed=null;if(rss)feed=await regReadFeed(rss);
     const cfg=await regConfig(env);return json({form,feed,categories:cfg.categories,geminiConfigured:cfg.geminiConfigured,model:cfg.model});
+  }
+  if(url.pathname==="/api/registration/generate-rss"&&req.method==="POST"){
+    const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();if(!rss)return json({error:"آدرس RSS لازم است."},400);
+    if(form.front.consent===false||String(form.front.consent).toLowerCase()==="false")return json({error:"در فرم ارسالی رضایت انتشار ثبت نشده است."},400);
+    regSafeUrl(rss);const cfg=await regStage("خواندن تنظیمات تولید صفحه",()=>regConfig(env));const feed=await regStage("خواندن فید RSS",async()=>regReuseFeed(d.feed,rss)||await regReadFeed(rss));
+    const result=await regStage("ساخت پیش‌نویس از RSS",()=>regGenerateFromRss({...form,raw:String(d.form||"")},feed,cfg.categories));
+    return json({...result,form});
   }
   if(url.pathname==="/api/registration/generate"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();if(!rss)return json({error:"آدرس RSS لازم است."},400);
