@@ -68,7 +68,7 @@ async function saveSiteData(){
   try{const d=await api("site-data",{method:"POST",body:JSON.stringify({path,sha:siteDataSha,content:$("#site-data-content").value})});siteDataSha=d.sha;toast("تنظیمات در مخزن ذخیره شد؛ برای نمایش عمومی باید سایت دوباره ساخته شود.");}
   catch(e){toast(e.message)}
 }
-\n// PersianPod Admin boot + controls (2026-12)
+// PersianPod Admin boot + controls (2026-12)
 function downloadTextFile(name, text, type="text/csv;charset=utf-8"){
   const blob=new Blob(["\uFEFF",text],{type});
   const url=URL.createObjectURL(blob);
