@@ -105,7 +105,7 @@ async function viewTelegramPost(slug){
   $("#tg-html-preview").srcdoc=d.html;
   $("#tg-html-source").value=d.html;
   $("#tg-detail-actions").innerHTML=(d.postUrl?'<a class="btn" href="'+esc(d.postUrl)+'" target="_blank" rel="noopener">بازکردن پست تلگرام ↗</a>':"")+'<button id="tg-download-html" class="btn primary" type="button">دانلود فایل HTML</button>';
-  $("#tg-download-html").onclick=()=>downloadTextFile(slug+".html",d.html,"text/html;charset=utf-8");
+  $("#tg-download-html").onclick=()=>{const blob=new Blob([d.html],{type:"text/html;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=slug+".html";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)};
   $("#tg-detail").scrollIntoView({behavior:"smooth",block:"start"});
  }catch(e){toast(e.message)}
 }
