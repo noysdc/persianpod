@@ -68,7 +68,7 @@
     "rss": "https://loveziba.com/feed/"
   },
   "astad-ali-akbr-rayfi-por": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://i20.ir/fehrest/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%B1%D8%A7%D8%A6%D9%81%DB%8C-%D9%BE%D9%88%D8%B1/feed"
   },
   "atagh-ahia": {
@@ -206,6 +206,10 @@
   "ghsh-hai-kotah-az-hirbd-hiomn": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://media.rss.com/hirbod/feed.xml"
+  },
+  "ghsh-o-tranh-kodkanh": {
+    "error": "RuntimeError: HTTP 503 (Service Unavailable) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://zarafeyejadooyi.com/category/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86/feed/"
   },
   "hiat-slh": {
     "error": "ValueError: no items in feed",
@@ -522,6 +526,10 @@
   "radio-pln-zi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://namlik.me/rss/218"
+  },
+  "radio-pzshki-fankshnal": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -5] No address associated with hostname>",
+    "rss": "https://ketonia.life/feed/podcast/"
   },
   "radio-tion": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",

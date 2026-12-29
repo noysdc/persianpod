@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [بحران آتش‌سوزی در استرالیا؛ هشدار سطح فاجعه‌بار در بخش‌هایی از ویکتوریا و استرالیای جنوبی](https://www.sbs.com.au/language/persian/fa/podcast-episode/catastrophic-fire-danger-warnings-victoria-south-australia/p8eki5wvp){:target="_blank" rel="noopener"}
 - [هشدار خطر آتش‌سوزی شدید در بخش‌هایی از استرالیا و درخواست تخلیه زودهنگام مناطق پرخطر](https://www.sbs.com.au/language/persian/fa/podcast-episode/victoria-catastrophic-fire-danger-warning-evacuation-advice/x37ah9y3l){:target="_blank" rel="noopener"}
 - [هشدار به مسافران ورودی به استرالیا درباره خطرات امنیت زیستی و اقلام ممنوعه](https://www.sbs.com.au/language/persian/fa/podcast-episode/australia-biosecurity-warning-incoming-travellers/f2bupqd8y){:target="_blank" rel="noopener"}
-- [انتقاد جناح اپوزیسیون از دولت درباره مقابله با حملات سایبری](https://www.sbs.com.au/language/persian/fa/podcast-episode/opposition-criticises-government-over-response-to-cyber-attacks/6smee4vbg){:target="_blank" rel="noopener"}
 
 ---
 
