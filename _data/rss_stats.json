@@ -75777,19 +75777,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 794,
-    "eps_365": 582,
-    "eps_90": 229,
+    "episodes": 795,
+    "eps_365": 583,
+    "eps_90": 230,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/08",
-    "last_at": "2026-12-29T16:55:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b33c6fb07fa1cdf1b1f42bb",
-    "last_title": "عطشِ مهم بودن - بخش بیست ودوم",
+    "last_at": "2026-12-29T17:28:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b33c7a726b615e682104cf8",
+    "last_title": "عطشِ مهم بودن - بخش بیست و سوم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b33c7a726b615e682104cf8/media.mp3",
+        "at": "2026-12-29T17:28:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555446859-064351c4-ba7d-40a5-bff4-3388a84112d1.jpeg",
+        "t": "عطشِ مهم بودن - بخش بیست و سوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b33c6fb07fa1cdf1b1f42bb/media.mp3",
         "at": "2026-12-29T16:55:00Z",
@@ -75831,15 +75837,15 @@
         "at": "2026-12-28T17:16:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466650633-99d4d24e-7803-493f-9b21-59bb1031e026.jpeg",
         "t": "عطشِ مهم بودن - بخش شانزدهم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b326c39112fc83e7f4dea69/media.mp3",
-        "at": "2026-12-28T16:41:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798466556742-79e1d994-2d4b-4ea1-9d1b-43acc646d1bb.jpeg",
-        "t": "عطشِ مهم بودن - بخش پانزدهم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T17:28:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555446859-064351c4-ba7d-40a5-bff4-3388a84112d1.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b33c7a726b615e682104cf8",
+        "title": "عطشِ مهم بودن - بخش بیست و سوم"
+      },
       {
         "at": "2026-12-29T16:55:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555280269-bace66e1-7b5d-47f6-8da6-eab7f6a418f8.jpeg",
@@ -75851,17 +75857,11 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555213597-668e64cf-bf3d-4b94-a207-a388b600bb3e.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b33c7688ebc77b21cbefc1b",
         "title": "عطشِ مهم بودن - بخش بیست ویکم"
-      },
-      {
-        "at": "2026-12-29T16:00:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555147680-d309bc4a-57ae-4dcd-8f62-04f4d66a29cb.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b33c6458ebc77b21cbe80ce",
-        "title": "عطشِ مهم بودن - بخش بیستم"
       }
     ],
     "recent_30d": [
-      34,
-      48,
+      35,
+      47,
       0,
       0,
       5,
@@ -75869,9 +75869,9 @@
       62,
       50,
       65,
-      45,
-      77,
-      107
+      46,
+      76,
+      108
     ],
     "status": "active"
   },
@@ -128097,8 +128097,8 @@
       0,
       0,
       0,
-      3,
-      6,
+      4,
+      5,
       4,
       4,
       5,
@@ -184018,8 +184018,8 @@
       3,
       4,
       1,
-      3,
-      5,
+      4,
+      4,
       5
     ],
     "status": "active"
@@ -187959,21 +187959,27 @@
     "status": "active"
   },
   "the-spies-circle": {
-    "avg_gap_days": 6.8,
+    "avg_gap_days": 8.0,
     "avg_length": 22,
-    "episodes": 38,
-    "eps_365": 24,
-    "eps_90": 4,
+    "episodes": 39,
+    "eps_365": 25,
+    "eps_90": 5,
     "first_at": "2024-09-14",
     "first_year": 1403,
-    "last": "1405/09/05",
-    "last_at": "2026-11-26T08:03:05Z",
-    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6b07e7ba19eabcafe8ac853f",
-    "last_title": "واسیلی میتروخین : مردی که حافظهٔ کا گ‌ ب را دزدید",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T17:31:00Z",
+    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6b33660f112fc83e7fc41fac",
+    "last_title": "اولگ گوردیفسکی؛ فرار از قلب کاگ‌ب - پایان فصل دوم",
     "max_length": 49,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6b33660f112fc83e7fc41fac/media.mp3",
+        "at": "2026-12-29T17:31:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1798530547522-5ade0f9d-961e-4ca1-8be5-6e82554383d7.jpeg",
+        "t": "اولگ گوردیفسکی؛ فرار از قلب کاگ‌ب - پایان فصل دوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6b07e7ba19eabcafe8ac853f/media.mp3",
         "at": "2026-11-26T08:03:05Z",
@@ -188015,15 +188021,15 @@
         "at": "2026-09-07T20:28:23Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1788797893617-f2d521e2-04b2-4dee-ae00-5fd45191b4ad.jpeg",
         "t": "کلاوس فوکس؛ مردی که راز بمب اتم را به شوروی داد - بخش  دوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6a9e6239ffe0e2749128119b/media.mp3",
-        "at": "2026-09-07T17:05:00Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1788767686081-301864da-aaf2-4ebb-a078-500dfc4507c7.jpeg",
-        "t": "کلاوس فوکس؛ مردی که راز بمب اتم را به شوروی داد - بخش اول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T17:31:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1798530547522-5ade0f9d-961e-4ca1-8be5-6e82554383d7.jpeg",
+        "link": "https://shows.acast.com/the-spies-circle/episodes/6b33660f112fc83e7fc41fac",
+        "title": "اولگ گوردیفسکی؛ فرار از قلب کاگ‌ب - پایان فصل دوم"
+      },
       {
         "at": "2026-11-26T08:03:05Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1795678869987-6be68c39-2e95-4973-9124-151bce9533cd.jpeg",
@@ -188035,12 +188041,6 @@
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1794245645799-9e0a1b87-003a-4e3b-9a7f-f0f84b715b2b.jpeg",
         "link": "https://shows.acast.com/the-spies-circle/episodes/6af20491876cc2ea402f1a63",
         "title": "ولادیمیر وتروف؛ مردی که شبکهٔ سرقت فناوری شوروی را لو داد"
-      },
-      {
-        "at": "2026-10-12T17:45:00Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1791800062596-356017ae-072a-42c5-a038-60bc008faea8.jpeg",
-        "link": "https://shows.acast.com/the-spies-circle/episodes/6accb3568f90a39dfc586694",
-        "title": "گونتر گیوم؛ جاسوسی که به دفتر صدراعظم رسید"
       }
     ],
     "recent_30d": [
@@ -188055,7 +188055,7 @@
       4,
       2,
       2,
-      0
+      1
     ],
     "status": "active"
   },
