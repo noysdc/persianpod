@@ -57,10 +57,11 @@ class Base(unittest.TestCase):
         root = Path(self.tmp.name)
         (root / "_podcasts").mkdir()
         (root / "_data").mkdir()
-        self.old = (R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES)
+        self.old = (R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES, R.DASHBOARD)
         R.PODS, R.STATE, R.REPORT = root / "_podcasts", root / "_data" / "s.json", root / "r.md"
         R.HIST = root / "_data" / "hist"
         R.BATCHES = root / "b.md"
+        R.DASHBOARD = root / "_data" / "refresh_dashboard.json"
         R.REVIEW = False                 # بازبینی فقط در کلاس‌های مخصوص خودش روشن می‌شود
         R._corpus_cache = None
         self.page = R.PODS / "demo.md"
@@ -75,7 +76,7 @@ class Base(unittest.TestCase):
         R.REGENERATE = True
 
     def tearDown(self):
-        R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES = self.old
+        R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES, R.DASHBOARD = self.old
         R._corpus_cache = None
         R.MODELS = self.old_models
         R.REGENERATE = self.old_regen
@@ -305,6 +306,21 @@ class Protection(Base):
         self.assertIn(R.BEGIN, first)
         self.go(gen=self.gen(GOOD), now=dt.datetime(2027, 3, 5, tzinfo=dt.timezone.utc))
         self.assertEqual(self.page.read_text(encoding="utf-8"), first)
+
+
+class DashboardIndex(Base):
+    def test_admin_created_page_is_reported_as_manual(self):
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\\ncreated_by: admin')
+        self.page.write_text(content, encoding="utf-8")
+        data = R.write_dashboard_index(dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc))
+        self.assertEqual(data["totals"]["manual"], 1)
+        self.assertEqual(data["items"][0]["status"], "manual")
+        self.assertEqual(data["items"][0]["permalink"], "/podcasts/demo/")
+
+    def test_queue_page_is_reported_as_pending(self):
+        data = R.write_dashboard_index()
+        self.assertEqual(data["totals"]["pending"], 1)
+        self.assertEqual(data["items"][0]["status"], "pending")
 
 
 class QueueOrder(Base):
