@@ -212,8 +212,18 @@ async function api(req,env,url){
 
   if(url.pathname==="/api/registration/config"&&req.method==="GET")return json(await regConfig(env));
   if(url.pathname==="/api/registration/inbox"&&req.method==="GET"){
-    const q=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,logo_mime,length(logo) AS logo_bytes,email_status FROM registration_submissions ORDER BY received_at DESC LIMIT 100").all();
-    return json({items:q.results||[]});
+    const page=Math.max(1,Math.min(100000,Number(url.searchParams.get("page")||1)));
+    const pageSize=Math.max(10,Math.min(100,Number(url.searchParams.get("pageSize")||30)));
+    const search=String(url.searchParams.get("q")||"").trim().slice(0,180);
+    const status=String(url.searchParams.get("status")||"").trim();
+    const where=[];const values=[];
+    if(search){where.push("(title LIKE ? OR rss LIKE ? OR email LIKE ? OR markdown LIKE ?)");const q="%"+search+"%";values.push(q,q,q,q);}
+    if(["pending","processing","registered","ignored"].includes(status)){where.push("status=?");values.push(status);}
+    const clause=where.length?" WHERE "+where.join(" AND "):"";
+    const count=await env.DB.prepare("SELECT COUNT(*) AS total FROM registration_submissions"+clause).bind(...values).first();
+    const total=Number(count?.total||0),pages=Math.max(1,Math.ceil(total/pageSize)),safePage=Math.min(page,pages),offset=(safePage-1)*pageSize;
+    const result=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,logo_mime,length(logo) AS logo_bytes,email_status FROM registration_submissions"+clause+" ORDER BY received_at DESC,id DESC LIMIT ? OFFSET ?").bind(...values,pageSize,offset).all();
+    return json({items:result.results||[],page:safePage,pageSize,total,pages});
   }
   if(url.pathname==="/api/registration/inbox/item"&&req.method==="GET"){
     const id=Number(url.searchParams.get("id")||0);if(!Number.isInteger(id)||id<1)return json({error:"شناسه درخواست معتبر نیست."},400);
