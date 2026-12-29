@@ -14,14 +14,14 @@ async function loadEnrichment(page=enrichmentPage){
  const list=$("#enrichment-list");if(!list)return;
  list.innerHTML='<p class="muted">در حال دریافت وضعیت صفحات…</p>';
  try{
-  const q=$("#enrichment-search")?.value||"",status=$("#enrichment-filter")?.value||"";
-  const d=await api("enrichment?page="+enrichmentPage+"&pageSize=30&q="+encodeURIComponent(q)+"&status="+encodeURIComponent(status));
+  const q=$("#enrichment-search")?.value||"",status=$("#enrichment-filter")?.value||"",creator=$("#enrichment-origin-filter")?.value||"";
+  const d=await api("enrichment?page="+enrichmentPage+"&pageSize=30&q="+encodeURIComponent(q)+"&status="+encodeURIComponent(status)+"&creator="+encodeURIComponent(creator));
   const totals=d.totals||{};
-  $("#enrichment-summary").innerHTML=[["غنی‌شده",totals.done||0],["در انتظار",totals.pending||0],["خطا / بررسی",totals.error||0],["ساخته‌شده دستی",totals.manual||0],["محافظت‌شده",totals.protected||0],["برگردانده‌شده",totals.reverted||0]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("");
+  $("#enrichment-summary").innerHTML=[["غنی‌شده",totals.done||0],["در انتظار",totals.pending||0],["خطا / بررسی",totals.error||0],["ساخته‌شده دستی",totals.manual||0],["ایجادشده از پنل",totals.created_by_admin||0],["محافظت‌شده",totals.protected||0],["برگردانده‌شده",totals.reverted||0]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("");
   list.innerHTML=(d.items||[]).map(x=>{
    const label=enrichmentLabels[x.status]||x.status,when=x.last_run?new Date(x.last_run).toLocaleString("fa-IR"):"هنوز اجرا نشده";
    const details=[x.category,x.slug].filter(Boolean).join(" · ");
-   return '<article class="item" style="align-items:flex-start"><div style="min-width:0;flex:1"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||x.slug)+'</b><span class="pill">'+esc(label)+'</span></div><small>'+esc(details)+'</small><p class="muted" style="margin:7px 0">'+esc(x.reason||"توضیحی ثبت نشده")+'</p><small>آخرین پردازش: '+esc(when)+(x.model?' · مدل: '+esc(x.model):"")+'</small></div><a class="btn" href="https://persianpod.ir'+esc(x.permalink||("/podcasts/"+x.slug+"/"))+'" target="_blank" rel="noopener">مشاهده صفحه ↗</a></article>';
+   return '<article class="item" style="align-items:flex-start"><div style="min-width:0;flex:1"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||x.slug)+'</b><span class="pill">'+esc(label)+'</span>'+(x.creator?'<span class="pill">ایجاد از پنل</span>':"")+'</div><small>'+esc(details)+'</small><p class="muted" style="margin:7px 0">'+esc(x.reason||"توضیحی ثبت نشده")+'</p><small>آخرین پردازش: '+esc(when)+(x.model?' · مدل: '+esc(x.model):"")+'</small></div><a class="btn" href="https://persianpod.ir'+esc(x.permalink||("/podcasts/"+x.slug+"/"))+'" target="_blank" rel="noopener">مشاهده صفحه ↗</a></article>';
   }).join("")||'<p class="muted">صفحه‌ای با این فیلتر پیدا نشد.</p>';
   $("#enrichment-pagination").innerHTML='<button class="btn" data-enrich-page="'+Math.max(1,d.page-1)+'" '+(d.page<=1?'disabled':'')+'>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' صفحه</span><button class="btn" data-enrich-page="'+Math.min(d.pages,d.page+1)+'" '+(d.page>=d.pages?'disabled':'')+'>بعدی</button>';
   $("#enrichment-updated").textContent=d.generated_at?"آخرین به‌روزرسانی نمای وضعیت: "+new Date(d.generated_at).toLocaleString("fa-IR"):(d.fallback?"نمای اولیه از صف و سوابق اکشن ساخته شده؛ جزئیات کامل با اجرای بعدی اکشن به‌روز می‌شود.":"");
@@ -215,6 +215,7 @@ function bootAdmin(){
   $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
   $("#enrichment-refresh")?.addEventListener("click",()=>loadEnrichment(1));
   $("#enrichment-filter")?.addEventListener("change",()=>loadEnrichment(1));
+  $("#enrichment-origin-filter")?.addEventListener("change",()=>loadEnrichment(1));
   $("#enrichment-search")?.addEventListener("input",()=>{clearTimeout(window.enrichmentSearchTimer);window.enrichmentSearchTimer=setTimeout(()=>loadEnrichment(1),250);});
   $("#enrichment-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-enrich-page]");if(b&&!b.disabled)loadEnrichment(Number(b.dataset.enrichPage));});
   $("#content-kind")?.addEventListener("change",loadContentList);
