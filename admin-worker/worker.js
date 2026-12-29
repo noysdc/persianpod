@@ -235,7 +235,9 @@ async function regGenerateFromRss(form,feed,categories){
  const english=String(front.name_en||front.title_en||"").trim();
  const base=english.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
  const host=new URL(feed.url).hostname.replace(/^www\./,"").split(".")[0];
- const slug=String(front.slug||base||host||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-|-+$/g,"").slice(0,90);
+ const feedPath=new URL(feed.url).pathname.split("/").filter(Boolean).join("-");
+ const fallbackSlug=[host,feedPath].filter(Boolean).join("-");
+ const slug=String(front.slug||base||fallbackSlug||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-|-+$/g,"").slice(0,90);
  if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
  const category=categories.some(x=>x.name===front.category)?front.category:(categories[0]?.name||"");
  const publicFields=["tags","status","language","creator","country","city","start_year","episode_count","frequency","duration","audience","logo","castbox_id","castbox_channel","apple_podcasts","spotify","website","youtube","instagram","telegram","threads","collab","collab_types"];
