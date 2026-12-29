@@ -1,7 +1,9 @@
+import { ensureOpsTables, verifyTotp, verifyUserPassword, handleOperations, scheduledOperations, recordRevision } from "./operations.js";
 /**
  * PersianPod Admin API — isolated Cloudflare Worker.
  * Required secrets: ADMIN_PASSWORD, SESSION_SECRET, GITHUB_TOKEN.
  * Required binding: DB (D1). Never expose GITHUB_TOKEN to the browser.
+ * Operations endpoints are isolated in operations.js.
  */
 const OWNER = "noysdc", REPO = "persianpod", BRANCH = "master";
 const SESSION_TTL = 60 * 60 * 8;
@@ -10,8 +12,8 @@ const json = (data, status=200, headers={}) => new Response(JSON.stringify(data)
 const b64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_");
 const unb64u = s => Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
 async function hmac(secret, value) { const k=await crypto.subtle.importKey("raw",enc.encode(secret),{name:"HMAC",hash:"SHA-256"},false,["sign","verify"]); return new Uint8Array(await crypto.subtle.sign("HMAC",k,enc.encode(value))); }
-async function issue(env, ua="") { const p=b64u(enc.encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_TTL,nonce:crypto.randomUUID(),ua:ua.slice(0,80)}))); return p+"."+b64u(await hmac(env.SESSION_SECRET,p)); }
-async function session(req,env) { const c=req.headers.get("Cookie")||"", m=c.match(/(?:^|; )pp_admin=([^;]+)/); if(!m)return false; const [p,s]=m[1].split("."); if(!p||!s)return false; try {const sig=await hmac(env.SESSION_SECRET,p);const got=unb64u(s);if(got.length!==sig.length||!got.every((v,i)=>v===sig[i]))return false;const data=JSON.parse(new TextDecoder().decode(unb64u(p)));return data.exp>Math.floor(Date.now()/1000);}catch{return false;} }
+async function issue(env,ua="",role="admin",username="owner"){const now=Math.floor(Date.now()/1000),nonce=crypto.randomUUID(),p=b64u(enc.encode(JSON.stringify({exp:now+SESSION_TTL,nonce,ua:ua.slice(0,80),role,username}))),digest=await crypto.subtle.digest("SHA-256",enc.encode(ua)),uaHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");await env.DB.prepare("INSERT INTO admin_sessions(nonce,created_at,expires_at,user_agent_hash,role,username) VALUES(?,?,?,?,?,?)").bind(nonce,now,now+SESSION_TTL,uaHash,role,username).run();return p+"."+b64u(await hmac(env.SESSION_SECRET,p));}
+async function session(req,env){const c=req.headers.get("Cookie")||"",m=c.match(/(?:^|; )pp_admin=([^;]+)/);if(!m)return false;const [p,s]=m[1].split(".");if(!p||!s)return false;try{const sig=await hmac(env.SESSION_SECRET,p),got=unb64u(s);if(got.length!==sig.length||!got.every((v,i)=>v===sig[i]))return false;const data=JSON.parse(new TextDecoder().decode(unb64u(p)));if(data.exp<=Math.floor(Date.now()/1000))return false;const row=await env.DB.prepare("SELECT nonce,expires_at,revoked_at,role,username FROM admin_sessions WHERE nonce=?").bind(data.nonce).first();if(!row||row.revoked_at||Number(row.expires_at)<=Math.floor(Date.now()/1000))return false;return {...data,role:row.role||"admin",username:row.username||"owner"};}catch{return false;}}
 const cookie = v => `pp_admin=${v}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${SESSION_TTL}`;
 const clearCookie = "pp_admin=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0";
 async function gh(env,path,opts={}) {
@@ -215,18 +217,21 @@ async function ensureRegistrationInbox(env){
 async function api(req,env,url){
   if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
-    const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
+    await ensureOpsTables(env);const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
     const ip=req.headers.get("CF-Connecting-IP")||"unknown";const digest=await crypto.subtle.digest("SHA-256",enc.encode(ip));const ipHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");
     await env.DB.prepare("DELETE FROM login_attempts WHERE created_at<?").bind(Date.now()-15*60*1000).run();
     const since=Date.now()-15*60*1000;const attempts=await env.DB.prepare("SELECT COUNT(*) n FROM login_attempts WHERE ip_hash=? AND created_at>?").bind(ipHash,since).first();
     if((attempts?.n||0)>=10)return json({error:"تعداد تلاش‌های ورود زیاد است؛ ۱۵ دقیقه دیگر دوباره تلاش کن."},429);
     if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
-    const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);
-    if(diff!==0){await env.DB.prepare("INSERT INTO login_attempts(ip_hash,created_at) VALUES(?,?)").bind(ipHash,Date.now()).run();await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid password',?)").bind(Date.now()).run().catch(()=>{});return json({error:"رمز عبور درست نیست."},401);}
-    const token=await issue(env,req.headers.get("user-agent")||"");await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
+    const username=String(data.username||"").trim().toLowerCase();let role="admin",account="owner",passwordOk=false;
+    if(username){const user=await env.DB.prepare("SELECT id,username,password_salt,password_hash,role FROM admin_users WHERE username=? AND active=1").bind(username).first();if(user&&await verifyUserPassword(supplied,user.password_salt,user.password_hash)){passwordOk=true;role=user.role;account=user.username;}}
+    else{const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);passwordOk=diff===0;}
+    if(!passwordOk){await env.DB.prepare("INSERT INTO login_attempts(ip_hash,created_at) VALUES(?,?)").bind(ipHash,Date.now()).run();await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid credentials',?)").bind(Date.now()).run().catch(()=>{});return json({error:"نام کاربری یا رمز عبور درست نیست."},401);}
+    const sec=await env.DB.prepare("SELECT totp_secret,totp_enabled FROM admin_security WHERE id=1").first();if(sec?.totp_enabled){if(!data.otp)return json({requiresOtp:true},202);if(!await verifyTotp(sec.totp_secret,String(data.otp)))return json({error:"کد ورود دومرحله‌ای معتبر نیست."},401);}
+    const token=await issue(env,req.headers.get("user-agent")||"",role,account);await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
     return json({ok:true},200,{"set-cookie":cookie(token)});
   }
-  if(url.pathname==="/api/logout"&&req.method==="POST")return json({ok:true},200,{"set-cookie":clearCookie});
+  if(url.pathname==="/api/logout"&&req.method==="POST"){const c=req.headers.get("Cookie")||"",m=c.match(/(?:^|; )pp_admin=([^;]+)/);if(m){try{const p=m[1].split(".")[0],data=JSON.parse(new TextDecoder().decode(unb64u(p)));await env.DB.prepare("UPDATE admin_sessions SET revoked_at=? WHERE nonce=?").bind(Math.floor(Date.now()/1000),data.nonce).run();}catch{}}return json({ok:true},200,{"set-cookie":clearCookie});}
   if(url.pathname==="/api/track"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const path=String(d.path||"/").slice(0,300);const sid=String(d.sid||"").slice(0,80);
     if(!/^\/[\w\-\u0600-\u06ff/%?=&.]*$/.test(path)||!sid)return json({ok:false},400);
@@ -235,7 +240,10 @@ async function api(req,env,url){
     await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
-  if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
+  const auth=await session(req,env);if(!auth)return json({error:"نیاز به ورود مجدد"},401);
+  if(auth.role==="analyst"&&req.method==="POST")return json({error:"دسترسی این حساب فقط خواندنی است."},403);
+  const opsResponse=await handleOperations(req,env,url,auth,{json,gh:(path,opts)=>gh(env,path,opts),listCollection:folder=>listCollection(env,folder),readText:path=>readText(env,path),fm,movePath:(from,to,content,message,slug,blocked)=>movePath(env,from,to,content,message,slug,blocked),setFrontMatterValue,regReadFeed,saveText:(path,content,message,sha)=>saveText(env,path,content,message,sha)});
+  if(opsResponse)return opsResponse;
   // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.
   if(url.pathname.startsWith("/api/registration/inbox"))await ensureRegistrationInbox(env);
 
@@ -251,12 +259,12 @@ async function api(req,env,url){
     const clause=where.length?" WHERE "+where.join(" AND "):"";
     const count=await env.DB.prepare("SELECT COUNT(*) AS total FROM registration_submissions"+clause).bind(...values).first();
     const total=Number(count?.total||0),pages=Math.max(1,Math.ceil(total/pageSize)),safePage=Math.min(page,pages),offset=(safePage-1)*pageSize;
-    const result=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,logo_mime,length(logo) AS logo_bytes,email_status FROM registration_submissions"+clause+" ORDER BY received_at DESC,id DESC LIMIT ? OFFSET ?").bind(...values,pageSize,offset).all();
+    const result=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,logo_mime,length(logo) AS logo_bytes,email_status,source,duplicate_key,notes,updated_at FROM registration_submissions"+clause+" ORDER BY received_at DESC,id DESC LIMIT ? OFFSET ?").bind(...values,pageSize,offset).all();
     return json({items:result.results||[],page:safePage,pageSize,total,pages});
   }
   if(url.pathname==="/api/registration/inbox/item"&&req.method==="GET"){
     const id=Number(url.searchParams.get("id")||0);if(!Number.isInteger(id)||id<1)return json({error:"شناسه درخواست معتبر نیست."},400);
-    const item=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,markdown,logo_mime,length(logo) AS logo_bytes,email_status FROM registration_submissions WHERE id=?").bind(id).first();
+    const item=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,markdown,logo_mime,length(logo) AS logo_bytes,email_status,source,duplicate_key,notes,updated_at FROM registration_submissions WHERE id=?").bind(id).first();
     if(!item)return json({error:"درخواست پیدا نشد."},404);
     return json({item});
   }
@@ -269,7 +277,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/registration/inbox/status"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const id=Number(d.id||0),status=String(d.status||"");
     if(!Number.isInteger(id)||id<1||!["pending","processing","registered","ignored"].includes(status))return json({error:"وضعیت درخواست معتبر نیست."},400);
-    const r=await env.DB.prepare("UPDATE registration_submissions SET status=? WHERE id=?").bind(status,id).run();
+    const r=await env.DB.prepare("UPDATE registration_submissions SET status=?,updated_at=? WHERE id=?").bind(status,Date.now(),id).run();
     if(!r.meta?.changes)return json({error:"درخواست پیدا نشد."},404);
     return json({ok:true,id,status});
   }
@@ -360,6 +368,7 @@ async function api(req,env,url){
     if(!/^---\s*\r?\n/.test(content))return json({error:"فایل Markdown باید Front Matter داشته باشد."},400);
     const exists=await readText(env,path).catch(()=>null);if(exists&&d.sha!==exists.sha)return json({error:"فایل در مخزن تغییر کرده؛ صفحه را تازه‌سازی کن."},409);
     if(!exists&&d.sha)return json({error:"فایل پیدا نشد یا تغییر کرده است."},409);
+    if(exists)await recordRevision(env,path,exists.text,"ویرایش محتوا");
     const r=await saveText(env,path,content,"admin: update "+path,exists?.sha||null);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('content_saved',?,?)").bind(path,Date.now()).run();
     return json({ok:true,commit:r.commit?.sha||null});
@@ -368,6 +377,7 @@ async function api(req,env,url){
     const d=await req.json();const from=String(d.path||"");if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_podcasts\//,"_blocked/");
+    await recordRevision(env,from,f.text,"مسدودسازی");
     const blockedText=setFrontMatterValue(setFrontMatterValue(f.text,"published",false),"reviewed",false);
     const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to,from.split("/").pop().replace(/\.md$/,""),true);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
@@ -377,6 +387,7 @@ async function api(req,env,url){
     const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_blocked\//,"_podcasts/");
+    await recordRevision(env,from,f.text,"بازگردانی از مسدودشده‌ها");
     const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from,from.split("/").pop().replace(/\.md$/,""),false);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
@@ -449,6 +460,7 @@ async function api(req,env,url){
   return json({error:"مسیر پیدا نشد."},404);
 }
 export default {
+ async scheduled(controller,env,ctx){ctx.waitUntil(scheduledOperations(controller,env,ctx,{gh:(path,opts)=>gh(env,path,opts),listCollection:folder=>listCollection(env,folder),readText:path=>readText(env,path),fm,regReadFeed}));},
  async fetch(req,env){
   const url=new URL(req.url);
   if(req.method==="OPTIONS"){

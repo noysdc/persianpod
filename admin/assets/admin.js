@@ -4,7 +4,7 @@ function toast(t){const n=$("#toast");n.textContent=t;n.classList.add("show");se
 function showLogin(){$("#login").hidden=false;$("#app").hidden=true}
 function showApp(){$("#login").hidden=true;$("#app").hidden=false;loadDashboard()}
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-async function login(e){e.preventDefault();try{await api("login",{method:"POST",body:JSON.stringify({password:$("#password").value})});$("#password").value="";showApp()}catch(x){toast(x.message)}}
+async function login(e){e.preventDefault();try{const d=await api("login",{method:"POST",body:JSON.stringify({username:$("#username")?.value||"",password:$("#password").value,otp:$("#otp")?.value||""})});if(d.requiresOtp){$("#otp-field").hidden=false;$("#otp").focus();toast("کد ۶ رقمی برنامه احراز هویت را وارد کن.");return;}$("#username").value="";$("#password").value="";$("#otp").value="";$("#otp-field").hidden=true;showApp()}catch(x){toast(x.message)}}
 async function loadDashboard(){try{const d=await api("overview");$("#stats").innerHTML=[["پادکست‌های فعال",d.counts.podcasts],["مسدودشده",d.counts.blocked],["مطالب آموزشی",d.counts.learn],["ارسال تلگرام",d.counts.telegramSent],["در انتظار انتشار",d.counts.telegramPending]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("")}catch(e){toast(e.message)}}
 
 let enrichmentPage=1;
@@ -28,7 +28,7 @@ async function loadEnrichment(page=enrichmentPage){
  }catch(e){list.innerHTML='<div class="notice">بارگذاری وضعیت غنی‌سازی انجام نشد: '+esc(e.message)+'</div>';toast(e.message)}
 }
 
-function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="enrichment")loadEnrichment(1);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="rss-health")loadRssHealth(1,false);if(t==="quality")loadQuality(1);if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents()}
+function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="enrichment")loadEnrichment(1);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="rss-health")loadRssHealth(1,false);if(t==="quality")loadQuality(1);if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents();if(t==="operations"&&typeof opsLoadAll==="function")opsLoadAll()}
 async function loadPodcasts(blocked){
  const key=blocked?"blocked":"podcasts",q=$("#"+(blocked?"blocked-search":"podcast-search")).value||"",list=$("#"+(blocked?"blocked-list":"podcast-list"));
  list.innerHTML="<p class=\"muted\">در حال دریافت فهرست…</p>";

@@ -17,7 +17,7 @@ on:
       - "_includes/pp-nav-items.html"
       - "_layouts/default.html"
   push:
-    branches: [master]
+    branches: [master, "feature/admin-operations-suite-v1"]
     paths:
       - "admin/**"
       - "admin-worker/**"
@@ -40,10 +40,16 @@ jobs:
           node-version: "22"
       - name: Check Worker syntax
         run: node --check admin-worker/worker.js
+      - name: Check operations module syntax
+        run: node --check admin-worker/operations.js
       - name: Check form Worker syntax
         run: node --check _worker/index.js
       - name: Check dashboard JavaScript syntax
         run: node --check admin/assets/admin.js
+      - name: Check operations UI syntax
+        run: node --check admin/assets/operations.js
+      - name: Check registration UI syntax
+        run: node --check admin/assets/registration.js
       - name: Check public form JavaScript syntax
         run: node --check assets/js/pp-form.js
       - uses: actions/setup-python@v5
