@@ -731,6 +731,9 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     raw, meta, body, fm_end = page
     if meta.get("auto_refresh") is False or meta.get("published") is False:
         return "skipped", "auto_refresh: false یا published: false", None, 0
+    creator = str(meta.get("created_by") or "").strip().lower()
+    if creator in {"admin", "manual", "owner"}:
+        return "skipped", "ساخته‌شده دستی؛ غنی‌سازی خودکار انجام نمی‌شود", None, 0
     url = str(meta.get("rss") or "").strip()
     if not url.startswith(("http://", "https://")):
         return "skipped", "RSS ندارد", None, 0
