@@ -212,8 +212,8 @@ async function api(req,env,url){
 
   if(url.pathname==="/api/registration/config"&&req.method==="GET")return json(await regConfig(env));
   if(url.pathname==="/api/registration/inbox"&&req.method==="GET"){
-    const page=Math.max(1,Math.min(100000,Number(url.searchParams.get("page")||1)));
-    const pageSize=Math.max(10,Math.min(100,Number(url.searchParams.get("pageSize")||30)));
+    const requestedPage=Number(url.searchParams.get("page")||1);const page=Number.isFinite(requestedPage)?Math.max(1,Math.min(100000,Math.floor(requestedPage))):1;
+    const requestedSize=Number(url.searchParams.get("pageSize")||30);const pageSize=Number.isFinite(requestedSize)?Math.max(10,Math.min(100,Math.floor(requestedSize))):30;
     const search=String(url.searchParams.get("q")||"").trim().slice(0,180);
     const status=String(url.searchParams.get("status")||"").trim();
     const where=[];const values=[];
