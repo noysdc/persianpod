@@ -26,7 +26,6 @@ published: true
 پادکست دکترهو فارسی، وابسته به سایت هووین، محلی برای بحث و بررسی اپیزودهای دکترهو و تحلیل داستان‌های فرانچایز
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۶ فصل ۲: بحث و بررسی اپیزود ۹ فصل ۱۲ - Doctor Who Ascension of the Cybermen](https://podcasters.spotify.com/pod/show/persianwhovian/episodes/--Doctor-Who-Ascension-of-the-Cybermen-eb64bv){:target="_blank" rel="noopener"}
 - [اپیزود ۵ فصل ۲: بحث و بررسی اپیزود ۸ فصل ۱۲ - Doctor Who Haunting Of Villa Diodati](https://podcasters.spotify.com/pod/show/persianwhovian/episodes/--Doctor-Who-Haunting-Of-Villa-Diodati-eb5j3f){:target="_blank" rel="noopener"}
 - [اپیزود ۴ فصل ۲: بحث و بررسی اپیزود ۷ فصل ۱۲ - Doctor Who Can You Hear Me؟](https://podcasters.spotify.com/pod/show/persianwhovian/episodes/--Doctor-Who-Can-You-Hear-Me-eaq4rr){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 اینجا یک فانوس روشنه، برای شهامت سفر کردن به جاده های پر دست انداز زندگیت... برای روشن کردن تاریک ترین و دورترین نقطه ی ناخودآگاه تو... اولین پادکست تخصصی ای اف تی Tap-Cast is the first EFT-tapping podcast for Farsi speakers! اینستاگرام: Mahdieh Bakhtiari (@lili.bakhtiarii) • Instagram photos and videos وبسایت: ای اف تی لیلی بختیاری (eftbylili.com) کانال یوتیوب برای ویدیوها و لایوهای بییشتر: (7) Peaceful mind-EFT by Lili - YouTube
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزودهشتم(ویژه): قبل از مهاجرت یا هر تصمیم مهم، اینو گوش بده!](https://podcasters.spotify.com/pod/show/lili9706/episodes/ep-e29vtc9){:target="_blank" rel="noopener"}
-- [اپیزود هفتم: اگر نتیجه دلخواهت رو نمیگیری، حلقه گمشده اینجاست](https://podcasters.spotify.com/pod/show/lili9706/episodes/ep-e29c5ml){:target="_blank" rel="noopener"}
-- [تپینگ مدیتیشن رهایی ازاسترس و اضطرابهای روزانه-بخش دوم](https://podcasters.spotify.com/pod/show/lili9706/episodes/--e29c5jg){:target="_blank" rel="noopener"}
+- [تپينگ مديتشين براى يك خواب آرام و عميق](https://podcasters.spotify.com/pod/show/lili9706/episodes/ep-e30lhp8){:target="_blank" rel="noopener"}
+- [خواب با کیفیت و بهتر با راهکارهای تپینگی](https://podcasters.spotify.com/pod/show/lili9706/episodes/ep-e30lhnd){:target="_blank" rel="noopener"}
+- [اپیزود سیزدهم-چرا من نه؟](https://podcasters.spotify.com/pod/show/lili9706/episodes/--e30lhju){:target="_blank" rel="noopener"}
 
 ---
 

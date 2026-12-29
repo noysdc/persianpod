@@ -25,10 +25,9 @@ published: true
 📚در این کانال قصد دارم تجربیام را در زمینه‌های زیر با دیگران به اشتراک قرار بدهم. دیجیتال مارکتینگ طراحی سایت SEO تولید محتوا ابزار‌های آنالیز اینستاگرام مارکتینگ نرم‌افزار‌های گرافیکی و ویدئویی
 
 ## تازه‌ترین قسمت‌ها
-
-- الگوی
-- پادکست SEM3
-- پادکست SEM2
+- [الگوی](https://s3.castbox.fm/88/a9/54/93509042b5991ffb632f0699a3.m4a){:target="_blank" rel="noopener"}
+- [پادکست SEM3](https://s3.castbox.fm/c4/8c/d3/7c5fc1449c9c5b11354f801f30.mp3){:target="_blank" rel="noopener"}
+- [پادکست SEM2](https://s3.castbox.fm/70/d2/43/2572064cc08f77e816f907b9e6.mp3){:target="_blank" rel="noopener"}
 
 ---
 
