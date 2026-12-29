@@ -80,6 +80,7 @@ export default {
     if (body.length > MAX_BYTES) return json({ success: false, message: "Too large" }, 413);
 
     // Additive inbox copy: failure here must never block the existing email/Telegram notifications.
+    let inboxStored = false;
     if (env.DB) {
       try {
         await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
@@ -98,7 +99,10 @@ export default {
         await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
         await env.DB.prepare("INSERT INTO registration_submissions(received_at,status,title,rss,email,markdown,logo,logo_mime,email_status) VALUES(?,?,?,?,?,?,?,?,?)")
           .bind(Date.now(), "pending", title.slice(0,300), rss.slice(0,1000), replyTo.slice(0,320), body.slice(0,190000), logoBytes, logoMime, "pending").run();
-      } catch (e) { /* preserve the existing notification route even if inbox storage is unavailable */ }
+        inboxStored = true;
+      } catch (e) {
+        console.error("PersianPod registration inbox insert failed:", e && e.message ? e.message : e);
+      }
     }
 
     const subject = clean(data.subject || "پرسشنامه‌ی جدید معرفی پادکست — PersianPod");
@@ -109,6 +113,6 @@ export default {
     } catch (e) {
       return json({ success: false, message: "Send failed" }, 502);
     }
-    return json({ success: true });
+    return json({ success: true, inboxStored });
   },
 };
