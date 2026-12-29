@@ -43,7 +43,7 @@ function regRssCandidates(text){
  const s=String(text||"");const found=[];
  const add=v=>{try{const u=new URL(String(v||"").trim());if(["https:","http:"].includes(u.protocol)&&!found.includes(u.href))found.push(u.href);}catch{}};
  for(const m of s.matchAll(/\bxmlUrl\s*=\s*["']([^"']+)["']/gi))add(m[1]);
- for(const m of s.matchAll(/<link\b[^>]*\brel=["'](?:self|alternate)["'][^>]*\bhref=["']([^"']+)["']/gi))add(m[1]);
+ for(const m of s.matchAll(/<link\\b[^>]*>/gi)){const tag=m[0],rel=(tag.match(/\\brel=["']([^"']+)["']/i)||[])[1]||"",href=(tag.match(/\\bhref=["']([^"']+)["']/i)||[])[1]||"";if(/^(self|alternate)$/i.test(rel))add(href);}
  for(const m of s.matchAll(/\b(?:rss|feed|feed_url|feedUrl|xml_url|xmlUrl)\b\s*[:=]\s*["']?(https?:\/\/[^\s"'<>]+)/gi))add(m[1].replace(/[),;]+$/,""));
  for(const m of s.matchAll(/https?:\/\/[^\s"'<>]+/gi)){const raw=m[0].replace(/[),;\]}]+$/,"");if(/(?:rss|feed|\.xml|\.atom|\.json|podcast)/i.test(raw))add(raw);}
  return found;
@@ -63,7 +63,7 @@ function regDetectRss(text){
 }
 
 async function regInspect(){
- regStatus("در حال دریافت فرم و RSS…");reg$("#reg-generate").disabled=true;reg$("#reg-review").hidden=true;reg$("#reg-logo-area").hidden=false;if(!regSubmissionId)regImageBlob=null;
+ regStatus("در حال دریافت فرم و RSS…");reg$("#reg-generate").disabled=true;reg$("#reg-review").hidden=true;reg$("#reg-logo-area").hidden=false;
  try{
   const d=await api("registration/inspect",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value})});regFeed=d.feed;regCategories=d.categories||[];
   if(d.feed){reg$("#reg-rss").value=d.feed.url;const f=d.form?.front||{};reg$("#reg-comparison").innerHTML=regTextCard("عنوان در فرم",f.name_fa||f.title||"ثبت نشده")+regTextCard("عنوان در RSS",d.feed.title)+regTextCard("دسته در فرم",f.category||"انتخاب نشده")+regTextCard("میزبان در فرم",f.hosts||"ثبت نشده")+regTextCard("توضیح RSS",d.feed.description)+regTextCard("تعداد اپیزودهای RSS",String(d.feed.episodeCount))+regTextCard("آخرین اپیزود",d.feed.latest?.title||"");}
