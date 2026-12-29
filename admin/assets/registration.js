@@ -73,7 +73,32 @@ async function regInspect(){
  }catch(e){regStatus(e.message);toast(e.message);}
 }
 async function regPreviewLogo(blob){
- const img=await createImageBitmap(blob);const c=document.createElement("canvas");const scale=Math.min(1,1400/Math.max(img.width,img.height));c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));c.getContext("2d").drawImage(img,0,0,c.width,c.height);const webp=await new Promise(resolve=>c.toBlob(resolve,"image/webp",.86));if(!webp)throw Error("تبدیل تصویر به WebP ممکن نشد.");regImageBlob=webp;reg$("#reg-logo-preview").src=URL.createObjectURL(webp);
+ if(!blob||!String(blob.type||"").startsWith("image/"))throw Error("فایل انتخابی تصویر معتبر نیست.");
+ if(blob.size>10*1024*1024)throw Error("حجم تصویر اصلی نباید بیشتر از ۱۰ مگابایت باشد.");
+ let img;try{img=await createImageBitmap(blob);}catch{throw Error("تصویر باز نشد؛ لطفاً فایل سالم با فرمت PNG، JPG یا WebP انتخاب کن.");}
+ let width=Math.min(1400,img.width),height=Math.max(1,Math.round(img.height*width/img.width)),webp=null;
+ for(let attempt=0;attempt<4;attempt++){
+  const c=document.createElement("canvas");c.width=width;c.height=height;
+  const ctx=c.getContext("2d");if(!ctx){img.close?.();throw Error("مرورگر امکان پردازش تصویر را فراهم نکرد.");}
+  ctx.drawImage(img,0,0,width,height);
+  webp=await new Promise(resolve=>c.toBlob(resolve,"image/webp",attempt===0?.84:.72));
+  if(webp&&webp.size<=2*1024*1024)break;
+  width=Math.max(240,Math.round(width*.78));height=Math.max(240,Math.round(height*.78));
+ }
+ img.close?.();
+ if(!webp)throw Error("تبدیل تصویر به WebP ممکن نشد.");
+ if(webp.size>2*1024*1024)throw Error("حجم تصویر پس از فشرده‌سازی هنوز بیشتر از ۲ مگابایت است؛ تصویر کوچک‌تری انتخاب کن.");
+ regImageBlob=webp;
+ const preview=reg$("#reg-logo-preview");if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
+ preview.dataset.objectUrl=URL.createObjectURL(webp);preview.src=preview.dataset.objectUrl;
+ const info=reg$("#reg-logo-upload-status");if(info)info.textContent="آماده‌ی ثبت · WebP · "+(webp.size/1024).toFixed(0)+" کیلوبایت";
+}
+function regRemoveLogo(){
+ regImageBlob=null;const preview=reg$("#reg-logo-preview");
+ if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
+ delete preview.dataset.objectUrl;preview.removeAttribute("src");
+ const file=reg$("#reg-logo-file");if(file)file.value="";
+ const info=reg$("#reg-logo-upload-status");if(info)info.textContent="لوگو حذف شد؛ صفحه بدون تصویر ثبت خواهد شد.";
 }
 async function regGenerate(){
  regStatus("Gemini در حال بررسی داده‌ها و ساخت صفحه است…");reg$("#reg-generate").disabled=true;
@@ -93,9 +118,9 @@ async function regSave(){
  if(/^subcategories:\s*.*$/m.test(markdown))markdown=markdown.replace(/^subcategories:\s*.*$/m,subLine);else markdown=markdown.replace(/^(category:.*)$/m,"$1\n"+subLine);
  const logoLine="logo: "+JSON.stringify(regImageBlob?"/assets/img/podcasts/"+slug+".webp":"");
  if(/^logo:\s*.*$/m.test(markdown))markdown=markdown.replace(/^logo:\s*.*$/m,logoLine);else markdown=markdown.replace(/^(slug:.*)$/m,"$1\n"+logoLine);
- regStatus("در حال ثبت فایل و لوگو در یک commit امن…");reg$("#reg-save").disabled=true;
+ regStatus(regImageBlob?"در حال ثبت صفحه و لوگوی بارگذاری‌شده در یک commit امن…":"در حال ثبت صفحه بدون لوگو…");reg$("#reg-save").disabled=true;
  try{
-  let imageBase64="";if(regImageBlob){const img=await createImageBitmap(regImageBlob);const c=document.createElement("canvas");const scale=Math.min(1,1800/Math.max(img.width,img.height));c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));c.getContext("2d").drawImage(img,0,0,c.width,c.height);imageBase64=c.toDataURL("image/webp",.86);}
+  let imageBase64="";if(regImageBlob){const img=await createImageBitmap(regImageBlob);const c=document.createElement("canvas");const scale=Math.min(1,1800/Math.max(img.width,img.height));c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));c.getContext("2d").drawImage(img,0,0,c.width,c.height);imageBase64=c.toDataURL("image/webp",.86);if(imageBase64.length>2800000)throw Error("حجم نهایی تصویر برای ارسال به سرور زیاد است؛ لوگو را کوچک‌تر انتخاب کن.");}
   const d=await api("registration/save",{method:"POST",body:JSON.stringify({slug,markdown,imageBase64,consent:true,submissionId:regSubmissionId})});regStatus("ثبت انجام شد؛ فایل: "+d.path+(d.imagePath?" و لوگو: "+d.imagePath:"")+" · Commit: "+d.commit.slice(0,8));toast("پادکست با موفقیت در مخزن ثبت شد.");
   reg$("#reg-review").hidden=true;reg$("#reg-consent").checked=false;reg$("#reg-form").value="";reg$("#reg-rss").value="";reg$("#reg-comparison").innerHTML="";regFeed=null;regImageBlob=null;regSubmissionId=null;await regLoadInbox();if(typeof loadPodcasts==="function")loadPodcasts(false);
  }catch(e){regStatus(e.message);toast(e.message);}finally{reg$("#reg-save").disabled=false;}
@@ -108,7 +133,7 @@ document.addEventListener("DOMContentLoaded",()=>{
  reg$("#reg-inbox-list")?.addEventListener("change",e=>{const cb=e.target.closest("[data-reg-done]");if(cb)regSetDone(Number(cb.dataset.regDone),cb.checked,cb);});
  reg$("#reg-rss-detected")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-rss-choice]");if(!b)return;reg$("#reg-rss").value=b.dataset.url;reg$("#reg-rss-detected").textContent="فید انتخاب شد؛ در حال بررسی…";regInspect();});
  reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
- reg$("#reg-logo-file")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{reg$("#reg-logo-area").hidden=false;await regPreviewLogo(f);regStatus("لوگوی انتخابی آماده‌ی تبدیل به WebP است.");}catch(x){toast(x.message);}});
+ reg$("#reg-logo-file")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{reg$("#reg-logo-area").hidden=false;await regPreviewLogo(f);regStatus("لوگوی انتخابی آماده‌ی ثبت است.");}catch(x){regRemoveLogo();regStatus("بارگذاری لوگو ناموفق بود: "+x.message);toast(x.message);}});reg$("#reg-logo-remove")?.addEventListener("click",regRemoveLogo);
  const drop=reg$("#reg-dropzone"),fileInput=reg$("#reg-source-file");
  fileInput?.addEventListener("change",async e=>{try{await regHandleIncomingFile(e.target.files?.[0]);}catch(x){toast(x.message);}});
  if(drop){
