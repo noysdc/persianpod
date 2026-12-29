@@ -6,7 +6,7 @@ function showApp(){$("#login").hidden=true;$("#app").hidden=false;loadDashboard(
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 async function login(e){e.preventDefault();try{await api("login",{method:"POST",body:JSON.stringify({password:$("#password").value})});$("#password").value="";showApp()}catch(x){toast(x.message)}}
 async function loadDashboard(){try{const d=await api("overview");$("#stats").innerHTML=[["پادکست‌ها",d.counts.podcasts],["مسدودشده",d.counts.blocked],["مطالب آموزش",d.counts.learn],["نوشته‌های وبلاگ",d.counts.blog],["ارسال تلگرام",d.counts.telegramSent],["در انتظار تلگرام",d.counts.telegramPending]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("")}catch(e){toast(e.message)}}
-function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="blocked")loadPodcasts(true);if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="events")loadEvents()}
+function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="blocked")loadPodcasts(true);if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents()}
 async function loadPodcasts(blocked){const key=blocked?"blocked":"podcasts";const q=$("#"+(blocked?"blocked-search":"podcast-search")).value||"";try{const d=await api("podcasts?blocked="+(blocked?1:0)+"&page="+podcastPage[key]+"&q="+encodeURIComponent(q));const list=$("#"+(blocked?"blocked-list":"podcast-list"));list.innerHTML=d.items.map(x=>'<button class="item" data-path="'+esc(x.path)+'" data-sha="'+esc(x.sha)+'"><span><b>'+esc(x.title)+'</b><small>'+esc(x.category)+' · '+esc(x.slug)+' · '+esc(x.status)+'</small></span><span class="muted">ویرایش ←</span></button>').join("")||'<p class="muted">موردی پیدا نشد.</p>';list.querySelectorAll(".item").forEach(b=>b.onclick=()=>editPodcast(b.dataset.path,blocked));const nav=$("#"+(blocked?"blocked":"podcast")+"-pagination");nav.innerHTML='<button class="btn" '+(d.page<=1?'disabled':'')+' data-prev>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' مورد</span><button class="btn" '+(d.page>=d.pages?'disabled':'')+' data-next>بعدی</button>';nav.querySelector("[data-prev]").onclick=()=>{podcastPage[key]=Math.max(1,d.page-1);loadPodcasts(blocked)};nav.querySelector("[data-next]").onclick=()=>{podcastPage[key]=Math.min(d.pages,d.page+1);loadPodcasts(blocked)}}catch(e){toast(e.message)}}
 
 const podcastMetaFields=[
@@ -56,7 +56,19 @@ async function upload(){const f=$("#image-file").files[0];if(!f)return toast("ا
 $("#podcast-search").addEventListener("input",()=>{podcastPage.podcasts=1;loadPodcasts(false)});
 
 
-// PersianPod Admin boot + controls (2026-12)
+
+let siteDataSha=null;
+async function loadSiteData(){
+  const path=$("#site-data-file").value;
+  try{const d=await api("site-data?file="+encodeURIComponent(path));siteDataSha=d.sha;$("#site-data-path").textContent=path;$("#site-data-content").value=d.content;}
+  catch(e){toast(e.message)}
+}
+async function saveSiteData(){
+  const path=$("#site-data-file").value;
+  try{const d=await api("site-data",{method:"POST",body:JSON.stringify({path,sha:siteDataSha,content:$("#site-data-content").value})});siteDataSha=d.sha;toast("تنظیمات در مخزن ذخیره شد؛ برای نمایش عمومی باید سایت دوباره ساخته شود.");}
+  catch(e){toast(e.message)}
+}
+\n// PersianPod Admin boot + controls (2026-12)
 function downloadTextFile(name, text, type="text/csv;charset=utf-8"){
   const blob=new Blob(["\uFEFF",text],{type});
   const url=URL.createObjectURL(blob);
@@ -89,7 +101,7 @@ function bootAdmin(){
   $("#logout")?.addEventListener("click",async()=>{try{await api("logout",{method:"POST"});}catch{}showLogin();toast("از پنل خارج شدی.")});
   document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
   $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
-  $("#content-kind")?.addEventListener("change",loadContentList);
+  $("#content-kind")?.addEventListener("change",loadContentList);\n  $("#site-data-file")?.addEventListener("change",loadSiteData);\n  $("#site-data-reload")?.addEventListener("click",loadSiteData);\n  $("#site-data-save")?.addEventListener("click",saveSiteData);
   $("#content-new")?.addEventListener("click",newContent);
   $("#upload-btn")?.addEventListener("click",upload);
   $("#days")?.addEventListener("change",loadAnalytics);
