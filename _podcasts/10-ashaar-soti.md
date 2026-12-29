@@ -5,7 +5,7 @@ slug: "10-ashaar-soti"
 description: "سایت اشعار و دیگر آثار هنری"
 category: "ادبیات و کتاب"
 subcategories: ["شعر"]
-tags: ["ادبیات و کتاب","شعر"]
+tags: ["ادبیات و کتاب", "شعر"]
 status: "متوقف شده"
 language: "فارسی"
 episode_count: 10
@@ -18,6 +18,21 @@ ai_category: true
 auto_imported: true
 reviewed: true
 published: true
+creator: ""
+country: ""
+city: ""
+start_year: ""
+frequency: ""
+duration: ""
+audience: ""
+castbox_id: ""
+castbox_channel: ""
+spotify: ""
+apple_podcasts: ""
+youtube: ""
+instagram: ""
+telegram: ""
+collab_types: ""
 ---
 
 # 10 اشعار صوتی

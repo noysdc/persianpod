@@ -79,7 +79,7 @@
 
     if (ty === "file")
       return '<div class="pf pf-wide"><span class="pf-l">' + esc(l) + star + "</span>" + hint +
-        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg"' + rq + dsc + ">" +
+        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg,image/webp"' + rq + dsc + ">" +
         '<span class="pf-drop-t">انتخاب تصویر</span><img class="pf-prev" alt="" hidden><span class="pf-fn"></span></label>' + errSlot(k) + "</div>";
 
     if (x && x.list)                                  // برچسب‌ها: تایپ + اینتر => چیپ
@@ -282,9 +282,9 @@
       var f = logoIn.files[0], prev = $(".pf-prev", drop), fn = $(".pf-fn", drop);
       msg(""); clearErr(logoIn);
       if (!f) { prev.hidden = true; fn.textContent = ""; progress(); return; }
-      if (!/^image\/(png|jpeg)$/.test(f.type) || f.size > 2 * 1024 * 1024) {
+      if (!/^image\/(png|jpeg|webp)$/.test(f.type) || f.size > 1200 * 1024) {
         logoIn.value = ""; prev.hidden = true; fn.textContent = ""; progress();
-        return showErr(logoIn, "کاور باید PNG یا JPG و حداکثر ۲ مگابایت باشد.");
+        return showErr(logoIn, "کاور باید PNG، JPG یا WebP و حداکثر ۱٫۲ مگابایت باشد.");
       }
       var url = URL.createObjectURL(f), im = new Image();
       im.onload = function () {

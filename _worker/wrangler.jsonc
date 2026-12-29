@@ -4,5 +4,6 @@
   "main": "index.js",
   "compatibility_date": "2025-09-01",
   "send_email": [{ "name": "EMAIL", "destination_address": "YOUR_VERIFIED_GMAIL@gmail.com" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "persianpod-admin", "database_id": "f9452715-96de-420b-ac95-9041b18286b6" }],
   "routes": [{ "pattern": "persianpod.ir/api/form*", "zone_name": "persianpod.ir" }]
 }
