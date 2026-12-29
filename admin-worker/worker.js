@@ -118,7 +118,7 @@ function regParseForm(raw){
 async function regFetch(url,maxBytes=3500000){
  let current=regSafeUrl(url);
  for(let i=0;i<4;i++){
-  const r=await fetch(current.toString(),{redirect:"manual",signal:AbortSignal.timeout(12000),headers:{"User-Agent":"PersianPod-Registration/1.0","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}});
+  const r=await fetch(current.toString(),{redirect:"manual",signal:AbortSignal.timeout(18000),headers:{"User-Agent":"PersianPod-Registration/1.0","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}});
   if([301,302,303,307,308].includes(r.status)){const loc=r.headers.get("Location");if(!loc)throw new Error("تغییرمسیر فید ناقص است.");current=regSafeUrl(new URL(loc,current).toString());continue;}
   if(!r.ok)throw new Error("دریافت منبع ناموفق بود (HTTP "+r.status+").");
   const len=Number(r.headers.get("content-length")||0);if(len>maxBytes)throw new Error("حجم منبع بیش از حد مجاز است.");
@@ -126,6 +126,13 @@ async function regFetch(url,maxBytes=3500000){
   return {bytes,contentType:r.headers.get("content-type")||""};
  }
  throw new Error("تعداد تغییرمسیرهای منبع بیش از حد مجاز است.");
+}
+function regReuseFeed(candidate,rss){
+ const clip=(v,n)=>String(v||"").slice(0,n);
+ if(!candidate||candidate.url!==rss||!Array.isArray(candidate.episodes))return null;
+ const episodes=candidate.episodes.slice(0,12).map(x=>({title:clip(x.title,300),description:clip(x.description,1800),date:clip(x.date,100),duration:clip(x.duration,40),link:clip(x.link,1000)}));
+ const latest=candidate.latest&&typeof candidate.latest==="object"?{title:clip(candidate.latest.title,300),description:clip(candidate.latest.description,1800),date:clip(candidate.latest.date,100),duration:clip(candidate.latest.duration,40),link:clip(candidate.latest.link,1000)}:episodes[0]||null;
+ return {url:rss,title:clip(candidate.title,500),description:clip(candidate.description,2500),author:clip(candidate.author,300),language:clip(candidate.language,40),image:clip(candidate.image,1200),episodeCount:Math.max(0,Math.min(100000,Number(candidate.episodeCount)||0)),latest,episodes,contentType:clip(candidate.contentType,120)};
 }
 async function regReadFeed(raw){
  const {bytes,contentType}=await regFetch(raw,3500000);const xml=new TextDecoder().decode(bytes);
@@ -169,7 +176,7 @@ async function regGemini(env,prompt,model){
  if(!env.GEMINI_API_KEY)throw new Error("کلید Gemini هنوز در Worker تنظیم نشده است. Secret با نام GEMINI_API_KEY را بررسی کن.");
  if(!/^[a-zA-Z0-9._-]{3,80}$/.test(model))throw new Error("نام مدل Gemini معتبر نیست.");
  const schema={type:"OBJECT",properties:{markdown:{type:"STRING"},slug:{type:"STRING"},category:{type:"STRING"},subcategories:{type:"ARRAY",items:{type:"STRING"}},review_notes:{type:"ARRAY",items:{type:"STRING"}}},required:["markdown","slug","category","subcategories","review_notes"]};
- const r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent",{method:"POST",headers:{"content-type":"application/json","x-goog-api-key":env.GEMINI_API_KEY},body:JSON.stringify({contents:[{role:"user",parts:[{text:prompt}]}],generationConfig:{temperature:0.35,maxOutputTokens:12000,responseMimeType:"application/json",responseSchema:schema}})});
+ let r;try{r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent",{method:"POST",headers:{"content-type":"application/json","x-goog-api-key":env.GEMINI_API_KEY},signal:AbortSignal.timeout(20000),body:JSON.stringify({contents:[{role:"user",parts:[{text:prompt}]}],generationConfig:{temperature:0.35,maxOutputTokens:12000,responseMimeType:"application/json",responseSchema:schema}})});}catch(e){if(e?.name==="TimeoutError"||e?.name==="AbortError")throw new Error("پاسخ Gemini بیش از ۲۰ ثانیه طول کشید؛ دوباره تلاش کن یا مدل سبک‌تر را انتخاب کن.");throw e;}
  const d=await r.json().catch(()=>({}));if(!r.ok){const e=new Error("Gemini "+model+" پاسخ نداد (HTTP "+r.status+"): "+String(d.error?.message||"خطای نامشخص").slice(0,220));e.status=r.status;throw e;}
  const out=d.candidates?.[0]?.content?.parts?.map(x=>x.text||"").join("")||"";if(!out)throw new Error("Gemini خروجی متنی برنگرداند.");
  let parsed;try{parsed=JSON.parse(out)}catch{throw new Error("خروجی Gemini ساختار JSON معتبر نداشت؛ دوباره تولید کن.");}
@@ -289,7 +296,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/registration/generate"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();if(!rss)return json({error:"آدرس RSS لازم است."},400);
     if(form.front.consent===false||String(form.front.consent).toLowerCase()==="false")return json({error:"در فرم ارسالی رضایت انتشار ثبت نشده است."},400);
-    const [feed,cfg]=await Promise.all([regReadFeed(rss),regConfig(env)]);const selected=String(d.model||cfg.model);const validModels=cfg.models.map(x=>x.id);if(!validModels.includes(selected))return json({error:"مدل انتخاب‌شده در فهرست مدل‌های مجاز نیست."},400);const queue=[selected,...(d.fallback===false?[]:validModels.filter(x=>x!==selected))];let ai=null,lastError=null;for(const model of queue){try{ai=await regGemini(env,regPrompt(form,feed,cfg.categories),model);break;}catch(e){lastError=e;if(![400,404,429,500,503].includes(e.status))throw e;}}if(!ai)throw new Error("همه‌ی مدل‌های انتخاب‌شده در دسترس نبودند. "+(lastError?.message||""));const generated=ai.data;
+    regSafeUrl(rss);const cfg=await regConfig(env);const feed=regReuseFeed(d.feed,rss)||await regReadFeed(rss);const selected=String(d.model||cfg.model);const validModels=cfg.models.map(x=>x.id);if(!validModels.includes(selected))return json({error:"مدل انتخاب‌شده در فهرست مدل‌های مجاز نیست."},400);const queue=[selected,...(d.fallback===false?[]:validModels.filter(x=>x!==selected))];let ai=null,lastError=null;for(const model of queue){try{ai=await regGemini(env,regPrompt(form,feed,cfg.categories),model);break;}catch(e){lastError=e;if(![400,404,429,500,503].includes(e.status))throw e;}}if(!ai)throw new Error("همه‌ی مدل‌های انتخاب‌شده در دسترس نبودند. "+(lastError?.message||""));const generated=ai.data;
     const slug=String(generated.slug||"").toLowerCase();if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug.length>90)throw new Error("Gemini شناسه‌ی انگلیسی معتبر تولید نکرد؛ آن را در پیش‌نمایش اصلاح کن.");
     const cat=cfg.categories.find(x=>x.name===generated.category);if(!cat)throw new Error("Gemini دسته‌ای خارج از فهرست مجاز پیشنهاد کرد؛ تولید را دوباره انجام بده.");
     const subs=Array.isArray(generated.subcategories)?generated.subcategories:[];if(subs.length>3||subs.some(x=>!cat.subcategories.includes(x)))throw new Error("زیردسته‌های پیشنهادی با دسته‌ی اصلی تطبیق ندارند.");
