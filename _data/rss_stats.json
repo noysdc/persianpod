@@ -58406,8 +58406,8 @@
       0,
       11,
       2,
-      2,
-      3
+      3,
+      2
     ],
     "status": "active"
   },
@@ -69086,8 +69086,8 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       1,
@@ -107783,10 +107783,10 @@
     "status": "stopped"
   },
   "pishkhoan-ktab": {
-    "avg_gap_days": 25.9,
+    "avg_gap_days": 27.5,
     "avg_length": 23,
     "episodes": 173,
-    "eps_365": 15,
+    "eps_365": 14,
     "eps_90": 10,
     "first_at": "2022-06-29",
     "first_year": 1401,
@@ -119132,21 +119132,27 @@
     "status": "active"
   },
   "podcast-farsi-ktabgrd": {
-    "avg_gap_days": 30.6,
-    "avg_length": 80,
-    "episodes": 133,
-    "eps_365": 12,
-    "eps_90": 4,
+    "avg_gap_days": 29.8,
+    "avg_length": 79,
+    "episodes": 134,
+    "eps_365": 13,
+    "eps_90": 5,
     "first_at": "2020-11-12",
     "first_year": 1399,
-    "last": "1405/09/18",
-    "last_at": "2026-12-09T10:06:39Z",
-    "last_link": "https://shows.acast.com/ketabgard/episodes/6b1406194ffd8682d0f5b6df",
-    "last_title": "از قهرمانی ژیمناستیک تا موسیقی و آواز زنان بعد از انقلاب با حوروش خلیلی |  قسمت ۱۲۱",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T08:47:20Z",
+    "last_link": "https://shows.acast.com/ketabgard/episodes/6b3260e570827df211b74707",
+    "last_title": "از مغز و بیماری ام‌اس تا اسطوره و ادبیات با عبدالرضا ناصرمقدسی | قسمت ۱۲۲",
     "max_length": 107,
     "median_length": 70,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6b3260e570827df211b74707/media.mp3",
+        "at": "2026-12-29T08:47:20Z",
+        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1798463504487-e5a51b39-d6be-42fa-8232-fcbc8d9136b4.jpeg",
+        "t": "از مغز و بیماری ام‌اس تا اسطوره و ادبیات با عبدالرضا ناصرمقدسی | قسمت ۱۲۲"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6b1406194ffd8682d0f5b6df/media.mp3",
         "at": "2026-12-09T10:06:39Z",
@@ -119188,15 +119194,15 @@
         "at": "2026-07-14T13:10:53Z",
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1783870978035-21e9dd95-7f7b-44eb-8218-0e1b41546a60.jpeg",
         "t": "قسمت ۱۱۵ | از پیاده‌روی و دویدن تا  فعالیت‌های اجتماع‌محور در حوزهٔ اعتیاد با ابوالفضل وطن‌پرست"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6654821f79fdff00128a2ebf/e/6a3a732fd1eb16a42594b5d7/media.mp3",
-        "at": "2026-06-30T04:49:03Z",
-        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1782216278441-acc703eb-3ee9-4f94-88e2-3e6053020398.jpeg",
-        "t": "قسمت ۱۱۴ | از تئاتر کودک و نوجوان تا اجرای تئاتر در زندان با داوود کیانیان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T08:47:20Z",
+        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1798463504487-e5a51b39-d6be-42fa-8232-fcbc8d9136b4.jpeg",
+        "link": "https://shows.acast.com/ketabgard/episodes/6b3260e570827df211b74707",
+        "title": "از مغز و بیماری ام‌اس تا اسطوره و ادبیات با عبدالرضا ناصرمقدسی | قسمت ۱۲۲"
+      },
       {
         "at": "2026-12-09T10:06:39Z",
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1796473986900-c535120c-c815-45ee-91d8-3a954bb2c43a.jpeg",
@@ -119208,12 +119214,6 @@
         "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1795457326356-33ee2621-0460-4e1a-9944-815f42dac509.jpeg",
         "link": "https://shows.acast.com/ketabgard/episodes/6b04769afd8dab7e1584f173",
         "title": "از افراط‌گرایی و تاثیر تکنولوژی بر جامعه تا فسلفه در زندگی روزمره با حسین شیخ‌رضایی |  قسمت ۱۲۰"
-      },
-      {
-        "at": "2026-11-03T15:17:29Z",
-        "i": "https://assets.pippa.io/shows/6654821f79fdff00128a2ebf/1793435706794-3c216b03-9c48-4c34-9372-d643a9011284.jpeg",
-        "link": "https://shows.acast.com/ketabgard/episodes/6ae5aac4c89efe58664c0ae4",
-        "title": "قسمت ۱۱۹ | از خودکشی و روانپزشکی اجتماعی تا رابطه، دوستی و گروه درمانی با امیر ندوشن"
       }
     ],
     "recent_30d": [
@@ -119228,7 +119228,7 @@
       1,
       1,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -171413,8 +171413,8 @@
       18,
       19,
       25,
-      23,
-      28
+      24,
+      27
     ],
     "status": "active"
   },
