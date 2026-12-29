@@ -4,7 +4,6 @@
 import { EmailMessage } from "cloudflare:email";
 
 const FROM = "form@persianpod.ir";            // any address on persianpod.ir (Email Routing must be enabled)
-const TO = "YOUR_VERIFIED_GMAIL@gmail.com";   // the destination you verified in Email Routing
 const MAX_BYTES = 1800 * 1024;
 const MAX_LOGO_BYTES = 1200 * 1024;
 
@@ -20,10 +19,10 @@ function b64utf8(str) {
 const wrap = (b) => b.replace(/.{1,76}/g, "$&\r\n").trimEnd();
 const clean = (s) => String(s).replace(/[\r\n]+/g, " ").trim();
 
-function buildRaw({ subject, body, replyTo }) {
+function buildRaw({ subject, body, replyTo, to }) {
   const headers = [
     `From: ${b64word("پرشین‌پاد")} <${FROM}>`,
-    `To: ${TO}`,
+    `To: ${to}`,
     `Subject: =?UTF-8?B?${b64utf8(subject)}?=`,
     `Date: ${new Date().toUTCString()}`,
     `Message-ID: <${crypto.randomUUID()}@persianpod.ir>`,
@@ -39,8 +38,18 @@ function b64word(s) { return `=?UTF-8?B?${b64utf8(s)}?=`; }
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/form/health" && request.method === "GET") {
+      let inboxTableReady = false;
+      if (env.DB) {
+        try { await env.DB.prepare("SELECT 1 FROM registration_submissions LIMIT 1").first(); inboxTableReady = true; }
+        catch { inboxTableReady = false; }
+      }
+      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady });
+    }
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
+    const recipient = clean(env.FORM_TO || "");
+    if (!/^\\S+@\\S+\\.\\S+$/.test(recipient)) return json({ success: false, message: "Form delivery is not configured" }, 503);
 
     const len = Number(request.headers.get("content-length") || 0);
     if (len > MAX_BYTES) return json({ success: false, message: "Too large" }, 413);
@@ -106,10 +115,10 @@ export default {
     }
 
     const subject = clean(data.subject || "پرسشنامه‌ی جدید معرفی پادکست — PersianPod");
-    const raw = buildRaw({ subject, body, replyTo });
+    const raw = buildRaw({ subject, body, replyTo, to: recipient });
 
     try {
-      await env.EMAIL.send(new EmailMessage(FROM, TO, raw));
+      await env.EMAIL.send(new EmailMessage(FROM, recipient, raw));
     } catch (e) {
       return json({ success: false, message: "Send failed" }, 502);
     }
