@@ -145,7 +145,8 @@ async function api(req,env,url){
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('site_data_saved',?,?)").bind(path,Date.now()).run();
     return json({ok:true,path,sha:saved.content?.sha||null});
   }
-\n  if(url.pathname==="/api/events"){
+
+  if(url.pathname==="/api/events"){
     const rows=await env.DB.prepare("SELECT kind,detail,created_at FROM admin_events ORDER BY id DESC LIMIT 50").all();return json({items:rows.results||[]});
   }
   if(url.pathname==="/api/upload"&&req.method==="POST"){
