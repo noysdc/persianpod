@@ -8,6 +8,7 @@ on:
       - "assets/js/pp-form.js"
       - "scripts/refresh_profiles.py"
       - "scripts/test_refresh_profiles.py"
+      - "_data/refresh_dashboard.json"
       - ".github/workflows/podcast-refresh.yml"
       - "scripts/telegram_post.py"
       - ".github/workflows/telegram-post.yml"
