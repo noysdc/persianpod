@@ -101,7 +101,10 @@ function bootAdmin(){
   $("#logout")?.addEventListener("click",async()=>{try{await api("logout",{method:"POST"});}catch{}showLogin();toast("از پنل خارج شدی.")});
   document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
   $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
-  $("#content-kind")?.addEventListener("change",loadContentList);\n  $("#site-data-file")?.addEventListener("change",loadSiteData);\n  $("#site-data-reload")?.addEventListener("click",loadSiteData);\n  $("#site-data-save")?.addEventListener("click",saveSiteData);
+  $("#content-kind")?.addEventListener("change",loadContentList);
+  $("#site-data-file")?.addEventListener("change",loadSiteData);
+  $("#site-data-reload")?.addEventListener("click",loadSiteData);
+  $("#site-data-save")?.addEventListener("click",saveSiteData);
   $("#content-new")?.addEventListener("click",newContent);
   $("#upload-btn")?.addEventListener("click",upload);
   $("#days")?.addEventListener("change",loadAnalytics);
