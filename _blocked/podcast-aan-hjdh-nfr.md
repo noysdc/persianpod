@@ -18,8 +18,8 @@ pi_id: 438091
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # پادکست آن هجده نفر
