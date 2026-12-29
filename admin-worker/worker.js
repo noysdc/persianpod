@@ -240,10 +240,10 @@ async function regReadFeed(raw,timeoutMs=18000){
  if(!/<(?:rss|feed|rdf:RDF)\b/i.test(xml))throw new Error("آدرس دریافت‌شده خروجی RSS یا Atom معتبر نیست.");
  const channel=(xml.match(/<channel\b[^>]*>([\s\S]*?)<\/channel>/i)||[])[1]||xml;
  const allEntries=[...xml.matchAll(/<(?:item|entry)\b[^>]*>([\s\S]*?)<\/(?:item|entry)>/gi)];const entries=allEntries.slice(0,100);
- const episodes=entries.map(([_,b])=>({title:regTag(b,"title"),description:regTag(b,"description")||regTag(b,"summary")||regTag(b,"content"),date:regTag(b,"pubDate")||regTag(b,"published")||regTag(b,"updated"),duration:regTag(b,"itunes:duration"),link:regTag(b,"link")||regAttr(b,"link","href")})).filter(x=>x.title);
+ const episodes=entries.map(([_,b])=>({title:regTag(b,"title"),description:regTag(b,"description")||regTag(b,"content:encoded")||regTag(b,"itunes:summary")||regTag(b,"summary")||regTag(b,"content"),date:regTag(b,"pubDate")||regTag(b,"published")||regTag(b,"updated"),duration:regTag(b,"itunes:duration"),link:regTag(b,"link")||regAttr(b,"link","href")})).filter(x=>x.title);
  const image=regAttr(channel,"itunes:image","href")||regTag((channel.match(/<image\b[^>]*>([\s\S]*?)<\/image>/i)||[])[1]||"","url")||regAttr(xml,"logo","href");
  const imageUrl=image?new URL(image,raw).toString():"";
- return {url:raw,title:regTag(channel,"title"),description:regTag(channel,"description")||regTag(channel,"subtitle"),author:regTag(channel,"itunes:author")||regTag(channel,"author"),language:regTag(channel,"language"),image:imageUrl,episodeCount:allEntries.length,latest:episodes[0]||null,episodes:episodes.slice(0,100),contentType};
+ return {url:raw,title:regTag(channel,"title"),description:regTag(channel,"description")||regTag(channel,"itunes:summary")||regTag(channel,"subtitle"),author:regTag(channel,"itunes:author")||regTag(channel,"author"),language:regTag(channel,"language"),image:imageUrl,episodeCount:allEntries.length,latest:episodes[0]||null,episodes:episodes.slice(0,100),contentType};
 }
 function regCategories(yml){
  const out=[];let cur=null;
