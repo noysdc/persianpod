@@ -138,7 +138,7 @@ export default {
   const url=new URL(req.url);
   if(req.method==="OPTIONS")return new Response(null,{status:204,headers:{ "access-control-allow-origin":"https://desk.persianpod.ir","access-control-allow-credentials":"true","access-control-allow-methods":"GET,POST,OPTIONS","access-control-allow-headers":"Content-Type" }});
   if(url.pathname.startsWith("/api/")){
-   const origin=req.headers.get("Origin");if(origin&&origin!=="https://desk.persianpod.ir"&&url.pathname!=="/api/track")return json({error:"درخواست از مبدأ غیرمجاز رد شد."},403);
+   const origin=req.headers.get("Origin");const expected=url.pathname==="/api/track"?"https://persianpod.ir":"https://desk.persianpod.ir";if(origin&&origin!==expected)return json({error:"درخواست از مبدأ غیرمجاز رد شد."},403);
    try{return await api(req,env,url);}catch(e){return json({error:"خطای سرویس: "+String(e.message||e).slice(0,350)},500);}
   }
   return env.ASSETS.fetch(req);
