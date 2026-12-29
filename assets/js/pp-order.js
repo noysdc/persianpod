@@ -18,12 +18,24 @@
     return h >>> 0;
   }
   function dayNumber() {                               // شماره‌ی روز به وقت تهران
-    var y, m, d;
+    var parts = {}, y, m, d;
     try {
-      var p = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tehran", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()).split("-");
-      y = +p[0]; m = +p[1]; d = +p[2];
-    } catch (e) { var n = new Date(); y = n.getFullYear(); m = n.getMonth() + 1; d = n.getDate(); }
-    return Math.floor(Date.UTC(y, m - 1, d) / 864e5);
+      // formatToParts مستقل از شکل رشته‌ای تاریخ در مرورگر و سیستم‌عامل است.
+      new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Tehran", year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(new Date()).forEach(function (part) {
+        if (part.type === "year" || part.type === "month" || part.type === "day") {
+          parts[part.type] = +part.value;
+        }
+      });
+      y = parts.year; m = parts.month; d = parts.day;
+      if (y > 0 && m >= 1 && m <= 12 && d >= 1 && d <= 31) {
+        return Math.floor(Date.UTC(y, m - 1, d) / 864e5);
+      }
+    } catch (e) {}
+    // پشتیبانِ مستقل از قالب محلی مرورگر؛ تهران در حال حاضر UTC+03:30 است.
+    var fallback = new Date(Date.now() + 210 * 60 * 1000);
+    return Math.floor(Date.UTC(fallback.getUTCFullYear(), fallback.getUTCMonth(), fallback.getUTCDate()) / 864e5);
   }
   function keyOf(p) { return String(p.slug || p.id || p._id || p.url || p.title || ""); }
 
@@ -42,9 +54,9 @@
       .replace(/[\u064B-\u065F\u0670]/g, "")
       .replace(/[\u200c\u200f\u200e\s_-]+/g, "");
     if (s === "active" || s === "فعال") return "active";
-    if (s === "inactive" || s === "paused" || s === "غیرفعال") return "inactive";
+    if (s === "inactive" || s === "paused" || s === "غیرفعال" || s === "تعلیق" || s === "معلق") return "inactive";
     if (s === "stopped" || s === "ended" || s === "متوقف" || s === "متوقفشده" ||
-        s === "تمامشده" || s === "پایانیافته") return "stopped";
+        s === "تمامشده" || s === "پایانیافته" || s === "پایان‌یافته") return "stopped";
     return "unknown";
   }
 

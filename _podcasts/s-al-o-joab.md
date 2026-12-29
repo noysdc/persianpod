@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [چگونه خدا را بهتر بشناسم؟](https://swl-w-jwb.simplecast.com/episodes/gq-0090-N2oitr1e){:target="_blank" rel="noopener"}
 - [خدا عادل است به چه معناست؟](https://swl-w-jwb.simplecast.com/episodes/gq-0089-BSsOy5dn){:target="_blank" rel="noopener"}
 - [آیا خدا می‌تواند گناه کند؟ اگر خدا توانایی گناه کردن ندارد پس آیا واقعا قادر مطلق است؟](https://swl-w-jwb.simplecast.com/episodes/gq-0088-LUkJVAAs){:target="_blank" rel="noopener"}
-- [چرا خدا ما را دوست دارد؟](https://swl-w-jwb.simplecast.com/episodes/gq-0086-_SjMHqo1){:target="_blank" rel="noopener"}
 
 ---
 

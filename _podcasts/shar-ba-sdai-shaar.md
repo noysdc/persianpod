@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [احمد شاملو | گذراید این وطن دوباره وطن شود | ترجمه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/56ed2485-38c2-4c34-8311-94b5dde6cae1/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سیمین بهبهانی |  ای با تو درآمیخته چون جان تنم امشب](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/05c06d09-324a-435f-9a8a-1806d0530173/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [لایق شیرعلی | من و دریا](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6ae26e34-0c2b-4d89-aa7c-fbd3c9ef880f/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [رضا براهنی |‌ هیچ‌کس جز تو نخواهد دید](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f42276ce-fba7-45a8-aeae-00b672a834e6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [هوشنگ ابتهاج | امروز نه آغاز و نه انجام جهان است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a487e0a-c831-420f-9b79-48e7f5ceefa6/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [حسین منزوی | زنی که صاعقه‌وار آنک](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

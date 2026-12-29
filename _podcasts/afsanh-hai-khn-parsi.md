@@ -26,9 +26,9 @@ published: true
 نگار هستم و اینجا برای کودکان امروز، قصه‌های کهن پارسی رو به زبان حال و امروزی تعریف میکنم. تلاشم این هست که کودکان با قصه‌های کهن و اسطوره‌های ایران‌زمین از سنین کم آشنا و علاقه‌مند بشن. این کار هم به رشد فرهنگ غنی ایرانی درون بچه ها کمک میکنه هم باعث رشد زبانی و دایره لغات‌شون میشه. توی این کانال از قصه های شاهنامه تا بوستان و گلستان سعدی و کلیله و دمنه رو با زبان ساده و جذاب و تلطیف شده و اصولی برای کودکان قرار میدم. .روزهای شنبه، دوشنبه، چهارشنبه‌ هر هفته منتظرمون باشید اگر قصد حمایت دارید لینک حمایت : افسانه‌های کهن پارسی کودکانه Reymit.ir/afsanehaye-kohan-koodakan
 
 ## تازه‌ترین قسمت‌ها
+- [شاهنامه کودکانه | قسمت هفدهم | کَی‌کاووس و دیوِ رامشگر](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3v80i9){:target="_blank" rel="noopener"}
 - [کلیله‌ودمنه کودکانه | قسمت هجدهم | گربه و موش](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3v6781){:target="_blank" rel="noopener"}
 - [شاهنامه کودکانه | قسمت شانزدهم | رُستَم و اَفراسیاب](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3ujn1k){:target="_blank" rel="noopener"}
-- [کلیله‌ودمنه کودکانه | قسمت هفدهم | بوزینه و لاک‌پشت](https://podcasters.spotify.com/pod/show/negarin/episodes/ep-e3ujmp0){:target="_blank" rel="noopener"}
 
 ---
 
