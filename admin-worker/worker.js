@@ -70,7 +70,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
   if(url.pathname==="/api/nav"&&req.method==="POST"){
     const d=await req.json();const items=Array.isArray(d.items)?d.items:[];const icons=["grid","phones","spark","scale","cap","plus","info"];
-    if(items.length<1||items.length>20||items.some(x=>!String(x.path||"").startsWith("/")||String(x.path).startsWith("//")||String(x.path).includes("..")||/[?#\\]/.test(String(x.path))||String(x.path).length>100||!String(x.title||"").trim()||String(x.title).length>40||!icons.includes(x.icon)))return json({error:"ساختار منو معتبر نیست."},400);
+    if(items.length<1||items.length>20||items.some(x=>!String(x.path||"").startsWith("/")||String(x.path).startsWith("//")||String(x.path).split("").some(ch=>!"/abcdefghijklmnopqrstuvwxyz0123456789-".includes(ch))||String(x.path).length>100||!String(x.title||"").trim()||String(x.title).length>40||!icons.includes(x.icon)))return json({error:"ساختار منو معتبر نیست."},400);
     const content=items.map(x=>"- path: "+JSON.stringify(x.path)+"\n  title: "+JSON.stringify(x.title)+"\n  icon: "+JSON.stringify(x.icon)).join("\n")+"\n";
     const old=await readText(env,"_data/nav.yml").catch(()=>null);if(old&&d.sha!==old.sha)return json({error:"منو در مخزن تغییر کرده؛ دوباره بارگذاری کن."},409);
     const saved=await saveText(env,"_data/nav.yml",content,"admin: update navigation",old?.sha||null);return json({ok:true,sha:saved.content?.sha||null});
