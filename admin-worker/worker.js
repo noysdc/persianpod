@@ -297,7 +297,7 @@ async function api(req,env,url){
     if(d.consent!==true)return json({error:"برای ثبت نهایی باید رضایت انتشار را تأیید کنی."},400);
     if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug.length>90)return json({error:"شناسه انگلیسی معتبر نیست."},400);
     if(markdown.length<200||markdown.length>180000||!/^---\s*\r?\n/.test(markdown))return json({error:"فایل Markdown ناقص یا نامعتبر است."},400);
-    if(!/^created_by:/m.test(markdown))markdown=markdown.replace(/^(---\\s*\\r?\\n)/,"$1created_by: admin\\n");
+    if(!/^created_by:/m.test(markdown))markdown=markdown.replace(/^(---\s*\r?\n)/,"$1created_by: admin\n");
     const meta=fm(markdown);if(String(meta.slug||"").replace(/^["']|["']$/g,"")!==slug)return json({error:"شناسه‌ی Front Matter با شناسه‌ی فایل یکی نیست."},400);
     const cfg=await regConfig(env);const cat=cfg.categories.find(x=>x.name===String(meta.category||"").replace(/^["']|["']$/g,""));if(!cat)return json({error:"دسته‌ی اصلی باید دقیقاً از فهرست دسته‌بندی‌های سایت انتخاب شود."},400);
     const rawSubs=String(meta.subcategories||"");const subs=[...rawSubs.matchAll(/"([^"]+)"|'([^']+)'/g)].map(x=>x[1]||x[2]);if(subs.length>3||subs.some(x=>!cat.subcategories.includes(x)))return json({error:"زیردسته‌ها باید از زیردسته‌های همان دسته انتخاب شوند (حداکثر ۳ مورد)."},400);
