@@ -38,7 +38,9 @@ jobs:
           CLOUDFLARE_API_TOKEN="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '[:space:]' | tr -d '"\047')"
           export CLOUDFLARE_API_TOKEN
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::CLOUDFLARE_API_TOKEN is empty"; exit 1; }
-          if ! [[ "$CLOUDFLARE_API_TOKEN" =~ ^[A-Za-z0-9_-]+$ ]]; then echo "::error::CLOUDFLARE_API_TOKEN must be the raw Cloudflare API token only (without Bearer prefix, quotes, or other characters)"; exit 1; fi
+          TOKEN_CHECK="$(curl --silent --show-error --fail-with-body --header "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/user/tokens/verify)" || { echo "::error::Cloudflare rejected CLOUDFLARE_API_TOKEN during token verification"; exit 1; }
+          printf '%s' "$TOKEN_CHECK" | jq -e '.success == true and .result.status == "active"' >/dev/null || { echo "::error::Cloudflare token is not active or verification did not succeed"; exit 1; }
+          echo "Cloudflare API token verified as active."
           npx wrangler d1 migrations apply persianpod-admin --remote --config admin-worker/wrangler.toml
       - name: Set Worker secrets
         env:
@@ -53,7 +55,6 @@ jobs:
           CLOUDFLARE_API_TOKEN="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '[:space:]' | tr -d '"\047')"
           export CLOUDFLARE_API_TOKEN
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::CLOUDFLARE_API_TOKEN is empty"; exit 1; }
-          if ! [[ "$CLOUDFLARE_API_TOKEN" =~ ^[A-Za-z0-9_-]+$ ]]; then echo "::error::CLOUDFLARE_API_TOKEN must be the raw Cloudflare API token only (without Bearer prefix, quotes, or other characters)"; exit 1; fi
           test -n "$PERSIANPOD_ADMIN_PASSWORD" || { echo "::error::PERSIANPOD_ADMIN_PASSWORD is missing"; exit 1; }
           test -n "$PERSIANPOD_SESSION_SECRET" || { echo "::error::PERSIANPOD_SESSION_SECRET is missing"; exit 1; }
           test -n "$PERSIANPOD_GITHUB_TOKEN" || { echo "::error::PERSIANPOD_GITHUB_TOKEN is missing"; exit 1; }
@@ -70,5 +71,4 @@ jobs:
           CLOUDFLARE_API_TOKEN="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '[:space:]' | tr -d '"\047')"
           export CLOUDFLARE_API_TOKEN
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::CLOUDFLARE_API_TOKEN is empty"; exit 1; }
-          if ! [[ "$CLOUDFLARE_API_TOKEN" =~ ^[A-Za-z0-9_-]+$ ]]; then echo "::error::CLOUDFLARE_API_TOKEN must be the raw Cloudflare API token only (without Bearer prefix, quotes, or other characters)"; exit 1; fi
           npx wrangler deploy --config admin-worker/wrangler.toml
