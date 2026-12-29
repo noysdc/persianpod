@@ -60,7 +60,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/track"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const path=String(d.path||"/").slice(0,300);const sid=String(d.sid||"").slice(0,80);
     if(!/^\/[\w\-\u0600-\u06ff/%?=&.]*$/.test(path)||!sid)return json({ok:false},400);
-    const day=new Date().toISOString().slice(0,10);
+    const day=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tehran",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
     await env.DB.prepare("INSERT INTO pageviews(day,path,views,unique_sessions) VALUES(?,?,1,1) ON CONFLICT(day,path) DO UPDATE SET views=views+1").bind(day,path).run();
     await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
