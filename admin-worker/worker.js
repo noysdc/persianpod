@@ -130,10 +130,48 @@ async function regFetch(url,maxBytes=3500000){
 function regReuseFeed(candidate,rss){
  const clip=(v,n)=>String(v||"").slice(0,n);
  if(!candidate||candidate.url!==rss||!Array.isArray(candidate.episodes))return null;
- const episodes=candidate.episodes.slice(0,8).map(x=>({title:clip(x.title,240),description:clip(x.description,900),date:clip(x.date,80),duration:clip(x.duration,30),link:clip(x.link,700)}));
+ const episodes=candidate.episodes.slice(0,100).map(x=>({title:clip(x.title,240),description:clip(x.description,1800),date:clip(x.date,80),duration:clip(x.duration,30),link:clip(x.link,700)}));
  const latest=candidate.latest&&typeof candidate.latest==="object"?{title:clip(candidate.latest.title,300),description:clip(candidate.latest.description,900),date:clip(candidate.latest.date,100),duration:clip(candidate.latest.duration,40),link:clip(candidate.latest.link,1000)}:episodes[0]||null;
  return {url:rss,title:clip(candidate.title,500),description:clip(candidate.description,2500),author:clip(candidate.author,300),language:clip(candidate.language,40),image:clip(candidate.image,1200),episodeCount:Math.max(0,Math.min(100000,Number(candidate.episodeCount)||0)),latest,episodes,contentType:clip(candidate.contentType,120)};
 }
+function regBuildEnrichedBody(feed,meta){
+ const clean=v=>String(v||"").replace(/<[^>]*>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,"<").replace(/&gt;/gi,">").replace(/\s+/g," ").trim();
+ const title=clean(meta.title||feed.title||"این پادکست");
+ const description=clean(feed.description||meta.description||"");
+ const episodes=(feed.episodes||[]).filter(x=>clean(x.title)).slice(0,100).map(x=>({...x,title:clean(x.title),description:clean(x.description)}));
+ const detailed=episodes.filter(x=>x.description.length>=100).sort((a,b)=>b.description.length-a.description.length);
+ const selected=[];for(const ep of detailed){if(selected.length>=5)break;if(!selected.some(x=>x.title===ep.title))selected.push(ep);}
+ const stopped=clean(meta.status||"").includes("متوقف");
+ const intro=description||(episodes.length?"اطلاعات فید «"+title+"» شامل عنوان "+episodes.length+" قسمت و توضیحات هرکدام است.":"اطلاعات متنی کافی برای معرفی این پادکست در فید موجود نیست.");
+ const sections=["# "+title+"\n\n"+intro];
+ const evidence=selected.length?selected:episodes.slice(0,5);
+ if(evidence.length){
+  const heading=meta.category==="ادبیات و کتاب"||/داستان|نمایشنامه|قصه/.test(description)?"## داستان‌ها و روایت‌های منتشرشده":"## موضوعاتی که در قسمت‌ها دنبال می‌شوند";
+  const paragraphs=evidence.map(ep=>"- **"+ep.title+"**"+(ep.description?" — "+ep.description.slice(0,620):""));
+  sections.push(heading+"\n\n"+(stopped?"در میان قسمت‌های منتشرشده، این نمونه‌ها مسیر محتوایی برنامه را نشان می‌دهند:":"برای آشنایی با محتوای برنامه، این نمونه‌ها از قسمت‌های منتشرشده قابل مرورند:")+"\n\n"+paragraphs.join("\n\n"));
+ }
+ if(episodes.length){
+  const newest=episodes[0],facts=[];
+  if(Number(feed.episodeCount)>0)facts.push("در فید فعلی "+Number(feed.episodeCount).toLocaleString("en-US")+" قسمت ثبت شده است");
+  if(newest&&newest.date)facts.push("تاریخ ثبت‌شده برای تازه‌ترین قسمت: "+clean(newest.date));
+  if(feed.author)facts.push("نام ثبت‌شده برای سازنده یا میزبان در RSS: "+clean(feed.author));
+  if(facts.length)sections.push("## اطلاعات ثبت‌شده در فید\n\n"+facts.join("؛ ")+".");
+ }
+ if(!description&&!evidence.length)sections.push("## محدودیت اطلاعات موجود\n\nفید فعلی عنوان و فهرست قسمت‌ها را ارائه می‌کند، اما توضیحات کافی برای نوشتن معرفی موضوعی دقیق در آن وجود ندارد. برای تکمیل این بخش، توضیح رسمی پادکست یا اطلاعات تکمیلی سازنده لازم است.");
+ const tags=[...(Array.isArray(meta.tags)?meta.tags:[]),...(Array.isArray(meta.subcategories)?meta.subcategories:[])].map(clean).filter(Boolean);
+ const hashtags=[...new Set(["پادکست_فارسی",...tags.map(x=>x.replace(/\s+/g,"_").replace(/[^\u0600-\u06FFa-zA-Z0-9_]/g,""))])].filter(Boolean).slice(0,10);
+ if(hashtags.length)sections.push(hashtags.map(x=>"#"+x).join(" "));
+ return sections.join("\n\n")+"\n";
+}
+function regMergeEnrichedMarkdown(original,feed){
+ const m=original.match(/^(---\s*\r?\n[\s\S]*?\r?\n---)([\s\S]*)$/);if(!m)throw new Error("ساختار Front Matter صفحه معتبر نیست.");
+ const meta=fm(original),body=m[2]||"",linkIndex=body.search(/^## لینک‌های مرتبط و ارتباطات\s*$/m);
+ const suffix=linkIndex>=0?body.slice(linkIndex).trim():"";
+ const generated=regBuildEnrichedBody(feed,meta).trim();
+ const nextBody=generated+(suffix?"\n\n---\n\n"+suffix:"");
+ return {markdown:m[1]+"\n\n"+nextBody+"\n",notes:[!feed.description?"توضیح اصلی در RSS وجود ندارد؛ معرفی بر اساس اطلاعات قسمت‌ها ساخته شده است.":"",Number(feed.episodeCount)>(feed.episodes||[]).length?"فید بیش از "+Number(feed.episodeCount)+" قسمت دارد؛ نمونه‌برداری از "+(feed.episodes||[]).length+" قسمت اول انجام شده است.":""].filter(Boolean)};
+}
+
 async function regReadFeed(raw){
  const {bytes,contentType}=await regFetch(raw,3500000);const xml=new TextDecoder().decode(bytes);
  if(!/<(?:rss|feed|rdf:RDF)\b/i.test(xml))throw new Error("آدرس دریافت‌شده خروجی RSS یا Atom معتبر نیست.");
@@ -142,7 +180,7 @@ async function regReadFeed(raw){
  const episodes=entries.map(([_,b])=>({title:regTag(b,"title"),description:regTag(b,"description")||regTag(b,"summary")||regTag(b,"content"),date:regTag(b,"pubDate")||regTag(b,"published")||regTag(b,"updated"),duration:regTag(b,"itunes:duration"),link:regTag(b,"link")||regAttr(b,"link","href")})).filter(x=>x.title);
  const image=regAttr(channel,"itunes:image","href")||regTag((channel.match(/<image\b[^>]*>([\s\S]*?)<\/image>/i)||[])[1]||"","url")||regAttr(xml,"logo","href");
  const imageUrl=image?new URL(image,raw).toString():"";
- return {url:raw,title:regTag(channel,"title"),description:regTag(channel,"description")||regTag(channel,"subtitle"),author:regTag(channel,"itunes:author")||regTag(channel,"author"),language:regTag(channel,"language"),image:imageUrl,episodeCount:allEntries.length,latest:episodes[0]||null,episodes:episodes.slice(0,12),contentType};
+ return {url:raw,title:regTag(channel,"title"),description:regTag(channel,"description")||regTag(channel,"subtitle"),author:regTag(channel,"itunes:author")||regTag(channel,"author"),language:regTag(channel,"language"),image:imageUrl,episodeCount:allEntries.length,latest:episodes[0]||null,episodes:episodes.slice(0,100),contentType};
 }
 function regCategories(yml){
  const out=[];let cur=null;
@@ -368,6 +406,14 @@ async function api(req,env,url){
     return json({items,total:filtered.length,page,pages:Math.max(1,Math.ceil(filtered.length/pageSize)),pageSize});
   }
   if(url.pathname==="/api/content-list"){const kind=url.searchParams.get("collection")||"learn";const folder=kind==="podcasts"?"_podcasts":kind==="blog"?"_posts":kind==="learn"?"_learn":null;const files=folder?await listCollection(env,folder):(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name));if(kind==="learn"){const items=await Promise.all(files.map(async x=>{try{const f=await readText(env,x.path);const m=fm(f.text);const slug=x.name.replace(/\.md$/,"");return {name:x.name,path:x.path,sha:f.sha,title:m.title||slug,description:m.description||"",image:m.image||"",date:m.date||"",permalink:m.permalink||("/learn/"+slug+"/")};}catch{return {name:x.name,path:x.path,sha:x.sha,title:x.name.replace(/\.md$/,"")};}}));return json({items});}return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
+  if(url.pathname==="/api/content/enrich-preview"&&req.method==="POST"){
+    const d=await req.json().catch(()=>({}));const path=String(d.path||"");
+    if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(path))return json({error:"فقط صفحه‌ی پادکست قابل غنی‌سازی است."},400);
+    const current=await readText(env,path);if(d.sha!==current.sha)return json({error:"صفحه در مخزن تغییر کرده؛ دوباره بارگذاری کن."},409);
+    const meta=fm(current.text);if(!meta.rss)return json({error:"برای این پادکست آدرس RSS ثبت نشده است."},400);
+    const feed=await regReadFeed(meta.rss);const result=regMergeEnrichedMarkdown(current.text,feed);
+    return json({ok:true,path,sha:current.sha,markdown:result.markdown,feed:{title:feed.title,episodeCount:feed.episodeCount,episodesRead:feed.episodes.length},notes:result.notes});
+  }
   if(url.pathname==="/api/content"&&req.method==="GET"){
     const path=url.searchParams.get("path")||"";if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
   }
