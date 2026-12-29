@@ -367,6 +367,10 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
   },
+  "ntaij-jst-ojo-brai-hfth-aol-roz-aol": {
+    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://zabanbiamooz.com/?feed=rss2&s=%D9%87%D9%81%D8%AA%D9%87+%D8%A7%D9%88%D9%84+%D8%B1%D9%88%D8%B2+%D8%A7%D9%88%D9%84"
+  },
   "o-ain-tnha-bazi-jhan-bod": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/rezaeirad-rg"
@@ -555,14 +559,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/tajrobeh/feed/"
   },
-  "radiolozi": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://shenoto.net/service/api/feed/radiolouzi"
-  },
-  "radiomali99": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://shenoto.net/service/api/feed/RadioMali99"
-  },
   "radioni": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ney/feed/"
@@ -570,14 +566,6 @@
   "rayfi-por-bazgsht-fraon": {
     "error": "ValueError: no items in feed",
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
-  },
-  "rd-ma": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://shenoto.net/service/api/feed/RaddeMaa"
-  },
-  "rdram": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://shenoto.net/service/api/feed/REDRUM"
   },
   "rikaori": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
@@ -587,17 +575,9 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://ajalallah.com/category/sokhanraniha/akharinsokhanrani/revayat-ahd/feed/"
   },
-  "roan-diar": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://feeds.acast.com/public/shows/683578a6998551779f1c96b1"
-  },
   "roanshnasi-aaramsh-lzt-o-aazadi-shkhsi-mhmd-amin-tajor": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
-  },
-  "roanshnasi-jamah": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
-    "rss": "https://shenoto.net/feed/dr-alishamisa"
   },
   "roanshnasi-piman": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
