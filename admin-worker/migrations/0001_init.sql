@@ -18,3 +18,9 @@ CREATE TABLE IF NOT EXISTS admin_events (
 );
 CREATE INDEX IF NOT EXISTS idx_pageviews_day ON pageviews(day);
 CREATE INDEX IF NOT EXISTS idx_events_created ON admin_events(created_at);
+
+CREATE TABLE IF NOT EXISTS login_attempts (
+  ip_hash TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_login_attempts_ip_time ON login_attempts(ip_hash,created_at);
