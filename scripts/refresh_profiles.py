@@ -1012,7 +1012,7 @@ def write_dashboard_index(now=None):
         "items": items,
     }
     DASHBOARD.parent.mkdir(parents=True, exist_ok=True)
-    DASHBOARD.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\\n", encoding="utf-8")
+    DASHBOARD.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("نمای غنی‌سازی ساخته شد: " + str(len(items)) + " صفحه")
     return payload
 
