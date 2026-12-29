@@ -1,0 +1,31 @@
+name: Validate PersianPod admin
+on:
+  pull_request:
+    paths:
+      - "admin/**"
+      - "admin-worker/**"
+      - "assets/js/pp-analytics.js"
+      - "_data/nav.yml"
+      - "_includes/pp-nav-items.html"
+      - "_layouts/default.html"
+  push:
+    branches: [master]
+    paths:
+      - "admin/**"
+      - "admin-worker/**"
+      - "assets/js/pp-analytics.js"
+      - "_data/nav.yml"
+      - "_includes/pp-nav-items.html"
+      - "_layouts/default.html"
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check Worker syntax
+        run: node --check admin-worker/worker.js
+      - name: Check dashboard JavaScript syntax
+        run: node --check admin/assets/admin.js
