@@ -310,7 +310,7 @@ class Protection(Base):
 
 class DashboardIndex(Base):
     def test_admin_created_page_is_reported_as_manual(self):
-        content = PAGE.replace('slug: "demo"', 'slug: "demo"\\ncreated_by: admin')
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\ncreated_by: admin')
         self.page.write_text(content, encoding="utf-8")
         data = R.write_dashboard_index(dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc))
         self.assertEqual(data["totals"]["manual"], 1)
@@ -318,7 +318,7 @@ class DashboardIndex(Base):
         self.assertEqual(data["items"][0]["permalink"], "/podcasts/demo/")
 
     def test_admin_created_page_is_not_auto_enriched(self):
-        content = PAGE.replace('slug: "demo"', 'slug: "demo"\\ncreated_by: admin')
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\ncreated_by: admin')
         self.page.write_text(content, encoding="utf-8")
         self.go()
         self.assertEqual(self.calls, 0)
