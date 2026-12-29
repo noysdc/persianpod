@@ -78,7 +78,21 @@ function applyPodcastMeta(markdown){
  for(const [key,value] of Object.entries(updates)){if(!seen.has(key))next.push(key+": "+(Array.isArray(value)?"["+value.map(v=>JSON.stringify(v)).join(", ")+"]":typeof value==="number"?String(value):JSON.stringify(value)));}
  return m[1]+next.join("\n")+m[3];
 }
+$("#podcast-enrich-preview")?.addEventListener("click",previewPodcastEnrichment);
 async function editPodcast(path,blocked){try{const d=await api("content?path="+encodeURIComponent(path));const box=blocked?"blocked":"podcast";if(blocked)selectedBlocked=d;else selectedPodcast=d;$("#"+box+"-editor-title").textContent=path;$("#"+box+"-editor-text").value=d.content;if(!blocked)renderPodcastMeta(d.content);$("#"+box+"-editor").hidden=false;$("#"+box+"-editor").scrollIntoView({behavior:"smooth",block:"start"});$("#"+box+"-save").onclick=()=>savePodcast(blocked);if(blocked)$("#podcast-unblock").onclick=()=>movePodcast("unblock",d);else $("#podcast-block").onclick=()=>movePodcast("block",d)}catch(e){toast(e.message)}}
+async function previewPodcastEnrichment(){
+ const d=selectedPodcast;if(!d)return;
+ const button=$("#podcast-enrich-preview"),status=$("#podcast-enrich-status");
+ if(button)button.disabled=true;if(status)status.textContent="در حال خواندن RSS و ساخت پیش‌نویس…";
+ try{
+  const result=await api("content/enrich-preview",{method:"POST",body:JSON.stringify({path:d.path,sha:d.sha})});
+  $("#podcast-editor-text").value=result.markdown;
+  if(status)status.textContent="پیش‌نویس آماده است · "+(result.feed?.episodesRead||0)+" قسمت بررسی شد · "+(result.feed?.episodeCount||0)+" قسمت در فید";
+  toast("پیش‌نویس غنی‌سازی ساخته شد؛ هنوز در مخزن ذخیره نشده است.");
+  if(result.notes?.length)toast(result.notes.join(" "));
+ }catch(e){if(status)status.textContent=e.message;toast("ساخت پیش‌نویس انجام نشد: "+e.message);}
+ finally{if(button)button.disabled=false;}
+}
 async function savePodcast(blocked){const d=blocked?selectedBlocked:selectedPodcast;if(!d)return;try{const editor=$("#"+(blocked?"blocked":"podcast")+"-editor-text");const content=blocked?editor.value:applyPodcastMeta(editor.value);editor.value=content;await api("content",{method:"POST",body:JSON.stringify({path:d.path,sha:d.sha,content})});toast("فایل ذخیره شد؛ انتشار پس از ساخت Pages انجام می‌شود.");$("#"+(blocked?"blocked":"podcast")+"-editor").hidden=true;loadPodcasts(blocked)}catch(e){toast(e.message)}}
 async function movePodcast(action,d){if(!confirm(action==="block"?"این پادکست به بخش مسدودشده‌ها منتقل شود؟":"این پادکست به فهرست اصلی بازگردد؟"))return;try{await api(action,{method:"POST",body:JSON.stringify({path:d.path,sha:d.sha})});toast(action==="block"?"پادکست به بخش مسدودشده‌ها منتقل شد و مسیر عمومی آن برای پاسخ ۴۰۴ ثبت شد؛ نمایش نهایی پس از انتشار سایت اعمال می‌شود.":"پادکست به فهرست اصلی بازگشت و قاعده‌ی مسدودسازی مسیر عمومی حذف شد؛ نمایش پس از انتشار سایت اعمال می‌شود.");$("#"+(action==="block"?"podcast":"blocked")+"-editor").hidden=true;loadPodcasts(action==="unblock")}catch(e){toast(e.message)}}
 
