@@ -505,11 +505,12 @@ def apply_rss_reactivation(result, previous, front_matter_data):
     if old_at and new_at:
         old_utc = old_at.replace(tzinfo=dt.timezone.utc) if old_at.tzinfo is None else old_at.astimezone(dt.timezone.utc)
         new_utc = new_at.replace(tzinfo=dt.timezone.utc) if new_at.tzinfo is None else new_at.astimezone(dt.timezone.utc)
-        if new_utc > old_utc:
+        if new_utc > old_utc and result.get("status") == "active":
             result["rss_reactivated"] = True
             return result
 
-    if previous.get("rss_reactivated"):
+    # Keep the override only while RSS itself still classifies the latest episode as active.
+    if previous.get("rss_reactivated") and result.get("status") == "active":
         result["rss_reactivated"] = True
     else:
         result.pop("rss_reactivated", None)
