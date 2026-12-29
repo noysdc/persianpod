@@ -29,6 +29,14 @@ async function listDir(env,path){try{return await gh(env,`/repos/${OWNER}/${REPO
 async function readText(env,path){const f=await contents(env,path);return {text:decode64(f.content),sha:f.sha};}
 async function saveText(env,path,content,message,sha=null){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message,content:encode64(content),branch:BRANCH,...(sha?{sha}:{})})});}
 async function deletePath(env,path,sha,message){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"DELETE",headers:{"content-type":"application/json"},body:JSON.stringify({message,sha,branch:BRANCH})});}
+async function movePath(env,from,to,content,message){
+  const ref=await gh(env,`/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);const parent=ref.object.sha;
+  const commit=await gh(env,`/repos/${OWNER}/${REPO}/git/commits/${parent}`);
+  const blob=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})});
+  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({base_tree:commit.tree.sha,tree:[{path:from,mode:"100644",type:"blob",sha:null},{path:to,mode:"100644",type:"blob",sha:blob.sha}]})});
+  const next=await gh(env,`/repos/${OWNER}/${REPO}/git/commits`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message,tree:tree.sha,parents:[parent]})});
+  await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
+}
 function allowedContentPath(path){return /^(_podcasts|_blocked|_learn)\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
 async function listCollection(env,folder){const arr=await listDir(env,folder);return (Array.isArray(arr)?arr:[]).filter(x=>x.type==="file"&&x.name.endsWith(".md")).map(x=>({name:x.name,path:x.path,sha:x.sha,url:x.html_url}));}
 async function overview(env){
@@ -85,14 +93,14 @@ async function api(req,env,url){
   if(url.pathname==="/api/block"&&req.method==="POST"){
     const d=await req.json();const from=String(d.path||"");if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
-    const to="_blocked/"+from.split("/").pop();await saveText(env,to,f.text,"admin: block "+to);const verify=await readText(env,to);await deletePath(env,from,f.sha,"admin: move to blocked "+from);
+    await movePath(env,from,to,f.text,"admin: block "+to);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:verify.sha});
   }
   if(url.pathname==="/api/unblock"&&req.method==="POST"){
     const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
-    const to="_podcasts/"+from.split("/").pop();await saveText(env,to,f.text,"admin: restore "+to);await deletePath(env,from,f.sha,"admin: unblock "+from);
+    await movePath(env,from,to,f.text,"admin: unblock "+from);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to});
   }
@@ -126,6 +134,7 @@ export default {
   const url=new URL(req.url);
   if(req.method==="OPTIONS")return new Response(null,{status:204,headers:{ "access-control-allow-origin":"https://desk.persianpod.ir","access-control-allow-credentials":"true","access-control-allow-methods":"GET,POST,OPTIONS","access-control-allow-headers":"Content-Type" }});
   if(url.pathname.startsWith("/api/")){
+   const origin=req.headers.get("Origin");if(origin&&origin!=="https://desk.persianpod.ir"&&url.pathname!=="/api/track")return json({error:"درخواست از مبدأ غیرمجاز رد شد."},403);
    try{return await api(req,env,url);}catch(e){return json({error:"خطای سرویس: "+String(e.message||e).slice(0,350)},500);}
   }
   return env.ASSETS.fetch(req);
