@@ -49,7 +49,7 @@ export default {
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
     const recipient = clean(env.FORM_TO || "");
-    if (!/^\\S+@\\S+\\.\\S+$/.test(recipient)) return json({ success: false, message: "Form delivery is not configured" }, 503);
+    if (!/^\S+@\S+\.\S+$/.test(recipient)) return json({ success: false, message: "Form delivery is not configured" }, 503);
 
     const len = Number(request.headers.get("content-length") || 0);
     if (len > MAX_BYTES) return json({ success: false, message: "Too large" }, 413);
