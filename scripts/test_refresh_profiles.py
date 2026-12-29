@@ -330,6 +330,15 @@ class DashboardIndex(Base):
         self.assertEqual(data["totals"]["pending"], 1)
         self.assertEqual(data["items"][0]["status"], "pending")
 
+    def test_manager_excluded_page_is_protected_and_not_queued(self):
+        st = {"cycle": {}, "queue": ["demo"], "podcasts": {"demo": {"auto_refresh_disabled": True}}}
+        R.save_state(st)
+        data = R.write_dashboard_index()
+        self.assertEqual(data["items"][0]["status"], "protected")
+        self.assertIn("خارج شده", data["items"][0]["reason"])
+        R.plan(st, {"demo": (0, 100, 0)}, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
+        self.assertEqual(st["queue"], [])
+
 
 class QueueOrder(Base):
     def test_active_before_stopped_and_only_with_write_enters_pr(self):
@@ -337,6 +346,12 @@ class QueueOrder(Base):
         pages = {"a-stopped": (0, 100, 1), "b-active": (0, 900, 0), "c-active": (0, 200, 0), "d-stopped": (0, 50, 1)}
         R.plan(st, pages, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
         self.assertEqual(st["queue"], ["c-active", "b-active", "d-stopped", "a-stopped"])
+
+    def test_excluded_page_stays_out_when_a_new_cycle_starts(self):
+        st = {"cycle": {}, "queue": [], "podcasts": {"skip-me": {"auto_refresh_disabled": True}}}
+        pages = {"skip-me": (0, 100, 0), "keep-me": (0, 200, 0)}
+        R.plan(st, pages, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
+        self.assertEqual(st["queue"], ["keep-me"])
 
     def test_only_without_dry_run_writes_page_but_not_queue(self):
         self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))
