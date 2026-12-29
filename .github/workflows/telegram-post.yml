@@ -19,6 +19,10 @@ on:
       slug:
         description: "فقط این پادکست (اختیاری)"
         required: false
+      force:
+        description: "ارسال مجدد پادکست ثبت‌شده (فقط با slug مشخص)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,12 +49,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
           ACTION: ${{ github.event.inputs.action || 'post' }}
           SLUG: ${{ github.event.inputs.slug }}
+          FORCE: ${{ github.event.inputs.force }}
         run: |
           args=""
           [ "$ACTION" = "init" ] && args="--init"
           [ "$ACTION" = "dry-run" ] && args="--dry-run"
           [ "$ACTION" = "check" ] && args="--check"
           [ -n "$SLUG" ] && args="$args --slug $SLUG"
+          [ "$FORCE" = "true" ] && args="$args --force"
           python scripts/telegram_post.py $args
       - name: Commit state
         if: always()          # حتی اگر یک ارسال ناموفق بود، پست‌های موفق ثبت شوند تا دوباره پست نشوند
