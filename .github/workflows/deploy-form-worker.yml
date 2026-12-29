@@ -22,7 +22,7 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           const path = '_worker/wrangler.jsonc';
-          const raw = fs.readFileSync(path, 'utf8').replace(/^\s*\/\/.*\n/, '');
+          const raw = fs.readFileSync(path, 'utf8').split(/\r?\n/).filter(line => !line.trimStart().startsWith('//')).join('\n');
           const config = JSON.parse(raw);
           const recipient = process.env.PERSIANPOD_FORM_TO || '';
           if (!/^\S+@\S+\.\S+$/.test(recipient)) throw new Error('PERSIANPOD_FORM_TO is not a valid email address.');
