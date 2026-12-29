@@ -153,6 +153,24 @@ async function regSaveAtomic(env,slug,markdown,imageBase64){
  return {commit:next.sha,path,imagePath:imageBase64?imagePath:null};
 }
 
+
+async function ensureRegistrationInbox(env){
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    received_at INTEGER NOT NULL,
+    status TEXT NOT NULL DEFAULT 'pending',
+    title TEXT NOT NULL DEFAULT '',
+    rss TEXT NOT NULL DEFAULT '',
+    email TEXT NOT NULL DEFAULT '',
+    markdown TEXT NOT NULL,
+    logo BLOB,
+    logo_mime TEXT NOT NULL DEFAULT '',
+    email_status TEXT NOT NULL DEFAULT 'pending'
+  )`).run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
+}
+
 async function api(req,env,url){
   if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
@@ -177,6 +195,8 @@ async function api(req,env,url){
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
   if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
+  // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.
+  if(url.pathname.startsWith("/api/registration/inbox"))await ensureRegistrationInbox(env);
 
   if(url.pathname==="/api/registration/config"&&req.method==="GET")return json(await regConfig(env));
   if(url.pathname==="/api/registration/inbox"&&req.method==="GET"){
