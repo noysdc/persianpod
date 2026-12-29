@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PODCASTS = ROOT / "_podcasts"
 STATE = ROOT / "_data" / "tg_posts.json"
 HISTORY = ROOT / "_data" / "tg_post_history.json"
+QUEUE = ROOT / "_data" / "tg_queue.json"
 TEMPLATE = Path(__file__).resolve().parent / "tg_card_template.html"
 SITE = "https://persianpod.ir"
 API = os.environ.get("TELEGRAM_API_BASE", "https://api.telegram.org")
@@ -301,6 +302,19 @@ def save_history(d):
     HISTORY.write_text(json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def load_queue():
+    try:
+        data = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else {}
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_queue(d):
+    QUEUE.parent.mkdir(exist_ok=True)
+    QUEUE.write_text(json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def all_podcasts():
     for path in sorted(PODCASTS.glob("*.md")):
         fm, body = read_podcast(path)
@@ -337,6 +351,7 @@ def main():
         return check(token, chat)
 
     state = load_state()
+    queue = load_queue()
     if a.init:
         state = state or {}
         n = 0
@@ -356,7 +371,11 @@ def main():
         print("TELEGRAM_BOT_TOKEN تنظیم نشده (باید «Repository secret» باشد، نه Variable یا Environment secret).", file=sys.stderr)
         return 1
 
-    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and (a.force or s not in state) and (not a.slug or s == a.slug)]
+    now_ms = int(time.time() * 1000)
+    todo = [(s, fm, b) for s, fm, b in all_podcasts()
+            if eligible(fm) and (a.force or s not in state)
+            and (a.force or int(queue.get(s) or 0) <= now_ms)
+            and (not a.slug or s == a.slug)]
     if a.slug and not todo:
         print(f"{a.slug}: پیدا نشد، منتشر نشده، tg_skip دارد، یا قبلاً در tg_posts.json ثبت شده.")
         return 0
@@ -388,6 +407,9 @@ def main():
             continue
         state[slug] = mid
         save_state(state)                         # بعد از هر پست ذخیره می‌شود تا با خطای بعدی دوباره‌پست نشود
+        if slug in queue:
+            queue.pop(slug, None)
+            save_queue(queue)
         archive_dir = ROOT / "_data" / "telegram-archive"
         html_path = ""
         try:
