@@ -356,7 +356,7 @@ def main():
         state = state or {}
         n = 0
         for slug, fm, _ in all_podcasts():
-            if eligible(fm) and slug not in state:
+            if eligible(fm) and slug not in state and slug not in queue:
                 state[slug] = 0; n += 1          # 0 = «قبلاً دستی پست شده / پست نمی‌شود»
         save_state(state)
         print(f"init: {n} پادکست موجود ثبت شد؛ از این به بعد فقط پادکست‌های تازه پست می‌شوند.")
