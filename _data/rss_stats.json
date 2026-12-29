@@ -89267,8 +89267,8 @@
       27,
       26,
       28,
-      26,
-      26,
+      27,
+      25,
       30,
       24,
       22
@@ -132476,8 +132476,8 @@
       0,
       0,
       3,
-      4,
-      4,
+      5,
+      3,
       3,
       2,
       0,
@@ -132868,7 +132868,7 @@
     "avg_length": 53,
     "episodes": 193,
     "eps_365": 71,
-    "eps_90": 26,
+    "eps_90": 25,
     "first_at": "2018-11-17",
     "first_year": 1397,
     "last": "1405/10/06",
@@ -132957,29 +132957,35 @@
       5,
       7,
       8,
-      7,
-      9,
       8,
-      9
+      8,
+      9,
+      8
     ],
     "status": "active"
   },
   "podcast-prondh-baz": {
-    "avg_gap_days": 5.5,
-    "avg_length": 48,
-    "episodes": 35,
-    "eps_365": 35,
-    "eps_90": 17,
+    "avg_gap_days": 5.6,
+    "avg_length": 49,
+    "episodes": 36,
+    "eps_365": 36,
+    "eps_90": 18,
     "first_at": "2026-06-16",
     "first_year": 1405,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T04:00:00Z",
-    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b23a6e0424f592027e6ae3b",
-    "last_title": "لانگ لیز - جک ریپر - قسمت ۵",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T04:00:00Z",
+    "last_link": "https://shows.acast.com/parvandebaz/episodes/6b23aaa5dccc18dd6b64b47a",
+    "last_title": "ده دقیقه در میدان مانتر - جک ریپر - قسمت ۶",
     "max_length": 66,
-    "median_length": 42,
+    "median_length": 46,
     "min_length": 29,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b23aaa5dccc18dd6b64b47a/media.mp3",
+        "at": "2026-12-29T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1797499181597-9b94f4e3-d917-4e7f-aa6f-a2929b19bc2f.jpeg",
+        "t": "ده دقیقه در میدان مانتر - جک ریپر - قسمت ۶"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6b23a6e0424f592027e6ae3b/media.mp3",
         "at": "2026-12-22T04:00:00Z",
@@ -133021,15 +133027,15 @@
         "at": "2026-11-10T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1794138443009-39c954dd-0c2b-49ff-a236-d0b5b5be84f3.jpeg",
         "t": "پرونده نانسی گاتری: شبی که دوربین خاموش شد - ۱"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6a30d4e3a893cd95ca9864a2/e/6ae4630e092a0dff19f805ea/media.mp3",
-        "at": "2026-11-03T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1793352330034-9f40d6fa-206a-468c-bd3b-7eeec467be2b.jpeg",
-        "t": "پرونده بیلی میلیگان - قسمت ۶: کریستوفر کار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T04:00:00Z",
+        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1797499181597-9b94f4e3-d917-4e7f-aa6f-a2929b19bc2f.jpeg",
+        "link": "https://shows.acast.com/parvandebaz/episodes/6b23aaa5dccc18dd6b64b47a",
+        "title": "ده دقیقه در میدان مانتر - جک ریپر - قسمت ۶"
+      },
       {
         "at": "2026-12-22T04:00:00Z",
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1797498586923-d6e7c5de-83ed-45e6-aa32-5ddec38816a1.jpeg",
@@ -133041,12 +133047,6 @@
         "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796901009471-e04d08ff-9e39-4022-93bd-659b43a2573d.jpeg",
         "link": "https://shows.acast.com/parvandebaz/episodes/6b1a89402995d8aa9a99be45",
         "title": "مردی که روزنامه‌ها ساختند - جک ریپر - قسمت ۴"
-      },
-      {
-        "at": "2026-12-08T04:00:00Z",
-        "i": "https://assets.pippa.io/shows/6a30d4e3a893cd95ca9864a2/1796299361537-f9e6fdd0-a99c-4c2c-863e-67b52fc2ce23.jpeg",
-        "link": "https://shows.acast.com/parvandebaz/episodes/6b115b7cb86ddb184ef3b23d",
-        "title": "پشت شماره ۲۹ - جک ریپر - قسمت ۳"
       }
     ],
     "recent_30d": [
@@ -133061,7 +133061,7 @@
       8,
       8,
       5,
-      4
+      5
     ],
     "status": "active"
   },
@@ -151595,21 +151595,27 @@
     "status": "active"
   },
   "radio-mnahj": {
-    "avg_gap_days": 5.3,
-    "avg_length": 42,
-    "episodes": 263,
-    "eps_365": 69,
-    "eps_90": 22,
+    "avg_gap_days": 5.2,
+    "avg_length": 41,
+    "episodes": 264,
+    "eps_365": 70,
+    "eps_90": 23,
     "first_at": "2023-08-10",
     "first_year": 1402,
-    "last": "1405/10/07",
-    "last_at": "2026-12-28T04:00:00Z",
-    "last_link": "https://s3.castbox.fm/a0/d2/a7/078ba9410891f656913b9d2d83.mp3",
-    "last_title": "سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۱ | وزیر خارجه دوره قاجار",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T04:00:00Z",
+    "last_link": "https://s3.castbox.fm/ee/ff/e2/603c164b22a929aec600894a41.mp3",
+    "last_title": "سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۲ | وزیر خارجه دوره قاجار",
     "max_length": 109,
     "median_length": 28,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/ee/ff/e2/603c164b22a929aec600894a41.mp3",
+        "at": "2026-12-29T04:00:00Z",
+        "i": "https://s3.castbox.fm/94/23/36/3bac1649b7b0e2524e5a2a89ee.jpg",
+        "t": "سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۲ | وزیر خارجه دوره قاجار"
+      },
       {
         "a": "https://s3.castbox.fm/a0/d2/a7/078ba9410891f656913b9d2d83.mp3",
         "at": "2026-12-28T04:00:00Z",
@@ -151651,15 +151657,15 @@
         "at": "2026-11-29T04:00:00Z",
         "i": "https://s3.castbox.fm/93/9b/71/5bd38b43aba9329723c54d82bb.jpg",
         "t": "جنگ نامه: قسمت 3 | جنگ ایران و روسیه 1 - دوره اول جنگ های ایران و روسیه"
-      },
-      {
-        "a": "https://s3.castbox.fm/2c/62/27/1767464eb7954d485288a8bf87.mp3",
-        "at": "2026-11-22T04:00:00Z",
-        "i": "https://s3.castbox.fm/50/7d/3a/362ffc406c9538f3a53cfaa468.jpg",
-        "t": "سرگذشت امام‌قلی‌خان | سردار فاتح هرمز"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T04:00:00Z",
+        "i": "https://s3.castbox.fm/94/23/36/3bac1649b7b0e2524e5a2a89ee.jpg",
+        "link": "https://s3.castbox.fm/ee/ff/e2/603c164b22a929aec600894a41.mp3",
+        "title": "سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۲ | وزیر خارجه دوره قاجار"
+      },
       {
         "at": "2026-12-28T04:00:00Z",
         "i": "https://s3.castbox.fm/ee/ac/5f/7c658e4858822dc28e84a24839.jpg",
@@ -151671,12 +151677,6 @@
         "i": "https://s3.castbox.fm/a0/27/65/d62afb4941a80431d70b96bd57.jpg",
         "link": "https://s3.castbox.fm/b9/f9/2b/3ac63c46278febfec103c132dd.mp3",
         "title": "جنگ نامه: قسمت ۴ | جنگ ایران و روسیه ۲ - نقش اتفاقات اروپا در جنگ اول ایران و روس"
-      },
-      {
-        "at": "2026-12-09T04:00:00Z",
-        "i": "https://s3.castbox.fm/05/d3/b2/e4f04746f09a5beb40569c66c3.jpg",
-        "link": "https://s3.castbox.fm/4f/79/fe/9f55ce4b63a4b815d8991063f4.mp3",
-        "title": "پادپخش سرگذشت عباس میرزا: قسمت ۲ | فرمانده نظامی جنگ‌های ایران و روس"
       }
     ],
     "recent_30d": [
@@ -151690,7 +151690,7 @@
       2,
       2,
       9,
-      6,
+      7,
       7
     ],
     "status": "active"
@@ -155847,8 +155847,8 @@
       4,
       6,
       0,
-      19,
-      16,
+      20,
+      15,
       6,
       8,
       2,
