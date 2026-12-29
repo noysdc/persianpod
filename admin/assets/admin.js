@@ -76,11 +76,13 @@ async function saveEnrichmentEditor(){
 }
 function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="enrichment")loadEnrichment(1);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="rss-health")loadRssHealth(1,false);if(t==="quality")loadQuality(1);if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents();if(t==="operations"&&typeof opsLoadAll==="function")opsLoadAll()}
 let podcastEnrichmentPending=false;
+const podcastLoadVersion={podcasts:0,blocked:0};
 async function loadPodcasts(blocked){
- const key=blocked?"blocked":"podcasts",q=$("#"+(blocked?"blocked-search":"podcast-search")).value||"",list=$("#"+(blocked?"blocked-list":"podcast-list"));
- list.innerHTML="<p class=\"muted\">در حال دریافت فهرست…</p>";
+ const key=blocked?"blocked":"podcasts",search=$("#"+(blocked?"blocked-search":"podcast-search")),q=search.value||"",list=$("#"+(blocked?"blocked-list":"podcast-list")),requestVersion=++podcastLoadVersion[key];
+ list.innerHTML="<p class=\\"muted\\">در حال دریافت فهرست…</p>";
  try{
   const d=await api("podcasts?blocked="+(blocked?1:0)+"&page="+podcastPage[key]+"&q="+encodeURIComponent(q));
+  if(requestVersion!==podcastLoadVersion[key]||q!==(search.value||""))return;
   if(!Array.isArray(d.items))throw Error("پاسخ فهرست پادکست‌ها معتبر نیست.");
   list.innerHTML=d.items.map(x=>{
    const logo=x.logo||("/assets/img/podcasts/"+(x.slug||"")+".webp"),src=/^https?:\/\//i.test(logo)?logo:"https://persianpod.ir"+(logo.startsWith("/")?logo:"/"+logo);
@@ -94,7 +96,7 @@ async function loadPodcasts(blocked){
   nav.innerHTML='<button class="btn" '+(d.page<=1?'disabled':'')+' data-prev>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' مورد</span><button class="btn" '+(d.page>=d.pages?'disabled':'')+' data-next>بعدی</button>';
   nav.querySelector("[data-prev]").onclick=()=>{podcastPage[key]=Math.max(1,d.page-1);loadPodcasts(blocked)};
   nav.querySelector("[data-next]").onclick=()=>{podcastPage[key]=Math.min(d.pages,d.page+1);loadPodcasts(blocked)};
- }catch(e){list.innerHTML="<div class=\"notice\">بارگذاری فهرست انجام نشد: "+esc(e.message)+"</div>";toast(e.message)}
+ }catch(e){if(requestVersion!==podcastLoadVersion[key]||q!==(search.value||""))return;list.innerHTML="<div class=\\"notice\\">بارگذاری فهرست انجام نشد: "+esc(e.message)+"</div>";toast(e.message)}
 }
 const podcastMetaFields=[
  ["title","عنوان پادکست"],["title_en","عنوان انگلیسی"],["description","معرفی کوتاه"],["category","دسته‌ی اصلی"],
@@ -209,7 +211,8 @@ async function loadNavigation(){try{const d=await api("nav");navSha=d.sha;const 
 function renderNavigation(items){const host=$("#nav-items");host.innerHTML=items.map((x,i)=>'<div class="navedit"><input data-k="path" value="'+esc(x.path)+'" aria-label="آدرس"><input data-k="title" value="'+esc(x.title)+'" aria-label="عنوان"><select data-k="icon"><option value="grid">پادکست‌ها</option><option value="phones">گوش بده</option><option value="spark">تازه‌ها</option><option value="scale">مقایسه</option><option value="cap">آموزش</option><option value="plus">ثبت پادکست</option><option value="info">درباره ما</option></select><button class="btn" data-remove="'+i+'">حذف</button></div>').join("");host.querySelectorAll(".navedit").forEach((row,i)=>{row.querySelector("select").value=items[i].icon;row.querySelector("[data-remove]").onclick=()=>{items.splice(i,1);renderNavigation(items)}});$("#nav-save").onclick=async()=>{const next=[...host.querySelectorAll(".navedit")].map(r=>({path:r.querySelector('[data-k="path"]').value.trim(),title:r.querySelector('[data-k="title"]').value.trim(),icon:r.querySelector('[data-k="icon"]').value}));try{const d=await api("nav",{method:"POST",body:JSON.stringify({items:next,sha:navSha})});navSha=d.sha;toast("منو ذخیره شد؛ پس از انتشار Pages اعمال می‌شود.")}catch(e){toast(e.message)}}}
 $("#nav-add").addEventListener("click",()=>{const rows=[...$("#nav-items").querySelectorAll(".navedit")].map(r=>({path:r.querySelector('[data-k="path"]').value,title:r.querySelector('[data-k="title"]').value,icon:r.querySelector('[data-k="icon"]').value}));rows.push({path:"/new-page/",title:"عنوان جدید",icon:"info"});renderNavigation(rows)});
 async function upload(){const f=$("#image-file").files[0];if(!f)return toast("ابتدا تصویر را انتخاب کن.");const slug=($("#image-slug").value||f.name.replace(/\.[^.]+$/,"")).toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");if(!slug)return toast("نام فایل معتبر نیست.");try{const img=await createImageBitmap(f);const scale=Math.min(1,1800/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext("2d").drawImage(img,0,0,c.width,c.height);const data=c.toDataURL("image/webp",.84);const path="assets/img/"+$("#image-kind").value+"/"+slug+".webp";await api("upload",{method:"POST",body:JSON.stringify({path,base64:data})});toast("تصویر WebP ذخیره شد: /"+path)}catch(e){toast(e.message||"تبدیل تصویر ناموفق بود.")}}
-$("#podcast-search").addEventListener("input",()=>{podcastPage.podcasts=1;clearTimeout(window.podcastSearchTimer);window.podcastSearchTimer=setTimeout(()=>loadPodcasts(false),300)});
+$("#podcast-search")?.addEventListener("input",()=>{podcastPage.podcasts=1;clearTimeout(window.podcastSearchTimer);window.podcastSearchTimer=setTimeout(()=>loadPodcasts(false),300)});
+$("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;clearTimeout(window.blockedPodcastSearchTimer);window.blockedPodcastSearchTimer=setTimeout(()=>loadPodcasts(true),300)});
 
 
 
@@ -283,7 +286,7 @@ function bootAdmin(){
   $("#refresh")?.addEventListener("click",()=>{if(currentTab==="dashboard")loadDashboard();else tab(currentTab)});
   $("#logout")?.addEventListener("click",async()=>{try{await api("logout",{method:"POST"});}catch{}showLogin();toast("از پنل خارج شدی.")});
   document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
-  $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
+
   $("#enrichment-refresh")?.addEventListener("click",()=>loadEnrichment(1));
   $("#enrichment-editor-preview")?.addEventListener("click",previewEnrichmentEditor);
   $("#enrichment-editor-save")?.addEventListener("click",saveEnrichmentEditor);
