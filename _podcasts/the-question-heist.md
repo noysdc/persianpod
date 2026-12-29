@@ -30,44 +30,6 @@ collab_types: ""
 
 # سرقتِ پرسش
 
-## Front Matter
-
-```markdown
----
-title: "سرقتِ پرسش"
-title_en: "The Question Heist"
-slug: "the-question-heist"
-description: "گفت‌وگوی یک انسان و هوش مصنوعی درباره علم، فناوری و سؤال‌های روزمره؛ جایی که هر دو طرف می‌توانند با هم مخالفت کنند و هیچ پیش‌فرضی از پرسش در امان نیست."
-category: "علم و فناوری"
-subcategories: []
-tags: ["پادکست فارسی", "علم و فناوری", "هوش مصنوعی", "گفت‌وگو", "سرقت پرسش", "The Question Heist", "وحید امیرحسینی"]
-status: "active"
-language: "فارسی"
-creator: "وحید امیرحسینی"
-country: ""
-city: ""
-start_year: 2026
-episode_count: 26
-frequency: ""
-logo: "/assets/img/podcasts/the-question-heist.webp"
-castbox_id: "7533793"
-castbox_channel: "https://castbox.fm/ch/7533793"
-apple_podcasts: ""
-rss: "https://media.rss.com/the-question-heist/feed.xml"
-instagram: ""
-telegram: ""
-threads: ""
-website: ""
-email: ""
-collab: false
-collab_types: ""
----
-```
-
----
-
-# سرقتِ پرسش
-
 
 ### معرفی کوتاه 
 
