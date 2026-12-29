@@ -79,7 +79,7 @@ let podcastEnrichmentPending=false;
 const podcastLoadVersion={podcasts:0,blocked:0};
 async function loadPodcasts(blocked){
  const key=blocked?"blocked":"podcasts",search=$("#"+(blocked?"blocked-search":"podcast-search")),q=search.value||"",list=$("#"+(blocked?"blocked-list":"podcast-list")),requestVersion=++podcastLoadVersion[key];
- list.innerHTML="<p class=\\"muted\\">در حال دریافت فهرست…</p>";
+ list.innerHTML="<p class=\"muted\">در حال دریافت فهرست…</p>";
  try{
   const d=await api("podcasts?blocked="+(blocked?1:0)+"&page="+podcastPage[key]+"&q="+encodeURIComponent(q));
   if(requestVersion!==podcastLoadVersion[key]||q!==(search.value||""))return;
@@ -96,7 +96,7 @@ async function loadPodcasts(blocked){
   nav.innerHTML='<button class="btn" '+(d.page<=1?'disabled':'')+' data-prev>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' مورد</span><button class="btn" '+(d.page>=d.pages?'disabled':'')+' data-next>بعدی</button>';
   nav.querySelector("[data-prev]").onclick=()=>{podcastPage[key]=Math.max(1,d.page-1);loadPodcasts(blocked)};
   nav.querySelector("[data-next]").onclick=()=>{podcastPage[key]=Math.min(d.pages,d.page+1);loadPodcasts(blocked)};
- }catch(e){if(requestVersion!==podcastLoadVersion[key]||q!==(search.value||""))return;list.innerHTML="<div class=\\"notice\\">بارگذاری فهرست انجام نشد: "+esc(e.message)+"</div>";toast(e.message)}
+ }catch(e){if(requestVersion!==podcastLoadVersion[key]||q!==(search.value||""))return;list.innerHTML="<div class=\"notice\">بارگذاری فهرست انجام نشد: "+esc(e.message)+"</div>";toast(e.message)}
 }
 const podcastMetaFields=[
  ["title","عنوان پادکست"],["title_en","عنوان انگلیسی"],["description","معرفی کوتاه"],["category","دسته‌ی اصلی"],
