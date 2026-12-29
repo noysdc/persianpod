@@ -9,6 +9,7 @@ telegram: https://t.me/persian_pod_ir
 donate: /support/
 timezone: Asia/Tehran
 markdown: kramdown
+include: [_redirects]
 plugins:
   - jekyll-sitemap
 collections:

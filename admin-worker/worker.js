@@ -30,11 +30,23 @@ async function listDir(env,path){try{return await gh(env,`/repos/${OWNER}/${REPO
 async function readText(env,path){const f=await contents(env,path);return {text:decode64(f.content),sha:f.sha};}
 async function saveText(env,path,content,message,sha=null){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message,content:encode64(content),branch:BRANCH,...(sha?{sha}:{})})});}
 async function deletePath(env,path,sha,message){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"DELETE",headers:{"content-type":"application/json"},body:JSON.stringify({message,sha,branch:BRANCH})});}
-async function movePath(env,from,to,content,message){
+async function movePath(env,from,to,content,message,slug,blocked){
+  // Move the Markdown file and update the Cloudflare Pages deny rule in one Git commit.
   const ref=await gh(env,`/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);const parent=ref.object.sha;
   const commit=await gh(env,`/repos/${OWNER}/${REPO}/git/commits/${parent}`);
-  const blob=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})});
-  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({base_tree:commit.tree.sha,tree:[{path:from,mode:"100644",type:"blob",sha:null},{path:to,mode:"100644",type:"blob",sha:blob.sha}]})});
+  const root=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.tree.sha}`);
+  const redirectEntry=(root.tree||[]).find(x=>x.type==="blob"&&x.path==="_redirects");
+  let redirects="";
+  if(redirectEntry){const rb=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs/${redirectEntry.sha}`);redirects=decode64(rb.content||"");}
+  const routes=[`/podcasts/${slug}`,`/podcasts/${slug}/`,`/podcasts/${slug}/*`];
+  const lines=redirects.split(/\r?\n/).filter(Boolean).filter(line=>!routes.includes(line.trim().split(/\s+/)[0]));
+  if(blocked)for(const route of routes)lines.push(route+" /404.html 404");
+  const nextRedirects=lines.length?lines.join("\n")+"\n":"";
+  const [blob,redirectBlob]=await Promise.all([
+    gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})}),
+    gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content:nextRedirects,encoding:"utf-8"})})
+  ]);
+  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({base_tree:commit.tree.sha,tree:[{path:from,mode:"100644",type:"blob",sha:null},{path:to,mode:"100644",type:"blob",sha:blob.sha},{path:"_redirects",mode:"100644",type:"blob",sha:redirectBlob.sha}]})});
   const next=await gh(env,`/repos/${OWNER}/${REPO}/git/commits`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message,tree:tree.sha,parents:[parent]})});
   await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
 }
@@ -289,7 +301,7 @@ async function api(req,env,url){
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_podcasts\//,"_blocked/");
     const blockedText=setFrontMatterValue(setFrontMatterValue(f.text,"published",false),"reviewed",false);
-    const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to);
+    const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to,from.split("/").pop().replace(/\.md$/,""),true);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
@@ -297,7 +309,7 @@ async function api(req,env,url){
     const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_blocked\//,"_podcasts/");
-    const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from);
+    const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from,from.split("/").pop().replace(/\.md$/,""),false);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
