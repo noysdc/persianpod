@@ -68,6 +68,7 @@ async function api(req,env,url){
     const q=(url.searchParams.get("q")||"").toLowerCase();const items=await Promise.all(files.filter(x=>!q||x.name.toLowerCase().includes(q)).slice(0,250).map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
     return json({items,total:files.length,limited:items.length<files.length});
   }
+  if(url.pathname==="/api/content-list"){const collection=url.searchParams.get("collection")==="pages"?"pages":"_learn";const files=collection==="pages"?(await listDir(env,"")).filter(x=>x.type==="file"&&x.name.endsWith(".md")&&!["README.md","404.md"].includes(x.name)) : await listCollection(env,"_learn");return json({items:files.map(x=>({name:x.name,path:x.path,sha:x.sha}))});}
   if(url.pathname==="/api/content"&&req.method==="GET"){
     const path=url.searchParams.get("path")||"";if(!allowedContentPath(path))return json({error:"مسیر فایل مجاز نیست."},400);const f=await readText(env,path);return json({path,sha:f.sha,content:f.text});
   }
