@@ -63,9 +63,9 @@ async function listCollection(env,folder){
   return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:folder+"/"+x.path,sha:x.sha}));
 }
 async function overview(env){
-  const [pods,blocked,learn,blog,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),listCollection(env,"_posts"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
+  const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
-  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,blog:blog.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
+  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
 }
 
 function regSafeUrl(raw){
@@ -266,6 +266,23 @@ async function api(req,env,url){
     if(d.submissionId){await env.DB.prepare("UPDATE registration_submissions SET status='registered' WHERE id=?").bind(Number(d.submissionId)).run().catch(()=>{});}
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_registered',?,?)").bind(saved.path,Date.now()).run();
     return json({ok:true,...saved});
+  }
+
+
+  if(url.pathname==="/api/rss-health"&&req.method==="GET"){
+    const files=await listCollection(env,"_podcasts"),page=Math.max(1,Math.min(1000,Number(url.searchParams.get("page")||1))),pageSize=5;
+    const slice=files.slice((page-1)*pageSize,page*pageSize);
+    const records=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text);return {path:f.path,title:m.title||f.name.replace(/\.md$/,""),rss:m.rss||""};}catch{return {path:f.path,title:f.name,rss:""};}}));
+    const check=url.searchParams.get("check")==="1";
+    const items=check?await Promise.all(records.map(async x=>{if(!x.rss)return {...x,health:"missing",message:"RSS ثبت نشده"};try{const feed=await regReadFeed(x.rss);return {...x,health:"ok",message:"سالم · "+feed.episodeCount+" اپیزود"};}catch(e){return {...x,health:"error",message:String(e.message||"خطای دریافت").slice(0,120)};}})):records.map(x=>({...x,health:x.rss?"pending":"missing",message:x.rss?"برای بررسی زنده دکمه بررسی را بزن.":"RSS ثبت نشده"}));
+    const summary={withRss:records.filter(x=>x.rss).length,withoutRss:records.filter(x=>!x.rss).length,checked:check?items.filter(x=>x.health==="ok"||x.health==="error").length:0,ok:items.filter(x=>x.health==="ok").length,failed:items.filter(x=>x.health==="error").length};
+    return json({items,page,pages:Math.max(1,Math.ceil(files.length/pageSize)),total:files.length,summary});
+  }
+  if(url.pathname==="/api/quality"&&req.method==="GET"){
+    const files=await listCollection(env,"_podcasts"),page=Math.max(1,Math.min(1000,Number(url.searchParams.get("page")||1))),pageSize=30;
+    const slice=files.slice((page-1)*pageSize,page*pageSize);
+    const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text),issues=[];if(!m.title)issues.push("عنوان ندارد");if(!m.category)issues.push("دسته‌بندی ندارد");if(!m.rss)issues.push("RSS ندارد");if(!m.logo)issues.push("مسیر لوگو تعریف نشده");return {path:f.path,title:m.title||f.name.replace(/\.md$/,""),issues};}catch{return {path:f.path,title:f.name,issues:["خواندن فایل ناموفق"]};}}));
+    return json({items,page,pages:Math.max(1,Math.ceil(files.length/pageSize)),summary:{total:files.length,missingTitle:items.filter(x=>x.issues.includes("عنوان ندارد")).length,missingCategory:items.filter(x=>x.issues.includes("دسته‌بندی ندارد")).length,missingRss:items.filter(x=>x.issues.includes("RSS ندارد")).length,missingLogo:items.filter(x=>x.issues.includes("مسیر لوگو تعریف نشده")).length}});
   }
 
   if(url.pathname==="/api/overview")return json(await overview(env));
