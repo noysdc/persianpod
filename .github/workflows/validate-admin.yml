@@ -17,7 +17,7 @@ on:
       - "_includes/pp-nav-items.html"
       - "_layouts/default.html"
   push:
-    branches: [master]
+    branches: [master, "feature/admin-operations-suite-v1"]
     paths:
       - "admin/**"
       - "admin-worker/**"
