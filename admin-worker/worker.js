@@ -145,4 +145,3 @@ export default {
   return env.ASSETS.fetch(req);
  }
 };
-    await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
