@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/6f63ad8b-e8f1-4007-8786-6762ce90b653/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [در چشم شیطان](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/e093ec07-af60-4638-98c8-f3b516d1fcdc/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [مارمولک سیاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4ac283f2-a28b-4b9b-85a2-9b93d7783641/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [خاطرات یک آدمکش](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/10ca2279-d0e8-47d8-9363-09650d1c76c1/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [قول،فاتحه ای بر رمان پلیسی.‌۷](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/b4ba3ac6-2289-47d5-b2bd-0dc8fec561d4/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [فصل سیزدهم](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/5dd5200a-7785-49bc-9807-a757c3b90fbe/play.mp3?v=7){:target="_blank" rel="noopener"}
 
 ---
 
