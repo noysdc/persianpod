@@ -26,10 +26,9 @@ published: true
 خوانش کتاب هایی که به زبان فارسی ترجمه یا منتشر نشده
 
 ## تازه‌ترین قسمت‌ها
-
-- [دختر پدرم. فصل ۱۳](https://anchor.fm/mona1990/episodes/ep-eu23pm){:target="_blank" rel="noopener"}
-- [دختر پدرم. فصل ۱۲](https://anchor.fm/mona1990/episodes/ep-eu1uhp){:target="_blank" rel="noopener"}
-- [دختر پدرم. فصل ۱۱](https://anchor.fm/mona1990/episodes/ep-eu1thh){:target="_blank" rel="noopener"}
+- [دختر پدرم. فصل ۱۳](https://podcasters.spotify.com/pod/show/mona1990/episodes/ep-eu23pm){:target="_blank" rel="noopener"}
+- [دختر پدرم. فصل ۱۲](https://podcasters.spotify.com/pod/show/mona1990/episodes/ep-eu1uhp){:target="_blank" rel="noopener"}
+- [دختر پدرم. فصل ۱۱](https://podcasters.spotify.com/pod/show/mona1990/episodes/ep-eu1thh){:target="_blank" rel="noopener"}
 
 ---
 

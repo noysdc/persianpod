@@ -26,7 +26,6 @@ published: true
 پادکست ابان کالا فایل صوتی مقاله های وبلاگ سایت ابان کالاست امید وارم از شنیدنشون لذت ببرید و مفید باشن براتون
 
 ## تازه‌ترین قسمت‌ها
-
 - [استیکر و شبرنگ دوچرخه اپیزود سیزدهم پادکست ابان کالا](https://podcasters.spotify.com/pod/show/abankala/episodes/ep-e196j91){:target="_blank" rel="noopener"}
 - [کاور و چادر دوچرخه اپیزود دوازده پادکست ابان کالا](https://podcasters.spotify.com/pod/show/abankala/episodes/ep-e196iuq){:target="_blank" rel="noopener"}
 - [نوار مچ پای دوچرخه سواری اپیزود یازدهم پادکست ابان کالا](https://podcasters.spotify.com/pod/show/abankala/episodes/ep-e196ijm){:target="_blank" rel="noopener"}

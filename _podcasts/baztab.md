@@ -26,10 +26,9 @@ published: true
 Here, you can listen to the recorded audios of BAZTAB sessions.
 
 ## تازه‌ترین قسمت‌ها
-
-- [خودخواهی و غرور؛ مانعی در رشد فردی](https://anchor.fm/baztab/episodes/ep-e19454n){:target="_blank" rel="noopener"}
-- [تکامل عاطفی؛ یک معمای پیچیده](https://anchor.fm/baztab/episodes/ep-etmvfv){:target="_blank" rel="noopener"}
-- [تکامل فردی؛ چالش‌ها و مسیر دستیابی به آن](https://anchor.fm/baztab/episodes/ep-eoomu7){:target="_blank" rel="noopener"}
+- [خودخواهی و غرور؛ مانعی در رشد فردی](https://podcasters.spotify.com/pod/show/baztab/episodes/ep-e19454n){:target="_blank" rel="noopener"}
+- [تکامل عاطفی؛ یک معمای پیچیده](https://podcasters.spotify.com/pod/show/baztab/episodes/ep-etmvfv){:target="_blank" rel="noopener"}
+- [تکامل فردی؛ چالش‌ها و مسیر دستیابی به آن](https://podcasters.spotify.com/pod/show/baztab/episodes/ep-eoomu7){:target="_blank" rel="noopener"}
 
 ---
 

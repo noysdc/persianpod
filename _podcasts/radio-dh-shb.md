@@ -25,10 +25,9 @@ published: true
 هر شب ساعت ده به وقت تهران به مدت بیست دقیقه همراه ما به یه کتاب گوش کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [رومئو و ژولیت - قسسمت هفتم](https://anchor.fm/radio10shab/episodes/--eo36ok){:target="_blank" rel="noopener"}
 - [رومئو و ژولیت - قسسمت ششم](https://podcasters.spotify.com/pod/show/radio10shab/episodes/--eo36m7){:target="_blank" rel="noopener"}
 - [رومئو و ژولیت - قسمت پنجم](https://podcasters.spotify.com/pod/show/radio10shab/episodes/--eo36hk){:target="_blank" rel="noopener"}
+- [رومئو و ژولیت - قسسمت چهارم](https://podcasters.spotify.com/pod/show/radio10shab/episodes/--eo3655){:target="_blank" rel="noopener"}
 
 ---
 

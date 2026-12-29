@@ -26,10 +26,9 @@ published: true
 کتاب صوتی
 
 ## تازه‌ترین قسمت‌ها
-
-- [کیمیاگر بخش اول](https://anchor.fm/alireza-heidari6/episodes/ep-e100m57){:target="_blank" rel="noopener"}
-- [ورونیکا تصمیم دارد بمیرد](https://anchor.fm/alireza-heidari6/episodes/ep-eu42b7){:target="_blank" rel="noopener"}
-- [ورونیکا تصمیم دارد بمیرد](https://anchor.fm/alireza-heidari6/episodes/ep-ets79q){:target="_blank" rel="noopener"}
+- [کیمیاگر بخش اول](https://podcasters.spotify.com/pod/show/alireza-heidari6/episodes/ep-e100m57){:target="_blank" rel="noopener"}
+- [ورونیکا تصمیم دارد بمیرد](https://podcasters.spotify.com/pod/show/alireza-heidari6/episodes/ep-eu42b7){:target="_blank" rel="noopener"}
+- [ورونیکا تصمیم دارد بمیرد](https://podcasters.spotify.com/pod/show/alireza-heidari6/episodes/ep-ets79q){:target="_blank" rel="noopener"}
 
 ---
 
