@@ -328,9 +328,11 @@ async function api(req,env,url){
   if(url.pathname==="/api/analytics"){
     const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));
     const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tehran",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-    const offset="-"+days+" days";
+    // Include today plus the preceding (days - 1) calendar days.
+    const offset="-"+(days-1)+" days";
     const rows=await env.DB.prepare("SELECT day,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY day ORDER BY day").bind(today,offset).all();
     const top=await env.DB.prepare("SELECT path,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY path ORDER BY views DESC LIMIT 12").bind(today,offset).all();
+    // This sums daily distinct anonymous IDs, not distinct IDs across the whole range.
     const unique=await env.DB.prepare("SELECT COUNT(*) n FROM visitors WHERE day>=date(?,?)").bind(today,offset).first();
     const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date(?,?)").bind(today,offset).first();
     return json({days,series:rows.results||[],top:top.results||[],unique:unique?.n||0,total:total?.n||0});
