@@ -4,6 +4,11 @@ on:
     paths:
       - "admin/**"
       - "admin-worker/**"
+      - "_worker/**"
+      - "assets/js/pp-form.js"
+      - "scripts/refresh_profiles.py"
+      - "scripts/test_refresh_profiles.py"
+      - ".github/workflows/podcast-refresh.yml"
       - "scripts/telegram_post.py"
       - ".github/workflows/telegram-post.yml"
       - "assets/js/pp-analytics.js"
@@ -15,6 +20,11 @@ on:
     paths:
       - "admin/**"
       - "admin-worker/**"
+      - "_worker/**"
+      - "assets/js/pp-form.js"
+      - "scripts/refresh_profiles.py"
+      - "scripts/test_refresh_profiles.py"
+      - ".github/workflows/podcast-refresh.yml"
       - "assets/js/pp-analytics.js"
       - "_data/nav.yml"
       - "_includes/pp-nav-items.html"
@@ -29,10 +39,19 @@ jobs:
           node-version: "22"
       - name: Check Worker syntax
         run: node --check admin-worker/worker.js
+      - name: Check form Worker syntax
+        run: node --check _worker/index.js
       - name: Check dashboard JavaScript syntax
         run: node --check admin/assets/admin.js
+      - name: Check public form JavaScript syntax
+        run: node --check assets/js/pp-form.js
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check Telegram publisher syntax
-        run: python -m py_compile scripts/telegram_post.py
+      - name: Install refresh test dependency
+        run: python -m pip install pyyaml
+      - name: Check Python syntax
+        run: python -m py_compile scripts/telegram_post.py scripts/refresh_profiles.py scripts/test_refresh_profiles.py
+      - name: Test podcast refresh and dashboard index
+        run: python -m unittest test_refresh_profiles -v
+        working-directory: scripts
