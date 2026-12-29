@@ -26,9 +26,9 @@ published: true
 تو این پادکست قراره براتون داستان های جنایی و کاراگاهی بخونیم.
 
 ## تازه‌ترین قسمت‌ها
-- [عدالت،فصل اول/پینوشت](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/27537fa5-bf37-4704-bea2-28909e133fb5/play.mp3?v=8){:target="_blank" rel="noopener"}
-- [مارمولک سیاه](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/4ac283f2-a28b-4b9b-85a2-9b93d7783641/play.mp3?v=2){:target="_blank" rel="noopener"}
-- [کوتوله](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/93c9d915-e276-4c3c-b067-c94de3b1c4f0/play.mp3?v=8){:target="_blank" rel="noopener"}
+- [جنایت مرموز دکتر مرا](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/b9eee40b-79fd-410e-867e-dac8305c6a4a/play.mp3?v=3){:target="_blank" rel="noopener"}
+- [شکار و تاریکی.قسمت ۱۱](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/d29d89a1-5b7e-4558-bfa4-5d7207b041b4/play.mp3?v=8){:target="_blank" rel="noopener"}
+- [جواب تست روانشناسی](https://player.rabt.space/podcast/c3732faf-89d7-4fd0-8d55-c8087ff72036/episode/f0074a4e-a13a-4857-b3a0-5f70f9f4b7b7/play.mp3?v=8){:target="_blank" rel="noopener"}
 
 ---
 
