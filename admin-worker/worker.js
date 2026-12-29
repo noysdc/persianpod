@@ -42,9 +42,9 @@ async function api(req,env,url){
     if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
     const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);
     if(diff!==0){await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid password',?)").bind(Date.now()).run().catch(()=>{});return json({error:"رمز عبور درست نیست."},401);}
-    const token=await issue(env,req.headers.get("user-agent")||"");return json({ok:true},{status:200,headers:{"set-cookie":cookie(token)}});
+    return json({ok:true},200,{"set-cookie":cookie(token)});
   }
-  if(url.pathname==="/api/logout"&&req.method==="POST")return json({ok:true},{status:200,headers:{"set-cookie":clearCookie}});
+  if(url.pathname==="/api/logout"&&req.method==="POST")return json({ok:true},200,{"set-cookie":clearCookie});
   if(url.pathname==="/api/track"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const path=String(d.path||"/").slice(0,300);const sid=String(d.sid||"").slice(0,80);
     if(!/^\/[\w\-\u0600-\u06ff/%?=&.]*$/.test(path)||!sid)return json({ok:false},400);
@@ -55,6 +55,14 @@ async function api(req,env,url){
   }
   if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
   if(url.pathname==="/api/overview")return json(await overview(env));
+  if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
+  if(url.pathname==="/api/nav"&&req.method==="POST"){
+    const d=await req.json();const items=Array.isArray(d.items)?d.items:[];const icons=["grid","phones","spark","scale","cap","plus","info"];
+    if(items.length<1||items.length>20||items.some(x=>!String(x.path||"").startsWith("/")||String(x.path).length>100||!String(x.title||"").trim()||String(x.title).length>40||!icons.includes(x.icon)))return json({error:"ساختار منو معتبر نیست."},400);
+    const content=items.map(x=>"- path: "+JSON.stringify(x.path)+"\n  title: "+JSON.stringify(x.title)+"\n  icon: "+JSON.stringify(x.icon)).join("\n")+"\n";
+    const old=await readText(env,"_data/nav.yml").catch(()=>null);if(old&&d.sha!==old.sha)return json({error:"منو در مخزن تغییر کرده؛ دوباره بارگذاری کن."},409);
+    const saved=await saveText(env,"_data/nav.yml",content,"admin: update navigation",old?.sha||null);return json({ok:true,sha:saved.content?.sha||null});
+  }
   if(url.pathname==="/api/podcasts"){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
     const q=(url.searchParams.get("q")||"").toLowerCase();const items=await Promise.all(files.filter(x=>!q||x.name.toLowerCase().includes(q)).slice(0,250).map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);return {path:f.path,sha:v.sha,slug:m.slug||f.name.replace(/\.md$/,""),title:m.title||f.name,category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||"",rss:m.rss||""};}catch{return {path:f.path,title:f.name,sha:f.sha};}}));
