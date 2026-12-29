@@ -52,7 +52,7 @@ async function regHandleIncomingFile(file){
  if(!file)return;
  if(file.type.startsWith("image/")){reg$("#reg-logo-area").hidden=false;await regPreviewLogo(file);regStatus("تصویر انتخاب شد و برای تبدیل به WebP آماده است.");return;}
  if(file.size>2*1024*1024)throw Error("حجم فایل متنی نباید بیشتر از ۲ مگابایت باشد.");
- const text=await file.text();reg$("#reg-form").value=text;regDetectRss(text);
+ const text=await file.text();regSubmissionId=null;reg$("#reg-form").value=text;regDetectRss(text);
 }
 function regDetectRss(text){
  const urls=regRssCandidates(text);
