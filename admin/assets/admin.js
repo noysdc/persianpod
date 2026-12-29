@@ -23,3 +23,48 @@ function renderNavigation(items){const host=$("#nav-items");host.innerHTML=items
 $("#nav-add").addEventListener("click",()=>{const rows=[...$("#nav-items").querySelectorAll(".navedit")].map(r=>({path:r.querySelector('[data-k="path"]').value,title:r.querySelector('[data-k="title"]').value,icon:r.querySelector('[data-k="icon"]').value}));rows.push({path:"/new-page/",title:"عنوان جدید",icon:"info"});renderNavigation(rows)});
 async function upload(){const f=$("#image-file").files[0];if(!f)return toast("ابتدا تصویر را انتخاب کن.");const slug=($("#image-slug").value||f.name.replace(/\.[^.]+$/,"")).toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");if(!slug)return toast("نام فایل معتبر نیست.");try{const img=await createImageBitmap(f);const scale=Math.min(1,1800/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext("2d").drawImage(img,0,0,c.width,c.height);const data=c.toDataURL("image/webp",.84);const path="assets/img/"+$("#image-kind").value+"/"+slug+".webp";await api("upload",{method:"POST",body:JSON.stringify({path,base64:data})});toast("تصویر WebP ذخیره شد: /"+path)}catch(e){toast(e.message||"تبدیل تصویر ناموفق بود.")}}
 $("#podcast-search").addEventListener("input",()=>{podcastPage.podcasts=1;loadPodcasts(false)});
+
+
+// PersianPod Admin boot + controls (2026-12)
+function downloadTextFile(name, text, type="text/csv;charset=utf-8"){
+  const blob=new Blob(["\uFEFF",text],{type});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function exportAnalytics(){
+  try{
+    const days=Number($("#days").value||30);
+    const d=await api("analytics?days="+days);
+    const rows=[["تاریخ","بازدید"]];
+    for(const x of (d.series||[]))rows.push([x.day,x.views]);
+    rows.push([],["صفحه","بازدید"]);
+    for(const x of (d.top||[]))rows.push([x.path,x.views]);
+    const csv=rows.map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
+    const period=days===7?"weekly":days===30?"monthly":days+"-days";
+    downloadTextFile("persianpod-analytics-"+period+".csv",csv);
+    toast("گزارش آماده و دانلود شد.");
+  }catch(e){toast(e.message)}
+}
+function setAdminTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  const b=$("#theme-toggle");if(b)b.textContent=theme==="light"?"حالت شب":"حالت روز";
+  try{localStorage.setItem("pp-admin-theme",theme)}catch{}
+}
+function bootAdmin(){
+  try{const saved=localStorage.getItem("pp-admin-theme");setAdminTheme(saved==="light"?"light":"dark")}catch{setAdminTheme("dark")}
+  $("#login-form")?.addEventListener("submit",login);
+  $("#refresh")?.addEventListener("click",()=>{if(currentTab==="dashboard")loadDashboard();else tab(currentTab)});
+  $("#logout")?.addEventListener("click",async()=>{try{await api("logout",{method:"POST"});}catch{}showLogin();toast("از پنل خارج شدی.")});
+  document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
+  $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
+  $("#content-kind")?.addEventListener("change",loadContentList);
+  $("#content-new")?.addEventListener("click",newContent);
+  $("#upload-btn")?.addEventListener("click",upload);
+  $("#days")?.addEventListener("change",loadAnalytics);
+  $("#analytics-export")?.addEventListener("click",exportAnalytics);
+  $("#theme-toggle")?.addEventListener("click",()=>setAdminTheme(document.documentElement.dataset.theme==="light"?"dark":"light"));
+  showLogin();
+  api("overview").then(()=>showApp()).catch(()=>showLogin());
+}
+bootAdmin();
