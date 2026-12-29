@@ -84,12 +84,12 @@ $("#podcast-enrich-preview")?.addEventListener("click",previewPodcastEnrichment)
 async function editPodcast(path,blocked){try{const d=await api("content?path="+encodeURIComponent(path));const box=blocked?"blocked":"podcast";if(blocked)selectedBlocked=d;else{selectedPodcast=d;podcastEnrichmentPending=false;}$("#"+box+"-editor-title").textContent=path;$("#"+box+"-editor-text").value=d.content;if(!blocked)renderPodcastMeta(d.content);$("#"+box+"-editor").hidden=false;$("#"+box+"-editor").scrollIntoView({behavior:"smooth",block:"start"});$("#"+box+"-save").onclick=()=>savePodcast(blocked);if(blocked)$("#podcast-unblock").onclick=()=>movePodcast("unblock",d);else $("#podcast-block").onclick=()=>movePodcast("block",d)}catch(e){toast(e.message)}}
 async function enrichPodcastFromList(path){await editPodcast(path,false);if(selectedPodcast?.path===path)await previewPodcastEnrichment();}
 function markPodcastEnriched(markdown){
- const m=markdown.match(/^(---\\s*\\r?\\n)([\\s\\S]*?)(\\r?\\n---[\\s\\S]*)$/);if(!m)return markdown;
+ const m=markdown.match(/^(---\s*\r?\n)([\s\S]*?)(\r?\n---[\s\S]*)$/);if(!m)return markdown;
  const values={enriched:"true",enriched_at:new Date().toISOString(),enrichment_method:"RSS · بدون هوش مصنوعی"};
- const lines=m[2].split(/\\r?\\n/);const seen=new Set();
- const next=lines.map(line=>{const hit=line.match(/^([a-zA-Z0-9_-]+):\\s*(.*)$/);if(!hit||!(hit[1] in values))return line;seen.add(hit[1]);return hit[1]+": "+JSON.stringify(values[hit[1]]);});
+ const lines=m[2].split(/\r?\n/);const seen=new Set();
+ const next=lines.map(line=>{const hit=line.match(/^([a-zA-Z0-9_-]+):\s*(.*)$/);if(!hit||!(hit[1] in values))return line;seen.add(hit[1]);return hit[1]+": "+JSON.stringify(values[hit[1]]);});
  for(const [key,value] of Object.entries(values))if(!seen.has(key))next.push(key+": "+JSON.stringify(value));
- return m[1]+next.join("\\n")+m[3];
+ return m[1]+next.join("\n")+m[3];
 }
 async function previewPodcastEnrichment(){
  const d=selectedPodcast;if(!d)return;
