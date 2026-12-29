@@ -1,0 +1,47 @@
+name: Deploy PersianPod Form Worker
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate required settings and prepare Worker config
+        env:
+          PERSIANPOD_FORM_TO: ${{ secrets.PERSIANPOD_FORM_TO }}
+        run: |
+          if [ -z "$PERSIANPOD_FORM_TO" ]; then
+            echo "::error::Add the verified destination email as repository secret PERSIANPOD_FORM_TO before deploying."
+            exit 1
+          fi
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const path = '_worker/wrangler.jsonc';
+          const raw = fs.readFileSync(path, 'utf8').replace(/^\s*\/\/.*\n/, '');
+          const config = JSON.parse(raw);
+          const recipient = process.env.PERSIANPOD_FORM_TO || '';
+          if (!/^\S+@\S+\.\S+$/.test(recipient)) throw new Error('PERSIANPOD_FORM_TO is not a valid email address.');
+          config.send_email = [{ name: 'EMAIL', destination_address: recipient }];
+          fs.writeFileSync('_worker/wrangler.deploy.jsonc', JSON.stringify(config, null, 2));
+          NODE
+      - name: Install Wrangler
+        run: npm install --global wrangler@4.168.0
+      - name: Set verified email destination secret
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          PERSIANPOD_FORM_TO: ${{ secrets.PERSIANPOD_FORM_TO }}
+        run: printf '%s' "$PERSIANPOD_FORM_TO" | wrangler secret put FORM_TO --config _worker/wrangler.deploy.jsonc
+      - name: Deploy form Worker with production D1 binding
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: wrangler deploy --config _worker/wrangler.deploy.jsonc
+      - name: Remove generated config
+        if: always()
+        run: rm -f _worker/wrangler.deploy.jsonc

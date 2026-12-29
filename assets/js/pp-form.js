@@ -621,7 +621,7 @@
       .then(function (result) {
         submitted = true; form.reset(); clearDraft(); resetRows();
         var modalText = $("#pf-m-d");
-        if (modalText) modalText.textContent = result && result.inboxStored === false
+        if (modalText) modalText.textContent = !result || result.inboxStored !== true
           ? "فرم شما دریافت شد و ایمیل پشتیبان ارسال شده است، اما ذخیره‌سازی در صندوق پنل تأیید نشد. لطفاً فرم را دوباره ارسال نکنید."
           : "از اینکه پادکستتان را به پرشین‌پاد معرفی کردید، سپاسگزاریم. پاسخ‌های شما به دست ما رسید و بررسی می‌شود. اگر به اطلاعات بیشتری نیاز باشد یا صفحه‌ی پادکست شما آماده شود، از طریق ایمیلی که ثبت کرده‌اید با شما در تماس خواهیم بود.";
         var prev = $(".pf-prev", drop || document); if (prev) prev.hidden = true;
