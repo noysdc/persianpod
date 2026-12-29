@@ -240,7 +240,7 @@ async function api(req,env,url){
     await env.DB.prepare("INSERT OR IGNORE INTO visitors(day,sid) VALUES(?,?)").bind(day,sid).run();
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
-  const auth=await session(req,env);if(!auth)return json({error:"نیاز به ورود مجدد"},401);await ensureOpsTables(env);
+  const auth=await session(req,env);if(!auth)return json({error:"نیاز به ورود مجدد"},401);
   if(auth.role==="analyst"&&req.method==="POST")return json({error:"دسترسی این حساب فقط خواندنی است."},403);\n  const opsResponse=await handleOperations(req,env,url,auth,{json,gh:(path,opts)=>gh(env,path,opts),listCollection:folder=>listCollection(env,folder),readText:path=>readText(env,path),fm,movePath:(from,to,content,message,slug,blocked)=>movePath(env,from,to,content,message,slug,blocked),setFrontMatterValue,regReadFeed,saveText:(path,content,message,sha)=>saveText(env,path,content,message,sha)});
   if(opsResponse)return opsResponse;
   // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.
