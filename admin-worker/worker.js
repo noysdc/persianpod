@@ -40,9 +40,9 @@ async function movePath(env,from,to,content,message){
 function allowedContentPath(path){return /^(_podcasts|_blocked|_learn|_posts)\/[a-z0-9][a-z0-9_-]{0,110}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
 async function listCollection(env,folder){const commit=await gh(env,`/repos/${OWNER}/${REPO}/commits/${BRANCH}`);const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.commit.tree.sha}?recursive=1`);if(tree.truncated)throw new Error("Git tree is truncated; cannot safely list all files");return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.startsWith(folder+"/")&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:x.path,sha:x.sha}));}
 async function overview(env){
-  const [pods,blocked,learn,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
+  const [pods,blocked,learn,blog,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),listCollection(env,"_posts"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
-  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
+  return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,blog:blog.length,
 }
 async function api(req,env,url){
   if(url.pathname==="/api/login"&&req.method==="POST"){
