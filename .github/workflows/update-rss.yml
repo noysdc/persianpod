@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "scripts/update_rss.py"
+      - "scripts/test_update_rss_status.py"
       - ".github/workflows/update-rss.yml"
   schedule:
     - cron: "*/10 * * * *"   # هر ۱۰ دقیقه (گیت‌هاب ممکن است چند دقیقه دیرتر اجرا کند)
