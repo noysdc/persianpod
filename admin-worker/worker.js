@@ -40,7 +40,7 @@ async function movePath(env,from,to,content,message,slug,blocked){
   if(redirectEntry){const rb=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs/${redirectEntry.sha}`);redirects=decode64(rb.content||"");}
   const routes=[`/podcasts/${slug}`,`/podcasts/${slug}/`,`/podcasts/${slug}/*`];
   const lines=redirects.split(/\r?\n/).filter(Boolean).filter(line=>!routes.includes(line.trim().split(/\s+/)[0]));
-  if(blocked)for(const route of routes)lines.push(route+" /404.html 404");
+  if(blocked)for(const route of routes)lines.push(route+" /404.html 302");
   const nextRedirects=lines.length?lines.join("\n")+"\n":"";
   const [blob,redirectBlob]=await Promise.all([
     gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})}),
