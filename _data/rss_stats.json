@@ -34823,8 +34823,8 @@
       0,
       2,
       0,
-      3,
-      3,
+      4,
+      2,
       2
     ],
     "status": "active"
@@ -74960,7 +74960,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       0,
       0,
@@ -79097,8 +79097,8 @@
       0,
       0,
       0,
-      23,
-      11,
+      24,
+      10,
       0,
       0,
       0,
@@ -92615,8 +92615,8 @@
       16,
       9,
       27,
-      17,
-      25
+      18,
+      24
     ],
     "status": "active"
   },
@@ -150363,20 +150363,26 @@
   },
   "radio-ghsh": {
     "avg_gap_days": 2.8,
-    "avg_length": 15,
-    "episodes": 52,
-    "eps_365": 52,
-    "eps_90": 34,
+    "avg_length": 14,
+    "episodes": 53,
+    "eps_365": 53,
+    "eps_90": 35,
     "first_at": "2026-08-07",
     "first_year": 1405,
-    "last": "1405/10/06",
-    "last_at": "2026-12-27T15:47:40Z",
-    "last_link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-awl-swrakh-khrgwsh--77267376",
-    "last_title": "آلیس در سرزمین عجایب {| قسمت اول | سوراخ خرگوش",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T16:31:46Z",
+    "last_link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-dwm-hwd-ashk-ha--77299436",
+    "last_title": "آلیس در سرزمین عجایب | قسمت دوم | حوض اشک‌ها",
     "max_length": 44,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77299436/media.mp3",
+        "at": "2026-12-29T16:31:46Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
+        "t": "آلیس در سرزمین عجایب | قسمت دوم | حوض اشک‌ها"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77267376/media.mp3",
         "at": "2026-12-27T15:47:40Z",
@@ -150418,15 +150424,15 @@
         "at": "2026-12-07T16:40:31Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
         "t": "قسمت پانزدهم پی بردن به راز اوز ترسناک"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76820064/media.mp3",
-        "at": "2026-12-03T15:22:15Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/57bf300eff43f020854b7317abeab5d3.jpg",
-        "t": "جادوگر شهر اوز | قسمت چهاردهم | میمون های بالدار"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T16:31:46Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
+        "link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-dwm-hwd-ashk-ha--77299436",
+        "title": "آلیس در سرزمین عجایب | قسمت دوم | حوض اشک‌ها"
+      },
       {
         "at": "2026-12-27T15:47:40Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
@@ -150438,12 +150444,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-akhr-glynday-glynday-mhrban-arzwy-drwty-ra-brawrdh-my-knd--77235373",
         "title": "جادوگر شهر اوز | قسمت آخر | گلیندای گلیندای مهربان آرزوی دروتی را برآورده می‌کند"
-      },
-      {
-        "at": "2026-12-22T15:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
-        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-byst-w-ykm--77195437",
-        "title": "جادوگر شهر اوز | قسمت بیست و یکم |"
       }
     ],
     "recent_30d": [
@@ -150458,7 +150458,7 @@
       12,
       13,
       12,
-      9
+      10
     ],
     "status": "active"
   },
@@ -166092,8 +166092,8 @@
       7,
       7,
       7,
-      3,
-      5,
+      4,
+      4,
       4
     ],
     "status": "active"
