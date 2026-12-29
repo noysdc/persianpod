@@ -272,7 +272,7 @@ async function api(req,env,url){
   if(url.pathname==="/api/rss-health"&&req.method==="GET"){
     const files=await listCollection(env,"_podcasts"),page=Math.max(1,Math.min(1000,Number(url.searchParams.get("page")||1))),pageSize=5;
     const slice=files.slice((page-1)*pageSize,page*pageSize);
-    const records=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text);return {path:f.path,title:m.title||f.name.replace(/\\.md$/,""),rss:m.rss||""};}catch{return {path:f.path,title:f.name,rss:""};}}));
+    const records=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text);return {path:f.path,title:m.title||f.name.replace(/\.md$/,""),rss:m.rss||""};}catch{return {path:f.path,title:f.name,rss:""};}}));
     const check=url.searchParams.get("check")==="1";
     const items=check?await Promise.all(records.map(async x=>{if(!x.rss)return {...x,health:"missing",message:"RSS ثبت نشده"};try{const feed=await regReadFeed(x.rss);return {...x,health:"ok",message:"سالم · "+feed.episodeCount+" اپیزود"};}catch(e){return {...x,health:"error",message:String(e.message||"خطای دریافت").slice(0,120)};}})):records.map(x=>({...x,health:x.rss?"pending":"missing",message:x.rss?"برای بررسی زنده دکمه بررسی را بزن.":"RSS ثبت نشده"}));
     const summary={withRss:records.filter(x=>x.rss).length,withoutRss:records.filter(x=>!x.rss).length,checked:check?items.filter(x=>x.health==="ok"||x.health==="error").length:0,ok:items.filter(x=>x.health==="ok").length,failed:items.filter(x=>x.health==="error").length};
@@ -281,11 +281,11 @@ async function api(req,env,url){
   if(url.pathname==="/api/quality"&&req.method==="GET"){
     const files=await listCollection(env,"_podcasts"),page=Math.max(1,Math.min(1000,Number(url.searchParams.get("page")||1))),pageSize=30;
     const slice=files.slice((page-1)*pageSize,page*pageSize);
-    const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text),issues=[];if(!m.title)issues.push("عنوان ندارد");if(!m.category)issues.push("دسته‌بندی ندارد");if(!m.rss)issues.push("RSS ندارد");if(!m.logo)issues.push("مسیر لوگو تعریف نشده");return {path:f.path,title:m.title||f.name.replace(/\\.md$/,""),issues};}catch{return {path:f.path,title:f.name,issues:["خواندن فایل ناموفق"]};}}));
-    const allIssues=items.flatMap(x=>x.issues);
+    const items=await Promise.all(slice.map(async f=>{try{const v=await readText(env,f.path),m=fm(v.text),issues=[];if(!m.title)issues.push("عنوان ندارد");if(!m.category)issues.push("دسته‌بندی ندارد");if(!m.rss)issues.push("RSS ندارد");if(!m.logo)issues.push("مسیر لوگو تعریف نشده");return {path:f.path,title:m.title||f.name.replace(/\.md$/,""),issues};}catch{return {path:f.path,title:f.name,issues:["خواندن فایل ناموفق"]};}}));
     return json({items,page,pages:Math.max(1,Math.ceil(files.length/pageSize)),summary:{total:files.length,missingTitle:items.filter(x=>x.issues.includes("عنوان ندارد")).length,missingCategory:items.filter(x=>x.issues.includes("دسته‌بندی ندارد")).length,missingRss:items.filter(x=>x.issues.includes("RSS ندارد")).length,missingLogo:items.filter(x=>x.issues.includes("مسیر لوگو تعریف نشده")).length}});
   }
-\n  if(url.pathname==="/api/overview")return json(await overview(env));
+
+  if(url.pathname==="/api/overview")return json(await overview(env));
   if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
   if(url.pathname==="/api/nav"&&req.method==="POST"){
     const d=await req.json();const items=Array.isArray(d.items)?d.items:[];const icons=["grid","phones","spark","scale","cap","plus","info"];
