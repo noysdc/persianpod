@@ -38,7 +38,17 @@ async function movePath(env,from,to,content,message){
   await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
 }
 function allowedContentPath(path){return /^(_podcasts|_blocked|_learn|_posts)\/[a-z0-9][a-z0-9_-]{0,110}\.md$/.test(path)||/^[a-z0-9][a-z0-9_-]{0,80}\.md$/.test(path);}
-async function listCollection(env,folder){const commit=await gh(env,`/repos/${OWNER}/${REPO}/commits/${BRANCH}`);const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.commit.tree.sha}?recursive=1`);if(tree.truncated)throw new Error("Git tree is truncated; cannot safely list all files");return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.startsWith(folder+"/")&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:x.path,sha:x.sha}));}
+async function listCollection(env,folder){
+  // Read only the requested collection subtree. A recursive tree of the whole
+  // PersianPod repository is truncated by GitHub because the repo is large.
+  const commit=await gh(env,`/repos/${OWNER}/${REPO}/commits/${BRANCH}`);
+  const root=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.commit.tree.sha}`);
+  const entry=(root.tree||[]).find(x=>x.type==="tree"&&x.path===folder);
+  if(!entry)return [];
+  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${entry.sha}?recursive=1`);
+  if(tree.truncated)throw new Error("Collection tree is truncated: "+folder);
+  return (tree.tree||[]).filter(x=>x.type==="blob"&&x.path.endsWith(".md")).map(x=>({name:x.path.split("/").pop(),path:folder+"/"+x.path,sha:x.sha}));
+}
 async function overview(env){
   const [pods,blocked,learn,blog,tg]=await Promise.all([listCollection(env,"_podcasts"),listCollection(env,"_blocked"),listCollection(env,"_learn"),listCollection(env,"_posts"),readText(env,"_data/tg_posts.json").catch(()=>({text:"{}"}))]);
   const sent=JSON.parse(tg.text||"{}");const published=Object.keys(sent).filter(k=>Number(sent[k])>0).length;const registered=Object.keys(sent).length-published;
