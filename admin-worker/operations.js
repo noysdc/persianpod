@@ -10,7 +10,7 @@ export async function ensureOpsTables(env){
  "INSERT OR IGNORE INTO rss_monitor_state(id,cursor,last_run) VALUES(1,0,NULL)",
  "CREATE TABLE IF NOT EXISTS telegram_queue(id INTEGER PRIMARY KEY AUTOINCREMENT,slug TEXT NOT NULL UNIQUE,status TEXT NOT NULL DEFAULT 'queued',note TEXT NOT NULL DEFAULT '',created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,attempts INTEGER NOT NULL DEFAULT 0,last_attempt_at INTEGER,scheduled_at INTEGER)",
  "CREATE INDEX IF NOT EXISTS idx_telegram_queue_status ON telegram_queue(status,scheduled_at)",
- "CREATE TABLE IF NOT EXISTS admin_sessions(nonce TEXT PRIMARY KEY,created_at INTEGER NOT NULL,expires_at INTEGER NOT NULL,user_agent_hash TEXT NOT NULL DEFAULT '',role TEXT NOT NULL DEFAULT 'admin',revoked_at INTEGER)",
+ "CREATE TABLE IF NOT EXISTS admin_sessions(nonce TEXT PRIMARY KEY,created_at INTEGER NOT NULL,expires_at INTEGER NOT NULL,user_agent_hash TEXT NOT NULL DEFAULT '',role TEXT NOT NULL DEFAULT 'admin',username TEXT NOT NULL DEFAULT 'owner',revoked_at INTEGER)",
  "CREATE INDEX IF NOT EXISTS idx_admin_sessions_expiry ON admin_sessions(expires_at)",
  "CREATE TABLE IF NOT EXISTS admin_security(id INTEGER PRIMARY KEY CHECK(id=1),totp_secret TEXT NOT NULL DEFAULT '',totp_enabled INTEGER NOT NULL DEFAULT 0,updated_at INTEGER NOT NULL)",
  "INSERT OR IGNORE INTO admin_security(id,totp_secret,totp_enabled,updated_at) VALUES(1,'',0,0)",
