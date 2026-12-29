@@ -301,11 +301,29 @@ async function api(req,env,url){
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
-  if(url.pathname==="/api/telegram"){
-    const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);const state=JSON.parse(tg.text||"{}");const history=JSON.parse(hist.text||"{}");
-    const items=pods.map(p=>{const slug=p.name.replace(/\.md$/,"");const val=state[slug];const h=history[slug]||{};return {slug,status:val===undefined?"pending":Number(val)>0?"sent":"registered",messageId:Number(val)||null,sentAt:h.sent_at||null};});
-    const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length};
-    return json({items,counts,warning:"زمان ارسال برای پست‌های قدیمی در داده‌های قبلی ثبت نشده بود؛ ارسال‌های جدید از این پس با تاریخ و ساعت دقیق ثبت می‌شوند."});
+  if(url.pathname==="/api/telegram"&&req.method==="GET"){
+    const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);
+    const state=JSON.parse(tg.text||"{}"),history=JSON.parse(hist.text||"{}"),q=(url.searchParams.get("q")||"").trim().toLowerCase();
+    const slugs=new Set([...Object.keys(state),...Object.keys(history),...pods.map(p=>p.name.replace(/\.md$/,""))]);
+    const items=[...slugs].map(slug=>{
+      const val=state[slug],h=history[slug]||{},mid=Number(val)||Number(h.message_id)||null,chat=String(h.chat_id||"");
+      const postUrl=mid?(chat.startsWith("@")?"https://t.me/"+chat.slice(1)+"/"+mid:chat.startsWith("-100")?"https://t.me/c/"+chat.slice(4)+"/"+mid:""):null;
+      const htmlPath=h.html_path==="_data/telegram-archive/"+slug+".html"?h.html_path:null;
+      return {slug,status:mid?"sent":val===undefined?"pending":"registered",messageId:mid,sentAt:h.sent_at||null,postUrl,htmlAvailable:!!htmlPath};
+    });
+    const filtered=items.filter(x=>!q||[x.slug,x.status,String(x.messageId||"")].some(v=>v.toLowerCase().includes(q)));
+    const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length,archived:items.filter(x=>x.htmlAvailable).length};
+    return json({items:filtered,counts,warning:"فایل HTML فقط برای پست‌هایی در دسترس است که از زمان فعال‌شدن آرشیو ارسال شده‌اند. پست‌های قدیمی همچنان لینک تلگرام و اطلاعات ثبت‌شده را نشان می‌دهند، اما فایل اصلی آن‌ها در مخزن نگهداری نشده است."});
+  }
+  if(url.pathname==="/api/telegram/item"&&req.method==="GET"){
+    const slug=String(url.searchParams.get("slug")||"");
+    if(!/^[a-z0-9][a-z0-9-]{0,100}$/.test(slug))return json({error:"شناسه پست معتبر نیست."},400);
+    const hist=await readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"})),history=JSON.parse(hist.text||"{}"),h=history[slug]||{};
+    const expected="_data/telegram-archive/"+slug+".html";
+    if(h.html_path!==expected)return json({error:"فایل HTML اصلی برای این پست در آرشیو موجود نیست؛ این قابلیت از ارسال‌های بعدی نگهداری می‌شود."},404);
+    const f=await readText(env,expected),chat=String(h.chat_id||""),mid=Number(h.message_id)||null;
+    const postUrl=mid?(chat.startsWith("@")?"https://t.me/"+chat.slice(1)+"/"+mid:chat.startsWith("-100")?"https://t.me/c/"+chat.slice(4)+"/"+mid:""):null;
+    return json({slug,html:f.text,postUrl});
   }
   if(url.pathname==="/api/analytics"){
     const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));
