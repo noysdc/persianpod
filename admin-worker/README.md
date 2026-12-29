@@ -25,7 +25,6 @@ npx wrangler d1 create persianpod-admin
 ### ۲. ساخت API Token در Cloudflare
 یک API Token بساز که برای حساب و Zone پرشین‌پاد این دسترسی‌ها را داشته باشد:
 - Account — Workers Scripts: Edit
-- Repository token — Actions: Read and write (برای اجرای دستی انتشار تلگرام از پنل)
 - Account — D1: Edit
 - Zone — Workers Routes: Edit
 - Zone — Zone: Read
@@ -42,7 +41,7 @@ npx wrangler d1 create persianpod-admin
 - `CLOUDFLARE_API_TOKEN` = توکن API مرحله‌ی دوم
 - `PERSIANPOD_ADMIN_PASSWORD` = رمز قوی و منحصربه‌فرد ورود به پنل
 - `PERSIANPOD_SESSION_SECRET` = یک رشته‌ی تصادفی طولانی (حداقل ۳۲ بایت)
-- `PERSIANPOD_GITHUB_TOKEN` = توکن جداگانه با دسترسی Contents: Read and write فقط روی مخزن `noysdc/persianpod`
+- `PERSIANPOD_GITHUB_TOKEN` = توکن جداگانه با دسترسی Contents: Read and write و Actions: Read and write فقط روی مخزن `noysdc/persianpod` (دسترسی Actions برای صف و ارسال دستی تلگرام لازم است)
 
 هیچ‌کدام از رمزها یا توکن‌ها را در فایل‌ها یا گفتگو قرار نده.
 
@@ -56,6 +55,12 @@ npx wrangler d1 create persianpod-admin
 
 برای بررسی سلامت سرویس:
 `https://desk.persianpod.ir/api/health`
+
+## امکانات افزوده‌ی مرکز عملیات
+- بازیابی آرشیو HTML/JSON تلگرام به صندوق درخواست‌ها با تشخیص موارد تکراری.
+- یادداشت داخلی درخواست‌ها و تاریخچه‌ی تغییرات/بازگردانی نسخه‌ی پادکست‌ها.
+- پایش چرخشی RSS هر ۶ ساعت و صف انتشار تلگرام با بررسی دوره‌ای ۱۵ دقیقه‌ای.
+- گزارش بازدید صفحات پادکست، ورود دومرحله‌ای TOTP، لغو نشست‌ها و پشتیبان‌گیری/بازیابی ادغامی D1.
 
 ## نکات امنیتی و عملیاتی
 - نشست ۸ ساعته با Cookie امضاشده‌ی HMAC، HttpOnly، Secure و SameSite=Strict است.
