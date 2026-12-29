@@ -304,11 +304,12 @@ async function api(req,env,url){
   if(url.pathname==="/api/telegram"&&req.method==="GET"){
     const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);
     const state=JSON.parse(tg.text||"{}"),history=JSON.parse(hist.text||"{}"),q=(url.searchParams.get("q")||"").trim().toLowerCase();
-    const items=pods.map(p=>{
-      const slug=p.name.replace(/\.md$/,""),val=state[slug],h=history[slug]||{},mid=Number(val)||null,chat=String(h.chat_id||"");
+    const slugs=new Set([...Object.keys(state),...Object.keys(history),...pods.map(p=>p.name.replace(/\.md$/,""))]);
+    const items=[...slugs].map(slug=>{
+      const val=state[slug],h=history[slug]||{},mid=Number(val)||Number(h.message_id)||null,chat=String(h.chat_id||"");
       const postUrl=mid?(chat.startsWith("@")?"https://t.me/"+chat.slice(1)+"/"+mid:chat.startsWith("-100")?"https://t.me/c/"+chat.slice(4)+"/"+mid:""):null;
       const htmlPath=h.html_path==="_data/telegram-archive/"+slug+".html"?h.html_path:null;
-      return {slug,status:val===undefined?"pending":mid?"sent":"registered",messageId:mid,sentAt:h.sent_at||null,postUrl,htmlAvailable:!!htmlPath};
+      return {slug,status:mid?"sent":val===undefined?"pending":"registered",messageId:mid,sentAt:h.sent_at||null,postUrl,htmlAvailable:!!htmlPath};
     });
     const filtered=items.filter(x=>!q||[x.slug,x.status,String(x.messageId||"")].some(v=>v.toLowerCase().includes(q)));
     const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length,archived:items.filter(x=>x.htmlAvailable).length};
