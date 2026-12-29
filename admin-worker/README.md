@@ -25,6 +25,7 @@ npx wrangler d1 create persianpod-admin
 ### ۲. ساخت API Token در Cloudflare
 یک API Token بساز که برای حساب و Zone پرشین‌پاد این دسترسی‌ها را داشته باشد:
 - Account — Workers Scripts: Edit
+- Repository token — Actions: Read and write (برای اجرای دستی انتشار تلگرام از پنل)
 - Account — D1: Edit
 - Zone — Workers Routes: Edit
 - Zone — Zone: Read
