@@ -8,7 +8,7 @@ async function login(e){e.preventDefault();try{const d=await api("login",{method
 async function loadDashboard(){try{const d=await api("overview");$("#stats").innerHTML=[["پادکست‌های فعال",d.counts.podcasts],["مسدودشده",d.counts.blocked],["مطالب آموزشی",d.counts.learn],["ارسال تلگرام",d.counts.telegramSent],["در انتظار انتشار",d.counts.telegramPending]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("")}catch(e){toast(e.message)}}
 
 let enrichmentPage=1;
-const enrichmentLabels={done:"غنی‌شده",pending:"در انتظار",error:"نیازمند بررسی",manual:"ساخته‌شده دستی",protected:"محافظت‌شده",reverted:"برگردانده‌شده"};
+const enrichmentLabels={done:"غنی‌سازی‌شده",pending:"در صف غنی‌سازی",error:"نیازمند بررسی",manual:"متن دستی",protected:"محافظت‌شده",reverted:"بازگردانی‌شده"};
 async function loadEnrichment(page=enrichmentPage){
  enrichmentPage=Math.max(1,page);
  const list=$("#enrichment-list");if(!list)return;
@@ -19,15 +19,61 @@ async function loadEnrichment(page=enrichmentPage){
   const totals=d.totals||{};
   $("#enrichment-summary").innerHTML=[["غنی‌شده",totals.done||0],["در انتظار",totals.pending||0],["خطا / بررسی",totals.error||0],["ساخته‌شده دستی",totals.manual||0],["ایجادشده از پنل",totals.created_by_admin||0],["محافظت‌شده",totals.protected||0],["برگردانده‌شده",totals.reverted||0]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("");
   list.innerHTML=(d.items||[]).map(x=>{
-   const label=enrichmentLabels[x.status]||x.status,when=x.last_run?new Date(x.last_run).toLocaleString("fa-IR"):"هنوز اجرا نشده";
+   const statusNames={done:"غنی‌سازی‌شده",pending:"در صف غنی‌سازی",error:"نیازمند بررسی",manual:"متن دستی",protected:"محافظت‌شده",reverted:"بازگردانی‌شده"};
+   const statusClass={done:"done",pending:"pending",error:"error",manual:"manual",protected:"protected",reverted:"reverted"};
+   const label=statusNames[x.status]||"وضعیت نامشخص",when=x.last_run?new Date(x.last_run).toLocaleString("fa-IR"):"هنوز پردازشی ثبت نشده";
    const details=[x.category,x.slug].filter(Boolean).join(" · ");
-   return '<article class="item" style="align-items:flex-start"><div style="min-width:0;flex:1"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||x.slug)+'</b><span class="pill">'+esc(label)+'</span>'+(x.creator?'<span class="pill">ایجاد از پنل</span>':"")+'</div><small>'+esc(details)+'</small><p class="muted" style="margin:7px 0">'+esc(x.reason||"توضیحی ثبت نشده")+'</p><small>آخرین پردازش: '+esc(when)+(x.model?' · مدل: '+esc(x.model):"")+'</small></div><a class="btn" href="https://persianpod.ir'+esc(x.permalink||("/podcasts/"+x.slug+"/"))+'" target="_blank" rel="noopener">مشاهده صفحه ↗</a></article>';
+   const method=x.enrichment_method||x.model||"روش ثبت نشده";
+   const reason=x.reason||"توضیحی ثبت نشده";
+   const url="https://persianpod.ir"+(x.permalink||("/podcasts/"+x.slug+"/"));
+   return '<article class="item enrichment-card"><div class="enrichment-card-main"><div class="enrichment-card-heading"><b>'+esc(x.title||x.slug)+'</b><span class="enrich-label '+(statusClass[x.status]||"unknown")+'">'+esc(label)+'</span>'+(x.manual_enriched?'<span class="enrich-label manual">ساخته‌شده در پنل</span>':"")+'</div><div class="enrichment-meta">'+esc(details)+'</div><p class="enrichment-reason">'+esc(reason)+'</p><div class="enrichment-details"><span><strong>آخرین پردازش:</strong> '+esc(when)+'</span><span><strong>روش:</strong> '+esc(method)+'</span>'+(x.enriched_at?'<span><strong>ذخیره در پنل:</strong> '+esc(new Date(x.enriched_at).toLocaleString("fa-IR"))+'</span>':"")+'</div></div><div class="item-actions enrichment-actions"><a class="btn" href="'+esc(url)+'" target="_blank" rel="noopener">مشاهده صفحه</a><button class="btn" type="button" data-enrich-edit="'+esc(x.slug)+'">ویرایش متن</button><button class="btn primary" type="button" data-enrich-run="'+esc(x.slug)+'">غنی‌کردن از RSS</button></div></article>';
   }).join("")||'<p class="muted">صفحه‌ای با این فیلتر پیدا نشد.</p>';
+  list.querySelectorAll("[data-enrich-edit]").forEach(b=>b.onclick=()=>openEnrichmentEditor(b.dataset.enrichEdit,false));
+  list.querySelectorAll("[data-enrich-run]").forEach(b=>b.onclick=()=>openEnrichmentEditor(b.dataset.enrichRun,true));
   $("#enrichment-pagination").innerHTML='<button class="btn" data-enrich-page="'+Math.max(1,d.page-1)+'" '+(d.page<=1?'disabled':'')+'>قبلی</button><span class="muted">صفحه '+d.page.toLocaleString("fa-IR")+' از '+d.pages.toLocaleString("fa-IR")+' · '+d.total.toLocaleString("fa-IR")+' صفحه</span><button class="btn" data-enrich-page="'+Math.min(d.pages,d.page+1)+'" '+(d.page>=d.pages?'disabled':'')+'>بعدی</button>';
   $("#enrichment-updated").textContent=d.generated_at?"آخرین به‌روزرسانی نمای وضعیت: "+new Date(d.generated_at).toLocaleString("fa-IR"):(d.fallback?"نمای اولیه از صف و سوابق اکشن ساخته شده؛ جزئیات کامل با اجرای بعدی اکشن به‌روز می‌شود.":"");
  }catch(e){list.innerHTML='<div class="notice">بارگذاری وضعیت غنی‌سازی انجام نشد: '+esc(e.message)+'</div>';toast(e.message)}
 }
 
+let selectedEnrichmentDoc=null,enrichmentDraftPending=false;
+async function openEnrichmentEditor(slug,generate){
+ if(!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(String(slug||""))){toast("شناسه صفحه معتبر نیست.");return;}
+ const host=$("#enrichment-editor"),status=$("#enrichment-editor-status");
+ host.hidden=false;$("#enrichment-editor-title").textContent="ویرایش صفحه: "+slug;
+ status.textContent="در حال دریافت متن فعلی…";
+ try{
+  const d=await api("content?path="+encodeURIComponent("_podcasts/"+slug+".md"));
+  selectedEnrichmentDoc={path:d.path,sha:d.sha};enrichmentDraftPending=false;
+  $("#enrichment-editor-text").value=d.content;status.textContent="متن فعلی بارگذاری شد؛ هنوز هیچ تغییری ذخیره نشده است.";
+  host.scrollIntoView({behavior:"smooth",block:"start"});
+  if(generate)await previewEnrichmentEditor();
+ }catch(e){status.textContent=e.message;toast("بازکردن صفحه انجام نشد: "+e.message);}
+}
+async function previewEnrichmentEditor(){
+ if(!selectedEnrichmentDoc)return;
+ const b=$("#enrichment-editor-preview"),status=$("#enrichment-editor-status");
+ b.disabled=true;status.textContent="در حال خواندن RSS و ساخت پیش‌نویس…";
+ try{
+  const d=await api("content/enrich-preview",{method:"POST",body:JSON.stringify({path:selectedEnrichmentDoc.path,sha:selectedEnrichmentDoc.sha})});
+  $("#enrichment-editor-text").value=d.markdown;enrichmentDraftPending=true;
+  status.textContent="پیش‌نویس آماده است · "+(d.feed?.episodesRead||0)+" قسمت بررسی شد · "+(d.feed?.episodeCount||0)+" قسمت در فید";
+  if(d.notes?.length)toast(d.notes.join(" "));
+ }catch(e){status.textContent=e.message;toast("ساخت پیش‌نویس انجام نشد: "+e.message);}
+ finally{b.disabled=false;}
+}
+async function saveEnrichmentEditor(){
+ if(!selectedEnrichmentDoc)return;
+ const b=$("#enrichment-editor-save"),status=$("#enrichment-editor-status");b.disabled=true;
+ try{
+  let content=$("#enrichment-editor-text").value;
+  if(enrichmentDraftPending)content=markPodcastEnriched(content);
+  await api("content",{method:"POST",body:JSON.stringify({path:selectedEnrichmentDoc.path,sha:selectedEnrichmentDoc.sha,content})});
+  enrichmentDraftPending=false;status.textContent="ذخیره شد؛ وضعیت این صفحه در گزارش به‌روزرسانی می‌شود.";
+  toast("متن صفحه ذخیره شد.");
+  await loadEnrichment(enrichmentPage);
+ }catch(e){status.textContent=e.message;toast("ذخیره انجام نشد: "+e.message);}
+ finally{b.disabled=false;}
+}
 function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="enrichment")loadEnrichment(1);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="rss-health")loadRssHealth(1,false);if(t==="quality")loadQuality(1);if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents();if(t==="operations"&&typeof opsLoadAll==="function")opsLoadAll()}
 let podcastEnrichmentPending=false;
 async function loadPodcasts(blocked){
@@ -239,6 +285,9 @@ function bootAdmin(){
   document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
   $("#blocked-search")?.addEventListener("input",()=>{podcastPage.blocked=1;loadPodcasts(true)});
   $("#enrichment-refresh")?.addEventListener("click",()=>loadEnrichment(1));
+  $("#enrichment-editor-preview")?.addEventListener("click",previewEnrichmentEditor);
+  $("#enrichment-editor-save")?.addEventListener("click",saveEnrichmentEditor);
+  $("#enrichment-editor-close")?.addEventListener("click",()=>{$("#enrichment-editor").hidden=true;selectedEnrichmentDoc=null;enrichmentDraftPending=false;});
   $("#enrichment-filter")?.addEventListener("change",()=>loadEnrichment(1));
   $("#enrichment-origin-filter")?.addEventListener("change",()=>loadEnrichment(1));
   $("#enrichment-search")?.addEventListener("input",()=>{clearTimeout(window.enrichmentSearchTimer);window.enrichmentSearchTimer=setTimeout(()=>loadEnrichment(1),250);});
