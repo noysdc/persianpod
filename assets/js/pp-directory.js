@@ -709,7 +709,7 @@
       els.q.addEventListener("input", schedule);
       var qf = els.q.form; if (qf) qf.addEventListener("submit", function (e) { e.preventDefault(); render(); scrollToResults(); });
     }
-    $(".pp-cats a").forEach(function (a) {
+    $$(".pp-cats a").forEach(function (a) {
       a.addEventListener("click", function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         // «همه» لینک صفحه‌ی مستقل دسته‌بندی‌هاست؛ نباید به فیلتر محلی صفحه‌ی اصلی تبدیل شود.
