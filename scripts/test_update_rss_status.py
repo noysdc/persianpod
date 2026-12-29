@@ -23,7 +23,7 @@ class RSSReactivationTests(unittest.TestCase):
         self.assertNotIn("rss_reactivated", result)
 
     def test_reactivation_persists_on_later_rss_runs(self):
-        result = {"last_at": "2026-12-20T10:00:00Z"}
+        result = {"last_at": "2026-12-20T10:00:00Z", "status": "active"}
         previous = {"last_at": "2026-12-20T10:00:00Z", "rss_reactivated": True}
         apply_rss_reactivation(result, previous, {"status": "inactive"})
         self.assertTrue(result["rss_reactivated"])
