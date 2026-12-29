@@ -12,8 +12,8 @@
    ========================================================== */
 :root {
   --pd-status-active: 22, 163, 74;
-  --pd-status-inactive: 234, 179, 8;
-  --pd-status-stopped: 220, 38, 38;
+  --pd-status-inactive: 250, 204, 21;
+  --pd-status-stopped: 185, 28, 28;
   --pd-status-unknown: 156, 163, 175;
   --pp-card-align: center;     /* start = راست‌چین | center = وسط‌چین */
   --pp-cover-radius: 20px;     /* گردی گوشه‌ی کاور */
@@ -277,8 +277,8 @@ html:not(#pp) #similar .pd-grid .pd-card {
 
 /* ---------- وضعیت پادکست: حلقه‌ی رنگی روی کاور، بدون چراغ ---------- */
 .pd-card--active { --pd-status-rgb: 22, 163, 74; }
-.pd-card--inactive { --pd-status-rgb: 202, 138, 4; }
-.pd-card--stopped { --pd-status-rgb: 220, 38, 38; }
+.pd-card--inactive { --pd-status-rgb: 250, 204, 21; }
+.pd-card--stopped { --pd-status-rgb: 185, 28, 28; }
 .pd-card--unknown { --pd-status-rgb: 107, 114, 128; }
 
 /* چراغ وضعیت قدیمی در هیچ نوع کارت نمایش داده نمی‌شود؛ وضعیت فقط با حلقه‌ی کاور مشخص است. */
@@ -334,8 +334,8 @@ html:not(#pp) .pd-card:not(.pl-card) .pd-logo {
   box-shadow: none !important;
 }
 .pod-status-active .pod-hero .pod-cover { --pd-status-rgb: 22, 163, 74; }
-.pod-status-inactive .pod-hero .pod-cover { --pd-status-rgb: 202, 138, 4; }
-.pod-status-stopped .pod-hero .pod-cover { --pd-status-rgb: 220, 38, 38; }
+.pod-status-inactive .pod-hero .pod-cover { --pd-status-rgb: 250, 204, 21; }
+.pod-status-stopped .pod-hero .pod-cover { --pd-status-rgb: 185, 28, 28; }
 .pod-status-unknown .pod-hero .pod-cover { --pd-status-rgb: 107, 114, 128; }
 @media (hover: hover) {
   .pod-hero .pod-cover:hover,
