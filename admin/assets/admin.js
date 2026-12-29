@@ -157,7 +157,8 @@ async function loadQuality(page=1){
   $("#quality-status").textContent="این گزارش فقط صفحه جاری را تحلیل کرده است.";
  }catch(e){host.innerHTML='<div class="notice">'+esc(e.message)+'</div>';$("#quality-status").textContent="";}
 }
-\n// PersianPod Admin boot + controls (2026-12)
+
+// PersianPod Admin boot + controls (2026-12)
 function downloadTextFile(name, text, type="text/csv;charset=utf-8"){
   const blob=new Blob(["\uFEFF",text],{type});
   const url=URL.createObjectURL(blob);
