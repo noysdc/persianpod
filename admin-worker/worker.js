@@ -47,9 +47,12 @@ async function overview(env){
 async function api(req,env,url){
   if(url.pathname==="/api/login"&&req.method==="POST"){
     const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
+    const ip=req.headers.get("CF-Connecting-IP")||"unknown";const digest=await crypto.subtle.digest("SHA-256",enc.encode(ip));const ipHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");
+    const since=Date.now()-15*60*1000;const attempts=await env.DB.prepare("SELECT COUNT(*) n FROM login_attempts WHERE ip_hash=? AND created_at>?").bind(ipHash,since).first();
+    if((attempts?.n||0)>=10)return json({error:"تعداد تلاش‌های ورود زیاد است؛ ۱۵ دقیقه دیگر دوباره تلاش کن."},429);
     if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({error:"تنظیمات Worker کامل نیست."},503);
     const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);
-    if(diff!==0){await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid password',?)").bind(Date.now()).run().catch(()=>{});return json({error:"رمز عبور درست نیست."},401);}
+    if(diff!==0){await env.DB.prepare("INSERT INTO login_attempts(ip_hash,created_at) VALUES(?,?)").bind(ipHash,Date.now()).run();await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid password',?)").bind(Date.now()).run().catch(()=>{});return json({error:"رمز عبور درست نیست."},401);}
     return json({ok:true},200,{"set-cookie":cookie(token)});
   }
   if(url.pathname==="/api/logout"&&req.method==="POST")return json({ok:true},200,{"set-cookie":clearCookie});
@@ -140,3 +143,4 @@ export default {
   return env.ASSETS.fetch(req);
  }
 };
+    await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
