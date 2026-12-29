@@ -77,7 +77,7 @@ async function regPreviewLogo(blob){
 }
 async function regGenerate(){
  regStatus("Gemini در حال بررسی داده‌ها و ساخت صفحه است…");reg$("#reg-generate").disabled=true;
- try{const d=await api("registration/generate",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value,model:reg$("#reg-model")?.value||"",fallback:reg$("#reg-fallback")?.checked!==false})});const g=d.generated;regFeed=d.feed;regCategories=d.categories||regCategories;
+ try{const d=await api("registration/generate",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value,feed:regFeed?.url===reg$("#reg-rss").value.trim()?regFeed:null,model:reg$("#reg-model")?.value||"",fallback:reg$("#reg-fallback")?.checked!==false})});const g=d.generated;regFeed=d.feed;regCategories=d.categories||regCategories;
   reg$("#reg-slug").value=g.slug||"";reg$("#reg-subs").value=(g.subcategories||[]).join(", ");reg$("#reg-markdown").value=g.markdown||"";reg$("#reg-review-notes").textContent=(g.review_notes||[]).join(" • ")||"نکته‌ای گزارش نشده است؛ با این حال همه‌ی اطلاعات و لینک‌ها را بررسی کن.";
   reg$("#reg-category").innerHTML=regCategories.map(c=>'<option value="'+esc(c.name)+'">'+esc(c.name)+'</option>').join("");reg$("#reg-category").value=g.category||"";
   reg$("#reg-review").hidden=false;reg$("#reg-review").scrollIntoView({behavior:"smooth",block:"start"});regStatus("پیش‌نویس ساخته شد با "+(d.modelUsed||"مدل انتخابی")+(d.modelAttempts?.length>1?" (پس از تغییر خودکار مدل)":"")+". متن، لینک‌ها و حریم خصوصی را بررسی کن.");
