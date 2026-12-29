@@ -383,28 +383,15 @@ async function api(req,env,url){
 
   if(url.pathname==="/api/enrichment"&&(req.method==="GET"||req.method==="POST")){
     if(req.method==="POST"){
-      const body=await req.json().catch(()=>({}));
-      const slug=String(body.slug||"").trim(),action=String(body.action||"");
-      if(!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(slug)||!["exclude","include"].includes(action))return json({error:"درخواست خروج از صف معتبر نیست."},400);
-      const podcast=await readText(env,"_podcasts/"+slug+".md").catch(()=>null);
-      if(!podcast)return json({error:"صفحه‌ی پادکست پیدا نشد."},404);
-      const stateFile=await readText(env,"_data/refresh_state.json").catch(()=>({text:"{}",sha:null}));
-      let state={};try{state=JSON.parse(stateFile.text||"{}");}catch{}
-      if(!state||typeof state!=="object"||Array.isArray(state))state={};
-      if(!Array.isArray(state.queue))state.queue=[];
-      if(!state.podcasts||typeof state.podcasts!=="object"||Array.isArray(state.podcasts))state.podcasts={};
-      const tracked=state.podcasts[slug]||(state.podcasts[slug]={});
-      if(action==="exclude"){
-        tracked.auto_refresh_disabled=true;
-        tracked.auto_refresh_disabled_at=new Date().toISOString();
-        state.queue=state.queue.filter(x=>x!==slug);
-      }else{
-        delete tracked.auto_refresh_disabled;
-        delete tracked.auto_refresh_disabled_at;
-        if(!state.queue.includes(slug))state.queue.push(slug);
-      }
-      const saved=await saveText(env,"_data/refresh_state.json",JSON.stringify(state,null,1)+"\n","admin: "+(action==="exclude"?"exclude podcast from refresh queue":"restore podcast to refresh queue"),stateFile.sha||null);
-      return json({ok:true,slug,action,queued:state.queue.includes(slug),sha:saved.content?.sha||null});
+      const body=await req.json().catch(()=>({})),action=String(body.action||""),raw=Array.isArray(body.slugs)?body.slugs:[body.slug];
+      if(!["exclude","include"].includes(action)||!raw.length||raw.length>100||raw.some(x=>!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(String(x||"").trim())))return json({error:"فهرست صفحات یا عملیات صف معتبر نیست."},400);
+      const slugs=[...new Set(raw.map(x=>String(x).trim()))],found=await Promise.all(slugs.map(async slug=>({slug,file:await readText(env,"_podcasts/"+slug+".md").catch(()=>null)}))),missing=found.filter(x=>!x.file).map(x=>x.slug);
+      if(missing.length)return json({error:"این صفحات پیدا نشدند: "+missing.slice(0,8).join("، "),missing},404);
+      const sf=await readText(env,"_data/refresh_state.json").catch(()=>({text:"{}",sha:null}));let state={};try{state=JSON.parse(sf.text||"{}");}catch{}
+      if(!state||typeof state!=="object"||Array.isArray(state))state={};if(!Array.isArray(state.queue))state.queue=[];if(!state.podcasts||typeof state.podcasts!=="object"||Array.isArray(state.podcasts))state.podcasts={};
+      for(const slug of slugs){const p=state.podcasts[slug]||(state.podcasts[slug]={});if(action==="exclude"){p.auto_refresh_disabled=true;p.auto_refresh_disabled_at=new Date().toISOString();state.queue=state.queue.filter(x=>x!==slug);}else{delete p.auto_refresh_disabled;delete p.auto_refresh_disabled_at;if(!state.queue.includes(slug))state.queue.push(slug);}}
+      const saved=await saveText(env,"_data/refresh_state.json",JSON.stringify(state,null,1)+"\n","admin: "+action+" "+slugs.length+" podcasts "+(action==="exclude"?"from":"to")+" refresh queue",sf.sha||null);
+      return json({ok:true,action,success:slugs.length,slugs,queued:slugs.filter(x=>state.queue.includes(x)),sha:saved.content?.sha||null});
     }
     const data=await enrichmentIndex(env);
     const stateFile=await readText(env,"_data/refresh_state.json").catch(()=>({text:"{}"}));
