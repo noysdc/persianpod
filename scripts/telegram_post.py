@@ -383,7 +383,16 @@ def main():
             continue
         state[slug] = mid
         save_state(state)                         # بعد از هر پست ذخیره می‌شود تا با خطای بعدی دوباره‌پست نشود
-        history[slug] = {"message_id": mid, "sent_at": datetime.now(timezone.utc).isoformat(), "chat_id": chat}
+        archive_dir = ROOT / "_data" / "telegram-archive"
+        html_path = ""
+        try:
+            archive_dir.mkdir(parents=True, exist_ok=True)
+            archive_file = archive_dir / f"{slug}.html"
+            archive_file.write_bytes(card)
+            html_path = f"_data/telegram-archive/{slug}.html"
+        except Exception as archive_error:
+            print(f"WARN {slug}: HTML archive could not be saved: {archive_error}", file=sys.stderr)
+        history[slug] = {"message_id": mid, "sent_at": datetime.now(timezone.utc).isoformat(), "chat_id": chat, **({"html_path": html_path} if html_path else {})}
         save_history(history)
         sent += 1
         print(f"ok {slug}: message_id={mid}")
