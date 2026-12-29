@@ -128,7 +128,7 @@ function regDecode(s){
   .replace(/\n{3,}/g,"\n\n")
   .trim();
 }
-function regTag(block,tag){const m=String(block||"").match(new RegExp("<"+tag+"(?:\\s[^>]*)?>([\\s\\S]*?)<\\/"+tag+">","i"));return m?regDecode(m[1]):"";}
+function regTag(block,tag){const m=String(block||"").match(new RegExp("<"+tag+"(?:\s[^>]*)?>([\s\\S]*?)<\\/"+tag+">","i"));return m?regDecode(m[1]):"";}
 function regAttr(block,tag,attr){const m=String(block||"").match(new RegExp("<"+tag+"\\b[^>]*\\b"+attr+"=[\"']([^\"']+)[\"']","i"));return m?m[1]:"";}
 function regParseForm(raw){
  const s=String(raw||"").replace(/^\uFEFF/,"");const m=s.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\s*\r?\n)?([\s\S]*)$/);
@@ -192,7 +192,7 @@ function regBuildEnrichedBody(feed,meta){
   duration:clean(x.duration,30),
   link:String(x.link||"").trim()
  })).filter(x=>x.title);
- const episodeScore=ep=>/^درس\\s*\\d+/i.test(ep.title)?2:(/تمرین کوتاه|تمرین\\s+کوتاه/i.test(ep.title)?-1:0);
+ const episodeScore=ep=>/^درس\s*\d+/i.test(ep.title)?2:(/تمرین کوتاه|تمرین\s+کوتاه/i.test(ep.title)?-1:0);
  const useful=episodes.filter(x=>x.description.length>=45).sort((a,b)=>episodeScore(b)-episodeScore(a));
  const selected=[];
  for(const ep of useful){
