@@ -227,7 +227,7 @@ async function api(req,env,url){
     if(username){const user=await env.DB.prepare("SELECT id,username,password_salt,password_hash,role FROM admin_users WHERE username=? AND active=1").bind(username).first();if(user&&await verifyUserPassword(supplied,user.password_salt,user.password_hash)){passwordOk=true;role=user.role;account=user.username;}}
     else{const a=enc.encode(supplied),b=enc.encode(env.ADMIN_PASSWORD);let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a[i]||0)^(b[i]||0);passwordOk=diff===0;}
     if(!passwordOk){await env.DB.prepare("INSERT INTO login_attempts(ip_hash,created_at) VALUES(?,?)").bind(ipHash,Date.now()).run();await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('login_failed','invalid credentials',?)").bind(Date.now()).run().catch(()=>{});return json({error:"نام کاربری یا رمز عبور درست نیست."},401);}
-    const sec=await env.DB.prepare("SELECT totp_secret,totp_enabled FROM admin_security WHERE id=1").first();if(!username&&sec?.totp_enabled){if(!data.otp)return json({requiresOtp:true},202);if(!await verifyTotp(sec.totp_secret,String(data.otp)))return json({error:"کد ورود دومرحله‌ای معتبر نیست."},401);}
+    const sec=await env.DB.prepare("SELECT totp_secret,totp_enabled FROM admin_security WHERE id=1").first();if(sec?.totp_enabled){if(!data.otp)return json({requiresOtp:true},202);if(!await verifyTotp(sec.totp_secret,String(data.otp)))return json({error:"کد ورود دومرحله‌ای معتبر نیست."},401);}
     const token=await issue(env,req.headers.get("user-agent")||"",role,account);await env.DB.prepare("DELETE FROM login_attempts WHERE ip_hash=?").bind(ipHash).run();
     return json({ok:true},200,{"set-cookie":cookie(token)});
   }
@@ -241,7 +241,7 @@ async function api(req,env,url){
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
   const auth=await session(req,env);if(!auth)return json({error:"نیاز به ورود مجدد"},401);await ensureOpsTables(env);
-  const opsResponse=await handleOperations(req,env,url,auth,{json,gh:(path,opts)=>gh(env,path,opts),listCollection:folder=>listCollection(env,folder),readText:path=>readText(env,path),fm,movePath:(from,to,content,message,slug,blocked)=>movePath(env,from,to,content,message,slug,blocked),setFrontMatterValue,regReadFeed,saveText:(path,content,message,sha)=>saveText(env,path,content,message,sha)});
+  if(auth.role==="analyst"&&req.method==="POST")return json({error:"دسترسی این حساب فقط خواندنی است."},403);\n  const opsResponse=await handleOperations(req,env,url,auth,{json,gh:(path,opts)=>gh(env,path,opts),listCollection:folder=>listCollection(env,folder),readText:path=>readText(env,path),fm,movePath:(from,to,content,message,slug,blocked)=>movePath(env,from,to,content,message,slug,blocked),setFrontMatterValue,regReadFeed,saveText:(path,content,message,sha)=>saveText(env,path,content,message,sha)});
   if(opsResponse)return opsResponse;
   // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.
   if(url.pathname.startsWith("/api/registration/inbox"))await ensureRegistrationInbox(env);
