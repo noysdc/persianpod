@@ -7,6 +7,7 @@ import { ensureOpsTables, verifyTotp, verifyUserPassword, handleOperations, sche
  */
 const OWNER = "noysdc", REPO = "persianpod", BRANCH = "master";
 const SESSION_TTL = 60 * 60 * 8;
+let podcastCatalogCache = new Map();
 const enc = new TextEncoder();
 const json = (data, status=200, headers={}) => new Response(JSON.stringify(data), {status, headers:{"content-type":"application/json; charset=utf-8","cache-control":"no-store",...headers}});
 const b64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_");
@@ -411,7 +412,9 @@ async function api(req,env,url){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
     const normalizeSearch=value=>String(value||"").toLocaleLowerCase("fa").normalize("NFKC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[\u200c\u200d\ufeff]/g," ").replace(/[\s_-]+/g," ").trim();
     const q=normalizeSearch(url.searchParams.get("q")||"");
-    const allItems=await Promise.all(files.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);const slug=m.slug||f.name.replace(/\.md$/,"");return {path:f.path,sha:v.sha,slug,title:m.title||f.name.replace(/\.md$/,""),category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||("/assets/img/podcasts/"+slug+".webp"),rss:m.rss||"",enriched:m.enriched==="true"||!!m.enrichment_method,enrichedAt:m.enriched_at||"",enrichmentMethod:m.enrichment_method||""};}catch{return {path:f.path,title:f.name,slug:f.name.replace(/\.md$/,""),sha:f.sha};}}));
+    const cached=podcastCatalogCache.get(folder);let allItems;
+    if(cached&&Date.now()-cached.at<60000)allItems=cached.items;
+    else{allItems=await Promise.all(files.map(async f=>{try{const v=await readText(env,f.path);const m=fm(v.text);const slug=m.slug||f.name.replace(/\.md$/,"");return {path:f.path,sha:v.sha,slug,title:m.title||f.name.replace(/\.md$/,""),category:m.category||"",status:m.status||"",description:m.description||"",logo:m.logo||("/assets/img/podcasts/"+slug+".webp"),rss:m.rss||"",enriched:m.enriched==="true"||!!m.enrichment_method,enrichedAt:m.enriched_at||"",enrichmentMethod:m.enrichment_method||""};}catch{return {path:f.path,title:f.name,slug:f.name.replace(/\.md$/,""),sha:f.sha};}}));podcastCatalogCache.set(folder,{at:Date.now(),items:allItems});}
     const filtered=allItems.filter(x=>!q||normalizeSearch([x.title,x.slug,x.path,x.category,x.description].join(" ")).includes(q));
     const requestedPage=Number(url.searchParams.get("page")||1),page=Number.isFinite(requestedPage)?Math.max(1,Math.floor(requestedPage)):1,pageSize=30;
     const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),safePage=Math.min(page,pages),items=filtered.slice((safePage-1)*pageSize,safePage*pageSize);
@@ -437,6 +440,7 @@ async function api(req,env,url){
     if(!exists&&d.sha)return json({error:"فایل پیدا نشد یا تغییر کرده است."},409);
     if(exists)await recordRevision(env,path,exists.text,"ویرایش محتوا");
     const r=await saveText(env,path,content,"admin: update "+path,exists?.sha||null);
+    if(path.startsWith("_podcasts/"))podcastCatalogCache.delete("_podcasts");if(path.startsWith("_blocked/"))podcastCatalogCache.delete("_blocked");
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('content_saved',?,?)").bind(path,Date.now()).run();
     return json({ok:true,commit:r.commit?.sha||null});
   }
@@ -447,6 +451,7 @@ async function api(req,env,url){
     await recordRevision(env,from,f.text,"مسدودسازی");
     const blockedText=setFrontMatterValue(setFrontMatterValue(f.text,"published",false),"reviewed",false);
     const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to,from.split("/").pop().replace(/\.md$/,""),true);
+    podcastCatalogCache.delete("_podcasts");podcastCatalogCache.delete("_blocked");
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
@@ -456,6 +461,7 @@ async function api(req,env,url){
     const to=from.replace(/^_blocked\//,"_podcasts/");
     await recordRevision(env,from,f.text,"بازگردانی از مسدودشده‌ها");
     const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from,from.split("/").pop().replace(/\.md$/,""),false);
+    podcastCatalogCache.delete("_podcasts");podcastCatalogCache.delete("_blocked");
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
