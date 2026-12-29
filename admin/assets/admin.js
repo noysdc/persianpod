@@ -5,8 +5,8 @@ function showLogin(){$("#login").hidden=false;$("#app").hidden=true}
 function showApp(){$("#login").hidden=true;$("#app").hidden=false;loadDashboard()}
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 async function login(e){e.preventDefault();try{await api("login",{method:"POST",body:JSON.stringify({password:$("#password").value})});$("#password").value="";showApp()}catch(x){toast(x.message)}}
-async function loadDashboard(){try{const d=await api("overview");$("#stats").innerHTML=[["پادکست‌ها",d.counts.podcasts],["مسدودشده",d.counts.blocked],["مطالب آموزش",d.counts.learn],["نوشته‌های وبلاگ",d.counts.blog],["ارسال تلگرام",d.counts.telegramSent],["در انتظار تلگرام",d.counts.telegramPending]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("")}catch(e){toast(e.message)}}
-function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents()}
+async function loadDashboard(){try{const d=await api("overview");$("#stats").innerHTML=[["پادکست‌های فعال",d.counts.podcasts],["مسدودشده",d.counts.blocked],["مطالب آموزشی",d.counts.learn],["ارسال تلگرام",d.counts.telegramSent],["در انتظار انتشار",d.counts.telegramPending]].map(x=>'<article class="stat"><small>'+x[0]+'</small><strong>'+Number(x[1]).toLocaleString("fa-IR")+'</strong></article>').join("")}catch(e){toast(e.message)}}
+function tab(t){currentTab=t;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="panel-"+t);if(t==="podcasts")loadPodcasts(false);if(t==="registration")loadRegistration();if(t==="blocked")loadPodcasts(true);if(t==="learn")loadLearnList();if(t==="telegram")loadTelegram();if(t==="analytics")loadAnalytics();if(t==="rss-health")loadRssHealth(1,false);if(t==="quality")loadQuality(1);if(t==="content")loadContentList();if(t==="navigation")loadNavigation();if(t==="site-data")loadSiteData();if(t==="events")loadEvents()}
 async function loadPodcasts(blocked){
  const key=blocked?"blocked":"podcasts",q=$("#"+(blocked?"blocked-search":"podcast-search")).value||"",list=$("#"+(blocked?"blocked-list":"podcast-list"));
  list.innerHTML="<p class=\"muted\">در حال دریافت فهرست…</p>";
@@ -131,7 +131,33 @@ async function saveSiteData(){
   try{const d=await api("site-data",{method:"POST",body:JSON.stringify({path,sha:siteDataSha,content:$("#site-data-content").value})});siteDataSha=d.sha;toast("تنظیمات در مخزن ذخیره شد؛ برای نمایش عمومی باید سایت دوباره ساخته شود.");}
   catch(e){toast(e.message)}
 }
-// PersianPod Admin boot + controls (2026-12)
+
+// Specialist admin modules: read-only diagnostics; no content is modified by audits.
+let rssHealthPage=1,qualityPage=1;
+async function loadRssHealth(page=1,runCheck=false){
+ rssHealthPage=Math.max(1,page);const host=$("#rss-list");if(!host)return;
+ $("#rss-status").textContent=runCheck?"در حال بررسی فیدهای این دسته…":"در حال دریافت فهرست…";
+ host.innerHTML='<p class="muted">لطفاً کمی صبر کن…</p>';
+ try{
+  const d=await api("rss-health?page="+rssHealthPage+(runCheck?"&check=1":""));
+  $("#rss-summary").innerHTML=[["دارای RSS",d.summary.withRss],["بدون RSS",d.summary.withoutRss],["بررسی‌شده",d.summary.checked],["سالم",d.summary.ok],["دارای خطا",d.summary.failed]].map(x=>'<article class="stat"><small>'+esc(x[0])+'</small><strong>'+Number(x[1]||0).toLocaleString("fa-IR")+'</strong></article>').join("");
+  host.innerHTML=d.items.map(x=>'<div class="rowitem"><div style="min-width:0;flex:1"><b>'+esc(x.title)+'</b><small>'+esc(x.rss||"فید ثبت نشده")+'</small></div><span class="'+(x.health==="ok"?"status-ok":x.health==="error"?"status-bad":"status-warn")+'">'+esc(x.message||"بررسی نشده")+'</span></div>').join("")||'<p class="muted">موردی در این دسته نیست.</p>';
+  $("#rss-pagination").innerHTML='<button class="btn" data-rss-page="'+Math.max(1,d.page-1)+'" '+(d.page<=1?"disabled":"")+'>قبلی</button><span class="muted">صفحه '+d.page+' از '+d.pages+'</span><button class="btn" data-rss-page="'+Math.min(d.pages,d.page+1)+'" '+(d.page>=d.pages?"disabled":"")+'>بعدی</button>';
+  $("#rss-status").textContent="فقط "+d.items.length+" پادکست در این صفحه نمایش داده می‌شود.";
+ }catch(e){host.innerHTML='<div class="notice">'+esc(e.message)+'</div>';$("#rss-status").textContent="";}
+}
+async function loadQuality(page=1){
+ qualityPage=Math.max(1,page);const host=$("#quality-list");if(!host)return;
+ $("#quality-status").textContent="در حال بررسی اطلاعات…";host.innerHTML='<p class="muted">در حال دریافت…</p>';
+ try{
+  const d=await api("quality?page="+qualityPage);
+  $("#quality-summary").innerHTML=[["کل پادکست‌ها",d.summary.total],["عنوان ناقص",d.summary.missingTitle],["دسته‌بندی ناقص",d.summary.missingCategory],["RSS ناقص",d.summary.missingRss],["لوگوی تعریف‌نشده",d.summary.missingLogo]].map(x=>'<article class="stat"><small>'+esc(x[0])+'</small><strong>'+Number(x[1]||0).toLocaleString("fa-IR")+'</strong></article>').join("");
+  host.innerHTML=d.items.map(x=>'<div class="rowitem"><div style="min-width:0;flex:1"><b>'+esc(x.title)+'</b><small>'+esc(x.path)+'</small></div><span class="'+(x.issues.length?"status-warn":"status-ok")+'">'+esc(x.issues.length?x.issues.join("، "):"کامل")+'</span></div>').join("")||'<p class="muted">موردی نیست.</p>';
+  $("#quality-pagination").innerHTML='<button class="btn" data-quality-page="'+Math.max(1,d.page-1)+'" '+(d.page<=1?"disabled":"")+'>قبلی</button><span class="muted">صفحه '+d.page+' از '+d.pages+'</span><button class="btn" data-quality-page="'+Math.min(d.pages,d.page+1)+'" '+(d.page>=d.pages?"disabled":"")+'>بعدی</button>';
+  $("#quality-status").textContent="این گزارش فقط صفحه جاری را تحلیل کرده است.";
+ }catch(e){host.innerHTML='<div class="notice">'+esc(e.message)+'</div>';$("#quality-status").textContent="";}
+}
+\n// PersianPod Admin boot + controls (2026-12)
 function downloadTextFile(name, text, type="text/csv;charset=utf-8"){
   const blob=new Blob(["\uFEFF",text],{type});
   const url=URL.createObjectURL(blob);
@@ -174,7 +200,7 @@ function bootAdmin(){
   $("#days")?.addEventListener("change",loadAnalytics);
   $("#tg-search")?.addEventListener("input",loadTelegram);
   $("#tg-detail-close")?.addEventListener("click",()=>{$("#tg-detail").hidden=true;$("#tg-html-preview").srcdoc="";$("#tg-html-source").value="";});
-  $("#analytics-export")?.addEventListener("click",exportAnalytics);
+  $("#analytics-export")?.addEventListener("click",exportAnalytics);\n  $("#rss-check")?.addEventListener("click",()=>loadRssHealth(rssHealthPage,true));$("#rss-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-rss-page]");if(b)loadRssHealth(Number(b.dataset.rssPage),false)});$("#quality-refresh")?.addEventListener("click",()=>loadQuality(qualityPage));$("#quality-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-quality-page]");if(b)loadQuality(Number(b.dataset.qualityPage))});
   $("#theme-toggle")?.addEventListener("click",()=>setAdminTheme(document.documentElement.dataset.theme==="light"?"dark":"light"));
   showLogin();
   api("overview").then(()=>showApp()).catch(()=>showLogin());
