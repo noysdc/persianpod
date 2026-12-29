@@ -28,9 +28,9 @@ published: true
 محمد فاضلی در این پادکست با متخصصان عرصه‌های مختلف درباره مشکلات و مسائل ایران گفت‌وگو می‌کند تا ایران را از زوایای مختلف بشناسد و بشناساند.کانال یوتوب ایران‌تاک:https://www.youtube.com/@irantalks روش‌های حمایت مالی:🔸 حمایت ریالی از طریق ریمیت:https://reymit.ir/irantalk🔸 حمایت ریالی کارت به کارت:5041721070999579به نام مسعود امجدیان🔸 حمایت ارزی از طریق پتریون:https://www.patreon.com/daghdaghetalkحمایت با ارز دیجیتال (تتر-ولت خصوصی):USDT (TRC20)TXgFzo7cNeyKkMiWJPKyyzaUeBvTN52SQPUSDT (ERC20)0x64c883ce33474f586272ffb759154d5d9985d9a7USDT (BEP20)0x64C883ce33474f586272ffb759154d5D9985D9a7 برای پیشنهادها و تبلیغات در پادکست فارسی با ما در ارتباط باشید:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
+- [محسن برهانی |  فاجعه ۱۸ و ۱۹ دی: بحران حقوق اعتراض](https://www.spreaker.com/episode/mhsn-brhany-faj-h-18-w-19-dy-bhran-hqwq-a-trad--77298493){:target="_blank" rel="noopener"}
 - [سید حسین شهرستانی | جنگ ایران یا جنگ جمهوری اسلامی؟](https://www.spreaker.com/episode/syd-hsyn-shhrstany-jng-ayran-ya-jng-jmhwry-aslamy--77267131){:target="_blank" rel="noopener"}
 - [مجید شاکری | تولید نفت: راه نجات ایران](https://www.spreaker.com/episode/mjyd-shakry-twlyd-nft-rah-njat-ayran--77255019){:target="_blank" rel="noopener"}
-- [جواد صالحی اصفهانی | اقتصاد جنگی: محدودیت‌ها، سیاست‌ها و آینده جنگ](https://www.spreaker.com/episode/jwad-salhy-asfhany-aqtsad-jngy-mhdwdyt-ha-syast-ha-w-ayndh-jng--77246524){:target="_blank" rel="noopener"}
 
 ---
 
