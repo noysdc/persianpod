@@ -30,11 +30,23 @@ async function listDir(env,path){try{return await gh(env,`/repos/${OWNER}/${REPO
 async function readText(env,path){const f=await contents(env,path);return {text:decode64(f.content),sha:f.sha};}
 async function saveText(env,path,content,message,sha=null){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({message,content:encode64(content),branch:BRANCH,...(sha?{sha}:{})})});}
 async function deletePath(env,path,sha,message){return gh(env,`/repos/${OWNER}/${REPO}/contents/${path}`,{method:"DELETE",headers:{"content-type":"application/json"},body:JSON.stringify({message,sha,branch:BRANCH})});}
-async function movePath(env,from,to,content,message){
+async function movePath(env,from,to,content,message,slug,blocked){
+  // Move the Markdown file and update the Cloudflare Pages deny rule in one Git commit.
   const ref=await gh(env,`/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);const parent=ref.object.sha;
   const commit=await gh(env,`/repos/${OWNER}/${REPO}/git/commits/${parent}`);
-  const blob=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})});
-  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({base_tree:commit.tree.sha,tree:[{path:from,mode:"100644",type:"blob",sha:null},{path:to,mode:"100644",type:"blob",sha:blob.sha}]})});
+  const root=await gh(env,`/repos/${OWNER}/${REPO}/git/trees/${commit.tree.sha}`);
+  const redirectEntry=(root.tree||[]).find(x=>x.type==="blob"&&x.path==="_redirects");
+  let redirects="";
+  if(redirectEntry){const rb=await gh(env,`/repos/${OWNER}/${REPO}/git/blobs/${redirectEntry.sha}`);redirects=decode64(rb.content||"");}
+  const routes=[`/podcasts/${slug}`,`/podcasts/${slug}/`,`/podcasts/${slug}/*`];
+  const lines=redirects.split(/\r?\n/).filter(Boolean).filter(line=>!routes.includes(line.trim().split(/\s+/)[0]));
+  if(blocked)for(const route of routes)lines.push(route+" /404.html 302");
+  const nextRedirects=lines.length?lines.join("\n")+"\n":"";
+  const [blob,redirectBlob]=await Promise.all([
+    gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content,encoding:"utf-8"})}),
+    gh(env,`/repos/${OWNER}/${REPO}/git/blobs`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({content:nextRedirects,encoding:"utf-8"})})
+  ]);
+  const tree=await gh(env,`/repos/${OWNER}/${REPO}/git/trees`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({base_tree:commit.tree.sha,tree:[{path:from,mode:"100644",type:"blob",sha:null},{path:to,mode:"100644",type:"blob",sha:blob.sha},{path:"_redirects",mode:"100644",type:"blob",sha:redirectBlob.sha}]})});
   const next=await gh(env,`/repos/${OWNER}/${REPO}/git/commits`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({message,tree:tree.sha,parents:[parent]})});
   await gh(env,`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:next.sha,force:false})});return next.sha;
 }
@@ -153,6 +165,24 @@ async function regSaveAtomic(env,slug,markdown,imageBase64){
  return {commit:next.sha,path,imagePath:imageBase64?imagePath:null};
 }
 
+
+async function ensureRegistrationInbox(env){
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    received_at INTEGER NOT NULL,
+    status TEXT NOT NULL DEFAULT 'pending',
+    title TEXT NOT NULL DEFAULT '',
+    rss TEXT NOT NULL DEFAULT '',
+    email TEXT NOT NULL DEFAULT '',
+    markdown TEXT NOT NULL,
+    logo BLOB,
+    logo_mime TEXT NOT NULL DEFAULT '',
+    email_status TEXT NOT NULL DEFAULT 'pending'
+  )`).run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
+}
+
 async function api(req,env,url){
   if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
@@ -177,6 +207,8 @@ async function api(req,env,url){
     return new Response(null,{status:204,headers:{"cache-control":"no-store"}});
   }
   if(!(await session(req,env)))return json({error:"نیاز به ورود مجدد"},401);
+  // Self-heal the inbox schema when the admin first opens registration; safe to run repeatedly.
+  if(url.pathname.startsWith("/api/registration/inbox"))await ensureRegistrationInbox(env);
 
   if(url.pathname==="/api/registration/config"&&req.method==="GET")return json(await regConfig(env));
   if(url.pathname==="/api/registration/inbox"&&req.method==="GET"){
@@ -269,7 +301,7 @@ async function api(req,env,url){
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_podcasts\//,"_blocked/");
     const blockedText=setFrontMatterValue(setFrontMatterValue(f.text,"published",false),"reviewed",false);
-    const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to);
+    const movedSha=await movePath(env,from,to,blockedText,"admin: block "+to,from.split("/").pop().replace(/\.md$/,""),true);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
@@ -277,22 +309,42 @@ async function api(req,env,url){
     const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
     const to=from.replace(/^_blocked\//,"_podcasts/");
-    const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from);
+    const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from,from.split("/").pop().replace(/\.md$/,""),false);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
     return json({ok:true,path:to,sha:movedSha});
   }
-  if(url.pathname==="/api/telegram"){
-    const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);const state=JSON.parse(tg.text||"{}");const history=JSON.parse(hist.text||"{}");
-    const items=pods.map(p=>{const slug=p.name.replace(/\.md$/,"");const val=state[slug];const h=history[slug]||{};return {slug,status:val===undefined?"pending":Number(val)>0?"sent":"registered",messageId:Number(val)||null,sentAt:h.sent_at||null};});
-    const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length};
-    return json({items,counts,warning:"زمان ارسال برای پست‌های قدیمی در داده‌های قبلی ثبت نشده بود؛ ارسال‌های جدید از این پس با تاریخ و ساعت دقیق ثبت می‌شوند."});
+  if(url.pathname==="/api/telegram"&&req.method==="GET"){
+    const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);
+    const state=JSON.parse(tg.text||"{}"),history=JSON.parse(hist.text||"{}"),q=(url.searchParams.get("q")||"").trim().toLowerCase();
+    const slugs=new Set([...Object.keys(state),...Object.keys(history),...pods.map(p=>p.name.replace(/\.md$/,""))]);
+    const items=[...slugs].map(slug=>{
+      const val=state[slug],h=history[slug]||{},mid=Number(val)||Number(h.message_id)||null,chat=String(h.chat_id||"");
+      const postUrl=mid?(chat.startsWith("@")?"https://t.me/"+chat.slice(1)+"/"+mid:chat.startsWith("-100")?"https://t.me/c/"+chat.slice(4)+"/"+mid:""):null;
+      const htmlPath=h.html_path==="_data/telegram-archive/"+slug+".html"?h.html_path:null;
+      return {slug,status:mid?"sent":val===undefined?"pending":"registered",messageId:mid,sentAt:h.sent_at||null,postUrl,htmlAvailable:!!htmlPath};
+    });
+    const filtered=items.filter(x=>!q||[x.slug,x.status,String(x.messageId||"")].some(v=>v.toLowerCase().includes(q)));
+    const counts={sent:items.filter(x=>x.status==="sent").length,registered:items.filter(x=>x.status==="registered").length,pending:items.filter(x=>x.status==="pending").length,archived:items.filter(x=>x.htmlAvailable).length};
+    return json({items:filtered,counts,warning:"فایل HTML فقط برای پست‌هایی در دسترس است که از زمان فعال‌شدن آرشیو ارسال شده‌اند. پست‌های قدیمی همچنان لینک تلگرام و اطلاعات ثبت‌شده را نشان می‌دهند، اما فایل اصلی آن‌ها در مخزن نگهداری نشده است."});
+  }
+  if(url.pathname==="/api/telegram/item"&&req.method==="GET"){
+    const slug=String(url.searchParams.get("slug")||"");
+    if(!/^[a-z0-9][a-z0-9-]{0,100}$/.test(slug))return json({error:"شناسه پست معتبر نیست."},400);
+    const hist=await readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"})),history=JSON.parse(hist.text||"{}"),h=history[slug]||{};
+    const expected="_data/telegram-archive/"+slug+".html";
+    if(h.html_path!==expected)return json({error:"فایل HTML اصلی برای این پست در آرشیو موجود نیست؛ این قابلیت از ارسال‌های بعدی نگهداری می‌شود."},404);
+    const f=await readText(env,expected),chat=String(h.chat_id||""),mid=Number(h.message_id)||null;
+    const postUrl=mid?(chat.startsWith("@")?"https://t.me/"+chat.slice(1)+"/"+mid:chat.startsWith("-100")?"https://t.me/c/"+chat.slice(4)+"/"+mid:""):null;
+    return json({slug,html:f.text,postUrl});
   }
   if(url.pathname==="/api/analytics"){
     const days=Math.max(1,Math.min(365,Number(url.searchParams.get("days")||30)));
     const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tehran",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-    const offset="-"+days+" days";
+    // Include today plus the preceding (days - 1) calendar days.
+    const offset="-"+(days-1)+" days";
     const rows=await env.DB.prepare("SELECT day,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY day ORDER BY day").bind(today,offset).all();
     const top=await env.DB.prepare("SELECT path,SUM(views) views FROM pageviews WHERE day>=date(?,?) GROUP BY path ORDER BY views DESC LIMIT 12").bind(today,offset).all();
+    // This sums daily distinct anonymous IDs, not distinct IDs across the whole range.
     const unique=await env.DB.prepare("SELECT COUNT(*) n FROM visitors WHERE day>=date(?,?)").bind(today,offset).first();
     const total=await env.DB.prepare("SELECT COALESCE(SUM(views),0) n FROM pageviews WHERE day>=date(?,?)").bind(today,offset).first();
     return json({days,series:rows.results||[],top:top.results||[],unique:unique?.n||0,total:total?.n||0});

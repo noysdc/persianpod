@@ -4,7 +4,33 @@ const reg$=s=>document.querySelector(s);
 function regStatus(t){reg$("#reg-status").textContent=t||"";}
 function regTextCard(title,value){return '<div class="stat"><b>'+esc(title)+'</b><p>'+esc(value||"در منبع موجود نیست")+'</p></div>';}
 async function loadRegistration(){try{const c=await api("registration/config");regCategories=c.categories||[];const sel=reg$("#reg-model");if(sel){sel.innerHTML=(c.models||[{id:c.model,label:c.model}]).map(m=>'<option value="'+esc(m.id)+'">'+esc(m.label)+'</option>').join("");sel.value=c.model||"gemini-3.8-flash";}regStatus(c.geminiConfigured?"Gemini آماده است؛ مدل پیش‌فرض: "+c.model:"برای فعال شدن تولید، Secret با نام GEMINI_API_KEY به Worker اضافه شود.");await regLoadInbox();}catch(e){regStatus(e.message);}}
-async function regLoadInbox(){const box=reg$("#reg-inbox-list");if(!box)return;reg$("#reg-inbox-status").textContent="در حال دریافت…";try{const d=await api("registration/inbox");const items=d.items||[];box.innerHTML=items.length?items.map(x=>'<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+(x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+'<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: '+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"بایگانی‌شده"})[x.status]||x.status)+' · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+'</p><button class="btn primary" type="button" data-reg-select="'+x.id+'">انتخاب درخواست</button></div>').join(""):'<p class="muted">هنوز درخواستی در صندوق ثبت نشده است.</p>';reg$("#reg-inbox-status").textContent="تعداد درخواست‌ها: "+items.length;}catch(e){box.innerHTML='<p class="muted">دریافت فهرست ممکن نشد: '+esc(e.message)+'</p>';reg$("#reg-inbox-status").textContent="";}}
+async function regLoadInbox(){
+ const box=reg$("#reg-inbox-list");if(!box)return;
+ reg$("#reg-inbox-status").textContent="در حال دریافت…";
+ try{
+  const d=await api("registration/inbox");const items=d.items||[];
+  box.innerHTML=items.length?items.map(x=>{
+   const done=x.status==="registered";
+   return '<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+
+   (x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+
+   '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"بایگانی‌شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+'</p>'+
+   '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label></div></div>';
+  }).join(""):'<p class="muted">هنوز درخواستی در صندوق ثبت نشده است.</p>';
+  const doneCount=items.filter(x=>x.status==="registered").length;
+  reg$("#reg-inbox-status").textContent="تعداد درخواست‌ها: "+items.length+" · ساخته‌شده: "+doneCount+" · باقی‌مانده: "+(items.length-doneCount);
+ }catch(e){box.innerHTML='<p class="muted">دریافت فهرست ممکن نشد: '+esc(e.message)+'</p>';reg$("#reg-inbox-status").textContent="";}
+}
+async function regSetDone(id,done,control){
+ control.disabled=true;
+ try{
+  const status=done?"registered":"pending";
+  await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status})});
+  const label=reg$('[data-reg-status="'+id+'"]');
+  if(label)label.textContent=done?"ثبت‌شده":"در انتظار بررسی";
+  await regLoadInbox();
+ }catch(e){control.checked=!done;toast("ذخیره وضعیت انجام نشد: "+e.message);}
+ finally{control.disabled=false;}
+}
 async function regSelectSubmission(id){try{const d=await api("registration/inbox/item?id="+encodeURIComponent(id));const x=d.item;regSubmissionId=x.id;reg$("#reg-review").hidden=true;reg$("#reg-form").value=x.markdown||"";reg$("#reg-rss").value=x.rss||((x.markdown.match(/^rss:\s*[\"']?([^\"'\\n]+)/m)||[])[1]||"");regImageBlob=null;reg$("#reg-logo-preview").removeAttribute("src");if(x.logo_bytes){const r=await fetch("/api/registration/inbox/logo?id="+encodeURIComponent(id),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);reg$("#reg-logo-area").hidden=false;}}await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status:"processing"})});regStatus("درخواست شماره "+id+" انتخاب شد؛ فرم و "+(x.logo_bytes?"لوگو":"بدون لوگو")+" بارگذاری شدند.");reg$("#reg-inbox-status").textContent="درخواست انتخاب‌شده: "+(x.title||id);reg$("#reg-generate").disabled=true;await regInspect();}catch(e){toast(e.message);}}
 
 async function regInspect(){
@@ -46,6 +72,6 @@ async function regSave(){
  }catch(e){regStatus(e.message);toast(e.message);}finally{reg$("#reg-save").disabled=false;}
 }
 document.addEventListener("DOMContentLoaded",()=>{
- reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",regLoadInbox);reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
+ reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",regLoadInbox);reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});reg$("#reg-inbox-list")?.addEventListener("change",e=>{const cb=e.target.closest("[data-reg-done]");if(cb)regSetDone(Number(cb.dataset.regDone),cb.checked,cb);});reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
  reg$("#reg-logo-file")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{reg$("#reg-logo-area").hidden=false;await regPreviewLogo(f);regStatus("لوگوی انتخابی آماده‌ی تبدیل به WebP است.");}catch(x){toast(x.message);}});
 });
