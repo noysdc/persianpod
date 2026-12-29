@@ -99,16 +99,18 @@ async function api(req,env,url){
   if(url.pathname==="/api/block"&&req.method==="POST"){
     const d=await req.json();const from=String(d.path||"");if(!/^_podcasts\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
-    await movePath(env,from,to,f.text,"admin: block "+to);
+    const to=from.replace(/^_podcasts\//,"_blocked/");
+    const movedSha=await movePath(env,from,to,f.text,"admin: block "+to);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_blocked',?,?)").bind(to,Date.now()).run();
-    return json({ok:true,path:to,sha:verify.sha});
+    return json({ok:true,path:to,sha:movedSha});
   }
   if(url.pathname==="/api/unblock"&&req.method==="POST"){
     const d=await req.json();const from=String(d.path||"");if(!/^_blocked\/[a-z0-9][a-z0-9_-]{0,100}\.md$/.test(from))return json({error:"مسیر پادکست معتبر نیست."},400);
     const f=await readText(env,from);if(d.sha!==f.sha)return json({error:"اطلاعات پادکست تغییر کرده؛ دوباره بارگذاری کن."},409);
-    await movePath(env,from,to,f.text,"admin: unblock "+from);
+    const to=from.replace(/^_blocked\//,"_podcasts/");
+    const movedSha=await movePath(env,from,to,f.text,"admin: unblock "+from);
     await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('podcast_unblocked',?,?)").bind(to,Date.now()).run();
-    return json({ok:true,path:to});
+    return json({ok:true,path:to,sha:movedSha});
   }
   if(url.pathname==="/api/telegram"){
     const [tg,pods,hist]=await Promise.all([readText(env,"_data/tg_posts.json"),listCollection(env,"_podcasts"),readText(env,"_data/tg_post_history.json").catch(()=>({text:"{}"}))]);const state=JSON.parse(tg.text||"{}");const history=JSON.parse(hist.text||"{}");
