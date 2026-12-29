@@ -284,7 +284,7 @@
       if (!f) { prev.hidden = true; fn.textContent = ""; progress(); return; }
       if (!/^image\/(png|jpeg)$/.test(f.type) || f.size > 2 * 1024 * 1024) {
         logoIn.value = ""; prev.hidden = true; fn.textContent = ""; progress();
-        return showErr(logoIn, "کاور باید PNG یا JPG و حداکثر ۲ مگابایت باشد.");
+        return showErr(logoIn, "کاور باید PNG، JPG یا WebP و حداکثر ۱٫۲ مگابایت باشد.");
       }
       var url = URL.createObjectURL(f), im = new Image();
       im.onload = function () {
@@ -609,6 +609,7 @@
     var out = new FormData();
     out.append("md", new Blob([text], { type: "text/markdown" }), slug + ".md");
     out.append("title", titleOf(fd));
+    out.append("hp_url", fd.get("hp_url") || "");
     var lg = fd.get("logo");
     if (lg && lg.size) out.append("logo", lg, slug + (lg.type === "image/png" ? ".png" : ".jpg"));
     if (SITEKEY) out.append("cf-turnstile-response", fd.get("cf-turnstile-response") || "");
