@@ -2,7 +2,8 @@ import { ensureOpsTables, verifyTotp, handleOperations, scheduledOperations, rec
 /**
  * PersianPod Admin API — isolated Cloudflare Worker.
  * Required secrets: ADMIN_PASSWORD, SESSION_SECRET, GITHUB_TOKEN.
- * Required binding: DB (D1). Never expose GITHUB_TOKEN to the browser.\n * Operations endpoints are isolated in operations.js.
+ * Required binding: DB (D1). Never expose GITHUB_TOKEN to the browser.
+ * Operations endpoints are isolated in operations.js.
  */
 const OWNER = "noysdc", REPO = "persianpod", BRANCH = "master";
 const SESSION_TTL = 60 * 60 * 8;
