@@ -957,8 +957,6 @@ def classify(slug, st):
         return "protected", "پیش‌نویس (published: false)"
     if meta.get("auto_refresh") is False:
         return "protected", "auto_refresh: false"
-    if not str(meta.get("rss") or "").strip().startswith(("http://", "https://")):
-        return "protected", "RSS ندارد"
     cur = current_block(body)
     if cur is not None:
         if ps.get("block_hash") and sha(cur.replace("\r\n", "\n")) != ps["block_hash"]:
@@ -970,6 +968,8 @@ def classify(slug, st):
     chars, heads = manual_stats(body)
     if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
         return "manual", f"صفحه‌ی دستیِ غنی ({chars} نویسه)"
+    if not str(meta.get("rss") or "").strip().startswith(("http://", "https://")):
+        return "protected", "RSS ندارد"
     if ps.get("reverted_at"):
         return "reverted", "برگردانده‌شده؛ فقط با only دوباره ساخته می‌شود"
     if ps.get("last_result") in ERROR_RESULTS:
