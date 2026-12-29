@@ -319,9 +319,14 @@ def main():
     ap.add_argument("--init", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--slug")
+    ap.add_argument("--force", action="store_true", help="ارسال مجدد فقط برای یک slug مشخص؛ پیام تکراری ایجاد می‌کند")
     ap.add_argument("--check", action="store_true", help="عیب‌یابی توکن و دسترسی ربات")
     ap.add_argument("--max", type=int, default=5, help="حداکثر تعداد پست در یک اجرا")
     a = ap.parse_args()
+
+    if a.force and not a.slug:
+        print("--force فقط همراه --slug مشخص مجاز است.", file=sys.stderr)
+        return 2
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip() or "@persian_pod_ir"
@@ -351,7 +356,7 @@ def main():
         print("TELEGRAM_BOT_TOKEN تنظیم نشده (باید «Repository secret» باشد، نه Variable یا Environment secret).", file=sys.stderr)
         return 1
 
-    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and s not in state and (not a.slug or s == a.slug)]
+    todo = [(s, fm, b) for s, fm, b in all_podcasts() if eligible(fm) and (a.force or s not in state) and (not a.slug or s == a.slug)]
     if a.slug and not todo:
         print(f"{a.slug}: پیدا نشد، منتشر نشده، tg_skip دارد، یا قبلاً در tg_posts.json ثبت شده.")
         return 0
@@ -392,7 +397,11 @@ def main():
             html_path = f"_data/telegram-archive/{slug}.html"
         except Exception as archive_error:
             print(f"WARN {slug}: HTML archive could not be saved: {archive_error}", file=sys.stderr)
-        history[slug] = {"message_id": mid, "sent_at": datetime.now(timezone.utc).isoformat(), "chat_id": chat, **({"html_path": html_path} if html_path else {})}
+        old_history = history.get(slug) or {}
+        previous_posts = list(old_history.get("previous_posts") or []) if isinstance(old_history, dict) else []
+        if old_history.get("message_id"):
+            previous_posts.append({k: old_history.get(k) for k in ("message_id", "sent_at", "chat_id", "html_path") if old_history.get(k) is not None})
+        history[slug] = {"message_id": mid, "sent_at": datetime.now(timezone.utc).isoformat(), "chat_id": chat, "previous_posts": previous_posts[-20:], **({"html_path": html_path} if html_path else {})}
         save_history(history)
         sent += 1
         print(f"ok {slug}: message_id={mid}")
