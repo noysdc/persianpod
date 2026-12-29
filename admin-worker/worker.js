@@ -381,14 +381,47 @@ async function api(req,env,url){
     return json({items,page,pages:Math.max(1,Math.ceil(files.length/pageSize)),summary:{total:files.length,missingTitle:items.filter(x=>x.issues.includes("عنوان ندارد")).length,missingCategory:items.filter(x=>x.issues.includes("دسته‌بندی ندارد")).length,missingRss:items.filter(x=>x.issues.includes("RSS ندارد")).length,missingLogo:items.filter(x=>x.issues.includes("مسیر لوگو تعریف نشده")).length}});
   }
 
-  if(url.pathname==="/api/enrichment"&&req.method==="GET"){
+  if(url.pathname==="/api/enrichment"&&(req.method==="GET"||req.method==="POST")){
+    if(req.method==="POST"){
+      const body=await req.json().catch(()=>({}));
+      const slug=String(body.slug||"").trim(),action=String(body.action||"");
+      if(!/^[a-z0-9][a-z0-9_-]{0,100}$/.test(slug)||!["exclude","include"].includes(action))return json({error:"درخواست خروج از صف معتبر نیست."},400);
+      const podcast=await readText(env,"_podcasts/"+slug+".md").catch(()=>null);
+      if(!podcast)return json({error:"صفحه‌ی پادکست پیدا نشد."},404);
+      const stateFile=await readText(env,"_data/refresh_state.json").catch(()=>({text:"{}",sha:null}));
+      let state={};try{state=JSON.parse(stateFile.text||"{}");}catch{}
+      if(!state||typeof state!=="object"||Array.isArray(state))state={};
+      if(!Array.isArray(state.queue))state.queue=[];
+      if(!state.podcasts||typeof state.podcasts!=="object"||Array.isArray(state.podcasts))state.podcasts={};
+      const tracked=state.podcasts[slug]||(state.podcasts[slug]={});
+      if(action==="exclude"){
+        tracked.auto_refresh_disabled=true;
+        tracked.auto_refresh_disabled_at=new Date().toISOString();
+        state.queue=state.queue.filter(x=>x!==slug);
+      }else{
+        delete tracked.auto_refresh_disabled;
+        delete tracked.auto_refresh_disabled_at;
+        if(!state.queue.includes(slug))state.queue.push(slug);
+      }
+      const saved=await saveText(env,"_data/refresh_state.json",JSON.stringify(state,null,1)+"\n","admin: "+(action==="exclude"?"exclude podcast from refresh queue":"restore podcast to refresh queue"),stateFile.sha||null);
+      return json({ok:true,slug,action,queued:state.queue.includes(slug),sha:saved.content?.sha||null});
+    }
     const data=await enrichmentIndex(env);
+    const stateFile=await readText(env,"_data/refresh_state.json").catch(()=>({text:"{}"}));
+    let refreshState={};try{refreshState=JSON.parse(stateFile.text||"{}");}catch{}
+    const tracked=refreshState.podcasts||{},queue=new Set(Array.isArray(refreshState.queue)?refreshState.queue:[]);
+    const currentItems=(data.items||[]).map(item=>{
+      const p=tracked[item.slug]||{};
+      if(p.auto_refresh_disabled)return {...item,status:"protected",reason:"به درخواست مدیر از صف ساخت خودکار خارج شده است",auto_refresh_disabled:true};
+      if(queue.has(item.slug))return {...item,status:"pending",reason:"در صف ساخت خودکار قرار دارد"};
+      return item;
+    });
     const q=String(url.searchParams.get("q")||"").trim().toLocaleLowerCase("fa");
     const status=String(url.searchParams.get("status")||"").trim();
     const creator=String(url.searchParams.get("creator")||"").trim();
     const requestedPage=Number(url.searchParams.get("page")||1),page=Number.isFinite(requestedPage)?Math.max(1,Math.floor(requestedPage)):1;
     const requestedSize=Number(url.searchParams.get("pageSize")||30),pageSize=Number.isFinite(requestedSize)?Math.max(10,Math.min(100,Math.floor(requestedSize))):30;
-    const filtered=(data.items||[]).filter(x=>(!status||x.status===status)&&(!creator||String(x.creator||"").toLowerCase()===creator)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
+    const filtered=currentItems.filter(x=>(!status||x.status===status)&&(!creator||String(x.creator||"").toLowerCase()===creator)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
     const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),safePage=Math.min(page,pages);
     const pageItems=filtered.slice((safePage-1)*pageSize,safePage*pageSize);
     const liveItems=await Promise.all(pageItems.map(async item=>{
@@ -397,7 +430,9 @@ async function api(req,env,url){
       const meta=fm(file.text),manual=meta.enriched==="true"||!!meta.enrichment_method;
       return manual?{...item,status:"done",manual_enriched:true,enrichment_method:meta.enrichment_method||"RSS · بدون هوش مصنوعی",enriched_at:meta.enriched_at||"",reason:"معرفی بر اساس اطلاعات RSS در پنل ساخته و ذخیره شده است"}:item;
     }));
-    return json({items:liveItems,page:safePage,pageSize,total:filtered.length,pages,totals:data.totals||{},generated_at:data.generated_at||"",cycle:data.cycle||{},fallback:!!data.fallback});
+    const totals={done:0,pending:0,error:0,protected:0,manual:0,reverted:0,created_by_admin:data.totals?.created_by_admin||0};
+    for(const item of currentItems)totals[item.status]=(totals[item.status]||0)+1;
+    return json({items:liveItems,page:safePage,pageSize,total:filtered.length,pages,totals,generated_at:data.generated_at||"",cycle:refreshState.cycle||data.cycle||{},fallback:!!data.fallback});
   }
   if(url.pathname==="/api/overview")return json(await overview(env));
   if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
