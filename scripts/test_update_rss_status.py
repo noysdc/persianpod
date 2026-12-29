@@ -34,6 +34,12 @@ class RSSReactivationTests(unittest.TestCase):
         apply_rss_reactivation(result, previous, {"status_override": "active"})
         self.assertNotIn("rss_reactivated", result)
 
+    def test_reactivation_expires_when_rss_no_longer_says_active(self):
+        result = {"last_at": "2023-12-20T10:00:00Z", "status": "inactive"}
+        previous = {"last_at": "2023-12-20T10:00:00Z", "rss_reactivated": True}
+        apply_rss_reactivation(result, previous, {"status": "inactive"})
+        self.assertNotIn("rss_reactivated", result)
+
 
 if __name__ == "__main__":
     unittest.main()
