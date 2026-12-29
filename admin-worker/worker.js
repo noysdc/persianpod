@@ -329,9 +329,10 @@ async function api(req,env,url){
     const data=await enrichmentIndex(env);
     const q=String(url.searchParams.get("q")||"").trim().toLocaleLowerCase("fa");
     const status=String(url.searchParams.get("status")||"").trim();
+    const creator=String(url.searchParams.get("creator")||"").trim();
     const requestedPage=Number(url.searchParams.get("page")||1),page=Number.isFinite(requestedPage)?Math.max(1,Math.floor(requestedPage)):1;
     const requestedSize=Number(url.searchParams.get("pageSize")||30),pageSize=Number.isFinite(requestedSize)?Math.max(10,Math.min(100,Math.floor(requestedSize))):30;
-    const filtered=(data.items||[]).filter(x=>(!status||x.status===status)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
+    const filtered=(data.items||[]).filter(x=>(!status||x.status===status)&&(!creator||String(x.creator||"").toLowerCase()===creator)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
     const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),safePage=Math.min(page,pages);
     return json({items:filtered.slice((safePage-1)*pageSize,safePage*pageSize),page:safePage,pageSize,total:filtered.length,pages,totals:data.totals||{},generated_at:data.generated_at||"",cycle:data.cycle||{},fallback:!!data.fallback});
   }
