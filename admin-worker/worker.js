@@ -68,6 +68,35 @@ async function overview(env){
   return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
 }
 
+async function enrichmentIndex(env){
+  try{
+    const f=await readText(env,"_data/refresh_dashboard.json");
+    const data=JSON.parse(f.text||"{}");
+    if(Array.isArray(data.items))return data;
+  }catch{}
+  const [stateFile,pods]=await Promise.all([
+    readText(env,"_data/refresh_state.json").catch(()=>({text:"{}"})),
+    listCollection(env,"_podcasts")
+  ]);
+  let state={};try{state=JSON.parse(stateFile.text||"{}");}catch{}
+  const queue=new Set(Array.isArray(state.queue)?state.queue:[]);
+  const tracked=state.podcasts||{};
+  const errors=new Set(["fetch_error","held","rejected","insufficient"]);
+  const items=pods.map(file=>{
+    const slug=file.name.replace(/\.md$/,""),p=tracked[slug]||{};
+    let status="pending",reason="";
+    if(p.reverted_at){status="reverted";reason="برگردانده‌شده؛ فقط با درخواست دستی دوباره وارد صف می‌شود";}
+    else if(errors.has(p.last_result||p.result)){status="error";reason=p.last_why||p.error||"آخرین پردازش ناموفق بوده است";}
+    else if(p.block_hash||["updated","fixed"].includes(p.last_result)){status="done";reason="بلوک غنی‌سازی خودکار ثبت شده است";}
+    else if(queue.has(slug)){status="pending";reason="در صف غنی‌سازی قرار دارد";}
+    else if(p.last_result==="skipped"){status="protected";reason="در آخرین اجرا از پردازش کنار گذاشته شده است";}
+    return {slug,title:slug,category:"",permalink:"/podcasts/"+slug+"/",status,reason,last_run:p.last_run||"",last_result:p.last_result||p.result||"",model:p.model||"",creator:"",episode_count:""};
+  });
+  const totals={done:0,pending:0,error:0,protected:0,manual:0,reverted:0};
+  for(const item of items)totals[item.status]=(totals[item.status]||0)+1;
+  return {generated_at:"",cycle:state.cycle||{},totals,items,fallback:true};
+}
+
 function regSafeUrl(raw){
   let u;try{u=new URL(String(raw||""));}catch{throw new Error("آدرس معتبر نیست.");}
   if(u.protocol!=="https:"||u.username||u.password)throw new Error("فقط نشانی HTTPS معتبر پذیرفته می‌شود.");
@@ -264,10 +293,11 @@ async function api(req,env,url){
     return new Response(bytes,{headers:{"content-type":mime,"cache-control":"private, max-age=120","x-content-type-options":"nosniff"}});
   }
   if(url.pathname==="/api/registration/save"&&req.method==="POST"){
-    const d=await req.json().catch(()=>({}));const slug=String(d.slug||"").toLowerCase();const markdown=String(d.markdown||"");const image=String(d.imageBase64||"");
+    const d=await req.json().catch(()=>({}));const slug=String(d.slug||"").toLowerCase();let markdown=String(d.markdown||"");const image=String(d.imageBase64||"");
     if(d.consent!==true)return json({error:"برای ثبت نهایی باید رضایت انتشار را تأیید کنی."},400);
     if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug.length>90)return json({error:"شناسه انگلیسی معتبر نیست."},400);
     if(markdown.length<200||markdown.length>180000||!/^---\s*\r?\n/.test(markdown))return json({error:"فایل Markdown ناقص یا نامعتبر است."},400);
+    if(!/^created_by:/m.test(markdown))markdown=markdown.replace(/^(---\s*\r?\n)/,"$1created_by: admin\n");
     const meta=fm(markdown);if(String(meta.slug||"").replace(/^["']|["']$/g,"")!==slug)return json({error:"شناسه‌ی Front Matter با شناسه‌ی فایل یکی نیست."},400);
     const cfg=await regConfig(env);const cat=cfg.categories.find(x=>x.name===String(meta.category||"").replace(/^["']|["']$/g,""));if(!cat)return json({error:"دسته‌ی اصلی باید دقیقاً از فهرست دسته‌بندی‌های سایت انتخاب شود."},400);
     const rawSubs=String(meta.subcategories||"");const subs=[...rawSubs.matchAll(/"([^"]+)"|'([^']+)'/g)].map(x=>x[1]||x[2]);if(subs.length>3||subs.some(x=>!cat.subcategories.includes(x)))return json({error:"زیردسته‌ها باید از زیردسته‌های همان دسته انتخاب شوند (حداکثر ۳ مورد)."},400);
@@ -295,6 +325,17 @@ async function api(req,env,url){
     return json({items,page,pages:Math.max(1,Math.ceil(files.length/pageSize)),summary:{total:files.length,missingTitle:items.filter(x=>x.issues.includes("عنوان ندارد")).length,missingCategory:items.filter(x=>x.issues.includes("دسته‌بندی ندارد")).length,missingRss:items.filter(x=>x.issues.includes("RSS ندارد")).length,missingLogo:items.filter(x=>x.issues.includes("مسیر لوگو تعریف نشده")).length}});
   }
 
+  if(url.pathname==="/api/enrichment"&&req.method==="GET"){
+    const data=await enrichmentIndex(env);
+    const q=String(url.searchParams.get("q")||"").trim().toLocaleLowerCase("fa");
+    const status=String(url.searchParams.get("status")||"").trim();
+    const creator=String(url.searchParams.get("creator")||"").trim();
+    const requestedPage=Number(url.searchParams.get("page")||1),page=Number.isFinite(requestedPage)?Math.max(1,Math.floor(requestedPage)):1;
+    const requestedSize=Number(url.searchParams.get("pageSize")||30),pageSize=Number.isFinite(requestedSize)?Math.max(10,Math.min(100,Math.floor(requestedSize))):30;
+    const filtered=(data.items||[]).filter(x=>(!status||x.status===status)&&(!creator||String(x.creator||"").toLowerCase()===creator)&&(!q||[x.title,x.slug,x.category,x.reason].join(" ").toLocaleLowerCase("fa").includes(q)));
+    const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),safePage=Math.min(page,pages);
+    return json({items:filtered.slice((safePage-1)*pageSize,safePage*pageSize),page:safePage,pageSize,total:filtered.length,pages,totals:data.totals||{},generated_at:data.generated_at||"",cycle:data.cycle||{},fallback:!!data.fallback});
+  }
   if(url.pathname==="/api/overview")return json(await overview(env));
   if(url.pathname==="/api/nav"&&req.method==="GET"){const f=await readText(env,"_data/nav.yml").catch(()=>({text:"",sha:null}));return json({content:f.text,sha:f.sha||null});}
   if(url.pathname==="/api/nav"&&req.method==="POST"){

@@ -21,3 +21,10 @@ zone_name = "persianpod.ir"
 [vars]
 GITHUB_OWNER = "noysdc"
 GITHUB_REPO = "persianpod"
+
+[previews]
+
+[[previews.d1_databases]]
+binding = "DB"
+database_name = "persianpod-admin-preview"
+database_id = "45e59026-3ac2-4a4f-a3ca-4de708562d9e"

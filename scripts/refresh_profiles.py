@@ -40,6 +40,7 @@ PODS = ROOT / "_podcasts"
 STATE = ROOT / "_data" / "refresh_state.json"
 REPORT = ROOT / "refresh-report.md"
 BATCHES = ROOT / "refresh-batches.md"
+DASHBOARD = ROOT / "_data" / "refresh_dashboard.json"
 
 BEGIN = "<!-- auto-profile:start -->"
 END = "<!-- auto-profile:end -->"
@@ -730,6 +731,9 @@ def process(slug, st, generate, get_feed, now, write, models=None, dead=None, fo
     raw, meta, body, fm_end = page
     if meta.get("auto_refresh") is False or meta.get("published") is False:
         return "skipped", "auto_refresh: false یا published: false", None, 0
+    creator = str(meta.get("created_by") or "").strip().lower()
+    if creator in {"admin", "manual", "owner"}:
+        return "skipped", "ساخته‌شده دستی؛ غنی‌سازی خودکار انجام نمی‌شود", None, 0
     url = str(meta.get("rss") or "").strip()
     if not url.startswith(("http://", "https://")):
         return "skipped", "RSS ندارد", None, 0
@@ -956,21 +960,68 @@ def classify(slug, st):
         return "protected", "پیش‌نویس (published: false)"
     if meta.get("auto_refresh") is False:
         return "protected", "auto_refresh: false"
-    if not str(meta.get("rss") or "").strip().startswith(("http://", "https://")):
-        return "protected", "RSS ندارد"
     cur = current_block(body)
     if cur is not None:
         if ps.get("block_hash") and sha(cur.replace("\r\n", "\n")) != ps["block_hash"]:
             return "manual", "بلوک را دستی ویرایش کرده‌ای؛ دست نمی‌زنیم"
         return "done", ps.get("model", "")
+    creator = str(meta.get("created_by") or "").strip().lower()
+    if creator in {"admin", "manual", "owner"}:
+        return "manual", "ساخته‌شده از پنل مدیریت"
     chars, heads = manual_stats(body)
     if chars >= MANUAL_RICH_CHARS or heads >= MANUAL_RICH_HEADINGS:
-        return "protected", f"صفحه‌ی دستیِ غنی ({chars} نویسه)"
+        return "manual", f"صفحه‌ی دستیِ غنی ({chars} نویسه)"
+    if not str(meta.get("rss") or "").strip().startswith(("http://", "https://")):
+        return "protected", "RSS ندارد"
     if ps.get("reverted_at"):
         return "reverted", "برگردانده‌شده؛ فقط با only دوباره ساخته می‌شود"
     if ps.get("last_result") in ERROR_RESULTS:
         return "error", f"{ps['last_result']}: {ps.get('last_why', '')}"[:160]
     return "pending", ""
+
+
+def write_dashboard_index(now=None):
+    """Write a compact status index for the admin panel using the refresh queue classifier."""
+    st = load_state()
+    groups = {k: 0 for k in ("done", "pending", "error", "protected", "manual", "reverted")}
+    groups["created_by_admin"] = 0
+    items = []
+    for path in sorted(PODS.glob("*.md")):
+        page = parse_page(path)
+        if not page:
+            continue
+        slug = path.stem
+        _, meta, _, _ = page
+        status, reason = classify(slug, st)
+        groups[status] = groups.get(status, 0) + 1
+        ps = st["podcasts"].get(slug, {})
+        creator = str(meta.get("created_by") or "")
+        if creator.strip().lower() in {"admin", "manual", "owner"}:
+            groups["created_by_admin"] += 1
+        items.append({
+            "slug": slug,
+            "title": str(meta.get("title") or slug),
+            "category": str(meta.get("category") or ""),
+            "permalink": "/podcasts/" + slug + "/",
+            "status": status,
+            "reason": str(reason or "")[:240],
+            "last_run": str(ps.get("last_run") or ps.get("last_attempt_at") or ""),
+            "last_result": str(ps.get("last_result") or ps.get("result") or ""),
+            "model": str(ps.get("model") or ""),
+            "creator": creator,
+            "episode_count": meta.get("episode_count") or "",
+        })
+    items.sort(key=lambda x: (x["status"], x["title"].casefold(), x["slug"]))
+    payload = {
+        "generated_at": stamp(now),
+        "cycle": st.get("cycle") or {},
+        "totals": groups,
+        "items": items,
+    }
+    DASHBOARD.parent.mkdir(parents=True, exist_ok=True)
+    DASHBOARD.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("نمای غنی‌سازی ساخته شد: " + str(len(items)) + " صفحه")
+    return payload
 
 
 def make_batches(size, now=None):
@@ -1090,6 +1141,9 @@ def run(args, generate=None, get_feed=None, now=None):
     get_feed = get_feed or fetch_feed
     if getattr(args, "export_inputs", ""):
         return export_inputs(args, get_feed, now)
+    if getattr(args, "dashboard_index", False):
+        write_dashboard_index(now)
+        return 0
     if getattr(args, "batches", 0):
         return make_batches(args.batches, now)
     keys = {"gemini": os.getenv("GEMINI_API_KEY", ""), "deepseek": os.getenv("DEEPSEEK_API_KEY", "")}
@@ -1134,6 +1188,8 @@ def run(args, generate=None, get_feed=None, now=None):
         if write:
             save_state(st)
         write_report(details, results, 0, "", st, args, len(only))
+        if write:
+            write_dashboard_index(now)
         print(f"برگرداندن: {results}")
         return 0
     if not only:
@@ -1193,6 +1249,8 @@ def run(args, generate=None, get_feed=None, now=None):
     seen = {d[0] for d in details}
     remaining = [x for x in todo if x not in seen] if only else []
     write_report(details, results, 0 if getattr(args, "from_file", "") else gem, stop, st, args, len(todo), remaining)
+    if write:
+        write_dashboard_index(now)
     print(f"پردازش‌شده: {done} | Gemini: {gem} | نتیجه‌ها: {results} | مانده در صف: {len(st['queue'])}"
           + (f" | توقف: {stop}" if stop else ""))
     return 0
@@ -1262,6 +1320,8 @@ def main():
                     help="پاسخ‌های آماده (JSON) را به‌جای تماس با مدل بپذیر و با همان گیت‌ها بنویس")
     ap.add_argument("--batches", type=int, default=0, metavar="N",
                     help="به‌جای پردازش، فایل refresh-batches.md را بساز: دسته‌های N‌تایی (۱۰ یا ۱۵) + شمارش انجام‌شده/مانده/خطا")
+    ap.add_argument("--dashboard-index", action="store_true",
+                    help="فقط نمای وضعیت همه‌ی صفحه‌ها را برای پنل مدیریت بساز؛ بدون تماس با RSS یا مدل")
     ap.add_argument("--proposals-out", default="", metavar="FILE",
                     help="متنِ نهاییِ پادکست‌های موفق را در این فایل بنویس تا بعداً با --from-file دقیقاً همان تأیید شود")
     ap.add_argument("--revert", action="store_true", help="با --only: صفحه‌ها را به نسخه‌ی قبل از آخرین به‌روزرسانیِ خودکار برگردان")
