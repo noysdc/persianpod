@@ -162,7 +162,18 @@ async function api(req,env,url){
 export default {
  async fetch(req,env){
   const url=new URL(req.url);
-  if(req.method==="OPTIONS")return new Response(null,{status:204,headers:{ "access-control-allow-origin":"https://desk.persianpod.ir","access-control-allow-credentials":"true","access-control-allow-methods":"GET,POST,OPTIONS","access-control-allow-headers":"Content-Type" }});
+  if(req.method==="OPTIONS"){
+    const origin=req.headers.get("Origin")||"";
+    const allowed=["https://desk.persianpod.ir","https://persianpod.ir"];
+    if(!allowed.includes(origin))return new Response(null,{status:403});
+    return new Response(null,{status:204,headers:{
+      "access-control-allow-origin":origin,
+      "access-control-allow-credentials":"true",
+      "access-control-allow-methods":"GET,POST,OPTIONS",
+      "access-control-allow-headers":"Content-Type",
+      "vary":"Origin"
+    }});
+  }
   if(url.pathname.startsWith("/api/")){
    const origin=req.headers.get("Origin");const expected=url.pathname==="/api/track"?"https://persianpod.ir":"https://desk.persianpod.ir";if(origin&&origin!==expected)return json({error:"درخواست از مبدأ غیرمجاز رد شد."},403);
    try{return await api(req,env,url);}catch(e){return json({error:"خطای سرویس: "+String(e.message||e).slice(0,350)},500);}
