@@ -36125,19 +36125,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 15,
-    "episodes": 88,
-    "eps_365": 88,
-    "eps_90": 88,
+    "episodes": 89,
+    "eps_365": 89,
+    "eps_90": 89,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/10/07",
-    "last_at": "2026-12-28T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep85",
-    "last_title": "اپیزود ۸۵: غریبه در خانه‌ی خود",
+    "last": "1405/10/08",
+    "last_at": "2026-12-29T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep86",
+    "last_title": "اپیزود ۸۶: خانه کجاست؟",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30ea47cf5003bb48f9c869/media.mp3",
+        "at": "2026-12-29T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367837253-47285900-13c6-41a0-ac92-5798247b189a.jpeg",
+        "t": "اپیزود ۸۶: خانه کجاست؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30e9eecf5003bb48f9c868/media.mp3",
         "at": "2026-12-28T02:30:00Z",
@@ -36179,15 +36185,15 @@
         "at": "2026-12-22T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792125404-5e98c2ab-ba61-4a1e-a992-2620998b5149.jpeg",
         "t": "اپیزود ۷۹: وقتی همیشه «خارجی» می‌مانی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180b55d48bf441c380eb97/media.mp3",
-        "at": "2026-12-21T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792110999-91bdb946-99bd-42cb-ad7f-03b55812ffce.jpeg",
-        "t": "اپیزود ۷۸: سن مهاجرت و دلتنگی برای کسانی که هستند و نیستند"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-29T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367837253-47285900-13c6-41a0-ac92-5798247b189a.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep86",
+        "title": "اپیزود ۸۶: خانه کجاست؟"
+      },
       {
         "at": "2026-12-28T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367797796-97fd3a96-80f9-4a0f-8853-fc1eea2446bd.jpeg",
@@ -36199,12 +36205,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798349678059-8ee5d0bc-fe89-4505-a8c9-d0d7a2a4fbab.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep84",
         "title": "اپیزود ۸۴: نه اینجا راضی، نه آن‌جا"
-      },
-      {
-        "at": "2026-12-26T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792308488-4c845a69-ccef-4770-b331-35f0d0315c3a.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep83",
-        "title": "اپیزود ۸۳: یکی رسید، یکی جا ماند"
       }
     ],
     "recent_30d": [
@@ -36217,7 +36217,7 @@
       0,
       0,
       0,
-      28,
+      29,
       30,
       30
     ],
@@ -189091,7 +189091,7 @@
     "avg_length": 29,
     "episodes": 180,
     "eps_365": 49,
-    "eps_90": 15,
+    "eps_90": 14,
     "first_at": "2025-02-02",
     "first_year": 1403,
     "last": "1405/10/02",
@@ -189180,8 +189180,8 @@
       5,
       4,
       3,
-      6,
-      6,
+      7,
+      5,
       4,
       5
     ],
