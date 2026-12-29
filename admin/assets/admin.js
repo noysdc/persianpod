@@ -114,3 +114,4 @@ function bootAdmin(){
   api("overview").then(()=>showApp()).catch(()=>showLogin());
 }
 bootAdmin();
+// admin-ui syntax verification checkpoint 2026-12-29
