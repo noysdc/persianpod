@@ -39,11 +39,11 @@ jobs:
         with:
           node-version: "22"
       - name: Check Worker syntax
-        run: node --check admin-worker/worker.js
+        run: node --check admin-worker/worker.js\n      - name: Check operations module syntax\n        run: node --check admin-worker/operations.js
       - name: Check form Worker syntax
         run: node --check _worker/index.js
       - name: Check dashboard JavaScript syntax
-        run: node --check admin/assets/admin.js
+        run: node --check admin/assets/admin.js\n      - name: Check operations UI syntax\n        run: node --check admin/assets/operations.js\n      - name: Check registration UI syntax\n        run: node --check admin/assets/registration.js
       - name: Check public form JavaScript syntax
         run: node --check assets/js/pp-form.js
       - uses: actions/setup-python@v5
