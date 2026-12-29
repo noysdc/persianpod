@@ -45,6 +45,7 @@ async function overview(env){
   return {counts:{podcasts:pods.length,blocked:blocked.length,learn:learn.length,telegramSent:published,telegramRegistered:registered,telegramPending:Math.max(0,pods.length-Object.keys(sent).length)},recent:pods.slice(-8).reverse().map(x=>x.name.replace(/\.md$/,""))};
 }
 async function api(req,env,url){
+  if(url.pathname==="/api/health"&&req.method==="GET")return json({ok:true,service:"persianpod-admin",time:new Date().toISOString()});
   if(url.pathname==="/api/login"&&req.method==="POST"){
     const data=await req.json().catch(()=>({}));const supplied=String(data.password||"");
     const ip=req.headers.get("CF-Connecting-IP")||"unknown";const digest=await crypto.subtle.digest("SHA-256",enc.encode(ip));const ipHash=Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("");
