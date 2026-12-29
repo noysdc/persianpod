@@ -323,7 +323,7 @@ class DashboardIndex(Base):
         self.go()
         self.assertEqual(self.calls, 0)
         self.assertNotIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
-        self.assertEqual(R.load_state()["podcasts"]["demo"]["last_result"], "skipped")
+        self.assertEqual(R.load_state()["podcasts"]["demo"]["result"], "skipped")
 
     def test_queue_page_is_reported_as_pending(self):
         data = R.write_dashboard_index()
