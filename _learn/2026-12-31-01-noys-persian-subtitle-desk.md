@@ -12,7 +12,47 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 این ابزار با رابط فارسی و موتور **TinyASR** طراحی شده و برای پادکسترهایی کاربرد دارد که می‌خواهند از صدای اپیزودشان متن قابل ویرایش، متن آرشیوی یا فایل SRT بسازند.
 
-<a href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html" download="NOYS-Persian-Subtitle-Desk.html"><strong>دانلود مستقیم میز زیرنویس فارسی نویز (فایل HTML)</strong></a>
+<div class="pp-action-buttons">
+  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html">دانلود فایل ابزار</a>
+  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html" target="_blank" rel="noopener">بازکردن در مرورگر</a>
+</div>
+
+<script>
+(function(){
+  var link=document.getElementById('noys-subtitle-download');
+  if(!link) return;
+  link.addEventListener('click',async function(event){
+    event.preventDefault();
+    if(link.dataset.busy==='1') return;
+    link.dataset.busy='1';
+    var original=link.textContent;
+    link.textContent='در حال آماده‌سازی فایل…';
+    link.setAttribute('aria-busy','true');
+    try{
+      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html',{cache:'force-cache'});
+      if(!response.ok) throw new Error('download failed');
+      var source=await response.blob();
+      var file=new Blob([source],{type:'application/octet-stream'});
+      var url=URL.createObjectURL(file);
+      var trigger=document.createElement('a');
+      trigger.href=url;
+      trigger.download='NOYS-Persian-Subtitle-Desk.html';
+      document.body.appendChild(trigger);
+      trigger.click();
+      trigger.remove();
+      setTimeout(function(){URL.revokeObjectURL(url);},15000);
+    }catch(error){
+      link.textContent='دانلود انجام نشد؛ دوباره تلاش کن';
+      link.removeAttribute('aria-busy');
+      link.dataset.busy='0';
+      return;
+    }
+    link.textContent=original;
+    link.removeAttribute('aria-busy');
+    link.dataset.busy='0';
+  });
+})();
+</script>
 
 ## راهنمای استفاده، قدم‌به‌قدم
 
