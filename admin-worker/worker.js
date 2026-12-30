@@ -145,8 +145,8 @@ function regAttr(block,tag,attr){
  return match?regDecode(match[1]):"";
 }
 function regParseForm(raw){
- const source=String(raw||"").replace(/^\\uFEFF/,"");
- const match=source.match(/^---\\s*\\r?\\n([\\s\\S]*?)\\r?\\n---(?:\\s*\\r?\\n)?([\\s\\S]*)$/);
+ const source=String(raw||"").replace(/^\uFEFF/,"");
+ const match=source.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\s*\r?\n)?([\s\S]*)$/);
  const front={},body=match?match[2]:source;
  if(match){
   let listKey="";
@@ -164,15 +164,15 @@ function regParseForm(raw){
    if(v.startsWith("'")&&v.endsWith("'"))return v.slice(1,-1);
    return v;
   };
-  for(const line of match[1].split(/\\r?\\n/)){
-   const field=line.match(/^([A-Za-z0-9_-]+):\\s*(.*)$/);
+  for(const line of match[1].split(/\r?\n/)){
+   const field=line.match(/^([A-Za-z0-9_-]+):\s*(.*)$/);
    if(field){
     const key=field[1],value=field[2].trim();
     if(!value){front[key]=[];listKey=key;continue;}
     front[key]=parseValue(value);listKey="";
     continue;
    }
-   const item=line.match(/^\\s+-\\s+(.*?)\\s*$/);
+   const item=line.match(/^\s+-\s+(.*?)\s*$/);
    if(item&&listKey){
     if(!Array.isArray(front[listKey]))front[listKey]=[];
     front[listKey].push(parseValue(item[1]));
@@ -206,24 +206,24 @@ function regReuseFeed(candidate,rss){
 function regBuildEnrichedBody(feed,meta){
  const clean=(value,max=1200)=>{
   let text=regDecode(String(value||""));
-  text=text.replace(/\\([*_~\\x60|#])/g,"$1")
-   .replace(/!\\[([^\\]]*)\\]\\([^)]*\\)/g,"$1")
-   .replace(/\\[([^\\]]+)\\]\\((?:https?:\\/\\/|mailto:)[^)]+\\)/gi,"$1")
-   .replace(/(?:https?:\\/\\/|www\\.)[^\\s)]+/gi," ")
-   .replace(/^\\s*\\|?[\\s:|-]{3,}\\|?\\s*$/gm,"")
-   .replace(/^\\s*\\|+|\\|+\\s*$/gm,"")
-   .replace(/\\s*\\|\\s*/g,"، ")
-   .replace(/(?:Hosted on Acast\\.?\\s*|See\\s+acast\\.com\\/privacy\\s+for\\s+more\\s+information\\.?)/gi," ")
-   .replace(/(?:تصور کن|فقط\\s+گوش\\s+نکن|همراه\\s+گوینده).{0,260}(?:[.!؟؛\\n]|$)/gi," ")
-   .replace(/(?:برای\\s+دریافت|دانلود)\\s+(?:اپلیکیشن|اپ|برنامه).{0,220}(?:[.!؟\\n]|$)/gi," ")
-   .replace(/(?:اپلیکیشن|اپلیکیشنِ)\\s+[A-Za-z0-9آ-ی‌_-]{2,}.{0,180}(?:رایگان|دانلود|دریافت).{0,100}(?:[.!؟\\n]|$)/gi," ")
-   .replace(/(?:لطفاً|لطفا)\\s+(?:سابسکرایب|دنبال|اشتراک).{0,100}(?:[.!؟\\n]|$)/gi," ")
-   .replace(/[ \\t]+/g," ")
-   .replace(/\\s+([،؛.!؟,:])/g,"$1")
-   .replace(/([،؛])\\1+/g,"$1")
-   .replace(/(?:\\s*[.]{2,}\\s*)+/g," ")
-   .replace(/(?:\\s*[|—-]\\s*)+$/g,"")
-   .replace(/\\n{2,}/g,"\\n")
+  text=text.replace(/\\([*_~\x60|#])/g,"$1")
+   .replace(/!\[([^\]]*)\]\([^)]*\)/g,"$1")
+   .replace(/\[([^\]]+)\]\((?:https?:\/\/|mailto:)[^)]+\)/gi,"$1")
+   .replace(/(?:https?:\/\/|www\.)[^\s)]+/gi," ")
+   .replace(/^\s*\|?[\s:|-]{3,}\|?\s*$/gm,"")
+   .replace(/^\s*\|+|\|+\s*$/gm,"")
+   .replace(/\s*\|\s*/g,"، ")
+   .replace(/(?:Hosted on Acast\.?\s*|See\s+acast\.com\/privacy\s+for\s+more\s+information\.?)/gi," ")
+   .replace(/(?:تصور کن|فقط\s+گوش\s+نکن|همراه\s+گوینده).{0,260}(?:[.!؟؛\n]|$)/gi," ")
+   .replace(/(?:برای\s+دریافت|دانلود)\s+(?:اپلیکیشن|اپ|برنامه).{0,220}(?:[.!؟\n]|$)/gi," ")
+   .replace(/(?:اپلیکیشن|اپلیکیشنِ)\s+[A-Za-z0-9آ-ی‌_-]{2,}.{0,180}(?:رایگان|دانلود|دریافت).{0,100}(?:[.!؟\n]|$)/gi," ")
+   .replace(/(?:لطفاً|لطفا)\s+(?:سابسکرایب|دنبال|اشتراک).{0,100}(?:[.!؟\n]|$)/gi," ")
+   .replace(/[ \t]+/g," ")
+   .replace(/\s+([،؛.!؟,:])/g,"$1")
+   .replace(/([،؛])\1+/g,"$1")
+   .replace(/(?:\s*[.]{2,}\s*)+/g," ")
+   .replace(/(?:\s*[|—-]\s*)+$/g,"")
+   .replace(/\n{2,}/g,"\n")
    .trim();
   if(text.length<=max)return text;
   const part=text.slice(0,max+1);
@@ -246,30 +246,28 @@ function regBuildEnrichedBody(feed,meta){
  const intro=[];
  for(const part of introParts){if(!intro.some(x=>x===part||x.includes(part)||part.includes(x)))intro.push(part);}
  const episodes=(feed.episodes||[]).slice(0,100).map(x=>({
-  title:clean(x.title,240),
-  description:clean(x.description,2200),
-  date:clean(x.date,80),
-  duration:clean(x.duration,30)
+  title:clean(x.title,240),description:clean(x.description,2200),
+  date:clean(x.date,80),duration:clean(x.duration,30)
  })).filter(x=>x.title);
  const selected=episodes.filter(x=>x.description.length>=35).slice(0,6);
  const sections=[];
- if(intro.length)sections.push(intro.slice(0,2).join("\\n\\n"));
+ if(intro.length)sections.push(intro.slice(0,2).join("\n\n"));
  if(selected.length){
-  const entries=selected.map(ep=>"### "+ep.title+"\\n\\n"+clean(ep.description,620));
-  sections.push("## موضوع‌هایی که در قسمت‌ها دنبال می‌شوند\\n\\n"+entries.join("\\n\\n"));
+  const entries=selected.map(ep=>"### "+ep.title+"\n\n"+clean(ep.description,620));
+  sections.push("## موضوع‌هایی که در قسمت‌ها دنبال می‌شوند\n\n"+entries.join("\n\n"));
  }else if(episodes.length){
-  sections.push("## قسمت‌های منتشرشده\\n\\n"+episodes.slice(0,6).map(ep=>"- **"+ep.title+"**").join("\\n")+
-   "\\n\\nدر فید فعلی برای این قسمت‌ها توضیح متنی قابل استفاده ثبت نشده است؛ بنابراین معرفی موضوعی فراتر از عنوان‌ها اضافه نشده.");
+  sections.push("## قسمت‌های منتشرشده\n\n"+episodes.slice(0,6).map(ep=>"- **"+ep.title+"**").join("\n")+
+   "\n\nدر فید فعلی برای این قسمت‌ها توضیح متنی قابل استفاده ثبت نشده است؛ بنابراین معرفی موضوعی فراتر از عنوان‌ها اضافه نشده.");
  }
  const host=clean(meta.creator||feed.author||"",180);
  const count=Number(feed.episodeCount)||Number(meta.episode_count)||0;
  const facts=[];
  if(host)facts.push("نام سازنده یا میزبان در اطلاعات موجود: "+host);
  if(count>0)facts.push("تعداد قسمت‌های ثبت‌شده در فید هنگام بررسی: "+count.toLocaleString("en-US"));
- if(facts.length)sections.push("## اطلاعات ثبت‌شده در فید\\n\\n"+facts.join("؛ ")+".");
+ if(facts.length)sections.push("## اطلاعات ثبت‌شده در فید\n\n"+facts.join("؛ ")+".");
  if(!sections.length)sections.push("در فید فعلی توضیح کافی درباره‌ی پادکست یا قسمت‌های آن ثبت نشده است. برای نوشتن معرفی دقیق‌تر، توضیح رسمی برنامه یا شرح قسمت‌ها لازم است.");
  const tags=[...asList(meta.tags),...asList(meta.subcategories)].map(x=>clean(x,80)).filter(Boolean);
- const hashtags=[...new Set(["پادکست_فارسی",...tags.map(x=>x.replace(/\\s+/g,"_").replace(/[^\\u0600-\\u06FFa-zA-Z0-9_]/g,""))])].filter(Boolean).slice(0,8);
+ const hashtags=[...new Set(["پادکست_فارسی",...tags.map(x=>x.replace(/\s+/g,"_").replace(/[^\u0600-\u06FFa-zA-Z0-9_]/g,""))])].filter(Boolean).slice(0,8);
  if(hashtags.length)sections.push(hashtags.map(x=>"#"+x).join(" "));
 
  const slug=String(meta.slug||"").trim();
@@ -280,7 +278,7 @@ function regBuildEnrichedBody(feed,meta){
   let href="";
   if(label==="ایمیل"){
    const email=raw.replace(/^mailto:/i,"");
-   if(/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email))href="mailto:"+email;
+   if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))href="mailto:"+email;
   }else{
    try{const u=new URL(raw);if(u.protocol==="https:"&&!u.username&&!u.password)href=u.toString();}catch{}
   }
@@ -297,18 +295,18 @@ function regBuildEnrichedBody(feed,meta){
  addLink("تردز",meta.threads);
  addLink("فید RSS",feed.url||meta.rss);
  addLink("ایمیل",meta.email);
- if(links.length)sections.push("## لینک‌های مرتبط و ارتباطات\\n\\n"+links.map(x=>"- ["+x.label+"]("+x.href.replace(/\\)/g,"%29")+")").join("\\n"));
- return sections.join("\\n\\n")+"\\n";
+ if(links.length)sections.push("## لینک‌های مرتبط و ارتباطات\n\n"+links.map(x=>"- ["+x.label+"]("+x.href.replace(/\)/g,"%29")+")").join("\n"));
+ return sections.join("\n\n")+"\n";
 }
 function regMergeEnrichedMarkdown(original,feed){
- const match=original.match(/^(---\\s*\\r?\\n[\\s\\S]*?\\r?\\n---)([\\s\\S]*)$/);
+ const match=original.match(/^(---\s*\r?\n[\s\S]*?\r?\n---)([\s\S]*)$/);
  if(!match)throw new Error("ساختار Front Matter صفحه معتبر نیست.");
- const meta=fm(original),body=match[2]||"",linkIndex=body.search(/^## لینک‌های مرتبط و ارتباطات\\s*$/m);
+ const meta=fm(original),body=match[2]||"",linkIndex=body.search(/^## لینک‌های مرتبط و ارتباطات\s*$/m);
  const suffix=linkIndex>=0?body.slice(linkIndex).trim():"";
  const generated=regBuildEnrichedBody(feed,meta).trim();
- const keepSuffix=suffix&&!/^## لینک‌های مرتبط و ارتباطات\\s*$/m.test(generated);
- const nextBody=generated+(keepSuffix?"\\n\\n---\\n\\n"+suffix:"");
- return {markdown:match[1]+"\\n\\n"+nextBody+"\\n",notes:[
+ const keepSuffix=suffix&&!/^## لینک‌های مرتبط و ارتباطات\s*$/m.test(generated);
+ const nextBody=generated+(keepSuffix?"\n\n---\n\n"+suffix:"");
+ return {markdown:match[1]+"\n\n"+nextBody+"\n",notes:[
   !feed.description?"توضیح مستقل کانال در RSS وجود ندارد؛ متن بر اساس توضیحات قسمت‌ها و اطلاعات فرم ساخته شده است.":"",
   Number(feed.episodeCount)>(feed.episodes||[]).length?"فید بیش از "+Number(feed.episodeCount)+" قسمت دارد؛ نمونه‌برداری از "+(feed.episodes||[]).length+" قسمت اول انجام شده است.":"",
   !(feed.episodes||[]).some(x=>String(x.description||"").trim().length>=35)?"برای قسمت‌های فید توضیح متنی کافی دریافت نشد؛ فقط عنوان‌های واقعی نمایش داده می‌شوند.":""
@@ -316,34 +314,30 @@ function regMergeEnrichedMarkdown(original,feed){
 }
 async function regReadFeed(raw,timeoutMs=18000){
  const result=await regFetch(raw,3500000,timeoutMs);
- const xml=new TextDecoder().decode(result.bytes).replace(/^\\uFEFF/,"");
- if(!/<(?:rss|feed|rdf:RDF)\\b/i.test(xml))throw new Error("آدرس دریافت‌شده خروجی RSS یا Atom معتبر نیست.");
- const channel=(xml.match(/<channel\\b[^>]*>([\\s\\S]*?)<\\/channel\\s*>/i)||[])[1]||xml;
- const allEntries=[...xml.matchAll(/<(?:item|entry)\\b[^>]*>([\\s\\S]*?)<\\/(?:item|entry)\\s*>/gi)];
+ const xml=new TextDecoder().decode(result.bytes).replace(/^\uFEFF/,"");
+ if(!/<(?:rss|feed|rdf:RDF)\b/i.test(xml))throw new Error("آدرس دریافت‌شده خروجی RSS یا Atom معتبر نیست.");
+ const channel=(xml.match(/<channel\b[^>]*>([\s\S]*?)<\/channel\s*>/i)||[])[1]||xml;
+ const allEntries=[...xml.matchAll(/<(?:item|entry)\b[^>]*>([\s\S]*?)<\/(?:item|entry)\s*>/gi)];
  const episodes=allEntries.slice(0,100).map(([_,block])=>{
   const title=regTag(block,"title");
   const description=regTag(block,"content:encoded")||regTag(block,"description")||regTag(block,"itunes:summary")||regTag(block,"summary")||regTag(block,"content");
   return {
-   title,
-   description,
+   title,description,
    date:regTag(block,"pubDate")||regTag(block,"published")||regTag(block,"updated"),
    duration:regTag(block,"itunes:duration"),
    link:regTag(block,"link")||regAttr(block,"link","href")
   };
  }).filter(x=>x.title);
  const image=regAttr(channel,"itunes:image","href")||
-  regTag((channel.match(/<image\\b[^>]*>([\\s\\S]*?)<\\/image\\s*>/i)||[])[1]||"","url")||
+  regTag((channel.match(/<image\b[^>]*>([\s\S]*?)<\/image\s*>/i)||[])[1]||"","url")||
   regAttr(xml,"logo","href");
  let imageUrl="";try{if(image)imageUrl=new URL(image,raw).toString();}catch{}
  const description=regTag(channel,"description")||regTag(channel,"itunes:summary")||regTag(channel,"subtitle");
  const author=regTag(channel,"itunes:author")||regTag(channel,"author")||regTag(channel,"managingEditor");
  const diagnostics={
-  parserVersion:2,
-  itemsFound:allEntries.length,
-  itemsParsed:episodes.length,
+  parserVersion:2,itemsFound:allEntries.length,itemsParsed:episodes.length,
   withDescription:episodes.filter(x=>String(x.description||"").trim().length>=35).length,
-  channelDescription:!!description,
-  hasImage:!!imageUrl
+  channelDescription:!!description,hasImage:!!imageUrl
  };
  return {
   parserVersion:2,url:raw,title:regTag(channel,"title"),description,author,
