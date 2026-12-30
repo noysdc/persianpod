@@ -1,0 +1,93 @@
+/* PersianPod brand panel at the end of podcast pages */
+.pp-podcast-brand{
+  width:min(100% - 28px,920px);
+  margin:28px auto 14px;
+  padding:clamp(20px,3vw,30px);
+  border:1px solid var(--gl-edge,var(--line));
+  border-radius:26px;
+  background:var(--gl-fill,var(--card));
+  color:var(--ink);
+  text-align:center;
+  box-shadow:inset 0 1px 0 var(--gl-hi,rgba(255,255,255,.12)),var(--gl-shadow,0 8px 28px rgba(0,0,0,.06));
+}
+.pp-podcast-brand .pp-brand-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin:0 0 8px;
+  color:var(--mut);
+  font-size:.82rem;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+.pp-podcast-brand h2{
+  margin:0 0 8px;
+  color:var(--ink);
+  font-size:clamp(1.15rem,2.8vw,1.55rem);
+  line-height:1.8;
+}
+.pp-podcast-brand .pp-brand-copy{
+  max-width:650px;
+  margin:0 auto 18px;
+  color:var(--mut);
+  line-height:2;
+  font-size:.94rem;
+}
+.pp-podcast-brand .pp-brand-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+}
+.pp-podcast-brand .pp-brand-links a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:40px;
+  padding:7px 16px;
+  border:1px solid var(--gl-edge,var(--line));
+  border-radius:999px;
+  background:var(--gl-flat,var(--card));
+  color:var(--ink);
+  font:inherit;
+  font-size:.88rem;
+  font-weight:700;
+  text-decoration:none;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.pp-podcast-brand .pp-brand-links a:hover{
+  border-color:rgba(8,203,0,.65);
+  box-shadow:0 0 12px rgba(8,203,0,.12);
+}
+.pp-podcast-brand .pp-brand-quote{
+  margin:18px 0 0;
+  color:var(--ink);
+  font-weight:800;
+}
+.pp-podcast-brand .pp-brand-sign{
+  margin:3px 0 0;
+  color:var(--mut);
+  font-size:.82rem;
+}
+.pp-podcast-brand-note{
+  margin:12px auto 24px;
+  padding:0 12px;
+  color:var(--mut);
+  text-align:center;
+  font-size:.9rem;
+  line-height:1.9;
+}
+.pp-podcast-brand-note a{
+  color:var(--ink);
+  font-weight:800;
+  text-decoration:none;
+}
+.pp-podcast-brand-note a:hover{text-decoration:underline}
+@media(max-width:560px){
+  .pp-podcast-brand{width:calc(100% - 18px);padding:20px 14px;border-radius:22px}
+  .pp-podcast-brand .pp-brand-links{display:grid;grid-template-columns:1fr;max-width:300px;margin-inline:auto}
+  .pp-podcast-brand .pp-brand-links a{width:100%;box-sizing:border-box}
+}
+@media(prefers-reduced-motion:reduce){
+  .pp-podcast-brand .pp-brand-links a{transition:none}
+}
