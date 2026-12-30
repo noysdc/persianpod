@@ -25,9 +25,9 @@ published: true
 ضمن عذرخواهی این بخش از کانال تغییر موضوع داده شده ترجمه کامل قران کریم توسط مسعود ریاعی که از زیباترین ترجمه های وجود هست سایت کتابها و پادکست ها www.UniBooks.ir طراحی کتاب و پادکست های صوتی و تصویری در استودیو یونیپاب www.UniPub.ir
 
 ## تازه‌ترین قسمت‌ها
-- [ترجمه سوره زخرف](https://s3.castbox.fm/e3/4a/19/6702054a3ebc42ab8537c60334.mp3){:target="_blank" rel="noopener"}
-- [ترجمه سوره شوری](https://s3.castbox.fm/34/32/ef/80b70f42c6abe3906c6983ce6f.mp3){:target="_blank" rel="noopener"}
-- [ترجمه سوره فصٌلت](https://s3.castbox.fm/6b/e6/3b/cf54ff434795d76590af242877.mp3){:target="_blank" rel="noopener"}
+- [ترجمه سوره ق](https://s3.castbox.fm/2b/82/79/e4dce4464c9553668bc2a2e549.mp3){:target="_blank" rel="noopener"}
+- [ترجمه سوره حجرات](https://s3.castbox.fm/97/46/6a/ba9f7c45c29ce365570e930f2b.mp3){:target="_blank" rel="noopener"}
+- [ترجمه سوره فتح](https://s3.castbox.fm/56/73/e8/11bd1f4cefb52d6e5e724ef1f0.mp3){:target="_blank" rel="noopener"}
 
 ---
 

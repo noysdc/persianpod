@@ -172,6 +172,10 @@ jobs:
           EXPORT: ${{ inputs.export_inputs }}
           ANSWERS: ${{ inputs.answers_file }}
 
+      - name: Build admin enrichment status index
+        if: env.DRY != 'true'
+        run: python scripts/refresh_profiles.py --dashboard-index
+
       - name: Validate podcast pages after refresh
         run: python scripts/validate_categories.py --stats
 
@@ -216,7 +220,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MERGE_NOW: ${{ inputs.merge_now }}
         run: |
-          git add _podcasts _data/refresh_state.json
+          git add _podcasts _data/refresh_state.json _data/refresh_dashboard.json
           [ -d _data/refresh_history ] && git add _data/refresh_history || true
           git add -u _data/refresh_history 2>/dev/null || true   # حذف فایل تاریخچه پس از revert
           if git diff --cached --quiet; then echo "nothing to commit"; echo "ℹ️ تغییری برای ثبت نبود." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi

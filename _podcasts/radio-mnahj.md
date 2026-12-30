@@ -26,9 +26,9 @@ published: true
 رادیو مناهج؛ راه نوین دانایی بهترین پادکست تاریخی با اسناد متقن درباره ایران وجهان. Www.radiomanahej.com
 
 ## تازه‌ترین قسمت‌ها
+- [سرگذشت شیخ جعفر کاشف‌الغطاء | زعیم حوزه نجف در دوران جنگ‌های ایران و روس](https://s3.castbox.fm/5d/26/3b/f07cac4a08a8e4b4a057aee3c9.mp3){:target="_blank" rel="noopener"}
 - [سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۲ | وزیر خارجه دوره قاجار](https://s3.castbox.fm/ee/ff/e2/603c164b22a929aec600894a41.mp3){:target="_blank" rel="noopener"}
 - [سرگذشت میرزا ابوالحسن خان ایلچی: قسمت ۱ | وزیر خارجه دوره قاجار](https://s3.castbox.fm/a0/d2/a7/078ba9410891f656913b9d2d83.mp3){:target="_blank" rel="noopener"}
-- [جنگ نامه: قسمت ۴ | جنگ ایران و روسیه ۲ - نقش اتفاقات اروپا در جنگ اول ایران و روس](https://s3.castbox.fm/b9/f9/2b/3ac63c46278febfec103c132dd.mp3){:target="_blank" rel="noopener"}
 
 ---
 

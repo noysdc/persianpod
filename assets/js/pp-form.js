@@ -79,7 +79,7 @@
 
     if (ty === "file")
       return '<div class="pf pf-wide"><span class="pf-l">' + esc(l) + star + "</span>" + hint +
-        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg"' + rq + dsc + ">" +
+        '<label class="pf-drop" id="drop-' + k + '"><input type="file" name="' + k + '" accept="image/png,image/jpeg,image/webp"' + rq + dsc + ">" +
         '<span class="pf-drop-t">انتخاب تصویر</span><img class="pf-prev" alt="" hidden><span class="pf-fn"></span></label>' + errSlot(k) + "</div>";
 
     if (x && x.list)                                  // برچسب‌ها: تایپ + اینتر => چیپ
@@ -282,9 +282,9 @@
       var f = logoIn.files[0], prev = $(".pf-prev", drop), fn = $(".pf-fn", drop);
       msg(""); clearErr(logoIn);
       if (!f) { prev.hidden = true; fn.textContent = ""; progress(); return; }
-      if (!/^image\/(png|jpeg)$/.test(f.type) || f.size > 2 * 1024 * 1024) {
+      if (!/^image\/(png|jpeg|webp)$/.test(f.type) || f.size > 1200 * 1024) {
         logoIn.value = ""; prev.hidden = true; fn.textContent = ""; progress();
-        return showErr(logoIn, "کاور باید PNG یا JPG و حداکثر ۲ مگابایت باشد.");
+        return showErr(logoIn, "کاور باید PNG، JPG یا WebP و حداکثر ۱٫۲ مگابایت باشد.");
       }
       var url = URL.createObjectURL(f), im = new Image();
       im.onload = function () {
@@ -618,8 +618,12 @@
     var ctl = new AbortController(), to = setTimeout(function () { ctl.abort(); }, 45000);
     fetch(ENDPOINT, { method: "POST", body: out, signal: ctl.signal })
       .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json().catch(function () { return {}; }); })
-      .then(function () {
+      .then(function (result) {
         submitted = true; form.reset(); clearDraft(); resetRows();
+        var modalText = $("#pf-m-d");
+        if (modalText) modalText.textContent = !result || result.inboxStored !== true
+          ? "فرم شما دریافت شد و ایمیل پشتیبان ارسال شده است، اما ذخیره‌سازی در صندوق پنل تأیید نشد. لطفاً فرم را دوباره ارسال نکنید."
+          : "از اینکه پادکستتان را به پرشین‌پاد معرفی کردید، سپاسگزاریم. پاسخ‌های شما به دست ما رسید و بررسی می‌شود. اگر به اطلاعات بیشتری نیاز باشد یا صفحه‌ی پادکست شما آماده شود، از طریق ایمیلی که ثبت کرده‌اید با شما در تماس خواهیم بود.";
         var prev = $(".pf-prev", drop || document); if (prev) prev.hidden = true;
         var fn = $(".pf-fn", drop || document); if (fn) fn.textContent = "";
         if (shortEl) shortEl.dispatchEvent(new Event("input"));

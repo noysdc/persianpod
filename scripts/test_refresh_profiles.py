@@ -57,10 +57,11 @@ class Base(unittest.TestCase):
         root = Path(self.tmp.name)
         (root / "_podcasts").mkdir()
         (root / "_data").mkdir()
-        self.old = (R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES)
+        self.old = (R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES, R.DASHBOARD)
         R.PODS, R.STATE, R.REPORT = root / "_podcasts", root / "_data" / "s.json", root / "r.md"
         R.HIST = root / "_data" / "hist"
         R.BATCHES = root / "b.md"
+        R.DASHBOARD = root / "_data" / "refresh_dashboard.json"
         R.REVIEW = False                 # بازبینی فقط در کلاس‌های مخصوص خودش روشن می‌شود
         R._corpus_cache = None
         self.page = R.PODS / "demo.md"
@@ -75,7 +76,7 @@ class Base(unittest.TestCase):
         R.REGENERATE = True
 
     def tearDown(self):
-        R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES = self.old
+        R.PODS, R.STATE, R.REPORT, R.HIST, R.REVIEW, R.BATCHES, R.DASHBOARD = self.old
         R._corpus_cache = None
         R.MODELS = self.old_models
         R.REGENERATE = self.old_regen
@@ -307,12 +308,50 @@ class Protection(Base):
         self.assertEqual(self.page.read_text(encoding="utf-8"), first)
 
 
+class DashboardIndex(Base):
+    def test_admin_created_page_is_reported_as_manual(self):
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\ncreated_by: admin')
+        self.page.write_text(content, encoding="utf-8")
+        data = R.write_dashboard_index(dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc))
+        self.assertEqual(data["totals"]["manual"], 1)
+        self.assertEqual(data["items"][0]["status"], "manual")
+        self.assertEqual(data["items"][0]["permalink"], "/podcasts/demo/")
+
+    def test_admin_created_page_is_not_auto_enriched(self):
+        content = PAGE.replace('slug: "demo"', 'slug: "demo"\ncreated_by: admin')
+        self.page.write_text(content, encoding="utf-8")
+        self.go()
+        self.assertEqual(self.calls, 0)
+        self.assertNotIn(R.BEGIN, self.page.read_text(encoding="utf-8"))
+        self.assertEqual(R.load_state()["podcasts"]["demo"]["result"], "skipped")
+
+    def test_queue_page_is_reported_as_pending(self):
+        data = R.write_dashboard_index()
+        self.assertEqual(data["totals"]["pending"], 1)
+        self.assertEqual(data["items"][0]["status"], "pending")
+
+    def test_manager_excluded_page_is_protected_and_not_queued(self):
+        st = {"cycle": {}, "queue": ["demo"], "podcasts": {"demo": {"auto_refresh_disabled": True}}}
+        R.save_state(st)
+        data = R.write_dashboard_index()
+        self.assertEqual(data["items"][0]["status"], "protected")
+        self.assertIn("خارج شده", data["items"][0]["reason"])
+        R.plan(st, {"demo": (0, 100, 0)}, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
+        self.assertEqual(st["queue"], [])
+
+
 class QueueOrder(Base):
     def test_active_before_stopped_and_only_with_write_enters_pr(self):
         st = {"cycle": {}, "queue": [], "podcasts": {}}
         pages = {"a-stopped": (0, 100, 1), "b-active": (0, 900, 0), "c-active": (0, 200, 0), "d-stopped": (0, 50, 1)}
         R.plan(st, pages, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
         self.assertEqual(st["queue"], ["c-active", "b-active", "d-stopped", "a-stopped"])
+
+    def test_excluded_page_stays_out_when_a_new_cycle_starts(self):
+        st = {"cycle": {}, "queue": [], "podcasts": {"skip-me": {"auto_refresh_disabled": True}}}
+        pages = {"skip-me": (0, 100, 0), "keep-me": (0, 200, 0)}
+        R.plan(st, pages, dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc), 90, True)
+        self.assertEqual(st["queue"], ["keep-me"])
 
     def test_only_without_dry_run_writes_page_but_not_queue(self):
         self.go(args=Namespace(**{**vars(self.args), "only": "demo"}))

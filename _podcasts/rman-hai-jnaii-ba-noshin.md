@@ -25,9 +25,9 @@ published: true
 اینجا با هم کتاب می خونیم و لذت می بریم
 
 ## تازه‌ترین قسمت‌ها
+- [(رمان کلاسیک دشمن عزیز(فصل16-17](https://shows.acast.com/nooshin/episodes/6b2f36b8f313de9df7f0c874){:target="_blank" rel="noopener"}
+- [(رمان کلاسیک دشمن عزیز(فصل14-15](https://shows.acast.com/nooshin/episodes/6b2f32641665a9e5168d632d){:target="_blank" rel="noopener"}
 - [(رمان کلاسیک دشمن عزیز(فصل11-12-13](https://shows.acast.com/nooshin/episodes/6b2f3142526200ae18325a3a){:target="_blank" rel="noopener"}
-- [(رمان کلاسیک دشمن عزیز(فصل10](https://shows.acast.com/nooshin/episodes/6b2f3084526200ae18320c93){:target="_blank" rel="noopener"}
-- [(رمان کلاسیک دشمن عزیز(فصل8-9](https://shows.acast.com/nooshin/episodes/6b2f2f731665a9e5168c14c0){:target="_blank" rel="noopener"}
 
 ---
 

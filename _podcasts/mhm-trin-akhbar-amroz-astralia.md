@@ -27,9 +27,9 @@ published: true
 در این سری از پادکست های روزانه که توسط اس بی اس فارسی تهیه شده است به مهم ترین اخبار روز استرالیا و جهان پرداخته شده است.
 
 ## تازه‌ترین قسمت‌ها
+- [استقرار بیش از دو هزار نیروی پلیس در سیدنی برای جشن‌ شب سال نو](https://www.sbs.com.au/language/persian/fa/podcast-episode/more-than-two-thousand-police-officers-to-be-deployed-across-sydney-for-new-years-eve-celebrations/5pt6y59j1){:target="_blank" rel="noopener"}
 - [جشن سال نو در استرالیا تحت تاثیر موج هوای سرد در شهرهای مختلف](https://www.sbs.com.au/language/persian/fa/podcast-episode/new-year-celebrations-across-australia-affected-by-a-cold-snap-in-several-cities/4wirswfjb){:target="_blank" rel="noopener"}
-- [بحران آتش‌سوزی در استرالیا؛ هشدار سطح فاجعه‌بار در بخش‌هایی از ویکتوریا و استرالیای جنوبی](https://www.sbs.com.au/language/persian/fa/podcast-episode/catastrophic-fire-danger-warnings-victoria-south-australia/p8eki5wvp){:target="_blank" rel="noopener"}
-- [هشدار خطر آتش‌سوزی شدید در بخش‌هایی از استرالیا و درخواست تخلیه زودهنگام مناطق پرخطر](https://www.sbs.com.au/language/persian/fa/podcast-episode/victoria-catastrophic-fire-danger-warning-evacuation-advice/x37ah9y3l){:target="_blank" rel="noopener"}
+- [بحران آتش‌سوزی در استرالیا؛ هشدار سطح فاجعه‌بار در بخش‌هایی از ویکتوریا و ساوف استرالیا](https://www.sbs.com.au/language/persian/fa/podcast-episode/catastrophic-fire-danger-warnings-victoria-south-australia/p8eki5wvp){:target="_blank" rel="noopener"}
 
 ---
 
