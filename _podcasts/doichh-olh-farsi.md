@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [هشدار ایران به کره جنوبی درباره پیامدهای حضور در تنگه هرمز](https://www.dw.com/fa-ir/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%DA%A9%D8%B1%D9%87-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF%D9%87%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2/live-80318116?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [آیا حمله به کوبا محاسبات واشنگتن در قبال تهران را تغییر می‌دهد؟](https://www.dw.com/fa-ir/%D8%A2%DB%8C%D8%A7-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D8%AF%D8%B1-%D9%82%D8%A8%D8%A7%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D8%AF%D8%9F/a-80316367?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [رکورد بازدید نسخه سریالی هری پاتر](https://www.dw.com/fa-ir/%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D9%86%D8%B3%D8%AE%D9%87-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%D9%87%D8%B1%DB%8C-%D9%BE%D8%A7%D8%AA%D8%B1/a-80316028?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [پیش‌‌بینی کسری بی‌سابقه در تراز تجاری آلمان با چین در سال ۲۰۲۶](https://www.dw.com/fa-ir/%D9%BE%DB%8C%D8%B4%E2%80%8C%E2%80%8C%D8%A8%DB%8C%D9%86%DB%8C-%DA%A9%D8%B3%D8%B1%DB%8C-%D8%A8%DB%8C%E2%80%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AF%D8%B1-%D8%AA%D8%B1%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A8%D8%A7-%DA%86%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6/a-80316113?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 

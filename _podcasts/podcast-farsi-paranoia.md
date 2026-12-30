@@ -29,8 +29,8 @@ published: true
 ‏‏‏‏پادکست پارانویا یه رمان صوتی داستانی و سریالیه که به علاقه مندای سبک های ترسناک و معمایی پیشنهاد می کنم. "این پادکست مناسب افراد زیر 18 سال نمی باشد" #پارانویا نویسنده و راوی : پارسا جعفری موسیقی اختصاصی : پارسا جعفری حمایت مالی : https://hamibash.com/paranoiapodcast/ اینستاگرام : www.instagram.com/parsa.jafari/ تلگرام : https://t.me/parsastream یوتیوب : https://www.youtube.com/channel/UCvr9cWhXYRuaZE11IE_GbKQ
 
 ## تازه‌ترین قسمت‌ها
-- [پارانویا | آخرین مسافر | قسمت سوم](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/312606b8-4f68-408e-b16e-46f7286e0d4f/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [پارانویا | آخرین مسافر | قسمت دوم](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/bbaa9e57-9118-47f8-92b8-eeca163053fe/play.mp3?v=8){:target="_blank" rel="noopener"}
+- [آخرین مسافر | قسمت سوم](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/312606b8-4f68-408e-b16e-46f7286e0d4f/play.mp3?v=2){:target="_blank" rel="noopener"}
+- [آخرین مسافر | قسمت دوم](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/bbaa9e57-9118-47f8-92b8-eeca163053fe/play.mp3?v=8){:target="_blank" rel="noopener"}
 - [جهت قدردانی](https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/b59afc5c-5af1-4972-bb41-92ce3a01a93f/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---

@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨کتاب تله کمالگرایی / از این زندان ذهنی چطور بیرون بیاییم؟](https://www.spreaker.com/episode/ktab-tlh-kmalgrayy-az-ayn-zndan-dhhny-chtwr-byrwn-byayym--77168463){:target="_blank" rel="noopener"}
+- [‎⁨کتاب آرزوها ثروت نمی آورند/خواندنی ترین کتاب ناپلئون هیل  ⁩](https://www.spreaker.com/episode/ktab-arzwha-thrwt-nmy-awrnd-khwandny-tryn-ktab-naplywn-hyl--77168230){:target="_blank" rel="noopener"}
 - [‎⁨کتاب آرامشThe Let Them Theory اثر مل رابینز/ کتابی که میلیونها نفر را متحول کرد⁩](https://www.spreaker.com/episode/ktab-aramshthe-let-them-theory-athr-ml-rabynz-ktaby-kh-mylywnha-nfr-ra-mthwl-krd--77168165){:target="_blank" rel="noopener"}
-- [‎⁨کتاب قلعه مالویل یکی از عمیقترین رمانهای آخرالزمانی جهان ⁩](https://www.spreaker.com/episode/ktab-ql-h-malwyl-yky-az-myqtryn-rmanhay-akhralzmany-jhan--77168558){:target="_blank" rel="noopener"}
-- [‎⁨رمانی که از چند خط کتاب مقدس، یک شاهکار جهانی ساخت / خیمه سرخ](https://www.spreaker.com/episode/rmany-kh-az-chnd-kht-ktab-mqds-yk-shahkar-jhany-sakht-khymh-srkh--77168158){:target="_blank" rel="noopener"}
 
 ---
 

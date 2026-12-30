@@ -25,9 +25,9 @@ published: true
 من محمدجواد اعیانی ثانی، وکیل پایه یک دادگستری در تهران هستم. در پادکست دارالوکلا، در هر اپیزود سراغ یکی از پرونده‌های واقعی و جذابی می‌روم که در مسیر وکالتم تجربه کرده‌ام و تلاش می‌کنم با زبانی ساده، نکات حقوقی، چالش‌ها و درس‌هایی را روایت کنم که دانستنشان برای همه مفید است.
 
 ## تازه‌ترین قسمت‌ها
+- [شصت و ششم _ بی‌قاعدگی](https://shows.acast.com/darolvokalaa-l-drlol/episodes/dsf){:target="_blank" rel="noopener"}
 - [اپیزود  ویژه _ حقوق زنان در قوانین ایران (مصاحبه با رادیو زن)](https://shows.acast.com/darolvokalaa-l-drlol/episodes/zan){:target="_blank" rel="noopener"}
 - [شصت و پنجم _ گم خواه](https://shows.acast.com/darolvokalaa-l-drlol/episodes/gom){:target="_blank" rel="noopener"}
-- [شصت و چهارم _ عاصیس](https://shows.acast.com/darolvokalaa-l-drlol/episodes/sd){:target="_blank" rel="noopener"}
 
 ---
 

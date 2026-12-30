@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
-- [رضا براهنی |‌ هیچ‌کس جز تو نخواهد دید](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f42276ce-fba7-45a8-aeae-00b672a834e6/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [هوشنگ ابتهاج | امروز نه آغاز و نه انجام جهان است](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a487e0a-c831-420f-9b79-48e7f5ceefa6/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [حسین منزوی | زنی که صاعقه‌وار آنک](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [فروغ فرخزاد |‌ فتح باغ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4fc65bea-2fc9-48bb-a316-9ade34e186c8/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [اردلان سرفراز | حادثه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ae037d65-7f01-4a5b-a2b1-7b199e43993b/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سیاوش کسرایی |  غزل برای درخت](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/abc78663-6f88-49de-aeef-345e5a69b535/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
