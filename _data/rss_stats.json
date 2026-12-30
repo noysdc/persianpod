@@ -32719,7 +32719,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       1,
       0,
       0,
@@ -58617,8 +58617,8 @@
       0,
       0,
       1,
-      0,
       1,
+      0,
       0,
       3,
       0,
@@ -66042,8 +66042,8 @@
     "status": "stopped"
   },
   "jzbaz": {
-    "avg_length": 40,
-    "episodes": 4,
+    "avg_length": 44,
+    "episodes": 5,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2021-07-02",
@@ -66053,7 +66053,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/ep-e39c7gs",
     "last_title": "اطلاعیه جزباز",
     "max_length": 80,
-    "median_length": 37,
+    "median_length": 55,
     "min_length": 5,
     "play": [
       {
@@ -66073,6 +66073,12 @@
         "at": "2021-07-29T18:30:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/4181636/4181636-1627550546951-d8b279f3ee90f.jpg",
         "t": "JazzBuzz 05: St. Louis Blues"
+      },
+      {
+        "a": "https://anchor.fm/s/19854210/podcast/play/37645793/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-22%2Fd0380585-7550-f861-4a26-4128070c235d.mp3",
+        "at": "2021-07-22T18:30:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/4181636/4181636-1626952129260-94a407c8e1ddc.jpg",
+        "t": "JazzBuzz 04: Mood Indigo"
       },
       {
         "a": "https://anchor.fm/s/19854210/podcast/play/36566896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-2%2Ffc777a74-29c5-3851-3039-8917fa15e65e.mp3",
@@ -163339,7 +163345,7 @@
   "radiogik-radiogeek": {
     "avg_gap_days": 3.6,
     "avg_length": 23,
-    "episodes": 229,
+    "episodes": 231,
     "eps_365": 66,
     "eps_90": 8,
     "first_at": "2012-03-21",
@@ -171794,7 +171800,7 @@
     "avg_length": 7,
     "episodes": 91,
     "eps_365": 91,
-    "eps_90": 84,
+    "eps_90": 83,
     "first_at": "2026-09-25",
     "first_year": 1405,
     "last": "1405/10/08",
@@ -171872,10 +171878,10 @@
       0,
       0,
       0,
-      7,
+      8,
       30,
       30,
-      24
+      23
     ],
     "status": "active"
   },
@@ -172356,8 +172362,8 @@
       0,
       0,
       0,
-      1,
-      13,
+      2,
+      12,
       0,
       0,
       0,
@@ -188267,19 +188273,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4391,
-    "eps_365": 740,
-    "eps_90": 234,
+    "episodes": 4392,
+    "eps_365": 741,
+    "eps_90": 235,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T20:14:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b34106807fa1cdf1b43a1c8",
-    "last_title": "قسمت چهارهزار و سیصد و هفتاد و دو",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T20:28:36Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3569715abfbe6793e86d55",
+    "last_title": "قسمت چهارهزار و سیصد و هفتاد و سه",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3569715abfbe6793e86d55/media.mp3",
+        "at": "2026-12-30T20:28:36Z",
+        "t": "قسمت چهارهزار و سیصد و هفتاد و سه"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b34106807fa1cdf1b43a1c8/media.mp3",
         "at": "2026-12-29T20:14:00Z",
@@ -188314,14 +188325,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b328b2770827df211ca10b9/media.mp3",
         "at": "2026-12-28T16:15:36Z",
         "t": "قسمت چهارهزار و سیصد و شصت و شش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b31381a6685b8be8d891bae/media.mp3",
-        "at": "2026-12-27T16:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و شصت و پنج"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T20:28:36Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3569715abfbe6793e86d55",
+        "title": "قسمت چهارهزار و سیصد و هفتاد و سه"
+      },
       {
         "at": "2026-12-29T20:14:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b34106807fa1cdf1b43a1c8",
@@ -188331,15 +188342,10 @@
         "at": "2026-12-29T20:00:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b340f6f8ebc77b21ce2a8a6",
         "title": "قسمت چهارهزار و سیصد و هفتاد و یک"
-      },
-      {
-        "at": "2026-12-29T19:48:39Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b340e9607fa1cdf1b42ccb3",
-        "title": "قسمت چهارهزار و سیصد و هفتاد"
       }
     ],
     "recent_30d": [
-      28,
+      27,
       96,
       0,
       0,
@@ -188350,7 +188356,7 @@
       86,
       74,
       73,
-      87
+      88
     ],
     "status": "active"
   },
@@ -192101,16 +192107,21 @@
     "episodes": 600,
     "eps_365": 261,
     "eps_90": 64,
-    "first_at": "2024-09-11",
+    "first_at": "2024-09-12",
     "first_year": 1403,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T20:30:00Z",
-    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0038-fnbJQc_a",
-    "last_title": "پیدایش ۱۸: ۱۶ تا ۳۳ و ۱۹: ۱ تا ۳۸",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T20:30:00Z",
+    "last_link": "https://tmm-khtb.simplecast.com/episodes/tk-0039-yTfzFzXO",
+    "last_title": "پیدایش ۲۰: ۱ تا ۱۸ و ۲۱: ۱ تا ۸",
     "max_length": 41,
     "median_length": 28,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/03812c9a-93c1-400d-8717-43de7687098b/group-item/ce31910a-c037-45af-bf40-a7d0e327465b/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
+        "at": "2026-12-30T20:30:00Z",
+        "t": "پیدایش ۲۰: ۱ تا ۱۸ و ۲۱: ۱ تا ۸"
+      },
       {
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/b3d843a9-536e-4ef9-aaf0-10dfb13c6adf/group-item/a19f955c-4f1d-4260-8ff8-f252843ef3e2/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-29T20:30:00Z",
@@ -192145,14 +192156,14 @@
         "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/a9f753da-65d4-4570-ab65-a06359eaf147/group-item/8abe926c-9cfc-469c-b106-d465258e1016/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
         "at": "2026-12-21T20:30:00Z",
         "t": "پیدایش ۱۳: ۱ تا ۱۸"
-      },
-      {
-        "a": "https://cdn.simplecast.com/media/audio/transcoded/d68ab52d-2deb-4af3-9669-9a568a8b24b0/4ab6b81b-43ce-45ad-bc04-69e533fa5836/episodes/audio/group/dd4d3367-dc99-4803-8afc-2b3718c4048c/group-item/b24b9ddf-ef8f-4fdf-a6a6-f7f0c757f65b/128_default_tc.mp3?aid=rss_feed&feed=pFYhyFWo",
-        "at": "2026-12-20T20:30:00Z",
-        "t": "پیدایش ۱۲: ۹ تا ۲۰"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T20:30:00Z",
+        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0039-yTfzFzXO",
+        "title": "پیدایش ۲۰: ۱ تا ۱۸ و ۲۱: ۱ تا ۸"
+      },
       {
         "at": "2026-12-29T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0038-fnbJQc_a",
@@ -192162,14 +192173,12 @@
         "at": "2026-12-28T20:30:00Z",
         "link": "https://tmm-khtb.simplecast.com/episodes/tk-0037-W54VJvs_",
         "title": "پیدایش ۱۸: ۱ تا ۱۵"
-      },
-      {
-        "at": "2026-12-27T20:30:00Z",
-        "link": "https://tmm-khtb.simplecast.com/episodes/tk-0036-7oqytgSq",
-        "title": "پیدایش ۱۷: ۱ تا ۲۷"
       }
     ],
     "recent_30d": [
+      22,
+      22,
+      20,
       22,
       22,
       21,
@@ -192178,9 +192187,6 @@
       22,
       20,
       22,
-      22,
-      21,
-      21,
       22
     ],
     "status": "active"
