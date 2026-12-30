@@ -6007,8 +6007,8 @@
       0,
       4,
       1,
-      2,
-      5
+      3,
+      4
     ],
     "status": "active"
   },
@@ -83823,7 +83823,7 @@
       }
     ],
     "recent_30d": [
-      1,
+      0,
       4,
       0,
       0,
@@ -83840,7 +83840,7 @@
   },
   "ktab-soti-sfr": {
     "avg_length": 17,
-    "episodes": 9,
+    "episodes": 14,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-12-10",
@@ -83849,9 +83849,9 @@
     "last_at": "2021-04-24T06:00:22Z",
     "last_link": "https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi416",
     "last_title": "فصل آخر",
-    "max_length": 25,
-    "median_length": 17,
-    "min_length": 9,
+    "max_length": 33,
+    "median_length": 15,
+    "min_length": 8,
     "play": [
       {
         "a": "https://anchor.fm/s/43162d74/podcast/play/32099814/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-11%2F137023169-48000-2-8f007d10fe1e7.mp3",
@@ -83859,9 +83859,19 @@
         "t": "فصل آخر"
       },
       {
+        "a": "https://anchor.fm/s/43162d74/podcast/play/32099806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-11%2F137014802-48000-2-3c3d215aac486.mp3",
+        "at": "2021-04-24T05:59:42Z",
+        "t": "فصل ۱۲"
+      },
+      {
         "a": "https://anchor.fm/s/43162d74/podcast/play/32099790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-11%2F136998006-48000-2-46808889089fe.mp3",
         "at": "2021-04-24T05:59:08Z",
         "t": "فصل ۱۱"
+      },
+      {
+        "a": "https://anchor.fm/s/43162d74/podcast/play/32099776/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-10%2F136836749-48000-2-db70a4729576a.mp3",
+        "at": "2021-04-24T05:58:19Z",
+        "t": "فصل ۱۰"
       },
       {
         "a": "https://anchor.fm/s/43162d74/podcast/play/32099766/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-10%2F136837028-48000-2-9d3f279a84b11.mp3",
@@ -83882,16 +83892,6 @@
         "a": "https://anchor.fm/s/43162d74/podcast/play/32099710/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-10%2F136680161-48000-2-9d99ab6df6938.mp3",
         "at": "2021-04-24T05:56:14Z",
         "t": "فصل ۶ قسمت دوم"
-      },
-      {
-        "a": "https://anchor.fm/s/43162d74/podcast/play/32099681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-10%2F136680959-48000-2-63352a889d8f3.mp3",
-        "at": "2021-04-24T05:53:19Z",
-        "t": "فصل ۶"
-      },
-      {
-        "a": "https://anchor.fm/s/43162d74/podcast/play/27074839/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-11-10%2F136678573-48000-2-a7fecc370d8ec.mp3",
-        "at": "2021-02-22T11:10:57Z",
-        "t": "فصل دوم"
       }
     ],
     "recent": [
@@ -83901,14 +83901,14 @@
         "title": "فصل آخر"
       },
       {
+        "at": "2021-04-24T05:59:42Z",
+        "link": "https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi40u",
+        "title": "فصل ۱۲"
+      },
+      {
         "at": "2021-04-24T05:59:08Z",
         "link": "https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi40e",
         "title": "فصل ۱۱"
-      },
-      {
-        "at": "2021-04-24T05:57:44Z",
-        "link": "https://podcasters.spotify.com/pod/show/reza-a00/episodes/ep-evi3vm",
-        "title": "فصل ۹"
       }
     ],
     "recent_30d": [
@@ -89589,8 +89589,8 @@
       0,
       7,
       5,
-      8,
       9,
+      8,
       1,
       7,
       8
@@ -151342,8 +151342,8 @@
   },
   "radio-hich-kidz": {
     "avg_gap_days": 139.0,
-    "avg_length": 39,
-    "episodes": 31,
+    "avg_length": 40,
+    "episodes": 33,
     "eps_365": 2,
     "eps_90": 1,
     "first_at": "2015-04-29",
@@ -151353,7 +151353,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/hichkids/episodes/ep-e3q1qac",
     "last_title": "پادکست پیچ | شماره‌ی دوازده | رویای گذار",
     "max_length": 118,
-    "median_length": 30,
+    "median_length": 35,
     "min_length": 3,
     "play": [
       {
@@ -164689,9 +164689,9 @@
         "t": "گشودن جلسات کاری با مدیتیشن"
       },
       {
-        "a": "https://anchor.fm/s/1035f1fc8/podcast/play/129064803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440965682-44100-2-5ca379a465f7f.m4a",
+        "a": "https://anchor.fm/s/1035f1fc8/podcast/play/129064803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436237093-44100-2-428b657bf41c1.m4a",
         "at": "2026-11-12T03:00:00Z",
-        "t": "یک دو سه بیزینس نو: دریافت شهودی برای خلق ارزش تجاری"
+        "t": "یک-دو-سه بیزینس نو: دریافت شهودی برای خلق ارزش تجاری"
       },
       {
         "a": "https://anchor.fm/s/1035f1fc8/podcast/play/128049108/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-25%2F434943759-44100-2-0ffc9a0a872d3.m4a",
@@ -183703,7 +183703,7 @@
   },
   "sooshon": {
     "avg_length": 4,
-    "episodes": 63,
+    "episodes": 65,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2020-05-01",
@@ -183721,6 +183721,12 @@
         "at": "2021-05-11T20:50:39Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1620766242521-81f8dd96e41c2.jpg",
         "t": "چهار خاخام"
+      },
+      {
+        "a": "https://anchor.fm/s/11e886ac/podcast/play/33297765/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-11%2F185251567-44100-2-f9867e074c6d8.m4a",
+        "at": "2021-05-11T18:09:02Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1620756548842-f903e94f6198f.jpg",
+        "t": "گرم بازآمدی محبوب سیم اندام سنگین دل"
       },
       {
         "a": "https://anchor.fm/s/11e886ac/podcast/play/33164499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-9%2F184508493-44100-2-947fa22b6fdff.m4a",
@@ -183757,12 +183763,6 @@
         "at": "2021-04-06T22:57:42Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1617749863209-770df8f083786.jpg",
         "t": "دختر بی دست، قسمت اول"
-      },
-      {
-        "a": "https://anchor.fm/s/11e886ac/podcast/play/30834886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-06%2F2fd6ced93738f0883c96c1dfdcc492e5.m4a",
-        "at": "2021-04-06T15:00:52Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1617721123942-ac710a2e16665.jpg",
-        "t": "دختر بی‌دست"
       }
     ],
     "recent": [
@@ -183773,16 +183773,16 @@
         "title": "چهار خاخام"
       },
       {
+        "at": "2021-05-11T18:09:02Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1620756548842-f903e94f6198f.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10mlt5",
+        "title": "گرم بازآمدی محبوب سیم اندام سنگین دل"
+      },
+      {
         "at": "2021-05-09T19:55:52Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1620590153298-722ea5c171904.jpg",
         "link": "https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10ijoj",
         "title": "خوشا و خرّما وقتِ حبیبان، به بویِ صبح و بانگِ عندلیبان"
-      },
-      {
-        "at": "2021-04-28T10:21:49Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/2904515/2904515-1619605311683-29a0588c46084.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/savushun/episodes/ep-evqvg6",
-        "title": "بابو الهه شکم"
       }
     ],
     "recent_30d": [
