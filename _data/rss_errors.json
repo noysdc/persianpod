@@ -336,7 +336,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -464,7 +464,7 @@
     "rss": "http://radioalqadir.podineh.com/feed.xml"
   },
   "podcast-fotbal-lb": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
   },
   "podcast-gzar": {
@@ -616,7 +616,7 @@
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
@@ -642,6 +642,10 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
+  },
+  "sda": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
