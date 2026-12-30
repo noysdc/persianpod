@@ -168,7 +168,7 @@ function regParseForm(raw){
    const field=line.match(/^([A-Za-z0-9_-]+):\s*(.*)$/);
    if(field){
     const key=field[1],value=field[2].trim();
-    if(!value){front[key]=[];listKey=key;continue;}
+    if(!value){if(["subcategories","tags","collab_types"].includes(key)){front[key]=[];listKey=key;}else{front[key]="";listKey="";}continue;}
     front[key]=parseValue(value);listKey="";
     continue;
    }
