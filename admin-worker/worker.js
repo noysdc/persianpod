@@ -669,7 +669,7 @@ async function api(req,env,url){
           else{delete p.auto_refresh_disabled;delete p.auto_refresh_disabled_at;if(!state.queue.includes(slug))state.queue.push(slug);}
         }
         try{
-          saved=await saveText(env,"_data/refresh_state.json",JSON.stringify(state,null,1)+"\\n","admin: "+action+" "+slugs.length+" podcasts "+(action==="exclude"?"from":"to")+" refresh queue",sf.sha||null);
+          saved=await saveText(env,"_data/refresh_state.json",JSON.stringify(state,null,1)+"\n","admin: "+action+" "+slugs.length+" podcasts "+(action==="exclude"?"from":"to")+" refresh queue",sf.sha||null);
           const verify=await readText(env,"_data/refresh_state.json");
           const check=JSON.parse(verify.text||"{}");
           const ok=slugs.every(slug=>action==="exclude"?(check.podcasts?.[slug]?.auto_refresh_disabled===true&&!check.queue?.includes(slug)):(!check.podcasts?.[slug]?.auto_refresh_disabled&&check.queue?.includes(slug)));
@@ -719,10 +719,10 @@ async function api(req,env,url){
     const folder=url.searchParams.get("blocked")==="1"?"_blocked":"_podcasts";const files=await listCollection(env,folder);
     const normalizeSearch=value=>String(value||"").normalize("NFKC").toLocaleLowerCase("fa")
       .replace(/[يى]/g,"ی").replace(/ك/g,"ک")
-      .replace(/[\\u064B-\\u065F\\u0670\\u0640\\u200c\\u200d\\ufeff]/g," ")
+      .replace(/[\u064B-\u065F\u0670\u0640\u200c\u200d\ufeff]/g," ")
       .replace(/[۰-۹]/g,d=>String("۰۱۲۳۴۵۶۷۸۹".indexOf(d)))
       .replace(/[٠-٩]/g,d=>String("٠١٢٣٤٥٦٧٨٩".indexOf(d)))
-      .replace(/[^\\p{L}\\p{N}]+/gu," ").replace(/\\s+/g," ").trim();
+      .replace(/[^\p{L}\p{N}]+/gu," ").replace(/\s+/g," ").trim();
     const q=normalizeSearch(url.searchParams.get("q")||"");
     const queryTerms=q.split(" ").filter(Boolean);
     const cached=podcastCatalogCache.get(folder);let allItems;
