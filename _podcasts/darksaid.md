@@ -28,9 +28,9 @@ published: true
 ..به دارکساید خوش اومدید..توی این پادکست ما سعی داریم هر بار یه ماجرای واقعی رو از منابع معتبر به فارسی ترجمه و برای شما تعریف کنیم..پس اگه طرفدار داستان های واقعی و هیجان انگیز هستین دارکساید رو دنبال کنید..دارکساید کاری است از انجمن کلاغ ها..سپاس از همراهی شما.www.darksidep.com ......https://instagram.com/darksidepdcast
 
 ## تازه‌ترین قسمت‌ها
+- [کوچه - قسمت اول - آلما](https://shows.acast.com/darksidepodcast/episodes/alley01){:target="_blank" rel="noopener"}
 - [چت روم - قسمت دوم - MI6](https://shows.acast.com/darksidepodcast/episodes/chatroom02){:target="_blank" rel="noopener"}
 - [چت روم - قسمت اول - ASL plz](https://shows.acast.com/darksidepodcast/episodes/asl-plz){:target="_blank" rel="noopener"}
-- [اتاق شماره 348 - قسمت دوم - احضار](https://shows.acast.com/darksidepodcast/episodes/room348p02){:target="_blank" rel="noopener"}
 
 ---
 
