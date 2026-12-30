@@ -467,6 +467,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
   },
+  "podcast-khoshfkri": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.khoshfekri.com/feed/podcast/"
+  },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/lokhtooor/feed.xml"
@@ -610,10 +614,6 @@
   "roanshnasi-aaramsh-lzt-o-aazadi-shkhsi-mhmd-amin-tajor": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
-  },
-  "roanshnasi-jamah": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://shenoto.net/feed/dr-alishamisa"
   },
   "roanshnasi-piman": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
