@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [مهدی اخوان ثالث | سگ‌ها و گرگ‌ها](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a1a95999-83c6-4fb9-9215-7ec7b443cbed/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [در وطن خویش غریب | گروه شاعران](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d3687b7e-4605-4a45-a202-6da1baf34202/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [فروغ فرخزاد |‌ فتح باغ](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4fc65bea-2fc9-48bb-a316-9ade34e186c8/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [اردلان سرفراز | حادثه](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ae037d65-7f01-4a5b-a2b1-7b199e43993b/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سیاوش کسرایی |  غزل برای درخت](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/abc78663-6f88-49de-aeef-345e5a69b535/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
