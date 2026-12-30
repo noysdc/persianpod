@@ -89,8 +89,8 @@
       1,
       0,
       0,
-      0,
       1,
+      0,
       1,
       1,
       1,
@@ -56857,8 +56857,8 @@
       0,
       1,
       1,
-      4,
-      5,
+      6,
+      3,
       2,
       0,
       0,
@@ -77111,8 +77111,8 @@
       0,
       7,
       58,
-      62,
-      52,
+      63,
+      51,
       65,
       46,
       74,
@@ -95894,20 +95894,26 @@
   },
   "modircut": {
     "avg_gap_days": 0.0,
-    "avg_length": 12,
-    "episodes": 4,
-    "eps_365": 4,
-    "eps_90": 4,
+    "avg_length": 13,
+    "episodes": 5,
+    "eps_365": 5,
+    "eps_90": 5,
     "first_at": "2026-12-29",
     "first_year": 1405,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T17:49:30Z",
-    "last_link": "https://shenoto.com/album/podcast/1909315/تو صاحب کسب‌وکاری یا برای خودت شغل ساختی؟",
-    "last_title": "تو صاحب کسب‌وکاری یا برای خودت شغل ساختی؟",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T17:42:05Z",
+    "last_link": "https://shenoto.com/album/podcast/1909765/فروشم دو برابر شد، ولی پول حقوق کارمندام رو ندارم!",
+    "last_title": "فروشم دو برابر شد، ولی پول حقوق کارمندام رو ندارم!",
     "max_length": 16,
     "median_length": 13,
     "min_length": 7,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/5443c868-0478-11f2-b2b1-0640c22faec6.mp3",
+        "at": "2026-12-30T17:42:05Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9753366/dfc60cd318143f82abac6bc718053ca9f9b04dab2350df61be43aa05ee373d76/3000.png",
+        "t": "فروشم دو برابر شد، ولی پول حقوق کارمندام رو ندارم!"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/330faee7-03b0-11f2-b2b1-0640c22faec6.mp3",
         "at": "2026-12-29T17:49:30Z",
@@ -95935,6 +95941,12 @@
     ],
     "recent": [
       {
+        "at": "2026-12-30T17:42:05Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9753366/dfc60cd318143f82abac6bc718053ca9f9b04dab2350df61be43aa05ee373d76/3000.png",
+        "link": "https://shenoto.com/album/podcast/1909765/فروشم دو برابر شد، ولی پول حقوق کارمندام رو ندارم!",
+        "title": "فروشم دو برابر شد، ولی پول حقوق کارمندام رو ندارم!"
+      },
+      {
         "at": "2026-12-29T17:49:30Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9747626/42eb4e04d08ef830305dadc0f2830408bc0bfe1e532b10cff6f532a1f5121ac9/3000.png",
         "link": "https://shenoto.com/album/podcast/1909315/تو صاحب کسب‌وکاری یا برای خودت شغل ساختی؟",
@@ -95945,12 +95957,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9747622/d7aab7f9c42659d00b4469747480750509698ebe43f3af8df2ef18984f014b96/3000.png",
         "link": "https://shenoto.com/album/podcast/1909314/چرا هرچی مدیر بزرگ‌تری می‌شی، کمتر حقیقت رو می‌شنوی؟",
         "title": "چرا هرچی مدیر بزرگ‌تری می‌شی، کمتر حقیقت رو می‌شنوی؟"
-      },
-      {
-        "at": "2026-12-29T17:48:39Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9747619/53a109e181b1ca8c864b040af128c8279dbae3a70a7d724d54b67312ad3b6acd/3000.png",
-        "link": "https://shenoto.com/album/podcast/1909313/نوکیا؛ غولی که آینده را دید، اما شکست خورد!",
-        "title": "نوکیا؛ غولی که آینده را دید، اما شکست خورد!"
       }
     ],
     "recent_30d": [
@@ -95965,7 +95971,7 @@
       0,
       0,
       0,
-      4
+      5
     ],
     "status": "active"
   },
@@ -151571,8 +151577,8 @@
       2,
       3,
       3,
-      2,
-      2
+      3,
+      1
     ],
     "status": "active"
   },
@@ -183218,7 +183224,7 @@
       }
     ],
     "recent_30d": [
-      6,
+      5,
       2,
       1,
       0,
@@ -183411,7 +183417,7 @@
     "avg_gap_days": 0.2,
     "avg_length": 20,
     "episodes": 1293,
-    "eps_365": 1019,
+    "eps_365": 1003,
     "eps_90": 0,
     "first_at": "2025-12-21",
     "first_year": 1404,
@@ -190462,21 +190468,27 @@
     "status": "active"
   },
   "the-spies-circle": {
-    "avg_gap_days": 7.7,
+    "avg_gap_days": 7.4,
     "avg_length": 22,
-    "episodes": 40,
-    "eps_365": 26,
-    "eps_90": 6,
+    "episodes": 41,
+    "eps_365": 27,
+    "eps_90": 7,
     "first_at": "2024-09-14",
     "first_year": 1403,
     "last": "1405/10/09",
-    "last_at": "2026-12-30T17:31:00Z",
-    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6808c9c462faec0e0aaf4b5c",
-    "last_title": "پیشگفتار : معرفی جاسوس میلیارد دلاری آمریکا در شوروی",
+    "last_at": "2026-12-30T17:38:00Z",
+    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6808caf83744a61721970cb0",
+    "last_title": "جاسوس میلیارد دلاری - بخش اول",
     "max_length": 49,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6808caf83744a61721970cb0/media.mp3",
+        "at": "2026-12-30T17:38:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745406418532-d5b94596-d80a-4e14-8c42-5c6fc93b9d5d.jpeg",
+        "t": "جاسوس میلیارد دلاری - بخش اول"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6808c9c462faec0e0aaf4b5c/media.mp3",
         "at": "2026-12-30T17:31:00Z",
@@ -190518,15 +190530,15 @@
         "at": "2026-09-19T13:30:00Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1789821757306-81d56f18-71b7-4c81-a8e0-d8d03484c228.jpeg",
         "t": "جان آنتونی واکر؛ پدری که خانواده‌اش را جاسوس کرد - بخش دوم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6aae49700a12e91774853270/media.mp3",
-        "at": "2026-09-19T12:30:00Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1789811617678-48674c9a-0888-4da4-9ee3-a790d2e6c9e6.jpeg",
-        "t": "جان آنتونی واکر؛ مردی که کلیدهای آمریکا را فروخت - بخش اول"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T17:38:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745406418532-d5b94596-d80a-4e14-8c42-5c6fc93b9d5d.jpeg",
+        "link": "https://shows.acast.com/the-spies-circle/episodes/6808caf83744a61721970cb0",
+        "title": "جاسوس میلیارد دلاری - بخش اول"
+      },
       {
         "at": "2026-12-30T17:31:00Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745406310163-211becbb-078e-4707-8250-e38e55b9d992.jpeg",
@@ -190538,12 +190550,6 @@
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1798530547522-5ade0f9d-961e-4ca1-8be5-6e82554383d7.jpeg",
         "link": "https://shows.acast.com/the-spies-circle/episodes/6b33660f112fc83e7fc41fac",
         "title": "اولگ گوردیفسکی؛ فرار از قلب کاگ‌ب - پایان فصل دوم"
-      },
-      {
-        "at": "2026-11-26T08:03:05Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1795678869987-6be68c39-2e95-4973-9124-151bce9533cd.jpeg",
-        "link": "https://shows.acast.com/the-spies-circle/episodes/6b07e7ba19eabcafe8ac853f",
-        "title": "واسیلی میتروخین : مردی که حافظهٔ کا گ‌ ب را دزدید"
       }
     ],
     "recent_30d": [
@@ -190558,7 +190564,7 @@
       4,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
