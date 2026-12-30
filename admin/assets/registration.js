@@ -63,14 +63,60 @@ function regDetectRss(text){
 }
 
 async function regInspect(){
- regStatus("در حال دریافت فرم و RSS…");reg$("#reg-generate").disabled=true;reg$("#reg-review").hidden=true;reg$("#reg-logo-area").hidden=false;
+ const requestedRss=reg$("#reg-rss").value.trim();
+ if(regFeed?.url&&regFeed.url!==requestedRss){
+  regImageBlob=null;
+  const preview=reg$("#reg-logo-preview");
+  if(preview?.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
+  if(preview){delete preview.dataset.objectUrl;preview.removeAttribute("src");}
+  const remove=reg$("#reg-logo-remove");if(remove)remove.hidden=true;
+  const info=reg$("#reg-logo-upload-status");if(info)info.textContent="برای فید جدید هنوز لوگویی انتخاب نشده است.";
+ }
+ regStatus("در حال دریافت فرم و RSS…");reg$("#reg-generate").disabled=true;reg$("#reg-review").hidden=true;
  try{
-  const d=await api("registration/inspect",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value})});regFeed=d.feed;regCategories=d.categories||[];
-  if(d.feed){reg$("#reg-rss").value=d.feed.url;const f=d.form?.front||{};reg$("#reg-comparison").innerHTML=regTextCard("عنوان در فرم",f.name_fa||f.title||"ثبت نشده")+regTextCard("عنوان در RSS",d.feed.title)+regTextCard("دسته در فرم",f.category||"انتخاب نشده")+regTextCard("میزبان در فرم",f.hosts||"ثبت نشده")+regTextCard("توضیح RSS",d.feed.description)+regTextCard("تعداد اپیزودهای RSS",String(d.feed.episodeCount))+regTextCard("آخرین اپیزود",d.feed.latest?.title||"");}
-  else reg$("#reg-comparison").innerHTML=regTextCard("RSS","آدرس RSS وارد نشده است.");
-  if(d.feed?.image&&!regImageBlob){reg$("#reg-logo-area").hidden=false;regStatus("فید خوانده شد؛ در حال دریافت لوگو…");try{const r=await fetch("/api/registration/logo?url="+encodeURIComponent(d.feed.image),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);}else regStatus("اطلاعات RSS خوانده شد؛ دریافت لوگو ممکن نشد.");}catch{regStatus("اطلاعات RSS خوانده شد؛ دریافت لوگو ممکن نشد.");}}
-  reg$("#reg-generate").disabled=!d.feed;regStatus("بررسی کامل شد. موتور پیش‌فرض از RSS استفاده می‌کند؛ برای کمک گرفتن از Gemini، گزینه‌ی آن را فعال کن.");
- }catch(e){regStatus(e.message);toast(e.message);}
+  const d=await api("registration/inspect",{method:"POST",body:JSON.stringify({rss:requestedRss,form:reg$("#reg-form").value})});
+  regFeed=d.feed;regCategories=d.categories||[];
+  if(d.feed){
+   reg$("#reg-rss").value=d.feed.url;
+   const form=d.form?.front||{},episodes=d.feed.episodes||[];
+   const diagnostics=d.feed.diagnostics||{};
+   const described=episodes.filter(x=>String(x.description||"").trim().length>=35).length;
+   const episodePreview=episodes.slice(0,6).map(ep=>{
+    const title=esc(ep.title||"بدون عنوان");
+    const description=String(ep.description||"").trim();
+    return '<div class="stat"><b>'+title+'</b><p>'+esc(description?description.slice(0,220)+(description.length>220?"…":""):"برای این قسمت توضیحی در RSS پیدا نشد.")+'</p></div>';
+   }).join("");
+   const readStatus=diagnostics.itemsFound===0?"هیچ قسمت RSS شناسایی نشد.":described===0?"قسمت‌ها شناسایی شدند، اما توضیحات آن‌ها استخراج نشد.":described+" قسمت دارای توضیح قابل استفاده از "+episodes.length+" قسمت دریافت‌شده.";
+   reg$("#reg-comparison").innerHTML=
+    regTextCard("عنوان در فرم",form.name_fa||form.title||"ثبت نشده")+
+    regTextCard("عنوان در RSS",d.feed.title)+
+    regTextCard("دسته در فرم",form.category||"انتخاب نشده")+
+    regTextCard("سازنده در فرم",form.creator||"ثبت نشده")+
+    regTextCard("سازنده در RSS",d.feed.author||"ثبت نشده")+
+    regTextCard("توضیح کانال RSS",d.feed.description)+
+    regTextCard("تعداد قسمت‌ها",String(d.feed.episodeCount))+
+    regTextCard("وضعیت استخراج توضیحات",readStatus)+
+    (episodePreview?'<div class="stat" style="grid-column:1/-1"><b>نمونه‌ی واقعی قسمت‌های دریافت‌شده از RSS</b><div class="grid2" style="margin-top:8px">'+episodePreview+'</div></div>':"");
+   if(d.feed.diagnostics?.itemsFound===0)regStatus("فید دریافت شد، اما هیچ قسمت RSS شناسایی نشد. آدرس فید و ساختار XML را بررسی کن.");
+   else if(described===0)regStatus("قسمت‌ها شناسایی شدند، اما توضیحات آن‌ها از RSS استخراج نشد. تولید متن غنی فعلاً ممکن نیست.");
+   else regStatus("RSS درست خوانده شد: "+readStatus);
+   if(d.feed.image&&!regImageBlob){
+    reg$("#reg-logo-area").hidden=false;
+    try{
+     const image=await fetch("/api/registration/logo?url="+encodeURIComponent(d.feed.image),{credentials:"include"});
+     if(image.ok){regImageBlob=await image.blob();await regPreviewLogo(regImageBlob);}
+     else regStatus(reg$("#reg-status").textContent+" لوگوی فید دریافت نشد؛ در صورت نیاز دستی بارگذاری کن.");
+    }catch{regStatus(reg$("#reg-status").textContent+" لوگوی فید دریافت نشد؛ در صورت نیاز دستی بارگذاری کن.");}
+   }
+   reg$("#reg-generate").disabled=false;
+  }else{
+   reg$("#reg-comparison").innerHTML=regTextCard("RSS","آدرس RSS وارد نشده است.");
+   regStatus("آدرس RSS وارد نشده است.");
+  }
+ }catch(e){
+  regFeed=null;reg$("#reg-generate").disabled=true;
+  regStatus(e.message);toast(e.message);
+ }
 }
 async function regPreviewLogo(blob){
  if(!blob||!String(blob.type||"").startsWith("image/"))throw Error("فایل انتخابی تصویر معتبر نیست.");
@@ -103,9 +149,9 @@ function regRemoveLogo(){
 async function regGenerate(){
  const useGemini=reg$("#reg-use-gemini")?.checked===true;
  regStatus(useGemini?"Gemini در حال ساخت پیش‌نویس است…":"در حال ساخت پیش‌نویس مستقیم از اطلاعات RSS…");reg$("#reg-generate").disabled=true;
- try{const d=await api(useGemini?"registration/generate":"registration/generate-rss",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value,feed:regFeed?.url===reg$("#reg-rss").value.trim()?regFeed:null,model:reg$("#reg-model")?.value||"",fallback:reg$("#reg-fallback")?.checked!==false})});const g=d.generated;regFeed=d.feed;regCategories=d.categories||regCategories;
+ try{const d=await api(useGemini?"registration/generate":"registration/generate-rss",{method:"POST",body:JSON.stringify({rss:reg$("#reg-rss").value.trim(),form:reg$("#reg-form").value,feed:regFeed?.url===reg$("#reg-rss").value.trim()?regFeed:null,hasLogo:!!regImageBlob,model:reg$("#reg-model")?.value||"",fallback:reg$("#reg-fallback")?.checked!==false})});const g=d.generated;regFeed=d.feed;regCategories=d.categories||regCategories;
   reg$("#reg-slug").value=g.slug||"";reg$("#reg-subs").value=(g.subcategories||[]).join(", ");reg$("#reg-markdown").value=g.markdown||"";reg$("#reg-review-notes").textContent=(g.review_notes||[]).join(" • ")||"نکته‌ای گزارش نشده است؛ با این حال همه‌ی اطلاعات و لینک‌ها را بررسی کن.";
-  reg$("#reg-category").innerHTML=regCategories.map(c=>'<option value="'+esc(c.name)+'">'+esc(c.name)+'</option>').join("");reg$("#reg-category").value=g.category||"";
+  reg$("#reg-category").innerHTML='<option value="">انتخاب دسته‌بندی</option>'+regCategories.map(c=>'<option value="'+esc(c.name)+'">'+esc(c.name)+'</option>').join("");reg$("#reg-category").value=g.category||"";
   reg$("#reg-review").hidden=false;reg$("#reg-review").scrollIntoView({behavior:"smooth",block:"start"});regStatus("پیش‌نویس ساخته شد با "+(d.modelUsed||"موتور انتخابی")+". متن، دسته‌بندی، لینک‌ها و حریم خصوصی را بررسی کن.");
  }catch(e){regStatus(e.message);toast(e.message);}finally{reg$("#reg-generate").disabled=false;}
 }
