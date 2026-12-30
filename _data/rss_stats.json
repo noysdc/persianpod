@@ -66943,8 +66943,8 @@
       3,
       2,
       3,
-      3,
-      5
+      4,
+      4
     ],
     "status": "active"
   },
@@ -148769,8 +148769,8 @@
       0,
       0,
       0,
-      10,
-      9,
+      11,
+      8,
       8
     ],
     "status": "active"
@@ -154304,21 +154304,27 @@
     "status": "stopped"
   },
   "radio-nbshth": {
-    "avg_gap_days": 46.3,
-    "avg_length": 54,
-    "episodes": 67,
-    "eps_365": 8,
-    "eps_90": 2,
+    "avg_gap_days": 45.5,
+    "avg_length": 52,
+    "episodes": 68,
+    "eps_365": 9,
+    "eps_90": 3,
     "first_at": "2019-04-21",
     "first_year": 1398,
-    "last": "1405/08/30",
-    "last_at": "2026-11-21T04:27:42Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3sp26b",
-    "last_title": "مصاحبه آرش دبستانی با پرتو نوری‌علا",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T09:04:26Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3vd6su",
+    "last_title": "مصاحبه آرش دبستانی با بلقیس سلیمانی",
     "max_length": 148,
     "median_length": 62,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://anchor.fm/s/322131a8/podcast/play/132602206/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fe041a792-29bf-0a6a-4767-bb298935a973.mp3",
+        "at": "2026-12-30T09:04:26Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/8310362/8310362-1798621190356-9a7a45f7ae8868.jpg",
+        "t": "مصاحبه آرش دبستانی با بلقیس سلیمانی"
+      },
       {
         "a": "https://anchor.fm/s/322131a8/podcast/play/129844875/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F437272386-44100-2-745f15a3c65c7.m4a",
         "at": "2026-11-21T04:27:42Z",
@@ -154353,14 +154359,15 @@
         "a": "https://anchor.fm/s/322131a8/podcast/play/114890052/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-2%2F417281251-44100-2-2cfcd7b49b21d.m4a",
         "at": "2026-02-02T02:11:45Z",
         "t": "اگه خون دیدی بنویس"
-      },
-      {
-        "a": "https://anchor.fm/s/322131a8/podcast/play/113317896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-31%2F8ec253e7-71ec-152a-4b82-7bec0260b2aa.mp3",
-        "at": "2025-12-31T05:21:42Z",
-        "t": "مصاحبه آرش دبستانی با بی‌تا ملکوتی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T09:04:26Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/8310362/8310362-1798621190356-9a7a45f7ae8868.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3vd6su",
+        "title": "مصاحبه آرش دبستانی با بلقیس سلیمانی"
+      },
       {
         "at": "2026-11-21T04:27:42Z",
         "link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3sp26b",
@@ -154370,11 +154377,6 @@
         "at": "2026-10-22T01:25:17Z",
         "link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3qsm78",
         "title": "مصاحبه‌ی آرش دبستانی با مهناز عطارها"
-      },
-      {
-        "at": "2026-09-20T03:16:50Z",
-        "link": "https://podcasters.spotify.com/pod/show/arash-dabestani/episodes/ep-e3p45ej",
-        "title": "مصاحبه‌ی آرش دبستانی با فرشته احمدی"
       }
     ],
     "recent_30d": [
@@ -154389,7 +154391,7 @@
       1,
       1,
       1,
-      0
+      1
     ],
     "status": "active"
   },
