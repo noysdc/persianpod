@@ -66042,8 +66042,8 @@
     "status": "stopped"
   },
   "jzbaz": {
-    "avg_length": 44,
-    "episodes": 5,
+    "avg_length": 40,
+    "episodes": 4,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2021-07-02",
@@ -66053,7 +66053,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/jazzbuzz/episodes/ep-e39c7gs",
     "last_title": "اطلاعیه جزباز",
     "max_length": 80,
-    "median_length": 55,
+    "median_length": 37,
     "min_length": 5,
     "play": [
       {
@@ -66073,12 +66073,6 @@
         "at": "2021-07-29T18:30:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/4181636/4181636-1627550546951-d8b279f3ee90f.jpg",
         "t": "JazzBuzz 05: St. Louis Blues"
-      },
-      {
-        "a": "https://anchor.fm/s/19854210/podcast/play/37645793/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-22%2Fd0380585-7550-f861-4a26-4128070c235d.mp3",
-        "at": "2021-07-22T18:30:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_episode/4181636/4181636-1626952129260-94a407c8e1ddc.jpg",
-        "t": "JazzBuzz 04: Mood Indigo"
       },
       {
         "a": "https://anchor.fm/s/19854210/podcast/play/36566896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-6-2%2Ffc777a74-29c5-3851-3039-8917fa15e65e.mp3",
@@ -163345,7 +163339,7 @@
   "radiogik-radiogeek": {
     "avg_gap_days": 3.6,
     "avg_length": 23,
-    "episodes": 231,
+    "episodes": 229,
     "eps_365": 66,
     "eps_90": 8,
     "first_at": "2012-03-21",
