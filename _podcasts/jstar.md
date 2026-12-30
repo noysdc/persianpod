@@ -26,10 +26,9 @@ published: true
 پادکستی برای نگاه به جنبه‌های مختلف توسعه در ایران در این پادکست، گفت‌وگوهایی که به جنبه‌های مختلفی از توسعه در ایران می‌پردازد، منتشر می‌شوند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [ویژه شمس](https://omny.fm/shows/program-43c62ad3-f7b9-407d-9016-843d0e899797/613b0a4b-b85b-4c7d-9ffc-b39a00730a5a){:target="_blank" rel="noopener"}
-- [علیرضا بهتویی: میهن‌دوستی دموکراتیک](https://jostar.podbean.com/){:target="_blank" rel="noopener"}
-- [علی میرسپاسی (۲): بانیان ضد روشنگری ایران](https://jostar.podbean.com/){:target="_blank" rel="noopener"}
+- [مانیفست شکست روشنفکران](https://www.audiya.pub/episode/cmw2soo9r005akz08qn1bhssy){:target="_blank" rel="noopener"}
+- [گفت‌وگوی احمد غلامی با کوروش مرشد و محمدحسین عمادی | استراتژی توسعه؛ صنعت یا کشاورزی](https://www.audiya.pub/episode/cmv1j8lt401csl404yja6xfx9){:target="_blank" rel="noopener"}
+- [گفت‌وگوی احمد غلامی با کوروش مرشد | دو خرافه ضد علم](https://www.audiya.pub/episode/cmv1j806900ykl404oqxk3hyp){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 Radiokooch began in Toronto! Providing accurate and unbiased information about Canada after 8 years of living in the country. In 2020, I immigrated from Canada to Luxembourg 🇱🇺 and spent 6 months in Valencia, Spain 🇪🇸 during my studies through the Erasmus program. Now, I reside in Amsterdam 🇳🇱, where I discuss immigration experiences and interview fellow immigrants. 🌍✨ رادیو کوچ 🎙️ از تورنتو شروع شد! با ایده‌ی دادن اطلاعات درست و دور از اغراق 📚🌍 راجع به کانادا 🇨🇦 بعد از 8 سال زندگی در این کشور. سال 2020 تصمیم گرفتم از کانادا به لوکزامبورگ 🇱🇺 مهاجرت کنم و در حین خواندن فوق از طر
 
 ## تازه‌ترین قسمت‌ها
-
-- [پروین - از آمریکا تا هلند](https://podcasters.spotify.com/pod/show/nazanin-mirsharifi/episodes/--e24aa4l){:target="_blank" rel="noopener"}
 - [شیرین - پذیرش از کالج در کانادا](https://podcasters.spotify.com/pod/show/radiokooch/episodes/--e24a1i6){:target="_blank" rel="noopener"}
 - [شیوا از امریکا - فاند گرفتن مقطع فوق](https://podcasters.spotify.com/pod/show/radiokooch/episodes/--e21m2fn){:target="_blank" rel="noopener"}
+- [پویا - از کانادا به ایران](https://podcasters.spotify.com/pod/show/radiokooch/episodes/--e16ounp){:target="_blank" rel="noopener"}
 
 ---
 

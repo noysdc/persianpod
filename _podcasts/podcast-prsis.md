@@ -26,10 +26,9 @@ published: true
 پادکست پرسیس بر اساس اصل “حقیقت گویی” به بررسی مسائل روزمره‌ی اجتماعی، سیاسی، فرهنگی، اقتصادی، ورزشی، و هنری ایران و جهان میپردازد. پادکست پرسیس جریان فکری مشخصی را دنبال نمی‌کند، به جغرافیا خاصی مومن نیست، و سرفصل هر اپیزود بر اساس اهمیت موضوع در زمان ضبط و صرفا علاقه و کنجکاوی مخاطبان و مجریان پادکست انتخاب می‌شود. پرسیس فضایی است برای غرق شدن در گستره‌ی بی‌نهایت شگفتی‌های زمین. فضایی برای پرسیدن، آموختن، مطالبه‌گری، و الهام گرفتن از همه‌ی آنچه که خوب است. این پادکست فقط و فقط با انگیزه‌ی مسئولیت شهروندی بنیانگذاران مجموعه‌ی‌ پرسیس کلید خورده و هیچ انگیزه یا هدف مالی‌ای را دنبال نمی‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [S01E16: The Mystery of Aliens - معمای بیگانگان](https://podcasters.spotify.com/pod/show/persispodcast/episodes/S01E16-The-Mystery-of-Aliens---e2e3mjt){:target="_blank" rel="noopener"}
-- [S01E15: How do habits form? - عادت ها چگونه شکل میگیرند؟](https://podcasters.spotify.com/pod/show/persispodcast/episodes/S01E15-How-do-habits-form----e2cglv8){:target="_blank" rel="noopener"}
+- [S01E17 سقط جنین: کاربردی واضح برای منطقی مبهم](https://podcasters.spotify.com/pod/show/persispodcast/episodes/S01E17-e2mmou4){:target="_blank" rel="noopener"}
 - [S01E14: Lucid Dreams-خوابم یا بیدارم](https://podcasters.spotify.com/pod/show/persispodcast/episodes/S01E14-Lucid-Dreams--e29khf8){:target="_blank" rel="noopener"}
+- [S01E13: Dopamine's Game - بازی دوپامین؛ خوشحالی‌هایم را پس بده](https://podcasters.spotify.com/pod/show/persispodcast/episodes/S01E13-Dopamines-Game---e28cmtl){:target="_blank" rel="noopener"}
 
 ---
 

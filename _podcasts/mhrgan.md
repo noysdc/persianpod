@@ -26,10 +26,9 @@ published: true
 برای مشاهیر ایران؛ مردان و زنان اثرگذار این سرزمین؛ کاری از پریسا زندیه؛ با فیلترشکن دانلود کنید لینک حمایت مالی: https://hamibash.com/mehregan
 
 ## تازه‌ترین قسمت‌ها
-
-- [شماره‌یازدهم: ارباب‌ جمشید جمشیدیان](https://podcasters.spotify.com/pod/show/mehreganpodcast/episodes/ep-e2je7jh){:target="_blank" rel="noopener"}
 - [شماره‌دهم: ژینوس نعمت‌محمودی](https://podcasters.spotify.com/pod/show/mehreganpodcast/episodes/ep-e28r1hc){:target="_blank" rel="noopener"}
 - [شماره‌نهم: دکتر آرسن میناسیان](https://podcasters.spotify.com/pod/show/mehreganpodcast/episodes/ep-e261cs1){:target="_blank" rel="noopener"}
+- [شماره هفتم(۲): میرزا حسن رشدیه](https://podcasters.spotify.com/pod/show/mehreganpodcast/episodes/ep-e1t9ml7){:target="_blank" rel="noopener"}
 
 ---
 

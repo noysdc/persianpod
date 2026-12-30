@@ -27,10 +27,9 @@ published: true
 آنسوی آینه، اثر نویسنده شهیر آلمانی، کرستن بویه، که با کوشش دوستان فرهنگی به فارسی برگردانده شده و در چهارده قسمت بصورت نمایشنامه رادیویی در آمده است.داستانی دلنشین و هیجان انگیز درباره شجاعت و این که چگونه همه می توانند با تلاش و فداکاری، علی رغم ترس ها و سختی ها با وظایف خود رشد کنند.از ابتدای فروردین ماه 1402 هر شب ساعت 21 به وقت تهران به ترتیب یک قسمت از این مجموعه چهارده قسمتی در کانال واتساپی و تلگرامی "آنسوی آینه" منتشر می شود. شما را به شنیدن آن دعوت می کنیم.
 
 ## تازه‌ترین قسمت‌ها
-
-- [آنسوی آینه قسمت چهاردهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-03T09_00_00-07_00){:target="_blank" rel="noopener"}
-- [آنسوی آینه قسمت سیزدهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-02T09_00_00-07_00){:target="_blank" rel="noopener"}
-- [آنسوی آینه قسمت دوازدهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-01T09_00_00-07_00){:target="_blank" rel="noopener"}
+- [Episode 14: آنسوی آینه قسمت چهاردهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-03T09_00_00-07_00){:target="_blank" rel="noopener"}
+- [Episode 13: آنسوی آینه قسمت سیزدهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-02T09_00_00-07_00){:target="_blank" rel="noopener"}
+- [Episode 12: آنسوی آینه قسمت دوازدهم](https://www.podomatic.com/podcasts/aan-sooye-ayeneh/episodes/2023-04-01T09_00_00-07_00){:target="_blank" rel="noopener"}
 
 ---
 

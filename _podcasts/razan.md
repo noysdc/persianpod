@@ -25,7 +25,6 @@ published: true
 پادکست رازان (نام اصیل ایرانی به معنی اسرار و رازآلود) داستان‌هایی از رازهای پنهان و کمتر شناخته‌شده را روایت می‌کند. اگر شما هم مثل من کنجکاوید و به دنبال کشف ناشناخته های دنیای اطرافتان هستید، رازان شما را به سفری جذاب در دل این رازها می‌بردفصل اول - مشاغل کمتر شناخته شدهدرپادگیر های مختلف از اینجا گوش بدید: https://zil.ink/razanpodcastاینستاگرام رازان: Razan.Podcastایمیل رازان: razanpodcast@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ویژه چهارم - فلورانس: پایان یک دیکتاتور](https://shows.acast.com/razanpodcast/episodes/69811eed4b12c3dd73fec801){:target="_blank" rel="noopener"}
 - [قسمت دهم - طراح صدای خودرو](https://shows.acast.com/razanpodcast/episodes/6912aebccb5f8761fb8d797c){:target="_blank" rel="noopener"}
 - [قسمت ویژه سوم - ذهن قوی](https://shows.acast.com/razanpodcast/episodes/6855c3604dd392b0fb187324){:target="_blank" rel="noopener"}

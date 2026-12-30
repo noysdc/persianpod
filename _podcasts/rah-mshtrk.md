@@ -27,7 +27,6 @@ published: true
 آیا در فکر انتخاب همسر و ازدواج هستید؟! و یا اینکه تازه ازدواج کردید؟ یا به فکر این هستید که فرزند شما به سن ازدواج رسیده و باید اقدام به انتخاب شریک زندگی کند؟ پس حتما با مجموعه برنامه “راه مشترک” همراه باشید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت 14](https://share.transistor.fm/s/78fc04d5){:target="_blank" rel="noopener"}
 - [قسمت 13](https://share.transistor.fm/s/1a4d52c5){:target="_blank" rel="noopener"}
 - [قسمت 12](https://share.transistor.fm/s/773f2221){:target="_blank" rel="noopener"}

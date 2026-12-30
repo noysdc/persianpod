@@ -26,7 +26,6 @@ published: true
 گلچینی از بهترین شنیدنی ها درباره زندگی و بهبود فردی
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست نمو - قسمت 14 : زندانی به نام خوشنامی](https://podcasters.spotify.com/pod/show/mohambar/episodes/---14-e2d25tn){:target="_blank" rel="noopener"}
 - [پاد کست نمو- قسمت13 : نکته های طلایی حل مسئله](https://podcasters.spotify.com/pod/show/mohambar/episodes/--13-e2at9ef){:target="_blank" rel="noopener"}
 - [پادکست نمو- قسمت 12: ارتباط دوست داشتن خود و بهبود زندگی](https://podcasters.spotify.com/pod/show/mohambar/episodes/---12-e23b196){:target="_blank" rel="noopener"}

@@ -27,10 +27,9 @@ published: true
 تراوش های ذهن من که هر چیزی میتونه باشه...هرچیزی
 
 ## تازه‌ترین قسمت‌ها
-
-- [14.دوران نیست(قسمت پایانی)](https://shenoto.com/album/podcast/288343/14.%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%D9%86%DB%8C%D8%B3%D8%AA(%D9%82%D8%B3%D9%85%D8%AA%20%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C)){:target="_blank" rel="noopener"}
-- [13.دوران نیست(قسمت دوم)](https://shenoto.com/album/podcast/279287/13.%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%D9%86%DB%8C%D8%B3%D8%AA(%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%88%D9%85)){:target="_blank" rel="noopener"}
-- [12.دوران نیست(قسمت اول)](https://shenoto.com/album/podcast/274106/12.%D8%AF%D9%88%D8%B1%D8%A7%D9%86%20%D9%86%DB%8C%D8%B3%D8%AA(%D9%82%D8%B3%D9%85%D8%AA%20%D8%A7%D9%88%D9%84)){:target="_blank" rel="noopener"}
+- [19.زیبای خفته و هواپیما](https://shenoto.com/album/podcast/1880876/19.%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%20%D8%AE%D9%81%D8%AA%D9%87%20%D9%88%20%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7){:target="_blank" rel="noopener"}
+- [18.جای امنِ کثافت](https://shenoto.com/album/podcast/1878090/18.%D8%AC%D8%A7%DB%8C%20%D8%A7%D9%85%D9%86%D9%90%20%DA%A9%D8%AB%D8%A7%D9%81%D8%AA){:target="_blank" rel="noopener"}
+- [17.ویولن روتچیلد](https://shenoto.com/album/podcast/1873647/17.%D9%88%DB%8C%D9%88%D9%84%D9%86%20%D8%B1%D9%88%D8%AA%DA%86%DB%8C%D9%84%D8%AF){:target="_blank" rel="noopener"}
 
 ---
 
