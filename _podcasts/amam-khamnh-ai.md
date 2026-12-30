@@ -23,10 +23,9 @@ published: true
 # امام خامنه ای
 
 ## تازه‌ترین قسمت‌ها
-
-- [امام خامنه ای/ دین حداقلی نداریم..](http://www.asr-entezar.ir/archives/40936){:target="_blank" rel="noopener"}
-- [کلیپ صوتی/ دختران فاطمی](http://www.asr-entezar.ir/archives/40706){:target="_blank" rel="noopener"}
-- [صوت و فیلم/ بیانات بسیار مهم رهبر انقلاب درباره بیانیه‌ی هسته‌ای سوئیس](http://www.asr-entezar.ir/archives/40676){:target="_blank" rel="noopener"}
+- [۴ تصویر از شهید امام سید علی خامنه ای](https://www.asr-entezar.ir/archives/76784){:target="_blank" rel="noopener"}
+- [فایل لایه باز تصویر امام خامنه ای مدظله العالی/ارسال شده توسط کاربران](https://www.asr-entezar.ir/archives/76167){:target="_blank" rel="noopener"}
+- [فایل لایه باز تصویر امام خامنه ای (مدظله العالی)](https://www.asr-entezar.ir/archives/72962){:target="_blank" rel="noopener"}
 
 ---
 

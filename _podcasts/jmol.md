@@ -26,10 +26,9 @@ published: true
 دنیایی که در آن همه چیز جمولی است.
 
 ## تازه‌ترین قسمت‌ها
-
-- جمول - اپیزود هفتم - When Harry met Sally
-- جمول - اپیزود ششم - In Bruges
-- جمولک ششم - قضاوت آخر
+- [جمول - اپیزود هفتم - When Harry met Sally](https://s3.castbox.fm/e5/31/19/ad795b469c8d6af4c85008c549.mp3){:target="_blank" rel="noopener"}
+- [جمول - اپیزود ششم - In Bruges](https://s3.castbox.fm/34/c7/fe/43dd974677965190f7e724ea99.mp3){:target="_blank" rel="noopener"}
+- [جمولک ششم - قضاوت آخر](https://s3.castbox.fm/d1/26/a7/23dcd2416bb6ac9d12a05e1528.mp3){:target="_blank" rel="noopener"}
 
 ---
 

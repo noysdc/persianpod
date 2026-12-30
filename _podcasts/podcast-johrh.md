@@ -27,7 +27,6 @@ published: true
 پیدا کردن کتاب های قدیمی و چاپ اصلی و کمیاب کار سختیه ، ولی اینجا میتونی به راحتی تو هر اپیزود جوهره ی یک کتاب کمیاب و جذاب رو بشنوید .
 
 ## تازه‌ترین قسمت‌ها
-
 - [زندگی مارتین لوتر پدر اصلاحات دینی](https://shenoto.com/album/podcast/946022/%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%20%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86%20%D9%84%D9%88%D8%AA%D8%B1%20%D9%BE%D8%AF%D8%B1%20%D8%A7%D8%B5%D9%84%D8%A7%D8%AD%D8%A7%D8%AA%20%D8%AF%DB%8C%D9%86%DB%8C){:target="_blank" rel="noopener"}
 - [سرزمین و مردم سوئیس _ قسمت پایانی](https://shenoto.com/album/podcast/448176/%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86%20%D9%88%20%D9%85%D8%B1%D8%AF%D9%85%20%D8%B3%D9%88%D8%A6%DB%8C%D8%B3%20_%20%D9%82%D8%B3%D9%85%D8%AA%20%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C){:target="_blank" rel="noopener"}
 - [سرزمین و مردم سوئیس _ قسمت دوم](https://shenoto.com/album/podcast/417550/%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86%20%D9%88%20%D9%85%D8%B1%D8%AF%D9%85%20%D8%B3%D9%88%D8%A6%DB%8C%D8%B3%20_%20%D9%82%D8%B3%D9%85%D8%AA%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 داستان یا داستان طوری‌های نویسندگان گم نام و معمولی را پادکست چهل تیکه بشنوید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۵ – داستان سرزمین بله‌گویان](https://share.transistor.fm/s/0cedc263){:target="_blank" rel="noopener"}
 - [قسمت ۱۴ – دو داستان](https://share.transistor.fm/s/ae0eefa9){:target="_blank" rel="noopener"}
 - [قسمت ۱۳ – داستان تابستان چند سال پیش (بخش ۳)](https://share.transistor.fm/s/90f1beef){:target="_blank" rel="noopener"}

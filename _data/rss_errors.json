@@ -119,6 +119,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://bedone.marz.podineh.com/feed.xml"
   },
+  "bh-toan-ghhoh": {
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://tehranpodcast.ir/category/betavaneghahve/feed/"
+  },
   "bi-ktabi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.omnycontent.com/d/playlist/05c002e0-37f2-42b5-a34d-b38c00523ad5/12e44c63-9a75-4e44-9ea3-b429015c2aa8/5b386722-7baf-4d05-9dc7-b429015c2ab4/podcast.rss"
@@ -228,7 +232,7 @@
     "rss": "https://rss.castbox.fm/everest/a25cc138dab341c591b93a34164460a4.xml"
   },
   "hnr-jng": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -320,7 +324,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -352,7 +356,7 @@
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
   "mjlh-aintrnti-tnasb-andam": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://podcaster.namlik.me/rss/42"
   },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
@@ -403,6 +407,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/podnameh/feed/"
   },
+  "paigah-bzrg-ghraani-th": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
+    "rss": "http://tahaquran.ir/feed/"
+  },
   "piadh-ro": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/piadero"
@@ -414,6 +422,10 @@
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
+  },
+  "podcast-bi-nam": {
+    "error": "ParseError: junk after document element: line 2, column 0",
+    "rss": "https://feeds.feedburner.com/binamcast/IVXV"
   },
   "podcast-farsi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -476,7 +488,7 @@
     "rss": "https://webmasterplus.ir/feed/"
   },
   "podcast-radio-traolkst": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/118"
   },
   "podcast-rahbr": {
@@ -564,7 +576,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {

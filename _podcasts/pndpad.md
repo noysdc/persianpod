@@ -26,7 +26,6 @@ published: true
 اسم این سری از پادکست های ما پندپاد هست که در هر اپیزود یکی از داستان های آثار گرانقدري از ادبيات فارسي مثلا گلستان سعدي بوستان سعدي كليله و دمنه مرزبان نامه قابوس نامه و جوامع الحكايات رو براتون بازگو میکنیم برای گوش کردن به دیگر کار های ما به سایت ما رجوع کنید Chizpod.com همچنین ما را در توییتر، اینستاگرام و تلگرام دنبال کنید و با #چیزپاد با ما در ارتباط twitter.com/chizpod instagram.com/chizpod telegram.me/chizpod
 
 ## تازه‌ترین قسمت‌ها
-
 - [کلیله و دمنه - سگ طمع کار](https://podcasters.spotify.com/pod/show/chizpod/episodes/--enmd03){:target="_blank" rel="noopener"}
 - [کلیله و دمنه - روباه و تبل](https://podcasters.spotify.com/pod/show/chizpod/episodes/--enmcmn){:target="_blank" rel="noopener"}
 - [کلیله و دمنه - چاه و اژدها](https://podcasters.spotify.com/pod/show/chizpod/episodes/--eigf2i){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 خاطره ها و موضوعات ناگهانی زندگی من Random memories and topics of my life
 
 ## تازه‌ترین قسمت‌ها
-
 - [زندگی بی مقدمه قسمت ۱۴ (آخر)](https://podcasters.spotify.com/pod/show/pic-asd/episodes/ep-e3d1gtj){:target="_blank" rel="noopener"}
 - [زندگی بی مقدمه قسمت ۱۳](https://podcasters.spotify.com/pod/show/pic-asd/episodes/ep-e3b2lhj){:target="_blank" rel="noopener"}
 - [زندگی بی مقدمه قسمت ۱۲](https://podcasters.spotify.com/pod/show/pic-asd/episodes/ep-e39sth5){:target="_blank" rel="noopener"}
