@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0c10">
+<title>NOYS نویز · میز زیرنویس فارسی</title>
+<style>
+@font-face{
+  font-family:'Vazirmatn';
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+  src:url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn[wght].woff2') format('woff2-variations'),
+      url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2') format('woff2');
+}
+:root{
+  --bg:#0a0c10;
+  --glass-bg:rgba(255,255,255,.07);
+  --glass-border:rgba(255,255,255,.18);
+  --glass-shadow:0 8px 32px rgba(0,0,0,.45);
+  --text:#f0f4f8;
+  --muted:#8b9aab;
+  --accent:#fff200;
+  --accent-text:#111;
+  --accent-2:#68c49b;
+  --danger:#ff8a7a;
+  --panel-radius:22px;
+  --input-bg:rgba(0,0,0,.35);
+  --input-border:rgba(255,255,255,.14);
+  --btn-bg:rgba(0,0,0,.35);
+  --btn-border:rgba(255,255,255,.14);
+  --btn-text:#f0f4f8;
+}
+[data-theme="light"]{
+  --bg:#eef2f6;
+  --glass-bg:rgba(255,255,255,.92);
+  --glass-border:rgba(0,0,0,.14);
+  --glass-shadow:0 6px 24px rgba(0,0,0,.14);
+  --text:#111827;
+  --muted:#4b5563;
+  --accent:#fff200;
+  --accent-text:#111;
+  --accent-2:#1f8a5e;
+  --danger:#c0392b;
+  --input-bg:#ffffff;
+  --input-border:#9ca3af;
+  --btn-bg:#ffffff;
+  --btn-border:#9ca3af;
+  --btn-text:#111827;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Vazirmatn',Tahoma,Arial,sans-serif!important;
+  font-size:14px;
+  line-height:1.9;
+  min-height:100vh;
+  transition:background .35s,color .35s;
+  -webkit-text-size-adjust:100%;
+  font-feature-settings:"ss01","ss02";
+}
+#noys-shell, #noys-shell *{
+  font-family:'Vazirmatn',Tahoma,Arial,sans-serif!important;
+}
+body::before{
+  content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 10%, rgba(255,242,0,.10), transparent),
+    radial-gradient(ellipse 50% 60% at 85% 85%, rgba(104,196,155,.10), transparent),
+    radial-gradient(ellipse 40% 40% at 50% 50%, rgba(100,140,200,.06), transparent);
+}
+[data-theme="light"] body::before{
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 10%, rgba(255,242,0,.22), transparent),
+    radial-gradient(ellipse 50% 60% at 85% 85%, rgba(31,138,94,.14), transparent),
+    radial-gradient(ellipse 40% 40% at 50% 50%, rgba(100,140,200,.08), transparent);
+}
+#noys-shell{max-width:1120px;margin:auto;padding:24px 16px 56px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+.glass{
+  background:var(--glass-bg);
+  backdrop-filter:blur(22px) saturate(180%);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid var(--glass-border);
+  border-radius:var(--panel-radius);
+  box-shadow:var(--glass-shadow),
+    inset 0 1px 0 rgba(255,255,255,.28),
+    inset 0 -1px 0 rgba(0,0,0,.08);
+  transition:background .35s,border-color .35s,box-shadow .35s;
+}
+[data-theme="light"] .glass{
+  box-shadow:var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.95);
+}
+header{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:16px;margin-bottom:22px;flex-wrap:wrap;
+}
+.brand-line{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.brand-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+/* ===== قفل رنگ زرد برای همه نوشته‌های برند ===== */
+#noys-shell .tag,
+#noys-shell .tag-en,
+#noys-shell .footer-brand,
+#noys-shell .footer-sep,
+#noys-shell footer,
+#noys-shell footer *,
+#noys-shell header .tag,
+#noys-shell header .tag-en{
+  color:#fff200!important;
+  text-decoration:none!important;
+}
+#noys-shell .tag-en{opacity:.9}
+#noys-shell footer .footer-sub{color:var(--muted)!important}
+#noys-shell footer .footer-brand{color:#fff200!important}
+h1{font-size:24px;margin:2px 0 0;color:var(--text)!important;font-weight:700}
+header p{margin:4px 0 0;color:var(--muted)!important;font-size:13px}
+.header-actions{display:flex;gap:8px;align-items:center}
+.theme-toggle{
+  width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--glass-border)!important;
+  background:var(--glass-bg)!important;backdrop-filter:blur(12px);
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:18px;color:var(--text)!important;transition:all .25s;
+}
+.theme-toggle:hover{border-color:var(--accent)!important;transform:scale(1.05)}
+.panel{padding:18px;margin:14px 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+/* ===== قفل کامل استایل دکمه‌ها ===== */
+#noys-shell button,
+#noys-shell .noys-btn,
+button.noys-btn{
+  border:1px solid var(--btn-border)!important;
+  background:var(--btn-bg)!important;
+  color:var(--btn-text)!important;
+  border-radius:12px!important;padding:9px 15px!important;
+  font:inherit;cursor:pointer;transition:all .2s;
+}
+#noys-shell button:hover:not(:disabled){
+  border-color:var(--accent)!important;transform:translateY(-1px);
+}
+#noys-shell button:active:not(:disabled){transform:translateY(0) scale(.98)}
+#noys-shell button.primary{
+  background:#fff200!important;border-color:#fff200!important;
+  color:#111!important;font-weight:700!important;
+}
+#noys-shell button.primary:hover:not(:disabled){
+  filter:brightness(1.06);
+  box-shadow:0 0 18px rgba(255,242,0,.35)!important;
+}
+#noys-shell button:disabled{opacity:.4;cursor:not-allowed;transform:none}
+#noys-shell button.danger{border-color:var(--danger)!important;color:var(--danger)!important;background:var(--btn-bg)!important}
+#noys-shell button.danger:hover:not(:disabled){background:rgba(255,138,122,.14)!important}
+input,select,textarea{
+  background:var(--input-bg)!important;color:var(--text)!important;
+  border:1px solid var(--input-border)!important;border-radius:10px!important;
+  padding:9px 12px!important;font:inherit;max-width:100%;transition:border-color .2s;
+}
+input:focus,textarea:focus,select:focus{
+  outline:none;border-color:var(--accent)!important;
+  box-shadow:0 0 0 3px rgba(255,242,0,.18)!important;
+}
+textarea{width:100%;min-height:120px;direction:rtl;resize:vertical;line-height:2}
+label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6px;font-weight:500}
+#noys-status{color:var(--muted);font-size:12px;margin-top:12px;min-height:22px}
+#noys-status.good{color:var(--accent-2)}
+#noys-status.bad{color:var(--danger)}
+#noys-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+#noys-output{display:grid;grid-template-columns:1fr;gap:12px}
+.noys-out{
+  background:var(--input-bg)!important;border:1px solid var(--input-border)!important;
+  border-radius:14px!important;padding:14px!important;min-height:200px;
+  white-space:pre-wrap;overflow:auto;direction:rtl;width:100%;
+  font:inherit;line-height:2;color:var(--text)!important;
+}
+.noys-out.en{direction:ltr;text-align:left}
+.small{color:var(--muted)!important;font-size:11px}
+/* حالت روز — بازنویسی کامل با !important */
+[data-theme="light"] .panel{background:#ffffff!important;border-color:#d1d5db!important}
+[data-theme="light"] .noys-out,
+[data-theme="light"] #noys-original #out{
+  background:#ffffff!important;
+  border-color:#9ca3af!important;
+  color:#111827!important;
+}
+[data-theme="light"] #noys-shell button,
+[data-theme="light"] #noys-shell .noys-btn{
+  background:#ffffff!important;
+  border-color:#9ca3af!important;
+  color:#111827!important;
+}
+[data-theme="light"] #noys-shell button.primary{
+  background:#fff200!important;
+  border-color:#d4c800!important;
+  color:#111!important;
+}
+[data-theme="light"] #noys-shell button.danger{
+  border-color:#c0392b!important;
+  color:#c0392b!important;
+  background:#ffffff!important;
+}
+[data-theme="light"] input,
+[data-theme="light"] select,
+[data-theme="light"] textarea{
+  background:#ffffff!important;
+  border-color:#9ca3af!important;
+  color:#111827!important;
+}
+[data-theme="light"] .theme-toggle{
+  background:#ffffff!important;
+  border-color:#9ca3af!important;
+  color:#111827!important;
+}
+/* TinyASR — ایزوله کامل داخل #noys-original */
+#noys-original{margin-top:16px}
+#noys-original main{max-width:none!important;padding:0!important;background:transparent!important}
+#noys-original h1,#noys-original .sub{display:none!important}
+#noys-original #out{
+  max-height:55vh!important;min-height:180px!important;
+  background:var(--input-bg)!important;color:var(--text)!important;
+  border:1px solid var(--input-border)!important;border-radius:14px!important;
+  padding:12px!important;
+}
+#noys-original button,#noys-original select,#noys-original label.file{
+  border-radius:10px!important;
+}
+#noys-original #status{color:var(--muted)!important}
+#noys-original #player{max-height:260px;border-radius:12px}
+#noys-original #dl{position:static!important}
+#noys-original [id*="mic"],#noys-original [id*="record"],
+#noys-original button[onclick*="mic"],#noys-original button[onclick*="record"]{display:none!important}
+/* فوتر */
+footer{margin-top:28px;text-align:center;font-size:11px;line-height:2.1}
+footer .footer-brand{color:#fff200!important;font-weight:700;letter-spacing:.4px;text-decoration:none!important}
+footer .footer-sep{margin:0 8px;opacity:.6;color:#fff200!important}
+footer .footer-sub{display:block;margin-top:6px;font-size:10.5px;opacity:.9}
+footer .footer-sub .footer-brand,
+footer .footer-sub strong,
+footer .footer-sub a,
+footer a{color:#fff200!important;text-decoration:none!important}
+a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
+@media(max-width:700px){
+  #noys-shell{padding:16px 12px 48px}
+  header{display:block}
+  h1{font-size:20px}
+  .header-actions{margin-top:12px;justify-content:space-between;width:100%}
+  .toolbar{gap:8px}
+  .toolbar button{flex:1 1 calc(50% - 8px);min-width:0;justify-content:center;text-align:center}
+  .toolbar button.primary{flex:1 1 100%}
+  input,select,textarea{font-size:16px}
+  #noys-options{grid-template-columns:1fr 1fr}
+  .noys-out{min-height:160px}
+  footer{font-size:10px}
+}
+@media(max-width:380px){
+  #noys-options{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="noys-shell">
+
+<header>
+  <div>
+    <div class="brand-line">
+      <span class="brand-dot"></span>
+      <span class="tag">NOYS</span>
+      <span class="tag-en">DOCUMENTARY WORKFLOW</span>
+    </div>
+    <h1>میز زیرنویس فارسی نویز</h1>
+    <p>تبدیل گفتار به متن، بازبینی و ساخت زیرنویس زمان‌بندی‌شده</p>
+    <p class="small" style="margin-top:2px">روایت‌های واقعی از گوشه‌وکنار دنیا</p>
+  </div>
+  <div class="header-actions">
+    <span class="small" style="direction:ltr">TinyASR · FA</span>
+    <button class="theme-toggle" id="noys-theme" title="تغییر حالت روز/شب" aria-label="تغییر تم">🌙</button>
+  </div>
+</header>
+
+<section class="panel glass">
+  <div class="toolbar">
+    <strong>۱. فایل صوتی</strong>
+    <span class="small">فقط آپلود فایل صوتی — میکروفون سیستم استفاده نمی‌شود.</span>
+  </div>
+  <div class="toolbar" style="margin-top:12px">
+    <button id="noys-pause" disabled>توقف موقت</button>
+    <button id="noys-resume" disabled>ادامه</button>
+    <button id="noys-cancel" disabled class="danger">لغو</button>
+    <button id="noys-remove" class="danger">حذف فایل</button>
+    <button id="noys-replace" class="primary">انتخاب / جایگزینی فایل</button>
+    <span id="noys-file-name" class="small">هنوز فایلی انتخاب نشده است.</span>
+  </div>
+  <div class="toolbar" style="margin-top:10px">
+    <button id="noys-output-folder">انتخاب پوشه خروجی</button>
+    <span id="noys-folder-label" class="small">پوشه‌ای انتخاب نشده؛ ذخیره با دانلود مرورگر</span>
+  </div>
+  <div class="toolbar" style="margin-top:10px">
+    <button id="noys-download-model" class="primary">دانلود مدل فارسی از GitHub</button>
+    <button id="noys-load-model">بارگذاری مدل محلی</button>
+    <span id="noys-model-label" class="small">مدل رسمی از CDN بارگذاری می‌شود.</span>
+  </div>
+  <input type="file" id="noys-model-file" accept=".tzf,.gz,.onnx,.bin" style="display:none">
+  <div id="noys-original"></div>
+  <div id="noys-status">در حال بارگذاری موتور TinyASR…</div>
+  <p class="small" style="margin-top:10px;line-height:1.9">
+    ⚠️ برای تشخیص گفتار فارسی، صدا را با ضبط‌کننده داخلی تلفن همراه یا نرم‌افزارهایی مانند Audacity ضبط کنید و فایل را اینجا آپلود کنید.
+    مدل فارسی TinyASR حدود ۳۴ مگابایت است و یک‌بار دانلود می‌شود.
+  </p>
+</section>
+
+<section class="panel glass">
+  <div class="toolbar" style="justify-content:space-between">
+    <strong>۲. خروجی و بازبینی</strong>
+    <span class="small">متن را ویرایش کنید، سپس زیرنویس را ذخیره کنید.</span>
+  </div>
+  <div class="toolbar" style="margin:12px 0">
+    <button id="noys-md" class="primary" disabled>ذخیره Markdown</button>
+    <button id="noys-srt" disabled>ذخیره SRT فارسی</button>
+    <button id="noys-txt" disabled>ذخیره TXT فارسی</button>
+    <button id="noys-copy" disabled>کپی متن</button>
+    <button id="noys-share" disabled>اشتراک‌گذاری (موبایل)</button>
+  </div>
+  <div id="noys-options">
+    <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="10" step=".5" value="6"></div>
+    <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="70" value="42"></div>
+    <div><label>فاصله انتهای زیرنویس (ثانیه)</label><input id="noys-gap" type="number" min=".05" max="1" step=".05" value=".18"></div>
+    <div><label>حداکثر سرعت خواندن (CPS)</label><input id="noys-maxcps" type="number" min="10" max="25" value="20"></div>
+  </div>
+  <p class="small" style="margin-top:8px">
+    زمان‌بندی بر اساس زمان شروع واژه‌های TinyASR و بررسی سرعت خواندن (CPS) انجام می‌شود.
+    استاندارد رایج: حداکثر ۴۲ کاراکتر در خط، ۱۷–۲۰ CPS، فاصله حداقل ۶۷ms.
+  </p>
+  <div id="noys-output">
+    <div>
+      <label>متن فارسی تشخیص‌داده‌شده و قابل ویرایش</label>
+      <textarea id="noys-fa" class="noys-out" placeholder="متن تشخیص‌داده‌شده اینجا نمایش داده می‌شود. می‌توانید ویرایشش کنید."></textarea>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <span class="footer-brand">NOYS نویز</span>
+    <span class="footer-sep">·</span>
+    نویز؛ روایت داستان‌های واقعی
+  </div>
+  <div class="footer-sub">
+    با آرزوی موفقیت برای پادکسترهای ایرانی؛ امیدواریم هر صدای مستقل، شنونده‌ی خودش را پیدا کند.
+  </div>
+  <div class="footer-sub">
+    <span class="footer-brand">NOYS</span> · REAL STORIES BEYOND THE HEADLINES
+    <span class="footer-sep">|</span>
+    ابزار پیاده‌سازی و زیرنویس فارسی
+  </div>
+  <div class="footer-sub">
+    تشخیص گفتار فارسی با TinyASR · پردازش صوت در مرورگر انجام می‌شود.
+  </div>
+</footer>
+</div>
+
+<script>
+(async()=>{
+  const status = document.getElementById('noys-status');
+  const source = 'https://dkaraush.github.io/tinyasr/web/';
+
+  // ---------- تم ----------
+  const themeBtn = document.getElementById('noys-theme');
+  const root = document.documentElement;
+  const savedTheme = localStorage.getItem('noys-theme');
+  if (savedTheme === 'light') {
+    root.setAttribute('data-theme','light');
+    themeBtn.textContent = '☀️';
+  }
+  themeBtn.addEventListener('click', () => {
+    const isLight = root.getAttribute('data-theme') === 'light';
+    if (isLight) {
+      root.removeAttribute('data-theme');
+      themeBtn.textContent = '🌙';
+      localStorage.setItem('noys-theme','dark');
+    } else {
+      root.setAttribute('data-theme','light');
+      themeBtn.textContent = '☀️';
+      localStorage.setItem('noys-theme','light');
+    }
+  });
+
+  // ---------- بارگذاری TinyASR ----------
+  try {
+    const res = await fetch(source, { cache:'no-cache' });
+    if (!res.ok) throw new Error('دریافت رابط رسمی ناموفق بود: ' + res.status);
+    let page = await res.text();
+    const base = '<base href="' + source + '">';
+    page = page.replace(/<head([^>]*)>/i, '<head$1>' + base);
+
+    const doc = new DOMParser().parseFromString(page,'text/html');
+    const main = doc.querySelector('main');
+    if (!main) throw new Error('رابط اصلی TinyASR پیدا نشد.');
+
+    // ===== ایزوله‌سازی کامل استایل‌های TinyASR =====
+    // هر قانون CSS را به #noys-original محدود می‌کنیم تا هرگز روی shell اثر نگذارد
+    doc.querySelectorAll('style').forEach(upstreamStyle=>{
+      const styleCopy = document.createElement('style');
+      let css = upstreamStyle.textContent;
+      // قوانین @media, @keyframes, @font-face را دست‌نخورده نگه می‌داریم
+      // و selectorهای معمولی را با #noys-original پیشوند می‌زنیم
+      css = css.replace(/(^|\})\s*([^{}@]+)\{/g, (m, brace, sel) => {
+        const trimmed = sel.trim();
+        if (!trimmed || trimmed.startsWith('@') || trimmed.includes('#noys-original')) return m;
+        const scoped = trimmed.split(',').map(s => '#noys-original ' + s.trim()).join(', ');
+        return brace + '\n' + scoped + '{';
+      });
+      styleCopy.textContent = css;
+      document.head.appendChild(styleCopy);
+    });
+
+    const workerSource = doc.querySelector('#worker-src');
+    if (workerSource) {
+      let ws = workerSource.textContent;
+      ws = ws.replace('let S = 0, M = 0;','let S = 0, M = 0, filePaused = false, fileCancelled = false;');
+      ws = ws.replace(
+        '    } else if (m.type === "file") {\n      stop();\n      const t = performance.now();',
+        '    } else if (m.type === "filepause") {\n      filePaused = true; postMessage({ type: "filepaused" });\n    } else if (m.type === "fileresume") {\n      filePaused = false; postMessage({ type: "fileresumed" });\n    } else if (m.type === "filecancel") {\n      fileCancelled = true; filePaused = false;\n    } else if (m.type === "file") {\n      filePaused = false; fileCancelled = false;\n      stop();\n      const t = performance.now();'
+      );
+      ws = ws.replace(
+        '      for (let off = 0; off < m.x.length; off += 80000) {\n        const ch = m.x.subarray(off, Math.min(off + 80000, m.x.length));\n        withPcm(ch, p => x.tinyasr_file_push(f, p, ch.length));\n        drain();\n      }\n      x.tinyasr_file_finish(f);',
+        '      for (let off = 0; off < m.x.length; off += 80000) {\n        while (filePaused && !fileCancelled) await new Promise(r => setTimeout(r, 60));\n        if (fileCancelled) { x.tinyasr_file_free(f); postMessage({ type: "filecancelled" }); return; }\n        const ch = m.x.subarray(off, Math.min(off + 80000, m.x.length));\n        withPcm(ch, p => x.tinyasr_file_push(f, p, ch.length));\n        drain();\n        await new Promise(r => setTimeout(r, 0));\n      }\n      if (fileCancelled) { x.tinyasr_file_free(f); postMessage({ type: "filecancelled" }); return; }\n      x.tinyasr_file_finish(f);'
+      );
+      workerSource.textContent = ws;
+    }
+
+    const appScript = [...doc.querySelectorAll('script')].find(x=>!x.type || x.type==='text/javascript');
+    if (appScript) {
+      let mainJs = appScript.textContent;
+      mainJs = mainJs.replace('worker = engineWorker("worker-src");','worker = engineWorker("worker-src"); window.__noysTinyWorker = worker;');
+      mainJs = mainJs.replace(
+        '  } else if (m.type === "filedone") {\n    status(`Done',
+        '  } else if (m.type === "filecancelled") {\n    fileMode = false; busy(false); status("Cancelled.");\n    if (window.__noysPickAfterCancel) { window.__noysPickAfterCancel = false; $("file").click(); }\n  } else if (m.type === "filepaused") {\n    status("Paused.");\n  } else if (m.type === "fileresumed") {\n    status("Transcribing…");\n  } else if (m.type === "filedone") {\n    fileMode = false; status(`Done'
+      );
+      mainJs = mainJs.replace(
+        'worker.postMessage({ type: "file", file, x, lang: code(file, L) }, [x.buffer]);',
+        'window.__noysFileRunning = true; worker.postMessage({ type: "file", file, x, lang: code(file, L) }, [x.buffer]);'
+      );
+      mainJs += '\nsetTimeout(function(){document.querySelectorAll("#noys-original button, #noys-original [role=button]").forEach(function(btn){var t=(btn.textContent||"").toLowerCase();if(t.indexOf("record")!==-1||t.indexOf("mic")!==-1||t.indexOf("ضبط")!==-1||t.indexOf("میکروفون")!==-1){btn.style.display="none";}});},500);\n';
+      appScript.textContent = mainJs;
+    }
+
+    const scripts = [...doc.querySelectorAll('script')].map(s=>s.outerHTML).join('\n');
+    document.getElementById('noys-original').innerHTML = main.outerHTML;
+
+    const b = document.createElement('base');
+    b.href = source;
+    document.head.appendChild(b);
+    const style = document.createElement('style');
+    style.textContent = '#noys-original main{max-width:none!important;padding:0!important}';
+    document.head.appendChild(style);
+
+    const holder = document.createElement('div');
+    holder.innerHTML = scripts;
+    document.body.appendChild(holder);
+    for (const old of [...holder.querySelectorAll('script')]) {
+      const s = document.createElement('script');
+      if (old.id) s.id = old.id;
+      if (old.type) s.type = old.type;
+      s.textContent = old.textContent;
+      document.body.appendChild(s);
+    }
+
+    status.textContent = 'موتور TinyASR بارگذاری شد. مدل فارسی در اولین استفاده دانلود می‌شود.';
+    status.className = 'good';
+    initExports();
+  } catch (e) {
+    status.textContent = 'خطا در بارگذاری TinyASR: ' + e.message + ' — اتصال اینترنت و دسترسی به dkaraush.github.io را بررسی کنید.';
+    status.className = 'bad';
+  }
+
+  // ---------- خروجی‌ها ----------
+  function initExports() {
+    const $ = id => document.getElementById(id);
+    const out = $('out');
+    const fa = $('noys-fa');
+    if (!out) {
+      $('noys-status').textContent = 'رابط تشخیص گفتار بارگذاری شد، اما ناحیه متن پیدا نشد.';
+      return;
+    }
+
+    const buttons = ['noys-md','noys-srt','noys-txt','noys-copy','noys-share'];
+    let outputDir = null;
+
+    function words() {
+      return [...out.querySelectorAll('.w')]
+        .map(el=>({t:el.textContent.trim(), s:Number(el.dataset.t)}))
+        .filter(w=>w.t && Number.isFinite(w.s))
+        .sort((a,b)=>a.s-b.s);
+    }
+    function transcript() {
+      return out.innerText.replace(/Transcript appears here\..*/,'').trim();
+    }
+
+    function segments() {
+      const ws = words();
+      if (!ws.length) return [];
+      const maxSec = Math.max(2, Number($('noys-maxsec').value) || 6);
+      const maxChars = Math.max(24, Number($('noys-maxchars').value) || 42);
+      const gap = Math.max(.05, Number($('noys-gap').value) || .18);
+      const maxCPS = Math.max(10, Number($('noys-maxcps').value) || 20);
+      const textOf = a => a.map(x=>x.t).join(' ').replace(/\s+([،؛.!؟:])/g,'$1');
+      const groups = [];
+      let cur = [];
+      for (let i=0; i<ws.length; i++){
+        const next = ws[i];
+        const candidate = [...cur,next];
+        if (cur.length){
+          const start = cur[0].s, end = next.s;
+          const dur = Math.max(0.1, end-start);
+          const text = textOf(candidate);
+          const cps = text.length / dur;
+          const tooLongTime = (next.s - cur[0].s) > maxSec;
+          const tooLongChars = text.length > maxChars;
+          const tooFast = cps > maxCPS;
+          const sentEnd = /[.!؟]$/.test(cur[cur.length-1].t);
+          if (tooLongTime || tooLongChars || tooFast || sentEnd){ groups.push(cur); cur = []; }
+        }
+        cur.push(next);
+      }
+      if (cur.length) groups.push(cur);
+      return groups.map((g,i)=>{
+        const start = Math.max(0,g[0].s);
+        const nextStart = groups[i+1]?.[0]?.s;
+        const lastStart = g[g.length-1].s;
+        const estEnd = Math.max(start+.35, lastStart+.45);
+        let end = nextStart ? Math.min(nextStart-gap, estEnd) : estEnd;
+        end = Math.max(start+.25, end);
+        return {start, end, text:textOf(g)};
+      });
+    }
+
+    function time(s, comma=true) {
+      s = Math.max(0,s);
+      const ms = Math.floor((s%1)*1000), whole = Math.floor(s);
+      const ss = whole%60, mm = Math.floor(whole/60)%60, hh = Math.floor(whole/3600);
+      return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0')+(comma?',':'.')+String(ms).padStart(3,'0');
+    }
+
+    async function saveFile(name, content, type) {
+      const blob = new Blob([content],{type});
+      if (outputDir) {
+        try {
+          const h = await outputDir.getFileHandle(name,{create:true});
+          const w = await h.createWritable();
+          await w.write(blob); await w.close();
+          $('noys-status').textContent = 'ذخیره شد: '+name;
+          $('noys-status').className = 'good';
+          return;
+        } catch(e){
+          $('noys-status').textContent = 'ذخیره در پوشه انتخابی انجام نشد؛ دانلود معمولی انجام می‌شود.';
+        }
+      }
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile && navigator.canShare && navigator.canShare({files:[new File([blob],name,{type})]})) {
+        try {
+          await navigator.share({ files:[new File([blob],name,{type})], title:name });
+          $('noys-status').textContent = 'فایل از طریق منوی اشتراک ذخیره/ارسال شد.';
+          $('noys-status').className = 'good';
+          return;
+        } catch(e){ /* کاربر انصراف داد */ }
+      }
+      const a = document.createElement('a');
+      const url = URL.createObjectURL(blob);
+      a.href = url; a.download = name; a.click();
+      setTimeout(()=>URL.revokeObjectURL(url), 1500);
+      $('noys-status').textContent = 'دانلود شروع شد: '+name;
+      $('noys-status').className = 'good';
+    }
+
+    function srt(list) {
+      return list.map((x,i)=>(i+1)+'\n'+time(x.start)+' --> '+time(x.end)+'\n'+x.text).join('\n\n')+'\n';
+    }
+
+    function refresh() {
+      const text = transcript();
+      const ready = words().length > 0;
+      if (!fa.dataset.edited) fa.value = text;
+      buttons.forEach(id => $(id).disabled = !ready);
+    }
+
+    fa.addEventListener('input', ()=>{ fa.dataset.edited='1'; });
+    new MutationObserver(refresh).observe(out,{childList:true,subtree:true,characterData:true});
+
+    $('noys-md').onclick = ()=>{
+      const ss = segments(), text = fa.value.trim();
+      const md = '# NOYS — متن پیاده‌سازی‌شده\n\n'+text+'\n\n## زیرنویس زمان‌بندی‌شده\n\n'+
+        ss.map(x=>'### '+time(x.start,false)+' – '+time(x.end,false)+'\n\n'+x.text).join('\n\n')+'\n';
+      saveFile('noys-transcript.md', md, 'text/markdown;charset=utf-8');
+    };
+    $('noys-srt').onclick = ()=>saveFile('noys-fa.srt', srt(segments()), 'text/plain;charset=utf-8');
+    $('noys-txt').onclick = ()=>saveFile('noys-transcript.txt', fa.value.trim()+'\n', 'text/plain;charset=utf-8');
+    $('noys-copy').onclick = async ()=>{
+      await navigator.clipboard.writeText(fa.value);
+      $('noys-status').textContent = 'متن فارسی کپی شد.';
+      $('noys-status').className = 'good';
+    };
+    $('noys-share').onclick = async ()=>{
+      const name = 'noys-fa.srt';
+      const blob = new Blob([srt(segments())],{type:'text/plain;charset=utf-8'});
+      const file = new File([blob], name, {type:'text/plain'});
+      if (navigator.canShare && navigator.canShare({files:[file]})) {
+        try { await navigator.share({files:[file], title:name}); }
+        catch(e){ /* لغو */ }
+      } else {
+        await saveFile(name, srt(segments()), 'text/plain;charset=utf-8');
+      }
+    };
+
+    $('noys-output-folder').onclick = async ()=>{
+      if (!window.showDirectoryPicker){
+        $('noys-status').textContent = 'این مرورگر انتخاب مستقیم پوشه را پشتیبانی نمی‌کند؛ از دانلود معمولی استفاده می‌شود.';
+        return;
+      }
+      try {
+        outputDir = await showDirectoryPicker({mode:'readwrite'});
+        $('noys-folder-label').textContent = 'پوشه خروجی: '+outputDir.name;
+      } catch(e){
+        if (e.name!=='AbortError') $('noys-status').textContent = 'انتخاب پوشه ناموفق بود: '+e.message;
+      }
+    };
+
+    $('noys-pause').onclick = ()=>{
+      if (!window.__noysFileRunning) return;
+      window.__noysTinyWorker?.postMessage({type:'filepause'});
+      $('noys-pause').disabled = true;
+      $('noys-resume').disabled = false;
+    };
+    $('noys-resume').onclick = ()=>{
+      window.__noysTinyWorker?.postMessage({type:'fileresume'});
+      $('noys-resume').disabled = true;
+      $('noys-pause').disabled = false;
+    };
+    $('noys-cancel').onclick = ()=>{
+      if (window.__noysFileRunning) window.__noysTinyWorker?.postMessage({type:'filecancel'});
+      $('noys-cancel').disabled = true;
+      $('noys-pause').disabled = true;
+      $('noys-resume').disabled = true;
+    };
+    $('noys-replace').onclick = ()=>{
+      if (window.__noysFileRunning){
+        window.__noysPickAfterCancel = true;
+        window.__noysTinyWorker?.postMessage({type:'filecancel'});
+      } else {
+        $('file').click();
+      }
+    };
+    $('noys-remove').onclick = ()=>{
+      if (window.__noysFileRunning) window.__noysTinyWorker?.postMessage({type:'filecancel'});
+      window.__noysFileRunning = false;
+      $('file').value = '';
+      $('out').innerHTML = '<span class="empty">فایل حذف شد. فایل صوتی تازه انتخاب کنید.</span>';
+      const pl = $('player');
+      if (pl){ pl.pause(); pl.removeAttribute('src'); pl.load(); pl.style.display='none'; }
+      fa.value = ''; fa.dataset.edited = '';
+      $('noys-file-name').textContent = 'فایلی انتخاب نشده است.';
+      ['noys-pause','noys-resume','noys-cancel'].forEach(id=>$(id).disabled=true);
+      refresh();
+    };
+    $('file').addEventListener('change', ()=>{
+      const f = $('file').files?.[0];
+      if (f){
+        $('noys-file-name').textContent = f.name;
+        fa.dataset.edited = '';
+        $('noys-pause').disabled = true;
+        $('noys-cancel').disabled = true;
+        $('noys-resume').disabled = true;
+        window.__noysFileRunning = false;
+      }
+    });
+
+    const originalStatus = $('status');
+    if (originalStatus){
+      new MutationObserver(()=>{
+        if (window.__noysFileRunning && /Transcribing|%/.test(originalStatus.textContent)){
+          $('noys-pause').disabled = false;
+          $('noys-cancel').disabled = false;
+        }
+      }).observe(originalStatus,{childList:true,subtree:true,characterData:true});
+      new MutationObserver(()=>{
+        const t = originalStatus.textContent.trim();
+        if (t){ $('noys-status').textContent = t; $('noys-status').className = ''; }
+      }).observe(originalStatus,{childList:true,subtree:true,characterData:true});
+    }
+
+    const fileInput = $('file');
+    if (fileInput) fileInput.setAttribute('accept','audio/*');
+
+    const modelBtn = $('noys-download-model');
+    const modelFile = $('noys-model-file');
+    const modelLabel = $('noys-model-label');
+    if (modelBtn) {
+      modelBtn.onclick = async ()=>{
+        const url = 'https://dkaraush.github.io/tinyasr/models/fa.tzf.gz';
+        modelLabel.textContent = 'در حال دانلود مدل فارسی (حدود ۳۴ مگابایت)…';
+        $('noys-status').textContent = 'دانلود مدل فارسی از GitHub آغاز شد…';
+        $('noys-status').className = '';
+        try {
+          const resp = await fetch(url);
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          const blob = await resp.blob();
+          const cache = await caches.open('noys-models');
+          await cache.put('./model/fa.tzf.gz', new Response(blob));
+          modelLabel.textContent = 'مدل فارسی ذخیره شد (آفلاین آماده است).';
+          $('noys-status').textContent = 'مدل فارسی در حافظه مرورگر ذخیره شد.';
+          $('noys-status').className = 'good';
+        } catch(e){
+          modelLabel.textContent = 'دانلود مدل ناموفق بود: ' + e.message;
+          $('noys-status').textContent = 'دانلود مدل ناموفق بود. اتصال اینترنت را بررسی کنید.';
+          $('noys-status').className = 'bad';
+        }
+      };
+    }
+
+    if (modelFile) {
+      modelFile.addEventListener('change', async ()=>{
+        const f = modelFile.files?.[0];
+        if (!f) return;
+        try {
+          const cache = await caches.open('noys-models');
+          const url = './model/' + f.name;
+          await cache.put(url, new Response(f));
+          modelLabel.textContent = 'مدل محلی ذخیره شد: ' + f.name;
+          $('noys-status').textContent = 'مدل محلی در حافظه مرورگر ذخیره شد.';
+          $('noys-status').className = 'good';
+        } catch(e){
+          modelLabel.textContent = 'ذخیره مدل ناموفق بود: ' + e.message;
+        }
+      });
+    }
+
+    refresh();
+  }
+})();
+</script>
+</body>
+</html>
