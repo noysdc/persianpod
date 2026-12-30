@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">میز زیرنویس فارسی نویز</title>
+<desc id="desc">کاور تیره با موج صوتی زرد و سبز و عنوان فارسی میز زیرنویس فارسی نویز</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b12"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#071b1c"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff200" stop-opacity=".22"/><stop offset="1" stop-color="#fff200" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wave" x1="0" x2="1"><stop stop-color="#fff200"/><stop offset="1" stop-color="#66d6a4"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="260" cy="340" r="270" fill="url(#glow)" filter="url(#blur)"/>
+<circle cx="1080" cy="570" r="250" fill="#2bc48a" opacity=".08" filter="url(#blur)"/>
+<g opacity=".13" stroke="#9fb0c5" stroke-width="1">
+  <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280"/>
+  <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720"/>
+</g>
+<g transform="translate(115 250)" fill="none" stroke="url(#wave)" stroke-linecap="round">
+  <path d="M0 90h25m12-35v70m24-110v150m24-105v60m24-90v120m24-145v170m24-115v60m24-95v130m24-65v0m24-120v240m24-180v120m24-95v70m24-125v180m24-145v110m24-85v60m24-115v170m24-135v100m24-70v40m24-105v170m24-130v90m24-65v40m24-100v160m24-120v80m24-50v20m24-90v140m24-105v70m24-40v10" stroke-width="8" opacity=".92"/>
+</g>
+<g font-family="Vazirmatn, Tahoma, sans-serif" text-anchor="end" fill="#f4f7fb">
+  <text x="1160" y="145" font-size="28" letter-spacing="4" fill="#fff200" font-weight="700">NOYS  /  نویز</text>
+  <text x="1160" y="345" font-size="68" font-weight="800">میز زیرنویس فارسی</text>
+  <text x="1160" y="430" font-size="68" font-weight="800" fill="#fff200">از صدا تا متن</text>
+  <text x="1160" y="505" font-size="27" fill="#c5d0dc">پیاده‌سازی گفتار فارسی · بازبینی متن · خروجی SRT</text>
+  <text x="1160" y="615" font-size="21" fill="#91a0b2">ابزار رایگان برای پادکسترها و تولیدکنندگان محتوای فارسی</text>
+</g>
+<rect x="80" y="72" width="1120" height="576" rx="30" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="80" y="72" width="9" height="576" rx="4" fill="#fff200"/>
+</svg>

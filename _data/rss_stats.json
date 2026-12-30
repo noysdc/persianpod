@@ -69582,7 +69582,7 @@
       }
     ],
     "recent_30d": [
-      5,
+      4,
       4,
       4,
       4,
@@ -71495,8 +71495,8 @@
       0,
       0,
       0,
-      80,
-      120
+      81,
+      119
     ],
     "status": "active"
   },
@@ -88603,21 +88603,27 @@
     "status": "stopped"
   },
   "majnoone-modern-padkst-mjnon-mdrn": {
-    "avg_gap_days": 6.4,
+    "avg_gap_days": 8.5,
     "avg_length": 40,
-    "episodes": 35,
-    "eps_365": 6,
-    "eps_90": 6,
+    "episodes": 36,
+    "eps_365": 7,
+    "eps_90": 7,
     "first_at": "2021-05-21",
     "first_year": 1400,
-    "last": "1405/09/20",
-    "last_at": "2026-12-11T21:11:14Z",
-    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e36",
-    "last_title": "Majnoone Modern - E36 - بازی‌های ذهنی دیوید فینچر",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T21:16:10Z",
+    "last_link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e37",
+    "last_title": "Majnoone Modern - E37 - سینمای تنهایی‌",
     "max_length": 87,
     "median_length": 31,
     "min_length": 12,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6b35749ad9839decff7d6a41/media.mp3",
+        "at": "2026-12-30T21:16:10Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1798665182401-f9fb9393-5799-4385-b3e5-86b8a1c80dae.jpeg",
+        "t": "Majnoone Modern - E37 - سینمای تنهایی‌"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/6b1c66f30697b48301939fa4/media.mp3",
         "at": "2026-12-11T21:11:14Z",
@@ -88659,15 +88665,15 @@
         "at": "2023-06-27T07:04:14Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467317792-63758ba3-1efe-489d-89b4-dad7e420aa8b.jpeg",
         "t": "Majnoone Modern - E30 - نمایش داستان باغ وحش"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/62519d8c41eb8300140b642e/e/63fee2af7d0f4d00116e06f6/media.mp3",
-        "at": "2023-03-01T05:29:18Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1794467385692-7647e882-2a7b-486f-a048-154d7c5fe82e.jpeg",
-        "t": "Majnoone Modern - E29 - نمایش جلاپاد قسمت ششم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T21:16:10Z",
+        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1798665182401-f9fb9393-5799-4385-b3e5-86b8a1c80dae.jpeg",
+        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e37",
+        "title": "Majnoone Modern - E37 - سینمای تنهایی‌"
+      },
       {
         "at": "2026-12-11T21:11:14Z",
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1797022919732-993e213e-dade-4d69-a9de-0c096caa1a3d.jpeg",
@@ -88679,12 +88685,6 @@
         "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796239824877-8612612e-51d1-42a9-90e2-1a0370b7496b.jpeg",
         "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e35",
         "title": "Majnoone Modern - E35 - زندگی شخصی مایکل کین"
-      },
-      {
-        "at": "2026-12-01T00:10:08Z",
-        "i": "https://assets.pippa.io/shows/62519d8c41eb8300140b642e/1796083687909-cf9af9ee-cb70-407c-b345-aed819dbd9af.jpeg",
-        "link": "https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34",
-        "title": "Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک"
       }
     ],
     "recent_30d": [
@@ -88699,7 +88699,7 @@
       0,
       0,
       3,
-      3
+      4
     ],
     "status": "active"
   },
@@ -145768,8 +145768,8 @@
       }
     ],
     "recent_30d": [
-      0,
       1,
+      0,
       0,
       0,
       0,
