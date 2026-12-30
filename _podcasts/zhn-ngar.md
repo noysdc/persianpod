@@ -25,9 +25,9 @@ published: true
 سلام! اولین تلاش های ذهن خط خطی اما مشتاق من برای هم حسی و بیان مشترکات درونی
 
 ## تازه‌ترین قسمت‌ها
+- [سوتفاهم در خودآگاهی](https://s3.castbox.fm/8e/1e/46/91ee1e4f5dbbd9fadb02b23e5e.mp3){:target="_blank" rel="noopener"}
 - [یادگرفتن از بازی ها](https://s3.castbox.fm/65/ce/5f/d9bf8d45e6b826b076123bfa4b.mp3){:target="_blank" rel="noopener"}
 - [سیم کشی مغز](https://s3.castbox.fm/a8/16/33/e9bd8a4144af98d8be533429b3.mp3){:target="_blank" rel="noopener"}
-- [خودمراقبتی](https://s3.castbox.fm/fc/3a/ec/cfa92747699aa989a2960c8ca8.mp3){:target="_blank" rel="noopener"}
 
 ---
 
