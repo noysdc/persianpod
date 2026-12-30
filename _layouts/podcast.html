@@ -140,7 +140,7 @@ layout: default
   <div class="pod-end">
     {% if can_listen %}<hr class="pp-divider">{% endif %}
     {% include pp-newsletter.html %}
-    {% unless content contains 'خانه‌ی پادکست‌های فارسی' %}
+    {% unless content contains 'footer-note' or content contains 'خانه‌ی پادکست‌های فارسی' %}
     <section class="pp-podcast-brand" aria-label="معرفی پرشین‌پاد">
       <p class="pp-brand-kicker">PersianPod · راهنمای پادکست‌های فارسی</p>
       <h2>پرشین‌پاد؛ خانه‌ی پادکست‌های فارسی</h2>
