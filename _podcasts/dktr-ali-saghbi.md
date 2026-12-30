@@ -26,9 +26,9 @@ published: true
 روان‌پزشک - روان‌درمانگر تحلیلی - زوج درمانگر
 
 ## تازه‌ترین قسمت‌ها
+- [به نام پدر](https://s3.castbox.fm/80/65/73/759275407b80087b02fd75fb14.mp3){:target="_blank" rel="noopener"}
 - [تداوم در زمانه گسست](https://s3.castbox.fm/fc/40/70/83907b46ddb6e5bf50a06b5e55.mp3){:target="_blank" rel="noopener"}
 - [برای من، اما نه با من](https://s3.castbox.fm/47/15/cb/f258bf45bd947baf05fd5e80cb.mp3){:target="_blank" rel="noopener"}
-- [ازدواج چیست؟](https://s3.castbox.fm/9d/e7/dc/290e7049ab8e95ad329aea1ac9.mp3){:target="_blank" rel="noopener"}
 
 ---
 
