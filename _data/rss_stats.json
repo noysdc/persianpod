@@ -5400,8 +5400,8 @@
       1,
       0,
       2,
-      0,
-      2,
+      1,
+      1,
       1,
       1,
       0
@@ -54863,7 +54863,7 @@
     "avg_gap_days": 1.1,
     "avg_length": 6,
     "episodes": 30,
-    "eps_365": 10,
+    "eps_365": 9,
     "eps_90": 0,
     "first_at": "2025-11-26",
     "first_year": 1404,
@@ -130908,21 +130908,27 @@
     "status": "active"
   },
   "podcast-khoansh-shorom": {
-    "avg_gap_days": 8.5,
-    "avg_length": 30,
-    "episodes": 233,
-    "eps_365": 37,
-    "eps_90": 15,
+    "avg_gap_days": 8.4,
+    "avg_length": 31,
+    "episodes": 234,
+    "eps_365": 38,
+    "eps_90": 16,
     "first_at": "2024-05-08",
     "first_year": 1403,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T16:00:00Z",
-    "last_link": "https://www.buzzsprout.com/2362767/episodes/20324364-.mp3",
-    "last_title": "داستان، اسکار",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T14:00:00Z",
+    "last_link": "https://www.buzzsprout.com/2362767/episodes/20342358-.mp3",
+    "last_title": "داستان، حواسم نبود که مُردی",
     "max_length": 80,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://www.buzzsprout.com/2362767/episodes/20342358-.mp3",
+        "at": "2026-12-30T14:00:00Z",
+        "i": "https://storage.buzzsprout.com/r1uygtourpbv8o4gdcqja9hiqihe?.jpg",
+        "t": "داستان، حواسم نبود که مُردی"
+      },
       {
         "a": "https://www.buzzsprout.com/2362767/episodes/20324364-.mp3",
         "at": "2026-12-25T16:00:00Z",
@@ -130964,15 +130970,15 @@
         "at": "2026-11-27T14:00:00Z",
         "i": "https://storage.buzzsprout.com/n5xjvwrm9g9nt4at9flpvmnxdtf5?.jpg",
         "t": "داستان | سسلی سوزلوک"
-      },
-      {
-        "a": "https://www.buzzsprout.com/2362767/episodes/20155963-.mp3",
-        "at": "2026-11-20T15:00:00Z",
-        "i": "https://storage.buzzsprout.com/338r6q1qyyzeiic82vtvy6gqy1v3?.jpg",
-        "t": "صداها | اگه بعد یازده سال بابات رو ببینی می‌شناسیش؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T14:00:00Z",
+        "i": "https://storage.buzzsprout.com/r1uygtourpbv8o4gdcqja9hiqihe?.jpg",
+        "link": "https://www.buzzsprout.com/2362767/episodes/20342358-.mp3",
+        "title": "داستان، حواسم نبود که مُردی"
+      },
       {
         "at": "2026-12-25T16:00:00Z",
         "i": "https://storage.buzzsprout.com/9gghxs9o13d8g0nu0faeb36tz99u?.jpg",
@@ -130984,12 +130990,6 @@
         "i": "https://storage.buzzsprout.com/7q2r48wtk2iwz5f60pdvf7ls4m0l?.jpg",
         "link": "https://www.buzzsprout.com/2362767/episodes/20294796-.mp3",
         "title": "داستان- بعد از آن شب"
-      },
-      {
-        "at": "2026-12-12T18:00:00Z",
-        "i": "https://storage.buzzsprout.com/nlmim6j2j51iv56y2g4l6neharwh?.jpg",
-        "link": "https://www.buzzsprout.com/2362767/episodes/20263363-.mp3",
-        "title": "صداها -  چادر شب"
       }
     ],
     "recent_30d": [
@@ -131004,7 +131004,7 @@
       7,
       4,
       5,
-      6
+      7
     ],
     "status": "active"
   },
