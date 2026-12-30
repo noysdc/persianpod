@@ -573,15 +573,28 @@ async function api(req,env,url){
   if(url.pathname==="/api/registration/generate"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();if(!rss)return json({error:"آدرس RSS لازم است."},400);
     if(form.front.consent===false||String(form.front.consent).toLowerCase()==="false")return json({error:"در فرم ارسالی رضایت انتشار ثبت نشده است."},400);
-    regSafeUrl(rss);const cfg=await regStage("خواندن تنظیمات تولید صفحه",()=>regConfig(env));const feed=await regStage("خواندن فید RSS",async()=>regReuseFeed(d.feed,rss)||await regReadFeed(rss));const selected=String(d.model||cfg.model);const validModels=cfg.models.map(x=>x.id);if(!validModels.includes(selected))return json({error:"مدل انتخاب‌شده در فهرست مدل‌های مجاز نیست."},400);const queue=[selected,...(d.fallback===false?[]:validModels.filter(x=>x!==selected))];let ai=null,lastError=null;for(const model of queue){try{const style=await readText(env,"prompts/style-reference-noys.md").catch(()=>({text:""}));ai=await regStage("تولید متن با "+model,()=>regGemini(env,regPrompt(form,feed,cfg.categories,style.text),model));break;}catch(e){lastError=e;if(![400,404,429,500,503].includes(e.status))throw e;}}if(!ai)throw new Error("همه‌ی مدل‌های انتخاب‌شده در دسترس نبودند. "+(lastError?.message||""));let generated=ai.data;
+    regSafeUrl(rss);const cfg=await regStage("خواندن تنظیمات تولید صفحه",()=>regConfig(env));const feed=await regStage("خواندن فید RSS",async()=>regReuseFeed(d.feed,rss)||await regReadFeed(rss));const selected=String(d.model||cfg.model);const validModels=cfg.models.map(x=>x.id);if(!validModels.includes(selected))return json({error:"مدل انتخاب‌شده در فهرست مدل‌های مجاز نیست."},400);const queue=[selected,...(d.fallback===false?[]:validModels.filter(x=>x!==selected))];let ai=null,lastError=null;for(const model of queue){try{const style=await readText(env,"prompts/style-reference-noys.md").catch(()=>({text:""}));ai=await regStage("تولید متن با "+model,()=>regGemini(env,regPrompt(form,feed,cfg.categories,style.text),model));break;}catch(e){lastError=e;if(![400,404,429,500,502,503].includes(e.status))throw e;}}if(!ai)throw new Error("همه‌ی مدل‌های انتخاب‌شده در دسترس نبودند. "+(lastError?.message||""));
+    let generated=ai.data&&typeof ai.data==="object"?ai.data:{};
     let modelUsed=ai.model;
-    const aiMarkdown=String(generated.markdown||"");
+    const aiMarkdown=String(generated.markdown||"").trim();
     const evidence=(feed.episodes||[]).filter(x=>String(x.description||"").trim().length>=35).slice(0,4);
-    const matched=evidence.filter(x=>x.title&&aiMarkdown.toLocaleLowerCase("fa").includes(String(x.title).toLocaleLowerCase("fa"))).length;
+    const normalizeTitle=value=>String(value||"").toLocaleLowerCase("fa").normalize("NFKC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[۰-۹]/g,d=>String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g,d=>String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).replace(/[^\p{L}\p{N}]+/gu,"");
+    const normalizedMarkdown=normalizeTitle(aiMarkdown);
+    const matched=evidence.filter(x=>x.title&&normalizedMarkdown.includes(normalizeTitle(x.title))).length;
     const qualityNotes=[];
+    const generatedSlug=String(generated.slug||"").toLowerCase();
+    const validSlug=/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(generatedSlug)&&generatedSlug.length<=90;
+    const generatedCategory=cfg.categories.find(x=>x.name===generated.category);
+    const generatedSubs=Array.isArray(generated.subcategories)?generated.subcategories:[];
     if(aiMarkdown.length<350)qualityNotes.push("خروجی Gemini برای انتشار بیش از حد کوتاه بود.");
     if(evidence.length>=2&&matched<2)qualityNotes.push("متن Gemini به اندازه‌ی کافی به قسمت‌های واقعی RSS ارجاع نداد.");
-    if(!/^---\s*\r?\n/.test(aiMarkdown.trim())||!/^##\s+/m.test(aiMarkdown))qualityNotes.push("ساختار Markdown خروجی Gemini کامل نبود.");
+    if(!/^---\s*\r?\n/.test(aiMarkdown)||!/^##\s+/m.test(aiMarkdown))qualityNotes.push("ساختار Markdown خروجی Gemini کامل نبود.");
+    if(!validSlug)qualityNotes.push("شناسه‌ی تولیدشده در خروجی Gemini معتبر نبود.");
+    if(!generatedCategory)qualityNotes.push("دسته‌بندی تولیدشده با فهرست سایت تطبیق نداشت.");
+    if(generatedSubs.length>3||(generatedCategory&&generatedSubs.some(x=>!generatedCategory.subcategories.includes(x))))qualityNotes.push("زیردسته‌های تولیدشده معتبر نبودند.");
+    const aiMeta=fm(aiMarkdown);
+    if(!aiMeta.slug||!aiMeta.category)qualityNotes.push("Front Matter خروجی Gemini ناقص بود.");
+    else if(aiMeta.slug!==generatedSlug||aiMeta.category!==generated.category)qualityNotes.push("Front Matter با شناسه یا دسته‌ی اعلام‌شده در خروجی Gemini یکسان نبود.");
     if(qualityNotes.length){
       const fallback=regGenerateFromRss(form,feed,cfg.categories,d.hasLogo===true);
       generated=fallback.generated;
@@ -589,9 +602,10 @@ async function api(req,env,url){
       modelUsed="RSS · جایگزین کنترل کیفیت Gemini";
     }
     const slug=String(generated.slug||"").toLowerCase();if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug.length>90)throw new Error("شناسه‌ی انگلیسی تولیدشده معتبر نیست؛ آن را در پیش‌نمایش اصلاح کن.");
-    const cat=cfg.categories.find(x=>x.name===generated.category);if(!cat)throw new Error("دسته‌ی اصلی باید از فهرست مجاز انتخاب شود.");
+    const cat=cfg.categories.find(x=>x.name===generated.category);
     const subs=Array.isArray(generated.subcategories)?generated.subcategories:[];
-    if(subs.length>3||subs.some(x=>!cat.subcategories.includes(x)))throw new Error("زیردسته‌های پیشنهادی با دسته‌ی اصلی تطبیق ندارند.");
+    if(generated.category&&!cat)throw new Error("دسته‌ی اصلی باید از فهرست مجاز انتخاب شود.");
+    if(cat&&(subs.length>3||subs.some(x=>!cat.subcategories.includes(x))))throw new Error("زیردسته‌های پیشنهادی با دسته‌ی اصلی تطبیق ندارند.");
     return json({generated,feed,form,categories:cfg.categories,modelUsed,modelAttempts:queue.slice(0,queue.indexOf(ai.model)+1)});
   }
   if(url.pathname==="/api/registration/logo"&&req.method==="GET"){
