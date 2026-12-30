@@ -25696,8 +25696,8 @@
       0,
       0,
       0,
-      8,
-      4,
+      9,
+      3,
       2,
       0,
       0
@@ -45808,20 +45808,26 @@
   },
   "frdai-aghtsad": {
     "avg_gap_days": 3.0,
-    "avg_length": 64,
-    "episodes": 40,
-    "eps_365": 40,
-    "eps_90": 24,
+    "avg_length": 62,
+    "episodes": 41,
+    "eps_365": 41,
+    "eps_90": 25,
     "first_at": "2026-09-02",
     "first_year": 1405,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T07:53:23Z",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T10:08:50Z",
     "last_link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
-    "last_title": "از ارزش جایگزینی تا حاکمیت شرکتی؛ مسیر بازگشت اعتماد به بورس",
+    "last_title": "شکار تورم با کدام سهام غذایی؟",
     "max_length": 77,
     "median_length": 63,
-    "min_length": 48,
+    "min_length": 2,
     "play": [
+      {
+        "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/cmy9zvhw602hajk07cqn5mdtg/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
+        "at": "2026-12-30T10:08:50Z",
+        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmy9zvhw602hajk07cqn5mdtg/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "t": "شکار تورم با کدام سهام غذایی؟"
+      },
       {
         "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/cmy8jwe4603ksl508w0xfealg/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
         "at": "2026-12-29T07:53:23Z",
@@ -45863,15 +45869,15 @@
         "at": "2026-12-01T07:51:53Z",
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmx4oe19l00nrjx0880ux1tuv/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "t": "شناسایی سود یا خرید از بیم تورم؛ کدام جریان در بورس دست بالا را دارد؟"
-      },
-      {
-        "a": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/audio/cmx1u1k8w02ebl307w5he3lx1/audio.mp3?utm_source=audiya.pub&utm_medium=rss",
-        "at": "2026-11-29T07:56:58Z",
-        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmx1u1k8w02ebl307w5he3lx1/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "t": "صنعت کارگزاری؛ از تاب‌آوری تا تحول دیجیتال"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T10:08:50Z",
+        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmy9zvhw602hajk07cqn5mdtg/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
+        "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
+        "title": "شکار تورم با کدام سهام غذایی؟"
+      },
       {
         "at": "2026-12-29T07:53:23Z",
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmy8jwe4603ksl508w0xfealg/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
@@ -45883,12 +45889,6 @@
         "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmy5ohasa02y8jp08qcg1g8gx/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
         "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
         "title": "بورس چقدر تا شیدایی فاصله دارد؟"
-      },
-      {
-        "at": "2026-12-20T07:33:04Z",
-        "i": "https://rss.audiyacreators.one/media/cmtk2un7qklgnqrg09tl4/cover/cmxvnv21u01vjjo0803042ci0/cover.jpg?utm_source=audiya.pub&utm_medium=rss",
-        "link": "https://rss.audiyacreators.one/cmtk2un7qklgnqrg09tl4",
-        "title": "بورس؛ مرز ارزندگی و شیدایی کجاست؟"
       }
     ],
     "recent_30d": [
@@ -45903,7 +45903,7 @@
       16,
       9,
       8,
-      7
+      8
     ],
     "status": "active"
   },
