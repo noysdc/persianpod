@@ -27,8 +27,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [چهار خاخام](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10murf){:target="_blank" rel="noopener"}
-- [گرم بازآمدی محبوب سیم اندام سنگین دل](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10mlt5){:target="_blank" rel="noopener"}
 - [خوشا و خرّما وقتِ حبیبان، به بویِ صبح و بانگِ عندلیبان](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-e10ijoj){:target="_blank" rel="noopener"}
+- [بابو الهه شکم](https://podcasters.spotify.com/pod/show/savushun/episodes/ep-evqvg6){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 تاریخ هنر دیجیتال روی بلاکچین
 
 ## تازه‌ترین قسمت‌ها
+- [اوردینالز](https://podcasters.spotify.com/pod/show/metaluxe6/episodes/ep-e3vcbhc){:target="_blank" rel="noopener"}
 - [کلدی](https://podcasters.spotify.com/pod/show/metaluxe6/episodes/ep-e3v87ko){:target="_blank" rel="noopener"}
 - [لاروا لبز](https://podcasters.spotify.com/pod/show/metaluxe6/episodes/ep-e3v11mh){:target="_blank" rel="noopener"}
-- [کیسی ریس](https://podcasters.spotify.com/pod/show/metaluxe6/episodes/ep-e3v0oji){:target="_blank" rel="noopener"}
 
 ---
 
