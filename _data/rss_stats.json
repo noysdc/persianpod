@@ -302,21 +302,27 @@
     "status": "active"
   },
   "1kalameh": {
-    "avg_gap_days": 5.8,
+    "avg_gap_days": 5.9,
     "avg_length": 18,
-    "episodes": 11,
-    "eps_365": 11,
-    "eps_90": 11,
+    "episodes": 12,
+    "eps_365": 12,
+    "eps_90": 12,
     "first_at": "2026-10-25",
     "first_year": 1405,
-    "last": "1405/10/02",
-    "last_at": "2026-12-23T03:21:07Z",
-    "last_link": "https://shenoto.com/album/podcast/1906451/اپیزود دهم. تله ثروت بادآورده",
-    "last_title": "اپیزود دهم. تله ثروت بادآورده",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T09:00:42Z",
+    "last_link": "https://shenoto.com/album/podcast/1909658/اپیزود یازدهم-فناوری و آینده توسعه (فرصت‌ها و تهدیدهای هوش مصنوعی)",
+    "last_title": "اپیزود یازدهم-فناوری و آینده توسعه (فرصت‌ها و تهدیدهای هوش مصنوعی)",
     "max_length": 25,
-    "median_length": 19,
+    "median_length": 18,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://shenoto.com/service/api/play/podcast/7dca12dd-042f-11f2-b2b1-0640c22faec6.mp3",
+        "at": "2026-12-30T09:00:42Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9751941/0f80c6ee628ce64de467b3cadc04486badfea6a387223e2a7e82449856a98343/3000.png",
+        "t": "اپیزود یازدهم-فناوری و آینده توسعه (فرصت‌ها و تهدیدهای هوش مصنوعی)"
+      },
       {
         "a": "https://shenoto.com/service/api/play/podcast/e49abaaf-fe7f-11f1-a280-5eee34e40018.mp3",
         "at": "2026-12-23T03:21:07Z",
@@ -358,15 +364,15 @@
         "at": "2026-11-08T03:08:23Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/1bd2b6b1-134a-4083-94dd-1068c2db1b31/cover/3000.jpg",
         "t": "اپیزود چهارم.ورود به جهان نهادها"
-      },
-      {
-        "a": "https://shenoto.com/service/api/play/podcast/e5ce0fe8-d667-11f1-be20-826ee73f8669.mp3",
-        "at": "2026-11-02T02:48:35Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/71827341-6de9-4467-8e1f-3a2b83132f0d/cover/3000.jpg",
-        "t": "اپیزود سوم کیفیت زندگی، سلامت و کرامت انسانی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T09:00:42Z",
+        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9751941/0f80c6ee628ce64de467b3cadc04486badfea6a387223e2a7e82449856a98343/3000.png",
+        "link": "https://shenoto.com/album/podcast/1909658/اپیزود یازدهم-فناوری و آینده توسعه (فرصت‌ها و تهدیدهای هوش مصنوعی)",
+        "title": "اپیزود یازدهم-فناوری و آینده توسعه (فرصت‌ها و تهدیدهای هوش مصنوعی)"
+      },
       {
         "at": "2026-12-23T03:21:07Z",
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9668601/42ec7c212e6fc3af368638c2bf764aa4a569e1bc64c7cc1eabd288858b67ace0/3000.png",
@@ -378,12 +384,6 @@
         "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9578674/f8b596d3fdc041afc66af6cc01ef07d354ec2fd4a445d0c1bd21c3329714c3e5/3000.png",
         "link": "https://shenoto.com/album/podcast/1905164/اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)",
         "title": "اپیزود نهم-الگوی شرقی توسعه (معجزه دولت توسعه‌گرا در ژاپن و کره جنوبی)"
-      },
-      {
-        "at": "2026-12-09T11:48:32Z",
-        "i": "https://cdn-arch.shenoto.com/shenoto-album/edited-podcast-covers/9465463/94564384661dc40179c1e949d485490960da0029678da8d748bb8d22bb7db295/3000.png",
-        "link": "https://shenoto.com/album/podcast/1903496/اپیزود هشتم- الگوی غربی توسعه",
-        "title": "اپیزود هشتم- الگوی غربی توسعه"
       }
     ],
     "recent_30d": [
@@ -398,7 +398,7 @@
       0,
       3,
       5,
-      3
+      4
     ],
     "status": "active"
   },
@@ -114213,21 +114213,27 @@
     "status": "stopped"
   },
   "podcast-astorh-shnasi-thot": {
-    "avg_gap_days": 8.3,
+    "avg_gap_days": 8.2,
     "avg_length": 48,
-    "episodes": 191,
-    "eps_365": 44,
-    "eps_90": 18,
+    "episodes": 192,
+    "eps_365": 45,
+    "eps_90": 19,
     "first_at": "2024-04-12",
     "first_year": 1403,
-    "last": "1405/10/05",
-    "last_at": "2026-12-26T10:00:00Z",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T09:00:54Z",
     "last_link": "https://thothpodcast.com/",
-    "last_title": "فراتر از اوبلیسک - این قسمت: انسان نخستین از کیومرث تا آدم و حوا",
+    "last_title": "گیلگمش - لوح سوم",
     "max_length": 90,
     "median_length": 39,
     "min_length": 6,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b341c7a07fa1cdf1b493d11/media.mp3",
+        "at": "2026-12-30T09:00:54Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1798575936100-ef6cd616-ae5c-4e98-8781-b176b8b87373.jpeg",
+        "t": "گیلگمش - لوح سوم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b2ab81c243cf4ec6a3d7852/media.mp3",
         "at": "2026-12-26T10:00:00Z",
@@ -114269,15 +114275,15 @@
         "at": "2026-12-02T10:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1796160358212-1f9c0f50-6d24-44d6-b087-9bb560c88b70.jpeg",
         "t": "بررسی فیلم های اولیس 1954 و اودیسه نولان 2026"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66b9c67dfa05c89378c80694/e/6b06f3cd13595908a811ae59/media.mp3",
-        "at": "2026-11-29T09:00:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1795617602487-0f921b54-daad-4996-bc8a-fe6fccc78e66.jpeg",
-        "t": "فصل پنجم - اساطیر هند - رامایانا : پایان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T09:00:54Z",
+        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1798575936100-ef6cd616-ae5c-4e98-8781-b176b8b87373.jpeg",
+        "link": "https://thothpodcast.com/",
+        "title": "گیلگمش - لوح سوم"
+      },
       {
         "at": "2026-12-26T10:00:00Z",
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797961708096-6693ef22-c167-4cd9-8e9b-f8a58c91bd52.jpeg",
@@ -114289,16 +114295,10 @@
         "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797584127147-a2d8b728-75d1-4e7e-9366-b9622bc41157.jpeg",
         "link": "https://thothpodcast.com/",
         "title": "ملاقات با شیطان - قسمت دوم: اهریمن"
-      },
-      {
-        "at": "2026-12-21T14:30:00Z",
-        "i": "https://assets.pippa.io/shows/66b9c67dfa05c89378c80694/1797768168588-e7a22d86-883d-4379-800c-027801a79ef3.jpeg",
-        "link": "https://thothpodcast.com/",
-        "title": "ملاقات با شیطان - قسمت اول: زمانی که شر هنوز اسمی نداشت"
       }
     ],
     "recent_30d": [
-      2,
+      1,
       0,
       1,
       0,
@@ -114309,7 +114309,7 @@
       4,
       3,
       8,
-      7
+      8
     ],
     "status": "active"
   },
@@ -136280,8 +136280,8 @@
       7,
       5,
       8,
-      7,
-      1,
+      8,
+      0,
       6
     ],
     "status": "active"
@@ -174617,8 +174617,8 @@
       }
     ],
     "recent_30d": [
-      0,
       1,
+      0,
       0,
       0,
       0,
