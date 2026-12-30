@@ -707,7 +707,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
           const blob = await resp.blob();
           const cache = await caches.open('noys-models');
           await cache.put('./model/fa.tzf.gz', new Response(blob));
-          modelLabel.textContent = 'مدل فارسی ذخیره شد (آفلاین آماده است).';
+          modelLabel.textContent = 'فایل مدل در حافظه مرورگر ذخیره شد؛ اجرای کاملاً آفلاین تضمین‌شده نیست.';
           $('noys-status').textContent = 'مدل فارسی در حافظه مرورگر ذخیره شد.';
           $('noys-status').className = 'good';
         } catch(e){
