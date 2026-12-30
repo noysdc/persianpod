@@ -73885,8 +73885,8 @@
       0,
       0,
       3,
-      3,
-      2,
+      4,
+      1,
       2,
       2,
       0,
@@ -172434,8 +172434,8 @@
       0,
       6,
       20,
-      20,
-      18
+      21,
+      17
     ],
     "status": "active"
   },
@@ -194599,21 +194599,27 @@
     "status": "active"
   },
   "zhn-ngar": {
-    "avg_gap_days": 19.0,
+    "avg_gap_days": 30.5,
     "avg_length": 26,
-    "episodes": 22,
-    "eps_365": 2,
-    "eps_90": 2,
+    "episodes": 23,
+    "eps_365": 3,
+    "eps_90": 3,
     "first_at": "2020-09-04",
     "first_year": 1399,
-    "last": "1405/08/27",
-    "last_at": "2026-11-18T07:12:12Z",
-    "last_link": "https://s3.castbox.fm/65/ce/5f/d9bf8d45e6b826b076123bfa4b.mp3",
-    "last_title": "یادگرفتن از بازی ها",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T09:15:51Z",
+    "last_link": "https://s3.castbox.fm/8e/1e/46/91ee1e4f5dbbd9fadb02b23e5e.mp3",
+    "last_title": "سوتفاهم در خودآگاهی",
     "max_length": 30,
     "median_length": 26,
     "min_length": 16,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/8e/1e/46/91ee1e4f5dbbd9fadb02b23e5e.mp3",
+        "at": "2026-12-30T09:15:51Z",
+        "i": "https://s3.castbox.fm/b0/7b/d5/f24de74e2ba8db803d988f0454.jpg",
+        "t": "سوتفاهم در خودآگاهی"
+      },
       {
         "a": "https://s3.castbox.fm/65/ce/5f/d9bf8d45e6b826b076123bfa4b.mp3",
         "at": "2026-11-18T07:12:12Z",
@@ -194655,15 +194661,15 @@
         "at": "2024-05-14T06:00:26Z",
         "i": "https://s3.castbox.fm/ce/ef/35/a0bfad4b2e9178a3f8796606cc.jpg",
         "t": "فشاندن شفقت"
-      },
-      {
-        "a": "https://s3.castbox.fm/a7/8f/24/fe736b4a7b9d27d2ec05d5043f.wav",
-        "at": "2024-04-30T10:12:02Z",
-        "i": "https://s3.castbox.fm/49/08/78/4943e241efaab74eb7ed70212d.jpg",
-        "t": "چالش با ارزش ها"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T09:15:51Z",
+        "i": "https://s3.castbox.fm/b0/7b/d5/f24de74e2ba8db803d988f0454.jpg",
+        "link": "https://s3.castbox.fm/8e/1e/46/91ee1e4f5dbbd9fadb02b23e5e.mp3",
+        "title": "سوتفاهم در خودآگاهی"
+      },
       {
         "at": "2026-11-18T07:12:12Z",
         "i": "https://s3.castbox.fm/25/de/f4/a491fe4b4cbcd45b545aabee36.jpg",
@@ -194675,12 +194681,6 @@
         "i": "https://s3.castbox.fm/31/20/7c/994c4447948d0ec51167f6a54e.jpg",
         "link": "https://s3.castbox.fm/a8/16/33/e9bd8a4144af98d8be533429b3.mp3",
         "title": "سیم کشی مغز"
-      },
-      {
-        "at": "2024-06-27T17:14:21Z",
-        "i": "https://s3.castbox.fm/d1/d6/6a/8935d64edba7f0d5f72f6b4848.jpg",
-        "link": "https://s3.castbox.fm/fc/3a/ec/cfa92747699aa989a2960c8ca8.mp3",
-        "title": "خودمراقبتی"
       }
     ],
     "recent_30d": [
@@ -194695,7 +194695,7 @@
       0,
       1,
       1,
-      0
+      1
     ],
     "status": "active"
   },
