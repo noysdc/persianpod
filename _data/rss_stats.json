@@ -190370,19 +190370,25 @@
   "the-question-heist": {
     "avg_gap_days": 0.6,
     "avg_length": 13,
-    "episodes": 32,
-    "eps_365": 32,
-    "eps_90": 32,
+    "episodes": 33,
+    "eps_365": 33,
+    "eps_90": 33,
     "first_at": "2026-12-11",
     "first_year": 1405,
     "last": "1405/10/09",
-    "last_at": "2026-12-30T08:52:38Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3483068",
-    "last_title": "باز باران",
+    "last_at": "2026-12-30T11:10:48Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3483248",
+    "last_title": "خودکارتو صد تومن میخرم",
     "max_length": 30,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3483248/the-question-heist/2026_12_30_11_10_41_7c8894a8-a69a-4795-a7a8-fd043ddca00a.mp3",
+        "at": "2026-12-30T11:10:48Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_111029_aaf0f197a1a90d9a97c4c5e44152554b.jpg",
+        "t": "خودکارتو صد تومن میخرم"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3483068/the-question-heist/2026_12_30_08_52_28_82cb48dc-dbd2-4ab0-827d-c349ad13c84d.mp3",
         "at": "2026-12-30T08:52:38Z",
@@ -190424,15 +190430,15 @@
         "at": "2026-12-28T09:49:55Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261228_023031_6f1e20e1b08a58462ab9bc1291c04f7d.jpg",
         "t": "نماز"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3470662/the-question-heist/2026_12_27_08_10_35_70385ae1-9e0c-4714-bddf-4b2ef86766f6.mp3",
-        "at": "2026-12-27T08:10:41Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261227_081026_d2a7ebb55da4090c2bb43b00927116aa.jpg",
-        "t": "زمستون تن عریون باغچه"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T11:10:48Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_111029_aaf0f197a1a90d9a97c4c5e44152554b.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3483248",
+        "title": "خودکارتو صد تومن میخرم"
+      },
       {
         "at": "2026-12-30T08:52:38Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_085217_28af01cf4528294721c4ee4e963d51bb.jpg",
@@ -190444,12 +190450,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_031026_2fc6d4f8633c8148ff1ebf9bf4ee7652.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3482524",
         "title": "حجاب"
-      },
-      {
-        "at": "2026-12-29T21:26:58Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261229_212632_614985e0a49b0a9ae9b5f8f4262bbb55.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3481833",
-        "title": "لینوکس چی چی نصب کنم"
       }
     ],
     "recent_30d": [
@@ -190464,7 +190464,7 @@
       0,
       0,
       0,
-      32
+      33
     ],
     "status": "active"
   },
