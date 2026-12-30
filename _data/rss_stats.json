@@ -197796,19 +197796,24 @@
   "zn-o-sks-dr-tarikh-az-alhh-aasman-ta-brdh-khangi": {
     "avg_gap_days": 1.0,
     "avg_length": 6,
-    "episodes": 15,
-    "eps_365": 15,
-    "eps_90": 15,
+    "episodes": 16,
+    "eps_365": 16,
+    "eps_90": 16,
     "first_at": "2026-12-15",
     "first_year": 1405,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T23:00:00Z",
-    "last_link": "https://shows.acast.com/1983/episodes/6b2bf1fc5b1d8a999420ef1b",
-    "last_title": "بخش چهارم: آیا سکسی پوشیدن و نمایش بدن نادرست است؟",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T20:30:00Z",
+    "last_link": "https://shows.acast.com/1983/episodes/6b2bf6ee83f1f99f64a949cb",
+    "last_title": "فصل چهارم: مبادله سکس در محیط کار/ بخش اول: آیا زنان در طی قرارداد کار فقط نیروی کارشان را می‌فروشند؟",
     "max_length": 11,
     "median_length": 5,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6b2082b2421133bd58aaf3e1/e/6b2bf6ee83f1f99f64a949cb/media.mp3",
+        "at": "2026-12-30T20:30:00Z",
+        "t": "فصل چهارم: مبادله سکس در محیط کار/ بخش اول: آیا زنان در طی قرارداد کار فقط نیروی کارشان را می‌فروشند؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6b2082b2421133bd58aaf3e1/e/6b2bf1fc5b1d8a999420ef1b/media.mp3",
         "at": "2026-12-29T23:00:00Z",
@@ -197843,14 +197848,14 @@
         "a": "https://sphinx.acast.com/p/open/s/6b2082b2421133bd58aaf3e1/e/6b2bdabb83f1f99f649a9d3e/media.mp3",
         "at": "2026-12-23T23:00:00Z",
         "t": "بخش سوم: نشریات به اصطلاح مبتذل به چه کار جدی مشغول اند؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6b2082b2421133bd58aaf3e1/e/6b2bd9823082a78ff0f93d36/media.mp3",
-        "at": "2026-12-23T14:24:03Z",
-        "t": "بخش دوم: مردان می دانند برای چه پول خرج می کنند، زنان چطور؟"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T20:30:00Z",
+        "link": "https://shows.acast.com/1983/episodes/6b2bf6ee83f1f99f64a949cb",
+        "title": "فصل چهارم: مبادله سکس در محیط کار/ بخش اول: آیا زنان در طی قرارداد کار فقط نیروی کارشان را می‌فروشند؟"
+      },
       {
         "at": "2026-12-29T23:00:00Z",
         "link": "https://shows.acast.com/1983/episodes/6b2bf1fc5b1d8a999420ef1b",
@@ -197860,11 +197865,6 @@
         "at": "2026-12-28T23:00:00Z",
         "link": "https://shows.acast.com/1983/episodes/6b2bf1149c7c2acf2492640f",
         "title": "بخش سوم: آیا تعریف سکسی بودن مرد و زن یکی است؟"
-      },
-      {
-        "at": "2026-12-27T23:00:00Z",
-        "link": "https://shows.acast.com/1983/episodes/6b2bef8d5b1d8a99941ff0d6",
-        "title": "بخش دوم: چرا مردان موضوع سکس نیستند"
       }
     ],
     "recent_30d": [
@@ -197879,7 +197879,7 @@
       0,
       0,
       0,
-      15
+      16
     ],
     "status": "active"
   },
