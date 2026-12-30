@@ -140,6 +140,21 @@ layout: default
   <div class="pod-end">
     {% if can_listen %}<hr class="pp-divider">{% endif %}
     {% include pp-newsletter.html %}
+    {% unless content contains 'خانه‌ی پادکست‌های فارسی' %}
+    <section class="pp-podcast-brand" aria-label="معرفی پرشین‌پاد">
+      <p class="pp-brand-kicker">PersianPod · راهنمای پادکست‌های فارسی</p>
+      <h2>پرشین‌پاد؛ خانه‌ی پادکست‌های فارسی</h2>
+      <p class="pp-brand-copy">پرشین‌پاد جایی برای کشف و دنبال‌کردن پادکست‌های فارسی است؛ از برنامه‌های تازه و مستقل تا مجموعه‌هایی که هر روز قسمت‌های جدیدی منتشر می‌کنند.</p>
+      <div class="pp-brand-links">
+        <a href="https://persianpod.ir/" target="_blank" rel="noopener">🌐 وب‌سایت پرشین‌پاد</a>
+        <a href="https://t.me/persianpod" target="_blank" rel="noopener">✈️ تلگرام پرشین‌پاد</a>
+        <a href="mailto:info@persianpod.ir">✉️ ارتباط با پرشین‌پاد</a>
+      </div>
+      <p class="pp-brand-quote">«خانه‌ی پادکست‌های فارسی»</p>
+      <p class="pp-brand-sign">— PersianPod</p>
+    </section>
+    <p class="pp-podcast-brand-note"><a href="https://persianpod.ir/" target="_blank" rel="noopener">پرشین‌پاد</a>؛ خانه‌ی پادکست‌های فارسی ❤️</p>
+    {% endunless %}
   </div>
 </article>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastSeries","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"inLanguage":"fa"{% if page.rss %},"webFeed":{{ page.rss | jsonify }}{% endif %}}</script>
