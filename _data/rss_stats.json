@@ -12584,7 +12584,7 @@
     "avg_length": 27,
     "episodes": 56,
     "eps_365": 56,
-    "eps_90": 55,
+    "eps_90": 54,
     "first_at": "2026-10-01",
     "first_year": 1405,
     "last": "1405/10/04",
@@ -12673,8 +12673,8 @@
       0,
       0,
       0,
-      1,
-      47,
+      2,
+      46,
       4,
       4
     ],
@@ -24907,7 +24907,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       9,
       0,
       0,
@@ -77029,7 +77029,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 799,
-    "eps_365": 581,
+    "eps_365": 580,
     "eps_90": 231,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -153349,8 +153349,8 @@
       0,
       0,
       0,
-      21,
-      27,
+      22,
+      26,
       14
     ],
     "status": "active"
@@ -168408,20 +168408,26 @@
   },
   "roait-lain": {
     "avg_gap_days": 9.6,
-    "avg_length": 71,
-    "episodes": 50,
-    "eps_365": 38,
-    "eps_90": 12,
+    "avg_length": 73,
+    "episodes": 51,
+    "eps_365": 39,
+    "eps_90": 13,
     "first_at": "2025-11-17",
     "first_year": 1404,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T17:23:12Z",
-    "last_link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/93d6dec6-5f16-4f3a-9a9b-c91505e2073a/play.mp3?v=1",
-    "last_title": "آسمان ایران در محاصره قسمت پایانی آسمان در خط آتش",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T17:12:14Z",
+    "last_link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/e19a5f33-97bc-4165-9585-e79664fe2412/play.mp3?v=1",
+    "last_title": "تاریخ پنهان مواد روان گردان در میدان های جنگ",
     "max_length": 110,
     "median_length": 54,
     "min_length": 24,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/e19a5f33-97bc-4165-9585-e79664fe2412/play.mp3?v=1",
+        "at": "2026-12-30T17:12:14Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/e19a5f33-97bc-4165-9585-e79664fe2412/artwork.jpg?v=1",
+        "t": "تاریخ پنهان مواد روان گردان در میدان های جنگ"
+      },
       {
         "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/93d6dec6-5f16-4f3a-9a9b-c91505e2073a/play.mp3?v=1",
         "at": "2026-12-20T17:23:12Z",
@@ -168463,15 +168469,15 @@
         "at": "2026-11-10T17:47:14Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/ce180b95-363c-413a-97a6-eb8665e3e1bd/artwork.jpg?v=2",
         "t": "هیولای ۲۱ چهره"
-      },
-      {
-        "a": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/e8e2d440-aa1e-4185-9ca2-7458a8595ca6/play.mp3?v=1",
-        "at": "2026-11-06T08:38:13Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/e8e2d440-aa1e-4185-9ca2-7458a8595ca6/artwork.jpg?v=1",
-        "t": "عملیات در انتبه | چهار هزار کیلومتر تا اوگاندا"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T17:12:14Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/e19a5f33-97bc-4165-9585-e79664fe2412/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/e19a5f33-97bc-4165-9585-e79664fe2412/play.mp3?v=1",
+        "title": "تاریخ پنهان مواد روان گردان در میدان های جنگ"
+      },
       {
         "at": "2026-12-20T17:23:12Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/93d6dec6-5f16-4f3a-9a9b-c91505e2073a/artwork.jpg?v=1",
@@ -168483,12 +168489,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/6f7c11d8-0eb1-4649-b5b1-596a3585abcc/play.mp3?v=1",
         "title": "آسمان ایران در محاصره قسمت دوم بحران در کابین"
-      },
-      {
-        "at": "2026-12-09T15:50:30Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episodes/46460451-3801-401a-b9fe-ec58b66abcc6/artwork.jpg?v=1",
-        "link": "https://player.rabt.space/podcast/9ffbe5b1-cd23-4dc9-97aa-96b1c698b823/episode/46460451-3801-401a-b9fe-ec58b66abcc6/play.mp3?v=1",
-        "title": "آسمان ایران در محاصره قسمت اول کابوس در ارتفاع"
       }
     ],
     "recent_30d": [
@@ -168503,7 +168503,7 @@
       6,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
