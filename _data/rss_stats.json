@@ -107405,21 +107405,27 @@
     "status": "active"
   },
   "padkst-3919555": {
-    "avg_gap_days": 56.0,
-    "avg_length": 110,
-    "episodes": 43,
-    "eps_365": 4,
-    "eps_90": 2,
+    "avg_gap_days": 50.2,
+    "avg_length": 111,
+    "episodes": 44,
+    "eps_365": 5,
+    "eps_90": 3,
     "first_at": "2021-03-05",
     "first_year": 1399,
-    "last": "1405/09/06",
-    "last_at": "2026-11-27T09:31:11Z",
-    "last_link": "https://s3.castbox.fm/17/6e/30/25854347ebae8ac99c595a7dac.mp3",
-    "last_title": "E40-خرید ملک در دبی - مجتبی ذوالفقاری",
+    "last": "1405/10/09",
+    "last_at": "2026-12-30T15:20:07Z",
+    "last_link": "https://s3.castbox.fm/49/f0/77/6d5c0249e5a1dfb0293d40fa1e.mp3",
+    "last_title": "E41- ژان بقوسیان؛ کارآفرینی در ایران، صنعت آموزش و آینده کسب‌وکار با هوش مصنوعی",
     "max_length": 195,
     "median_length": 117,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/49/f0/77/6d5c0249e5a1dfb0293d40fa1e.mp3",
+        "at": "2026-12-30T15:20:07Z",
+        "i": "https://s3.castbox.fm/24/cc/3c/4a5a9a4cd9bc931f16c50e4c1c.jpg",
+        "t": "E41- ژان بقوسیان؛ کارآفرینی در ایران، صنعت آموزش و آینده کسب‌وکار با هوش مصنوعی"
+      },
       {
         "a": "https://s3.castbox.fm/17/6e/30/25854347ebae8ac99c595a7dac.mp3",
         "at": "2026-11-27T09:31:11Z",
@@ -107461,15 +107467,15 @@
         "at": "2024-11-18T07:24:12Z",
         "i": "https://s3.castbox.fm/0b/cc/54/943bd944bfb39fb2f192afe021.jpg",
         "t": "E34- Kani Rush علی بهرام پور - کانی راش - پوشاک آقایان (بخش دوم)"
-      },
-      {
-        "a": "https://s3.castbox.fm/5d/72/0f/4e64d1490f9c95e121930962ef.mp3",
-        "at": "2024-10-22T09:50:58Z",
-        "i": "https://s3.castbox.fm/ef/f1/16/db98a1433f9ee35e4cc79d8658.jpg",
-        "t": "E33- KaniRush   علی بهرام پور - کانی راش - پوشاک آقایان (بخش اول)"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-30T15:20:07Z",
+        "i": "https://s3.castbox.fm/24/cc/3c/4a5a9a4cd9bc931f16c50e4c1c.jpg",
+        "link": "https://s3.castbox.fm/49/f0/77/6d5c0249e5a1dfb0293d40fa1e.mp3",
+        "title": "E41- ژان بقوسیان؛ کارآفرینی در ایران، صنعت آموزش و آینده کسب‌وکار با هوش مصنوعی"
+      },
       {
         "at": "2026-11-27T09:31:11Z",
         "i": "https://s3.castbox.fm/46/c8/1b/67d1fa43b6853ef4abc0d865c6.jpg",
@@ -107481,12 +107487,6 @@
         "i": "https://s3.castbox.fm/d6/cf/65/c734d444358b1e4c098b486317.jpg",
         "link": "https://s3.castbox.fm/b6/0a/36/0eff1b4eb28904e3c8a9fd3be4.mp3",
         "title": "E39- مدیریت و رهبری در بحران - دکتر محسن طباطبایی"
-      },
-      {
-        "at": "2026-07-24T13:04:17Z",
-        "i": "https://s3.castbox.fm/96/88/24/c9c8994286957d1f10c4e3dba7.jpg",
-        "link": "https://s3.castbox.fm/16/3d/2c/19c5d6430195f6a0f7bc1e2133.mp3",
-        "title": "E38- ثبت شرکت، ثبت برند و علائم تجاری - مرتضی زبده سجاد سلیمانی"
       }
     ],
     "recent_30d": [
@@ -107501,7 +107501,7 @@
       0,
       1,
       1,
-      0
+      1
     ],
     "status": "active"
   },
