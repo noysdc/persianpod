@@ -27,8 +27,15 @@ async function loadEnrichment(page=enrichmentPage){
 async function setEnrichmentQueue(slug,action){return setEnrichmentQueueBulk([slug],action);}
 async function setEnrichmentQueueBulk(slugs,action){
  const ids=[...new Set(slugs)].filter(x=>/^[a-z0-9][a-z0-9_-]{0,100}$/.test(x));if(!ids.length)return toast("صفحه‌ای انتخاب نشده است.");
+ if(!["exclude","include"].includes(action))return toast("نوع تغییر صف معتبر نیست.");
  if(!confirm(ids.length+" صفحه "+(action==="exclude"?"از صف ساخت خودکار خارج شوند و دیگر خودکار برنگردند":"دوباره به انتهای صف ساخت خودکار اضافه شوند")+"؟ متن فعلی تغییر نمی‌کند."))return;
- try{const d=await api("enrichment",{method:"POST",body:JSON.stringify({slugs:ids,action})});selectedEnrichmentSlugs.clear();toast((action==="exclude"?"خارج‌شده از صف: ":"بازگردانده‌شده به صف: ")+d.success);await loadEnrichment(enrichmentPage);}catch(e){toast("تغییر صف انجام نشد: "+e.message);}
+ const controls=[...document.querySelectorAll("[data-enrich-queue]")];controls.forEach(b=>{if(ids.includes(b.dataset.slug)){b.disabled=true;b.textContent="در حال ذخیره…";}});
+ try{
+  const d=await api("enrichment",{method:"POST",body:JSON.stringify({slugs:ids,action})});
+  if(!d.ok||Number(d.success)!==ids.length||d.verified!==true)throw Error("سرور تغییر صف را تأیید نکرد.");
+  selectedEnrichmentSlugs.clear();toast((action==="exclude"?"خارج‌شده از صف: ":"بازگردانده‌شده به صف: ")+d.success);
+  await loadEnrichment(enrichmentPage);
+ }catch(e){toast("تغییر صف انجام نشد: "+e.message);await loadEnrichment(enrichmentPage);}
 }
 async function runBulkEnrichment(){
  const ids=[...selectedEnrichmentSlugs];if(!ids.length)return toast("ابتدا صفحه‌ها را انتخاب کن.");if(ids.length>10)return toast("در هر نوبت حداکثر ۱۰ صفحه را انتخاب کن.");
