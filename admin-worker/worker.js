@@ -396,7 +396,7 @@ async function regGemini(env,prompt,model){
  let parsed;try{parsed=JSON.parse(out)}catch{throw new Error("خروجی Gemini ساختار JSON معتبر نداشت؛ دوباره تولید کن.");}
  return {data:parsed,model};
 }
-async function regStage(label,work){try{return await work();}catch(e){const message=String(e?.message||e);if(/timeout|timed out|aborted/i.test(message))throw new Error(label+" با وقفه‌ی زمانی مواجه شد؛ لطفاً دوباره تلاش کن. جزئیات: "+message.slice(0,120));throw new Error(label+" ناموفق بود: "+message.slice(0,220));}}
+async function regStage(label,work){try{return await work();}catch(e){const message=String(e?.message||e);const wrapped=/timeout|timed out|aborted/i.test(message)?new Error(label+" با وقفه‌ی زمانی مواجه شد؛ لطفاً دوباره تلاش کن. جزئیات: "+message.slice(0,120)):new Error(label+" ناموفق بود: "+message.slice(0,220));wrapped.status=e?.status||(/timeout|timed out|aborted/i.test(message)?503:undefined);throw wrapped;}}
 
 function regSetFrontMatter(markdown,key,value){
  const safe=JSON.stringify(value??"");
@@ -581,7 +581,7 @@ async function api(req,env,url){
     const qualityNotes=[];
     if(aiMarkdown.length<350)qualityNotes.push("خروجی Gemini برای انتشار بیش از حد کوتاه بود.");
     if(evidence.length>=2&&matched<2)qualityNotes.push("متن Gemini به اندازه‌ی کافی به قسمت‌های واقعی RSS ارجاع نداد.");
-    if(!/^---\\s*\\r?\\n/.test(aiMarkdown)||!/^##\\s+/m.test(aiMarkdown))qualityNotes.push("ساختار Markdown خروجی Gemini کامل نبود.");
+    if(!/^---\s*\r?\n/.test(aiMarkdown.trim())||!/^##\s+/m.test(aiMarkdown))qualityNotes.push("ساختار Markdown خروجی Gemini کامل نبود.");
     if(qualityNotes.length){
       const fallback=regGenerateFromRss(form,feed,cfg.categories,d.hasLogo===true);
       generated=fallback.generated;
