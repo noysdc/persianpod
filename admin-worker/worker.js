@@ -419,8 +419,10 @@ async function regGenerateFromRss(form,feed,categories,hasLogo=false){
  const host=new URL(feed.url).hostname.replace(/^www\\./,"").split(".")[0];
  const feedPath=new URL(feed.url).pathname.split("/").filter(Boolean).join("-");
  const fallbackSlug=[host,feedPath].filter(Boolean).join("-");
- const slug=String(front.slug||base||fallbackSlug||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-+|-+$/g,"").slice(0,90);
- if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست را در فرم وارد کن.");
+ const slugCandidate=String(front.slug||base||fallbackSlug||"podcast");
+ let slug=slugCandidate.toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-+|-+$/g,"").slice(0,90);
+ if(!slug)slug=String(base||fallbackSlug||"podcast").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/-+/g,"-").replace(/^-+|-+$/g,"").slice(0,90);
+ if(!slug)throw new Error("برای ساخت شناسه، نام انگلیسی پادکست یا نشانی RSS معتبر لازم است.");
  const category=categories.some(x=>x.name===front.category)?front.category:"";
  const subcategories=list(front.subcategories),tags=list(front.tags);
  const publicFields=["status","language","creator","country","city","start_year","episode_count","frequency","duration","audience","logo","castbox_id","castbox_channel","apple_podcasts","spotify","website","youtube","instagram","telegram","threads","email","collab","collab_types"];
