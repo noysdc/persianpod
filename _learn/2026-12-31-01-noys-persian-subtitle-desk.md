@@ -1,7 +1,7 @@
 ---
 title: "میز زیرنویس فارسی نویز؛ تبدیل گفتار پادکست به متن و زیرنویس"
 description: "راهنمای قدم‌به‌قدم استفاده از ابزار رایگان NOYS Persian Subtitle Desk برای پیاده‌سازی فایل صوتی فارسی، بازبینی متن و ساخت خروجی SRT، Markdown و TXT؛ همراه با نکات مهم استفاده در موبایل."
-date: 2026-12-31 01:00:00 +0330
+date: 2026-12-30 12:00:00 +0330
 permalink: /learn/noys-persian-subtitle-desk/
 tags: ["پادکست", "زیرنویس فارسی", "تبدیل گفتار به متن", "ابزار رایگان", "NOYS"]
 image: "/assets/img/learn/noys-persian-subtitle-desk.webp"
