@@ -399,10 +399,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/volant-note/feed/"
   },
-  "orzshi": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/sport/feed"
-  },
   "osl-nioz-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
@@ -442,10 +438,6 @@
   "podcast-farsi-2435299": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
-  },
-  "podcast-farsi-hlghh-hai-mfghodh": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://missedlinkspodcast.com/?feed=podcast"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
@@ -638,10 +630,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "ParseError: syntax error: line 1, column 0",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",

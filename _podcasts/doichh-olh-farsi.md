@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [موج تازه حملات روسیه به اوکراین در آستانه آتش‌بس دو روزه سال نو](https://www.dw.com/fa-ir/%D9%85%D9%88%D8%AC-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%A8%D9%87-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A2%D8%AA%D8%B4%E2%80%8C%D8%A8%D8%B3-%D8%AF%D9%88-%D8%B1%D9%88%D8%B2%D9%87-%D8%B3%D8%A7%D9%84-%D9%86%D9%88/a-80319881?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [شکایت هرانا از مقامات حکومت ایران؛ دادخواهی کشتار دی‌ماه در آلمان](https://www.dw.com/fa-ir/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%87%D8%B1%D8%A7%D9%86%D8%A7-%D8%A7%D8%B2-%D9%85%D9%82%D8%A7%D9%85%D8%A7%D8%AA-%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%AF%D8%A7%D8%AF%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%DA%A9%D8%B4%D8%AA%D8%A7%D8%B1-%D8%AF%DB%8C%E2%80%8C%D9%85%D8%A7%D9%87-%D8%AF%D8%B1-%D8%A2%D9%84%D9%85%D8%A7%D9%86/a-80319930?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [دونالد ترامپ: تسلیحات کوبا ممکن است از ایران تامین شده باشند](https://www.dw.com/fa-ir/%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA-%DA%A9%D9%88%D8%A8%D8%A7-%D9%85%D9%85%DA%A9%D9%86-%D8%A7%D8%B3%D8%AA-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4%D9%86%D8%AF/a-80318966?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [کتائب حزب‌الله بر پایبندی به توافق تسلیحاتی با دولت عراق تأکید کرد](https://www.dw.com/fa-ir/%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8%E2%80%8C%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D8%B3%D9%84%DB%8C%D8%AD%D8%A7%D8%AA%DB%8C-%D8%A8%D8%A7-%D8%AF%D9%88%D9%84%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF/live-80318116?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 
