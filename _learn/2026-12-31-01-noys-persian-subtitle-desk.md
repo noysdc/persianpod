@@ -4,7 +4,7 @@ description: "راهنمای قدم‌به‌قدم استفاده از ابزا
 date: 2026-12-31 12:00:00 +0330
 permalink: /learn/noys-persian-subtitle-desk/
 tags: ["پادکست", "زیرنویس فارسی", "تبدیل گفتار به متن", "ابزار رایگان", "NOYS"]
-image: "/assets/img/learn/noys-persian-subtitle-desk.svg"
+image: "/assets/img/learn/noys-persian-subtitle-desk.webp"
 image_alt: "کاور میز زیرنویس فارسی نویز با نمایش موج صدا و خروجی زیرنویس"
 ---
 
