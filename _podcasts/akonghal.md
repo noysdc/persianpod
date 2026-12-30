@@ -25,7 +25,6 @@ published: true
 اقتصاد؛ کتاب؛ اقتصاددانان؛ اقتصاد به زبان ساده؛ زندگی و اقتصاد؛ سفر؛ فیلم؛
 
 ## تازه‌ترین قسمت‌ها
-
 - [فروش کلیه](https://podcasters.spotify.com/pod/show/mohammadrezafarhadipour/episodes/ep-e14pm0s){:target="_blank" rel="noopener"}
 - [سکته قلبی در روستو](https://podcasters.spotify.com/pod/show/mohammadrezafarhadipour/episodes/ep-e14pluo){:target="_blank" rel="noopener"}
 - [چرا کشورها شکست میخورند؟ (قسمت سوم)](https://podcasters.spotify.com/pod/show/mohammadrezafarhadipour/episodes/ep-e14plt0){:target="_blank" rel="noopener"}

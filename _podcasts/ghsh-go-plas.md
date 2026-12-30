@@ -26,10 +26,9 @@ published: true
 داستان‌های کوتاه، جهان‌های بزرگ | کاری از پادکست قصه گو برای پخش تبلیغات در پادکست‌های فارسی به ربط‌هاست مراجعه کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- چهاردهم: جوان خیالی
-- سیزدهم: سه زن مکار
-- دوازدهم: هانس خوش‌شانس
+- [چهاردهم: جوان خیالی](https://play.rabt.host/podcast/d8fbf6a4-169a-4700-ac8d-a8b1c6dc136f/episode/f02b0635-0833-4644-a074-0d46caa8b8e1/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [سیزدهم: سه زن مکار](https://play.rabt.host/podcast/d8fbf6a4-169a-4700-ac8d-a8b1c6dc136f/episode/184ef882-d4b5-4816-8b8f-520768aaa3f4/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [دوازدهم: هانس خوش‌شانس](https://play.rabt.host/podcast/d8fbf6a4-169a-4700-ac8d-a8b1c6dc136f/episode/ea8ed247-25f0-4312-82b4-d10cf5cdf2e4/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

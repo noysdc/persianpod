@@ -25,10 +25,9 @@ published: true
 به کانال من خوش اومدید!
 
 ## تازه‌ترین قسمت‌ها
-
-- قسمت پانزدهم
-- قسمت چهاردهم
-- قسمت سیزدهم
+- [قسمت پانزدهم](https://s3.castbox.fm/e6/0a/17/e3241645b9b61b02da0bae4513.mp3){:target="_blank" rel="noopener"}
+- [قسمت چهاردهم](https://s3.castbox.fm/f8/a8/d5/b537fe4a7b988a95e5c80b0291.mp3){:target="_blank" rel="noopener"}
+- [قسمت سیزدهم](https://s3.castbox.fm/0b/1a/b8/fc636144408aba52e3c0336f0a.mp3){:target="_blank" rel="noopener"}
 
 ---
 

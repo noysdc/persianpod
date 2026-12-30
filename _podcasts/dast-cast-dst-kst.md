@@ -26,10 +26,9 @@ published: true
 دست کست در مورد نقش و اهمیت دست است این پادکست ترکیب‌های واژگانی و کاربردهای دست را بهانه قرار می‌دهد تا در یک فضای سرگرم‌کننده و با مستندنگاری، به محتواهای گوناگون بپردازد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۱۲: قطعِ دست](https://podcasters.spotify.com/pod/show/dastcast/episodes/ep-e10pscu){:target="_blank" rel="noopener"}
 - [اپیزود ۱۱: دستمال کاغذی - حساسیت فصلی](https://podcasters.spotify.com/pod/show/dastcast/episodes/--eugqg7){:target="_blank" rel="noopener"}
-- [اپیزود ۱۰: دست‌پخت دوم - هنر آشپزی](https://podcasters.spotify.com/pod/show/dastcast/episodes/--es0mdd){:target="_blank" rel="noopener"}
+- [اپیزود ۰۸: دست خوان - خط بریل](https://podcasters.spotify.com/pod/show/dastcast/episodes/--eogt89){:target="_blank" rel="noopener"}
 
 ---
 

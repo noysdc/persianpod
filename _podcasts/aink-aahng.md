@@ -26,7 +26,6 @@ published: true
 اینک آهنگ قصه‌ی ترانه‌های فارسیِ دهه‌های گذشته تا حال رو مرور می‌کنه و از خاطرات اونها و خاطره‌هایی که ساختن تعریف می‌کنه
 
 ## تازه‌ترین قسمت‌ها
-
 - [اینک آهنگ ٠٣٠ - سوغاتی](https://shows.acast.com/inakahang/episodes/6b26ced8849f262ec1795730){:target="_blank" rel="noopener"}
 - [اینک آهنگ ٠٢٩ - لالایی](https://shows.acast.com/inakahang/episodes/6afc567e330c81f0a55a37bb){:target="_blank" rel="noopener"}
 - [اینک آهنگ ٠٢٨ - کلاه مخملی](https://shows.acast.com/inakahang/episodes/6acdec2e937a3c900fb0c597){:target="_blank" rel="noopener"}

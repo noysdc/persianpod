@@ -26,10 +26,9 @@ published: true
 من، نیلوفر احمدی، نویسنده هرمزگانی میخواهم شما را با یکی از ناشناخته ترین و اسرارآمیزترین مناطق ایران آشنا کنم. با من همسفر باشید .
 
 ## تازه‌ترین قسمت‌ها
-
-- [مقدمه کتاب اهل هوا نوشته غلامحسین ساعدی](https://anchor.fm/hormozganmysteriousland/episodes/ep-ed4vjv){:target="_blank" rel="noopener"}
 - [کتاب اهل هوا - فصل سوم / نوبان : بخش دوم](https://podcasters.spotify.com/pod/show/hormozganmysteriousland/episodes/--edp401){:target="_blank" rel="noopener"}
 - [کتاب اهل هوا - فصل سوم / نوبان : بخش اول](https://podcasters.spotify.com/pod/show/hormozganmysteriousland/episodes/--edn9h9){:target="_blank" rel="noopener"}
+- [کتاب اهل هوا - فصل دوم : زار /بخش ششم](https://podcasters.spotify.com/pod/show/hormozganmysteriousland/episodes/--edlllf){:target="_blank" rel="noopener"}
 
 ---
 
