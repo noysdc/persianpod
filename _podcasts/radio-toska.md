@@ -26,7 +26,6 @@ published: true
 رسالتم جاری کردن عشق و آرامشه... گوینده و تهیه‌کننده: متین رضایی 🔁 لینک کانال تلگرام: t.me/radio_toska 🔁 جهت شرکت در دوره‌های گویندگی و فن بیان (حضوری و آنلاین): T.me/matin_voiceacademy
 
 ## تازه‌ترین قسمت‌ها
-
 - [سلام](https://podcasters.spotify.com/pod/show/radio-toska/episodes/ep-e3bnjdt){:target="_blank" rel="noopener"}
 - [تاک](https://podcasters.spotify.com/pod/show/radio-toska/episodes/ep-e3b12se){:target="_blank" rel="noopener"}
 - [آرزو](https://podcasters.spotify.com/pod/show/radio-toska/episodes/ep-e3b12od){:target="_blank" rel="noopener"}

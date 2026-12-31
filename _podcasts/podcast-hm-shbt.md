@@ -27,10 +27,9 @@ published: true
 هم‌صحبت همینطور که از اسمش مشخصه، قراره یه پادکست گفتگو محور باشه که من توش میخوام با آدمای مختلف در مورد موضوعات مختلف صحبت کنم. این گفتگو هم از زندگی و تجربیات شخصی این آدماست و هم در مورد روابط اجتماعی و ارتباطاتمون، یا هر موضوعی که میتونه این روزا دغدغه ی هر کدوم از ماها باشه. اما قرار نیست کسایی که اینجا صحبت میکنن، لزوما جز آدمای خیلی موفق یا کسی که یه کار خیلی خاص انجام داده باشه، باشن! خود تو هم میتونی جز یکی از این آدمها باشی و اگه حرفی برای گفتن داری، باهامون هم‌صحبت بشی... بهم پیام بده تا با هم در ارتباط باشیم :)
 
 ## تازه‌ترین قسمت‌ها
-
+- [Ep13 || اپیزود سیزده - رومینا](https://podcasters.spotify.com/pod/show/hamsohbat/episodes/Ep13------e3qpunt){:target="_blank" rel="noopener"}
 - [Ep12 || اپیزود دوازده - نوید](https://podcasters.spotify.com/pod/show/hamsohbat/episodes/Ep12------e3a3jkm){:target="_blank" rel="noopener"}
 - [Ep11 || اپیزود یازده - شکوه محمدی](https://podcasters.spotify.com/pod/show/hamsohbat/episodes/Ep11------e37h76o){:target="_blank" rel="noopener"}
-- [Ep10 || اپیزود ده - جواد](https://podcasters.spotify.com/pod/show/hamsohbat/episodes/Ep10------e343si2){:target="_blank" rel="noopener"}
 
 ---
 

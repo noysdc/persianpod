@@ -27,7 +27,6 @@ published: true
 .سوکست روایت کسانی، که شنیدنی است Sucastofficial
 
 ## تازه‌ترین قسمت‌ها
-
 - [عبدالله یزدان بخش(بومی سازی تکنولوژی)](https://podcasters.spotify.com/pod/show/mohammadreza-simriz5/episodes/ep-e3nek6d){:target="_blank" rel="noopener"}
 - [امیر حسین عطاریانی(هویت بخشی به کسب و کار)](https://podcasters.spotify.com/pod/show/mohammadreza-simriz5/episodes/ep-e3lqge1){:target="_blank" rel="noopener"}
 - [حسین محمدیان(صادرات در کسب و کار)](https://podcasters.spotify.com/pod/show/mohammadreza-simriz5/episodes/ep-e3ko1rb){:target="_blank" rel="noopener"}

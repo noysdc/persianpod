@@ -27,7 +27,6 @@ published: true
 قصه های شنیدنی از مثل های ایرانی
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود دوازده:سفر به سرزمین رویاها](https://dotcast.org/p/dqxgy74a/ucjgyn0jme/){:target="_blank" rel="noopener"}
 - [اپیزود یازده: داستان بچه های ایران](https://dotcast.org/p/dqxgy74a/95fnyry9bl/){:target="_blank" rel="noopener"}
 - [اپیزود ده:سمنو آی سمنو](https://dotcast.org/p/dqxgy74a/w2klpui8m6/){:target="_blank" rel="noopener"}

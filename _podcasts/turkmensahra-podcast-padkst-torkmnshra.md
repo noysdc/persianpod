@@ -28,7 +28,6 @@ published: true
 پادکست تورکمنصحرا، پادکستی درباره زبان، فرهنگ و تاریخ مردم تورکمنصحرا است. ما را در شبکه های اجتماعی همراهی کنید. http://turkmenradio.com/ https://twitter.com/TurkmenSahratv1 https://instagram.com/turkmensahratv https://facebook.com/turkmensahratv1 https://www.youtube.com/@turkmensahratv5022
 
 ## تازه‌ترین قسمت‌ها
-
 - [Türkmensâhra Tv 📺 - E14](https://podcasters.spotify.com/pod/show/turkmensahra/episodes/Trkmenshra-Tv----E14-e2b5m0){:target="_blank" rel="noopener"}
 - [Türkmensâhra Tv 📺 - E13](https://podcasters.spotify.com/pod/show/turkmensahra/episodes/Trkmenshra-Tv----E13-e28jvk){:target="_blank" rel="noopener"}
 - [Türkmensâhra Tv 📺 - E12](https://podcasters.spotify.com/pod/show/turkmensahra/episodes/Trkmenshra-Tv----E12-e25sqs){:target="_blank" rel="noopener"}

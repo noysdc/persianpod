@@ -26,10 +26,9 @@ published: true
 “تيله”معجون دلچسبي است از رفاقت و همكاري، هر دو‌صمیمانه و بي مانند؛ برآمده از دل و ذهن هنرمندانی که دلبسته‌ی فرهنگ و ادب‌اند. این مجموعه به بهانه قصه خواندن و قصه نوشتن، فارغ از دغدغه‌ی فاصله و جغرافیا، در تابستان هزار و‌ چهارصد ‌و یک کلید خورد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود بیستم: خانه ی خیابانِ بهار](https://podcasters.spotify.com/pod/show/teeleh-podcast/episodes/ep-e3gst2s){:target="_blank" rel="noopener"}
 - [اپیزود هجدهم: آنچه گذشت](https://podcasters.spotify.com/pod/show/teeleh-podcast/episodes/ep-e39vj84){:target="_blank" rel="noopener"}
-- [اپیزود شانزدهم: از جاده‌ى خردل‌هاى طلايى تا بهار دماوند...](https://podcasters.spotify.com/pod/show/teeleh-podcast/episodes/ep-e39umqc){:target="_blank" rel="noopener"}
+- [چند درجه زير صفر ‎:اپيزود پانزدهم](https://podcasters.spotify.com/pod/show/teeleh-podcast/episodes/ep-e39umjs){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 تجربیات معماری و شهرسازی
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت سیزدهم- مسابقات معماری](https://redcircle.com/shows/f7cb9a32-aa97-493b-9a51-6aef2cc2a517/episodes/9f8c0e18-9ee7-4d6f-9c6b-b7bbd9377dc0){:target="_blank" rel="noopener"}
 - [قسمت داوزدهم- کارگاه ساختمانی](https://redcircle.com/shows/f7cb9a32-aa97-493b-9a51-6aef2cc2a517/episodes/770c2875-e22c-47de-8479-a3ad6cd68365){:target="_blank" rel="noopener"}
 - [قسمت یازدهم - نظارت](https://redcircle.com/shows/f7cb9a32-aa97-493b-9a51-6aef2cc2a517/episodes/c65abd62-c5d0-4d7c-9568-a74c8d47c09f){:target="_blank" rel="noopener"}

@@ -27,7 +27,6 @@ published: true
 در این برنامه که به مناسبت ایام نوروز تهیه شده در قالب 13 برنامه طنز گونه٬ نعیم پارسی پور جوان 17 ساله از اتفاقاتی که در سال گذشته برایش اتفاق افتاده می‌گوید و درس‌هایی که از این اتفاقات می گیرد و قول هایی که برای سال آینده به خودش می‌دهد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [روز ۱+۱۲](https://share.transistor.fm/s/0e01a452){:target="_blank" rel="noopener"}
 - [اسفند ۹۷](https://share.transistor.fm/s/5f18eb66){:target="_blank" rel="noopener"}
 - [بهمن ۹۷](https://share.transistor.fm/s/e82cdec0){:target="_blank" rel="noopener"}

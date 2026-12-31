@@ -26,10 +26,9 @@ published: true
 این پادکست، نتیجه بی‌کاری‌های دوران کرونا و قرنطینه هستش تا حوصله‌مون سر نره
 
 ## تازه‌ترین قسمت‌ها
-
 - [قرنطینه قسمت شانزدهم: اینترنت، درد و دل و توهین](https://podcasters.spotify.com/pod/show/gharantine/episodes/ep-edsc24){:target="_blank" rel="noopener"}
 - [قرنطینه قسمت پانزدهم: زلزله و پسر ایلان ماسک](https://podcasters.spotify.com/pod/show/gharantine/episodes/ep-edpoo9){:target="_blank" rel="noopener"}
-- [قرنطینه قسمت چهاردهم: گوگل و میمون بچه دزد](https://anchor.fm/gharantine/episodes/ep-edklm2){:target="_blank" rel="noopener"}
+- [قرنطینه قسمت دوازدهم: خواب‌های پریشان، استوری‌های توی ماشین و بورس](https://podcasters.spotify.com/pod/show/gharantine/episodes/ep-ediftq){:target="_blank" rel="noopener"}
 
 ---
 

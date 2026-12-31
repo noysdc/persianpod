@@ -26,7 +26,6 @@ published: true
 هر دوشنبه ساعت 7 صبح به وقت ایران منتظر زندگی خوش باشید
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت پایانی فصل اول: هیچ وقت برای شاد بودن دیر نیست](https://rss.com/podcasts/good-life-pod/2358462){:target="_blank" rel="noopener"}
 - [قسمت دهم: همه دوستان مهم‌اند](https://rss.com/podcasts/good-life-pod/2331537){:target="_blank" rel="noopener"}
 - [قسمت نهم: زندگی خوش در کار](https://rss.com/podcasts/good-life-pod/2318945){:target="_blank" rel="noopener"}

@@ -25,7 +25,6 @@ published: true
 'Sin_e_Aziz' is a persian language art project by Aurora Team including love letters. ستاره‌ها را در گرو آرزوهایمان گذاشتیم شاید شفق قطبی باشیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت آخر: پایان](https://podcasters.spotify.com/pod/show/aurora-team/episodes/ep-elfp17){:target="_blank" rel="noopener"}
 - [نامه دوازدهم: ایستگاه آخر](https://podcasters.spotify.com/pod/show/aurora-team/episodes/ep-ekrh17){:target="_blank" rel="noopener"}
 - [نامه یازدهم: شفق](https://podcasters.spotify.com/pod/show/aurora-team/episodes/ep-ekgr3e){:target="_blank" rel="noopener"}

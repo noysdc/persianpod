@@ -25,10 +25,9 @@ published: true
 هیچوقت این سؤال برایمان پیش آمده که از طریق خانواده چه پیوندهایی داریم؟ و این پیوندها تا چند نسل و به چند هزار سال برمیگردد؟ چه سؤال عجیبی! بعد از ما چند نسل و چه کسانی بدینا خواهند آمد؟ آیا عمل من و انتخابهای من بر سرنوشت نسلهای آینده تأثیرگذار است؟ این چه پیوندی است میان گذاشته، حال و آینده؟ مقصد این حکایات بیداری ضمیر ما به پیودندهای ماست که همیشه دست ما را در عبور از یک عالم به عالم دیگر گرفته. این مُیَسَر نیست مگر به بیداری قوه عشق با ما همراه و همسفر باشید!
 
 ## تازه‌ترین قسمت‌ها
-
-- [متن سیزدهم - خروج محمد از نوبندگان به سوی جهرم](https://anchor.fm/journey-j/episodes/--e134ljm){:target="_blank" rel="noopener"}
-- [متن دوازده - خصوصیات جادوئی آب حافظه و هوشیاری](https://anchor.fm/journey-j/episodes/--e134jiq){:target="_blank" rel="noopener"}
-- [متن یازده - تقویت قوه عشق در روح جهانی](https://anchor.fm/journey-j/episodes/--e129bve){:target="_blank" rel="noopener"}
+- [متن سیزدهم - خروج محمد از نوبندگان به سوی جهرم](https://podcasters.spotify.com/pod/show/journey-j/episodes/--e134ljm){:target="_blank" rel="noopener"}
+- [متن دوازده - خصوصیات جادوئی آب حافظه و هوشیاری](https://podcasters.spotify.com/pod/show/journey-j/episodes/--e134jiq){:target="_blank" rel="noopener"}
+- [متن ده - خداحافط عشق همیشه جاودان](https://podcasters.spotify.com/pod/show/journey-j/episodes/--e11s4qa){:target="_blank" rel="noopener"}
 
 ---
 

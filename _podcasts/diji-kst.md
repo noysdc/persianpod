@@ -27,10 +27,9 @@ published: true
 A Persian Digimon podcast پادکست فارسی دیجی‌مون
 
 ## تازه‌ترین قسمت‌ها
-
-- [سه‌گانهٔ نیویورک](https://anchor.fm/digicast/episodes/ep-e103c0i){:target="_blank" rel="noopener"}
-- [آن‌جا و بازگشت دوباره](https://anchor.fm/digicast/episodes/ep-emvsob){:target="_blank" rel="noopener"}
-- [برادر شغال](https://anchor.fm/digicast/episodes/ep-ej1i1c){:target="_blank" rel="noopener"}
+- [سه‌گانهٔ نیویورک](https://podcasters.spotify.com/pod/show/digicast/episodes/ep-e103c0i){:target="_blank" rel="noopener"}
+- [آن‌جا و بازگشت دوباره](https://podcasters.spotify.com/pod/show/digicast/episodes/ep-emvsob){:target="_blank" rel="noopener"}
+- [برادر شغال](https://podcasters.spotify.com/pod/show/digicast/episodes/ep-ej1i1c){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,7 +26,6 @@ published: true
 «با نوید» بریف روزانه‌ی تکنولوژیه که اول فقط برای نوید آماده می‌شد تا بره سر کار، بعد تصمیم گرفتیم همون آپدیت‌ها رو بذاریم بیرون. هر قسمت حدود نیم تا چهل دقیقه‌ست: اول خبرهای Tech، استارتاپ و AI، بعد یه موضوع عمیق‌تر. خودمونی، بدون حاشیه، برای مسیر رفت‌وآمد. Ba Navid started as a daily tech brief for Navid before work. We decided to publish those same updates as a podcast. Each episode is about 30–40 minutes: first the day’s Tech, startup, and AI news, then one deeper dive. Casual, practical, made for the commute. هر روز ساعت 9 صبح به وقت ایران منتشر می‌شیم. Daily at 9:00 AM Iran time.
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود ۱۳ — کدِ بیشتر، نه لزوماً نرم‌افزارِ بیشتر](https://podcasters.spotify.com/pod/show/navid3/episodes/ep-e3qc236){:target="_blank" rel="noopener"}
 - [اپیزود ۱۲ — قربانیِ قلابی برای کلاهبردارا](https://podcasters.spotify.com/pod/show/navid3/episodes/ep-e3qam33){:target="_blank" rel="noopener"}
 - [اپیزود ۱۱ — ایجنتی که به پلیس خبرِ دروغ داد](https://podcasters.spotify.com/pod/show/navid3/episodes/ep-e3q9cn7){:target="_blank" rel="noopener"}
