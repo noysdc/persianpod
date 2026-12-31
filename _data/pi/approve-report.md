@@ -1,28 +1,25 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **20**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **17**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **271**
 
 ### منتقل‌شده
-- `aasman-ast-kh-hkm-mirand.md`
-- `afsan-kst.md`
-- `baha-i-education-farsi.md`
-- `chipton-padkst.md`
-- `diar-padkst-diyar-podcast.md`
-- `ik-dkhtr-mtold-aazr.md`
-- `kafh-bi-khoabi.md`
-- `ksb-to.md`
-- `mjlh-soti-radio-bi-hsar.md`
-- `mjmoah-padkst-hai-tosah-frdi-dr-jhan-koantomi.md`
-- `mshahdh-gr-faal.md`
-- `noai-ghghnos.md`
-- `podcast-aaban-kala.md`
-- `podcast-abdalbha-sr-khda.md`
-- `podcast-brabri.md`
-- `podcast-ti-taim.md`
-- `radio-graf-hint.md`
-- `rastak-talk-padkst-mdiriti-farsi.md`
-- `shirh-ksh-olgrd.md`
-- `tr-badna-bkhir.md`
+- `airan-plimr-iranpolymer.md`
+- `alroya-podcasts-alr-i-bodkast.md`
+- `bof.md`
+- `ghsh-hai-nostalzhinazanin-bahrami.md`
+- `kntrl-nosan-ghnd-khon-dr-diabt.md`
+- `madran-brai-slh-fransh.md`
+- `mjlh-sinmaii-moj-hftm.md`
+- `mohabat-alliance-church-sermons-gftarha-moazh-ha.md`
+- `nahid-persian-padkst-farsi-az-zhapn.md`
+- `opiak.md`
+- `podcast-chi-bbinm.md`
+- `podcast-pa-bh-rah.md`
+- `podcast-smr.md`
+- `podcast-torgh.md`
+- `podcastory-padkst-farsi-padkstori.md`
+- `tkrr-adrari.md`
+- `zhin-tor.md`
 
