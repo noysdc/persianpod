@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [رسانه‌های آمریکا از نشست ترامپ با اعضای کابینه درباره ایران خبر دادند](https://www.dw.com/fa-ir/%D8%B1%D8%B3%D8%A7%D9%86%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%D9%86%D8%B4%D8%B3%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%DA%A9%D8%A7%D8%A8%DB%8C%D9%86%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF%D9%86%D8%AF/live-80323484?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [لبنان بدون نیروهای حافظ صلح سازمان ملل چه آینده‌ای خواهد داشت؟](https://www.dw.com/fa-ir/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8-%D8%B5%D9%84%D8%AD-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84-%DA%86%D9%87-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%A7%D8%B4%D8%AA%D8%9F/a-80322520?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [بودجه ۱۴۰۶ ایران؛ دولت با چه پولی کشور را اداره می‌کند؟](https://www.dw.com/fa-ir/%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%A7-%DA%86%D9%87-%D9%BE%D9%88%D9%84%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A7%D8%AF%D8%A7%D8%B1%D9%87-%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF%D8%9F/a-80322673?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [دختر فیدل کاسترو خواستار پایان حکومت کنونی کوبا شد](https://www.dw.com/fa-ir/%D8%AF%D8%AE%D8%AA%D8%B1-%D9%81%DB%8C%D8%AF%D9%84-%DA%A9%D8%A7%D8%B3%D8%AA%D8%B1%D9%88-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%DA%A9%D9%86%D9%88%D9%86%DB%8C-%DA%A9%D9%88%D8%A8%D8%A7-%D8%B4%D8%AF/a-80321340?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 
