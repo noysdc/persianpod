@@ -194703,20 +194703,26 @@
   },
   "the-question-heist": {
     "avg_gap_days": 0.5,
-    "avg_length": 13,
-    "episodes": 40,
-    "eps_365": 40,
-    "eps_90": 40,
+    "avg_length": 12,
+    "episodes": 41,
+    "eps_365": 41,
+    "eps_90": 41,
     "first_at": "2026-12-11",
     "first_year": 1405,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T17:15:24Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3490959",
-    "last_title": "i want a pepperoni",
+    "last_at": "2026-12-31T22:25:08Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3491695",
+    "last_title": "Happy New Year",
     "max_length": 30,
-    "median_length": 12,
+    "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3491695/the-question-heist/2026_12_31_22_25_03_5f615338-c3f6-4df9-8572-9643e141cf33.mp3",
+        "at": "2026-12-31T22:25:08Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_222455_b125ed11b67bd31f0b69fe818f010fb0.jpg",
+        "t": "Happy New Year"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3490959/the-question-heist/2026_12_31_17_15_18_af8f7c16-3956-49ea-aea5-5f672da616e8.mp3",
         "at": "2026-12-31T17:15:24Z",
@@ -194758,15 +194764,15 @@
         "at": "2026-12-30T12:02:12Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_115626_9ae2446fb321c85c9582f6ca0f4f5afb.jpg",
         "t": "کنکور میخونم"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3483248/the-question-heist/2026_12_30_11_10_41_7c8894a8-a69a-4795-a7a8-fd043ddca00a.mp3",
-        "at": "2026-12-30T11:10:48Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_111029_aaf0f197a1a90d9a97c4c5e44152554b.jpg",
-        "t": "خودکارتو صد تومن میخرم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T22:25:08Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_222455_b125ed11b67bd31f0b69fe818f010fb0.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3491695",
+        "title": "Happy New Year"
+      },
       {
         "at": "2026-12-31T17:15:24Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_171510_86a0472451db174b8788ea859d3ae9eb.jpg",
@@ -194778,12 +194784,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_162811_e15b2e1986b9256ca2883840ebd20615.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3490881",
         "title": "WE DON'T CARE"
-      },
-      {
-        "at": "2026-12-31T11:22:02Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_112150_f204d848a713d37e75e529330682f06f.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3489750",
-        "title": "Global Warming"
       }
     ],
     "recent_30d": [
@@ -194798,7 +194798,7 @@
       0,
       0,
       0,
-      40
+      41
     ],
     "status": "active"
   },
