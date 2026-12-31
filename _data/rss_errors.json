@@ -616,7 +616,7 @@
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
