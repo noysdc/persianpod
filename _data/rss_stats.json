@@ -126458,7 +126458,7 @@
   "podcast-farsi-paranoia": {
     "avg_gap_days": 3.0,
     "avg_length": 15,
-    "episodes": 26,
+    "episodes": 25,
     "eps_365": 5,
     "eps_90": 5,
     "first_at": "2021-01-10",
@@ -126467,7 +126467,7 @@
     "last_at": "2026-12-28T07:45:51Z",
     "last_link": "https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/312606b8-4f68-408e-b16e-46f7286e0d4f/play.mp3?v=2",
     "last_title": "آخرین مسافر | قسمت سوم",
-    "max_length": 23,
+    "max_length": 21,
     "median_length": 15,
     "min_length": 2,
     "play": [
@@ -126502,12 +126502,6 @@
         "t": "اعلام وضعیت"
       },
       {
-        "a": "https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/8f7f32b0-8d3b-45e8-a4c3-f6a2e6624ccf/play.mp3?v=3",
-        "at": "2023-02-04T18:36:30Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c0e913b2-188b-48f9-90dc-80a5f6095a26/episodes/8f7f32b0-8d3b-45e8-a4c3-f6a2e6624ccf/artwork.jpg?v=1",
-        "t": "زنجیر سیاه | قسمت پایانی"
-      },
-      {
         "a": "https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/87d2ec23-4919-4dbf-b35d-4a4b5c682370/play.mp3?v=3",
         "at": "2023-01-28T20:08:00Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c0e913b2-188b-48f9-90dc-80a5f6095a26/episodes/87d2ec23-4919-4dbf-b35d-4a4b5c682370/artwork.jpg?v=1",
@@ -126518,6 +126512,12 @@
         "at": "2023-01-20T22:09:07Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c0e913b2-188b-48f9-90dc-80a5f6095a26/episodes/d2a235d8-e17c-4c0f-a9f8-2a958b88b226/artwork.jpg?v=1",
         "t": "زنجیر سیاه | قسمت دوم"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/c0e913b2-188b-48f9-90dc-80a5f6095a26/episode/27ca58d0-36da-465a-ac92-9986f9ab44ff/play.mp3?v=5",
+        "at": "2023-01-12T17:10:30Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c0e913b2-188b-48f9-90dc-80a5f6095a26/episodes/27ca58d0-36da-465a-ac92-9986f9ab44ff/artwork.jpg?v=1",
+        "t": "زنجیر سیاه |  قسمت اول"
       }
     ],
     "recent": [
@@ -143715,8 +143715,8 @@
       0,
       0,
       13,
-      8,
-      5,
+      9,
+      4,
       3
     ],
     "status": "active"
