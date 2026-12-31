@@ -27,10 +27,9 @@ published: true
 در فراز و نشیب های زندگی
 
 ## تازه‌ترین قسمت‌ها
-
-- [بعد ما - شروین](https://podcasters.spotify.com/pod/show/homaa/episodes/--e1rmapv){:target="_blank" rel="noopener"}
 - [آیا واقعا ارزشش را داشت؟](https://podcasters.spotify.com/pod/show/homaa/episodes/ep-e1qbgdc){:target="_blank" rel="noopener"}
-- [آهای عروسک جون](https://anchor.fm/homaa/episodes/ep-e1fq8n0){:target="_blank" rel="noopener"}
+- [Sen yalancı bir sonbahar](https://podcasters.spotify.com/pod/show/homaa/episodes/Sen-yalanc-bir-sonbahar-e1fie5p){:target="_blank" rel="noopener"}
+- [دروغ 13](https://podcasters.spotify.com/pod/show/homaa/episodes/13-euqsh4){:target="_blank" rel="noopener"}
 
 ---
 

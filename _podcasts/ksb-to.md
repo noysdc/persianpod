@@ -25,7 +25,6 @@ published: true
 من فرشید شهرکی، میزبان پادکست کسب تو هستم. در کسب تو من تلاش می کنم در مورد موضوع مهم توسعه کسب و کار (Business Development) صحبت کنم تا شنوندگان عزیز بهتر با مسائل و چالش های این حوزه آشنا بشن. با شنیدن این پادکست شما می تونید توی بیزینس یا کسب و کارتون موفق تر از قبل عمل کنید. پادکست کسب تو به صورت هفتگی در روزهای سه شنبه منتشر میشه. Website: www.FShahraki.ir Social Media: @FarshidShahraki
 
 ## تازه‌ترین قسمت‌ها
-
 - [فصل دوم - اپیزود یک: جذب سرمایه در کسب و کار](https://podcasters.spotify.com/pod/show/kasbeto/episodes/--e1illd9){:target="_blank" rel="noopener"}
 - [فصل اول - اپیزود دوازده: جمع بندی فصل یک](https://podcasters.spotify.com/pod/show/kasbeto/episodes/--e1hn2hj){:target="_blank" rel="noopener"}
 - [فصل اول - اپیزود یازده: تخصص در کسب و کار](https://podcasters.spotify.com/pod/show/kasbeto/episodes/--e1hcb5u){:target="_blank" rel="noopener"}

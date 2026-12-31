@@ -26,10 +26,9 @@ published: true
 پادکست چیپ‌تون کار خود را از اواخر اردیبهشت ماه سال 1398 شروع کرده‌است. قرار بر این است که هر هفته به خبرها و رویدادهای مهم صنعت بازی در ایران و جهان پرداخته و نیز سری به ارتباط هنر هشتم با دیگر ابعاد سرگرمی خواهیم‌زد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل 2 قسمت ویژه - Sounds of Pain](https://anchor.fm/ali-navardi/episodes/2-----Sounds-of-Pain-e1ocm22){:target="_blank" rel="noopener"}
-- [فصل 2 قسمت 3 - افشای میلیون‌دلاری](https://anchor.fm/ali-navardi/episodes/2--3---e1o260k){:target="_blank" rel="noopener"}
-- [فصل 2 قسمت 2 - قاتلان ابدی](https://anchor.fm/ali-navardi/episodes/2--2---e1nltj2){:target="_blank" rel="noopener"}
+- [فصل 2 قسمت 5 - با کاپیتان در اواخر مهر](https://podcasters.spotify.com/pod/show/ali-navardi/episodes/2--5---e22j6ip){:target="_blank" rel="noopener"}
+- [فصل 2 قسمت 4 - اژدها وارد می‌شود](https://podcasters.spotify.com/pod/show/ali-navardi/episodes/2--4---e1pcjgb){:target="_blank" rel="noopener"}
+- [فصل 2 قسمت ویژه - Sounds of Pain](https://podcasters.spotify.com/pod/show/ali-navardi/episodes/2-----Sounds-of-Pain-e1ocm22){:target="_blank" rel="noopener"}
 
 ---
 

@@ -25,10 +25,9 @@ published: true
 نگاه متفاوت به هنر
 
 ## تازه‌ترین قسمت‌ها
-
-- [دورهمی (فصل اول) "شاهنامه" قسمت ششم: ظهور فریدون](https://anchor.fm/radio-bihesar/episodes/ep-e1jln0v){:target="_blank" rel="noopener"}
-- [دورهمی (فصل اول) "شاهنامه" قسمت پنجم: امپراتوری ضحاک](https://anchor.fm/radio-bihesar/episodes/ep-e1jkcpn){:target="_blank" rel="noopener"}
-- [دورهمی (فصل اول) "شاهنامه" قسمت چهارم: "جمشید" بخش دوم](https://anchor.fm/radio-bihesar/episodes/ep-e1hsj59){:target="_blank" rel="noopener"}
+- [دورهمی (فصل اول) "شاهنامه" قسمت ششم: ظهور فریدون](https://podcasters.spotify.com/pod/show/radio-bihesar/episodes/ep-e1jln0v){:target="_blank" rel="noopener"}
+- [دورهمی (فصل اول) "شاهنامه" قسمت پنجم: امپراتوری ضحاک](https://podcasters.spotify.com/pod/show/radio-bihesar/episodes/ep-e1jkcpn){:target="_blank" rel="noopener"}
+- [دورهمی (فصل اول) "شاهنامه" قسمت چهارم: "جمشید" بخش دوم](https://podcasters.spotify.com/pod/show/radio-bihesar/episodes/ep-e1hsj59){:target="_blank" rel="noopener"}
 
 ---
 
