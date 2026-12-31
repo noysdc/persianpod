@@ -47648,8 +47648,8 @@
       4,
       2,
       4,
-      5,
-      7,
+      6,
+      6,
       5
     ],
     "status": "active"
@@ -78656,8 +78656,8 @@
       51,
       65,
       48,
-      73,
-      113
+      74,
+      112
     ],
     "status": "active"
   },
@@ -84599,7 +84599,7 @@
     "avg_length": 13,
     "episodes": 60,
     "eps_365": 60,
-    "eps_90": 21,
+    "eps_90": 20,
     "first_at": "2026-08-12",
     "first_year": 1405,
     "last": "1405/10/05",
@@ -84688,8 +84688,8 @@
       0,
       0,
       17,
-      22,
-      10,
+      23,
+      9,
       6,
       5
     ],
@@ -194696,19 +194696,25 @@
   "the-question-heist": {
     "avg_gap_days": 0.5,
     "avg_length": 13,
-    "episodes": 38,
-    "eps_365": 38,
-    "eps_90": 38,
+    "episodes": 39,
+    "eps_365": 39,
+    "eps_90": 39,
     "first_at": "2026-12-11",
     "first_year": 1405,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T11:22:02Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3489750",
-    "last_title": "Global Warming",
+    "last_at": "2026-12-31T16:34:37Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3490881",
+    "last_title": "WE DON'T CARE",
     "max_length": 30,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3490881/the-question-heist/2026_12_31_16_28_24_cbf28c7f-9686-41f8-b26a-30293806895f.mp3",
+        "at": "2026-12-31T16:34:37Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_162811_e15b2e1986b9256ca2883840ebd20615.jpg",
+        "t": "WE DON'T CARE"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3489750/the-question-heist/2026_12_31_11_21_57_5ed9f77b-8757-48cf-bd38-8672f73f49d2.mp3",
         "at": "2026-12-31T11:22:02Z",
@@ -194750,15 +194756,15 @@
         "at": "2026-12-30T08:52:38Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_085217_28af01cf4528294721c4ee4e963d51bb.jpg",
         "t": "باز باران"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3482524/the-question-heist/2026_12_30_03_10_40_3c6e97e9-42ff-4a75-947f-a8d3498a9ec0.mp3",
-        "at": "2026-12-30T03:11:00Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_031026_2fc6d4f8633c8148ff1ebf9bf4ee7652.jpg",
-        "t": "حجاب"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T16:34:37Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_162811_e15b2e1986b9256ca2883840ebd20615.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3490881",
+        "title": "WE DON'T CARE"
+      },
       {
         "at": "2026-12-31T11:22:02Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_112150_f204d848a713d37e75e529330682f06f.jpg",
@@ -194770,12 +194776,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_210536_450e3d40c61bd79dec1068c9e4581027.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3487212",
         "title": "Schizophrenia"
-      },
-      {
-        "at": "2026-12-30T21:02:15Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_140128_d063df62ecedeadf418cde117c2b1c12.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3485579",
-        "title": "نزول و وام بانکی"
       }
     ],
     "recent_30d": [
@@ -194790,7 +194790,7 @@
       0,
       0,
       0,
-      38
+      39
     ],
     "status": "active"
   },
