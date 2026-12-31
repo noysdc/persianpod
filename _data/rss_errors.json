@@ -311,6 +311,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
+  "ktab-asr-mrkb": {
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
+  },
   "ktab-rah-hnrmnd": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/20ee2f4312f346f3833e52dc32d406cf.xml"
@@ -460,7 +464,7 @@
     "rss": "http://radioalqadir.podineh.com/feed.xml"
   },
   "podcast-fotbal-lb": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
   },
   "podcast-gzar": {
@@ -616,7 +620,7 @@
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
