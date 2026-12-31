@@ -30508,21 +30508,27 @@
     "status": "active"
   },
   "crime-time-i-kraim-taim": {
-    "avg_gap_days": 16.9,
+    "avg_gap_days": 16.5,
     "avg_length": 28,
-    "episodes": 75,
-    "eps_365": 22,
-    "eps_90": 20,
+    "episodes": 76,
+    "eps_365": 23,
+    "eps_90": 21,
     "first_at": "2025-02-20",
     "first_year": 1403,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T05:30:00Z",
-    "last_link": "https://www.spreaker.com/episode/hywan--77268032",
-    "last_title": "حیوان",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T08:12:52Z",
+    "last_link": "https://www.spreaker.com/episode/tqas-rfaqt--77322936",
+    "last_title": "تقاص رفاقت",
     "max_length": 42,
     "median_length": 24,
     "min_length": 3,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77322936/episode.mp3",
+        "at": "2026-12-31T08:12:52Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e8f88a0a48c7262a97bb9c555d4de660.jpg",
+        "t": "تقاص رفاقت"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77268032/episode.mp3",
         "at": "2026-12-24T05:30:00Z",
@@ -30564,15 +30570,15 @@
         "at": "2026-11-23T03:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/f09a255e86c7b4f9b71686a75a05c2b6.jpg",
         "t": "قاتل چکشی"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77268007/episode.mp3",
-        "at": "2026-11-19T04:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6d1ad8453680ee6e653c625aa374b5dc.jpg",
-        "t": "شکارچی زامبی"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T08:12:52Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e8f88a0a48c7262a97bb9c555d4de660.jpg",
+        "link": "https://www.spreaker.com/episode/tqas-rfaqt--77322936",
+        "title": "تقاص رفاقت"
+      },
       {
         "at": "2026-12-24T05:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/9bd6925ca5a2591defcb75db9b41fe6a.jpg",
@@ -30584,12 +30590,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/826870008b912af81b53bbd5a7e2466d.jpg",
         "link": "https://www.spreaker.com/episode/swrprayz-shb-twld--77268031",
         "title": "سورپرایز شب تولد"
-      },
-      {
-        "at": "2026-12-20T04:30:00Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/78bf0d7596dee0058eada29c6f282714.jpg",
-        "link": "https://www.spreaker.com/episode/shkarchy-dkhtran-kwlh-grd--77268028",
-        "title": "شکارچی دختران کوله گرد"
       }
     ],
     "recent_30d": [
@@ -30604,7 +30604,7 @@
       0,
       5,
       10,
-      5
+      6
     ],
     "status": "active"
   },
@@ -35884,8 +35884,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0
@@ -93869,7 +93869,7 @@
     "avg_length": 28,
     "episodes": 190,
     "eps_365": 149,
-    "eps_90": 69,
+    "eps_90": 68,
     "first_at": "2025-08-07",
     "first_year": 1404,
     "last": "1405/10/09",
@@ -93958,8 +93958,8 @@
       13,
       18,
       15,
-      10,
-      27,
+      11,
+      26,
       17,
       25
     ],
@@ -155620,8 +155620,8 @@
       }
     ],
     "recent_30d": [
-      1,
-      1,
+      2,
+      0,
       0,
       5,
       1,
@@ -192390,8 +192390,8 @@
       40,
       41,
       33,
-      27,
-      28
+      28,
+      27
     ],
     "status": "active"
   },
