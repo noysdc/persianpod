@@ -5312,8 +5312,8 @@
       3,
       0,
       0,
-      3,
-      1
+      4,
+      0
     ],
     "status": "active"
   },
@@ -19543,106 +19543,6 @@
         "at": "2024-04-17T13:16:00Z",
         "link": "https://www.radiobamdad.com/baagheirani",
         "title": "#118 - فندق خامه ای"
-      }
-    ],
-    "recent_30d": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status": "active"
-  },
-  "baha-i-education-farsi": {
-    "avg_length": 12,
-    "episodes": 14,
-    "eps_365": 0,
-    "eps_90": 0,
-    "first_at": "1972-11-27",
-    "first_year": 1351,
-    "last": "1403/01/09",
-    "last_at": "2024-03-28T00:00:00Z",
-    "last_link": "https://bahai-education.org/مصاحبه-هوپر-دانبار-همراه-مطالعه-کتاب-ایقان",
-    "last_title": "هوپر دانبار: همراه برای مطالعه کتاب ایقان",
-    "max_length": 31,
-    "median_length": 9,
-    "min_length": 3,
-    "play": [
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-03-28-iqan-dunbar-inteview/fa.mp3",
-        "at": "2024-03-28T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-28-iqan-dunbar-inteview/interview.jpg",
-        "t": "هوپر دانبار: همراه برای مطالعه کتاب ایقان"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-03-08_db-resources/fa.mp3",
-        "at": "2024-03-08T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-08_db-resources/black-standard-painting.png",
-        "t": "منابع مطالعاتی نقل زندگانی نبیل"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-03-03_symbolic-mysteries-of-five/fa.mp3",
-        "at": "2024-03-03T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-03_symbolic-mysteries-of-five/five-symbolism.png",
-        "t": "رموز عدد پنج در سنت‌های مذهبی بزرگ جهان"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-01-31_novelarabic/fa.mp3",
-        "at": "2024-02-28T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-01-31_novelarabic/arabic.png",
-        "t": "آموزش زبان عربی با داستان‌های ماجراجویی: ناول‌عربیک.کام"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-02-16_little-badasht/fa.mp3",
-        "at": "2024-02-16T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-02-16_little-badasht/little-badasht.png",
-        "t": "بادشت کوچک - اردوی آموزش جوانان دامنه‌سازان سپیده‌دم"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-01-31_intro-star-of-the-west/fa.mp3",
-        "at": "2024-01-31T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-01-31_intro-star-of-the-west/star-of-the-west-library.png",
-        "t": "آشنایی با 'ستاره غرب"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-01-31_mongolian-chronicles/fa.mp3",
-        "at": "2024-01-31T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-01-31_mongolian-chronicles/mongolia-adventure.png",
-        "t": "یادداشت‌های مغولستان: ماجراجویی بهائی در سرزمین چنگیز خان"
-      },
-      {
-        "a": "https://blogw-assets.s3.us-west-1.amazonaws.com/2024-01-31_navigating-histories/fa.mp3",
-        "at": "2024-01-31T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-01-31_navigating-histories/dawn-breakers-story.png",
-        "t": "کاوش در تاریخ‌ها: غواصی در 'سحرخیزان: داستان نبیل'"
-      }
-    ],
-    "recent": [
-      {
-        "at": "2024-03-28T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-28-iqan-dunbar-inteview/interview.jpg",
-        "link": "https://bahai-education.org/مصاحبه-هوپر-دانبار-همراه-مطالعه-کتاب-ایقان",
-        "title": "هوپر دانبار: همراه برای مطالعه کتاب ایقان"
-      },
-      {
-        "at": "2024-03-08T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-08_db-resources/black-standard-painting.png",
-        "link": "https://bahai-education.org/منابع-مطالعاتی-نقل-زندگانی-نبیل",
-        "title": "منابع مطالعاتی نقل زندگانی نبیل"
-      },
-      {
-        "at": "2024-03-03T00:00:00Z",
-        "i": "https://blogw-assets.s3.us-west-1.amazonaws.com/posts/2024-03-03_symbolic-mysteries-of-five/five-symbolism.png",
-        "link": "https://bahai-education.org/رموز-عدد-پنج-در-سنت‌های-مذهبی-بزرگ-جهان",
-        "title": "رموز عدد پنج در سنت‌های مذهبی بزرگ جهان"
       }
     ],
     "recent_30d": [
@@ -78663,19 +78563,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 802,
-    "eps_365": 577,
-    "eps_90": 233,
+    "episodes": 803,
+    "eps_365": 578,
+    "eps_90": 234,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T15:47:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b35f7a6eb45b0ab84ef8613",
-    "last_title": "عطشِ مهم بودن - بخش سی ام",
+    "last_at": "2026-12-31T16:13:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b35f8877dde167e0b122887",
+    "last_title": "عطشِ مهم بودن - بخش سی و یکم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b35f8877dde167e0b122887/media.mp3",
+        "at": "2026-12-31T16:13:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798698932897-3dbec334-f15f-4b10-b0b2-fda215a3d4ef.jpeg",
+        "t": "عطشِ مهم بودن - بخش سی و یکم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b35f7a6eb45b0ab84ef8613/media.mp3",
         "at": "2026-12-31T15:47:00Z",
@@ -78717,15 +78623,15 @@
         "at": "2026-12-29T17:50:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555533943-c38c2913-404a-43dd-bc42-b9d2551ec84b.jpeg",
         "t": "عطشِ مهم بودن - بخش بیست و چهارم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b33c7a726b615e682104cf8/media.mp3",
-        "at": "2026-12-29T17:28:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798555446859-064351c4-ba7d-40a5-bff4-3388a84112d1.jpeg",
-        "t": "عطشِ مهم بودن - بخش بیست و سوم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T16:13:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798698932897-3dbec334-f15f-4b10-b0b2-fda215a3d4ef.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b35f8877dde167e0b122887",
+        "title": "عطشِ مهم بودن - بخش سی و یکم"
+      },
       {
         "at": "2026-12-31T15:47:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798698833993-2c9b568a-3f57-42bb-9bb5-a6f465c89ead.jpeg",
@@ -78737,12 +78643,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798646908125-6b07456b-02b5-486d-8256-e93abbaa0a49.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b352ce65abfbe6793ce28c2",
         "title": "عطشِ مهم بودن - بخش بیست و نهم"
-      },
-      {
-        "at": "2026-12-30T17:19:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798646856259-9ff1a2d3-8ce0-4be8-bbc0-bc7dee8ae73d.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b352ca25abfbe6793ce08d2",
-        "title": "عطشِ مهم بودن - بخش بیست و هشتم"
       }
     ],
     "recent_30d": [
@@ -78757,7 +78657,7 @@
       65,
       48,
       73,
-      112
+      113
     ],
     "status": "active"
   },
@@ -85553,8 +85453,8 @@
     "status": "stopped"
   },
   "ktab-soti-nora-rhro": {
-    "avg_length": 58,
-    "episodes": 41,
+    "avg_length": 63,
+    "episodes": 40,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2021-02-25",
@@ -85564,7 +85464,7 @@
     "last_link": "https://podcasters.spotify.com/pod/show/noora-rahro/episodes/----------------e1edt0h",
     "last_title": "کتاب صوتی سقوط- قسمت هشتم(قسمت پایانی)-اثر آلبر کامو- مترجم شورانگیز فرخ- چاپ سوم- خوانش نورا",
     "max_length": 186,
-    "median_length": 34,
+    "median_length": 41,
     "min_length": 3,
     "play": [
       {
@@ -101729,21 +101629,26 @@
     "status": "stopped"
   },
   "msnoi-khoani": {
-    "avg_gap_days": 13.2,
-    "avg_length": 67,
-    "episodes": 318,
-    "eps_365": 28,
-    "eps_90": 12,
+    "avg_gap_days": 13.0,
+    "avg_length": 66,
+    "episodes": 319,
+    "eps_365": 29,
+    "eps_90": 13,
     "first_at": "2019-02-07",
     "first_year": 1397,
-    "last": "1405/10/03",
-    "last_at": "2026-12-24T16:14:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevff",
-    "last_title": "قسمت سیصد و شانزدهم ابیات ۲۴۰۶۱ تا ۲۴۲۳۳",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T16:16:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevhj",
+    "last_title": "قسمت سیصد و هفدهم ابیات ۲۴۲۳۴ تا ۲۴۲۹۸",
     "max_length": 94,
     "median_length": 48,
     "min_length": 11,
     "play": [
+      {
+        "a": "https://anchor.fm/s/9109e20/podcast/play/123223027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F9efccdc8-1e58-b557-9c90-b8b1410dc56e.mp3",
+        "at": "2026-12-31T16:16:00Z",
+        "t": "قسمت سیصد و هفدهم ابیات ۲۴۲۳۴ تا ۲۴۲۹۸"
+      },
       {
         "a": "https://anchor.fm/s/9109e20/podcast/play/123222959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2Fac5184db-7830-65e4-4823-f9b068b1eb2e.mp3",
         "at": "2026-12-24T16:14:00Z",
@@ -101778,14 +101683,14 @@
         "a": "https://anchor.fm/s/9109e20/podcast/play/123222612/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F176cc507-e6d3-0635-c4fb-a49a0f13ad0a.mp3",
         "at": "2026-11-12T16:05:00Z",
         "t": "قسمت سیصد و دهم ابیات ۲۳۴۳۰ تا ۲۳۵۳۱"
-      },
-      {
-        "a": "https://anchor.fm/s/9109e20/podcast/play/123222531/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F57ded77b-d468-500c-4337-7dbc929512c1.mp3",
-        "at": "2026-11-05T16:03:00Z",
-        "t": "قسمت سیصد و نهم ابیات ۲۳۳۴۸ تا ۲۳۴۲۹"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T16:16:00Z",
+        "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevhj",
+        "title": "قسمت سیصد و هفدهم ابیات ۲۴۲۳۴ تا ۲۴۲۹۸"
+      },
       {
         "at": "2026-12-24T16:14:00Z",
         "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevff",
@@ -101795,11 +101700,6 @@
         "at": "2026-12-17T16:12:00Z",
         "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevcg",
         "title": "قسمت سیصد و پانزدهم ابیات ۲۳۹۳۶ تا ۲۴۰۶۰"
-      },
-      {
-        "at": "2026-12-10T16:11:00Z",
-        "link": "https://podcasters.spotify.com/pod/show/jazire-masnavi/episodes/ep-e3mevbq",
-        "title": "قسمت سیصد و چهاردهم ابیات ۲۳۸۲۲ تا ۲۳۹۳۵"
       }
     ],
     "recent_30d": [
@@ -101814,7 +101714,7 @@
       5,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -116001,8 +115901,8 @@
       16,
       0,
       0,
-      3,
-      1
+      4,
+      0
     ],
     "status": "active"
   },
