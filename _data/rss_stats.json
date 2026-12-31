@@ -8417,7 +8417,7 @@
     ],
     "recent_30d": [
       5,
-      18,
+      17,
       0,
       0,
       0,
@@ -8426,8 +8426,8 @@
       7,
       4,
       8,
-      8,
-      7
+      9,
+      6
     ],
     "status": "active"
   },
@@ -39305,7 +39305,7 @@
     "avg_length": 40,
     "episodes": 25,
     "eps_365": 2,
-    "eps_90": 2,
+    "eps_90": 1,
     "first_at": "2020-10-11",
     "first_year": 1399,
     "last": "1405/10/06",
@@ -39394,8 +39394,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       1
     ],
@@ -46650,8 +46650,8 @@
       0,
       0,
       0,
-      12,
-      8,
+      13,
+      7,
       0,
       0,
       0,
@@ -111992,10 +111992,10 @@
     "status": "stopped"
   },
   "parseh-podcast-padkst-prsh": {
-    "avg_gap_days": 13.4,
+    "avg_gap_days": 13.8,
     "avg_length": 58,
     "episodes": 81,
-    "eps_365": 26,
+    "eps_365": 25,
     "eps_90": 6,
     "first_at": "2020-07-17",
     "first_year": 1399,
@@ -155927,19 +155927,25 @@
   "radio-ghsh": {
     "avg_gap_days": 2.8,
     "avg_length": 14,
-    "episodes": 53,
-    "eps_365": 53,
-    "eps_90": 34,
+    "episodes": 54,
+    "eps_365": 54,
+    "eps_90": 35,
     "first_at": "2026-08-07",
     "first_year": 1405,
-    "last": "1405/10/08",
-    "last_at": "2026-12-29T16:31:46Z",
-    "last_link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-dwm-hwd-ashk-ha--77299436",
-    "last_title": "آلیس در سرزمین عجایب | قسمت دوم | حوض اشک‌ها",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T15:30:00Z",
+    "last_link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-swm-msabqh-antkhabaty-w-srgdhsht-draz-w-twlany--77327382",
+    "last_title": "آلیس در سرزمین عجایب | قسمت سوم | مسابقهٔ انتخاباتی و سرگذشت دراز و طولانی",
     "max_length": 44,
     "median_length": 13,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77327382/media.mp3",
+        "at": "2026-12-31T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
+        "t": "آلیس در سرزمین عجایب | قسمت سوم | مسابقهٔ انتخاباتی و سرگذشت دراز و طولانی"
+      },
       {
         "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77299436/media.mp3",
         "at": "2026-12-29T16:31:46Z",
@@ -155981,15 +155987,15 @@
         "at": "2026-12-15T15:30:00Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
         "t": "جادوگر شهر اوز | قسمت شانزدهم | هنر جادوگری حقه باز بزرگ - چطور بالن پرواز کرد"
-      },
-      {
-        "a": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76900398/media.mp3",
-        "at": "2026-12-07T16:40:31Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/56b613691f698ee5d0dcd3f14beffc58.jpg",
-        "t": "قسمت پانزدهم پی بردن به راز اوز ترسناک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T15:30:00Z",
+        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
+        "link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-swm-msabqh-antkhabaty-w-srgdhsht-draz-w-twlany--77327382",
+        "title": "آلیس در سرزمین عجایب | قسمت سوم | مسابقهٔ انتخاباتی و سرگذشت دراز و طولانی"
+      },
       {
         "at": "2026-12-29T16:31:46Z",
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
@@ -156001,12 +156007,6 @@
         "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/85ff8b01f052170753b83b3c13f5d694.jpg",
         "link": "https://www.spreaker.com/episode/alys-dr-srzmyn-jayb-qsmt-awl-swrakh-khrgwsh--77267376",
         "title": "آلیس در سرزمین عجایب {| قسمت اول | سوراخ خرگوش"
-      },
-      {
-        "at": "2026-12-24T17:04:53Z",
-        "i": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3b61313f87a69b32ee6a8d95fdb3abf8.jpg",
-        "link": "https://www.spreaker.com/episode/jadwgr-shhr-awz-qsmt-akhr-glynday-glynday-mhrban-arzwy-drwty-ra-brawrdh-my-knd--77235373",
-        "title": "جادوگر شهر اوز | قسمت آخر | گلیندای گلیندای مهربان آرزوی دروتی را برآورده می‌کند"
       }
     ],
     "recent_30d": [
@@ -156021,7 +156021,7 @@
       12,
       13,
       12,
-      9
+      10
     ],
     "status": "active"
   },
@@ -182526,8 +182526,8 @@
       1,
       2,
       0,
-      19,
-      22,
+      20,
+      21,
       0
     ],
     "status": "active"
@@ -192595,7 +192595,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4396,
-    "eps_365": 745,
+    "eps_365": 744,
     "eps_90": 239,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -192666,8 +192666,8 @@
       }
     ],
     "recent_30d": [
-      29,
-      93,
+      30,
+      92,
       0,
       0,
       8,
@@ -201910,7 +201910,7 @@
       }
     ],
     "recent_30d": [
-      2,
+      1,
       4,
       0,
       0,
