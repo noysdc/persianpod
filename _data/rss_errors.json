@@ -312,7 +312,7 @@
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
   "ktab-asr-mrkb": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
   },
   "ktab-rah-hnrmnd": {

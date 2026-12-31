@@ -29,8 +29,8 @@ published: true
 
 ## تازه‌ترین قسمت‌ها
 - [خلاصه کتاب همه مردان شاه](https://omny.fm/shows/abstract/f613cdb4-b010-4582-99a3-b52f00ab64c5){:target="_blank" rel="noopener"}
-- [خلاصه صوتی کتاب زندانیان جغرافیا، نوشته تیم مارشال، در ۷۵ دقیقه](https://omny.fm/shows/abstract/75acd034-4233-40d7-b14e-b52900734f31){:target="_blank" rel="noopener"}
-- [خلاصه کتاب سرگردنه: سلطه آمریکا بر گلوگاههای اقتصاد جهان، ادوارد فیشمن در ۷۹ دقیقه توسط دکتر اسفندیار خدایی](https://omny.fm/shows/abstract/57874dbf-8d14-4d12-88f0-b523015f7638){:target="_blank" rel="noopener"}
+- [خلاصه کتاب زندانیان جغرافیا](https://omny.fm/shows/abstract/75acd034-4233-40d7-b14e-b52900734f31){:target="_blank" rel="noopener"}
+- [خلاصه کتاب سرگردنه: سلطه آمریکا بر گلوگاههای اقتصاد جهان](https://omny.fm/shows/abstract/57874dbf-8d14-4d12-88f0-b523015f7638){:target="_blank" rel="noopener"}
 
 ---
 
