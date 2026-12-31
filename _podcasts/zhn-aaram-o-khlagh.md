@@ -26,9 +26,9 @@ published: true
 اینجا قراره با خودمون آشتی کنیم، ذهنمون رو آروم کنیم و شادی و آرامش واقعی رو از درون تجربه کنیم. 💛
 
 ## تازه‌ترین قسمت‌ها
+- [حرفهای درگوشی ؛ اوضاع هیچ وقت از کنترل خدا خارج نمیشه](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b36323b6cbfeebc0d33f849){:target="_blank" rel="noopener"}
 - [سه شب ، سه تمرین جادویی ؛ امشب سه دروغ موفقیت](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b23bdd4101177f3eb91452b){:target="_blank" rel="noopener"}
 - [سه شب ، سه تمرین جادویی ؛ امشب قانون تلاش معکوس](https://shows.acast.com/thhn-aram-o-khlak/episodes/6b23adbc424f592027eb73b8){:target="_blank" rel="noopener"}
-- [سه شب ، سه تمرین جادویی ؛ امشب قدرت القا به ذهن](https://shows.acast.com/thhn-aram-o-khlak/episodes/3night-night1){:target="_blank" rel="noopener"}
 
 ---
 
