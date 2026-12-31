@@ -37471,19 +37471,25 @@
   "dili-mod": {
     "avg_gap_days": 1.0,
     "avg_length": 15,
-    "episodes": 90,
-    "eps_365": 90,
-    "eps_90": 89,
+    "episodes": 91,
+    "eps_365": 91,
+    "eps_90": 90,
     "first_at": "2026-10-01",
     "first_year": 1405,
-    "last": "1405/10/09",
-    "last_at": "2026-12-30T02:30:00Z",
-    "last_link": "https://shows.acast.com/daily-mood/episodes/ep87",
-    "last_title": "اپیزود ۸۷: قصه‌هایی که کسی نمی‌شنود",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T02:30:00Z",
+    "last_link": "https://shows.acast.com/daily-mood/episodes/ep88",
+    "last_title": "اپیزود ۸۸: پیش از برگشتن بدان",
     "max_length": 71,
     "median_length": 12,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30ea96cf5003bb48f9c86b/media.mp3",
+        "at": "2026-12-31T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367920097-2110cfa4-db2b-4138-a4d3-6365a79a680d.jpeg",
+        "t": "اپیزود ۸۸: پیش از برگشتن بدان"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b30ea68cf5003bb48f9c86a/media.mp3",
         "at": "2026-12-30T02:30:00Z",
@@ -37525,15 +37531,15 @@
         "at": "2026-12-24T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792161491-9531fc31-8b8f-49e5-8ff2-4a0bcd5fc416.jpeg",
         "t": "اپیزود ۸۱: «خوش به حالت»؟ کوفت!"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6abcb91658bacc11cb76a34f/e/6b180bdcd48bf441c380eb99/media.mp3",
-        "at": "2026-12-23T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1796792141706-73fadd3d-20d6-4018-bd7b-6d9c0a21b997.jpeg",
-        "t": "اپیزود ۸۰: رفتنی که انتخابی نبود"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T02:30:00Z",
+        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367920097-2110cfa4-db2b-4138-a4d3-6365a79a680d.jpeg",
+        "link": "https://shows.acast.com/daily-mood/episodes/ep88",
+        "title": "اپیزود ۸۸: پیش از برگشتن بدان"
+      },
       {
         "at": "2026-12-30T02:30:00Z",
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367862311-42c657fd-3cb3-4f72-86b1-80c6e421ac6f.jpeg",
@@ -37545,12 +37551,6 @@
         "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367837253-47285900-13c6-41a0-ac92-5798247b189a.jpeg",
         "link": "https://shows.acast.com/daily-mood/episodes/ep86",
         "title": "اپیزود ۸۶: خانه کجاست؟"
-      },
-      {
-        "at": "2026-12-28T02:30:00Z",
-        "i": "https://assets.pippa.io/shows/6abcb91658bacc11cb76a34f/1798367797796-97fd3a96-80f9-4a0f-8853-fc1eea2446bd.jpeg",
-        "link": "https://shows.acast.com/daily-mood/episodes/ep85",
-        "title": "اپیزود ۸۵: غریبه در خانه‌ی خود"
       }
     ],
     "recent_30d": [
@@ -37563,6 +37563,7 @@
       0,
       0,
       1,
+      30,
       30,
       30,
       29
