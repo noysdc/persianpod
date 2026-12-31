@@ -54862,7 +54862,7 @@
     "avg_gap_days": 1.1,
     "avg_length": 6,
     "episodes": 30,
-    "eps_365": 9,
+    "eps_365": 8,
     "eps_90": 0,
     "first_at": "2025-11-26",
     "first_year": 1404,
@@ -95492,21 +95492,27 @@
     "status": "active"
   },
   "mnjnigh": {
-    "avg_gap_days": 12.6,
-    "avg_length": 34,
-    "episodes": 12,
-    "eps_365": 12,
-    "eps_90": 4,
+    "avg_gap_days": 14.2,
+    "avg_length": 33,
+    "episodes": 13,
+    "eps_365": 13,
+    "eps_90": 5,
     "first_at": "2026-07-14",
     "first_year": 1405,
-    "last": "1405/09/09",
-    "last_at": "2026-11-30T19:00:37Z",
-    "last_link": "https://rss.com/podcasts/manjaniq/3370555",
-    "last_title": "هوش مصنوعی: انقلاب صنعتی یا حباب سرمایه گذاری | منجنیق ۱۲ | Manjaniq AI Podcast Episode 12",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T09:26:25Z",
+    "last_link": "https://rss.com/podcasts/manjaniq/3488892",
+    "last_title": "قسمت ۱۳ پادکست منجنیق | هوش مصنوعی در لجستیک؛ از ایده تا اجرا ـ بخش اول",
     "max_length": 41,
     "median_length": 33,
     "min_length": 30,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/394145/3488892/manjaniq/2026_12_31_09_26_11_11ffde9b-93fd-4bad-8bd6-37d594bb107d.mp3",
+        "at": "2026-12-31T09:26:25Z",
+        "i": "https://media.rss.com/manjaniq/ep_cover_20261231_092554_6fb4d4d39fc194d6bcd5322f2bacfc7d.png",
+        "t": "قسمت ۱۳ پادکست منجنیق | هوش مصنوعی در لجستیک؛ از ایده تا اجرا ـ بخش اول"
+      },
       {
         "a": "https://content.rss.com/episodes/394145/3370555/manjaniq/2026_11_30_19_00_19_a2f51089-4b9e-43a2-8cf9-1875697e9c0a.mp3",
         "at": "2026-11-30T19:00:37Z",
@@ -95548,15 +95554,15 @@
         "at": "2026-09-10T11:17:51Z",
         "i": "https://media.rss.com/manjaniq/ep_cover_20260910_111504_e4f2cd9cef116c99391bf83f8f14eca3.jpg",
         "t": "تا کجا باید اختیار داشته باشد؟ عامل‌های هوش مصنوعی، حاکمیت و مسئولیت | منجنیق۶ | Manjaniq AI Podcast Episode 6"
-      },
-      {
-        "a": "https://content.rss.com/episodes/394145/3099951/manjaniq/2026_08_27_09_15_20_0f0c3c53-5b21-48db-b56f-1a0d8272c192.mp3",
-        "at": "2026-08-27T09:17:35Z",
-        "i": "https://media.rss.com/manjaniq/ep_cover_20260827_091455_c57257e2af13c96c69d2c5b2f9ee1def.png",
-        "t": "هوش مصنوعی واقعاً چقدر می‌ارزد؟ از بهره‌وری تا هزینه واقعی  |  منجنیق۵ | Manjaniq AI Podcast Episode 5"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T09:26:25Z",
+        "i": "https://media.rss.com/manjaniq/ep_cover_20261231_092554_6fb4d4d39fc194d6bcd5322f2bacfc7d.png",
+        "link": "https://rss.com/podcasts/manjaniq/3488892",
+        "title": "قسمت ۱۳ پادکست منجنیق | هوش مصنوعی در لجستیک؛ از ایده تا اجرا ـ بخش اول"
+      },
       {
         "at": "2026-11-30T19:00:37Z",
         "i": "https://media.rss.com/manjaniq/ep_cover_20261130_190002_4bf4ff315eaee68fee1ebbced304a6a0.png",
@@ -95568,12 +95574,6 @@
         "i": "https://media.rss.com/manjaniq/ep_cover_20261113_105757_1af223e65d7bd045c7768de7098f82ba.png",
         "link": "https://rss.com/podcasts/manjaniq/3317393",
         "title": "آینده قدرت و انسان در عصر هوش مصنوعی | منجنیق ۱۱ | Manjaniq AI Podcast Episode 11"
-      },
-      {
-        "at": "2026-11-09T12:35:31Z",
-        "i": "https://media.rss.com/manjaniq/ep_cover_20261109_123403_8dc48d6cdf4ea32e2075e2a981e0f4cf.png",
-        "link": "https://rss.com/podcasts/manjaniq/3305258",
-        "title": "AI داریم؛ حالا سازمان را چطور تغییر بدهیم؟ | منجنیق ۱۰ | Manjaniq AI Podcast Episode 10"
       }
     ],
     "recent_30d": [
@@ -95588,7 +95588,7 @@
       3,
       1,
       3,
-      0
+      1
     ],
     "status": "active"
   },
@@ -124855,8 +124855,8 @@
       0,
       0,
       11,
-      2,
-      4,
+      3,
+      3,
       4,
       4,
       6
@@ -138194,10 +138194,10 @@
     "status": "active"
   },
   "podcast-roanshnasi": {
-    "avg_gap_days": 7.4,
+    "avg_gap_days": 6.6,
     "avg_length": 20,
     "episodes": 97,
-    "eps_365": 50,
+    "eps_365": 49,
     "eps_90": 15,
     "first_at": "2025-02-10",
     "first_year": 1403,
