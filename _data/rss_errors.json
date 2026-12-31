@@ -12,7 +12,7 @@
     "rss": "https://seeiran.ir/category/music/feed/"
   },
   "aajil": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feeds.libsyn.com/419687/rss"
   },
   "aamozsh-aalmani-ba-doich-kst": {
@@ -191,6 +191,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
+  "dr-jstjoi-hosh-akhlaghi": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://feeds.libsyn.com/426731/rss"
+  },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
     "rss": "https://www.pasokhkadeh.ir/category/audio/feed/"
@@ -218,6 +222,10 @@
   "flsfidn": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://falsafidan.com/feed/"
+  },
+  "frmol-1-farsi": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://feeds.libsyn.com/409079/rss"
   },
   "galri-film": {
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
@@ -335,6 +343,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
+  "lonar": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://podcastlunar.libsyn.com/rss"
+  },
   "lzt-dniai-ktab": {
     "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
@@ -358,6 +370,10 @@
   "marktplatz-zban-aalmani-dr-aghtsad": {
     "error": "ParseError: syntax error: line 1, column 0",
     "rss": "https://rss.dw.com/xml/DKpodcast_marktplatz_per"
+  },
+  "mavara-podcast-maora": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://mavara.libsyn.com/rss"
   },
   "mghalat-aamozshi": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -418,6 +434,10 @@
   "osl-nioz-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://vaslnews.ir/archive/audio/feed"
+  },
+  "padkst": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://feeds.libsyn.com/536437/rss"
   },
   "padkst-hkmt-khn-jhan-no": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -588,7 +608,7 @@
     "rss": "https://tehranpodcast.ir/category/mahmom/feed/"
   },
   "radio-mzmon": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feeds.libsyn.com/412298/rss"
   },
   "radio-oaj": {
@@ -627,6 +647,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/author/admin2/feed/"
   },
+  "roanshnasi-dktr-hlakoii": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://rss.pdrl.fm/c89b17/feeds.libsyn.com/579775/rss/?redirect=false"
+  },
   "roanshnasi-piman": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://paymanpsychology.com/feed/"
@@ -642,6 +666,10 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
+  },
+  "sda": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -694,5 +722,9 @@
   "zmin-o-zman": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/Zamin-o-Zaman/feed.xml"
+  },
+  "zndgi-shad-rozanh-ba-jois-mair": {
+    "error": "TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://joycemeyerfa.libsyn.com/rss"
   }
 }
