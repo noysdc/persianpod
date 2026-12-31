@@ -178193,19 +178193,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 82,
-    "eps_365": 82,
-    "eps_90": 82,
+    "episodes": 83,
+    "eps_365": 83,
+    "eps_90": 83,
     "first_at": "2026-12-10",
     "first_year": 1405,
-    "last": "1405/10/09",
-    "last_at": "2026-12-30T17:24:48Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a1a95999-83c6-4fb9-9215-7ec7b443cbed/play.mp3?v=1",
-    "last_title": "مهدی اخوان ثالث | سگ‌ها و گرگ‌ها",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T05:48:17Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
+    "last_title": "شهریار | پدر",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
+        "at": "2026-12-31T05:48:17Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/0d160371-03c3-4eed-8237-ff9001fc2e45/artwork.jpg?v=1",
+        "t": "شهریار | پدر"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a1a95999-83c6-4fb9-9215-7ec7b443cbed/play.mp3?v=1",
         "at": "2026-12-30T17:24:48Z",
@@ -178247,15 +178253,15 @@
         "at": "2026-12-29T05:17:09Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6a487e0a-c831-420f-9b79-48e7f5ceefa6/artwork.jpg?v=1",
         "t": "هوشنگ ابتهاج | امروز نه آغاز و نه انجام جهان است"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/c931387c-890d-48e6-8007-dfa4b9637bc7/play.mp3?v=1",
-        "at": "2026-12-28T17:57:21Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/c931387c-890d-48e6-8007-dfa4b9637bc7/artwork.jpg?v=1",
-        "t": "حسین منزوی | زنی که صاعقه‌وار آنک"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T05:48:17Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/0d160371-03c3-4eed-8237-ff9001fc2e45/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
+        "title": "شهریار | پدر"
+      },
       {
         "at": "2026-12-30T17:24:48Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/a1a95999-83c6-4fb9-9215-7ec7b443cbed/artwork.jpg?v=2",
@@ -178267,12 +178273,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d3687b7e-4605-4a45-a202-6da1baf34202/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d3687b7e-4605-4a45-a202-6da1baf34202/play.mp3?v=1",
         "title": "در وطن خویش غریب | گروه شاعران"
-      },
-      {
-        "at": "2026-12-30T06:01:13Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/4fc65bea-2fc9-48bb-a316-9ade34e186c8/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4fc65bea-2fc9-48bb-a316-9ade34e186c8/play.mp3?v=1",
-        "title": "فروغ فرخزاد |‌ فتح باغ"
       }
     ],
     "recent_30d": [
@@ -178287,7 +178287,7 @@
       0,
       0,
       0,
-      82
+      83
     ],
     "status": "active"
   },
