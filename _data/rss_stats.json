@@ -27532,7 +27532,7 @@
   },
   "castab-kstab": {
     "avg_length": 20,
-    "episodes": 91,
+    "episodes": 121,
     "eps_365": 0,
     "eps_90": 0,
     "first_at": "2021-08-10",
@@ -46366,8 +46366,8 @@
       0,
       0,
       0,
-      2,
-      8,
+      5,
+      5,
       0,
       0,
       0
@@ -78564,7 +78564,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 806,
-    "eps_365": 580,
+    "eps_365": 579,
     "eps_90": 234,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -82172,10 +82172,10 @@
     "status": "active"
   },
   "ktab-shb": {
-    "avg_gap_days": 0.7,
+    "avg_gap_days": 1.0,
     "avg_length": 14,
     "episodes": 54,
-    "eps_365": 4,
+    "eps_365": 3,
     "eps_90": 0,
     "first_at": "2021-01-06",
     "first_year": 1399,
@@ -192684,8 +192684,8 @@
       105,
       85,
       75,
-      72,
-      90
+      73,
+      89
     ],
     "status": "active"
   },
