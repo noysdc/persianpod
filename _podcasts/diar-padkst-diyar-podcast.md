@@ -25,7 +25,6 @@ published: true
 داستان های مختلف از زبان بزرگتر های عزیز که لذت شنیدن این داستان ها رو چندین برابر میکنه . امیدوارم که از شنیدن این پادکست ها لذت ببرید و با ما همراه باشید.
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادشاه گلیم گوش](https://podcasters.spotify.com/pod/show/parastootarighat/episodes/ep-e18f9hu){:target="_blank" rel="noopener"}
 - [انشایم را بشنو](https://podcasters.spotify.com/pod/show/parastootarighat/episodes/ep-e17pseo){:target="_blank" rel="noopener"}
 - [شیر دادگر و ببر ظالم](https://podcasters.spotify.com/pod/show/parastootarighat/episodes/ep-e17etme){:target="_blank" rel="noopener"}

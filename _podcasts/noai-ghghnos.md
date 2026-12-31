@@ -27,10 +27,9 @@ published: true
 پادکست نوای ققنوس کاری از گروه انتشارتی ققنوس برای معرفی نویسندگان و آثار چاپ شده در گروه انتشارتی ققنوس
 
 ## تازه‌ترین قسمت‌ها
-
-- [عصری با عطرِ حکمت‌ و معنا](https://shenoto.com/album/podcast/70108/%D8%B9%D8%B5%D8%B1%DB%8C%20%D8%A8%D8%A7%20%D8%B9%D8%B7%D8%B1%D9%90%20%D8%AD%DA%A9%D9%85%D8%AA%E2%80%8C%20%D9%88%20%D9%85%D8%B9%D9%86%D8%A7){:target="_blank" rel="noopener"}
-- [زادروز عباس معروفی](https://shenoto.com/album/podcast/68676/%D8%B2%D8%A7%D8%AF%D8%B1%D9%88%D8%B2%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D9%85%D8%B9%D8%B1%D9%88%D9%81%DB%8C){:target="_blank" rel="noopener"}
-- [ژانر- بخش دوم](https://shenoto.com/album/podcast/64649/%DA%98%D8%A7%D9%86%D8%B1-%20%D8%A8%D8%AE%D8%B4%20%D8%AF%D9%88%D9%85){:target="_blank" rel="noopener"}
+- [اپیزوداول خودکشی-قسمت هفتم: من تنها ايستاده‌ام](https://shenoto.com/album/podcast/312140/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%D8%A7%D9%88%D9%84%20%D8%AE%D9%88%D8%AF%DA%A9%D8%B4%DB%8C-%D9%82%D8%B3%D9%85%D8%AA%20%D9%87%D9%81%D8%AA%D9%85:%20%D9%85%D9%86%20%D8%AA%D9%86%D9%87%D8%A7%20%D8%A7%D9%8A%D8%B3%D8%AA%D8%A7%D8%AF%D9%87%E2%80%8C%D8%A7%D9%85){:target="_blank" rel="noopener"}
+- [اپیزوداول خودکشی-قسمت ششم؛ رستگاری؛ ايستگاه آخر](https://shenoto.com/album/podcast/308870/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%D8%A7%D9%88%D9%84%20%D8%AE%D9%88%D8%AF%DA%A9%D8%B4%DB%8C-%D9%82%D8%B3%D9%85%D8%AA%20%D8%B4%D8%B4%D9%85%D8%9B%20%D8%B1%D8%B3%D8%AA%DA%AF%D8%A7%D8%B1%DB%8C%D8%9B%20%D8%A7%D9%8A%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%20%D8%A2%D8%AE%D8%B1){:target="_blank" rel="noopener"}
+- [اپیزوداول خودکشی-قسمت پنجم آخرين كلمات](https://shenoto.com/album/podcast/306187/%D8%A7%D9%BE%DB%8C%D8%B2%D9%88%D8%AF%D8%A7%D9%88%D9%84%20%D8%AE%D9%88%D8%AF%DA%A9%D8%B4%DB%8C-%D9%82%D8%B3%D9%85%D8%AA%20%D9%BE%D9%86%D8%AC%D9%85%20%D8%A2%D8%AE%D8%B1%D9%8A%D9%86%20%D9%83%D9%84%D9%85%D8%A7%D8%AA){:target="_blank" rel="noopener"}
 
 ---
 

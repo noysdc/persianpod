@@ -25,10 +25,9 @@ published: true
 در این سری پادکست ها، از زبان دکتر سهیلی سهیلی زاده خواهید آموخت که برای موفق شدن در جهان هوشمند کوانتومی، نیاز به چه مهارت هایی دارید
 
 ## تازه‌ترین قسمت‌ها
-
-- [خلاقیت چیست؟-مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://anchor.fm/hooraz-academy/episodes/--e1htkm0){:target="_blank" rel="noopener"}
-- [من کیستم-مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://anchor.fm/hooraz-academy/episodes/--e1bv1j1){:target="_blank" rel="noopener"}
-- [خشم و عصبانیت.کنترل یا مدیریت ـ مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://anchor.fm/hooraz-academy/episodes/ep-e1bihhs){:target="_blank" rel="noopener"}
+- [خلاقیت چیست؟-مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://podcasters.spotify.com/pod/show/hooraz-academy/episodes/--e1htkm0){:target="_blank" rel="noopener"}
+- [من کیستم-مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://podcasters.spotify.com/pod/show/hooraz-academy/episodes/--e1bv1j1){:target="_blank" rel="noopener"}
+- [خشم و عصبانیت.کنترل یا مدیریت ـ مجموعه پادکست های توسعه فردی در جهان کوانتومی](https://podcasters.spotify.com/pod/show/hooraz-academy/episodes/ep-e1bihhs){:target="_blank" rel="noopener"}
 
 ---
 

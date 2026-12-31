@@ -25,10 +25,9 @@ published: true
 سالهای سال در طلب معنای زندگی و هدف و رسالتی برای خود بودمبیش از ربع قرن جستجو کردم و هیچ نیافتموقتی دست از جستجو برداشتم یافتم که اصلا لازم نیست معنایی بزرگ داشت یا رسالتی محقق کرد بلکه می توان در زندگی بی هدف گشت و گذار کرد انسانها را دید و از ایشان آموخت یاد گرفتم چگونه شیره زندگی را بمکم و با وجود درد و رنج زندگی لبریز از شادی فرا چنگ آورمدر این پادکست با شما از ولگرد بودن، وحشی وار زیست کردن و مکیدن شیره زندگی سخن خواهم راندباشد که رستگار شویم
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود چهارم.فصل دوم.بگذارید و بگذرید و به راه خود روید](https://anchor.fm/shirekeshe-velgard/episodes/ep-e1frjs1){:target="_blank" rel="noopener"}
-- [اپیزود سوم. فصل دوم. گشوده باشیم.](https://anchor.fm/shirekeshe-velgard/episodes/ep-e1f6o02){:target="_blank" rel="noopener"}
-- [اپیزود دوم. فصل دوم. خو گرفتن به راحتی](https://anchor.fm/shirekeshe-velgard/episodes/ep-e1et04k){:target="_blank" rel="noopener"}
+- [اپیزود چهارم.فصل دوم.بگذارید و بگذرید و به راه خود روید](https://podcasters.spotify.com/pod/show/shirekeshe-velgard/episodes/ep-e1frjs1){:target="_blank" rel="noopener"}
+- [اپیزود سوم. فصل دوم. گشوده باشیم.](https://podcasters.spotify.com/pod/show/shirekeshe-velgard/episodes/ep-e1f6o02){:target="_blank" rel="noopener"}
+- [اپیزود اول. فصل دوم. من برگشتم](https://podcasters.spotify.com/pod/show/shirekeshe-velgard/episodes/ep-e1e6uko){:target="_blank" rel="noopener"}
 
 ---
 

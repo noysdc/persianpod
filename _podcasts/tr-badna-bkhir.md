@@ -26,7 +26,6 @@ published: true
 مهتمة بتطوير الذات مهتمة بنشر التوعية النفسية نشر محتوى إيجابي نشر معلومات ذات منفعة نفسية عمل علاقات مع ناس ايجابية نشر التفاؤل
 
 ## تازه‌ترین قسمت‌ها
-
 - [2027 سنة الأكمال](https://rss.com/podcasts/noufbink/3488314){:target="_blank" rel="noopener"}
 - [رسالة إلى كل اخصائي نفسي](https://rss.com/podcasts/noufbink/2935346){:target="_blank" rel="noopener"}
 - [فخورين بالإمارات](https://rss.com/podcasts/noufbink/2764534){:target="_blank" rel="noopener"}

@@ -26,10 +26,9 @@ published: true
 برنامه‌ٔ عبدالبهاء، سرّ خدا به تهیه‌کنندگی پارسا فنائیان نگاهی دارد به حضرت عبدالبهاء. در این برنامه پارسا و جناب استاد بهرام فرید موضوعات مختلفی در مورد حضرت عبدالبهاء را مورد بررسی قرار می‌دهند. موضوعاتی همچون: القاب آن حضرت، نوع نوشتار، عبودیت، اندیشه‌ها، نظرات و موضوعاتی دیگر. برنامه‌ٔ عبدالبهاء، سرّ خدا به مناسبت صدمین سال صعود و یا درگذشت آن حضرت تهیه شده است.
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت ۱۵ - مروری بر آن‌چه گذشت](https://share.transistor.fm/s/9f517ec4){:target="_blank" rel="noopener"}
-- [عبدالبهاء سرّ خدا - قسمت ۱۲ - رساله‌ سیاسیه](https://share.transistor.fm/s/f22d85ba){:target="_blank" rel="noopener"}
-- [عبدالبهاء سرّ خدا - قسمت۵- مقام انسان](https://share.transistor.fm/s/b38e6aa7){:target="_blank" rel="noopener"}
+- [قسمت ۱۴ - فنا](https://share.transistor.fm/s/2b4624f4){:target="_blank" rel="noopener"}
+- [قسمت ۱۳ - وفا](https://share.transistor.fm/s/46c39dcc){:target="_blank" rel="noopener"}
 
 ---
 

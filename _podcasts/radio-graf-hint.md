@@ -25,10 +25,9 @@ published: true
 حقیقت های تلخ و شیرین دنیای گرافیک
 
 ## تازه‌ترین قسمت‌ها
-
-- [حال خوب رمز موفقیت](https://anchor.fm/graphhint/episodes/ep-e1ckfa2){:target="_blank" rel="noopener"}
-- [اخلاقیت شرط اول پیروزیست!](https://anchor.fm/graphhint/episodes/ep-e1cbhe4){:target="_blank" rel="noopener"}
-- [انواع لوگو و اصول دیزاین استاندارد هویت بصری](https://anchor.fm/graphhint/episodes/ep-e1c46qh){:target="_blank" rel="noopener"}
+- [اخلاقیت شرط اول پیروزیست!](https://podcasters.spotify.com/pod/show/graphhint/episodes/ep-e1cbhe4){:target="_blank" rel="noopener"}
+- [انواع لوگو و اصول دیزاین استاندارد هویت بصری](https://podcasters.spotify.com/pod/show/graphhint/episodes/ep-e1c46qh){:target="_blank" rel="noopener"}
+- [چای چیه؟](https://podcasters.spotify.com/pod/show/graphhint/episodes/ep-e1br74h){:target="_blank" rel="noopener"}
 
 ---
 

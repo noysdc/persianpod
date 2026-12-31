@@ -26,10 +26,9 @@ published: true
 پادکست برابری، مجموعه‌ای 9 قسمتی با عنوان «شورای نگهبان یکی از موانع دموکراسی در ایران» است که از امروز، هر هفته در وب‌سایت عرصه سوم، «کست‌باکس»، «آی‌تونز» و دیگر اپلیکشن‌های ویژه پادکست منتشر خواهد شد.
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست چهارم برابری افغانستان](https://anchor.fm/arsehsevom/episodes/ep-e1cv8ti){:target="_blank" rel="noopener"}
-- [پادکست سوم برابری افغانستان](https://anchor.fm/arsehsevom/episodes/ep-e1bl5a6){:target="_blank" rel="noopener"}
-- [پادکست دوم برابری افغانستان](https://anchor.fm/arsehsevom/episodes/ep-e1anhkv){:target="_blank" rel="noopener"}
+- [پادکست چهارم برابری افغانستان](https://podcasters.spotify.com/pod/show/arsehsevom/episodes/ep-e1cv8ti){:target="_blank" rel="noopener"}
+- [پادکست سوم برابری افغانستان](https://podcasters.spotify.com/pod/show/arsehsevom/episodes/ep-e1bl5a6){:target="_blank" rel="noopener"}
+- [پادکست دوم برابری افغانستان](https://podcasters.spotify.com/pod/show/arsehsevom/episodes/ep-e1anhkv){:target="_blank" rel="noopener"}
 
 ---
 

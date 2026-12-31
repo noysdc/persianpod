@@ -26,10 +26,9 @@ published: true
 افسان کست به روایت داستانها و قصه‌های جذاب برای شما شنونده‌های دوست‌داشتنی می‌پردازد. ما را دنبال کنید و اگر خوشتان آمد ما را به دیگران نیز معرفی کنید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [قصه بز ریش سفید - قصه ظهر جمعه افسان‌سرا](https://anchor.fm/afsancast/episodes/--e17pdnc){:target="_blank" rel="noopener"}
-- [پادشاهان مغان - قسمت دوم](https://anchor.fm/afsancast/episodes/--e17pdge){:target="_blank" rel="noopener"}
-- [پادشاهان مغان - قسمت اول](https://anchor.fm/afsancast/episodes/--e17pdac){:target="_blank" rel="noopener"}
+- [قصه بز ریش سفید - قصه ظهر جمعه افسان‌سرا](https://podcasters.spotify.com/pod/show/afsancast/episodes/--e17pdnc){:target="_blank" rel="noopener"}
+- [پادشاهان مغان - قسمت دوم](https://podcasters.spotify.com/pod/show/afsancast/episodes/--e17pdge){:target="_blank" rel="noopener"}
+- [پادشاهان مغان - قسمت اول](https://podcasters.spotify.com/pod/show/afsancast/episodes/--e17pdac){:target="_blank" rel="noopener"}
 
 ---
 

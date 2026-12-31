@@ -26,10 +26,9 @@ published: true
 Become a Paid Subscriber: https://anchor.fm/kafehbikhabi/subscribe پادکست نمایشنامه صوتی وگان گیاه خواری https://linktr.ee/kafehbikhabi Podcast Audiobook Vegan Vegetarian
 
 ## تازه‌ترین قسمت‌ها
-
-- [paranoia | پارانویا](https://anchor.fm/kafehbikhabi/episodes/paranoia-e1mumur){:target="_blank" rel="noopener"}
-- [بیش از حد فکر کردن / overthinking](https://anchor.fm/kafehbikhabi/episodes/overthinking-e1lqsdv){:target="_blank" rel="noopener"}
-- [عشق رو چطوری میبینی؟](https://anchor.fm/kafehbikhabi/episodes/ep-e1kk9ig){:target="_blank" rel="noopener"}
+- [paranoia | پارانویا](https://podcasters.spotify.com/pod/show/kafehbikhabi/episodes/paranoia-e1mumur){:target="_blank" rel="noopener"}
+- [بیش از حد فکر کردن / overthinking](https://podcasters.spotify.com/pod/show/kafehbikhabi/episodes/overthinking-e1lqsdv){:target="_blank" rel="noopener"}
+- [عشق رو چطوری میبینی؟](https://podcasters.spotify.com/pod/show/kafehbikhabi/episodes/ep-e1kk9ig){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 در این پادکست به موضوعات روانشناسی و جامعه‌شناسی پرداخته می‌شود و بخشی از قسمت‌ها به خلاصه کتاب اختصاص پیدا می‌کند.
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت ۱۴ - کتاب صوتی جنگجو بخش دوم](https://anchor.fm/active-observer/episodes/--e1l9jk3){:target="_blank" rel="noopener"}
-- [قسمت ۱۳ - کتاب صوتی جنگجو بخش اول](https://anchor.fm/active-observer/episodes/--e1l9j43){:target="_blank" rel="noopener"}
-- [قسمت ۱۲ - خردنامه، نوشتارهایی درباره‌ی روانشناسی](https://anchor.fm/active-observer/episodes/--e1l9iq3){:target="_blank" rel="noopener"}
+- [قسمت ۱۴ - کتاب صوتی جنگجو بخش دوم](https://podcasters.spotify.com/pod/show/active-observer/episodes/--e1l9jk3){:target="_blank" rel="noopener"}
+- [قسمت ۱۳ - کتاب صوتی جنگجو بخش اول](https://podcasters.spotify.com/pod/show/active-observer/episodes/--e1l9j43){:target="_blank" rel="noopener"}
+- [قسمت ۱۱ - خردنامه، نوشتارهایی درباره‌ی نظریه زروان و هویت ایرانی](https://podcasters.spotify.com/pod/show/active-observer/episodes/--e1l9ib9){:target="_blank" rel="noopener"}
 
 ---
 

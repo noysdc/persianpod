@@ -26,7 +26,6 @@ published: true
 به پادکستهای مدیریتی شرکت ”راهبران سیستم رستاک” خوش آمدید. این پادکستها هر هفته دوشنبه‌ها منتشر شده و به موضوعات مختلف مدیریتی مانند پروژه، طرح، پورتفو، استراتژی و همچنین مهارتهای رفتاری مورد نیاز مدیران می پردازد.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Book: Learning to Fly (آموختن پرواز)](https://rastaktalk.podbean.com/e/book-learning-to-fly-%d8%a2%d9%85%d9%88%d8%ae%d8%aa%d9%86-%d9%be%d8%b1%d9%88%d8%a7%d8%b2/){:target="_blank" rel="noopener"}
 - [EV Measurement Techniques (روش های اندازه گیری ارزش کسب شده)](https://rastaktalk.podbean.com/e/ev-measurementtechniques%d8%b1%d9%88%d8%b4%d9%87%d8%a7%db%8c%d8%a7%d9%86%d8%af%d8%a7%d8%b2%d9%87-%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b1%d8%b2/){:target="_blank" rel="noopener"}
 - [A curse named %Complete (بلایی به نام درصد تکمیل)](https://rastaktalk.podbean.com/e/a-curse-named-complete-%d8%a8%d9%84%d8%a7%db%8c%db%8c-%d8%a8%d9%87-%d9%86%d8%a7%d9%85-%d8%af%d8%b1%d8%b5%d8%af-%d8%aa%da%a9%d9%85%db%8c%d9%84/){:target="_blank" rel="noopener"}
