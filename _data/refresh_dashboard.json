@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T11:00:19Z",
+ "generated_at": "2026-12-31T12:02:35Z",
  "cycle": {},
  "totals": {
-  "done": 861,
-  "pending": 1021,
-  "error": 299,
+  "done": 881,
+  "pending": 1014,
+  "error": 302,
   "protected": 1,
   "manual": 71,
   "reverted": 0,
@@ -142,19 +142,6 @@
    "episode_count": 48
   },
   {
-   "slug": "alroya-podcasts-alr-i-bodkast",
-   "title": "Alroya Podcasts الرؤية بودكاست",
-   "category": "جامعه و سیاست",
-   "permalink": "/podcasts/alroya-podcasts-alr-i-bodkast/",
-   "status": "done",
-   "reason": "gemini-3.6-flash",
-   "last_run": "2026-12-31T10:40:42Z",
-   "last_result": "fixed",
-   "model": "gemini-3.6-flash",
-   "creator": "",
-   "episode_count": 500
-  },
-  {
    "slug": "amozesh-aamozsh",
    "title": "Amozesh آموزش",
    "category": "کسب‌وکار و اقتصاد",
@@ -192,6 +179,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 12
+  },
+  {
+   "slug": "archoppo-aarchapo",
+   "title": "Archoppo/آرچاپو",
+   "category": "هنر",
+   "permalink": "/podcasts/archoppo-aarchapo/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
   },
   {
    "slug": "arttuneradio-radio-aaoai-hnr",
@@ -1091,6 +1091,19 @@
    "episode_count": 32
   },
   {
+   "slug": "turkmensahra-podcast-padkst-torkmnshra",
+   "title": "Turkmensahra Podcast پادکست تورکمنصحرا",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/turkmensahra-podcast-padkst-torkmnshra/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "websima-academy-aakadmi-obsima",
    "title": "Websima Academy آکادمی وبسیما",
    "category": "کسب‌وکار و اقتصاد",
@@ -1778,6 +1791,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 24
+  },
+  {
+   "slug": "atl-mtl-msl",
+   "title": "اتل متل مثل",
+   "category": "کودک و نوجوان",
+   "permalink": "/podcasts/atl-mtl-msl/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
   },
   {
    "slug": "atobos",
@@ -2690,6 +2716,32 @@
    "episode_count": 28
   },
   {
+   "slug": "ba-sam-with-sam",
+   "title": "با سام / With Sam",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/ba-sam-with-sam/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
+   "slug": "ba-noid",
+   "title": "با نوید",
+   "category": "علم و فناوری",
+   "permalink": "/podcasts/ba-noid/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "badh-prst-padkst-hafz-khoani",
    "title": "باده پرست (پادکست حافظ خوانی)",
    "category": "ادبیات و کتاب",
@@ -3028,6 +3080,45 @@
    "episode_count": 17
   },
   {
+   "slug": "bh-roait-kaf-sad",
+   "title": "به روايت كاف صاد",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/bh-roait-kaf-sad/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
+   "slug": "bh-roait-sinma",
+   "title": "به روایت سینما",
+   "category": "هنر",
+   "permalink": "/podcasts/bh-roait-sinma/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 25
+  },
+  {
+   "slug": "bh-slamti-hmh-ton",
+   "title": "به سلامتی همه‌تون",
+   "category": "سبک زندگی و سلامت",
+   "permalink": "/podcasts/bh-slamti-hmh-ton/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 39
+  },
+  {
    "slug": "bh-mn-bgo-chra",
    "title": "به من بگو چرا",
    "category": "علم و فناوری",
@@ -3039,6 +3130,45 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 15
+  },
+  {
+   "slug": "bh-oght-kodkan-rosta-ghsh-top-rng",
+   "title": "به وقت کودکان روستا(قصه،توپ،رنگ)",
+   "category": "کودک و نوجوان",
+   "permalink": "/podcasts/bh-oght-kodkan-rosta-ghsh-top-rng/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 44
+  },
+  {
+   "slug": "bharanh",
+   "title": "بهارانه",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/bharanh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 11
+  },
+  {
+   "slug": "bharih",
+   "title": "بهاریه",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/bharih/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 1000
   },
   {
    "slug": "bhtrin-khodt-sho",
@@ -3158,6 +3288,19 @@
    "episode_count": 43
   },
   {
+   "slug": "taksimon",
+   "title": "تاکسیمون",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/taksimon/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "tjrbh-ba-shirin",
    "title": "تجربه با شیرین",
    "category": "روانشناسی",
@@ -3221,19 +3364,6 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 88
-  },
-  {
-   "slug": "tr-badna-bkhir",
-   "title": "ترى بعدنا بخير",
-   "category": "روانشناسی",
-   "permalink": "/podcasts/tr-badna-bkhir/",
-   "status": "done",
-   "reason": "gemini-3.5-flash-lite",
-   "last_run": "2026-12-31T10:40:42Z",
-   "last_result": "fixed",
-   "model": "gemini-3.5-flash-lite",
-   "creator": "",
-   "episode_count": 25
   },
   {
    "slug": "tfsir-tsnim",
@@ -4354,6 +4484,19 @@
    "episode_count": 21
   },
   {
+   "slug": "diji-kst",
+   "title": "دیجی‌کست",
+   "category": "هنر",
+   "permalink": "/podcasts/diji-kst/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "zhn-ngar",
    "title": "ذهن نگار",
    "category": "روانشناسی",
@@ -4625,6 +4768,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 19
+  },
+  {
+   "slug": "radio-toska",
+   "title": "رادیو توسکا",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/radio-toska/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "radio-jzirh",
@@ -5550,6 +5706,19 @@
    "episode_count": 14
   },
   {
+   "slug": "zndgi-khosh",
+   "title": "زندگی خوش",
+   "category": "سبک زندگی و سلامت",
+   "permalink": "/podcasts/zndgi-khosh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "zndgi-mian-aks-ha",
    "title": "زندگی میان عکس‌ها",
    "category": "هنر",
@@ -5771,6 +5940,19 @@
    "episode_count": 25
   },
   {
+   "slug": "sfri-ba-gzshtganm",
+   "title": "سفری با گذشتگانم",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/sfri-ba-gzshtganm/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "slamtip",
    "title": "سلامتیپ",
    "category": "سبک زندگی و سلامت",
@@ -5901,6 +6083,19 @@
    "episode_count": 65
   },
   {
+   "slug": "sokst",
+   "title": "سوکست",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/sokst/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "sir-nbo",
    "title": "سيرى نبوى",
    "category": "فلسفه و دین",
@@ -5951,6 +6146,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 27
+  },
+  {
+   "slug": "sin-aziz",
+   "title": "سین عزیز",
+   "category": "هنر",
+   "permalink": "/podcasts/sin-aziz/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
   },
   {
    "slug": "signal-gmshdh",
@@ -6629,6 +6837,19 @@
    "episode_count": 83
   },
   {
+   "slug": "ghrntinh",
+   "title": "قرنطینه",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/ghrntinh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "ghsh-shb-kodkanh",
    "title": "قصه شب کودکانه",
    "category": "کودک و نوجوان",
@@ -7160,6 +7381,19 @@
    "model": "gemini-3.6-flash",
    "creator": "",
    "episode_count": 22
+  },
+  {
+   "slug": "mdrsh-i-frogh",
+   "title": "مدرسه‌ی فروغ",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/mdrsh-i-frogh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "mdir-sakht",
@@ -8423,6 +8657,19 @@
    "episode_count": 19
   },
   {
+   "slug": "podcast-tilh",
+   "title": "پادکست تیله",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/podcast-tilh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-jma-jmah-ha",
    "title": "پادکست جمع جمعه‌ها",
    "category": "گفت‌وگو و مصاحبه",
@@ -9307,6 +9554,19 @@
    "episode_count": 14
   },
   {
+   "slug": "podcast-noroz-1398",
+   "title": "پادکست نوروز ۱۳۹۸",
+   "category": "طنز و سرگرمی",
+   "permalink": "/podcasts/podcast-noroz-1398/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "podcast-hai-hm-aaoa",
    "title": "پادکست های هم آوا",
    "category": "جامعه و سیاست",
@@ -9331,6 +9591,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 16
+  },
+  {
+   "slug": "podcast-hm-shbt",
+   "title": "پادکست هم‌ صحبت",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/podcast-hm-shbt/",
+   "status": "done",
+   "reason": "gemini-3.6-flash",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fixed",
+   "model": "gemini-3.6-flash",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-hm-zn",
@@ -9513,19 +9786,6 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 55
-  },
-  {
-   "slug": "podcast-chapar",
-   "title": "پادکست چاپار",
-   "category": "جامعه و سیاست",
-   "permalink": "/podcasts/podcast-chapar/",
-   "status": "done",
-   "reason": "",
-   "last_run": "2026-12-21T11:14:29Z",
-   "last_result": "skipped",
-   "model": "",
-   "creator": "",
-   "episode_count": 111
   },
   {
    "slug": "podcast-chshmh-khorshid",
@@ -12258,6 +12518,19 @@
    "episode_count": 24
   },
   {
+   "slug": "bazi-kst",
+   "title": "بازی کست",
+   "category": "طنز و سرگرمی",
+   "permalink": "/podcasts/bazi-kst/",
+   "status": "error",
+   "reason": "held: پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: سقف پر شد؛ بازبینی 1: رد شد (ساختار غیرمج",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "held",
+   "model": "",
+   "creator": "",
+   "episode_count": 86
+  },
+  {
    "slug": "baigani-ha-bit-rp",
    "title": "بایگانی‌ها بیت رپ",
    "category": "موسیقی",
@@ -13909,6 +14182,19 @@
    "episode_count": 24
   },
   {
+   "slug": "mzhbi",
+   "title": "مذهبی",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/mzhbi/",
+   "status": "error",
+   "reason": "fetch_error: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "fetch_error",
+   "model": "",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "msyolit-ajtmaai-mjtma-folad-koir",
    "title": "مسئولیت اجتماعی مجتمع فولاد کویر",
    "category": "جامعه و سیاست",
@@ -14102,6 +14388,19 @@
    "model": "",
    "creator": "",
    "episode_count": 137
+  },
+  {
+   "slug": "nmonh-karhai-mn",
+   "title": "نمونه‌کارهای من",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/nmonh-karhai-mn/",
+   "status": "error",
+   "reason": "held: پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: خروجی کم‌جان؛ gemini-3.8-flash: سقف پر شد",
+   "last_run": "2026-12-31T11:37:17Z",
+   "last_result": "held",
+   "model": "",
+   "creator": "",
+   "episode_count": 14
   },
   {
    "slug": "hzar-o-sd-oazhh-ro-hzm-kn-ba-jimz-gobble-down-1100-with",
@@ -16964,19 +17263,6 @@
    "episode_count": 43
   },
   {
-   "slug": "bazi-kst",
-   "title": "بازی کست",
-   "category": "طنز و سرگرمی",
-   "permalink": "/podcasts/bazi-kst/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 86
-  },
-  {
    "slug": "br-bal-klmat",
    "title": "بر بال کلمات",
    "category": "ادبیات و کتاب",
@@ -17092,84 +17378,6 @@
    "model": "",
    "creator": "",
    "episode_count": 9
-  },
-  {
-   "slug": "bh-roait-kaf-sad",
-   "title": "به روايت كاف صاد",
-   "category": "ادبیات و کتاب",
-   "permalink": "/podcasts/bh-roait-kaf-sad/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 14
-  },
-  {
-   "slug": "bh-roait-sinma",
-   "title": "به روایت سینما",
-   "category": "هنر",
-   "permalink": "/podcasts/bh-roait-sinma/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 25
-  },
-  {
-   "slug": "bh-slamti-hmh-ton",
-   "title": "به سلامتی همه‌تون",
-   "category": "سبک زندگی و سلامت",
-   "permalink": "/podcasts/bh-slamti-hmh-ton/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 39
-  },
-  {
-   "slug": "bh-oght-kodkan-rosta-ghsh-top-rng",
-   "title": "به وقت کودکان روستا(قصه،توپ،رنگ)",
-   "category": "کودک و نوجوان",
-   "permalink": "/podcasts/bh-oght-kodkan-rosta-ghsh-top-rng/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 44
-  },
-  {
-   "slug": "bharanh",
-   "title": "بهارانه",
-   "category": "ادبیات و کتاب",
-   "permalink": "/podcasts/bharanh/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 11
-  },
-  {
-   "slug": "bharih",
-   "title": "بهاریه",
-   "category": "ادبیات و کتاب",
-   "permalink": "/podcasts/bharih/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 1000
   },
   {
    "slug": "bhtrin-padkst-airani",
