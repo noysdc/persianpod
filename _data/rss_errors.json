@@ -524,11 +524,11 @@
     "rss": "https://feed.podbean.com/efereyduni/feed.xml"
   },
   "podcast-tngbar": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/tangbarpodcast/feed/"
   },
   "podcast-zist-ngah": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/zistnegah/feed/"
   },
   "podcast-zng-ansha": {
