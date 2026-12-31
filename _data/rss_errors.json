@@ -471,6 +471,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
   },
+  "podcast-khoshfkri": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.khoshfekri.com/feed/podcast/"
+  },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/lokhtooor/feed.xml"
@@ -630,6 +634,10 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
+  },
+  "sda": {
+    "error": "RuntimeError: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+    "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
