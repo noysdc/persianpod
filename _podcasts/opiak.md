@@ -27,7 +27,6 @@ published: true
 همراه با سینما زندگی کن...
 
 ## تازه‌ترین قسمت‌ها
-
 - [فیلم کالت - Cult Movie - Episode 14](https://shenoto.com/album/podcast/144987/%D9%81%DB%8C%D9%84%D9%85%20%DA%A9%D8%A7%D9%84%D8%AA%20-%20Cult%20Movie%20-%20Episode%2014){:target="_blank" rel="noopener"}
 - [فیلم کالت - Cult Movie - Episode 13](https://shenoto.com/album/podcast/144971/%D9%81%DB%8C%D9%84%D9%85%20%DA%A9%D8%A7%D9%84%D8%AA%20-%20Cult%20Movie%20-%20Episode%2013){:target="_blank" rel="noopener"}
 - [فیلم کالت - Cult Movie - Episode 12](https://shenoto.com/album/podcast/144982/%D9%81%DB%8C%D9%84%D9%85%20%DA%A9%D8%A7%D9%84%D8%AA%20-%20Cult%20Movie%20-%20Episode%2012){:target="_blank" rel="noopener"}

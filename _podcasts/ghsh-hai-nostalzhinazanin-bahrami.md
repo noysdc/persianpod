@@ -26,10 +26,9 @@ published: true
 سلام من نازنین بهرامی هستم و دوست داشتم کتاب های جذاب و نوستالژی رو باهم دیگه گوش بدیم مرسی که همراهم هستین
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود دوم کتاب صوتی بابا لنگ دراز](https://anchor.fm/nazanin-bahrami3/episodes/ep-e17ltkg){:target="_blank" rel="noopener"}
-- [اپیزود اول کتاب صوتی بابا لنگ دراز](https://anchor.fm/nazanin-bahrami3/episodes/ep-e17im4s){:target="_blank" rel="noopener"}
-- [اپیزود پایانی -دور دنیا در هشتاد روز](https://anchor.fm/nazanin-bahrami3/episodes/--e15thfn){:target="_blank" rel="noopener"}
+- [اپیزود دوم کتاب صوتی بابا لنگ دراز](https://podcasters.spotify.com/pod/show/nazanin-bahrami3/episodes/ep-e17ltkg){:target="_blank" rel="noopener"}
+- [اپیزود اول کتاب صوتی بابا لنگ دراز](https://podcasters.spotify.com/pod/show/nazanin-bahrami3/episodes/ep-e17im4s){:target="_blank" rel="noopener"}
+- [اپیزود پایانی -دور دنیا در هشتاد روز](https://podcasters.spotify.com/pod/show/nazanin-bahrami3/episodes/--e15thfn){:target="_blank" rel="noopener"}
 
 ---
 

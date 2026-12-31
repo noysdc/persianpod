@@ -26,7 +26,6 @@ published: true
 پا به راه یک پادکست مصاحبه ای در زمینه سفر و . گردشگری هست . در این پادکست، من با بهترین ایرانگرد ها و جهانگرد ها مصاحبه میکنم و اون ها مارو با خودشون به نقاط مختلف دنیا میبرن. پا به راه بهانه ای هست برای بیشتر و بهتر سفر رفتن
 
 ## تازه‌ترین قسمت‌ها
-
 - [با استاد نهم: قبایل ناشناخته و جنگل های آمازون](https://podcasters.spotify.com/pod/show/paberah/episodes/ep-e13a6rp){:target="_blank" rel="noopener"}
 - [گشت هشتم قسمت دوم: ماجراجویی به دور ایران با دختر موتورسوار، مژگان عمادی](https://podcasters.spotify.com/pod/show/paberah/episodes/ep-e10i2u6){:target="_blank" rel="noopener"}
 - [گشت هشتم قسمت اول: ماجراجویی به دور ایران با دختر موتورسوار، مژگان عمادی](https://podcasters.spotify.com/pod/show/paberah/episodes/ep-e101ktm){:target="_blank" rel="noopener"}

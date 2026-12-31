@@ -27,10 +27,9 @@ published: true
 "الرؤية بودكاست"، خدمة صوتية من جريدة الرؤية العمانية، تقدم لمتابعيها تسجيلات صوتية متنوعة، تتضمن برامج ثقافية وفكرية، وإخبارية، وغيرها.. تابعوا "الرؤية بودكاست" للاستماع إلى أفضل التسجيلات بجودة عالية واحترافية مميزة.
 
 ## تازه‌ترین قسمت‌ها
-
+- [العاصمة الاقتصادية الجديدة _ بقلم فايزة الكلباني](https://soundcloud.com/alroyapodcasts/qei7bwxp1ca5){:target="_blank" rel="noopener"}
 - [رسالتنا _ بقلم حاتم الطائي رئيس التحرير](https://soundcloud.com/alroyapodcasts/pcmitquesbjx){:target="_blank" rel="noopener"}
-- [الذكاء الاصطناعي.. نهاية الوظائف أم بداية عصر جديد؟ _ بقلم عبدالله رياض](https://soundcloud.com/alroyapodcasts/7cvdbojv89kn){:target="_blank" rel="noopener"}
-- [الاقتصاد العالمي في ألفين وسبعة وعشرين _ بقلم علي الرئيسي](https://soundcloud.com/alroyapodcasts/resgjouck9yw){:target="_blank" rel="noopener"}
+- [الذكاء الاصطناعي.. نهاية الوظائف أم بداية عصر جديد؟  _ بقلم عبدالله رياض](https://soundcloud.com/alroyapodcasts/7cvdbojv89kn){:target="_blank" rel="noopener"}
 
 ---
 

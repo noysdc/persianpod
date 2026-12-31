@@ -27,7 +27,6 @@ published: true
 اگه «چی ببینم؟» براتون یه سوال همیشگیه و دنبال فیلما و سریالای جذاب می‌گردید، این پادکست برای شماست. پیشنهاد و معرفی فیلم و سریال خوب (و عموما خارجی) برای سلیقه‌های مختلف چی ببینم، یه پادکست فارسی سینمایی و سریالی برای تمام علاقه‌مندای فیلم و سریاله.
 
 ## تازه‌ترین قسمت‌ها
-
 - [از رفاقت و مرگ (معرفی فیلم Our Friend)](https://podcasters.spotify.com/pod/show/chibebinam/episodes/Our-Friend-erp0k4){:target="_blank" rel="noopener"}
 - [به‌ترین سریال سفر در زمان (معرفی 12 monkeys)](https://podcasters.spotify.com/pod/show/chibebinam/episodes/12-monkeys-epdlgs){:target="_blank" rel="noopener"}
 - [نقد فیلم تنت از کریستوفر نولان (Tenet)](https://podcasters.spotify.com/pod/show/chibebinam/episodes/Tenet-ep1pl8){:target="_blank" rel="noopener"}

@@ -26,7 +26,6 @@ published: true
 آگاهی عامه در مورد ویروس کرونا
 
 ## تازه‌ترین قسمت‌ها
-
 - [قسمت چهاردهم: واکسین کرونا چیست و چگونه ساخته شده است؟](https://podcasters.spotify.com/pod/show/meres-pour-la-paix/episodes/ep-e11kqf2){:target="_blank" rel="noopener"}
 - [قسمت سیسزدهم: فاصله گزاری اجتماعی چیست و چگونه در قسمت ویروس کرونا مهم پنداشته شده؟](https://podcasters.spotify.com/pod/show/meres-pour-la-paix/episodes/ep-ev6op6){:target="_blank" rel="noopener"}
 - [قسمت دوازدهم: موج دوم کرونا چیست؟](https://podcasters.spotify.com/pod/show/meres-pour-la-paix/episodes/ep-eqp4ai){:target="_blank" rel="noopener"}

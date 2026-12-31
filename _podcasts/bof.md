@@ -26,10 +26,9 @@ published: true
 یه پادکست کوچولو و جمو جور اطلاعات عمومی که توش قراره درباره همه چی صحبت کنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [مریخ نورد Perseverance](https://anchor.fm/ali3n/episodes/Perseverance-ets1jh){:target="_blank" rel="noopener"}
-- [پل خودکشی سگ ها](https://anchor.fm/ali3n/episodes/ep-es6r2t){:target="_blank" rel="noopener"}
-- [چرا تو هوای سرد بیشتر ادرار میکنیم؟](https://anchor.fm/ali3n/episodes/ep-erdh2u){:target="_blank" rel="noopener"}
+- [مریخ نورد Perseverance](https://podcasters.spotify.com/pod/show/ali3n/episodes/Perseverance-ets1jh){:target="_blank" rel="noopener"}
+- [پل خودکشی سگ ها](https://podcasters.spotify.com/pod/show/ali3n/episodes/ep-es6r2t){:target="_blank" rel="noopener"}
+- [چرا تو هوای سرد بیشتر ادرار میکنیم؟](https://podcasters.spotify.com/pod/show/ali3n/episodes/ep-erdh2u){:target="_blank" rel="noopener"}
 
 ---
 

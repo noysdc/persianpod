@@ -27,10 +27,9 @@ published: true
 ما تو هر قسمت پادکستوری با یه قصه در کنار شما هستیم شعارمونم اینه که« توی پادکستوری قصه ها رئیسن».فصل اول پادکستوری با قصه فیلمهای سینماییه شاهکاری که کمتر دیده شدن گذشت.تو فصل دوم با قصه هایی از زندگی روزمره خودمون با شما هستیم و امیدواریم که دوست داشته باشید. پادکستوری برای ما یه مسیره نه یه هدف، مسیری برای تجربه متفاوتی از زندگی در کنار شما.اما این همه کار ما نیست ، توی اپیزودهای #پادکستوریتم که مجموعه ای از موسیقی های متنوع در کنار هم هستند حال و هوای روزهامونو با رنگ موسیقی با شما به اشتراک میگذاریم #پادکست_فارسی #روزمرگی #قصه #فیلم #موسیقی #پادکستوری
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکستوریتم-7](https://anchor.fm/podcastory/episodes/-7-e1ahih8){:target="_blank" rel="noopener"}
-- [اپیزود02: دماوند،آرزوهایی که در ارتفاع می رویند- قسمت دوم](https://anchor.fm/podcastory/episodes/02--------e1a2g4k){:target="_blank" rel="noopener"}
-- [فصل دوم پادکستوری-اپیزود01: دماوند، آرزوهایی که در ارتفاع می رویند-قسمت اول](https://anchor.fm/podcastory/episodes/-01---------e19l9f5){:target="_blank" rel="noopener"}
+- [اپیزود02: دماوند،آرزوهایی که در ارتفاع می رویند- قسمت دوم](https://podcasters.spotify.com/pod/show/podcastory/episodes/02--------e1a2g4k){:target="_blank" rel="noopener"}
+- [فصل دوم پادکستوری-اپیزود01: دماوند، آرزوهایی که در ارتفاع می رویند-قسمت اول](https://podcasters.spotify.com/pod/show/podcastory/episodes/-01---------e19l9f5){:target="_blank" rel="noopener"}
+- [podcastory-mediterraneo](https://podcasters.spotify.com/pod/show/podcastory/episodes/podcastory-mediterraneo-ej4qqb){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,10 +26,9 @@ published: true
 این پادکست درباره خاطرات و تجربیات شخصی من از زندگی در ژاپن است. تفاوت های فرهنگی، چیزهایی که در این کشور آموختم و سختی ها و لذت های زندگی در ژاپن
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود چهاردهم، سنت های ژاپنی، قسمت اول: اوبون](https://anchor.fm/seda-nahid/episodes/ep-e197tgh){:target="_blank" rel="noopener"}
-- [اپیزود سیزدهم، بخش سوم از کتاب «یک ژاپنی در ایران»](https://anchor.fm/seda-nahid/episodes/ep-e15umvg){:target="_blank" rel="noopener"}
-- [اپیزود دوازدهم،بخش دوم از کتاب «یک ژاپنی در ایران»](https://anchor.fm/seda-nahid/episodes/ep-e12o3k9){:target="_blank" rel="noopener"}
+- [مهدکودک ژاپن](https://podcasters.spotify.com/pod/show/seda-nahid/episodes/ep-e2igqa9){:target="_blank" rel="noopener"}
+- [اپیزود هفدهم، قسمت چهاارم از زندگی یک ژاپنی در ایران](https://podcasters.spotify.com/pod/show/seda-nahid/episodes/ep-e26uc63){:target="_blank" rel="noopener"}
+- [اپیزود شانزدهم، آغاز کار با ژاپنی ها](https://podcasters.spotify.com/pod/show/seda-nahid/episodes/ep-e225ta9){:target="_blank" rel="noopener"}
 
 ---
 

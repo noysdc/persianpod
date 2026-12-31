@@ -26,7 +26,6 @@ published: true
 معرفی و نقد کتاب‌های تازه‌منتشرشده درباره روحانیت و حوزه‌های علمیه کاری از سایت مباحثات؛ رسانه فکری-تحلیلی حوزه و روحانیت http://mobahesat.ir
 
 ## تازه‌ترین قسمت‌ها
-
 - [چهارده: تکوین نهاد مرجعیت تقلید شیعه](https://podcasters.spotify.com/pod/show/tavaroq/episodes/ep-e97qfo){:target="_blank" rel="noopener"}
 - [سیزده: علی‌اکبر حکمی‌زاده در چهار پرده](https://podcasters.spotify.com/pod/show/tavaroq/episodes/ep-e7m7nh){:target="_blank" rel="noopener"}
 - [دوازده: روحانیت و اندیشه‌های چپ در ایران معاصر](https://podcasters.spotify.com/pod/show/tavaroq/episodes/ep-e5dn62){:target="_blank" rel="noopener"}

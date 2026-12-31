@@ -25,10 +25,9 @@ published: true
 چسبندگی رحم
 
 ## تازه‌ترین قسمت‌ها
-
-- [آزمایشات بارداری](https://anchor.fm/parisass/episodes/ep-e17labb){:target="_blank" rel="noopener"}
-- [زمان مناسب اقدام](https://anchor.fm/parisass/episodes/ep-e17l9ts){:target="_blank" rel="noopener"}
-- [اقدام](https://anchor.fm/parisass/episodes/ep-e17l898){:target="_blank" rel="noopener"}
+- [آزمایشات بارداری](https://podcasters.spotify.com/pod/show/parisass/episodes/ep-e17labb){:target="_blank" rel="noopener"}
+- [زمان مناسب اقدام](https://podcasters.spotify.com/pod/show/parisass/episodes/ep-e17l9ts){:target="_blank" rel="noopener"}
+- [اقدام](https://podcasters.spotify.com/pod/show/parisass/episodes/ep-e17l898){:target="_blank" rel="noopener"}
 
 ---
 

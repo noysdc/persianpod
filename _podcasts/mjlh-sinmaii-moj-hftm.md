@@ -26,10 +26,9 @@ published: true
 مجله سينمايي موج هفتم، يک پادکست سينمايي است در راستاي آشنايي بيشتر مخاطبانش با سينما.
 
 ## تازه‌ترین قسمت‌ها
-
-- [تاریخچه تصویر متحرک](https://anchor.fm/arman-mohseni9/episodes/ep-eskn8c){:target="_blank" rel="noopener"}
-- [صحبت درمورد HBO MAX و Warner Brothers](https://anchor.fm/arman-mohseni9/episodes/HBO-MAX--Warner-Brothers-eo9emu){:target="_blank" rel="noopener"}
-- [بررسی فیلم تنت](https://anchor.fm/arman-mohseni9/episodes/ep-enouna){:target="_blank" rel="noopener"}
+- [صحبت درمورد HBO MAX و Warner Brothers](https://podcasters.spotify.com/pod/show/arman-mohseni9/episodes/HBO-MAX--Warner-Brothers-eo9emu){:target="_blank" rel="noopener"}
+- [بررسی فیلم تنت](https://podcasters.spotify.com/pod/show/arman-mohseni9/episodes/ep-enouna){:target="_blank" rel="noopener"}
+- [قسمت یازدهم بررسی ژانر سرقت در سینما](https://podcasters.spotify.com/pod/show/arman-mohseni9/episodes/ep-ek9q5p){:target="_blank" rel="noopener"}
 
 ---
 
