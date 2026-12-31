@@ -24,9 +24,9 @@ published: true
 Persian Homepage
 
 ## تازه‌ترین قسمت‌ها
+- [آمریکا واردات خودروهای چینی، روسی، ایرانی و کره شمالی را ممنوع کرد](https://www.dw.com/fa-ir/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C%D8%8C-%D8%B1%D9%88%D8%B3%DB%8C%D8%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%DA%A9%D8%B1%D9%87-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%B1%D8%A7-%D9%85%D9%85%D9%86%D9%88%D8%B9-%DA%A9%D8%B1%D8%AF/a-80326727?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - ["حکومت ایران خود را برای سناریوی کشته شدن خامنه‌ای آماده کرده بود"](https://www.dw.com/fa-ir/%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%86%D8%A7%D8%B1%DB%8C%D9%88%DB%8C-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%AE%D8%A7%D9%85%D9%86%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A8%D9%88%D8%AF/a-80326546?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 - [رئیس‌ جمهور اسرائیل: حملات نژادپرستانه به شهروندان عرب تحمل‌ناپذیر است](https://www.dw.com/fa-ir/%D8%B1%D8%A6%DB%8C%D8%B3%E2%80%8C-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%86%DA%98%D8%A7%D8%AF%D9%BE%D8%B1%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D9%87-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8-%D8%AA%D8%AD%D9%85%D9%84%E2%80%8C%D9%86%D8%A7%D9%BE%D8%B0%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA/a-80325937?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
-- [آمریکا از شهروندانش خواست خروج از کوبا را بررسی کنند](https://www.dw.com/fa-ir/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86%D8%B4-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%DA%A9%D9%88%D8%A8%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%DA%A9%D9%86%D9%86%D8%AF/a-80324788?maca=per-rss-per-all_volltext-5613-xml-mrss){:target="_blank" rel="noopener"}
 
 ---
 
