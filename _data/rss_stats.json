@@ -117272,19 +117272,25 @@
   "podcast-bizins-astoriz": {
     "avg_gap_days": 0.9,
     "avg_length": 26,
-    "episodes": 92,
-    "eps_365": 92,
-    "eps_90": 92,
+    "episodes": 93,
+    "eps_365": 93,
+    "eps_90": 93,
     "first_at": "2026-10-10",
     "first_year": 1405,
-    "last": "1405/10/09",
-    "last_at": "2026-12-30T04:31:00Z",
-    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b348882595653532b71ec09",
-    "last_title": "RED BULL #1 | ایده اولیه نوشیدنی انرژی‌زا ردبول از کجا اومد؟",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T09:00:39Z",
+    "last_link": "https://shows.acast.com/business-stories-podcast/episodes/6b3619b84d9b885ae31044b6",
+    "last_title": "RED BULL #2 | کراتینگ دانگ چطوری مشتری‌های اولیه خودشو پیدا کرد؟",
     "max_length": 115,
     "median_length": 13,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b3619b84d9b885ae31044b6/media.mp3",
+        "at": "2026-12-31T09:00:39Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798707334864-ee7b7da0-ac3b-4fd9-8693-cf67bf7ffba7.jpeg",
+        "t": "RED BULL #2 | کراتینگ دانگ چطوری مشتری‌های اولیه خودشو پیدا کرد؟"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b348882595653532b71ec09/media.mp3",
         "at": "2026-12-30T04:31:00Z",
@@ -117326,15 +117332,15 @@
         "at": "2026-12-23T04:30:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913848543-e51cf258-f2f6-4aaa-8366-dbda063b69c1.jpeg",
         "t": "TEA BAG | داستان چای کیسه‌ای؛ یک کشف تصادفی"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/6aca8247e53019e890212d7b/e/6b29fbbab2c9448bec1c71ab/media.mp3",
-        "at": "2026-12-22T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1797913402942-3818df9e-72a5-4b6e-b90a-c6f0be9cd641.jpeg",
-        "t": "FIRST AD EVER | داستان اولین تبلیغ تاریخ"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T09:00:39Z",
+        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798707334864-ee7b7da0-ac3b-4fd9-8693-cf67bf7ffba7.jpeg",
+        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b3619b84d9b885ae31044b6",
+        "title": "RED BULL #2 | کراتینگ دانگ چطوری مشتری‌های اولیه خودشو پیدا کرد؟"
+      },
       {
         "at": "2026-12-30T04:31:00Z",
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798604816093-130e1def-2959-4443-b157-d308ad75efa6.jpeg",
@@ -117346,12 +117352,6 @@
         "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798604668016-1d2e62fa-4166-46e9-ae27-14555dbd99a8.jpeg",
         "link": "https://shows.acast.com/business-stories-podcast/episodes/6b3487d13ef8804ad036ef5e",
         "title": "RED BULL #0 | فصل هشتم پادکست بیزینس استوریز؛ داستان ردبول"
-      },
-      {
-        "at": "2026-12-29T08:30:00Z",
-        "i": "https://assets.pippa.io/shows/6aca8247e53019e890212d7b/1798475027216-25a41e19-1f99-49b7-a1ae-1bb8d3e5577d.jpeg",
-        "link": "https://shows.acast.com/business-stories-podcast/episodes/6b328ddd5079f14a4f6b27c6",
-        "title": "BARCODE | داستان بارکد؛ بیست و پنج سال شکست"
       }
     ],
     "recent_30d": [
@@ -117366,7 +117366,7 @@
       0,
       33,
       27,
-      32
+      33
     ],
     "status": "active"
   },
@@ -138286,8 +138286,8 @@
       2,
       9,
       6,
-      5,
-      8,
+      6,
+      7,
       8,
       0,
       7
@@ -176445,8 +176445,8 @@
       30,
       18,
       19,
-      25,
-      24,
+      26,
+      23,
       28
     ],
     "status": "active"
@@ -192399,7 +192399,7 @@
     "avg_gap_days": 1.4,
     "avg_length": 22,
     "episodes": 718,
-    "eps_365": 257,
+    "eps_365": 256,
     "eps_90": 23,
     "first_at": "2019-09-13",
     "first_year": 1398,
