@@ -216,7 +216,7 @@
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
   "ghabcast-ghab-kst": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://podkadeh.com/podcastxml/ghabcast.xml"
   },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
@@ -236,7 +236,7 @@
     "rss": "https://rss.castbox.fm/everest/a25cc138dab341c591b93a34164460a4.xml"
   },
   "hnr-jng": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/318"
   },
   "hs-khob": {
@@ -316,7 +316,7 @@
     "rss": "https://bonyantakvin.ir/feed/podcast/sazandegi/"
   },
   "laghri": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://aliazad.ir/feed/"
   },
   "lili-o-kami": {
@@ -324,7 +324,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -356,7 +356,7 @@
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
   "mjlh-aintrnti-tnasb-andam": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://podcaster.namlik.me/rss/42"
   },
   "mjmoah-dma-dhkdh-mhr-ahsan": {
@@ -496,7 +496,7 @@
     "rss": "https://webmasterplus.ir/feed/"
   },
   "podcast-radio-traolkst": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/118"
   },
   "podcast-rahbr": {
@@ -588,7 +588,7 @@
     "rss": "https://tehranpodcast.ir/category/radiovaj/feed/"
   },
   "radio-pln-zi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "http://namlik.me/rss/218"
   },
   "radio-tion": {
@@ -608,7 +608,7 @@
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
