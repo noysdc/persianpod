@@ -67106,7 +67106,7 @@
     "avg_length": 80,
     "episodes": 99,
     "eps_365": 24,
-    "eps_90": 9,
+    "eps_90": 8,
     "first_at": "2020-05-20",
     "first_year": 1399,
     "last": "1405/10/05",
@@ -67195,8 +67195,8 @@
       0,
       9,
       3,
-      3,
-      1,
+      4,
+      0,
       4,
       4
     ],
@@ -78564,7 +78564,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 803,
-    "eps_365": 578,
+    "eps_365": 577,
     "eps_90": 233,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -82172,10 +82172,10 @@
     "status": "active"
   },
   "ktab-shb": {
-    "avg_gap_days": 0.5,
+    "avg_gap_days": 0.7,
     "avg_length": 14,
     "episodes": 54,
-    "eps_365": 5,
+    "eps_365": 4,
     "eps_90": 0,
     "first_at": "2021-01-06",
     "first_year": 1399,
@@ -88509,8 +88509,8 @@
       0,
       0,
       0,
-      3,
-      3,
+      4,
+      2,
       1,
       0,
       1,
@@ -112569,8 +112569,8 @@
     ],
     "recent_30d": [
       3,
-      4,
-      7,
+      5,
+      6,
       4,
       4,
       5,
@@ -171475,8 +171475,8 @@
       11,
       9,
       8,
-      8,
-      19
+      9,
+      18
     ],
     "status": "active"
   },
@@ -182143,19 +182143,31 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 83,
-    "eps_365": 83,
-    "eps_90": 83,
+    "episodes": 85,
+    "eps_365": 85,
+    "eps_90": 85,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T05:48:17Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
-    "last_title": "شهریار | پدر",
+    "last_at": "2026-12-31T17:07:19Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1",
+    "last_title": "شهریار | دلم شکستی و جانم هنوز چشم به راهت",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1",
+        "at": "2026-12-31T17:07:19Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/artwork.jpg?v=1",
+        "t": "شهریار | دلم شکستی و جانم هنوز چشم به راهت"
+      },
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/45504b43-50da-4416-a6b7-51c11088aec8/play.mp3?v=1",
+        "at": "2026-12-31T17:07:09Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/45504b43-50da-4416-a6b7-51c11088aec8/artwork.jpg?v=1",
+        "t": "سعدی | من چرا دل به تو دادم که دلم می‌شکنی"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
         "at": "2026-12-31T05:48:17Z",
@@ -182191,38 +182203,26 @@
         "at": "2026-12-29T18:03:44Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/abc78663-6f88-49de-aeef-345e5a69b535/artwork.jpg?v=1",
         "t": "سیاوش کسرایی |  غزل برای درخت"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/f42276ce-fba7-45a8-aeae-00b672a834e6/play.mp3?v=1",
-        "at": "2026-12-29T05:17:47Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/f42276ce-fba7-45a8-aeae-00b672a834e6/artwork.jpg?v=1",
-        "t": "رضا براهنی |‌ هیچ‌کس جز تو نخواهد دید"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/6a487e0a-c831-420f-9b79-48e7f5ceefa6/play.mp3?v=1",
-        "at": "2026-12-29T05:17:09Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/6a487e0a-c831-420f-9b79-48e7f5ceefa6/artwork.jpg?v=1",
-        "t": "هوشنگ ابتهاج | امروز نه آغاز و نه انجام جهان است"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T17:07:19Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1",
+        "title": "شهریار | دلم شکستی و جانم هنوز چشم به راهت"
+      },
+      {
+        "at": "2026-12-31T17:07:09Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/45504b43-50da-4416-a6b7-51c11088aec8/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/45504b43-50da-4416-a6b7-51c11088aec8/play.mp3?v=1",
+        "title": "سعدی | من چرا دل به تو دادم که دلم می‌شکنی"
+      },
       {
         "at": "2026-12-31T05:48:17Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/0d160371-03c3-4eed-8237-ff9001fc2e45/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1",
         "title": "شهریار | پدر"
-      },
-      {
-        "at": "2026-12-30T17:24:48Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/a1a95999-83c6-4fb9-9215-7ec7b443cbed/artwork.jpg?v=2",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/a1a95999-83c6-4fb9-9215-7ec7b443cbed/play.mp3?v=1",
-        "title": "مهدی اخوان ثالث | سگ‌ها و گرگ‌ها"
-      },
-      {
-        "at": "2026-12-30T17:24:15Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d3687b7e-4605-4a45-a202-6da1baf34202/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d3687b7e-4605-4a45-a202-6da1baf34202/play.mp3?v=1",
-        "title": "در وطن خویش غریب | گروه شاعران"
       }
     ],
     "recent_30d": [
@@ -182237,7 +182237,7 @@
       0,
       0,
       0,
-      83
+      85
     ],
     "status": "active"
   },
