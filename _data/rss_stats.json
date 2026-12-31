@@ -22885,8 +22885,8 @@
       3,
       2,
       3,
-      2,
-      3
+      3,
+      2
     ],
     "status": "active"
   },
@@ -121194,21 +121194,27 @@
     "status": "stopped"
   },
   "podcast-farsi-dioan": {
-    "avg_gap_days": 15.2,
+    "avg_gap_days": 15.1,
     "avg_length": 26,
-    "episodes": 51,
-    "eps_365": 19,
-    "eps_90": 6,
+    "episodes": 52,
+    "eps_365": 20,
+    "eps_90": 7,
     "first_at": "2024-10-01",
     "first_year": 1403,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T07:00:00Z",
-    "last_link": "https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E5-e3qf1la",
-    "last_title": "S6E5: شوکت به عنتر اومد",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T07:00:00Z",
+    "last_link": "https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E6-e3qf1sp",
+    "last_title": "S6E6: کیکابوس",
     "max_length": 36,
     "median_length": 25,
     "min_length": 19,
     "play": [
+      {
+        "a": "https://anchor.fm/s/10a344184/podcast/play/127419737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F25b67dea-33d6-7069-1647-bf1259738afc.mp3",
+        "at": "2026-12-31T07:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1791917439826-7c7c7280e6f6e.jpg",
+        "t": "S6E6: کیکابوس"
+      },
       {
         "a": "https://anchor.fm/s/10a344184/podcast/play/127419498/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F897b7c54-21dc-1aa0-bd12-546c1a7ea52e.mp3",
         "at": "2026-12-17T07:00:00Z",
@@ -121250,15 +121256,15 @@
         "at": "2026-09-24T06:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1779127631281-5a1a755dc50b5.jpg",
         "t": "S5E10 : خورشید پشت ابر."
-      },
-      {
-        "a": "https://anchor.fm/s/10a344184/podcast/play/120181333/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-18%2F3a98d87d-d98b-f518-bb9f-bc1b4ea9a053.mp3",
-        "at": "2026-09-10T06:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1779127493206-efa89d92d5fc9.jpg",
-        "t": "S5E9 : دعوا کنون."
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T07:00:00Z",
+        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1791917439826-7c7c7280e6f6e.jpg",
+        "link": "https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E6-e3qf1sp",
+        "title": "S6E6: کیکابوس"
+      },
       {
         "at": "2026-12-17T07:00:00Z",
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1791917117716-135bbe29ae4bc.jpg",
@@ -121270,12 +121276,6 @@
         "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1791916845318-7169692e51dd6.jpg",
         "link": "https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E4-e3qf1es",
         "title": "S6E4: هرکول پوارو"
-      },
-      {
-        "at": "2026-11-19T07:00:00Z",
-        "i": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44561641/44561641-1791916114845-d7d97a7bcc033.jpg",
-        "link": "https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E3-e3qf0ks",
-        "title": "S6E3: بدهاماورانی"
       }
     ],
     "recent_30d": [
@@ -121290,7 +121290,7 @@
       2,
       2,
       2,
-      2
+      3
     ],
     "status": "active"
   },
@@ -160673,8 +160673,8 @@
       7,
       11,
       14,
-      11,
       12,
+      11,
       11,
       13,
       12,
@@ -188269,19 +188269,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4393,
-    "eps_365": 742,
-    "eps_90": 236,
+    "episodes": 4394,
+    "eps_365": 743,
+    "eps_90": 237,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T04:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356a295abfbe6793e8aabd",
-    "last_title": "قسمت چهارهزار و سیصد و هفتاد و چهار",
+    "last_at": "2026-12-31T06:55:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356bbc7dde167e0bdaece0",
+    "last_title": "قسمت چهارهزار و سیصد و هفتاد و پنج",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b356bbc7dde167e0bdaece0/media.mp3",
+        "at": "2026-12-31T06:55:00Z",
+        "t": "قسمت چهارهزار و سیصد و هفتاد و پنج"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b356a295abfbe6793e8aabd/media.mp3",
         "at": "2026-12-31T04:30:00Z",
@@ -188316,14 +188321,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b328bffd4fce375043f50f0/media.mp3",
         "at": "2026-12-28T16:47:00Z",
         "t": "قسمت چهارهزار و سیصد و شصت و هشت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b328bc2c96cb92e48079fbc/media.mp3",
-        "at": "2026-12-28T16:30:00Z",
-        "t": "قسمت چهارهزار و سیصد و شصت و هفت"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T06:55:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356bbc7dde167e0bdaece0",
+        "title": "قسمت چهارهزار و سیصد و هفتاد و پنج"
+      },
       {
         "at": "2026-12-31T04:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356a295abfbe6793e8aabd",
@@ -188333,11 +188338,6 @@
         "at": "2026-12-30T20:28:36Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3569715abfbe6793e86d55",
         "title": "قسمت چهارهزار و سیصد و هفتاد و سه"
-      },
-      {
-        "at": "2026-12-29T20:14:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b34106807fa1cdf1b43a1c8",
-        "title": "قسمت چهارهزار و سیصد و هفتاد و دو"
       }
     ],
     "recent_30d": [
@@ -188352,7 +188352,7 @@
       86,
       74,
       73,
-      89
+      90
     ],
     "status": "active"
   },
@@ -197971,8 +197971,8 @@
       0,
       0,
       0,
-      3,
-      5,
+      4,
+      4,
       3,
       0,
       0,
