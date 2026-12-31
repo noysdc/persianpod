@@ -26,9 +26,9 @@ published: true
 نمایش و دیگر هیچ
 
 ## تازه‌ترین قسمت‌ها
+- [Majnoone Modern - E37 - سینمای تنهایی‌](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e37){:target="_blank" rel="noopener"}
 - [Majnoone Modern - E36 - بازی‌های ذهنی دیوید فینچر](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e36){:target="_blank" rel="noopener"}
 - [Majnoone Modern - E35 - زندگی شخصی مایکل کین](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e35){:target="_blank" rel="noopener"}
-- [Majnoone Modern - E34 - سبک فیلم‌ سازی آلفرد هیچکاک](https://shows.acast.com/majnoonemodern/episodes/majnoone-modern-e34){:target="_blank" rel="noopener"}
 
 ---
 

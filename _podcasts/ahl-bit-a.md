@@ -25,9 +25,9 @@ published: true
 دانلود سخنرانی ، مداحی ، کلیپ ، مستند ، فیلم سینمایی و سریال و ...................
 
 ## تازه‌ترین قسمت‌ها
+- [آینده جهان در سوره کوثر- ۲ جلسه – استاد محمد شجاعی](https://www.zahra-media.ir/%d8%a2%db%8c%d9%86%d8%af%d9%87-%d8%ac%d9%87%d8%a7%d9%86-%d8%af%d8%b1-%d8%b3%d9%88%d8%b1%d9%87-%da%a9%d9%88%d8%ab%d8%b1-13-%d8%ac%d9%84%d8%b3%d9%87-%d8%a7%d8%b3%d8%aa%d8%a7%d8%af-%d8%b4%d8%ac%d8%a7/){:target="_blank" rel="noopener"}
 - [سیری در سیره امام رضا علیه السلام – ۵ جلسه – استاد حامد کاشانی](https://www.zahra-media.ir/%d8%b3%db%8c%d8%b1%db%8c-%d8%af%d8%b1-%d8%b3%db%8c%d8%b1%d9%87-%d8%a7%d9%85%d8%a7%d9%85-%d8%b1%d8%b6%d8%a7-%d8%b9%d9%84%db%8c%d9%87-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85-%db%b5-%d8%ac%d9%84/){:target="_blank" rel="noopener"}
 - [بابا حیدر چقدر دیدی تو نامردی – روح الله بهمنی](https://www.zahra-media.ir/%d8%a8%d8%a7%d8%a8%d8%a7-%d8%ad%db%8c%d8%af%d8%b1-%da%86%d9%82%d8%af%d8%b1-%d8%af%db%8c%d8%af%db%8c-%d8%aa%d9%88-%d9%86%d8%a7%d9%85%d8%b1%d8%af%db%8c-%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%84%d9%87/){:target="_blank" rel="noopener"}
-- [دانلود مستند روایت صادق](https://www.zahra-media.ir/%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%b1%d9%88%d8%a7%db%8c%d8%aa-%d8%b5%d8%a7%d8%af%d9%82/){:target="_blank" rel="noopener"}
 
 ---
 

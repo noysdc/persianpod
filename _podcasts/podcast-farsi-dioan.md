@@ -27,9 +27,9 @@ published: true
 سلام! اینجا دیوان است. در دیوان، داستان‌های شاهنامه را به شکلی متفاوت می‌شنوید. یک هفته در میان، پنج شنبه ها، یک قسمت جدید!
 
 ## تازه‌ترین قسمت‌ها
+- [S6E6: کیکابوس](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E6-e3qf1sp){:target="_blank" rel="noopener"}
 - [S6E5: شوکت به عنتر اومد](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E5-e3qf1la){:target="_blank" rel="noopener"}
 - [S6E4: هرکول پوارو](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E4-e3qf1es){:target="_blank" rel="noopener"}
-- [S6E3: بدهاماورانی](https://podcasters.spotify.com/pod/show/hamid-hashemi1/episodes/S6E3-e3qf0ks){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,9 +27,9 @@ published: true
 دغدغه ایران پادکستی بر محور اندیشه توسعه است که در آن کتاب‌ها و گفت‌وگوهای با اندیشمندان بر محور توسعه و مسائل ایران منتشر می‌شود. این پادکست با مدیریت محمد فاضلی (جامعه‌شناس) تولید و منتشر می‌شود
 
 ## تازه‌ترین قسمت‌ها
+- [قسمت صدوشصت‌ونه - کسب‌وکار اجتماعی: فقرزدایی به روش محمد یونس](https://www.spreaker.com/episode/qsmt-sdwshst-wnh-ksb-wkar-ajtma-y-fqrzdayy-bh-rwsh-mhmd-ywns--77308661){:target="_blank" rel="noopener"}
 - [قسمت صد‌وشصت‌وهشت - آمریکا و ایران: سیاست مهار دوجانبه (رفتن به شورای امنیت)](https://www.spreaker.com/episode/qsmt-sd-wshst-whsht-amryka-w-ayran-syast-mhar-dwjanbh-rftn-bh-shwray-amnyt--75858608){:target="_blank" rel="noopener"}
 - [قسمت صد‌وشصت‌وهفت - آمریکا و ایران: سیاست مهار دوجانبه (دولت جرج بوش و پرونده هسته‌ای)](https://www.spreaker.com/episode/qsmt-sd-wshst-whft-amryka-w-ayran-syast-mhar-dwjanbh-dwlt-jrj-bwsh-w-prwndh-hsth-ay--75461156){:target="_blank" rel="noopener"}
-- [اپیزود مهمان از ایران‌تاک | ایران و آمریکا: پایان راهبرد نه جنگ و نه صلح | ولی نصر](https://www.spreaker.com/episode/apyzwd-mhman-az-ayran-tak-ayran-w-amryka-payan-rahbrd-nh-jng-w-nh-slh-wly-nsr--74301262){:target="_blank" rel="noopener"}
 
 ---
 

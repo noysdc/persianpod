@@ -1,24 +1,28 @@
 ## گزارش تأیید و انتقال
 
-- منتقل‌شده از `_drafts/` به `_podcasts/`: **16**
+- منتقل‌شده از `_drafts/` به `_podcasts/`: **20**
 - ردشده (تکراری یا از قبل موجود): 0
 - در `_blocked/` (دست‌نخورده، منتشر نمی‌شود): **271**
 
 ### منتقل‌شده
-- `aansoi-aainh.md`
-- `damnh-nosan.md`
-- `daralokalh.md`
-- `jstar.md`
-- `mhrgan.md`
-- `mstfi-mirzaii.md`
-- `olant-not.md`
-- `podcast-nmo.md`
-- `podcast-prsis.md`
-- `podcast-sraashpz.md`
-- `podcast-traosh-taravashcast.md`
-- `radio-koch.md`
-- `radio-moj-aabi.md`
-- `rah-mshtrk.md`
-- `razan.md`
-- `sparkchannel-padkst-hai-mhndsi-brgh.md`
+- `aasman-ast-kh-hkm-mirand.md`
+- `afsan-kst.md`
+- `baha-i-education-farsi.md`
+- `chipton-padkst.md`
+- `diar-padkst-diyar-podcast.md`
+- `ik-dkhtr-mtold-aazr.md`
+- `kafh-bi-khoabi.md`
+- `ksb-to.md`
+- `mjlh-soti-radio-bi-hsar.md`
+- `mjmoah-padkst-hai-tosah-frdi-dr-jhan-koantomi.md`
+- `mshahdh-gr-faal.md`
+- `noai-ghghnos.md`
+- `podcast-aaban-kala.md`
+- `podcast-abdalbha-sr-khda.md`
+- `podcast-brabri.md`
+- `podcast-ti-taim.md`
+- `radio-graf-hint.md`
+- `rastak-talk-padkst-mdiriti-farsi.md`
+- `shirh-ksh-olgrd.md`
+- `tr-badna-bkhir.md`
 
