@@ -27,9 +27,9 @@ published: true
 در پادکست علمی نکسوس، کاوشی عمیق در دنیای شگفت‌انگیز علوم زیستی خواهیم داشت. در این پادکست به پیچیدگی‌های حیات و تازه‌های علمی می‌پردازیم. جدیترین مطالب علمی را از منابع معتبر بررسی می‌کنیم. به زبان کاملا ساده «نکسوس» در زیست‌شناسی، به معنی نقطه اتصال، پیوند یا مرکز ارتباط است. نکسوس نمادی از ارتباط عمیق و بنیادین بین شاخه‌های مختلف علوم زیستی (مثل فیزیولوژی، ژنتیک، بیوشیمی، پزشکی و...) است.
 
 ## تازه‌ترین قسمت‌ها
+- [۷۳— علم باز در برابر حریم خصوصی؛ هزینه قفل کردن داده‌های ژنتیکی](https://www.spreaker.com/episode/73-lm-baz-dr-brabr-hrym-khswsy-hzynh-qfl-krdn-dadh-hay-zhntyky--77249085){:target="_blank" rel="noopener"}
 - [۷۲— جاسوس‌های علم: ۲۲۴ پرونده و یک نبرد جهانی برای فناوری](https://www.spreaker.com/episode/72-jasws-hay-lm-224-prwndh-w-yk-nbrd-jhany-bray-fnawry--77247217){:target="_blank" rel="noopener"}
 - [۷۱— آزمون انیشتین: با دانش سال ۱۹۱۱؛ هوش مصنوعی نسبیت عام را کشف می‌کند؟](https://www.spreaker.com/episode/71-azmwn-anyshtyn-ba-dansh-sal-1911-hwsh-msnw-y-nsbyt-am-ra-kshf-my-knd--77245453){:target="_blank" rel="noopener"}
-- [۷۰— کشف انسان راست‌قامت در چین؛ ساکن جنگل انبوه یا تنها سازگار با آن؟](https://www.spreaker.com/episode/70-kshf-ansan-rast-qamt-dr-chyn-sakn-jngl-anbwh-ya-tnha-sazgar-ba-an--77231725){:target="_blank" rel="noopener"}
 
 ---
 
