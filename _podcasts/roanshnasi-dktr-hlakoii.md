@@ -26,9 +26,9 @@ published: true
 مجموعه سخنرانی های دکتر هلاکویی
 
 ## تازه‌ترین قسمت‌ها
+- [ازدواج اشتباه](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/sabnxlynwbsk){:target="_blank" rel="noopener"}
 - [رابطه پنج ماهه که مشکلی نداره](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/gix3bj71we9s){:target="_blank" rel="noopener"}
 - [از دیگران توقع بیشتری دارم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/rhb0ffv7q0b1){:target="_blank" rel="noopener"}
-- [نمیدانم چرا با خودم و زندگیم چنین کردم](https://9f144d98-e38a-4da9-aafd-d6f5279f8fb5.libsyn.com/sdltxi3xhctm){:target="_blank" rel="noopener"}
 
 ---
 
