@@ -148643,8 +148643,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       1,
       3,
       0,
@@ -192767,8 +192767,8 @@
       }
     ],
     "recent_30d": [
-      28,
-      94,
+      29,
+      93,
       0,
       0,
       8,
@@ -200466,21 +200466,27 @@
     "status": "inactive"
   },
   "zangetarikh": {
-    "avg_gap_days": 16.8,
-    "avg_length": 42,
-    "episodes": 97,
-    "eps_365": 11,
-    "eps_90": 8,
+    "avg_gap_days": 16.5,
+    "avg_length": 41,
+    "episodes": 98,
+    "eps_365": 12,
+    "eps_90": 9,
     "first_at": "2021-01-08",
     "first_year": 1399,
-    "last": "1405/09/26",
-    "last_at": "2026-12-17T12:38:57Z",
-    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/54",
-    "last_title": "اپیزود 54 تاریخ سلوکیان, اسکندر پس از سقوط هخامنشیان",
+    "last": "1405/10/10",
+    "last_at": "2026-12-31T13:31:45Z",
+    "last_link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/55",
+    "last_title": "اپیزود 55 تاریخ سلوکیان, میراث اسکندر",
     "max_length": 95,
     "median_length": 40,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b36593c1a1c1e3e26dd0003/media.mp3",
+        "at": "2026-12-31T13:31:45Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1798723702080-fc5c3d55-6c95-4cf3-b1b4-9472a3a01910.jpeg",
+        "t": "اپیزود 55 تاریخ سلوکیان, میراث اسکندر"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6b23d7e186b5de2ef99d0938/media.mp3",
         "at": "2026-12-17T12:38:57Z",
@@ -200520,15 +200526,15 @@
         "at": "2026-11-19T04:30:00Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1795005573143-24f5ee94-03fc-42fd-b5d3-e08f748fb84a.jpeg",
         "t": "اپیزود 50 تاریخ اساطیری ایران (ااز گشتاسب تا اسکندر)"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624017fbb07b8a00124d6eee/e/6ad9c14470af2b1aa71fbb5a/media.mp3",
-        "at": "2026-10-22T07:54:58Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1792655632966-e5eb738a-0943-4eba-91be-a41685933930.jpeg",
-        "t": "فصل 5 سلوکیان و اشکانیان"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T13:31:45Z",
+        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1798723702080-fc5c3d55-6c95-4cf3-b1b4-9472a3a01910.jpeg",
+        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/55",
+        "title": "اپیزود 55 تاریخ سلوکیان, میراث اسکندر"
+      },
       {
         "at": "2026-12-17T12:38:57Z",
         "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1797510869943-e4079b3b-46a8-4e93-a164-ac047dedbfb8.jpeg",
@@ -200539,12 +200545,6 @@
         "at": "2026-12-15T12:47:00Z",
         "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/es",
         "title": "اپیزود ویژه چهره اسکندر در ادبیات فارسی"
-      },
-      {
-        "at": "2026-12-10T04:30:00Z",
-        "i": "https://assets.pippa.io/shows/624017fbb07b8a00124d6eee/1796827870468-0d364134-362f-4a51-8dd8-3eb207b3e134.jpeg",
-        "link": "https://shows.acast.com/zn-trkh-or-zangetarikh/episodes/53",
-        "title": "اپیزود 53 تاریخ اساطیری ایران (سر انجام اسکندر)"
       }
     ],
     "recent_30d": [
@@ -200559,7 +200559,7 @@
       0,
       1,
       3,
-      4
+      5
     ],
     "status": "active"
   },
