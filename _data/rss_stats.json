@@ -78563,19 +78563,25 @@
   "ktab-aadm-i-zad": {
     "avg_gap_days": 0.6,
     "avg_length": 22,
-    "episodes": 805,
-    "eps_365": 579,
-    "eps_90": 234,
+    "episodes": 806,
+    "eps_365": 580,
+    "eps_90": 235,
     "first_at": "2025-10-22",
     "first_year": 1404,
     "last": "1405/10/10",
-    "last_at": "2026-12-31T17:50:00Z",
-    "last_link": "https://shows.acast.com/statusmarried/episodes/6b35fa635abfbe679323649a",
-    "last_title": "عطشِ مهم بودن - بخش سی و سوم",
+    "last_at": "2026-12-31T18:15:00Z",
+    "last_link": "https://shows.acast.com/statusmarried/episodes/6b35fae784f32e6774ad6a09",
+    "last_title": "عطشِ مهم بودن - بخش سی و چهارم",
     "max_length": 40,
     "median_length": 18,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b35fae784f32e6774ad6a09/media.mp3",
+        "at": "2026-12-31T18:15:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798699676366-0a115fb7-56ea-4ff2-936a-e52f26e045fc.jpeg",
+        "t": "عطشِ مهم بودن - بخش سی و چهارم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b35fa635abfbe679323649a/media.mp3",
         "at": "2026-12-31T17:50:00Z",
@@ -78617,15 +78623,15 @@
         "at": "2026-12-30T16:51:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798646755131-20626570-9a90-4500-b38f-df2414afbb3c.jpeg",
         "t": "عطشِ مهم بودن - بخش بیست و هفتم"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67d1e281ba1ef91ed06d0d50/e/6b352c0e84f32e67745704ec/media.mp3",
-        "at": "2026-12-30T16:20:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798646706080-80e9d610-9ff8-407f-b405-60c6d3891a93.jpeg",
-        "t": "عطشِ مهم بودن - بخش بیست و ششم"
       }
     ],
     "recent": [
+      {
+        "at": "2026-12-31T18:15:00Z",
+        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798699676366-0a115fb7-56ea-4ff2-936a-e52f26e045fc.jpeg",
+        "link": "https://shows.acast.com/statusmarried/episodes/6b35fae784f32e6774ad6a09",
+        "title": "عطشِ مهم بودن - بخش سی و چهارم"
+      },
       {
         "at": "2026-12-31T17:50:00Z",
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798699499527-846785ac-b354-473b-bccf-52113c563cb3.jpeg",
@@ -78637,12 +78643,6 @@
         "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798699191824-b094c1b1-188d-4aab-93ff-d0ffb820f90b.jpeg",
         "link": "https://shows.acast.com/statusmarried/episodes/6b35f9c87dde167e0b128ad5",
         "title": "عطشِ مهم بودن - بخش سی و  دوم"
-      },
-      {
-        "at": "2026-12-31T16:13:00Z",
-        "i": "https://assets.pippa.io/shows/67d1e281ba1ef91ed06d0d50/1798698932897-3dbec334-f15f-4b10-b0b2-fda215a3d4ef.jpeg",
-        "link": "https://shows.acast.com/statusmarried/episodes/6b35f8877dde167e0b122887",
-        "title": "عطشِ مهم بودن - بخش سی و یکم"
       }
     ],
     "recent_30d": [
@@ -78657,7 +78657,7 @@
       65,
       46,
       76,
-      112
+      113
     ],
     "status": "active"
   },
@@ -84689,8 +84689,8 @@
       0,
       17,
       23,
-      9,
-      6,
+      10,
+      5,
       5
     ],
     "status": "active"
@@ -192675,8 +192675,8 @@
       83,
       105,
       84,
-      73,
-      73,
+      74,
+      72,
       92
     ],
     "status": "active"
