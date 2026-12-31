@@ -26,9 +26,9 @@ published: true
 به رادیو صدای آرامش خوش آمدید 🤗من نازی انتظاری هستم؛ زاده‌ی نیشابور، ساکن تورنتو و عاشق کتاب، ادبیات و روایت. در رادیو صدای آرامش، از کتاب‌هایی برایتان می‌گویم که پنجره‌ای تازه به خودشناسی، عشق، آرامش و معنای زندگی باز می‌کنند و از قصه‌هایی که ارزش شنیدن دارند. اینجا کتابخانه‌ای برای لحظه‌های خلوت شماست؛ برای وقتی که دلتان کتابی خوب، صدایی آشنا و اندکی آرامش می‌خواهد. با عشق،نازی انتظاری | Nazy Entezari
 
 ## تازه‌ترین قسمت‌ها
+- [‎⁨کتاب بوف کور/چرا بوف کور هنوز قصهٔ ماست؟ روایتی متفاوت از شاهکار صادق هدایت⁩](https://www.spreaker.com/episode/ktab-bwf-kwr-chra-bwf-kwr-hnwz-qsh-mast-rwayty-mtfawt-az-shahkar-sadq-hdayt--77168412){:target="_blank" rel="noopener"}
+- [‎⁨کتابِ این درد از تو شروع نشده است تروماهای بین نسلی، زخمی که به ارث میرسد⁩](https://www.spreaker.com/episode/ktabi-ayn-drd-az-tw-shrw-nshdh-ast-trwmahay-byn-nsly-zkhmy-kh-bh-arth-myrsd--77168386){:target="_blank" rel="noopener"}
 - [‎⁨کتاب تله کمالگرایی / از این زندان ذهنی چطور بیرون بیاییم؟](https://www.spreaker.com/episode/ktab-tlh-kmalgrayy-az-ayn-zndan-dhhny-chtwr-byrwn-byayym--77168463){:target="_blank" rel="noopener"}
-- [‎⁨کتاب آرزوها ثروت نمی آورند/خواندنی ترین کتاب ناپلئون هیل  ⁩](https://www.spreaker.com/episode/ktab-arzwha-thrwt-nmy-awrnd-khwandny-tryn-ktab-naplywn-hyl--77168230){:target="_blank" rel="noopener"}
-- [‎⁨کتاب آرامشThe Let Them Theory اثر مل رابینز/ کتابی که میلیونها نفر را متحول کرد⁩](https://www.spreaker.com/episode/ktab-aramshthe-let-them-theory-athr-ml-rabynz-ktaby-kh-mylywnha-nfr-ra-mthwl-krd--77168165){:target="_blank" rel="noopener"}
 
 ---
 
