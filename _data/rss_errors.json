@@ -264,7 +264,7 @@
     "rss": "https://tehranpodcast.ir/category/jung-khaani/feed/"
   },
   "iran-nameh": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "https://api.rabt.host/podcasts/25711ad9-bfa1-4726-81e8-df0e989e78dd/rss"
   },
   "izd-mozik": {
@@ -391,10 +391,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
   },
-  "ntaij-jst-ojo-brai-hfth-aol-roz-aol": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://zabanbiamooz.com/?feed=rss2&s=%D9%87%D9%81%D8%AA%D9%87+%D8%A7%D9%88%D9%84+%D8%B1%D9%88%D8%B2+%D8%A7%D9%88%D9%84"
-  },
   "o-ain-tnha-bazi-jhan-bod": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/rezaeirad-rg"
@@ -410,10 +406,6 @@
   "olant-not": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/volant-note/feed/"
-  },
-  "orzshi": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/sport/feed"
   },
   "osl-nioz-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
@@ -454,10 +446,6 @@
   "podcast-farsi-2435299": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://digimage.ir/category/podcast/feed/"
-  },
-  "podcast-farsi-hlghh-hai-mfghodh": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://missedlinkspodcast.com/?feed=podcast"
   },
   "podcast-farsi-mscht": {
     "error": "ValueError: no items in feed",
@@ -522,6 +510,10 @@
   "podcast-satori": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
+  },
+  "podcast-shb-tab": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://api.rabt.host/podcasts/c7cf7480-a914-4aad-aefb-d050e6d57b07/rss"
   },
   "podcast-srkhabi": {
     "error": "RuntimeError: URLError: <urlopen error timed out>",
@@ -658,10 +650,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-o-ghsh-khoani": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "rss": "https://www.radiofarhang.nu/archive/category/news-reports/art/poetry-story/feed"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
