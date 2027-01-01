@@ -51,9 +51,17 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
+  "ahsan-ashrfi": {
+    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
+    "rss": "http://shamsrumi.com/author/admin3/feed"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
+  },
+  "ajail-gp": {
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://api.substack.com/feed/podcast/4735624/s/219958.rss"
   },
   "akhbar-o-mghalat": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -379,10 +387,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.mihanfal.com/category/%D8%A2%D8%B1%D8%B4%DB%8C%D9%88-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C/%D9%85%D8%B0%D9%87%D8%A8%DB%8C/feed"
   },
-  "nh-tfsir-dr-mord-hzb-kmonist": {
-    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://stateofmankind.net/nahtafsirpdf.xml"
-  },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
@@ -450,10 +454,6 @@
   "podcast-farsi-radioalghdir": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://radioalqadir.podineh.com/feed.xml"
-  },
-  "podcast-fotbal-lb": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
   },
   "podcast-gzar": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -620,7 +620,7 @@
     "rss": "https://feed.podbean.com/pbg2e5553shh2/feed.xml"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
