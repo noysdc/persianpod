@@ -25,9 +25,9 @@ published: true
 کتاب هایی در باره سخت ترین کار دنیا، آدم بودنسه شنبه ها با موریاز دست دادنِ همه چیزشوهرِ همسر منموضوع مرگ و زندگی - نوشته اروین یالومپنج زبان عذرخواهیمصاءب عشق - آلن دوباتنسیر عشق - الن دوباتنوقتی نفس هوا می شودجاده کمتر پیموده شدهگفتگوهای عاشقانه - ناتاشا لان
 
 ## تازه‌ترین قسمت‌ها
+- [تجربه من از خوندن کتاب " عطش مهم بودن "](https://shows.acast.com/statusmarried/episodes/6b35fe9b84f32e6774ae7793){:target="_blank" rel="noopener"}
 - [عطشِ مهم بودن - بخش پایانی](https://shows.acast.com/statusmarried/episodes/6b35fded7dde167e0b140dba){:target="_blank" rel="noopener"}
 - [عطشِ مهم بودن - بخش سی و هفتم](https://shows.acast.com/statusmarried/episodes/6b35fd7eeb45b0ab84f1831f){:target="_blank" rel="noopener"}
-- [عطشِ مهم بودن - بخش سی و ششم](https://shows.acast.com/statusmarried/episodes/6b35fca084f32e6774adddcc){:target="_blank" rel="noopener"}
 
 ---
 

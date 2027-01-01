@@ -479,6 +479,10 @@
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
   },
+  "podcast-khoshfkri": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.khoshfekri.com/feed/podcast/"
+  },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/lokhtooor/feed.xml"
@@ -628,7 +632,7 @@
     "rss": "https://feed.podbean.com/pbg2e5553shh2/feed.xml"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
