@@ -39,10 +39,6 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
-  "aapartaid-jnsiti": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
-  },
   "aasman-ast-kh-hkm-mirand": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://delhayemanehiakon.org/feed/podcast/heaven-rules/"
@@ -232,7 +228,7 @@
     "rss": "https://anchor.fm/s/10b878fa0/podcast/rss"
   },
   "ghsh-hai-airani": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://feeds.redcircle.com/b035425e-5202-414a-b60a-9a0b811be721"
   },
   "ghsh-hai-kotah-az-hirbd-hiomn": {
@@ -443,10 +439,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/PolTalk/feed.xml"
   },
-  "podcast-aaoa": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/avapodcast/"
-  },
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/ilka/feed/"
@@ -500,7 +492,7 @@
     "rss": "https://anchor.fm/s/461e5b04/podcast/rss"
   },
   "podcast-mkhtsr-o-mfid": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ardeshirtayebi.com/feed/mvm/"
   },
   "podcast-mshorp": {
@@ -528,7 +520,7 @@
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
   },
   "podcast-shb-tab": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
     "rss": "https://api.rabt.host/podcasts/c7cf7480-a914-4aad-aefb-d050e6d57b07/rss"
   },
   "podcast-srkhabi": {
@@ -640,7 +632,7 @@
     "rss": "https://feed.podbean.com/pbg2e5553shh2/feed.xml"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
@@ -674,10 +666,6 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
-  },
-  "shar-ba-sdai-shaar": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://feeds.acast.com/public/shows/67b236158fcb78617500b8a5"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
