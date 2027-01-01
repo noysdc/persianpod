@@ -17,6 +17,18 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
   <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-1905-subtitle-standards" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
 </div>
 
+### دریافت فایل‌های موتور و مدل برای راه‌اندازی محلی
+
+اگر می‌خواهید موتور و مدل زبان را روی رایانه نگه دارید و از نسخه محلی استفاده کنید، این فایل‌ها را هم دریافت کنید. موتور و مدل زبان دو دریافت جداگانه‌اند.
+
+<div class="pp-action-buttons">
+  <a class="pp-action-btn pp-action-primary" href="https://github.com/dkaraush/tinyasr/archive/refs/heads/main.zip" target="_blank" rel="noopener">دانلود موتور TinyASR (ZIP)</a>
+  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/fa.tzf.gz" target="_blank" rel="noopener">دانلود مدل زبان فارسی (fa.tzf.gz)</a>
+  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/silero_vad.onnx" target="_blank" rel="noopener">دانلود فایل کمکی silero_vad.onnx</a>
+</div>
+
+
+
 <script>
 (function(){
   var link=document.getElementById('noys-subtitle-download');
@@ -58,19 +70,6 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 ### ۱. فایل ابزار را دریافت و اجرا کنید
 
-### دریافت موتور و مدل فارسی TinyASR
-
-برای راه‌اندازی محلی، این دو دریافت جداگانه‌اند:
-
-<div class="pp-action-buttons">
-  <a class="pp-action-btn pp-action-primary" href="https://github.com/dkaraush/tinyasr/archive/refs/heads/main.zip" target="_blank" rel="noopener">دانلود موتور TinyASR (ZIP)</a>
-  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/fa.tzf.gz" target="_blank" rel="noopener">دانلود مدل زبان فارسی (fa.tzf.gz)</a>
-  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/silero_vad.onnx" target="_blank" rel="noopener">دانلود فایل کمکی silero_vad.onnx</a>
-</div>
-
-- **موتور:** ZIP را استخراج کنید و در ابزار، پوشه اصلی `tinyasr` را انتخاب کنید. ابزار فایل‌های پوشه `web` را از آن وارد می‌کند.
-- **مدل زبان:** فایل `fa.tzf.gz` را جداگانه در قسمت «مدل محلی TinyASR» انتخاب کنید.
-- **فایل کمکی:** `silero_vad.onnx` را نیز در همان قسمت مدل محلی معرفی کنید.
 1. روی لینک دانلود مستقیم بالا بزنید و فایل `NOYS-Persian-Subtitle-Desk.html` را ذخیره کنید.
 2. فایل را در پوشه‌ای مشخص نگه دارید؛ برای استفاده‌های بعدی لازم نیست هر بار نسخه تازه‌ای دریافت کنید، مگر اینکه نسخه ابزار به‌روزرسانی شده باشد.
 3. فایل را با نسخه به‌روز مرورگر **Chrome** یا **Edge** باز کنید.
