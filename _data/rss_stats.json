@@ -191180,7 +191180,7 @@
       }
     ],
     "recent_30d": [
-      148,
+      138,
       88,
       0,
       0,
@@ -196162,7 +196162,7 @@
     "avg_length": 10,
     "episodes": 4396,
     "eps_365": 737,
-    "eps_90": 237,
+    "eps_90": 236,
     "first_at": "2023-09-13",
     "first_year": 1402,
     "last": "1405/10/10",
@@ -196240,8 +196240,8 @@
       88,
       82,
       106,
-      81,
-      80,
+      82,
+      79,
       73,
       84
     ],
@@ -198362,19 +198362,25 @@
   "the-question-heist": {
     "avg_gap_days": 0.5,
     "avg_length": 12,
-    "episodes": 43,
-    "eps_365": 43,
-    "eps_90": 43,
+    "episodes": 44,
+    "eps_365": 44,
+    "eps_90": 44,
     "first_at": "2026-12-11",
     "first_year": 1405,
     "last": "1405/10/11",
-    "last_at": "2027-01-01T11:24:28Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3492826",
-    "last_title": "Pirates of Uni",
+    "last_at": "2027-01-01T17:50:09Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3493604",
+    "last_title": "زن",
     "max_length": 30,
     "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3493604/the-question-heist/2027_01_01_17_48_41_7e32f7d0-fec7-4a26-92c8-4265701c92f7.mp3",
+        "at": "2027-01-01T17:50:09Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_174835_a476acd199b0219235b2749283490f00.jpg",
+        "t": "زن"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3492826/the-question-heist/2027_01_01_11_24_14_e3a06275-3832-4466-ae53-e980137c6316.mp3",
         "at": "2027-01-01T11:24:28Z",
@@ -198416,15 +198422,15 @@
         "at": "2026-12-30T21:05:58Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_210536_450e3d40c61bd79dec1068c9e4581027.jpg",
         "t": "Schizophrenia"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3485579/the-question-heist/2026_12_30_14_01_47_bba3c14a-0e57-4861-b498-c39657d1150b.mp3",
-        "at": "2026-12-30T21:02:15Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_140128_d063df62ecedeadf418cde117c2b1c12.jpg",
-        "t": "نزول و وام بانکی"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T17:50:09Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_174835_a476acd199b0219235b2749283490f00.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3493604",
+        "title": "زن"
+      },
       {
         "at": "2027-01-01T11:24:28Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_112401_10b90067e5d8ce5db0913fac8459bcba.jpg",
@@ -198436,12 +198442,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_095625_0eec39752faa1b6fb42a878e4004c5fe.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3492682",
         "title": "Patient"
-      },
-      {
-        "at": "2026-12-31T22:25:08Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_222455_b125ed11b67bd31f0b69fe818f010fb0.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3491695",
-        "title": "Happy New Year"
       }
     ],
     "recent_30d": [
@@ -198456,7 +198456,7 @@
       0,
       0,
       0,
-      43
+      44
     ],
     "status": "active"
   },
