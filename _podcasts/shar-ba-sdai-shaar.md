@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [پایلو نرودا | خنده‌ی تو (هوا را از من بگیر )](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [احمد شاملو | تو را دوست می‌دارم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/7359bd7e-fe47-43fc-bf53-3447cfe454b9/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [محمدرضا شفیعی کدکنی | به کجا چنین شتابان](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ea9652eb-8409-498e-a8d8-de8ab352d476/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شهریار | دلم شکستی و جانم هنوز چشم به راهت](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 

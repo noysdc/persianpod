@@ -8983,8 +8983,8 @@
       0,
       2,
       2,
-      7,
-      3,
+      8,
+      2,
       0,
       0,
       0,
@@ -151996,8 +151996,8 @@
       0,
       0,
       0,
-      12,
-      10
+      14,
+      8
     ],
     "status": "active"
   },
@@ -185702,19 +185702,25 @@
   "shar-ba-sdai-shaar": {
     "avg_gap_days": 0.2,
     "avg_length": 4,
-    "episodes": 87,
-    "eps_365": 87,
-    "eps_90": 87,
+    "episodes": 88,
+    "eps_365": 88,
+    "eps_90": 88,
     "first_at": "2026-12-10",
     "first_year": 1405,
     "last": "1405/10/11",
-    "last_at": "2027-01-01T07:09:35Z",
-    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/7359bd7e-fe47-43fc-bf53-3447cfe454b9/play.mp3?v=1",
-    "last_title": "احمد شاملو | تو را دوست می‌دارم",
+    "last_at": "2027-01-01T13:27:10Z",
+    "last_link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/play.mp3?v=1",
+    "last_title": "پایلو نرودا | خنده‌ی تو (هوا را از من بگیر )",
     "max_length": 12,
     "median_length": 4,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/play.mp3?v=1",
+        "at": "2027-01-01T13:27:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/artwork.jpg?v=1",
+        "t": "پایلو نرودا | خنده‌ی تو (هوا را از من بگیر )"
+      },
       {
         "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/7359bd7e-fe47-43fc-bf53-3447cfe454b9/play.mp3?v=1",
         "at": "2027-01-01T07:09:35Z",
@@ -185756,15 +185762,15 @@
         "at": "2026-12-30T17:24:15Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d3687b7e-4605-4a45-a202-6da1baf34202/artwork.jpg?v=1",
         "t": "در وطن خویش غریب | گروه شاعران"
-      },
-      {
-        "a": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/4fc65bea-2fc9-48bb-a316-9ade34e186c8/play.mp3?v=1",
-        "at": "2026-12-30T06:01:13Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/4fc65bea-2fc9-48bb-a316-9ade34e186c8/artwork.jpg?v=1",
-        "t": "فروغ فرخزاد |‌ فتح باغ"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T13:27:10Z",
+        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/artwork.jpg?v=1",
+        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/d0f39eec-87b5-4b0f-97fc-abbb50a9f63d/play.mp3?v=1",
+        "title": "پایلو نرودا | خنده‌ی تو (هوا را از من بگیر )"
+      },
       {
         "at": "2027-01-01T07:09:35Z",
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/7359bd7e-fe47-43fc-bf53-3447cfe454b9/artwork.jpg?v=1",
@@ -185776,12 +185782,6 @@
         "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/ea9652eb-8409-498e-a8d8-de8ab352d476/artwork.jpg?v=1",
         "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ea9652eb-8409-498e-a8d8-de8ab352d476/play.mp3?v=1",
         "title": "محمدرضا شفیعی کدکنی | به کجا چنین شتابان"
-      },
-      {
-        "at": "2026-12-31T17:07:19Z",
-        "i": "https://storage.rabt.host/rabt-storage/podcasts/c94d9fee-98b1-4526-999f-cf56f97837b5/episodes/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/artwork.jpg?v=1",
-        "link": "https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1",
-        "title": "شهریار | دلم شکستی و جانم هنوز چشم به راهت"
       }
     ],
     "recent_30d": [
@@ -185796,7 +185796,7 @@
       0,
       0,
       0,
-      87
+      88
     ],
     "status": "active"
   },
@@ -194118,8 +194118,8 @@
       0,
       0,
       0,
-      6,
-      6,
+      7,
+      5,
       4
     ],
     "status": "active"
