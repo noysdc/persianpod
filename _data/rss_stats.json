@@ -79217,8 +79217,8 @@
       0,
       0,
       0,
-      1,
       3,
+      1,
       0,
       0,
       0,
@@ -191194,7 +191194,7 @@
       }
     ],
     "recent_30d": [
-      128,
+      118,
       88,
       0,
       0,
@@ -198376,20 +198376,26 @@
   },
   "the-question-heist": {
     "avg_gap_days": 0.5,
-    "avg_length": 12,
-    "episodes": 44,
-    "eps_365": 44,
-    "eps_90": 44,
+    "avg_length": 11,
+    "episodes": 45,
+    "eps_365": 45,
+    "eps_90": 45,
     "first_at": "2026-12-11",
     "first_year": 1405,
     "last": "1405/10/11",
-    "last_at": "2027-01-01T17:50:09Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3493604",
-    "last_title": "زن",
+    "last_at": "2027-01-01T23:14:53Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3494240",
+    "last_title": "Thumbs up",
     "max_length": 30,
     "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3494240/the-question-heist/2027_01_01_23_14_47_418885a6-7ea8-4586-a1c5-668cbd48c87b.mp3",
+        "at": "2027-01-01T23:14:53Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_231440_d08f95cea44f3563322399bb63654a56.jpg",
+        "t": "Thumbs up"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3493604/the-question-heist/2027_01_01_17_48_41_7e32f7d0-fec7-4a26-92c8-4265701c92f7.mp3",
         "at": "2027-01-01T17:50:09Z",
@@ -198431,15 +198437,15 @@
         "at": "2026-12-31T11:22:02Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_112150_f204d848a713d37e75e529330682f06f.jpg",
         "t": "Global Warming"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3487212/the-question-heist/2026_12_30_21_05_47_cb6923c7-f776-4d9a-93e1-846a186d26b4.mp3",
-        "at": "2026-12-30T21:05:58Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_210536_450e3d40c61bd79dec1068c9e4581027.jpg",
-        "t": "Schizophrenia"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T23:14:53Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_231440_d08f95cea44f3563322399bb63654a56.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3494240",
+        "title": "Thumbs up"
+      },
       {
         "at": "2027-01-01T17:50:09Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_174835_a476acd199b0219235b2749283490f00.jpg",
@@ -198451,12 +198457,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_112401_10b90067e5d8ce5db0913fac8459bcba.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3492826",
         "title": "Pirates of Uni"
-      },
-      {
-        "at": "2027-01-01T09:56:33Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_095625_0eec39752faa1b6fb42a878e4004c5fe.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3492682",
-        "title": "Patient"
       }
     ],
     "recent_30d": [
@@ -198471,7 +198471,7 @@
       0,
       0,
       0,
-      44
+      45
     ],
     "status": "active"
   },
