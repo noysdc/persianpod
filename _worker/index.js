@@ -53,7 +53,7 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
   const chatId = clean(env.TELEGRAM_CHAT_ID || "@persian_pod_ir");
   if (!token) return { configured: false, photoSent: false, messageSent: false };
   const api = "https://api.telegram.org/bot" + token + "/";
-  let photoSent = !logoBytes || !logoBytes.length;
+  let photoSent = false;
   let messageSent = false;
   if (logoBytes && logoBytes.length) {
     try {
