@@ -359,8 +359,8 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <p class="noys-segment-note">متن هر قطعه و زمان شروع/پایان را می‌توانی جداگانه اصلاح کنی. دکمه پخش، صوت را از همان نقطه اجرا می‌کند. اگر متن کلی را تغییر بدهی، با «بازسازی از متن» آن را دوباره بین زمان‌بندی‌های موجود تقسیم کن.</p>
   <div id="noys-timeline" class="noys-timeline" aria-label="خط زمان قطعات زیرنویس"></div>
-  <div id="noys-segment-pagination" aria-label="صفحه‌بندی قطعات زیرنویس"></div>
   <div id="noys-segments"></div>
+  <div id="noys-segment-pagination" aria-label="صفحه‌بندی قطعات زیرنویس"></div>
 </section>
 
 <footer>
@@ -666,6 +666,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       } else if(total){
         const info=document.createElement('span'); info.className='page-info'; info.textContent=`نمایش همهٔ ${total} قطعه`; pager.append(info);
       }
+      renderTimeline(); updateButtons();
       renderTimeline(); updateButtons();
     }
     function seekTo(seconds) {
