@@ -231,6 +231,21 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 #noys-original #dl{position:static!important}
 #noys-original [id*="mic"],#noys-original [id*="record"],
 #noys-original button[onclick*="mic"],#noys-original button[onclick*="record"]{display:none!important}
+/* ویرایشگر قطعات زیرنویس */
+#noys-segment-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 8px}
+#noys-segments{display:grid;gap:10px;margin-top:12px}
+.noys-segment{display:grid;grid-template-columns: minmax(0,1fr) 100px 100px auto;gap:9px;align-items:center;padding:12px;border:1px solid var(--input-border);border-radius:14px;background:var(--input-bg)}
+.noys-segment textarea{min-height:58px;max-height:140px;grid-column:1;grid-row:1 / span 2}
+.noys-segment input{width:100%;direction:ltr;text-align:center;padding:7px!important}
+.noys-segment .seg-index{font-size:11px;color:var(--muted);grid-column:2 / 4}
+.noys-segment .seg-actions{grid-column:4;grid-row:1 / span 2;display:flex;flex-direction:column;gap:5px}.noys-segment .seg-actions button{white-space:nowrap;padding:6px 8px!important;font-size:11px}
+.noys-segment.active{border-color:var(--accent);box-shadow:0 0 0 1px rgba(255,242,0,.18)}
+.noys-segment.invalid{border-color:var(--danger)}
+.noys-segment-note{margin:8px 0;color:var(--muted);font-size:11px}
+.noys-timeline{display:flex;gap:2px;height:18px;overflow:hidden;border-radius:8px;background:var(--input-bg);margin:12px 0}
+.noys-timeline button{min-width:2px!important;padding:0!important;border-radius:3px!important;background:rgba(255,242,0,.55)!important;border:0!important;height:18px}
+.noys-timeline button:hover{background:var(--accent)!important}
+@media(max-width:620px){.noys-segment{grid-template-columns:1fr 1fr auto}.noys-segment textarea{grid-column:1 / -1;grid-row:auto}.noys-segment .seg-index{grid-column:1 / -1}.noys-segment .seg-actions{grid-column:3;grid-row:2 / span 2}.noys-segment input{min-width:0}}
 /* فوتر */
 footer{margin-top:28px;text-align:center;font-size:11px;line-height:2.1}
 footer .footer-brand{color:#fff200!important;font-weight:700;letter-spacing:.4px;text-decoration:none!important}
@@ -296,12 +311,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <button id="noys-output-folder">انتخاب پوشه خروجی</button>
     <span id="noys-folder-label" class="small">پوشه‌ای انتخاب نشده؛ ذخیره با دانلود مرورگر</span>
   </div>
-  <div class="toolbar" style="margin-top:10px">
-    <button id="noys-download-model" class="primary">دانلود مدل فارسی از GitHub</button>
-    <button id="noys-load-model">بارگذاری مدل محلی</button>
-    <span id="noys-model-label" class="small">مدل رسمی از CDN بارگذاری می‌شود.</span>
-  </div>
-  <input type="file" id="noys-model-file" accept=".tzf,.gz,.onnx,.bin" style="display:none">
+  <p class="small" style="margin-top:10px">موتور و مدل TinyASR طبق سازوکار نسخه رسمی بارگذاری می‌شوند؛ ذخیره دستی فایل مدل در Cache مرورگر به‌تنهایی به معنی فعال‌شدن اجرای آفلاین نیست.</p>
   <div id="noys-original"></div>
   <div id="noys-status">در حال بارگذاری موتور TinyASR…</div>
   <p class="small" style="margin-top:10px;line-height:1.9">
@@ -318,6 +328,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   <div class="toolbar" style="margin:12px 0">
     <button id="noys-md" class="primary" disabled>ذخیره Markdown</button>
     <button id="noys-srt" disabled>ذخیره SRT فارسی</button>
+    <button id="noys-vtt" disabled>ذخیره VTT</button>
     <button id="noys-txt" disabled>ذخیره TXT فارسی</button>
     <button id="noys-copy" disabled>کپی متن</button>
     <button id="noys-share" disabled>اشتراک‌گذاری (موبایل)</button>
@@ -338,6 +349,15 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       <textarea id="noys-fa" class="noys-out" placeholder="متن تشخیص‌داده‌شده اینجا نمایش داده می‌شود. می‌توانید ویرایشش کنید."></textarea>
     </div>
   </div>
+  <div id="noys-segment-tools">
+    <strong>۳. ویرایش قطعات زیرنویس</strong>
+    <button id="noys-rebuild-segments" disabled>بازسازی از متن</button>
+    <button id="noys-reset-segments" disabled>بازگشت به زمان‌بندی اولیه</button>
+    <span id="noys-segment-count" class="small">هنوز قطعه‌ای ساخته نشده است.</span>
+  </div>
+  <p class="noys-segment-note">متن هر قطعه و زمان شروع/پایان را می‌توانی جداگانه اصلاح کنی. دکمه پخش، صوت را از همان نقطه اجرا می‌کند. اگر متن کلی را تغییر بدهی، با «بازسازی از متن» آن را دوباره بین زمان‌بندی‌های موجود تقسیم کن.</p>
+  <div id="noys-timeline" class="noys-timeline" aria-label="خط زمان قطعات زیرنویس"></div>
+  <div id="noys-segments"></div>
 </section>
 
 <footer>
@@ -467,7 +487,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       document.body.appendChild(s);
     }
 
-    status.textContent = 'موتور TinyASR بارگذاری شد. مدل فارسی در اولین استفاده دانلود می‌شود.';
+    status.textContent = 'موتور TinyASR بارگذاری شد؛ برای دریافت موتور و مدل به اتصال اینترنت نیاز است.';
     status.className = 'good';
     initExports();
   } catch (e) {
@@ -485,8 +505,15 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       return;
     }
 
-    const buttons = ['noys-md','noys-srt','noys-txt','noys-copy','noys-share'];
+    const buttons = ['noys-md','noys-srt','noys-vtt','noys-txt','noys-copy','noys-share'];
     let outputDir = null;
+    let baseSegments = [];
+    let editedSegments = [];
+    let lastWordSignature = '';
+    let textWasEdited = false;
+    let segmentWasEdited = false;
+    let directTextEdit = false;
+    const player = $('player');
 
     function words() {
       return [...out.querySelectorAll('.w')]
@@ -495,249 +522,253 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         .sort((a,b)=>a.s-b.s);
     }
     function transcript() {
-      return out.innerText.replace(/Transcript appears here\..*/,'').trim();
+      return out.innerText.replace(/Transcript appears here\.*/,'').trim();
     }
-
-    function segments() {
-      const ws = words();
+    function textOf(a) {
+      return a.map(x=>x.t).join(' ').replace(/\s+([،؛.!؟:])/g,'$1').trim();
+    }
+    function makeBaseSegments(ws) {
       if (!ws.length) return [];
       const maxSec = Math.max(2, Number($('noys-maxsec').value) || 6);
       const maxChars = Math.max(24, Number($('noys-maxchars').value) || 42);
       const gap = Math.max(.05, Number($('noys-gap').value) || .18);
       const maxCPS = Math.max(10, Number($('noys-maxcps').value) || 20);
-      const textOf = a => a.map(x=>x.t).join(' ').replace(/\s+([،؛.!؟:])/g,'$1');
-      const groups = [];
-      let cur = [];
-      for (let i=0; i<ws.length; i++){
-        const next = ws[i];
-        const candidate = [...cur,next];
-        if (cur.length){
-          const start = cur[0].s, end = next.s;
-          const dur = Math.max(0.1, end-start);
-          const text = textOf(candidate);
-          const cps = text.length / dur;
-          const tooLongTime = (next.s - cur[0].s) > maxSec;
-          const tooLongChars = text.length > maxChars;
-          const tooFast = cps > maxCPS;
-          const sentEnd = /[.!؟]$/.test(cur[cur.length-1].t);
-          if (tooLongTime || tooLongChars || tooFast || sentEnd){ groups.push(cur); cur = []; }
+      const groups=[]; let cur=[];
+      for (const next of ws) {
+        const candidate=[...cur,next];
+        if (cur.length) {
+          const dur=Math.max(.1,next.s-cur[0].s);
+          const txt=textOf(candidate);
+          const tooLongTime=(next.s-cur[0].s)>maxSec;
+          const tooLongChars=txt.length>maxChars;
+          const tooFast=txt.length/dur>maxCPS;
+          const sentenceEnd=/[.!؟]$/.test(cur[cur.length-1].t);
+          if (tooLongTime||tooLongChars||tooFast||sentenceEnd) { groups.push(cur); cur=[]; }
         }
         cur.push(next);
       }
-      if (cur.length) groups.push(cur);
+      if(cur.length) groups.push(cur);
       return groups.map((g,i)=>{
-        const start = Math.max(0,g[0].s);
-        const nextStart = groups[i+1]?.[0]?.s;
-        const lastStart = g[g.length-1].s;
-        const estEnd = Math.max(start+.35, lastStart+.45);
-        let end = nextStart ? Math.min(nextStart-gap, estEnd) : estEnd;
-        end = Math.max(start+.25, end);
-        return {start, end, text:textOf(g)};
+        const start=Math.max(0,g[0].s);
+        const nextStart=groups[i+1]?.[0]?.s;
+        const lastStart=g[g.length-1].s;
+        const duration=player?.duration;
+        let end=nextStart ? Math.min(nextStart-gap,lastStart+.65) : lastStart+.85;
+        if(Number.isFinite(duration)&&duration>0) end=Math.min(Math.max(start+.1,end),duration);
+        else end=Math.max(start+.25,end);
+        return {start,end,text:textOf(g),weight:g.length};
       });
     }
-
+    function distributeText(text, templates) {
+      const tokens=(text||'').trim().split(/\s+/).filter(Boolean);
+      if(!templates.length) return [];
+      if(!tokens.length) return templates.map(x=>({...x,text:''}));
+      const totalWeight=templates.reduce((n,x)=>n+Math.max(1,x.weight||1),0);
+      let cursor=0, usedWeight=0;
+      return templates.map((seg,i)=>{
+        usedWeight+=Math.max(1,seg.weight||1);
+        const target=i===templates.length-1 ? tokens.length : Math.max(cursor,Math.round(tokens.length*usedWeight/totalWeight));
+        const part=tokens.slice(cursor,target).join(' '); cursor=target;
+        return {...seg,text:part};
+      });
+    }
+    function currentSegments() { return editedSegments.map(x=>({...x})); }
     function time(s, comma=true) {
-      s = Math.max(0,s);
-      const ms = Math.floor((s%1)*1000), whole = Math.floor(s);
-      const ss = whole%60, mm = Math.floor(whole/60)%60, hh = Math.floor(whole/3600);
+      s=Math.max(0,Number(s)||0);
+      const ms=Math.floor((s%1)*1000), whole=Math.floor(s);
+      const ss=whole%60, mm=Math.floor(whole/60)%60, hh=Math.floor(whole/3600);
       return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0')+(comma?',':'.')+String(ms).padStart(3,'0');
     }
-
-    async function saveFile(name, content, type) {
-      const blob = new Blob([content],{type});
-      if (outputDir) {
-        try {
-          const h = await outputDir.getFileHandle(name,{create:true});
-          const w = await h.createWritable();
-          await w.write(blob); await w.close();
-          $('noys-status').textContent = 'ذخیره شد: '+name;
-          $('noys-status').className = 'good';
-          return;
-        } catch(e){
-          $('noys-status').textContent = 'ذخیره در پوشه انتخابی انجام نشد؛ دانلود معمولی انجام می‌شود.';
+    function parseTime(value) {
+      const n=Number(value);
+      return Number.isFinite(n)&&n>=0?n:NaN;
+    }
+    function setStatus(message,kind='') {
+      $('noys-status').textContent=message;
+      $('noys-status').className=kind;
+    }
+    function syncTranscriptFromSegments() {
+      fa.value=editedSegments.map(x=>x.text).filter(Boolean).join(' ').replace(/\s+([،؛.!؟:])/g,'$1');
+      fa.dataset.edited='1'; textWasEdited=true; directTextEdit=false;
+    }
+    function renderTimeline() {
+      const el=$('noys-timeline'); el.innerHTML='';
+      const duration=Number.isFinite(player?.duration)&&player.duration>0?player.duration:Math.max(1,...editedSegments.map(x=>x.end));
+      editedSegments.forEach((seg,i)=>{
+        const b=document.createElement('button');
+        b.type='button'; b.title=`قطعه ${i+1} · ${time(seg.start,false)}`;
+        b.style.flex=`${Math.max(.2,seg.end-seg.start)} 1 0`;
+        b.setAttribute('aria-label',`پخش قطعه ${i+1}`);
+        b.addEventListener('click',()=>seekTo(seg.start));
+        el.appendChild(b);
+      });
+      if(!editedSegments.length) el.textContent='';
+    }
+    function renderSegments() {
+      const host=$('noys-segments'); host.innerHTML='';
+      editedSegments.forEach((seg,i)=>{
+        const row=document.createElement('div'); row.className='noys-segment'; row.dataset.index=i;
+        const index=document.createElement('div'); index.className='seg-index'; index.textContent=`قطعه ${i+1} از ${editedSegments.length}`;
+        const txt=document.createElement('textarea'); txt.value=seg.text; txt.setAttribute('aria-label',`متن قطعه ${i+1}`);
+        txt.addEventListener('input',()=>{editedSegments[i].text=txt.value;segmentWasEdited=true;syncTranscriptFromSegments();});
+        const start=document.createElement('input'); start.type='number'; start.min='0'; start.step='.01'; start.value=Number(seg.start).toFixed(2); start.title='زمان شروع (ثانیه)'; start.setAttribute('aria-label',`زمان شروع قطعه ${i+1}`);
+        const end=document.createElement('input'); end.type='number'; end.min='0'; end.step='.01'; end.value=Number(seg.end).toFixed(2); end.title='زمان پایان (ثانیه)'; end.setAttribute('aria-label',`زمان پایان قطعه ${i+1}`);
+        function updateTimes(){
+          const a=parseTime(start.value), b=parseTime(end.value);
+          const invalid=!Number.isFinite(a)||!Number.isFinite(b)||b<=a;
+          row.classList.toggle('invalid',invalid);
+          if(!invalid){editedSegments[i].start=a;editedSegments[i].end=b;segmentWasEdited=true;renderTimeline();}
+          updateButtons();
+        }
+        start.addEventListener('change',updateTimes); end.addEventListener('change',updateTimes);
+        const actions=document.createElement('div'); actions.className='seg-actions';
+        const play=document.createElement('button'); play.type='button'; play.textContent='▶ پخش'; play.addEventListener('click',()=>seekTo(editedSegments[i].start));
+        const split=document.createElement('button'); split.type='button'; split.textContent='تقسیم'; split.disabled=seg.text.trim().split(/\s+/).length<2 || seg.end-seg.start<.5;
+        split.addEventListener('click',()=>{
+          const parts=editedSegments[i].text.trim().split(/\s+/); const cut=Math.ceil(parts.length/2); const mid=editedSegments[i].start+(editedSegments[i].end-editedSegments[i].start)/2;
+          const left={...editedSegments[i],text:parts.slice(0,cut).join(' '),end:mid};
+          const right={...editedSegments[i],text:parts.slice(cut).join(' '),start:mid};
+          editedSegments.splice(i,1,left,right);segmentWasEdited=true;syncTranscriptFromSegments();renderSegments();
+        });
+        const merge=document.createElement('button'); merge.type='button'; merge.textContent='ادغام قبلی'; merge.disabled=i===0;
+        merge.addEventListener('click',()=>{editedSegments[i-1]={...editedSegments[i-1],end:editedSegments[i].end,weight:(editedSegments[i-1].weight||1)+(editedSegments[i].weight||1),text:(editedSegments[i-1].text+' '+editedSegments[i].text).trim()};editedSegments.splice(i,1);segmentWasEdited=true;syncTranscriptFromSegments();renderSegments();});
+        const remove=document.createElement('button'); remove.type='button'; remove.className='danger'; remove.textContent='حذف';
+        remove.addEventListener('click',()=>{editedSegments.splice(i,1);segmentWasEdited=true;syncTranscriptFromSegments();renderSegments();});
+        actions.append(play,split,merge,remove);
+        row.append(index,txt,start,end,actions); host.appendChild(row);
+      });
+      $('noys-segment-count').textContent=editedSegments.length?`${editedSegments.length} قطعه زیرنویس`:'هنوز قطعه‌ای ساخته نشده است.';
+      renderTimeline(); updateButtons();
+    }
+    function seekTo(seconds) {
+      if(!player){setStatus('پخش‌کننده صوت پیدا نشد.');return;}
+      try{player.currentTime=Math.max(0,seconds);player.play().catch(()=>{});}catch(e){setStatus('پرش به زمان انتخاب‌شده ممکن نشد: '+e.message,'bad');}
+    }
+    function updateButtons() {
+      const ready=editedSegments.length>0;
+      buttons.forEach(id=>$(id).disabled=!ready);
+      $('noys-rebuild-segments').disabled=!baseSegments.length;
+      $('noys-reset-segments').disabled=!baseSegments.length;
+    }
+    function refresh() {
+      const ws=words();
+      const signature=ws.map(w=>`${w.s.toFixed(3)}:${w.t}`).join('|');
+      if(signature && signature!==lastWordSignature){
+        lastWordSignature=signature;
+        if(!textWasEdited&&!segmentWasEdited){
+          baseSegments=makeBaseSegments(ws);
+          editedSegments=distributeText(transcript(),baseSegments);
+          fa.value=transcript();
+          renderSegments();
         }
       }
-      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-      if (isMobile && navigator.canShare && navigator.canShare({files:[new File([blob],name,{type})]})) {
-        try {
-          await navigator.share({ files:[new File([blob],name,{type})], title:name });
-          $('noys-status').textContent = 'فایل از طریق منوی اشتراک ذخیره/ارسال شد.';
-          $('noys-status').className = 'good';
-          return;
-        } catch(e){ /* کاربر انصراف داد */ }
-      }
-      const a = document.createElement('a');
-      const url = URL.createObjectURL(blob);
-      a.href = url; a.download = name; a.click();
-      setTimeout(()=>URL.revokeObjectURL(url), 1500);
-      $('noys-status').textContent = 'دانلود شروع شد: '+name;
-      $('noys-status').className = 'good';
+      updateButtons();
     }
-
-    function srt(list) {
-      return list.map((x,i)=>(i+1)+'\n'+time(x.start)+' --> '+time(x.end)+'\n'+x.text).join('\n\n')+'\n';
-    }
-
-    function refresh() {
-      const text = transcript();
-      const ready = words().length > 0;
-      if (!fa.dataset.edited) fa.value = text;
-      buttons.forEach(id => $(id).disabled = !ready);
-    }
-
-    fa.addEventListener('input', ()=>{ fa.dataset.edited='1'; });
+    fa.addEventListener('input',()=>{fa.dataset.edited='1';textWasEdited=true;directTextEdit=true;});
     new MutationObserver(refresh).observe(out,{childList:true,subtree:true,characterData:true});
 
-    $('noys-md').onclick = ()=>{
-      const ss = segments(), text = fa.value.trim();
-      const md = '# NOYS — متن پیاده‌سازی‌شده\n\n'+text+'\n\n## زیرنویس زمان‌بندی‌شده\n\n'+
-        ss.map(x=>'### '+time(x.start,false)+' – '+time(x.end,false)+'\n\n'+x.text).join('\n\n')+'\n';
-      saveFile('noys-transcript.md', md, 'text/markdown;charset=utf-8');
+    $('noys-rebuild-segments').onclick=()=>{
+      if(!baseSegments.length)return;
+      editedSegments=distributeText(fa.value,editedSegments.length?editedSegments:baseSegments);
+      segmentWasEdited=false;directTextEdit=false; renderSegments();
+      setStatus('متن فعلی بین زمان‌بندی‌های موجود تقسیم شد. زمان‌ها را بازبینی کن.','good');
     };
-    $('noys-srt').onclick = ()=>saveFile('noys-fa.srt', srt(segments()), 'text/plain;charset=utf-8');
-    $('noys-txt').onclick = ()=>saveFile('noys-transcript.txt', fa.value.trim()+'\n', 'text/plain;charset=utf-8');
-    $('noys-copy').onclick = async ()=>{
-      await navigator.clipboard.writeText(fa.value);
-      $('noys-status').textContent = 'متن فارسی کپی شد.';
-      $('noys-status').className = 'good';
+    $('noys-reset-segments').onclick=()=>{
+      if(!baseSegments.length)return;
+      editedSegments=baseSegments.map(x=>({...x}));
+      fa.value=transcript(); textWasEdited=false; segmentWasEdited=false; directTextEdit=false; fa.dataset.edited='';
+      renderSegments(); setStatus('زمان‌بندی و متن اولیه TinyASR بازیابی شد.','good');
     };
-    $('noys-share').onclick = async ()=>{
-      const name = 'noys-fa.srt';
-      const blob = new Blob([srt(segments())],{type:'text/plain;charset=utf-8'});
-      const file = new File([blob], name, {type:'text/plain'});
-      if (navigator.canShare && navigator.canShare({files:[file]})) {
-        try { await navigator.share({files:[file], title:name}); }
-        catch(e){ /* لغو */ }
-      } else {
-        await saveFile(name, srt(segments()), 'text/plain;charset=utf-8');
-      }
-    };
+    ['noys-maxsec','noys-maxchars','noys-gap','noys-maxcps'].forEach(id=>$(id).addEventListener('change',()=>{
+      if(!baseSegments.length)return;
+      baseSegments=makeBaseSegments(words());
+      if(!textWasEdited&&!segmentWasEdited) editedSegments=baseSegments.map(x=>({...x}));
+      renderSegments();
+    }));
 
-    $('noys-output-folder').onclick = async ()=>{
-      if (!window.showDirectoryPicker){
-        $('noys-status').textContent = 'این مرورگر انتخاب مستقیم پوشه را پشتیبانی نمی‌کند؛ از دانلود معمولی استفاده می‌شود.';
-        return;
+    async function saveFile(name,content,type){
+      const blob=new Blob([content],{type});
+      if(outputDir){
+        try{const h=await outputDir.getFileHandle(name,{create:true});const w=await h.createWritable();await w.write(blob);await w.close();setStatus('ذخیره شد: '+name,'good');return;}
+        catch(e){setStatus('ذخیره در پوشه انتخابی انجام نشد؛ دانلود معمولی انجام می‌شود.');}
       }
-      try {
-        outputDir = await showDirectoryPicker({mode:'readwrite'});
-        $('noys-folder-label').textContent = 'پوشه خروجی: '+outputDir.name;
-      } catch(e){
-        if (e.name!=='AbortError') $('noys-status').textContent = 'انتخاب پوشه ناموفق بود: '+e.message;
+      const a=document.createElement('a'),url=URL.createObjectURL(blob);
+      a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+      setStatus('دانلود شروع شد: '+name,'good');
+    }
+    function validSegments(){
+      if(directTextEdit){
+        editedSegments=distributeText(fa.value,editedSegments);
+        directTextEdit=false;segmentWasEdited=true;renderSegments();
       }
-    };
+      const list=currentSegments();
+      for(let i=0;i<list.length;i++){
+        const x=list[i], next=list[i+1];
+        if(!Number.isFinite(x.start)||!Number.isFinite(x.end)||x.start<0||x.end<=x.start){setStatus(`زمان‌بندی قطعه ${i+1} معتبر نیست.`,'bad');return null;}
+        if(next&&x.end>next.start){setStatus(`پایان قطعه ${i+1} از شروع قطعه بعدی جلوتر است؛ زمان‌ها را اصلاح کن.`,'bad');return null;}
+        if(!x.text.trim()){setStatus(`متن قطعه ${i+1} خالی است.`,'bad');return null;}
+      }
+      return list;
+    }
+    function srt(list){return list.map((x,i)=>(i+1)+'\n'+time(x.start)+' --> '+time(x.end)+'\n'+x.text.trim()).join('\n\n')+'\n';}
+    function vtt(list){return 'WEBVTT\n\n'+list.map(x=>time(x.start,false)+' --> '+time(x.end,false)+'\n'+x.text.trim()).join('\n\n')+'\n';}
 
-    $('noys-pause').onclick = ()=>{
-      if (!window.__noysFileRunning) return;
-      window.__noysTinyWorker?.postMessage({type:'filepause'});
-      $('noys-pause').disabled = true;
-      $('noys-resume').disabled = false;
+    $('noys-md').onclick=()=>{
+      const ss=validSegments();if(!ss)return;
+      const md='# NOYS — متن پیاده‌سازی‌شده\n\n'+fa.value.trim()+'\n\n## زیرنویس زمان‌بندی‌شده\n\n'+ss.map(x=>'### '+time(x.start,false)+' – '+time(x.end,false)+'\n\n'+x.text.trim()).join('\n\n')+'\n';
+      saveFile('noys-transcript.md',md,'text/markdown;charset=utf-8');
     };
-    $('noys-resume').onclick = ()=>{
-      window.__noysTinyWorker?.postMessage({type:'fileresume'});
-      $('noys-resume').disabled = true;
-      $('noys-pause').disabled = false;
+    $('noys-srt').onclick=()=>{const ss=validSegments();if(ss)saveFile('noys-fa.srt',srt(ss),'text/plain;charset=utf-8');};
+    $('noys-vtt').onclick=()=>{const ss=validSegments();if(ss)saveFile('noys-fa.vtt',vtt(ss),'text/vtt;charset=utf-8');};
+    $('noys-txt').onclick=()=>saveFile('noys-transcript.txt',fa.value.trim()+'\n','text/plain;charset=utf-8');
+    $('noys-copy').onclick=async()=>{
+      try{await navigator.clipboard.writeText(fa.value);setStatus('متن فارسی کپی شد.','good');}
+      catch(e){setStatus('دسترسی به کلیپ‌بورد ممکن نشد؛ متن را دستی کپی کن.','bad');}
     };
-    $('noys-cancel').onclick = ()=>{
-      if (window.__noysFileRunning) window.__noysTinyWorker?.postMessage({type:'filecancel'});
-      $('noys-cancel').disabled = true;
-      $('noys-pause').disabled = true;
-      $('noys-resume').disabled = true;
+    $('noys-share').onclick=async()=>{
+      const ss=validSegments();if(!ss)return;
+      const blob=new Blob([srt(ss)],{type:'text/plain;charset=utf-8'}),file=new File([blob],'noys-fa.srt',{type:'text/plain'});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'noys-fa.srt'});return;}catch(e){if(e.name==='AbortError')return;}}
+      saveFile('noys-fa.srt',srt(ss),'text/plain;charset=utf-8');
     };
-    $('noys-replace').onclick = ()=>{
-      if (window.__noysFileRunning){
-        window.__noysPickAfterCancel = true;
-        window.__noysTinyWorker?.postMessage({type:'filecancel'});
-      } else {
-        $('file').click();
-      }
+    $('noys-output-folder').onclick=async()=>{
+      if(!window.showDirectoryPicker){setStatus('این مرورگر انتخاب مستقیم پوشه را پشتیبانی نمی‌کند؛ از دانلود معمولی استفاده می‌شود.');return;}
+      try{outputDir=await showDirectoryPicker({mode:'readwrite'});$('noys-folder-label').textContent='پوشه خروجی: '+outputDir.name;}
+      catch(e){if(e.name!=='AbortError')setStatus('انتخاب پوشه ناموفق بود: '+e.message,'bad');}
     };
-    $('noys-remove').onclick = ()=>{
-      if (window.__noysFileRunning) window.__noysTinyWorker?.postMessage({type:'filecancel'});
-      window.__noysFileRunning = false;
-      $('file').value = '';
-      $('out').innerHTML = '<span class="empty">فایل حذف شد. فایل صوتی تازه انتخاب کنید.</span>';
-      const pl = $('player');
-      if (pl){ pl.pause(); pl.removeAttribute('src'); pl.load(); pl.style.display='none'; }
-      fa.value = ''; fa.dataset.edited = '';
-      $('noys-file-name').textContent = 'فایلی انتخاب نشده است.';
-      ['noys-pause','noys-resume','noys-cancel'].forEach(id=>$(id).disabled=true);
-      refresh();
+    $('noys-pause').onclick=()=>{if(!window.__noysFileRunning)return;window.__noysTinyWorker?.postMessage({type:'filepause'});$('noys-pause').disabled=true;$('noys-resume').disabled=false;};
+    $('noys-resume').onclick=()=>{window.__noysTinyWorker?.postMessage({type:'fileresume'});$('noys-resume').disabled=true;$('noys-pause').disabled=false;};
+    $('noys-cancel').onclick=()=>{if(window.__noysFileRunning)window.__noysTinyWorker?.postMessage({type:'filecancel'});$('noys-cancel').disabled=true;$('noys-pause').disabled=true;$('noys-resume').disabled=true;};
+    $('noys-replace').onclick=()=>{if(window.__noysFileRunning){window.__noysPickAfterCancel=true;window.__noysTinyWorker?.postMessage({type:'filecancel'});}else $('file').click();};
+    $('noys-remove').onclick=()=>{
+      if(window.__noysFileRunning)window.__noysTinyWorker?.postMessage({type:'filecancel'});
+      window.__noysFileRunning=false;$('file').value='';$('out').innerHTML='<span class="empty">فایل حذف شد. فایل صوتی تازه انتخاب کنید.</span>';
+      if(player){player.pause();player.removeAttribute('src');player.load();player.style.display='none';}
+      fa.value='';fa.dataset.edited='';textWasEdited=false;segmentWasEdited=false;directTextEdit=false;baseSegments=[];editedSegments=[];lastWordSignature='';renderSegments();
+      $('noys-file-name').textContent='فایلی انتخاب نشده است.';
+      ['noys-pause','noys-resume','noys-cancel'].forEach(id=>$(id).disabled=true);refresh();
     };
-    $('file').addEventListener('change', ()=>{
-      const f = $('file').files?.[0];
-      if (f){
-        $('noys-file-name').textContent = f.name;
-        fa.dataset.edited = '';
-        $('noys-pause').disabled = true;
-        $('noys-cancel').disabled = true;
-        $('noys-resume').disabled = true;
-        window.__noysFileRunning = false;
-      }
+    $('file').addEventListener('change',()=>{
+      const f=$('file').files?.[0];if(!f)return;
+      $('noys-file-name').textContent=`${f.name} · ${(f.size/1024/1024).toFixed(1)} مگابایت`;
+      fa.dataset.edited='';textWasEdited=false;segmentWasEdited=false;directTextEdit=false;baseSegments=[];editedSegments=[];lastWordSignature='';renderSegments();
+      $('noys-pause').disabled=true;$('noys-cancel').disabled=true;$('noys-resume').disabled=true;window.__noysFileRunning=false;
     });
-
-    const originalStatus = $('status');
-    if (originalStatus){
-      new MutationObserver(()=>{
-        if (window.__noysFileRunning && /Transcribing|%/.test(originalStatus.textContent)){
-          $('noys-pause').disabled = false;
-          $('noys-cancel').disabled = false;
-        }
-      }).observe(originalStatus,{childList:true,subtree:true,characterData:true});
-      new MutationObserver(()=>{
-        const t = originalStatus.textContent.trim();
-        if (t){ $('noys-status').textContent = t; $('noys-status').className = ''; }
-      }).observe(originalStatus,{childList:true,subtree:true,characterData:true});
+    const originalStatus=$('status');
+    if(originalStatus){
+      new MutationObserver(()=>{if(window.__noysFileRunning&&/Transcribing|%/.test(originalStatus.textContent)){$('noys-pause').disabled=false;$('noys-cancel').disabled=false;}}).observe(originalStatus,{childList:true,subtree:true,characterData:true});
+      new MutationObserver(()=>{const t=originalStatus.textContent.trim();if(t){$('noys-status').textContent=t;$('noys-status').className='';}}).observe(originalStatus,{childList:true,subtree:true,characterData:true});
     }
-
-    const fileInput = $('file');
-    if (fileInput) fileInput.setAttribute('accept','audio/*');
-
-    const modelBtn = $('noys-download-model');
-    const modelFile = $('noys-model-file');
-    const modelLabel = $('noys-model-label');
-    if (modelBtn) {
-      modelBtn.onclick = async ()=>{
-        const url = 'https://dkaraush.github.io/tinyasr/models/fa.tzf.gz';
-        modelLabel.textContent = 'در حال دانلود مدل فارسی (حدود ۳۴ مگابایت)…';
-        $('noys-status').textContent = 'دانلود مدل فارسی از GitHub آغاز شد…';
-        $('noys-status').className = '';
-        try {
-          const resp = await fetch(url);
-          if (!resp.ok) throw new Error('HTTP ' + resp.status);
-          const blob = await resp.blob();
-          const cache = await caches.open('noys-models');
-          await cache.put('./model/fa.tzf.gz', new Response(blob));
-          modelLabel.textContent = 'فایل مدل در حافظه مرورگر ذخیره شد؛ اجرای کاملاً آفلاین تضمین‌شده نیست.';
-          $('noys-status').textContent = 'مدل فارسی در حافظه مرورگر ذخیره شد.';
-          $('noys-status').className = 'good';
-        } catch(e){
-          modelLabel.textContent = 'دانلود مدل ناموفق بود: ' + e.message;
-          $('noys-status').textContent = 'دانلود مدل ناموفق بود. اتصال اینترنت را بررسی کنید.';
-          $('noys-status').className = 'bad';
-        }
-      };
-    }
-
-    if (modelFile) {
-      modelFile.addEventListener('change', async ()=>{
-        const f = modelFile.files?.[0];
-        if (!f) return;
-        try {
-          const cache = await caches.open('noys-models');
-          const url = './model/' + f.name;
-          await cache.put(url, new Response(f));
-          modelLabel.textContent = 'مدل محلی ذخیره شد: ' + f.name;
-          $('noys-status').textContent = 'مدل محلی در حافظه مرورگر ذخیره شد.';
-          $('noys-status').className = 'good';
-        } catch(e){
-          modelLabel.textContent = 'ذخیره مدل ناموفق بود: ' + e.message;
-        }
+    const fileInput=$('file');if(fileInput)fileInput.setAttribute('accept','audio/*');
+    if(player){
+      player.addEventListener('timeupdate',()=>{
+        const t=player.currentTime;
+        document.querySelectorAll('.noys-segment').forEach((row,i)=>row.classList.toggle('active',t>=editedSegments[i]?.start&&t<=editedSegments[i]?.end));
       });
+      player.addEventListener('loadedmetadata',()=>{if(baseSegments.length&&!segmentWasEdited){baseSegments=makeBaseSegments(words());editedSegments=baseSegments.map(x=>({...x}));renderSegments();}});
     }
-
     refresh();
-  }
-})();
+  }})();
 </script>
 </body>
 </html>
