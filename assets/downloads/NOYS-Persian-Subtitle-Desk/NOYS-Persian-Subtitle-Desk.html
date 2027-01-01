@@ -967,10 +967,30 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       $('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});
     };
     $('noys-rebuild-segments').onclick=()=>{
-      if(!baseSegments.length)return;
-      editedSegments=distributeText(fa.value,editedSegments.length?editedSegments:baseSegments);
-      segmentWasEdited=false;directTextEdit=false; renderSegments();
-      setStatus('متن فعلی بین زمان‌بندی‌های موجود تقسیم شد. زمان‌ها را بازبینی کن.','good');
+      if(!baseSegments.length){
+        setStatus('هنوز زمان‌بندی اولیه‌ای وجود ندارد؛ ابتدا یک بار زیرنویس را با TinyASR بساز.','bad');
+        return;
+      }
+      // اگر کاربر مستقیماً داخل باکس‌های قطعه‌ها ویرایش کرده، متن تجمیع‌شده
+      // از همان باکس‌ها ساخته شده است؛ دوباره تقسیم‌کردن آن می‌تواند تغییرات
+      // را بین قطعه‌ها جابه‌جا کند. در این حالت ویرایش‌ها را تثبیت و رندر می‌کنیم.
+      if(segmentWasEdited && !directTextEdit){
+        syncTranscriptFromSegments();
+        renderSegments();
+        setStatus('ویرایش‌های انجام‌شده در باکس‌ها ثبت شد و حفظ شد.','good');
+        return;
+      }
+      const sourceText=(fa.value||'').trim();
+      if(!sourceText){
+        setStatus('متنی برای بازسازی وجود ندارد؛ متن را در کادر اصلی وارد کن.','bad');
+        return;
+      }
+      editedSegments=distributeText(sourceText,editedSegments.length?editedSegments:baseSegments);
+      segmentWasEdited=false;
+      directTextEdit=false;
+      textWasEdited=true;
+      renderSegments();
+      setStatus('متن کادر اصلی بین زمان‌بندی‌های موجود تقسیم شد. زمان‌ها را بازبینی کن.','good');
     };
     $('noys-reset-segments').onclick=()=>{
       if(!baseSegments.length)return;
