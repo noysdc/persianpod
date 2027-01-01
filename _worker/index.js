@@ -84,24 +84,24 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
     console.error("PersianPod Telegram Markdown delivery failed:", documentError);
   }
 
-  // Send the submitted cover separately and preserve WebP as WebP.
+  // Send the submitted cover separately as an original file; preserve WebP without photo compression.
   if (logoBytes && logoBytes.length) {
     try {
       const ext = logoMime === "image/png" ? "png" : logoMime === "image/webp" ? "webp" : "jpg";
       const fd = new FormData();
       fd.set("chat_id", chatId);
-      fd.set("caption", "کاور درخواست: " + safeTitle);
-      fd.set("photo", new Blob([logoBytes], { type: logoMime }), safeName + "-cover." + ext);
-      const response = await fetch(api + "sendPhoto", { method: "POST", body: fd });
+      fd.set("caption", "فایل کاور درخواست: " + safeTitle);
+      fd.set("document", new Blob([logoBytes], { type: logoMime }), safeName + "-cover." + ext);
+      const response = await fetch(api + "sendDocument", { method: "POST", body: fd });
       const result = await response.json().catch(() => ({}));
       photoSent = response.ok && result.ok === true;
       if (!photoSent) {
         photoError = String(result.description || ("HTTP " + response.status)).slice(0, 300);
-        console.error("PersianPod Telegram cover delivery failed:", photoError);
+        console.error("PersianPod Telegram cover document delivery failed:", photoError);
       }
     } catch (e) {
       photoError = String(e && e.message ? e.message : e).slice(0, 300);
-      console.error("PersianPod Telegram cover delivery failed:", photoError);
+      console.error("PersianPod Telegram cover document delivery failed:", photoError);
     }
   }
 
