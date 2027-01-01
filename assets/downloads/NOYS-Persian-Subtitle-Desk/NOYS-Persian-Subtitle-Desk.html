@@ -248,7 +248,35 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-timeline{display:flex;gap:2px;height:18px;overflow:hidden;border-radius:8px;background:var(--input-bg);margin:12px 0}
 .noys-timeline button{min-width:2px!important;padding:0!important;border-radius:3px!important;background:rgba(255,242,0,.55)!important;border:0!important;height:18px}
 .noys-timeline button:hover{background:var(--accent)!important}
-@media(max-width:620px){.noys-segment{grid-template-columns:1fr 1fr auto}.noys-segment textarea{grid-column:1 / -1;grid-row:auto}.noys-segment .seg-index{grid-column:1 / -1}.noys-segment .seg-actions{grid-column:3;grid-row:2 / span 2}.noys-segment input{min-width:0}}
+/* چیدمان واکنش‌گرا برای تبلت و موبایل */
+.noys-segment-pagination{display:flex!important;visibility:visible!important;opacity:1!important;min-height:38px;position:relative;z-index:2}
+.noys-segment-pagination button{flex:0 0 auto;min-height:36px;white-space:nowrap}
+.noys-segment-pagination .page-info{flex:0 1 auto;min-width:150px;line-height:1.8}
+@media(max-width:900px){
+  .noys-segment{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 92px;gap:8px;padding:10px}
+  .noys-segment textarea{grid-column:1 / -1;grid-row:2;min-height:76px;width:100%;box-sizing:border-box}
+  .noys-segment .seg-index{grid-column:1 / -1;grid-row:1}
+  .noys-segment input{min-width:0;width:100%;box-sizing:border-box}
+  .noys-segment .seg-actions{grid-column:3;grid-row:3 / span 2;display:flex;flex-direction:column;gap:5px}
+  .noys-segment-pagination{gap:7px;margin:12px 0;padding:4px 0}
+}
+@media(max-width:620px){
+  #noys-segments{gap:12px}
+  .noys-segment{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding:10px}
+  .noys-segment textarea{grid-column:1 / -1;grid-row:2}
+  .noys-segment .seg-index{grid-column:1 / -1;grid-row:1}
+  .noys-segment input{grid-row:3;min-height:40px;font-size:16px!important}
+  .noys-segment .seg-actions{grid-column:1 / -1;grid-row:4;display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}
+  .noys-segment .seg-actions button{flex:1 1 calc(50% - 6px);min-height:38px;font-size:12px!important}
+  .noys-segment-pagination{display:grid!important;grid-template-columns:1fr 1fr;gap:7px;width:100%;box-sizing:border-box}
+  .noys-segment-pagination .page-info{grid-column:1 / -1;grid-row:1;min-width:0;width:100%;font-size:11px;padding:4px 0}
+  .noys-segment-pagination button{width:100%;min-width:0;min-height:42px;padding:8px 6px!important}
+}
+@media(max-width:380px){
+  .noys-segment{padding:8px}
+  .noys-segment-pagination{gap:5px}
+  .noys-segment-pagination button{font-size:12px!important}
+}
 /* فوتر */
 footer{margin-top:28px;text-align:center;font-size:11px;line-height:2.1}
 footer .footer-brand{color:#fff200!important;font-weight:700;letter-spacing:.4px;text-decoration:none!important}
