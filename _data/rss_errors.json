@@ -27,10 +27,6 @@
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.ghazavatonline.com/category/audio/civil-judgments-enforcement-audio/feed/"
   },
-  "aamozsh-mjazi-zban-anglisi": {
-    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://elearne.com/notes/feed"
-  },
   "aamozsh-zban-anglisi-talk-stop": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/talkstop/feed/"
@@ -38,10 +34,6 @@
   "aaoishn": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
-  },
-  "aapartaid-jnsiti": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
   },
   "aasman-ast-kh-hkm-mirand": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -58,6 +50,10 @@
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
+  },
+  "ajail-gp": {
+    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://api.substack.com/feed/podcast/4735624/s/219958.rss"
   },
   "akhbar-o-mghalat": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -311,10 +307,6 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
-  "ktab-asr-mrkb": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
-  },
   "ktab-rah-hnrmnd": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/20ee2f4312f346f3833e52dc32d406cf.xml"
@@ -395,10 +387,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.mihanfal.com/category/%D8%A2%D8%B1%D8%B4%DB%8C%D9%88-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C/%D9%85%D8%B0%D9%87%D8%A8%DB%8C/feed"
   },
-  "nh-tfsir-dr-mord-hzb-kmonist": {
-    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://stateofmankind.net/nahtafsirpdf.xml"
-  },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
@@ -442,10 +430,6 @@
   "pl-tak": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/PolTalk/feed.xml"
-  },
-  "podcast-aaoa": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/avapodcast/"
   },
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -500,7 +484,7 @@
     "rss": "https://anchor.fm/s/461e5b04/podcast/rss"
   },
   "podcast-mkhtsr-o-mfid": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ardeshirtayebi.com/feed/mvm/"
   },
   "podcast-mshorp": {
@@ -636,7 +620,7 @@
     "rss": "https://feed.podbean.com/pbg2e5553shh2/feed.xml"
   },
   "rikaori": {
-    "error": "RuntimeError: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
@@ -662,6 +646,10 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
+  },
+  "sda": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://vgmag.ir/type/audio/feed/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
