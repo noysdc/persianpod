@@ -944,7 +944,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       lastWordSignature=ws.map(w=>`${w.s.toFixed(3)}:${w.t}`).join('|');
       segmentPage=0;
       renderSegments();
-      const tokenCount=currentText.split(/\\s+/).filter(Boolean).length;
+      const tokenCount=currentText.split(/\s+/).filter(Boolean).length;
       const note=tokenCount>ws.length*1.25
         ? ` توجه: ${ws.length} زمان واژه برای ${tokenCount} واژه متن پیدا شد؛ ممکن است بخشی از زمان‌بندی‌ها هنوز در خروجی موتور حاضر نباشد.`
         : '';
