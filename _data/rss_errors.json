@@ -39,6 +39,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://delhayemanehiakon.org/feed/podcast/heaven-rules/"
   },
+  "adaih-arfani": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D8%A7%D8%AF%D8%B9%DB%8C%D9%87-%D8%B9%D8%B1%D9%81%D8%A7%D9%86%DB%8C/feed/"
+  },
   "adl-joian": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'adljooyan.com'. (_ssl.c:1011)>",
     "rss": "https://adljooyan.com/feed/podcast/"
@@ -271,6 +275,14 @@
     "error": "ValueError: no items in feed",
     "rss": "https://myyazdmusic.com/monody/feed/"
   },
+  "kaarcasb-karksb": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://feeds.acast.com/public/shows/654889b0a809bc00127e1aa3"
+  },
+  "kaktos": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://hmpc.ir/feed/podcast/cactus/"
+  },
   "khatrh-angiz": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/category/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2/feed"
@@ -307,6 +319,10 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
   },
+  "ktab-asr-mrkb": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
+  },
   "ktab-rah-hnrmnd": {
     "error": "ValueError: no items in feed",
     "rss": "https://rss.castbox.fm/everest/20ee2f4312f346f3833e52dc32d406cf.xml"
@@ -328,7 +344,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -359,6 +375,14 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
+  "mhrm-alhram": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D9%85%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85/feed/"
+  },
+  "mhsolat-danlodi": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "rss": "https://sinasharifzadeh.com/category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%DB%8C/feed/"
+  },
   "mjlh-aintrnti-tnasb-andam": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://podcaster.namlik.me/rss/42"
@@ -384,7 +408,7 @@
     "rss": "http://www.aharri.ir/category/%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C/feed/"
   },
   "mzhbi": {
-    "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://www.mihanfal.com/category/%D8%A2%D8%B1%D8%B4%DB%8C%D9%88-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C/%D9%85%D8%B0%D9%87%D8%A8%DB%8C/feed"
   },
   "nt-piano": {
@@ -455,6 +479,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://radioalqadir.podineh.com/feed.xml"
   },
+  "podcast-fotbal-lb": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
+  },
   "podcast-gzar": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/c6c31a9c/podcast/rss"
@@ -470,10 +498,6 @@
   "podcast-khonh-tkoni": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
-  },
-  "podcast-khoshfkri": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://www.khoshfekri.com/feed/podcast/"
   },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -616,8 +640,16 @@
     "rss": "http://yasmedia.ir/category/majmoeha/raefipoor-bazgasht-feron/feed"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
+  },
+  "rilks-sho": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://podcasts.relaxshow.com/rss.xml"
+  },
+  "rjb": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D8%B1%D8%AC%D8%A8/feed/"
   },
   "roait-ahd": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
@@ -650,6 +682,18 @@
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
+  },
+  "shaban": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://www.komeily.com/category/%D8%B4%D8%B9%D8%A8%D8%A7%D9%86/feed/"
+  },
+  "shar-ba-sdai-shaar": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://feeds.acast.com/public/shows/67b236158fcb78617500b8a5"
+  },
+  "shar-kst": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://api.rabt.host/podcasts/23e4db09-e0a7-4f54-8b6c-61f21133f7f9/rss"
   },
   "sot-o-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
