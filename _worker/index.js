@@ -50,28 +50,48 @@ function buildRaw({ subject, body, replyTo, to, logoBytes, logoMime, title }) {
 }
 async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
   const token = clean(env.TELEGRAM_BOT_TOKEN || "");
-  // Keep form submissions on the private group configured for this Worker.
-  // Never fall back to the public podcast-announcement channel.
+  // Keep registration submissions on the existing private Telegram group.
   const chatId = clean(env.TELEGRAM_TARGET_CHAT_ID || "");
   if (!token || !chatId) {
     return { configured: false, documentSent: false, photoSent: false, documentError: "", photoError: "" };
   }
 
   const api = "https://api.telegram.org/bot" + token + "/";
-  const safeTitle = clean(title || "بدون عنوان").slice(0, 180);
+  const safeTitle = clean(title || "درخواست جدید ثبت پادکست").slice(0, 180);
+  const safeName = (safeTitle.normalize("NFKD").replace(/[^\p{L}\p{N}-]+/gu, "-").replace(/^-+|-+$/g, "").slice(0, 70) || "podcast-registration");
+  const markdown = (body || "").replace(/\r\n/g, "\n");
+  const document = new Blob([markdown], { type: "text/markdown; charset=utf-8" });
+  let documentSent = false;
   let photoSent = false;
-  let messageSent = false;
   let documentError = "";
   let photoError = "";
 
-  // Preserve the previously working delivery route: send the cover as a photo,
-  // then send the complete form text in Telegram-sized chunks.
+  // Send the complete form as a Markdown attachment, as in the historical route.
+  try {
+    const fd = new FormData();
+    fd.set("chat_id", chatId);
+    fd.set("caption", "درخواست جدید ثبت پادکست: " + safeTitle);
+    fd.set("document", document, safeName + ".md");
+    const response = await fetch(api + "sendDocument", { method: "POST", body: fd });
+    const result = await response.json().catch(() => ({}));
+    documentSent = response.ok && result.ok === true;
+    if (!documentSent) {
+      documentError = String(result.description || ("HTTP " + response.status)).slice(0, 300);
+      console.error("PersianPod Telegram document delivery failed:", documentError);
+    }
+  } catch (e) {
+    documentError = String(e && e.message ? e.message : e).slice(0, 300);
+    console.error("PersianPod Telegram document delivery failed:", documentError);
+  }
+
+  // Send the original cover separately; preserve WebP when the submitted file is WebP.
   if (logoBytes && logoBytes.length) {
     try {
+      const ext = logoMime === "image/png" ? "png" : logoMime === "image/webp" ? "webp" : "jpg";
       const fd = new FormData();
       fd.set("chat_id", chatId);
-      fd.set("caption", "درخواست جدید ثبت پادکست: " + safeTitle);
-      fd.set("photo", new Blob([logoBytes], { type: logoMime }), "persianpod-cover");
+      fd.set("caption", "کاور درخواست: " + safeTitle);
+      fd.set("photo", new Blob([logoBytes], { type: logoMime }), safeName + "-cover." + ext);
       const response = await fetch(api + "sendPhoto", { method: "POST", body: fd });
       const result = await response.json().catch(() => ({}));
       photoSent = response.ok && result.ok === true;
@@ -85,34 +105,7 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
     }
   }
 
-  const fullText = "درخواست جدید ثبت پادکست\\n" + safeTitle + "\\n\\n" + (body || "");
-  try {
-    for (let i = 0; i < fullText.length; i += 3900) {
-      const response = await fetch(api + "sendMessage", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({
-          chat_id: chatId,
-          text: fullText.slice(i, i + 3900),
-          disable_web_page_preview: true
-        }),
-      });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok || result.ok !== true) {
-        documentError = String(result.description || ("HTTP " + response.status)).slice(0, 300);
-        console.error("PersianPod Telegram message delivery failed:", documentError);
-        return { configured: true, documentSent: false, photoSent, documentError, photoError };
-      }
-    }
-    messageSent = true;
-  } catch (e) {
-    documentError = String(e && e.message ? e.message : e).slice(0, 300);
-    console.error("PersianPod Telegram message delivery failed:", documentError);
-  }
-
-  // documentSent is retained as the existing diagnostics/API field name;
-  // it now records success of the restored text-message delivery.
-  return { configured: true, documentSent: messageSent, photoSent, documentError, photoError };
+  return { configured: true, documentSent, photoSent, documentError, photoError };
 }
 function b64word(s) { return `=?UTF-8?B?${b64utf8(s)}?=`; }
 
@@ -194,7 +187,7 @@ export default {
           if (!/^image\/(png|jpeg|webp)$/.test(logo.type) || logo.size > MAX_LOGO_BYTES) return json({ success: false, message: "Invalid logo" }, 400);
           logoBytes = new Uint8Array(await logo.arrayBuffer()); logoMime = logo.type;
         }
-        const fm = (key) => { const m = body.match(new RegExp("^" + key + ":\\s*[\\\"']?([^\\\"'\\r\\n]+)", "m")); return m ? m[1].trim() : ""; };
+        const fm = (key) => { const m = body.match(new RegExp("^" + key + ":\\s*[\\\"']?([^\\\"'\r\n]+)", "m")); return m ? m[1].trim() : ""; };
         rss = fm("rss"); replyTo = fm("email");
       } else {
         data = await request.json();
