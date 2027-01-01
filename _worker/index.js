@@ -8,7 +8,7 @@ const MAX_BYTES = 3 * 1024 * 1024;
 const MAX_LOGO_BYTES = 2 * 1024 * 1024;
 
 const json = (obj, status = 200) =>
-  new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8" } });
+  new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 
 function b64utf8(str) {
   const bytes = new TextEncoder().encode(str);
