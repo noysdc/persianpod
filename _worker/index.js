@@ -125,7 +125,51 @@ export default {
         try { await env.DB.prepare("SELECT 1 FROM registration_submissions LIMIT 1").first(); inboxTableReady = true; }
         catch { inboxTableReady = false; }
       }
-      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady, telegramConfigured: !!env.TELEGRAM_BOT_TOKEN, telegramChatConfigured: !!env.TELEGRAM_TARGET_CHAT_ID });
+
+      // Verify the live Telegram credentials without exposing the token or chat ID.
+      let telegramBotIdentityOk = false;
+      let telegramChatAccessible = false;
+      let telegramBotError = "";
+      let telegramChatError = "";
+      const telegramToken = clean(env.TELEGRAM_BOT_TOKEN || "");
+      const telegramChatId = clean(env.TELEGRAM_TARGET_CHAT_ID || "");
+      if (telegramToken) {
+        const telegramApi = "https://api.telegram.org/bot" + telegramToken + "/";
+        try {
+          const meResponse = await fetch(telegramApi + "getMe");
+          const me = await meResponse.json().catch(() => ({}));
+          telegramBotIdentityOk = meResponse.ok && me.ok === true && String(me.result?.username || "").toLowerCase() === "persianpod_bot";
+          if (!telegramBotIdentityOk) telegramBotError = me.ok === true ? "The configured token belongs to a different bot." : String(me.description || ("HTTP " + meResponse.status)).slice(0, 160);
+        } catch (e) {
+          telegramBotError = String(e && e.message ? e.message : e).slice(0, 160);
+        }
+        if (telegramBotIdentityOk && telegramChatId) {
+          try {
+            const chatResponse = await fetch(telegramApi + "getChat", {
+              method: "POST",
+              headers: { "content-type": "application/json" },
+              body: JSON.stringify({ chat_id: telegramChatId })
+            });
+            const chat = await chatResponse.json().catch(() => ({}));
+            telegramChatAccessible = chatResponse.ok && chat.ok === true;
+            if (!telegramChatAccessible) telegramChatError = String(chat.description || ("HTTP " + chatResponse.status)).slice(0, 160);
+          } catch (e) {
+            telegramChatError = String(e && e.message ? e.message : e).slice(0, 160);
+          }
+        }
+      }
+      return json({
+        ok: true,
+        service: "persianpod-form",
+        dbBindingConfigured: !!env.DB,
+        inboxTableReady,
+        telegramConfigured: !!telegramToken,
+        telegramChatConfigured: !!telegramChatId,
+        telegramBotIdentityOk,
+        telegramChatAccessible,
+        telegramBotError,
+        telegramChatError
+      });
     }
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
