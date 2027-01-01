@@ -3,6 +3,14 @@ let regFeed=null,regCategories=[],regImageBlob=null,regSubmissionId=null;
 const reg$=s=>document.querySelector(s);
 function regStatus(t){reg$("#reg-status").textContent=t||"";}
 function regTextCard(title,value){return '<div class="stat"><b>'+esc(title)+'</b><p>'+esc(value||"در منبع موجود نیست")+'</p></div>';}
+function regTelegramSummary(x){
+ if(!x.telegram_attempted_at)return "وضعیت ارسال تلگرام برای این درخواست ثبت نشده است.";
+ if(!x.telegram_configured)return "تلگرام: تنظیمات Worker ناقص است.";
+ const parts=[];
+ parts.push(x.telegram_document_sent?"متن تلگرام: ارسال شد":"متن تلگرام: ناموفق"+(x.telegram_document_error?" — "+x.telegram_document_error:""));
+ if(x.logo_bytes)parts.push(x.telegram_photo_sent?"کاور تلگرام: ارسال شد":"کاور تلگرام: ناموفق"+(x.telegram_photo_error?" — "+x.telegram_photo_error:""));
+ return parts.join(" · ");
+}
 async function loadRegistration(){try{const c=await api("registration/config");regCategories=c.categories||[];const useGemini=reg$("#reg-use-gemini"),options=reg$("#reg-gemini-options");if(useGemini)useGemini.checked=c.geminiConfigured===true;if(options)options.hidden=!c.geminiConfigured;const sel=reg$("#reg-model");if(sel){sel.innerHTML=(c.models||[{id:c.model,label:c.model}]).map(m=>'<option value="'+esc(m.id)+'">'+esc(m.label)+'</option>').join("");sel.value=c.model||"gemini-3.8-flash";}regStatus(c.geminiConfigured?"موتور پیش‌فرض: تولید با پرامپت تحریریه و مرجع سبک NOYS؛ اطلاعات واقعی فقط از RSS و فرم گرفته می‌شود. برای تولید مستقیم و بدون Gemini می‌توانی تیک را برداری.":"کلید Gemini تنظیم نشده است؛ تولید مستقیم از RSS فعال است و پس از تنظیم کلید، پرامپت تحریریه و مرجع سبک NOYS نیز به‌صورت پیش‌فرض استفاده می‌شوند.");await regLoadInbox();}catch(e){regStatus(e.message);}}
 let regInboxPage=1,regInboxQuery="";
 async function regLoadInbox(page=regInboxPage){
@@ -16,7 +24,7 @@ async function regLoadInbox(page=regInboxPage){
    const done=x.status==="registered",rejected=x.status==="ignored";
    return '<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+
    (x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+
-   '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"رد شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+(x.source?" · منبع: "+esc(x.source):"")+(x.notes?" · یادداشت: "+esc(x.notes):"")+'</p>'+
+   '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"رد شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+(x.source?" · منبع: "+esc(x.source):"")+(x.notes?" · یادداشت: "+esc(x.notes):"")+'</p><p class="muted" style="color:'+(x.telegram_document_sent?"var(--pp-success,#16834a)":"var(--pp-danger,#b42318)")+'"> '+esc(regTelegramSummary(x))+'</p>'+
    '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><button class="btn" type="button" data-reg-note="'+x.id+'">یادداشت داخلی</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-rejected="'+x.id+'" '+(rejected?"checked":"")+' style="accent-color:var(--pp-danger,#c44);width:18px;height:18px"> رد شده</label><button class="btn" type="button" data-reg-delete="'+x.id+'" style="border-color:#b42318;color:#b42318">حذف درخواست</button></div></div>';
   }).join(""):'<p class="muted">درخواستی با این جست‌وجو پیدا نشد.</p>';
   const doneCount=items.filter(x=>x.status==="registered").length;
@@ -33,7 +41,7 @@ async function regSetStatus(id,status,control){
  }catch(e){control.checked=!control.checked;toast("ذخیره وضعیت انجام نشد: "+e.message);}
  finally{control.disabled=false;}
 }
-async function regSelectSubmission(id){try{const d=await api("registration/inbox/item?id="+encodeURIComponent(id));const x=d.item;regSubmissionId=x.id;reg$("#reg-review").hidden=true;reg$("#reg-form").value=x.markdown||"";reg$("#reg-rss").value=x.rss||((x.markdown.match(/^rss:\s*[\"']?([^\"'\\n]+)/m)||[])[1]||"");regImageBlob=null;reg$("#reg-logo-preview").removeAttribute("src");if(x.logo_bytes){const r=await fetch("/api/registration/inbox/logo?id="+encodeURIComponent(id),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);reg$("#reg-logo-area").hidden=false;}}await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status:"processing"})});regStatus("درخواست شماره "+id+" انتخاب شد؛ فرم و "+(x.logo_bytes?"لوگو":"بدون لوگو")+" بارگذاری شدند.");reg$("#reg-inbox-status").textContent="درخواست انتخاب‌شده: "+(x.title||id);reg$("#reg-generate").disabled=true;await regInspect();}catch(e){toast(e.message);}}
+async function regSelectSubmission(id){try{const d=await api("registration/inbox/item?id="+encodeURIComponent(id));const x=d.item;regSubmissionId=x.id;reg$("#reg-review").hidden=true;reg$("#reg-form").value=x.markdown||"";reg$("#reg-rss").value=x.rss||((x.markdown.match(/^rss:\s*[\"']?([^\"'\\n]+)/m)||[])[1]||"");regImageBlob=null;reg$("#reg-logo-preview").removeAttribute("src");if(x.logo_bytes){const r=await fetch("/api/registration/inbox/logo?id="+encodeURIComponent(id),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);reg$("#reg-logo-area").hidden=false;}}await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status:"processing"})});regStatus("درخواست شماره "+id+" انتخاب شد؛ فرم و "+(x.logo_bytes?"لوگو":"بدون لوگو")+" بارگذاری شدند. · "+regTelegramSummary(x));reg$("#reg-inbox-status").textContent="درخواست انتخاب‌شده: "+(x.title||id);reg$("#reg-generate").disabled=true;await regInspect();}catch(e){toast(e.message);}}
 
 
 function regRssCandidates(text){
