@@ -51772,21 +51772,27 @@
     "status": "active"
   },
   "ghoanin-mraghbh-o-mraghbt": {
-    "avg_gap_days": 23.3,
+    "avg_gap_days": 17.8,
     "avg_length": 4,
-    "episodes": 21,
-    "eps_365": 4,
-    "eps_90": 4,
+    "episodes": 22,
+    "eps_365": 5,
+    "eps_90": 5,
     "first_at": "2025-06-02",
     "first_year": 1404,
-    "last": "1405/10/10",
-    "last_at": "2026-12-31T18:00:00Z",
-    "last_link": "https://shows.acast.com/daneshemoraghebe/episodes/6b340c4e3ef8804ad005bcf3",
-    "last_title": "زندگی شرطی",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T18:00:00Z",
+    "last_link": "https://shows.acast.com/daneshemoraghebe/episodes/6b340c5226b615e68232fc09",
+    "last_title": "اکنون",
     "max_length": 9,
     "median_length": 4,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/683d7d6a0d2b3bac3ef94d15/e/6b340c5226b615e68232fc09/media.mp3",
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/c64f330c-7333-4c00-a7d8-196d329349b5.jpg",
+        "t": "اکنون"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/683d7d6a0d2b3bac3ef94d15/e/6b340c4e3ef8804ad005bcf3/media.mp3",
         "at": "2026-12-31T18:00:00Z",
@@ -51828,15 +51834,15 @@
         "at": "2025-07-27T11:03:02Z",
         "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/f6970c14-37b9-4a87-9487-2b4957dcae41.jpg",
         "t": "برگشت"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/683d7d6a0d2b3bac3ef94d15/e/687029da2a19450763059972/media.mp3",
-        "at": "2025-07-10T21:00:09Z",
-        "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/a824c637-be34-43c8-a51d-6f4a2fb545d0.jpg",
-        "t": "هدف"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/c64f330c-7333-4c00-a7d8-196d329349b5.jpg",
+        "link": "https://shows.acast.com/daneshemoraghebe/episodes/6b340c5226b615e68232fc09",
+        "title": "اکنون"
+      },
       {
         "at": "2026-12-31T18:00:00Z",
         "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/2d3cb8fd-6120-4af4-8ca8-9603f686a80d.jpg",
@@ -51848,12 +51854,6 @@
         "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/bac41321-66b9-410e-b896-988ef9ac91a5.jpg",
         "link": "https://shows.acast.com/daneshemoraghebe/episodes/6b340c4b595653532b40635d",
         "title": "تغییر"
-      },
-      {
-        "at": "2026-12-29T19:33:48Z",
-        "i": "https://assets.pippa.io/shows/683d7d6a0d2b3bac3ef94d15/1569640d-2d8e-4deb-b8a3-127bf7906d6f.jpg",
-        "link": "https://shows.acast.com/daneshemoraghebe/episodes/6b340b1c3ef8804ad00539a4",
-        "title": "نقاب"
       }
     ],
     "recent_30d": [
@@ -51868,7 +51868,7 @@
       0,
       1,
       0,
-      3
+      4
     ],
     "status": "active"
   },
@@ -64669,8 +64669,8 @@
       0,
       0,
       3,
-      2,
-      15,
+      3,
+      14,
       2
     ],
     "status": "active"
@@ -174740,21 +174740,33 @@
     "status": "active"
   },
   "rman-hai-jnaii-ba-noshin": {
-    "avg_gap_days": 6.3,
+    "avg_gap_days": 6.1,
     "avg_length": 34,
-    "episodes": 176,
-    "eps_365": 58,
-    "eps_90": 37,
+    "episodes": 178,
+    "eps_365": 60,
+    "eps_90": 39,
     "first_at": "2025-02-05",
     "first_year": 1403,
-    "last": "1405/10/10",
-    "last_at": "2026-12-31T18:01:00Z",
-    "last_link": "https://shows.acast.com/nooshin/episodes/6b2f3f2f1665a9e51691cec0",
-    "last_title": "(رمان کلاسیک دشمن عزیز(فصل23-24-25",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T18:01:00Z",
+    "last_link": "https://shows.acast.com/nooshin/episodes/6b2f401749f9b26458ce09fe",
+    "last_title": "(رمان کلاسیک دشمن عزیز(فصل27",
     "max_length": 83,
-    "median_length": 38,
+    "median_length": 37,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f401749f9b26458ce09fe/media.mp3",
+        "at": "2027-01-01T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798258631591-1c106ca9-4300-4b9b-9f55-24c92471bc5d.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل27"
+      },
+      {
+        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3f9ff313de9df7f3e65a/media.mp3",
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798258538549-2cdb0dcb-ff1a-4b9e-94dc-d2bddf43d4eb.jpeg",
+        "t": "(رمان کلاسیک دشمن عزیز(فصل26"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3f2f1665a9e51691cec0/media.mp3",
         "at": "2026-12-31T18:01:00Z",
@@ -174790,38 +174802,26 @@
         "at": "2026-12-29T18:00:00Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798255097150-f37a751a-b032-4683-a872-b6ea44ac020f.jpeg",
         "t": "(رمان کلاسیک دشمن عزیز(فصل14-15"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3142526200ae18325a3a/media.mp3",
-        "at": "2026-12-28T18:01:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254854752-818f5a6e-bd96-4535-ac43-a80beab0f915.jpeg",
-        "t": "(رمان کلاسیک دشمن عزیز(فصل11-12-13"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/67a3a19f33bffa4af0de931a/e/6b2f3084526200ae18320c93/media.mp3",
-        "at": "2026-12-28T18:00:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798254637682-00ada9e7-7e2b-4d1b-8780-eb6d64694fcb.jpeg",
-        "t": "(رمان کلاسیک دشمن عزیز(فصل10"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T18:01:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798258631591-1c106ca9-4300-4b9b-9f55-24c92471bc5d.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2f401749f9b26458ce09fe",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل27"
+      },
+      {
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798258538549-2cdb0dcb-ff1a-4b9e-94dc-d2bddf43d4eb.jpeg",
+        "link": "https://shows.acast.com/nooshin/episodes/6b2f3f9ff313de9df7f3e65a",
+        "title": "(رمان کلاسیک دشمن عزیز(فصل26"
+      },
       {
         "at": "2026-12-31T18:01:00Z",
         "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798258316994-e802c887-ac4b-4ad7-b696-0c9baec3cb6d.jpeg",
         "link": "https://shows.acast.com/nooshin/episodes/6b2f3f2f1665a9e51691cec0",
         "title": "(رمان کلاسیک دشمن عزیز(فصل23-24-25"
-      },
-      {
-        "at": "2026-12-31T18:00:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798257762755-abc8c8d5-1d53-4f88-b191-57015498832d.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2f3cb0526200ae18364569",
-        "title": "(رمان کلاسیک دشمن عزیز(فصل22"
-      },
-      {
-        "at": "2026-12-30T18:01:00Z",
-        "i": "https://assets.pippa.io/shows/67a3a19f33bffa4af0de931a/1798256829492-20700625-960e-4cc8-8d12-6ec5a2caeeaa.jpeg",
-        "link": "https://shows.acast.com/nooshin/episodes/6b2f3c181665a9e51690acc4",
-        "title": "(رمان کلاسیک دشمن عزیز(فصل20-21"
       }
     ],
     "recent_30d": [
@@ -174836,7 +174836,7 @@
       8,
       8,
       9,
-      20
+      22
     ],
     "status": "active"
   },
@@ -181490,10 +181490,10 @@
     "status": "stopped"
   },
   "sdai-aidh-ha": {
-    "avg_gap_days": 2.0,
+    "avg_gap_days": 1.0,
     "avg_length": 11,
     "episodes": 87,
-    "eps_365": 3,
+    "eps_365": 2,
     "eps_90": 0,
     "first_at": "2025-09-05",
     "first_year": 1404,
@@ -185495,8 +185495,8 @@
     ],
     "recent_30d": [
       2,
-      5,
-      1,
+      6,
+      0,
       0,
       1,
       12,
@@ -198461,21 +198461,27 @@
     "status": "active"
   },
   "the-spies-circle": {
-    "avg_gap_days": 6.7,
-    "avg_length": 22,
-    "episodes": 44,
-    "eps_365": 30,
-    "eps_90": 10,
+    "avg_gap_days": 6.5,
+    "avg_length": 23,
+    "episodes": 45,
+    "eps_365": 31,
+    "eps_90": 11,
     "first_at": "2024-09-14",
     "first_year": 1403,
     "last": "1405/10/11",
-    "last_at": "2027-01-01T17:30:00Z",
-    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6808d81562faec0e0ab384c6",
-    "last_title": "جاسوس میلیارد دلاری - بخش چهارم",
+    "last_at": "2027-01-01T18:00:00Z",
+    "last_link": "https://shows.acast.com/the-spies-circle/episodes/6808ec4662bc64ade3c6eb61",
+    "last_title": "جاسوس میلیارد دلاری - بخش پنجم",
     "max_length": 49,
     "median_length": 22,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6808ec4662bc64ade3c6eb61/media.mp3",
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745413591859-d20ed638-3c14-4289-8377-148b1ccb8bf8.jpeg",
+        "t": "جاسوس میلیارد دلاری - بخش پنجم"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6808d81562faec0e0ab384c6/media.mp3",
         "at": "2027-01-01T17:30:00Z",
@@ -198517,15 +198523,15 @@
         "at": "2026-11-26T08:03:05Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1795678869987-6be68c39-2e95-4973-9124-151bce9533cd.jpeg",
         "t": "واسیلی میتروخین : مردی که حافظهٔ کا گ‌ ب را دزدید"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/66d944afeeeb1e3b757154c0/e/6af20491876cc2ea402f1a63/media.mp3",
-        "at": "2026-11-09T17:45:00Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1794245645799-9e0a1b87-003a-4e3b-9a7f-f0f84b715b2b.jpeg",
-        "t": "ولادیمیر وتروف؛ مردی که شبکهٔ سرقت فناوری شوروی را لو داد"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T18:00:00Z",
+        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745413591859-d20ed638-3c14-4289-8377-148b1ccb8bf8.jpeg",
+        "link": "https://shows.acast.com/the-spies-circle/episodes/6808ec4662bc64ade3c6eb61",
+        "title": "جاسوس میلیارد دلاری - بخش پنجم"
+      },
       {
         "at": "2027-01-01T17:30:00Z",
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745410122673-d67b9210-68a4-494b-9cc5-522fe0852cae.jpeg",
@@ -198537,12 +198543,6 @@
         "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745407877040-e0567053-184c-4301-bf92-4c8e9061c1b6.jpeg",
         "link": "https://shows.acast.com/the-spies-circle/episodes/6808d035189e13c29b57dca8",
         "title": "جاسوس میلیارد دلاری - بخش سوم"
-      },
-      {
-        "at": "2026-12-31T17:32:00Z",
-        "i": "https://assets.pippa.io/shows/66d944afeeeb1e3b757154c0/1745406795357-a5e7488a-ecce-40b4-b212-89531b90eaf7.jpeg",
-        "link": "https://shows.acast.com/the-spies-circle/episodes/6808cf2d3744a617219835da",
-        "title": "جاسوس میلیارد دلاری - بخش دوم"
       }
     ],
     "recent_30d": [
@@ -198557,7 +198557,7 @@
       4,
       2,
       2,
-      6
+      7
     ],
     "status": "active"
   },

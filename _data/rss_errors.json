@@ -207,10 +207,6 @@
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://falsafidan.com/feed/"
   },
-  "frogh-frkhzad": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://shenoto.net/service/api/feed/Farokhzad"
-  },
   "galri-film": {
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
@@ -456,7 +452,7 @@
     "rss": "http://radioalqadir.podineh.com/feed.xml"
   },
   "podcast-fotbal-lb": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
   },
   "podcast-gzar": {
