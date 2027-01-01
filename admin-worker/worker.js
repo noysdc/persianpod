@@ -493,6 +493,15 @@ async function ensureRegistrationInbox(env){
   )`).run();
   await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
   await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_telegram_delivery (
+    submission_id INTEGER PRIMARY KEY,
+    attempted_at INTEGER NOT NULL,
+    configured INTEGER NOT NULL DEFAULT 0,
+    document_sent INTEGER NOT NULL DEFAULT 0,
+    photo_sent INTEGER NOT NULL DEFAULT 0,
+    document_error TEXT NOT NULL DEFAULT '',
+    photo_error TEXT NOT NULL DEFAULT ''
+  )`).run();
 }
 
 async function api(req,env,url){
@@ -540,12 +549,12 @@ async function api(req,env,url){
     const clause=where.length?" WHERE "+where.join(" AND "):"";
     const count=await env.DB.prepare("SELECT COUNT(*) AS total FROM registration_submissions"+clause).bind(...values).first();
     const total=Number(count?.total||0),pages=Math.max(1,Math.ceil(total/pageSize)),safePage=Math.min(page,pages),offset=(safePage-1)*pageSize;
-    const result=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,logo_mime,length(logo) AS logo_bytes,email_status,source,duplicate_key,notes,updated_at FROM registration_submissions"+clause+" ORDER BY received_at DESC,id DESC LIMIT ? OFFSET ?").bind(...values,pageSize,offset).all();
+    const result=await env.DB.prepare("SELECT s.id,s.received_at,s.status,s.title,s.rss,s.email,s.logo_mime,length(s.logo) AS logo_bytes,s.email_status,s.source,s.duplicate_key,s.notes,s.updated_at,COALESCE(t.configured,0) AS telegram_configured,COALESCE(t.document_sent,0) AS telegram_document_sent,COALESCE(t.photo_sent,0) AS telegram_photo_sent,COALESCE(t.document_error,'') AS telegram_document_error,COALESCE(t.photo_error,'') AS telegram_photo_error,t.attempted_at AS telegram_attempted_at FROM registration_submissions s LEFT JOIN registration_telegram_delivery t ON t.submission_id=s.id"+clause.replace(/\b(title|rss|email|markdown)\b/g,"s.$1")+" ORDER BY s.received_at DESC,s.id DESC LIMIT ? OFFSET ?").bind(...values,pageSize,offset).all();
     return json({items:result.results||[],page:safePage,pageSize,total,pages});
   }
   if(url.pathname==="/api/registration/inbox/item"&&req.method==="GET"){
     const id=Number(url.searchParams.get("id")||0);if(!Number.isInteger(id)||id<1)return json({error:"شناسه درخواست معتبر نیست."},400);
-    const item=await env.DB.prepare("SELECT id,received_at,status,title,rss,email,markdown,logo_mime,length(logo) AS logo_bytes,email_status,source,duplicate_key,notes,updated_at FROM registration_submissions WHERE id=?").bind(id).first();
+    const item=await env.DB.prepare("SELECT s.id,s.received_at,s.status,s.title,s.rss,s.email,s.markdown,s.logo_mime,length(s.logo) AS logo_bytes,s.email_status,s.source,s.duplicate_key,s.notes,s.updated_at,COALESCE(t.configured,0) AS telegram_configured,COALESCE(t.document_sent,0) AS telegram_document_sent,COALESCE(t.photo_sent,0) AS telegram_photo_sent,COALESCE(t.document_error,'') AS telegram_document_error,COALESCE(t.photo_error,'') AS telegram_photo_error,t.attempted_at AS telegram_attempted_at FROM registration_submissions s LEFT JOIN registration_telegram_delivery t ON t.submission_id=s.id WHERE s.id=?").bind(id).first();
     if(!item)return json({error:"درخواست پیدا نشد."},404);
     return json({item});
   }
