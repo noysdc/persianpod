@@ -834,6 +834,19 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       });
       if(!visible.length) el.textContent='';
     }
+    function changeSegmentPage(direction) {
+      const total=editedSegments.length;
+      const pageCount=Math.max(1,Math.ceil(total/segmentPageSize));
+      const nextPage=Math.min(pageCount-1,Math.max(0,segmentPage+direction));
+      if(nextPage===segmentPage)return;
+      segmentPage=nextPage;
+      renderSegments();
+      // اسکرول به اولین باکسِ صفحه‌ای که تازه رندر شده، نه به ظرف کلی فهرست.
+      requestAnimationFrame(()=>{
+        const firstVisible=$('noys-segments')?.querySelector('.noys-segment');
+        if(firstVisible)firstVisible.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    }
     function renderSegments() {
       const host=$('noys-segments'); host.innerHTML='';
       const total=editedSegments.length;
@@ -878,11 +891,11 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         const pager=$(id); pager.replaceChildren();
         if(total){
           const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
-          prev.addEventListener('click',()=>{if(segmentPage>0){segmentPage--;renderSegments();$('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});}});
+          prev.addEventListener('click',()=>changeSegmentPage(-1));
           const info=document.createElement('span'); info.className='page-info';
           info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} باکس · صفحه ${segmentPage+1} از ${pageCount} (حداکثر ۴۰ باکس در هر صفحه)`;
           const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
-          next.addEventListener('click',()=>{if(segmentPage<pageCount-1){segmentPage++;renderSegments();$('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});}});
+          next.addEventListener('click',()=>changeSegmentPage(1));
           pager.append(prev,info,next);
         }
       });
