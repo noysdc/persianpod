@@ -64,7 +64,7 @@
     "rss": "https://mojtahedshabestari.ir/category/d2/maroof/feed/"
   },
   "archgap-padkst-mamari-aark-gp": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "http://rss.castbox.fm/everest/32bdd1efddbd44508c1889984d07120b.xml"
   },
   "ashgh-ziba": {
@@ -475,10 +475,6 @@
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
   },
-  "podcast-kolh-grd-kooleh-gard": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://blog.shab.ir/feed/podcast/"
-  },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/lokhtooor/feed.xml"
@@ -492,7 +488,7 @@
     "rss": "https://anchor.fm/s/461e5b04/podcast/rss"
   },
   "podcast-mkhtsr-o-mfid": {
-    "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://ardeshirtayebi.com/feed/mvm/"
   },
   "podcast-mshorp": {
@@ -678,10 +674,6 @@
   "tam-shirin-mofghit": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.nicetech.ir/feed/"
-  },
-  "tfsir-ghraan-krim": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
-    "rss": "https://shenoto.net/feed/mostafid-tafsir"
   },
   "tfsiro-khoansh-nimh-i-tarik-ojod-noshth-i-dbi-ford": {
     "error": "ValueError: no items in feed",
