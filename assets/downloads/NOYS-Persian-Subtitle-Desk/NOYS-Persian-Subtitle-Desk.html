@@ -1040,26 +1040,59 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       if(timingAdjusted)renderSegments();
       return list;
     }
+    // خروجی گرفتن نباید به محدودیت‌های پیشنهادی CPS وابسته باشد؛
+    // این محدودیت‌ها برای هشدار/بازبینی‌اند، نه جلوگیری از ساخت فایل.
+    function exportSegments(){
+      if(directTextEdit && editedSegments.length){
+        editedSegments=distributeText(fa.value,editedSegments);
+        directTextEdit=false;segmentWasEdited=true;renderSegments();
+      }
+      const list=currentSegments();
+      if(!list.length){setStatus('هنوز قطعه‌ای برای ساخت زیرنویس وجود ندارد. ابتدا باکس‌ها را از زمان‌بندی موجود بساز.','bad');return null;}
+      for(let i=0;i<list.length;i++){
+        const x=list[i];
+        if(!Number.isFinite(x.start)||!Number.isFinite(x.end)||x.start<0||x.end<=x.start){
+          setStatus('زمان شروع یا پایان قطعه '+(i+1)+' معتبر نیست؛ زمان‌ها را اصلاح کن.','bad');return null;
+        }
+        if(!String(x.text||'').trim()){
+          setStatus('متن قطعه '+(i+1)+' خالی است؛ آن را تکمیل کن یا قطعه را حذف کن.','bad');return null;
+        }
+      }
+      return list;
+    }
     function srt(list){return list.map((x,i)=>(i+1)+'\n'+time(x.start)+' --> '+time(x.end)+'\n'+x.text.trim()).join('\n\n')+'\n';}
     function vtt(list){return 'WEBVTT\n\n'+list.map(x=>time(x.start,false)+' --> '+time(x.end,false)+'\n'+x.text.trim()).join('\n\n')+'\n';}
+    async function copyText(value){
+      if(navigator.clipboard && window.isSecureContext){
+        try{await navigator.clipboard.writeText(value);return true;}catch(e){}
+      }
+      const area=document.createElement('textarea');
+      area.value=value;area.setAttribute('readonly','');
+      area.style.position='fixed';area.style.opacity='0';area.style.pointerEvents='none';
+      document.body.appendChild(area);area.select();area.setSelectionRange(0,area.value.length);
+      let ok=false;try{ok=document.execCommand('copy');}catch(e){}
+      area.remove();return ok;
+    }
 
     $('noys-md').onclick=()=>{
-      const ss=validSegments();if(!ss)return;
+      const ss=exportSegments();if(!ss)return;
       const md='# NOYS — متن پیاده‌سازی‌شده\n\n'+fa.value.trim()+'\n\n## زیرنویس زمان‌بندی‌شده\n\n'+ss.map(x=>'### '+time(x.start,false)+' – '+time(x.end,false)+'\n\n'+x.text.trim()).join('\n\n')+'\n';
       saveFile(outputBaseName()+'.md',md,'text/markdown;charset=utf-8');
     };
-    $('noys-srt').onclick=()=>{const ss=validSegments();if(ss)saveFile(outputBaseName()+'.srt',srt(ss),'text/plain;charset=utf-8');};
-    $('noys-vtt').onclick=()=>{const ss=validSegments();if(ss)saveFile(outputBaseName()+'.vtt',vtt(ss),'text/vtt;charset=utf-8');};
+    $('noys-srt').onclick=()=>{const ss=exportSegments();if(ss)saveFile(outputBaseName()+'.srt',srt(ss),'application/x-subrip;charset=utf-8');};
+    $('noys-vtt').onclick=()=>{const ss=exportSegments();if(ss)saveFile(outputBaseName()+'.vtt',vtt(ss),'text/vtt;charset=utf-8');};
     $('noys-txt').onclick=()=>saveFile(outputBaseName()+'.txt',fa.value.trim()+'\n','text/plain;charset=utf-8');
     $('noys-copy').onclick=async()=>{
-      try{await navigator.clipboard.writeText(fa.value);setStatus('متن فارسی کپی شد.','good');}
-      catch(e){setStatus('دسترسی به کلیپ‌بورد ممکن نشد؛ متن را دستی کپی کن.','bad');}
+      const value=fa.value.trim();
+      if(!value){setStatus('متنی برای کپی‌کردن وجود ندارد.','bad');return;}
+      const ok=await copyText(value);
+      setStatus(ok?'متن فارسی کپی شد.':'کپی خودکار در این مرورگر مسدود است؛ متن را از کادر متن انتخاب و کپی کن.',ok?'good':'bad');
     };
     $('noys-share').onclick=async()=>{
-      const ss=validSegments();if(!ss)return;
-      const blob=new Blob([srt(ss)],{type:'text/plain;charset=utf-8'}),file=new File([blob],outputBaseName()+'.srt',{type:'text/plain'});
+      const ss=exportSegments();if(!ss)return;
+      const blob=new Blob([srt(ss)],{type:'application/x-subrip;charset=utf-8'}),file=new File([blob],outputBaseName()+'.srt',{type:'application/x-subrip'});
       if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:outputBaseName()+'.srt'});return;}catch(e){if(e.name==='AbortError')return;}}
-      saveFile(outputBaseName()+'.srt',srt(ss),'text/plain;charset=utf-8');
+      saveFile(outputBaseName()+'.srt',srt(ss),'application/x-subrip;charset=utf-8');
     };
     $('noys-output-folder').onclick=async()=>{
       if(!window.showDirectoryPicker){setStatus('این مرورگر انتخاب مستقیم پوشه را پشتیبانی نمی‌کند؛ از دانلود معمولی استفاده می‌شود.');return;}
