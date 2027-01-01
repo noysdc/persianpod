@@ -25,10 +25,9 @@ published: true
 دنیای ورزش جای عجیبیه، و ما عجیب‌تر
 
 ## تازه‌ترین قسمت‌ها
-
 - [زی کست - فصل دوم - اپیزود چهار](https://shows.acast.com/ziisport/episodes/68dd36bbd5c8a1f9b36a2f6a){:target="_blank" rel="noopener"}
-- [زی کست - فصل دوم - اپیزود سه](https://shows.acast.com/ziisport/episodes/68d41052d5de959dc4323674){:target="_blank" rel="noopener"}
-- [زی کست - فصل دوم - اپیزود دو](https://shows.acast.com/ziisport/episodes/68cabbe7b6dcfa275db8a9e9){:target="_blank" rel="noopener"}
+- [زی کست -  فصل دوم - اپیزود سه](https://shows.acast.com/ziisport/episodes/68d41052d5de959dc4323674){:target="_blank" rel="noopener"}
+- [زی کست -  فصل دوم - اپیزود دو](https://shows.acast.com/ziisport/episodes/68cabbe7b6dcfa275db8a9e9){:target="_blank" rel="noopener"}
 
 ---
 

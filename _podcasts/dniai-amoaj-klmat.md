@@ -27,7 +27,6 @@ published: true
 سلام به پادکست من خوش آمدید، من اینجا کتاب های صوتی ایرانی و خارجی رو قرار میدم و خوشحال میشم اگر گوش کردید و بدردتون خورد به دیگران هم معرفی کنید . سابسکرایب ، لایک ، کامنت و شیر فراموشتون نشه . خیلی ممنونم .
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود موقت | نکته مهم درباره روند انتشار اپیزود ها](https://podcasters.spotify.com/pod/show/wordwaveworld/episodes/ep-e3lq02o){:target="_blank" rel="noopener"}
 - [کتاب چهارم : BEC (بک) (کامل) | مجموعه ده جلدی دنیای دیمون ها | کتاب صوتی](https://podcasters.spotify.com/pod/show/wordwaveworld/episodes/BEC-e3ti0vn){:target="_blank" rel="noopener"}
 - [معرفی کتاب صوتی "بک" یا "BEC" از مجموعه 10 جلدی "The Demonata"](https://podcasters.spotify.com/pod/show/wordwaveworld/episodes/BEC---10--The-Demonata-e3ochm7){:target="_blank" rel="noopener"}

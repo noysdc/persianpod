@@ -25,10 +25,9 @@ published: true
 شذرات من الأدب الملهم
 
 ## تازه‌ترین قسمت‌ها
-
-- عقدة التضحية ١ من ٥
-- عقدة التضحية ٢ من ٥
-- عقدة التضحية ٥ من ٥
+- [عقدة التضحية ١ من ٥](https://s3.castbox.fm/1f/3c/6a/f44272487eb318f18ef03a3080.mp3){:target="_blank" rel="noopener"}
+- [عقدة التضحية ٢ من ٥](https://s3.castbox.fm/12/0b/81/034931462f85eb9e7db6dcf904.mp3){:target="_blank" rel="noopener"}
+- [عقدة التضحية ٥ من ٥](https://s3.castbox.fm/77/45/82/4d83d74b508933328aa9771be7.mp3){:target="_blank" rel="noopener"}
 
 ---
 
