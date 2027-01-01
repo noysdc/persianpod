@@ -17,7 +17,7 @@ async function regLoadInbox(page=regInboxPage){
    return '<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+
    (x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+
    '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"رد شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+(x.source?" · منبع: "+esc(x.source):"")+(x.notes?" · یادداشت: "+esc(x.notes):"")+'</p>'+
-   '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><button class="btn" type="button" data-reg-note="'+x.id+'">یادداشت داخلی</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-rejected="'+x.id+'" '+(rejected?"checked":"")+' style="accent-color:var(--pp-danger,#c44);width:18px;height:18px"> رد شده</label></div></div>';
+   '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><button class="btn" type="button" data-reg-note="'+x.id+'">یادداشت داخلی</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-rejected="'+x.id+'" '+(rejected?"checked":"")+' style="accent-color:var(--pp-danger,#c44);width:18px;height:18px"> رد شده</label><button class="btn" type="button" data-reg-delete="'+x.id+'" style="border-color:#b42318;color:#b42318">حذف درخواست</button></div></div>';
   }).join(""):'<p class="muted">درخواستی با این جست‌وجو پیدا نشد.</p>';
   const doneCount=items.filter(x=>x.status==="registered").length;
   reg$("#reg-inbox-status").textContent="نمایش "+items.length+" مورد از "+(d.total||0)+" درخواست · صفحه "+(d.page||1)+" از "+(d.pages||1)+" · ساخته‌شده در این صفحه: "+doneCount;
@@ -173,7 +173,22 @@ document.addEventListener("DOMContentLoaded",()=>{
  reg$("#reg-use-gemini")?.addEventListener("change",e=>{const enabled=e.target.checked;const options=reg$("#reg-gemini-options");if(options)options.hidden=!enabled;});
  reg$("#reg-inspect")?.addEventListener("click",regInspect);reg$("#reg-inbox-refresh")?.addEventListener("click",()=>regLoadInbox(1));
  reg$("#reg-inbox-search")?.addEventListener("input",e=>{regInboxQuery=e.target.value.trim();clearTimeout(window.regInboxSearchTimer);window.regInboxSearchTimer=setTimeout(()=>regLoadInbox(1),250);});
- reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});
+ reg$("#reg-inbox-list")?.addEventListener("click",async e=>{
+  const del=e.target.closest("[data-reg-delete]");
+  if(del){
+   const id=Number(del.dataset.regDelete);
+   if(!Number.isInteger(id)||id<1||!confirm("این درخواست و تصویر پیوست‌شده‌اش برای همیشه از صندوق دریافتی حذف شود؟"))return;
+   del.disabled=true;
+   try{
+    await api("registration/inbox/delete",{method:"POST",body:JSON.stringify({id})});
+    if(regSubmissionId===id){regSubmissionId=null;reg$("#reg-form").value="";reg$("#reg-rss").value="";regImageBlob=null;regRemoveLogo();reg$("#reg-review").hidden=true;reg$("#reg-comparison").innerHTML="";}
+    toast("درخواست و فایل پیوست‌شده حذف شد.");
+    await regLoadInbox();
+   }catch(err){toast("حذف درخواست انجام نشد: "+err.message);del.disabled=false;}
+   return;
+  }
+  const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);
+ });
  reg$("#reg-inbox-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-page]");if(b)regLoadInbox(Number(b.dataset.regPage));});
  reg$("#reg-inbox-list")?.addEventListener("change",e=>{const done=e.target.closest("[data-reg-done]");if(done){regSetStatus(Number(done.dataset.regDone),done.checked?"registered":"pending",done);return;}const rejected=e.target.closest("[data-reg-rejected]");if(rejected)regSetStatus(Number(rejected.dataset.regRejected),rejected.checked?"ignored":"pending",rejected);});
  reg$("#reg-rss-detected")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-rss-choice]");if(!b)return;reg$("#reg-rss").value=b.dataset.url;reg$("#reg-rss-detected").textContent="فید انتخاب شد؛ در حال بررسی…";regInspect();});
