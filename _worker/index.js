@@ -38,15 +38,15 @@ function buildRaw({ subject, body, replyTo, to, logoBytes, logoMime, title }) {
     "MIME-Version: 1.0",
     `Content-Type: multipart/mixed; boundary="${boundary}"`,
   ];
-  if (replyTo && /^\\S+@\\S+\\.\\S+$/.test(replyTo)) headers.push(`Reply-To: ${replyTo}`);
-  let raw = headers.join("\\r\\n") + "\\r\\n\\r\\n";
-  raw += `--${boundary}\\r\\nContent-Type: text/plain; charset=UTF-8\\r\\nContent-Transfer-Encoding: base64\\r\\n\\r\\n${wrap(b64utf8((title ? title + "\\n\\n" : "") + body))}\\r\\n`;
+  if (replyTo && /^\S+@\S+\.\S+$/.test(replyTo)) headers.push(`Reply-To: ${replyTo}`);
+  let raw = headers.join("\r\n") + "\r\n\r\n";
+  raw += `--${boundary}\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64utf8((title ? title + "\n\n" : "") + body))}\r\n`;
   if (logoBytes && logoBytes.length) {
     const ext = logoMime === "image/png" ? "png" : logoMime === "image/webp" ? "webp" : "jpg";
     const filename = "persianpod-cover." + ext;
-    raw += `--${boundary}\\r\\nContent-Type: ${logoMime}; name="${filename}"\\r\\nContent-Disposition: attachment; filename="${filename}"\\r\\nContent-Transfer-Encoding: base64\\r\\n\\r\\n${wrap(b64bytes(logoBytes))}\\r\\n`;
+    raw += `--${boundary}\r\nContent-Type: ${logoMime}; name="${filename}"\r\nContent-Disposition: attachment; filename="${filename}"\r\nContent-Transfer-Encoding: base64\r\n\r\n${wrap(b64bytes(logoBytes))}\r\n`;
   }
-  return raw + `--${boundary}--\\r\\n`;
+  return raw + `--${boundary}--\r\n`;
 }
 async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
   const token = clean(env.TELEGRAM_BOT_TOKEN || "");
@@ -69,7 +69,7 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
       console.error("PersianPod Telegram photo delivery failed:", e && e.message ? e.message : e);
     }
   }
-  const fullText = "درخواست جدید ثبت پادکست\\n" + (title || "") + "\\n\\n" + body;
+  const fullText = "درخواست جدید ثبت پادکست\n" + (title || "") + "\n\n" + body;
   try {
     for (let i = 0; i < fullText.length; i += 3900) {
       const response = await fetch(api + "sendMessage", {
