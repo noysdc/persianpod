@@ -289,8 +289,8 @@
       var url = URL.createObjectURL(f), im = new Image();
       im.onload = function () {
         prev.src = url; prev.hidden = false; fn.textContent = f.name;
-        if (im.width < 3000 || im.height < 3000 || im.width !== im.height)
-          msg("نکته: کاور مربع و حداقل ۳۰۰۰×۳۰۰۰ پیکسل بهتر است، ولی می‌توانید همین را بفرستید.");
+        if (im.width < 1000 || im.height < 1000 || im.width > 3000 || im.height > 3000 || im.width !== im.height)
+          msg("نکته: کاور مربع با ابعاد ۱۰۰۰×۱۰۰۰ تا ۳۰۰۰×۳۰۰۰ پیکسل پیشنهاد می‌شود؛ تصویر شما هم ارسال می‌شود.");
       };
       im.src = url; progress();
     });
