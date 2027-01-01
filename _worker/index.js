@@ -121,6 +121,8 @@ export default {
 
       // Verify the live Telegram credentials without exposing the token or chat ID.
       let telegramBotIdentityOk = false;
+      let telegramBotUsername = "";
+      let telegramBotId = null;
       let telegramChatAccessible = false;
       let telegramBotError = "";
       let telegramChatError = "";
@@ -132,6 +134,10 @@ export default {
           const meResponse = await fetch(telegramApi + "getMe");
           const me = await meResponse.json().catch(() => ({}));
           telegramBotIdentityOk = meResponse.ok && me.ok === true && me.result?.is_bot === true;
+          if (telegramBotIdentityOk) {
+            telegramBotUsername = String(me.result?.username || "");
+            telegramBotId = Number.isSafeInteger(me.result?.id) ? me.result.id : null;
+          }
           if (!telegramBotIdentityOk) telegramBotError = String(me.description || (me.ok === true ? "The configured token did not identify a Telegram bot." : ("HTTP " + meResponse.status))).slice(0, 160);
         } catch (e) {
           telegramBotError = String(e && e.message ? e.message : e).slice(0, 160);
@@ -159,6 +165,8 @@ export default {
         telegramConfigured: !!telegramToken,
         telegramChatConfigured: !!telegramChatId,
         telegramBotIdentityOk,
+        telegramBotUsername,
+        telegramBotId,
         telegramChatAccessible,
         telegramBotError,
         telegramChatError
