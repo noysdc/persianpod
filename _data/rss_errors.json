@@ -51,10 +51,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
-  "ahsan-ashrfi": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "http://shamsrumi.com/author/admin3/feed"
-  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -80,7 +76,7 @@
     "rss": "https://loveziba.com/feed/"
   },
   "astad-ali-akbr-rayfi-por": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://i20.ir/fehrest/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%B1%D8%A7%D8%A6%D9%81%DB%8C-%D9%BE%D9%88%D8%B1/feed"
   },
   "atagh-ahia": {
@@ -114,10 +110,6 @@
   "baigani-ha-mdia": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://www.bangeney.ir/category/%D9%85%D8%AF%DB%8C%D8%A7/feed/"
-  },
-  "baigani-ha-padkst-mhndsi-snaia": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "rss": "https://iien.ir/category/podcast/feed/"
   },
   "baigani-ha-sda": {
     "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
@@ -190,6 +182,10 @@
   "dorh-hai-aamozsh-zban-aalmani": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
+  },
+  "dsht": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://ictbank.ir/dashtpodcast/feed/podcast/"
   },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
@@ -344,7 +340,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -371,10 +367,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://drdna.ir/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C/feed/"
   },
-  "mghz-rp": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://www.maqzrap.com/feed/"
-  },
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
@@ -388,12 +380,16 @@
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "ValueError: no items in feed",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mnbr-aintrnti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://abamahdi.ir/category/manbar-internet/feed/"
+  },
+  "moj-airan-bastan": {
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
+    "rss": "https://accvs.com/category/%D9%85%D9%88%D8%AC-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%98%D8%A7%D9%84%D9%87-%D8%BA%D9%84%D8%A7%D9%85%D8%B9%D9%84%DB%8C/feed/"
   },
   "mosighi-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
@@ -410,6 +406,10 @@
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
+  },
+  "ntaij-jst-ojo-brai-hfth-aol-roz-aol": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://zabanbiamooz.com/?feed=rss2&s=%D9%87%D9%81%D8%AA%D9%87+%D8%A7%D9%88%D9%84+%D8%B1%D9%88%D8%B2+%D8%A7%D9%88%D9%84"
   },
   "o-ain-tnha-bazi-jhan-bod": {
     "error": "ValueError: no items in feed",
@@ -478,10 +478,6 @@
   "podcast-farsi-radioalghdir": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "http://radioalqadir.podineh.com/feed.xml"
-  },
-  "podcast-fotbal-lb": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://feed.podkadeh.cloud/podcastxml/footballlab.xml"
   },
   "podcast-gzar": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",

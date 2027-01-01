@@ -19087,7 +19087,7 @@
     "avg_length": 32,
     "episodes": 13,
     "eps_365": 13,
-    "eps_90": 10,
+    "eps_90": 9,
     "first_at": "2026-09-30",
     "first_year": 1405,
     "last": "1405/07/20",
@@ -19165,8 +19165,8 @@
       0,
       0,
       0,
-      3,
-      10,
+      4,
+      9,
       0,
       0
     ],
@@ -26851,8 +26851,8 @@
       5,
       4,
       4,
-      4,
       5,
+      4,
       4
     ],
     "status": "active"
@@ -152573,21 +152573,26 @@
     "status": "stopped"
   },
   "radio-astartap-360": {
-    "avg_gap_days": 12.7,
+    "avg_gap_days": 12.5,
     "avg_length": 6,
-    "episodes": 348,
-    "eps_365": 29,
-    "eps_90": 12,
+    "episodes": 349,
+    "eps_365": 30,
+    "eps_90": 13,
     "first_at": "2019-04-19",
     "first_year": 1398,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T05:30:54Z",
-    "last_link": "https://s3.castbox.fm/77/1f/41/7b34b9403592785973dea24235.mp3",
-    "last_title": "Startup360-Weekly-1405-10-04",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T05:30:27Z",
+    "last_link": "https://s3.castbox.fm/1f/88/2f/543bb0418b929ad35eba701488.mp3",
+    "last_title": "Startup360-Weekly-1405-10-11",
     "max_length": 90,
     "median_length": 5,
     "min_length": 2,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/1f/88/2f/543bb0418b929ad35eba701488.mp3",
+        "at": "2027-01-01T05:30:27Z",
+        "t": "Startup360-Weekly-1405-10-11"
+      },
       {
         "a": "https://s3.castbox.fm/77/1f/41/7b34b9403592785973dea24235.mp3",
         "at": "2026-12-25T05:30:54Z",
@@ -152622,14 +152627,14 @@
         "a": "https://s3.castbox.fm/34/d1/07/cd82ea4011b9d899717ad2e3b3.mp3",
         "at": "2026-11-13T05:30:17Z",
         "t": "05-08-22 خلاصه اخبار هفته"
-      },
-      {
-        "a": "https://s3.castbox.fm/ff/ed/df/c18be14ce0ad5582cf8d1d858a.mp3",
-        "at": "2026-11-06T05:30:11Z",
-        "t": "05-08-15 خلاصه اخبار هفته"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T05:30:27Z",
+        "link": "https://s3.castbox.fm/1f/88/2f/543bb0418b929ad35eba701488.mp3",
+        "title": "Startup360-Weekly-1405-10-11"
+      },
       {
         "at": "2026-12-25T05:30:54Z",
         "link": "https://s3.castbox.fm/77/1f/41/7b34b9403592785973dea24235.mp3",
@@ -152639,11 +152644,6 @@
         "at": "2026-12-18T05:30:56Z",
         "link": "https://s3.castbox.fm/94/0b/2d/bed88545f9a90ca1049fb367af.mp3",
         "title": "Startup360-Weekly-1405-09-27"
-      },
-      {
-        "at": "2026-12-11T05:30:00Z",
-        "link": "https://s3.castbox.fm/2b/56/ef/3fb82e4cdc85767147d8090ae8.mp3",
-        "title": "Startup360-Weekly-1405-09-20"
       }
     ],
     "recent_30d": [
@@ -152651,14 +152651,14 @@
       4,
       0,
       0,
-      0,
-      4,
+      1,
+      3,
       3,
       3,
       2,
       4,
       4,
-      4
+      5
     ],
     "status": "active"
   },
@@ -192683,9 +192683,9 @@
       83,
       105,
       85,
-      77,
+      78,
       72,
-      88
+      87
     ],
     "status": "active"
   },
