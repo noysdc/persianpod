@@ -183,10 +183,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
   },
-  "dsht": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://ictbank.ir/dashtpodcast/feed/podcast/"
-  },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
     "rss": "https://www.pasokhkadeh.ir/category/audio/feed/"
@@ -367,6 +363,10 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://drdna.ir/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C/feed/"
   },
+  "mghz-rp": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.maqzrap.com/feed/"
+  },
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
@@ -380,16 +380,12 @@
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mnbr-aintrnti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://abamahdi.ir/category/manbar-internet/feed/"
-  },
-  "moj-airan-bastan": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://accvs.com/category/%D9%85%D9%88%D8%AC-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%98%D8%A7%D9%84%D9%87-%D8%BA%D9%84%D8%A7%D9%85%D8%B9%D9%84%DB%8C/feed/"
   },
   "mosighi-film": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
@@ -659,10 +655,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/category/%D8%B5%D8%AF%D8%A7%D9%87%D8%A7%DB%8C-%D9%85%D9%86/feed/"
   },
-  "sfrnamh-hai-soti-lst-sknd": {
-    "error": "RuntimeError: RemoteDisconnected: Remote end closed connection without response",
-    "rss": "https://rss.castbox.fm/everest/5e688cc290dd4c7f95f991d6b477c10a.xml"
-  },
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://ronakottawa.com/feed/podcast/travelogue-nasser-khosrow/"
@@ -696,7 +688,7 @@
     "rss": "https://shenoto.net/service/api/feed/Ashura"
   },
   "tranh-ofaii": {
-    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
+    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
