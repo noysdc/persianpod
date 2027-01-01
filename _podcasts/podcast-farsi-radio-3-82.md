@@ -26,10 +26,9 @@ published: true
 پادکست گفت و گو محور فارسی دغدغه های معمولی دو نوجوون 16 ساله ایرونی
 
 ## تازه‌ترین قسمت‌ها
-
-- [چرا سليقه بقيه برات مهمه؟!](https://anchor.fm/sabaasa/episodes/ep-eu6qr4){:target="_blank" rel="noopener"}
-- [اقلیت ها در اسکار، حموم رفتن در کلاس آنلاین و افسردگی نوجوانان در توئیتر!](https://anchor.fm/sabaasa/episodes/ep-et01e5){:target="_blank" rel="noopener"}
-- [جدال یک آنارشیست و یک قانون دوست!](https://anchor.fm/sabaasa/episodes/ep-er7and){:target="_blank" rel="noopener"}
+- [چرا سليقه بقيه برات مهمه؟!](https://podcasters.spotify.com/pod/show/sabaasa/episodes/ep-eu6qr4){:target="_blank" rel="noopener"}
+- [اقلیت ها در اسکار، حموم رفتن در کلاس آنلاین و افسردگی نوجوانان در توئیتر!](https://podcasters.spotify.com/pod/show/sabaasa/episodes/ep-et01e5){:target="_blank" rel="noopener"}
+- [جدال یک آنارشیست و یک قانون دوست!](https://podcasters.spotify.com/pod/show/sabaasa/episodes/ep-er7and){:target="_blank" rel="noopener"}
 
 ---
 

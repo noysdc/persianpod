@@ -26,10 +26,9 @@ published: true
 .هر هفته روایتگر دلخراش ترین جنایت ها و سرگذشت قاتل های بی رحم خواهد بود شبکه های اجتماعی: @PodcastMortal
 
 ## تازه‌ترین قسمت‌ها
-
-- [قسمت شانزدهم - فان مان یی](https://anchor.fm/mortal-podcast/episodes/--e1h9rbe){:target="_blank" rel="noopener"}
-- [قسمت پانزدهم - رابرت مادزلی](https://anchor.fm/mortal-podcast/episodes/--e1funf6){:target="_blank" rel="noopener"}
 - [قسمت چهاردهم - جیمز بولگر](https://podcasters.spotify.com/pod/show/mortal-podcast/episodes/--e1f4hjj){:target="_blank" rel="noopener"}
+- [قسمت سیزدهم - جری برودوس](https://podcasters.spotify.com/pod/show/mortal-podcast/episodes/--e1elcll){:target="_blank" rel="noopener"}
+- [قسمت دوازدهم - لو پنگلی](https://podcasters.spotify.com/pod/show/mortal-podcast/episodes/--e1e9jv1){:target="_blank" rel="noopener"}
 
 ---
 

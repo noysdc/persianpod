@@ -26,10 +26,9 @@ published: true
 جلسات نواندیشی دینی به همت گروهی از دانشجویان، فارغ‌التحصیلان و پژوهشگران ایرانی خارج از کشور
 
 ## تازه‌ترین قسمت‌ها
-
-- [جلسه ۲۷ - مساله شر (۱) - ۲۸ اردیبهشت ۱۳۹۹](https://anchor.fm/sepas/episodes/-------esje78){:target="_blank" rel="noopener"}
-- [جلسه بیست و ششم - مساله دعا - ۷ اردیبهشت ۱۳۹۹](https://anchor.fm/sepas/episodes/------ese956){:target="_blank" rel="noopener"}
-- [جلسه یازدهم - ایضاح سیره عقلا - ۲۱ مرداد ۱۳۹۷](https://anchor.fm/sepas/episodes/-------ese8t2){:target="_blank" rel="noopener"}
+- [جلسه ۲۷ - مساله شر (۱) - ۲۸ اردیبهشت ۱۳۹۹](https://podcasters.spotify.com/pod/show/sepas/episodes/-------esje78){:target="_blank" rel="noopener"}
+- [جلسه بیست و ششم - مساله دعا - ۷ اردیبهشت ۱۳۹۹](https://podcasters.spotify.com/pod/show/sepas/episodes/------ese956){:target="_blank" rel="noopener"}
+- [جلسه یازدهم - ایضاح سیره عقلا - ۲۱ مرداد ۱۳۹۷](https://podcasters.spotify.com/pod/show/sepas/episodes/-------ese8t2){:target="_blank" rel="noopener"}
 
 ---
 

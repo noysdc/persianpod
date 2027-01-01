@@ -26,10 +26,9 @@ published: true
 آنالیز هفتگی مسابقات فوتبال ایران
 
 ## تازه‌ترین قسمت‌ها
-
 - [ويژه نیم‌فصل اول لیگ بیستم - آنالیز تیم‌ها و معرفی تیم منتخب نیم‌فصل](https://podcasters.spotify.com/pod/show/metricastats/episodes/--er6ana){:target="_blank" rel="noopener"}
-- [یحیی در قاب - بررسی مسیر گل‌محمدی تا رسیدن به پرسپولیس و فینال آسیا](https://podcasters.spotify.com/pod/show/metricastats/episodes/--ekou3q){:target="_blank" rel="noopener"}
 - [چشمان بازِ بسته - بررسی لیگ قهرمانان آسیا و اولین لیست اسکوچیچ](https://podcasters.spotify.com/pod/show/metricastats/episodes/--eklqvs){:target="_blank" rel="noopener"}
+- [ا 120 ضربان بر دقیقه - آنالیز دربی و تراکتور-نفت جام‌حذفی](https://podcasters.spotify.com/pod/show/metricastats/episodes/120-----------eioh48){:target="_blank" rel="noopener"}
 
 ---
 

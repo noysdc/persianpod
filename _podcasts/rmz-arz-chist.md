@@ -26,10 +26,9 @@ published: true
 یکی از بازار های مالی نوظهور بازار رمز ارز ها هستند که این امکان را به ما می دهند سرمایه گذاری کوتاه مدت و بلند و مدت خود را روی پروژه های هوشمند متمرکز کنیم و به سمت سرمایه گذاری در دنیای فناوری قدم برداریم. برای شناخت بهتر این بازار با ما همراه باشید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [کریپتوکست قسمت 13 _ سوشیال تریدنیگ](https://anchor.fm/100tahlil/episodes/13-_-e11ftvs){:target="_blank" rel="noopener"}
-- [کرپتوکست قسمت 12 _ تفاوت آی سی او وآی ایی او](https://anchor.fm/100tahlil/episodes/12-_-e11ft5g){:target="_blank" rel="noopener"}
-- [کریپتوکست قسمت 11 _ صرافی های ایرانی ارز دیجیتال](https://anchor.fm/100tahlil/episodes/11-_-e11fsjh){:target="_blank" rel="noopener"}
+- [کریپتوکست قسمت 13 _ سوشیال تریدنیگ](https://podcasters.spotify.com/pod/show/100tahlil/episodes/13-_-e11ftvs){:target="_blank" rel="noopener"}
+- [کرپتوکست قسمت 12 _ تفاوت آی سی او وآی ایی او](https://podcasters.spotify.com/pod/show/100tahlil/episodes/12-_-e11ft5g){:target="_blank" rel="noopener"}
+- [کریپتوکست قسمت 11 _ صرافی های ایرانی ارز دیجیتال](https://podcasters.spotify.com/pod/show/100tahlil/episodes/11-_-e11fsjh){:target="_blank" rel="noopener"}
 
 ---
 

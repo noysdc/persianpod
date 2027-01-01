@@ -26,10 +26,9 @@ published: true
 In this podcast, we share stories about life in the lush lands of Africa, along with funny moments and adventures from our travels. We sit down with our lovely guests to talk about their memories and experiences, giving us a chance to see the world through their unique perspectives. White Giraffe is our starting point for this podcast journey from Nairobi. Get in touch with the White Giraffe Podcast: 📧 zarafesefid@gmail.com تو این پادکست براتون از زندگی تو سرزمین سرسبز افریقا و همچنین اتفاقا و داستانای بامزه ای که تو سفرای مختلف برامون افتاده حرف میزنیم. با مهمونای دوست داشتنیمون درباره خاطرات و تجربیات مختلفشون گپ میزنیم تا دنیای متفاوتی رو از نگاهشون ببینیم. زرافه سفید بهونه ایه برای شروع پادکستمون از نایروبی. ارتباط با پادکست زرافه سفید: 📧 zarafesefid@gmail.com
 
 ## تازه‌ترین قسمت‌ها
-
-- EP14. ZarafeSefid | Re-Union
-- EP13. ZarafeSefid | گلچین نوروزی آفریقا
-- EP12. ZarafeSefid | جولون در کنیا
+- [EP14. ZarafeSefid | Re-Union](https://s3.castbox.fm/ea/fb/1d/9dbb494b429fc01eb4f725b64f.mp3){:target="_blank" rel="noopener"}
+- [EP13. ZarafeSefid | گلچین نوروزی آفریقا](https://s3.castbox.fm/e3/f9/11/0896ef45afb1faebeff2c317c4.mp3){:target="_blank" rel="noopener"}
+- [EP12. ZarafeSefid | جولون در کنیا](https://s3.castbox.fm/8b/f1/43/46cbbb4189a77d429306366807.mp3){:target="_blank" rel="noopener"}
 
 ---
 

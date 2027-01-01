@@ -26,10 +26,9 @@ published: true
 دست به دست میشه! آهنگ هایی که می شنویم، ترانه هایی که گوش میدیم، کاور هایی که می بینیم، حتی همین پادکست! پس باید دقت کنیم چی می شنویم! چی گوش میدیم! چی می بینیم! حواسمون باشه چی رو دست به دست می کنیم :) روایت: مسترچک نویسنده بخش فانچک: سوگند عکاسی و تیزر: ساره مارو در اینستاگرام پیدا می کنید checktunes اگه حس خوبی گرفتی از این پادکست دست به دست کن بین دوستات
 
 ## تازه‌ترین قسمت‌ها
-
-- [پادکست چک تونز قسمت سیزدهم : قفلی | دو تا بلیط](https://podcasters.spotify.com/pod/show/checktunes/episodes/ep-e101cnv){:target="_blank" rel="noopener"}
-- [پادکست چک تونز قسمت دوازدهم : قفلی | ده ده نه نه](https://podcasters.spotify.com/pod/show/checktunes/episodes/ep-eoc6ff){:target="_blank" rel="noopener"}
 - [پادکست چک تونز قسمت یازدهم : قفلی | نیم فصل](https://podcasters.spotify.com/pod/show/checktunes/episodes/ep-en389g){:target="_blank" rel="noopener"}
+- [پادکست چک تونز قسمت دهم : قفلی | فصل پاییز](https://podcasters.spotify.com/pod/show/checktunes/episodes/ep-ek58j8){:target="_blank" rel="noopener"}
+- [پادکست چک تونز قسمت هفتم : قفلی | یه آهنگ خاص](https://podcasters.spotify.com/pod/show/checktunes/episodes/ep-ef05tt){:target="_blank" rel="noopener"}
 
 ---
 

@@ -27,10 +27,9 @@ published: true
 جهنمی در کار نیست همه شیاطین همین جا هستند – ردیو، پادکست کانون هواداران منچستریونایتد
 
 ## تازه‌ترین قسمت‌ها
-
-- [9.1-در مسیرِ رالف](https://anchor.fm/manutd-ir/episodes/9-1--e1c9um5){:target="_blank" rel="noopener"}
-- [8.1-برگشت با رالف راننیک](https://anchor.fm/manutd-ir/episodes/8-1--e1bs8h5){:target="_blank" rel="noopener"}
-- [7.1-این داستان: مساوی های دنباله دار](https://anchor.fm/manutd-ir/episodes/7-1--e18i80n){:target="_blank" rel="noopener"}
+- [9.1-در مسیرِ رالف](https://podcasters.spotify.com/pod/show/manutd-ir/episodes/9-1--e1c9um5){:target="_blank" rel="noopener"}
+- [8.1-برگشت با رالف راننیک](https://podcasters.spotify.com/pod/show/manutd-ir/episodes/8-1--e1bs8h5){:target="_blank" rel="noopener"}
+- [5-1.از لیتون بینز تا مارک نوبل](https://podcasters.spotify.com/pod/show/manutd-ir/episodes/5-1-e17mlus){:target="_blank" rel="noopener"}
 
 ---
 

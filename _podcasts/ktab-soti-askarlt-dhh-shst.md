@@ -25,10 +25,9 @@ published: true
 مجموعه اشعار ، اثر سجاد افشاریان 💫🌌 (این کتاب با اجازه آقای افشاریان به صورت پادکست منتشر میشه)
 
 ## تازه‌ترین قسمت‌ها
-
-- [دوازده](https://anchor.fm/ladan9/episodes/ep-e1f2rjg){:target="_blank" rel="noopener"}
-- [یازده](https://anchor.fm/ladan9/episodes/ep-e1emgh4){:target="_blank" rel="noopener"}
-- [دَه](https://anchor.fm/ladan9/episodes/ep-e1ekdsf){:target="_blank" rel="noopener"}
+- [دوازده](https://podcasters.spotify.com/pod/show/ladan9/episodes/ep-e1f2rjg){:target="_blank" rel="noopener"}
+- [یازده](https://podcasters.spotify.com/pod/show/ladan9/episodes/ep-e1emgh4){:target="_blank" rel="noopener"}
+- [دَه](https://podcasters.spotify.com/pod/show/ladan9/episodes/ep-e1ekdsf){:target="_blank" rel="noopener"}
 
 ---
 

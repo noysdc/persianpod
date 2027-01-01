@@ -27,10 +27,9 @@ published: true
 هدف ما از فصل اول استتسفون گپ و گفتی دوستانه با چند تن از اساتید و محصلین در رشته پزشکیه. در استتسفون میخوایم که گریزی کوتاه به هر موضوعی که یک محصل در رشته پزشکی نیاز داره درباره اون ها اطلاعاتی داشته باشه، بزنیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [اپیزود دوازده فصل اول-Stethosphone](https://anchor.fm/alvand-naser-ghandi/episodes/-Stethosphone-esg112){:target="_blank" rel="noopener"}
-- [اپیزود یازده فصل اول-Stethosphone](https://anchor.fm/alvand-naser-ghandi/episodes/-Stethosphone-eq1e2m){:target="_blank" rel="noopener"}
-- [اپیزود ده فصل اول-Stethosphone](https://anchor.fm/alvand-naser-ghandi/episodes/-Stethosphone-epc89s){:target="_blank" rel="noopener"}
+- [اپیزود دوازده فصل اول-Stethosphone](https://podcasters.spotify.com/pod/show/alvand-naser-ghandi/episodes/-Stethosphone-esg112){:target="_blank" rel="noopener"}
+- [اپیزود یازده فصل اول-Stethosphone](https://podcasters.spotify.com/pod/show/alvand-naser-ghandi/episodes/-Stethosphone-eq1e2m){:target="_blank" rel="noopener"}
+- [اپیزود ده فصل اول-Stethosphone](https://podcasters.spotify.com/pod/show/alvand-naser-ghandi/episodes/-Stethosphone-epc89s){:target="_blank" rel="noopener"}
 
 ---
 

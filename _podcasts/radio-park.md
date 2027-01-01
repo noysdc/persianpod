@@ -27,7 +27,6 @@ published: true
 مجله ی رادیویی پارک صدایی در جهان تصویر
 
 ## تازه‌ترین قسمت‌ها
-
 - [رادیو پارک - به جان دوست](https://shenoto.com/album/podcast/112310/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%BE%D8%A7%D8%B1%DA%A9%20-%20%D8%A8%D9%87%20%D8%AC%D8%A7%D9%86%20%D8%AF%D9%88%D8%B3%D8%AA){:target="_blank" rel="noopener"}
 - [رادیو پارک - جان مفت و جنگ گران](https://shenoto.com/album/podcast/103787/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%BE%D8%A7%D8%B1%DA%A9%20-%20%D8%AC%D8%A7%D9%86%20%D9%85%D9%81%D8%AA%20%D9%88%20%D8%AC%D9%86%DA%AF%20%DA%AF%D8%B1%D8%A7%D9%86){:target="_blank" rel="noopener"}
 - [رادیو پارک - آیا برای کسی فرقی می کند؟](https://shenoto.com/album/podcast/141164/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88%20%D9%BE%D8%A7%D8%B1%DA%A9%20-%20%D8%A2%DB%8C%D8%A7%20%D8%A8%D8%B1%D8%A7%DB%8C%20%DA%A9%D8%B3%DB%8C%20%D9%81%D8%B1%D9%82%DB%8C%20%D9%85%DB%8C%20%DA%A9%D9%86%D8%AF%D8%9F){:target="_blank" rel="noopener"}

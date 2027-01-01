@@ -27,10 +27,9 @@ published: true
 در ساعت یازده شب چهارشنبه آن هفته جن در آقای مودت حلول کرد گروه تصور https://www.instagram.com/Tasavor.official ما را در یوتیوب، اسپاتیفای، اینستاگرام، کست‌باکس و سایر پلتفرم‌های معتبر انتشار پادکست، دنبال کنید تهیه‌کننده و کارگردان: حمیدرضا فریعقوبی Director: Hamidreza Faryaghoobi نویسنده: بهرام صادقی Author: Bahram Sadeghi موسیقی: کسری اسکندری Music and Production: Kasra Eskandari Logo: Farid Nami لوگو: فرید نامی تولید ویدیو و محتوای اینستاگرام: امیرعطا فریعقوبی Video production and Instagram content producer: Amirata Faryaghoobi
 
 ## تازه‌ترین قسمت‌ها
-
-- ملکوت - قسمت آخر (دوازدهم)
-- ملکوت - قسمت یازدهم
-- ملکوت - قسمت دهم
+- [ملکوت بهرام صادقی - قسمت آخر (دوازدهم)](https://youtube.com/@hamidrezafaryaghoobi?si=LcrJpWGW8fslZOeG){:target="_blank" rel="noopener"}
+- [ملکوت بهرام صادقی - قسمت یازدهم](https://youtube.com/@hamidrezafaryaghoobi?si=LcrJpWGW8fslZOeG){:target="_blank" rel="noopener"}
+- [ملکوت بهرام صادقی - قسمت دهم](https://youtube.com/@hamidrezafaryaghoobi?si=LcrJpWGW8fslZOeG){:target="_blank" rel="noopener"}
 
 ---
 

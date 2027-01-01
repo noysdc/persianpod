@@ -26,10 +26,9 @@ published: true
 پادکست فارسی کاریز. هر اپیزود در مورد یک کتاب و داستان هست, البته نه خلاصه کتاب یا روایت و بازخوانی صوتی اون بلکه ورود به فضا و دنیاهای مرتبط به کتاب. چه کتاب را خوانده باشید و چه نخوانده باشید, اطلاعاتی در هر اپیزود هست که به صورت مستقل شنیدنی هستن.
 
 ## تازه‌ترین قسمت‌ها
-
 - [۱۷. تاملات اثر مارکوس اورلیوس](https://podcasters.spotify.com/pod/show/kariz/episodes/ep-e1cc04v){:target="_blank" rel="noopener"}
 - [۱۶. درس آن روزی که سر کلاس غایب بودی](https://podcasters.spotify.com/pod/show/kariz/episodes/ep-e1ahunq){:target="_blank" rel="noopener"}
-- [۱۵. سرچشمه اثر آین رند و بایوشاک](https://podcasters.spotify.com/pod/show/kariz/episodes/ep-e17ar47){:target="_blank" rel="noopener"}
+- [۱۴. کاریکلماتور اثر پرویز شاپور](https://podcasters.spotify.com/pod/show/kariz/episodes/ep-e13i32c){:target="_blank" rel="noopener"}
 
 ---
 

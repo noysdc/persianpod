@@ -26,10 +26,9 @@ published: true
 اویستات اولین خودخوان آیلتس به زبان فارسیه که تمامی مطالب آموزشی آیلتس رو به صورت رایگان در اختیارتون میگذاره.
 
 ## تازه‌ترین قسمت‌ها
-
-- [چطور رایتینگ بی نقص بنویسی؟(ساختار رایتینگ تسک دو آیلتس) اویستات | How to write the perfect writing?](https://anchor.fm/avisttat/episodes/How-to-write-the-perfect-writing-e18ejot){:target="_blank" rel="noopener"}
-- [پنج اشتباه رایتینگ؟؟ (انواع سوالات رایتینگ آیلتس) اویستات | IELTS WRITING Question Types](https://anchor.fm/avisttat/episodes/IELTS-WRITING-Question-Types-e18ehm9){:target="_blank" rel="noopener"}
-- [رایتینگ آکادمیت (نکات تسک دو رایتینگ آیلتس) اویستات | IELTS ACADEMIC WRITING TASK 2](https://anchor.fm/avisttat/episodes/IELTS-ACADEMIC-WRITING-TASK-2-e18ehe4){:target="_blank" rel="noopener"}
+- [چطور رایتینگ بی نقص بنویسی؟(ساختار رایتینگ تسک دو آیلتس) اویستات | How to write the perfect writing?](https://podcasters.spotify.com/pod/show/avisttat/episodes/How-to-write-the-perfect-writing-e18ejot){:target="_blank" rel="noopener"}
+- [پنج اشتباه رایتینگ؟؟ (انواع سوالات رایتینگ آیلتس) اویستات | IELTS WRITING Question Types](https://podcasters.spotify.com/pod/show/avisttat/episodes/IELTS-WRITING-Question-Types-e18ehm9){:target="_blank" rel="noopener"}
+- [رایتینگ آکادمیت (نکات تسک دو رایتینگ آیلتس) اویستات | IELTS ACADEMIC WRITING TASK 2](https://podcasters.spotify.com/pod/show/avisttat/episodes/IELTS-ACADEMIC-WRITING-TASK-2-e18ehe4){:target="_blank" rel="noopener"}
 
 ---
 
