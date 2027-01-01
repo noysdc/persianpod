@@ -359,10 +359,6 @@
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://drdna.ir/category/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C/feed/"
   },
-  "mghz-rp": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://www.maqzrap.com/feed/"
-  },
   "mhbobalishah": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
@@ -376,7 +372,7 @@
     "rss": "https://tehranpodcast.ir/category/dehkademehrehsan/feed/"
   },
   "mjmoah-ha": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "ValueError: no items in feed",
     "rss": "https://www.maqzrap.com/albums/feed/"
   },
   "mnbr-aintrnti": {
@@ -394,6 +390,10 @@
   "mzhbi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.mihanfal.com/category/%D8%A2%D8%B1%D8%B4%DB%8C%D9%88-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C/%D9%85%D8%B0%D9%87%D8%A8%DB%8C/feed"
+  },
+  "nh-tfsir-dr-mord-hzb-kmonist": {
+    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
+    "rss": "https://stateofmankind.net/nahtafsirpdf.xml"
   },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -478,6 +478,14 @@
   "podcast-khonh-tkoni": {
     "error": "ValueError: no items in feed",
     "rss": "https://feeds.buzzsprout.com/1812920.rss"
+  },
+  "podcast-khoshfkri": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://www.khoshfekri.com/feed/podcast/"
+  },
+  "podcast-kolh-grd-kooleh-gard": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://blog.shab.ir/feed/podcast/"
   },
   "podcast-lkht-oaor": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -684,7 +692,7 @@
     "rss": "https://shenoto.net/service/api/feed/Ashura"
   },
   "tranh-ofaii": {
-    "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
