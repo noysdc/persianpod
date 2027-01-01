@@ -242,6 +242,8 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-segment.active{border-color:var(--accent);box-shadow:0 0 0 1px rgba(255,242,0,.18)}
 .noys-segment.invalid{border-color:var(--danger)}
 .noys-segment-note{margin:8px 0;color:var(--muted);font-size:11px}
+#noys-segment-pagination{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}
+#noys-segment-pagination .page-info{color:var(--muted);font-size:12px;min-width:150px;text-align:center}
 .noys-timeline{display:flex;gap:2px;height:18px;overflow:hidden;border-radius:8px;background:var(--input-bg);margin:12px 0}
 .noys-timeline button{min-width:2px!important;padding:0!important;border-radius:3px!important;background:rgba(255,242,0,.55)!important;border:0!important;height:18px}
 .noys-timeline button:hover{background:var(--accent)!important}
@@ -357,6 +359,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <p class="noys-segment-note">متن هر قطعه و زمان شروع/پایان را می‌توانی جداگانه اصلاح کنی. دکمه پخش، صوت را از همان نقطه اجرا می‌کند. اگر متن کلی را تغییر بدهی، با «بازسازی از متن» آن را دوباره بین زمان‌بندی‌های موجود تقسیم کن.</p>
   <div id="noys-timeline" class="noys-timeline" aria-label="خط زمان قطعات زیرنویس"></div>
+  <div id="noys-segment-pagination" aria-label="صفحه‌بندی قطعات زیرنویس"></div>
   <div id="noys-segments"></div>
 </section>
 
@@ -513,6 +516,9 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     let textWasEdited = false;
     let segmentWasEdited = false;
     let directTextEdit = false;
+    // Render a limited page at a time to keep long transcripts responsive.
+    let segmentPage = 0;
+    const segmentPageSize = 40;
     const player = $('player');
 
     function words() {
@@ -606,7 +612,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     }
     function renderSegments() {
       const host=$('noys-segments'); host.innerHTML='';
-      editedSegments.forEach((seg,i)=>{
+      const total=editedSegments.length;
+      const pageCount=Math.max(1,Math.ceil(total/segmentPageSize));
+      segmentPage=Math.min(Math.max(0,segmentPage),pageCount-1);
+      const first=segmentPage*segmentPageSize;
+      const visible=editedSegments.slice(first,first+segmentPageSize);
+      visible.forEach((seg,localIndex)=>{
+        const i=first+localIndex;
         const row=document.createElement('div'); row.className='noys-segment'; row.dataset.index=i;
         const index=document.createElement('div'); index.className='seg-index'; index.textContent=`قطعه ${i+1} از ${editedSegments.length}`;
         const txt=document.createElement('textarea'); txt.value=seg.text; txt.setAttribute('aria-label',`متن قطعه ${i+1}`);
@@ -637,7 +649,19 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         actions.append(play,split,merge,remove);
         row.append(index,txt,start,end,actions); host.appendChild(row);
       });
-      $('noys-segment-count').textContent=editedSegments.length?`${editedSegments.length} قطعه زیرنویس`:'هنوز قطعه‌ای ساخته نشده است.';
+      $('noys-segment-count').textContent=total?`${total} قطعه زیرنویس`:'هنوز قطعه‌ای ساخته نشده است.';
+      const pager=$('noys-segment-pagination'); pager.innerHTML='';
+      if(pageCount>1){
+        const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
+        prev.addEventListener('click',()=>{segmentPage--;renderSegments();});
+        const info=document.createElement('span'); info.className='page-info';
+        info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} قطعه · صفحه ${segmentPage+1} از ${pageCount}`;
+        const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
+        next.addEventListener('click',()=>{segmentPage++;renderSegments();});
+        pager.append(prev,info,next);
+      } else if(total){
+        const info=document.createElement('span'); info.className='page-info'; info.textContent=`نمایش همهٔ ${total} قطعه`; pager.append(info);
+      }
       renderTimeline(); updateButtons();
     }
     function seekTo(seconds) {
@@ -658,6 +682,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         if(!textWasEdited&&!segmentWasEdited){
           baseSegments=makeBaseSegments(ws);
           editedSegments=distributeText(transcript(),baseSegments);
+          segmentPage=0;
           fa.value=transcript();
           renderSegments();
         }
@@ -665,7 +690,11 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       updateButtons();
     }
     fa.addEventListener('input',()=>{fa.dataset.edited='1';textWasEdited=true;directTextEdit=true;});
-    new MutationObserver(refresh).observe(out,{childList:true,subtree:true,characterData:true});
+    let refreshTimer = null;
+    new MutationObserver(()=>{
+      clearTimeout(refreshTimer);
+      refreshTimer=setTimeout(refresh,180);
+    }).observe(out,{childList:true,subtree:true,characterData:true});
 
     $('noys-rebuild-segments').onclick=()=>{
       if(!baseSegments.length)return;
