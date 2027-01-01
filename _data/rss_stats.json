@@ -40615,9 +40615,9 @@
   },
   "doichh-olh-farsi": {
     "avg_gap_days": 0.2,
-    "episodes": 19,
-    "eps_365": 19,
-    "eps_90": 19,
+    "episodes": 17,
+    "eps_365": 17,
+    "eps_90": 17,
     "first_at": "2026-12-27",
     "first_year": 1405,
     "last": "1405/10/11",
@@ -40653,7 +40653,7 @@
       0,
       0,
       0,
-      19
+      17
     ],
     "status": "active"
   },
@@ -46645,8 +46645,8 @@
       }
     ],
     "recent_30d": [
-      7,
       8,
+      7,
       0,
       0,
       0,
@@ -56015,10 +56015,10 @@
     "status": "active"
   },
   "gs": {
-    "avg_gap_days": 1.1,
+    "avg_gap_days": 1.0,
     "avg_length": 6,
     "episodes": 30,
-    "eps_365": 8,
+    "eps_365": 7,
     "eps_90": 0,
     "first_at": "2025-11-26",
     "first_year": 1404,
@@ -124475,21 +124475,27 @@
     "status": "active"
   },
   "podcast-farsi-garsh": {
-    "avg_gap_days": 10.0,
-    "avg_length": 41,
-    "episodes": 47,
-    "eps_365": 2,
-    "eps_90": 2,
+    "avg_gap_days": 14.5,
+    "avg_length": 42,
+    "episodes": 48,
+    "eps_365": 3,
+    "eps_90": 3,
     "first_at": "2019-07-17",
     "first_year": 1398,
-    "last": "1405/09/23",
-    "last_at": "2026-12-14T04:06:12Z",
-    "last_link": "https://s3.castbox.fm/c3/ed/b9/8d0e634845bd806a0f5ad58b1d.mp3",
-    "last_title": "آخرین روزهای لطفعلی خان زند | نوار دوم - راوی: یاسر یسنا",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T09:31:04Z",
+    "last_link": "https://s3.castbox.fm/e6/05/00/3e513446eaa5ef5a9c6fe2b9ad.mp3",
+    "last_title": "آخرین روزهای لطفعلی خان زند | نوار سوم - راوی: یاسر یسنا",
     "max_length": 63,
-    "median_length": 36,
+    "median_length": 37,
     "min_length": 13,
     "play": [
+      {
+        "a": "https://s3.castbox.fm/e6/05/00/3e513446eaa5ef5a9c6fe2b9ad.mp3",
+        "at": "2027-01-01T09:31:04Z",
+        "i": "https://s3.castbox.fm/b5/a2/a5/585c8f49d99cdb6437afc7cc45.jpg",
+        "t": "آخرین روزهای لطفعلی خان زند | نوار سوم - راوی: یاسر یسنا"
+      },
       {
         "a": "https://s3.castbox.fm/c3/ed/b9/8d0e634845bd806a0f5ad58b1d.mp3",
         "at": "2026-12-14T04:06:12Z",
@@ -124531,15 +124537,15 @@
         "at": "2025-09-27T12:51:35Z",
         "i": "https://s3.castbox.fm/65/c0/59/68433245f7a6221dd18c380bd4.jpg",
         "t": "نوار ۴۱ | غبار در تهران، کابوس در لندن!"
-      },
-      {
-        "a": "https://s3.castbox.fm/ca/cc/ac/3c0d9d495591f08ac516e3b0f3.mp3",
-        "at": "2024-08-07T15:25:27Z",
-        "i": "https://s3.castbox.fm/27/4e/70/b8e568417490917fc18deff0dc.jpg",
-        "t": "نوار ۴۰ | به‌خاطر یک لقمه نان! | دعوای قوام السلطنه و محمدرضاشاه پهلوی"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T09:31:04Z",
+        "i": "https://s3.castbox.fm/b5/a2/a5/585c8f49d99cdb6437afc7cc45.jpg",
+        "link": "https://s3.castbox.fm/e6/05/00/3e513446eaa5ef5a9c6fe2b9ad.mp3",
+        "title": "آخرین روزهای لطفعلی خان زند | نوار سوم - راوی: یاسر یسنا"
+      },
       {
         "at": "2026-12-14T04:06:12Z",
         "i": "https://s3.castbox.fm/8c/45/f2/e9ab454f80906fbbc9fdd54a7e.jpg",
@@ -124551,12 +124557,6 @@
         "i": "https://s3.castbox.fm/0d/81/aa/55c80e454fa38d9ba5f1cdab99.jpg",
         "link": "https://s3.castbox.fm/34/d5/24/51084d458aa96ced51fa54ce70.mp3",
         "title": "آخرین روزهای لطفعلی خان زند | نوار یکم - راوی: یاسر یسنا"
-      },
-      {
-        "at": "2025-09-27T12:54:50Z",
-        "i": "https://s3.castbox.fm/08/52/9b/97e93740c28a53013cd67e5b33.jpg",
-        "link": "https://s3.castbox.fm/c9/19/43/da53c44e338c105fe6c27db0eb.mp3",
-        "title": "نوار ۴۵ | شکارِ مادرِ شاه | ماجرای پیشنهاد امیرکبیر به ناصرالدین شاه"
       }
     ],
     "recent_30d": [
@@ -124571,7 +124571,7 @@
       0,
       0,
       0,
-      2
+      3
     ],
     "status": "active"
   },
@@ -192603,7 +192603,7 @@
     "avg_gap_days": 0.5,
     "avg_length": 10,
     "episodes": 4396,
-    "eps_365": 740,
+    "eps_365": 739,
     "eps_90": 237,
     "first_at": "2023-09-13",
     "first_year": 1402,
@@ -192674,8 +192674,8 @@
       }
     ],
     "recent_30d": [
-      26,
-      90,
+      27,
+      89,
       0,
       0,
       8,
