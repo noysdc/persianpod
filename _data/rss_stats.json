@@ -79718,7 +79718,7 @@
     "avg_gap_days": 0.6,
     "avg_length": 22,
     "episodes": 808,
-    "eps_365": 571,
+    "eps_365": 570,
     "eps_90": 236,
     "first_at": "2025-10-22",
     "first_year": 1404,
@@ -114263,8 +114263,8 @@
       5,
       6,
       4,
-      4,
       5,
+      4,
       5,
       3,
       2,
@@ -144613,8 +144613,8 @@
       10,
       9,
       11,
-      4,
-      2,
+      5,
+      1,
       0,
       1,
       1,
@@ -156114,20 +156114,27 @@
     "status": "stopped"
   },
   "radio-bi-nzmi": {
-    "avg_length": 47,
-    "episodes": 15,
-    "eps_365": 1,
-    "eps_90": 1,
+    "avg_gap_days": 9.0,
+    "avg_length": 45,
+    "episodes": 16,
+    "eps_365": 2,
+    "eps_90": 2,
     "first_at": "2021-10-22",
     "first_year": 1400,
-    "last": "1405/10/01",
-    "last_at": "2026-12-22T21:14:00Z",
-    "last_link": "https://shows.acast.com/radionazmi/episodes/6b2ae8199c7c2acf2412e8ee",
-    "last_title": "تهران - دو کوچه آن‌طرف‌تر",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T17:19:21Z",
+    "last_link": "https://shows.acast.com/radionazmi/episodes/6b37e0174d9b885ae3c707b0",
+    "last_title": "ساعت شمس‌العماره | داستان صوتی",
     "max_length": 97,
-    "median_length": 43,
+    "median_length": 42,
     "min_length": 8,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/624997bb4695030012e2202d/e/6b37e0174d9b885ae3c707b0/media.mp3",
+        "at": "2027-01-01T17:19:21Z",
+        "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1798823922570-a1e3398f-ec1c-49bd-9e9f-3c7dd2aa3449.jpeg",
+        "t": "ساعت شمس‌العماره | داستان صوتی"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/624997bb4695030012e2202d/e/6b2ae8199c7c2acf2412e8ee/media.mp3",
         "at": "2026-12-22T21:14:00Z",
@@ -156169,15 +156176,15 @@
         "at": "2022-04-20T12:25:10Z",
         "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1650457031301-7130bcbdafd9350046c06bf171cc3178.jpeg",
         "t": "قسمت دوازدهم - از تئاتر پارس تا تئاتر شهر"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/624997bb4695030012e2202d/e/26114fed-c83a-4d87-aba7-a1268bfc83c6/media.mp3",
-        "at": "2022-03-23T15:02:11Z",
-        "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/624997c01476da0013ec166b.jpg",
-        "t": "قسمت یازدهم - از پله نوروزخان تا بهار (ویژه سال نو)"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T17:19:21Z",
+        "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1798823922570-a1e3398f-ec1c-49bd-9e9f-3c7dd2aa3449.jpeg",
+        "link": "https://shows.acast.com/radionazmi/episodes/6b37e0174d9b885ae3c707b0",
+        "title": "ساعت شمس‌العماره | داستان صوتی"
+      },
       {
         "at": "2026-12-22T21:14:00Z",
         "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1797974009605-557fbb8e-473e-4000-a7cb-a34d63cf5395.jpeg",
@@ -156189,12 +156196,6 @@
         "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1686079343262-85a6021f2542db7554eb2cab688880b3.jpeg",
         "link": "https://shows.acast.com/radionazmi/episodes/647f882baa1f1000115f73ae",
         "title": "قسمت هفدهم - از امجدیه تا شیرودی"
-      },
-      {
-        "at": "2022-09-05T08:38:36Z",
-        "i": "https://assets.pippa.io/shows/624997bb4695030012e2202d/1662367026798-f7ebcb8c18a8ca1ac1a6c66f4d27c02b.jpeg",
-        "link": "https://shows.acast.com/radionazmi/episodes/6315b58c3c385a0011039d4a",
-        "title": "قسمت شانزدهم - از قصر شاه تا زندان"
       }
     ],
     "recent_30d": [
@@ -156209,7 +156210,7 @@
       0,
       0,
       0,
-      1
+      2
     ],
     "status": "active"
   },
@@ -196917,8 +196918,8 @@
       0,
       0,
       0,
-      2,
-      5,
+      3,
+      4,
       4,
       4,
       5,
