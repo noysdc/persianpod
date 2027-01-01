@@ -13,11 +13,11 @@ async function regLoadInbox(page=regInboxPage){
   const d=await api("registration/inbox?page="+regInboxPage+"&pageSize=30&q="+encodeURIComponent(regInboxQuery));
   const items=d.items||[];
   box.innerHTML=items.length?items.map(x=>{
-   const done=x.status==="registered";
+   const done=x.status==="registered",rejected=x.status==="ignored";
    return '<div class="stat"><div class="row" style="justify-content:space-between"><b>'+esc(x.title||("درخواست شماره "+x.id))+'</b><span class="muted">'+esc(new Date(x.received_at).toLocaleString("fa-IR"))+'</span></div>'+
    (x.logo_bytes?'<img src="/api/registration/inbox/logo?id='+x.id+'" alt="لوگوی پیوست‌شده" loading="lazy" style="width:76px;height:76px;object-fit:contain;border:1px solid var(--pp-line);border-radius:10px;margin:8px 0">':'')+
-   '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"بایگانی‌شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+(x.source?" · منبع: "+esc(x.source):"")+(x.notes?" · یادداشت: "+esc(x.notes):"")+'</p>'+
-   '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><button class="btn" type="button" data-reg-note="'+x.id+'">یادداشت داخلی</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label></div></div>';
+   '<p class="muted">'+esc(x.rss||"بدون RSS")+'</p><p class="muted">وضعیت: <span data-reg-status="'+x.id+'">'+esc(({pending:"در انتظار بررسی",processing:"در حال بررسی",registered:"ثبت‌شده",ignored:"رد شده"})[x.status]||x.status)+'</span> · '+(x.logo_bytes?"دارای لوگو":"بدون لوگو")+(x.source?" · منبع: "+esc(x.source):"")+(x.notes?" · یادداشت: "+esc(x.notes):"")+'</p>'+
+   '<div class="row" style="justify-content:space-between"><button class="btn primary" type="button" data-reg-select="'+x.id+'">مشاهده و بررسی درخواست</button><button class="btn" type="button" data-reg-note="'+x.id+'">یادداشت داخلی</button><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-done="'+x.id+'" '+(done?"checked":"")+' style="accent-color:var(--pp-accent);width:18px;height:18px"> ساخته شده</label><label class="row" style="gap:7px;cursor:pointer"><input type="checkbox" data-reg-rejected="'+x.id+'" '+(rejected?"checked":"")+' style="accent-color:var(--pp-danger,#c44);width:18px;height:18px"> رد شده</label></div></div>';
   }).join(""):'<p class="muted">درخواستی با این جست‌وجو پیدا نشد.</p>';
   const doneCount=items.filter(x=>x.status==="registered").length;
   reg$("#reg-inbox-status").textContent="نمایش "+items.length+" مورد از "+(d.total||0)+" درخواست · صفحه "+(d.page||1)+" از "+(d.pages||1)+" · ساخته‌شده در این صفحه: "+doneCount;
@@ -25,15 +25,12 @@ async function regLoadInbox(page=regInboxPage){
   if(pager)pager.innerHTML='<button class="btn" type="button" data-reg-page="'+Math.max(1,(d.page||1)-1)+'" '+((d.page||1)<=1?"disabled":"")+'>قبلی</button><span class="muted">صفحه '+(d.page||1)+' / '+(d.pages||1)+'</span><button class="btn" type="button" data-reg-page="'+Math.min(d.pages||1,(d.page||1)+1)+'" '+((d.page||1)>=(d.pages||1)?"disabled":"")+'>بعدی</button>';
  }catch(e){box.innerHTML='<p class="muted">دریافت فهرست ممکن نشد: '+esc(e.message)+'</p>';reg$("#reg-inbox-status").textContent="";}
 }
-async function regSetDone(id,done,control){
+async function regSetStatus(id,status,control){
  control.disabled=true;
  try{
-  const status=done?"registered":"pending";
   await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status})});
-  const label=reg$('[data-reg-status="'+id+'"]');
-  if(label)label.textContent=done?"ثبت‌شده":"در انتظار بررسی";
   await regLoadInbox();
- }catch(e){control.checked=!done;toast("ذخیره وضعیت انجام نشد: "+e.message);}
+ }catch(e){control.checked=!control.checked;toast("ذخیره وضعیت انجام نشد: "+e.message);}
  finally{control.disabled=false;}
 }
 async function regSelectSubmission(id){try{const d=await api("registration/inbox/item?id="+encodeURIComponent(id));const x=d.item;regSubmissionId=x.id;reg$("#reg-review").hidden=true;reg$("#reg-form").value=x.markdown||"";reg$("#reg-rss").value=x.rss||((x.markdown.match(/^rss:\s*[\"']?([^\"'\\n]+)/m)||[])[1]||"");regImageBlob=null;reg$("#reg-logo-preview").removeAttribute("src");if(x.logo_bytes){const r=await fetch("/api/registration/inbox/logo?id="+encodeURIComponent(id),{credentials:"include"});if(r.ok){regImageBlob=await r.blob();await regPreviewLogo(regImageBlob);reg$("#reg-logo-area").hidden=false;}}await api("registration/inbox/status",{method:"POST",body:JSON.stringify({id,status:"processing"})});regStatus("درخواست شماره "+id+" انتخاب شد؛ فرم و "+(x.logo_bytes?"لوگو":"بدون لوگو")+" بارگذاری شدند.");reg$("#reg-inbox-status").textContent="درخواست انتخاب‌شده: "+(x.title||id);reg$("#reg-generate").disabled=true;await regInspect();}catch(e){toast(e.message);}}
@@ -178,7 +175,7 @@ document.addEventListener("DOMContentLoaded",()=>{
  reg$("#reg-inbox-search")?.addEventListener("input",e=>{regInboxQuery=e.target.value.trim();clearTimeout(window.regInboxSearchTimer);window.regInboxSearchTimer=setTimeout(()=>regLoadInbox(1),250);});
  reg$("#reg-inbox-list")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-select]");if(b)regSelectSubmission(b.dataset.regSelect);});
  reg$("#reg-inbox-pagination")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-page]");if(b)regLoadInbox(Number(b.dataset.regPage));});
- reg$("#reg-inbox-list")?.addEventListener("change",e=>{const cb=e.target.closest("[data-reg-done]");if(cb)regSetDone(Number(cb.dataset.regDone),cb.checked,cb);});
+ reg$("#reg-inbox-list")?.addEventListener("change",e=>{const done=e.target.closest("[data-reg-done]");if(done){regSetStatus(Number(done.dataset.regDone),done.checked?"registered":"pending",done);return;}const rejected=e.target.closest("[data-reg-rejected]");if(rejected)regSetStatus(Number(rejected.dataset.regRejected),rejected.checked?"ignored":"pending",rejected);});
  reg$("#reg-rss-detected")?.addEventListener("click",e=>{const b=e.target.closest("[data-reg-rss-choice]");if(!b)return;reg$("#reg-rss").value=b.dataset.url;reg$("#reg-rss-detected").textContent="فید انتخاب شد؛ در حال بررسی…";regInspect();});
  reg$("#reg-generate")?.addEventListener("click",regGenerate);reg$("#reg-save")?.addEventListener("click",regSave);
  reg$("#reg-logo-file")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{reg$("#reg-logo-area").hidden=false;await regPreviewLogo(f);regStatus("لوگوی انتخابی آماده‌ی ثبت است.");}catch(x){regRemoveLogo();regStatus("بارگذاری لوگو ناموفق بود: "+x.message);toast(x.message);}});reg$("#reg-logo-remove")?.addEventListener("click",regRemoveLogo);
