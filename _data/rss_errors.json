@@ -51,6 +51,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
+  "ahsan-ashrfi": {
+    "error": "RuntimeError: TimeoutError: timed out",
+    "rss": "http://shamsrumi.com/author/admin3/feed"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -76,7 +80,7 @@
     "rss": "https://loveziba.com/feed/"
   },
   "astad-ali-akbr-rayfi-por": {
-    "error": "ValueError: no items in feed",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://i20.ir/fehrest/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%B1%D8%A7%D8%A6%D9%81%DB%8C-%D9%BE%D9%88%D8%B1/feed"
   },
   "atagh-ahia": {
@@ -287,10 +291,6 @@
     "error": "ValueError: no items in feed",
     "rss": "https://myyazdmusic.com/monody/feed/"
   },
-  "kaktos": {
-    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://hmpc.ir/feed/podcast/cactus/"
-  },
   "khatrh-angiz": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/category/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2/feed"
@@ -326,10 +326,6 @@
   "ksri-aatmadi": {
     "error": "RuntimeError: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
     "rss": "https://www.hifi.ir/author/kasra/feed/"
-  },
-  "ktab-asr-mrkb": {
-    "error": "TimeoutError: feed exceeded 180s time limit",
-    "rss": "https://hmpc.ir/feed/podcast/asare-morakab/"
   },
   "ktab-rah-hnrmnd": {
     "error": "ValueError: no items in feed",
@@ -700,7 +696,7 @@
     "rss": "https://shenoto.net/service/api/feed/Ashura"
   },
   "tranh-ofaii": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: HTTP 500 (Internal Server Error) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.oupublic.com/category/%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D9%88%D9%81%D8%A7%DB%8C%DB%8C/feed/"
   },
   "zban-o-adbiat": {
