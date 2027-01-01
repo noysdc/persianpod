@@ -599,16 +599,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     }
     function renderTimeline() {
       const el=$('noys-timeline'); el.innerHTML='';
-      const duration=Number.isFinite(player?.duration)&&player.duration>0?player.duration:Math.max(1,...editedSegments.map(x=>x.end));
-      editedSegments.forEach((seg,i)=>{
+      const first=segmentPage*segmentPageSize;
+      const visible=editedSegments.slice(first,first+segmentPageSize);
+      visible.forEach((seg,localIndex)=>{
+        const i=first+localIndex;
         const b=document.createElement('button');
-        b.type='button'; b.title=`قطعه ${i+1} · ${time(seg.start,false)}`;
+        b.type='button'; b.dataset.index=String(i);
+        b.title=`قطعه ${i+1} · ${time(seg.start,false)}`;
         b.style.flex=`${Math.max(.2,seg.end-seg.start)} 1 0`;
         b.setAttribute('aria-label',`پخش قطعه ${i+1}`);
+        b.classList.toggle('active',Number.isFinite(player?.currentTime)&&player.currentTime>=seg.start&&player.currentTime<=seg.end);
         b.addEventListener('click',()=>seekTo(seg.start));
         el.appendChild(b);
       });
-      if(!editedSegments.length) el.textContent='';
+      if(!visible.length) el.textContent='';
     }
     function renderSegments() {
       const host=$('noys-segments'); host.innerHTML='';
@@ -792,7 +796,14 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     if(player){
       player.addEventListener('timeupdate',()=>{
         const t=player.currentTime;
-        document.querySelectorAll('.noys-segment').forEach((row,i)=>row.classList.toggle('active',t>=editedSegments[i]?.start&&t<=editedSegments[i]?.end));
+        document.querySelectorAll('.noys-segment').forEach(row=>{
+          const i=Number(row.dataset.index),seg=editedSegments[i];
+          row.classList.toggle('active',!!seg&&t>=seg.start&&t<=seg.end);
+        });
+        document.querySelectorAll('#noys-timeline button[data-index]').forEach(button=>{
+          const seg=editedSegments[Number(button.dataset.index)];
+          button.classList.toggle('active',!!seg&&t>=seg.start&&t<=seg.end);
+        });
       });
       player.addEventListener('loadedmetadata',()=>{if(baseSegments.length&&!segmentWasEdited){baseSegments=makeBaseSegments(words());editedSegments=baseSegments.map(x=>({...x}));renderSegments();}});
     }
