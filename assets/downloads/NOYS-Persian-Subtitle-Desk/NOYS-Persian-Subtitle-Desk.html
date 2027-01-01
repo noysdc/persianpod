@@ -343,6 +343,12 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <span id="noys-folder-label" class="small">پوشه‌ای انتخاب نشده؛ ذخیره با دانلود مرورگر</span>
   </div>
   <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
+    <strong>موتور TinyASR روی رایانه</strong> <span id="noys-local-engine-state" class="small">بررسی موتور محلی…</span>
+    <p class="small" style="margin:6px 0 10px">پوشه کامل TinyASR را از رایانه انتخاب کن. ساختار پوشه باید شامل web/index.html و فایل‌های WASM در پوشه web باشد. فایل‌ها یک‌بار در همین مرورگر ذخیره می‌شوند.</p>
+    <div class="toolbar"><button id="noys-local-engine-pick" type="button">انتخاب پوشه موتور TinyASR</button><button id="noys-local-engine-clear" type="button" class="danger">پاک‌کردن موتور محلی</button><input id="noys-local-engine-files" type="file" webkitdirectory directory multiple hidden></div>
+    <div id="noys-local-engine-list" class="small" style="margin-top:8px">موتور محلی انتخاب نشده است.</div>
+  </div>
+  <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
     <div class="toolbar" style="justify-content:space-between">
       <strong>مدل محلی TinyASR</strong>
       <span id="noys-local-model-state" class="small">در حال بررسی فایل‌های ذخیره‌شده…</span>
@@ -441,6 +447,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
 
   // ---------- فایل‌های محلی TinyASR (ذخیره پایدار در IndexedDB) ----------
   const localFiles = new Map();
+  const localEngineFiles = new Map();
   const localDbReady = new Promise(resolve => {
     if (!('indexedDB' in window)) { resolve(null); return; }
     const req = indexedDB.open('noys-tinyasr-local-assets', 1);
@@ -460,7 +467,11 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         q.onsuccess = () => resolve(q.result || []);
         q.onerror = () => reject(q.error);
       });
-      records.forEach(record => { if (record && record.name && record.blob) localFiles.set(record.name,record.blob); });
+      records.forEach(record => {
+        if (!record || !record.name || !record.blob) return;
+        if (record.name.startsWith("engine:")) localEngineFiles.set(record.name.slice(7),record.blob);
+        else localFiles.set(record.name,record.blob);
+      });
     } catch (e) { console.warn('NOYS local model cache:',e); }
   }
   const nativeFetch = window.fetch.bind(window);
@@ -470,6 +481,8 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     try { filename = new URL(rawUrl,location.href).pathname.split('/').pop(); } catch {}
     if (filename) {
       await localDbReady;
+      const localEngineEntry = [...localEngineFiles.entries()].find(([p]) => p.endsWith("/web/" + filename) || p.endsWith("/models/" + filename));
+      if (localEngineEntry) return new Response(localEngineEntry[1],{status:200,headers:{"Content-Type":filename.endsWith(".wasm")?"application/wasm":"application/octet-stream"}});
       if (localFiles.has(filename)) {
         return new Response(localFiles.get(filename),{status:200,headers:{'Content-Type':'application/octet-stream'}});
       }
@@ -481,6 +494,33 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     }
     return nativeFetch(input,init);
   };
+  const enginePick=document.getElementById("noys-local-engine-pick");
+  const engineInput=document.getElementById("noys-local-engine-files");
+  const engineClear=document.getElementById("noys-local-engine-clear");
+  const engineState=document.getElementById("noys-local-engine-state");
+  const engineList=document.getElementById("noys-local-engine-list");
+  function renderEngine(){
+    const names=[...localEngineFiles.keys()];
+    const valid=names.some(p=>p.endsWith("/web/index.html"));
+    engineState.textContent=valid?"موتور محلی ذخیره شده":"موتور محلی کامل نیست";
+    engineList.textContent=names.length?names.length+" فایل موتور ذخیره شده"+(valid?"؛ فایل اصلی پیدا شد":"؛ web/index.html پیدا نشد"):"موتور محلی انتخاب نشده است."; 
+  }
+  renderEngine();
+  enginePick.addEventListener("click",()=>engineInput.click());
+  engineInput.addEventListener("change",async()=>{
+    const files=[...(engineInput.files||[])]; if(!files.length)return;
+    const chosen=files.filter(f=>f.webkitRelativePath);
+    if(!chosen.some(f=>f.webkitRelativePath.endsWith("/web/index.html"))){engineState.textContent="پوشه انتخابی معتبر نیست؛ web/index.html پیدا نشد.";engineInput.value="";return;}
+    if(!localDb){engineState.textContent="ذخیره‌سازی محلی در این مرورگر در دسترس نیست.";return;}
+    try{await new Promise((resolve,reject)=>{const tx=localDb.transaction("assets","readwrite"),store=tx.objectStore("assets");chosen.forEach(f=>{const k="engine:"+f.webkitRelativePath;store.put({name:k,blob:f});localEngineFiles.set(f.webkitRelativePath,f);});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});renderEngine();engineState.textContent=chosen.length+" فایل ذخیره شد؛ صفحه را تازه‌سازی کن.";}catch(e){engineState.textContent="ذخیره موتور ناموفق بود: "+e.message;}
+    engineInput.value="";
+  });
+  engineClear.addEventListener("click",async()=>{
+    if(!confirm("فایل‌های موتور محلی پاک شوند؟"))return;
+    const keys=[...localEngineFiles.keys()];localEngineFiles.clear();
+    if(localDb)await new Promise(resolve=>{const tx=localDb.transaction("assets","readwrite"),store=tx.objectStore("assets");keys.forEach(k=>store.delete("engine:"+k));tx.oncomplete=tx.onerror=tx.onabort=resolve;});
+    renderEngine();engineState.textContent="موتور محلی پاک شد؛ پس از تازه‌سازی، منبع آنلاین استفاده می‌شود."; 
+  });
   const localPick = document.getElementById('noys-local-model-pick');
   const localInput = document.getElementById('noys-local-model-files');
   const localClear = document.getElementById('noys-local-model-clear');
@@ -551,9 +591,10 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
 
   // ---------- بارگذاری TinyASR ----------
   try {
-    const res = await fetch(source, { cache:'no-cache' });
-    if (!res.ok) throw new Error('دریافت رابط رسمی ناموفق بود: ' + res.status);
-    let page = await res.text();
+    const localIndex=[...localEngineFiles.entries()].find(([p])=>p.endsWith("/web/index.html"));
+    const res=localIndex?new Response(localIndex[1],{status:200}):await fetch(source,{cache:"no-cache"});
+    if(!res.ok)throw new Error("دریافت رابط TinyASR ناموفق بود: "+res.status);
+    let page=await res.text();
     const base = '<base href="' + source + '">';
     page = page.replace(/<head([^>]*)>/i, '<head$1>' + base);
 
@@ -630,7 +671,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       document.body.appendChild(s);
     }
 
-    status.textContent = 'موتور TinyASR بارگذاری شد؛ برای دریافت موتور و مدل به اتصال اینترنت نیاز است.';
+    status.textContent = localIndex ? "رابط موتور از فایل محلی بارگذاری شد؛ مدل و فایل‌های کمکی نیز باید محلی موجود باشند." : "موتور از منبع آنلاین بارگذاری شد؛ برای اجرای کاملاً محلی پوشه موتور را معرفی کن.";
     status.className = 'good';
     initExports();
   } catch (e) {
