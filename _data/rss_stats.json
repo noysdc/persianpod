@@ -6380,8 +6380,8 @@
       0,
       0,
       0,
-      0,
-      5,
+      1,
+      4,
       4,
       4,
       5,
@@ -83215,8 +83215,8 @@
       0,
       0,
       0,
-      26,
-      8,
+      27,
+      7,
       0,
       0,
       0,
@@ -119432,8 +119432,8 @@
     "recent_30d": [
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -176205,8 +176205,8 @@
       1,
       1,
       1,
-      1,
-      2
+      2,
+      1
     ],
     "status": "active"
   },
@@ -192428,8 +192428,8 @@
       0,
       0,
       0,
-      1,
       2,
+      1,
       1,
       2,
       0,
@@ -194226,21 +194226,27 @@
     "status": "active"
   },
   "status-married": {
-    "avg_gap_days": 9.8,
+    "avg_gap_days": 9.7,
     "avg_length": 15,
-    "episodes": 32,
-    "eps_365": 32,
-    "eps_90": 13,
+    "episodes": 33,
+    "eps_365": 33,
+    "eps_90": 14,
     "first_at": "2026-02-24",
     "first_year": 1404,
-    "last": "1405/10/04",
-    "last_at": "2026-12-25T17:32:00Z",
-    "last_link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b2e9fa16daa6281e8d40b6d",
-    "last_title": "اپیزود چهارم -بهتر از این پیدا نمی‌کنی",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T17:33:00Z",
+    "last_link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b37c33f6cbfeebc0dcff680",
+    "last_title": "اپیزود پنجم - اون مرد اونجا نبود",
     "max_length": 57,
     "median_length": 9,
     "min_length": 4,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6b37c33f6cbfeebc0dcff680/media.mp3",
+        "at": "2027-01-01T17:33:00Z",
+        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1798820205778-6d9f0187-4b02-4237-b1be-d6307f54e3cc.jpeg",
+        "t": "اپیزود پنجم - اون مرد اونجا نبود"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6b2e9fa16daa6281e8d40b6d/media.mp3",
         "at": "2026-12-25T17:32:00Z",
@@ -194282,15 +194288,15 @@
         "at": "2026-11-20T17:38:00Z",
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1795091862602-3ab57861-c0f3-426d-a694-d864d661de64.jpeg",
         "t": "اپیزود ششم - تموم شد، ولی از کِی؟"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/68f2a7b84c07b133bfa873d2/e/6af72c0f34f69b9edd534f2c/media.mp3",
-        "at": "2026-11-13T17:35:00Z",
-        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1794591686743-5bc0d872-7c3d-4d6b-a24a-c52dff70f6ce.jpeg",
-        "t": "اپیزود پنجم - خبر"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T17:33:00Z",
+        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1798820205778-6d9f0187-4b02-4237-b1be-d6307f54e3cc.jpeg",
+        "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b37c33f6cbfeebc0dcff680",
+        "title": "اپیزود پنجم - اون مرد اونجا نبود"
+      },
       {
         "at": "2026-12-25T17:32:00Z",
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1798217502993-8757f165-89c8-4a9c-be24-3f6426a6c1a9.jpeg",
@@ -194302,12 +194308,6 @@
         "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1797596952998-7680227b-1a54-46bb-bbde-ea1725b6bbe7.jpeg",
         "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b2523941c379582cc0cfd08",
         "title": "اپیزود سوم - قرار نبود ازدواج کنیم"
-      },
-      {
-        "at": "2026-12-11T17:55:00Z",
-        "i": "https://assets.pippa.io/shows/68f2a7b84c07b133bfa873d2/1797011124061-72e7c58c-ecc6-4faf-b08c-82201b91b399.jpeg",
-        "link": "https://shows.acast.com/vaziyatmoteahel/episodes/6b1c2cb70697b4830178f4f5",
-        "title": "اپیزود دوم - از اول معلوم بود ؟"
       }
     ],
     "recent_30d": [
@@ -194322,7 +194322,7 @@
       1,
       4,
       4,
-      5
+      6
     ],
     "status": "active"
   },
@@ -197320,8 +197320,8 @@
       1,
       0,
       0,
-      0,
       1,
+      0,
       0
     ],
     "status": "active"
