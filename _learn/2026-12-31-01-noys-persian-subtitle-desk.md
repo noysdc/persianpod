@@ -13,8 +13,8 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 این ابزار با رابط فارسی و موتور **TinyASR** طراحی شده و برای پادکسترهایی کاربرد دارد که می‌خواهند از صدای اپیزودشان متن قابل ویرایش، متن آرشیوی یا فایل SRT بسازند.
 
 <div class="pp-action-buttons">
-  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-1845-pagination-vad">دانلود فایل ابزار (58 کیلوبایت)</a>
-  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-1905-subtitle-standards" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
+  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-20270101-box-refresh">دانلود فایل ابزار (58 کیلوبایت)</a>
+  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-20270101-box-refresh" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
 </div>
 
 ### دریافت فایل‌های موتور و مدل برای راه‌اندازی محلی
@@ -41,7 +41,7 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
     link.textContent='در حال آماده‌سازی فایل…';
     link.setAttribute('aria-busy','true');
     try{
-      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-1905-subtitle-standards',{cache:'force-cache'});
+      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-20270101-box-refresh',{cache:'force-cache'});
       if(!response.ok) throw new Error('download failed');
       var source=await response.blob();
       var file=new Blob([source],{type:'application/octet-stream'});
@@ -111,7 +111,9 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 ### صفحه‌بندی قطعه‌های زیرنویس
 
-در هر صفحه حداکثر **۴۰ باکس** نمایش داده می‌شود. اگر تعداد قطعه‌های ساخته‌شده بیشتر از ۴۰ باشد، دکمه‌های «صفحه بعدی» و «صفحه قبلی» فعال می‌شوند. اگر فقط ۷ باکس ساخته شده باشد، صفحه بعدی وجود ندارد؛ این عدد تعداد قطعه‌های تولیدشده از فایل صوتی است، نه محدودیت صفحه‌بندی. پس از رفتن به صفحه دیگر، فهرست قطعه‌ها نیز به‌صورت خودکار در دید قرار می‌گیرد.
+در هر صفحه حداکثر **۴۰ باکس** نمایش داده می‌شود. اگر تعداد قطعه‌های ساخته‌شده بیشتر از ۴۰ باشد، دکمه‌های «صفحه بعدی» و «صفحه قبلی» فعال می‌شوند. پس از رفتن به صفحه دیگر، فهرست قطعه‌ها نیز به‌صورت خودکار در دید قرار می‌گیرد.
+
+اگر متن تشخیص داده شده اما باکس‌ها کامل ساخته نشده‌اند یا در میانه کار متوقف شده‌اند، دکمه **«به‌روزرسانی باکس‌ها از زمان‌های فعلی»** را بزنید. این دکمه فقط داده‌های متن و زمان واژه‌های موجود را دوباره به باکس تبدیل می‌کند؛ فایل HTML را از نو بارگذاری نمی‌کند، موتور TinyASR را اجرا نمی‌کند و تشخیص گفتار را تکرار نمی‌کند. اگر پردازش موتور هنوز ادامه دارد، می‌توانید پس از اضافه‌شدن زمان‌های بیشتر دوباره همین دکمه را بزنید. پیام وضعیت تعداد زمان‌های واژه پیدا‌شده را نشان می‌دهد؛ اگر تعداد زمان‌ها از تعداد واژه‌های متن خیلی کمتر باشد، احتمال دارد خروجی زمان‌بندی موتور هنوز کامل نشده باشد.
 
 ### ۶. خروجی بگیرید
 
