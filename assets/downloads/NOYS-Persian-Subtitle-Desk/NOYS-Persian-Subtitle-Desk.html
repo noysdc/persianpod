@@ -342,6 +342,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <button id="noys-output-folder">انتخاب پوشه خروجی</button>
     <span id="noys-folder-label" class="small">پوشه‌ای انتخاب نشده؛ ذخیره با دانلود مرورگر</span>
   </div>
+  <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
+    <div class="toolbar" style="justify-content:space-between">
+      <strong>مدل محلی TinyASR</strong>
+      <span id="noys-local-model-state" class="small">در حال بررسی فایل‌های ذخیره‌شده…</span>
+    </div>
+    <p class="small" style="margin:6px 0 10px">فایل مدل فارسی را یک‌بار از رایانه انتخاب کنید. فایل در حافظه محلی همین مرورگر نگه‌داری می‌شود و در دفعات بعد، به‌جای دانلود مدل از اینترنت استفاده خواهد شد.</p>
+    <div class="toolbar">
+      <button id="noys-local-model-pick" type="button">انتخاب فایل‌های مدل</button>
+      <button id="noys-local-model-clear" type="button" class="danger">پاک‌کردن فایل‌های محلی</button>
+      <input id="noys-local-model-files" type="file" multiple hidden accept=".tzf,.onnx,.bin,.tpar,.wasm,.gz">
+    </div>
+    <div id="noys-local-model-list" class="small" style="margin-top:8px">فایلی انتخاب نشده است.</div>
+    <p class="small" style="margin:6px 0 0">برای مدل فارسی کافی است <b>fa.tzf</b> یا <b>fa.tzf.gz</b> را معرفی کنید. فایل‌های کمکی مانند <b>silero_vad.onnx</b>، <b>tinylid.bin</b> و <b>tinypar.tpar</b> و فایل‌های WASM نیز در صورت انتخاب، محلی استفاده می‌شوند. برای اعمال فایل‌های کمکی در شروع موتور، صفحه را تازه‌سازی کنید.</p>
+  </div>
   <p class="small" style="margin-top:10px">موتور و مدل TinyASR طبق سازوکار نسخه رسمی بارگذاری می‌شوند؛ ذخیره دستی فایل مدل در Cache مرورگر به‌تنهایی به معنی فعال‌شدن اجرای آفلاین نیست.</p>
   <div id="noys-original"></div>
   <div id="noys-status">در حال بارگذاری موتور TinyASR…</div>
@@ -424,6 +438,95 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
 (async()=>{
   const status = document.getElementById('noys-status');
   const source = 'https://dkaraush.github.io/tinyasr/web/';
+
+  // ---------- فایل‌های محلی TinyASR (ذخیره پایدار در IndexedDB) ----------
+  const localFiles = new Map();
+  const localDbReady = new Promise(resolve => {
+    if (!('indexedDB' in window)) { resolve(null); return; }
+    const req = indexedDB.open('noys-tinyasr-local-assets', 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains('assets')) db.createObjectStore('assets', { keyPath:'name' });
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => resolve(null);
+  });
+  const localDb = await localDbReady;
+  if (localDb) {
+    try {
+      const records = await new Promise((resolve,reject) => {
+        const tx = localDb.transaction('assets','readonly');
+        const q = tx.objectStore('assets').getAll();
+        q.onsuccess = () => resolve(q.result || []);
+        q.onerror = () => reject(q.error);
+      });
+      records.forEach(record => { if (record && record.name && record.blob) localFiles.set(record.name,record.blob); });
+    } catch (e) { console.warn('NOYS local model cache:',e); }
+  }
+  const nativeFetch = window.fetch.bind(window);
+  window.fetch = async (input, init) => {
+    const rawUrl = typeof input === 'string' ? input : (input && input.url) || '';
+    let filename = '';
+    try { filename = new URL(rawUrl,location.href).pathname.split('/').pop(); } catch {}
+    if (filename) {
+      await localDbReady;
+      if (localFiles.has(filename)) {
+        return new Response(localFiles.get(filename),{status:200,headers:{'Content-Type':'application/octet-stream'}});
+      }
+      // The official page tries .gz first. Do not let that request silently fall back to a remote copy
+      // when the user supplied the corresponding uncompressed local file.
+      if (filename.endsWith('.gz') && localFiles.has(filename.slice(0,-3))) {
+        return new Response('',{status:404,statusText:'Local uncompressed file is available'});
+      }
+    }
+    return nativeFetch(input,init);
+  };
+  const localPick = document.getElementById('noys-local-model-pick');
+  const localInput = document.getElementById('noys-local-model-files');
+  const localClear = document.getElementById('noys-local-model-clear');
+  const localState = document.getElementById('noys-local-model-state');
+  const localList = document.getElementById('noys-local-model-list');
+  function renderLocalFiles() {
+    const names = [...localFiles.keys()].sort();
+    localState.textContent = names.length ? names.length + ' فایل محلی آماده است' : 'مدل محلی تنظیم نشده';
+    localList.textContent = names.length ? 'فایل‌های ذخیره‌شده: ' + names.join('، ') : 'فایلی انتخاب نشده است.';
+  }
+  renderLocalFiles();
+  localPick.addEventListener('click',() => localInput.click());
+  localInput.addEventListener('change',async() => {
+    const files = [...(localInput.files || [])];
+    if (!files.length) return;
+    if (!localDb) {
+      localState.textContent = 'ذخیره محلی در این مرورگر در دسترس نیست؛ فایل را دوباره پس از هر بار بازکردن انتخاب کنید.';
+      files.forEach(file => localFiles.set(file.name,file));
+      renderLocalFiles();
+      return;
+    }
+    try {
+      await new Promise((resolve,reject) => {
+        const tx = localDb.transaction('assets','readwrite');
+        const store = tx.objectStore('assets');
+        files.forEach(file => { store.put({name:file.name,blob:file}); localFiles.set(file.name,file); });
+        tx.oncomplete = resolve; tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error);
+      });
+      renderLocalFiles();
+      localState.textContent = files.length + ' فایل ذخیره شد؛ از این پس نسخه محلی در اولویت است.';
+    } catch (e) {
+      localState.textContent = 'ذخیره فایل‌ها ناموفق بود: ' + e.message;
+    }
+    localInput.value = '';
+  });
+  localClear.addEventListener('click',async() => {
+    if (!window.confirm('فایل‌های ذخیره‌شده TinyASR از حافظه همین مرورگر پاک شوند؟')) return;
+    localFiles.clear();
+    if (localDb) await new Promise(resolve => {
+      const tx = localDb.transaction('assets','readwrite');
+      tx.objectStore('assets').clear();
+      tx.oncomplete = tx.onerror = tx.onabort = resolve;
+    });
+    renderLocalFiles();
+    localState.textContent = 'فایل‌های محلی پاک شدند؛ برای بازگشت به فایل‌های آنلاین صفحه را تازه‌سازی کنید.';
+  });
 
   // ---------- تم ----------
   const themeBtn = document.getElementById('noys-theme');
