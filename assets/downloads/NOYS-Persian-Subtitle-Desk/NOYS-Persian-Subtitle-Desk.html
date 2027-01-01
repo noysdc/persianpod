@@ -712,7 +712,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     let textWasEdited = false;
     let segmentWasEdited = false;
     let directTextEdit = false;
-    // Render a limited page at a time to keep long transcripts responsive.
+    // حداکثر ۴۰ باکس در هر صفحه؛ صفحه بعد فقط وقتی ساخته می‌شود که بیش از ۴۰ قطعه وجود داشته باشد.
     let segmentPage = 0;
     const segmentPageSize = 40;
     const player = $('player');
@@ -876,11 +876,11 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         const pager=$(id); pager.replaceChildren();
         if(total){
           const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
-          prev.addEventListener('click',()=>{if(segmentPage>0){segmentPage--;renderSegments();}});
+          prev.addEventListener('click',()=>{if(segmentPage>0){segmentPage--;renderSegments();$('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});}});
           const info=document.createElement('span'); info.className='page-info';
-          info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} باکس · صفحه ${segmentPage+1} از ${pageCount}`;
+          info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} باکس · صفحه ${segmentPage+1} از ${pageCount} (حداکثر ۴۰ باکس در هر صفحه)`;
           const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
-          next.addEventListener('click',()=>{if(segmentPage<pageCount-1){segmentPage++;renderSegments();}});
+          next.addEventListener('click',()=>{if(segmentPage<pageCount-1){segmentPage++;renderSegments();$('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});}});
           pager.append(prev,info,next);
         }
       });
