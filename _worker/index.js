@@ -4,8 +4,8 @@
 import { EmailMessage } from "cloudflare:email";
 
 const FROM = "form@persianpod.ir";            // any address on persianpod.ir (Email Routing must be enabled)
-const MAX_BYTES = 1800 * 1024;
-const MAX_LOGO_BYTES = 1200 * 1024;
+const MAX_BYTES = 3 * 1024 * 1024;
+const MAX_LOGO_BYTES = 2 * 1024 * 1024;
 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8" } });
