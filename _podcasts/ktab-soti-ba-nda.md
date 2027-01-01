@@ -25,10 +25,9 @@ published: true
 در این پادکست برترین آثار ترجمه شده فارسی را با هم گوش می دهیم
 
 ## تازه‌ترین قسمت‌ها
-
-- [جین ایر قسمت سیزدهم: آشنایی جین ایر با آقای ادوارد راچستر](https://anchor.fm/ned-mousavi/episodes/ep-e1n6tus){:target="_blank" rel="noopener"}
-- [جین ایر قسمت دوازدهم: مرد اسب سوار](https://anchor.fm/ned-mousavi/episodes/ep-e1mr419){:target="_blank" rel="noopener"}
-- [جین ایر: قسمت یازدهم](https://anchor.fm/ned-mousavi/episodes/ep-e1lvf5v){:target="_blank" rel="noopener"}
+- [جین ایر قسمت سیزدهم: آشنایی جین ایر با آقای ادوارد راچستر](https://podcasters.spotify.com/pod/show/ned-mousavi/episodes/ep-e1n6tus){:target="_blank" rel="noopener"}
+- [جین ایر قسمت نهم: مرگ هلن برنز](https://podcasters.spotify.com/pod/show/ned-mousavi/episodes/ep-e1jp58a){:target="_blank" rel="noopener"}
+- [جین ایر: قسمت اول](https://podcasters.spotify.com/pod/show/ned-mousavi/episodes/ep-e1h5tud){:target="_blank" rel="noopener"}
 
 ---
 

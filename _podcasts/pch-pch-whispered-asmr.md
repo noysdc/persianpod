@@ -26,7 +26,6 @@ published: true
 بیا قبل خواب، کتاب پچ پچ کنیم :)
 
 ## تازه‌ترین قسمت‌ها
-
 - [نیمه تاریک وجود 9- 1 (Whispered ASMR)](https://shows.acast.com/pechpech/episodes/9-1-whispered-asmr){:target="_blank" rel="noopener"}
 - [نیمه تاریک وجود 8 - 2 (Whispered ASMR)](https://shows.acast.com/pechpech/episodes/8-2-whisperedasmr){:target="_blank" rel="noopener"}
 - [نیمه تاریک وجود 8- 1](https://shows.acast.com/pechpech/episodes/nimetarik8-1){:target="_blank" rel="noopener"}

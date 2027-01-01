@@ -25,7 +25,6 @@ published: true
 درباره طبیعت و انسان
 
 ## تازه‌ترین قسمت‌ها
-
 - [پادکست بوم‌داد - شماره دوازدهم](https://podcasters.spotify.com/pod/show/boomdaad-podcast/episodes/--e2idnkl){:target="_blank" rel="noopener"}
 - [پادکست بوم‌داد - شماره یازدهم](https://podcasters.spotify.com/pod/show/boomdaad-podcast/episodes/--e2ejn04){:target="_blank" rel="noopener"}
 - [پادکست بوم‌داد - شماره دهم](https://podcasters.spotify.com/pod/show/boomdaad-podcast/episodes/--e2bmkfm){:target="_blank" rel="noopener"}

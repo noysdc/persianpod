@@ -26,7 +26,6 @@ published: true
 در هر قسمت، یکی‌ از کارفرینان مطرح دنیا معرفی‌ و مسیر کاریه آنها به اختصار توضیح داده شده است
 
 ## تازه‌ترین قسمت‌ها
-
 - [اپیزود سیزدهم : Chobani - بزرگترین تولید کننده ماست و لبنیات در آمریکا](https://mahmaditafti.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%b3%db%8c%d8%b2%d8%af%d9%87%d9%85chobani%d8%a8%d8%b2%d8%b1%da%af%d8%aa%d8%b1%db%8c%d9%86/){:target="_blank" rel="noopener"}
 - [اپیزود دوازدهم: Clubhouse](https://mahmaditafti.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%d8%af%d9%88%d8%a7%d8%b2%d8%af%d9%87%d9%85-clubhouse/){:target="_blank" rel="noopener"}
 - [اپیزود یازدهم: diapers.com](https://mahmaditafti.podbean.com/e/%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af-%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85-diaperscom/){:target="_blank" rel="noopener"}

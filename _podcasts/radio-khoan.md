@@ -26,10 +26,9 @@ published: true
 در کرانه خیال ایستاده ایم از شما و برای شما داستانهایی روایت میکنیم داستان هایی از انسان، رهایی، زندگی و مرگ... صدای شما خواهیم بود... صدای خیال نویسندگان بزرگ صدای خیال شما... پادکست تعاملی داستان کوتاه رادیو خوان
 
 ## تازه‌ترین قسمت‌ها
-
 - [خان سیزدهم: نزدیک تر](https://podcasters.spotify.com/pod/show/radiokhaan/episodes/ep-e2adcgc){:target="_blank" rel="noopener"}
-- [خان دوازدهم: عشق و التیام زیستن](https://podcasters.spotify.com/pod/show/radiokhaan/episodes/ep-e22o79a){:target="_blank" rel="noopener"}
 - [خان یازدهم: دگرگونی](https://podcasters.spotify.com/pod/show/radiokhaan/episodes/ep-e1lea5e){:target="_blank" rel="noopener"}
+- [خان دهم: تلفن](https://podcasters.spotify.com/pod/show/radiokhaan/episodes/ep-e1escbc){:target="_blank" rel="noopener"}
 
 ---
 

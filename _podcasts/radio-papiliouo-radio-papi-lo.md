@@ -27,10 +27,9 @@ published: true
 رادیو پاپی لو پروانه است که بال می‌زند و همچون چرخش برگی در هوا به دنیای هنر سفر کنید
 
 ## تازه‌ترین قسمت‌ها
-
 - [📻#رادیو_پاپی_لو‌ قسمت دوازدهم«در جستجوی عشق های از دست رفته»](https://podcasters.spotify.com/pod/show/papiliouo/episodes/__-e2dh8mj){:target="_blank" rel="noopener"}
-- [📻 #رادیو_پاپی_لو‌-قسمت یازدهم -«برف روی کاج»](https://podcasters.spotify.com/pod/show/papiliouo/episodes/__-----e1eejjv){:target="_blank" rel="noopener"}
-- [‌ پادکست 📻 رادیو _پاپی_لو‌قسمت دهم «درمیان عشق و تنهایی »](https://podcasters.spotify.com/pod/show/papiliouo/episodes/__-e19boio){:target="_blank" rel="noopener"}
+- [📻 رادیو پاپی لو‌-قسمت نهم«حال، گذشته ی استمراری »](https://podcasters.spotify.com/pod/show/papiliouo/episodes/--epk1dn){:target="_blank" rel="noopener"}
+- [📻 رادیو پاپی لو‌-قسمت هشتم «امکان عاشقی »](https://podcasters.spotify.com/pod/show/papiliouo/episodes/--ent1bn){:target="_blank" rel="noopener"}
 
 ---
 

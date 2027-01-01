@@ -26,10 +26,9 @@ published: true
 ما در پادکست دژاوو به روایت پرونده های جنایی می پردازیم
 
 ## تازه‌ترین قسمت‌ها
-
 - [پرونده کری فارور ( Cary Farver )](https://www.spreaker.com/episode/prwndh-kry-farwr-cary-farver--64592318){:target="_blank" rel="noopener"}
 - [در اعماق ذهن جنایتکار : هنر پروفایل نویسی](https://www.spreaker.com/episode/dr-a-maq-dhhn-jnaytkar-hnr-prwfayl-nwysy--63504846){:target="_blank" rel="noopener"}
-- [پرونده ناپدید شدن پرواز ۳۷۰ مالزی ایرلاینز با ۲۳۹ سرنشین ( بزرگ ترین معمای تاریخ هوانوردی )](https://www.spreaker.com/episode/prwndh-napdyd-shdn-prwaz-370-malzy-ayrlaynz-ba-239-srnshyn-bzrg-tryn-m-may-tarykh-hwanwrdy--61293809){:target="_blank" rel="noopener"}
+- [پرونده ناپدید شدن پرواز ۳۷۰ مالزی ایرلاینز با ۲۳۹ سرنشین  ( بزرگ ترین معمای تاریخ هوانوردی )](https://www.spreaker.com/episode/prwndh-napdyd-shdn-prwaz-370-malzy-ayrlaynz-ba-239-srnshyn-bzrg-tryn-m-may-tarykh-hwanwrdy--61293809){:target="_blank" rel="noopener"}
 
 ---
 
