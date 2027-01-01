@@ -371,13 +371,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <span class="small">متن را ویرایش کنید، سپس زیرنویس را ذخیره کنید.</span>
   </div>
   <div id="noys-options">
-    <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="10" step=".5" value="6"></div>
-    <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="70" value="42"></div>
+    <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="12" step=".5" value="9"></div>
+    <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="100" value="84"></div>
     <div><label>فاصله انتهای زیرنویس (ثانیه)</label><input id="noys-gap" type="number" min=".05" max="1" step=".05" value=".18"></div>
     <div><label>حداکثر سرعت خواندن (CPS)</label><input id="noys-maxcps" type="number" min="10" max="25" value="20"></div>
   </div>
   <p class="small" style="margin-top:8px">
-    زمان‌بندی بر اساس زمان شروع واژه‌های TinyASR و بررسی سرعت خواندن (CPS) انجام می‌شود.
+    زمان‌بندی جمله‌محور است: هر جمله تا حد ممکن در یک باکس می‌ماند؛ فقط جمله‌های خیلی بلند برای خوانایی شکسته می‌شوند.
     استاندارد رایج: حداکثر ۴۲ کاراکتر در خط، ۱۷–۲۰ CPS، فاصله حداقل ۶۷ms.
   </p>
   <div id="noys-output">
@@ -675,21 +675,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     }
     function makeBaseSegments(ws) {
       if (!ws.length) return [];
-      const maxSec = Math.max(2, Number($('noys-maxsec').value) || 6);
-      const maxChars = Math.max(24, Number($('noys-maxchars').value) || 42);
+      const maxSec = Math.max(2, Number($('noys-maxsec').value) || 9);
+      const maxChars = Math.max(24, Number($('noys-maxchars').value) || 84);
       const gap = Math.max(.05, Number($('noys-gap').value) || .18);
-      const maxCPS = Math.max(10, Number($('noys-maxcps').value) || 20);
       const groups=[]; let cur=[];
+      const sentenceEnd = w => /[.!؟?؛۔…]$/.test((w?.t||'').trim());
       for (const next of ws) {
+        if (cur.length && sentenceEnd(cur[cur.length-1])) { groups.push(cur); cur=[]; }
         const candidate=[...cur,next];
         if (cur.length) {
-          const dur=Math.max(.1,next.s-cur[0].s);
-          const txt=textOf(candidate);
-          const tooLongTime=(next.s-cur[0].s)>maxSec;
-          const tooLongChars=txt.length>maxChars;
-          const tooFast=txt.length/dur>maxCPS;
-          const sentenceEnd=/[.!؟]$/.test(cur[cur.length-1].t);
-          if (tooLongTime||tooLongChars||tooFast||sentenceEnd) { groups.push(cur); cur=[]; }
+          const elapsed=next.s-cur[0].s;
+          const tooLongTime=elapsed>maxSec;
+          const tooLongChars=textOf(candidate).length>maxChars;
+          // Keep complete sentences together; split only at hard readability limits.
+          if (tooLongTime||tooLongChars) { groups.push(cur); cur=[]; }
         }
         cur.push(next);
       }
@@ -795,17 +794,15 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       });
       $('noys-segment-count').textContent=total?`${total} قطعه زیرنویس`:'هنوز قطعه‌ای ساخته نشده است.';
       ['noys-segment-pagination-top','noys-segment-pagination'].forEach(id=>{
-        const pager=$(id); pager.innerHTML='';
-        if(pageCount>1){
+        const pager=$(id); pager.replaceChildren();
+        if(total){
           const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
-          prev.addEventListener('click',()=>{segmentPage--;renderSegments();});
+          prev.addEventListener('click',()=>{if(segmentPage>0){segmentPage--;renderSegments();}});
           const info=document.createElement('span'); info.className='page-info';
-          info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} قطعه · صفحه ${segmentPage+1} از ${pageCount}`;
+          info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} باکس · صفحه ${segmentPage+1} از ${pageCount}`;
           const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
-          next.addEventListener('click',()=>{segmentPage++;renderSegments();});
+          next.addEventListener('click',()=>{if(segmentPage<pageCount-1){segmentPage++;renderSegments();}});
           pager.append(prev,info,next);
-        } else if(total){
-          const info=document.createElement('span'); info.className='page-info'; info.textContent=`نمایش همهٔ ${total} قطعه`; pager.append(info);
         }
       });
       renderTimeline(); updateButtons();
