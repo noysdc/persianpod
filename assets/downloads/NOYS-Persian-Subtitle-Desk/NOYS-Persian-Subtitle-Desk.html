@@ -242,6 +242,13 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-segment.active{border-color:var(--accent);box-shadow:0 0 0 1px rgba(255,242,0,.18)}
 .noys-segment.invalid{border-color:var(--danger)}
 .noys-segment-note{margin:8px 0;color:var(--muted);font-size:11px}
+.noys-local-tab{margin-top:10px;border:1px solid var(--glass-border);border-radius:14px;background:var(--input-bg);overflow:hidden}
+.noys-local-tab>summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.noys-local-tab>summary::-webkit-details-marker{display:none}
+.noys-local-tab>summary::after{content:'＋';font-size:18px;color:var(--accent)}
+.noys-local-tab[open]>summary::after{content:'−'}
+.noys-local-tab-body{padding:0 14px 14px}
+.noys-engine-heading{margin:8px 0 6px;font-weight:700}
 .noys-segment-pagination{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}
 .noys-segment-pagination .page-info{color:var(--muted);font-size:12px;min-width:150px;text-align:center}
 .noys-export-section{margin-top:18px}
@@ -342,29 +349,33 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <button id="noys-output-folder">انتخاب پوشه خروجی</button>
     <span id="noys-folder-label" class="small">پوشه‌ای انتخاب نشده؛ ذخیره با دانلود مرورگر</span>
   </div>
-  <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
-    <strong>موتور TinyASR روی رایانه</strong> <span id="noys-local-engine-state" class="small">بررسی موتور محلی…</span>
-    <p class="small" style="margin:6px 0 10px">پس از دریافت و استخراج ZIP موتور TinyASR، پوشه اصلی <b>tinyasr</b> را انتخاب کن. ابزار فقط فایل‌های داخل زیرپوشه <b>web</b> (از جمله index.html و WASM) را از آن ذخیره می‌کند؛ پوشه مدل‌ها جداگانه مدیریت می‌شود. مدل زبان را در بخش پایین معرفی کن.</p>
-    <div class="toolbar"><button id="noys-local-engine-pick" type="button">انتخاب پوشه موتور TinyASR</button><button id="noys-local-engine-clear" type="button" class="danger">پاک‌کردن موتور محلی</button><input id="noys-local-engine-files" type="file" webkitdirectory directory multiple hidden></div>
-    <div id="noys-local-engine-list" class="small" style="margin-top:8px">موتور محلی انتخاب نشده است.</div>
-  </div>
-  <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
-    <div class="toolbar" style="justify-content:space-between">
-      <strong>مدل محلی TinyASR</strong>
-      <span id="noys-local-model-state" class="small">در حال بررسی فایل‌های ذخیره‌شده…</span>
-    </div>
-    <p class="small" style="margin:6px 0 10px">مدل زبان از موتور جداست. فایل <b>fa.tzf.gz</b> را (و در صورت نیاز فایل کمکی <b>silero_vad.onnx</b> را) از رایانه انتخاب کن. این فایل‌ها جدا از موتور، در حافظه محلی همین مرورگر نگه‌داری می‌شوند.</p>
-    <div class="toolbar">
-      <button id="noys-local-model-pick" type="button">انتخاب فایل‌های مدل</button>
-      <button id="noys-local-model-clear" type="button" class="danger">پاک‌کردن فایل‌های محلی</button>
-      <input id="noys-local-model-files" type="file" multiple hidden accept=".tzf,.onnx,.bin,.tpar,.wasm,.gz">
-    </div>
-    <div id="noys-local-model-list" class="small" style="margin-top:8px">فایلی انتخاب نشده است.</div>
-    <p class="small" style="margin:6px 0 0">برای زبان فارسی، فایل <b>fa.tzf.gz</b> را انتخاب کن؛ فایل کمکی تشخیص سکوت <b>silero_vad.onnx</b> نیز باید در دسترس موتور باشد و می‌توانی آن را همین‌جا جداگانه انتخاب کنی. فایل‌های WASM جزو پوشه <b>web</b> موتور هستند. پس از تغییر فایل‌های موتور یا مدل، صفحه را تازه‌سازی کن.</p>
-  </div>
-  <p class="small" style="margin-top:10px">موتور و مدل TinyASR طبق سازوکار نسخه رسمی بارگذاری می‌شوند؛ ذخیره دستی فایل مدل در Cache مرورگر به‌تنهایی به معنی فعال‌شدن اجرای آفلاین نیست.</p>
+  <div class="noys-engine-heading">موتور TinyASR</div>
   <div id="noys-original"></div>
   <div id="noys-status">در حال بارگذاری موتور TinyASR…</div>
+  <p class="small" style="margin-top:10px;line-height:1.9">رابط موتور در حالت عادی از منبع رسمی بارگذاری می‌شود؛ با معرفی پوشه کامل موتور، فایل‌های محلی در اولویت قرار می‌گیرند. ذخیره مدل به‌تنهایی تضمین‌کننده اجرای کاملاً آفلاین نیست.</p>
+  <div class="noys-engine-heading" style="margin-top:18px">تنظیم فایل‌های محلی (در صورت نیاز)</div>
+  <details class="noys-local-tab">
+    <summary>انتخاب موتور محلی TinyASR <span id="noys-local-engine-state" class="small">بررسی موتور محلی…</span></summary>
+    <div class="noys-local-tab-body">
+      <p class="small" style="margin:6px 0 10px">پس از دریافت و استخراج ZIP موتور TinyASR، پوشه اصلی <b>tinyasr</b> را انتخاب کن. ابزار فقط فایل‌های داخل زیرپوشه <b>web</b> (از جمله index.html و WASM) را ذخیره می‌کند؛ مدل زبان جداگانه انتخاب می‌شود.</p>
+      <div class="toolbar"><button id="noys-local-engine-pick" type="button">انتخاب پوشه موتور TinyASR</button><button id="noys-local-engine-clear" type="button" class="danger">پاک‌کردن موتور محلی</button><input id="noys-local-engine-files" type="file" webkitdirectory directory multiple hidden></div>
+      <div id="noys-local-engine-list" class="small" style="margin-top:8px">موتور محلی انتخاب نشده است.</div>
+    </div>
+  </details>
+  <details class="noys-local-tab">
+    <summary>انتخاب مدل زبان فارسی و فایل‌های کمکی <span id="noys-local-model-state" class="small">در حال بررسی…</span></summary>
+    <div class="noys-local-tab-body">
+      <p class="small" style="margin:6px 0 10px">مدل زبان از موتور جداست. فایل <b>fa.tzf.gz</b> و در صورت نیاز <b>silero_vad.onnx</b> را انتخاب کن. این فایل‌ها جدا از موتور در حافظه محلی همین مرورگر نگه‌داری می‌شوند.</p>
+      <div class="toolbar">
+        <button id="noys-local-model-pick" type="button">انتخاب فایل‌های مدل</button>
+        <button id="noys-local-model-clear" type="button" class="danger">پاک‌کردن فایل‌های محلی</button>
+        <input id="noys-local-model-files" type="file" multiple hidden accept=".tzf,.onnx,.bin,.tpar,.wasm,.gz">
+      </div>
+      <div id="noys-local-model-list" class="small" style="margin-top:8px">فایلی انتخاب نشده است.</div>
+      <p class="small" style="margin:6px 0 0">برای زبان فارسی، <b>fa.tzf.gz</b> را انتخاب کن؛ فایل کمکی تشخیص سکوت <b>silero_vad.onnx</b> نیز باید در دسترس موتور باشد. فایل‌های WASM جزو پوشه <b>web</b> موتور هستند. پس از تغییر فایل‌های موتور یا مدل، صفحه را تازه‌سازی کن.</p>
+    </div>
+  </details>
+  <p class="small" style="margin-top:10px">فایل‌های محلی در اولویت قرار می‌گیرند؛ در صورت نبود فایل محلی، موتور ممکن است همچنان از اینترنت استفاده کند.</p>
   <p class="small" style="margin-top:10px;line-height:1.9">
     ⚠️ برای تشخیص گفتار فارسی، صدا را با ضبط‌کننده داخلی تلفن همراه یا نرم‌افزارهایی مانند Audacity ضبط کنید و فایل را اینجا آپلود کنید.
     مدل فارسی TinyASR حدود ۳۴ مگابایت است و یک‌بار دانلود می‌شود.
@@ -377,14 +388,15 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <span class="small">متن را ویرایش کنید، سپس زیرنویس را ذخیره کنید.</span>
   </div>
   <div id="noys-options">
-    <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="12" step=".5" value="9"></div>
-    <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="100" value="84"></div>
-    <div><label>فاصله انتهای زیرنویس (ثانیه)</label><input id="noys-gap" type="number" min=".05" max="1" step=".05" value=".18"></div>
+    <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="12" step=".5" value="7"></div>
+    <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="60" value="42"></div>
+    <div><label>حداقل زمان نمایش (ثانیه)</label><input id="noys-minsec" type="number" min=".5" max="3" step=".1" value="1"></div>
+    <div><label>فاصله بین زیرنویس‌ها (ثانیه)</label><input id="noys-gap" type="number" min=".05" max="1" step=".01" value=".08"></div>
+    <div><label>سرعت خواندن هدف (CPS)</label><input id="noys-targetcps" type="number" min="10" max="20" value="17"></div>
     <div><label>حداکثر سرعت خواندن (CPS)</label><input id="noys-maxcps" type="number" min="10" max="25" value="20"></div>
   </div>
   <p class="small" style="margin-top:8px">
-    زمان‌بندی جمله‌محور است: هر جمله تا حد ممکن در یک باکس می‌ماند؛ فقط جمله‌های خیلی بلند برای خوانایی شکسته می‌شوند.
-    استاندارد رایج: حداکثر ۴۲ کاراکتر در خط، ۱۷–۲۰ CPS، فاصله حداقل ۶۷ms.
+    زمان‌بندی جمله‌محور است: هر زیرنویس حداکثر دو خط دارد؛ هر خط تا ۴۲ کاراکتر. جمله‌ها تا حد ممکن حفظ می‌شوند و فقط در صورت عبور از محدودیت زمان، طول یا سرعت خواندن شکسته می‌شوند. تغییر تنظیمات، باکس‌ها را فوراً دوباره می‌چیند و نیازی به اجرای دوباره تشخیص گفتار نیست.
   </p>
   <div id="noys-output">
     <div>
@@ -470,6 +482,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       records.forEach(record => {
         if (!record || !record.name || !record.blob) return;
         if (record.name.startsWith("engine:")) localEngineFiles.set(record.name.slice(7),record.blob);
+        else if (record.name.startsWith("model:")) localFiles.set(record.name.slice(6),record.blob);
         else localFiles.set(record.name,record.blob);
       });
     } catch (e) { console.warn('NOYS local model cache:',e); }
@@ -546,7 +559,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       await new Promise((resolve,reject) => {
         const tx = localDb.transaction('assets','readwrite');
         const store = tx.objectStore('assets');
-        files.forEach(file => { store.put({name:file.name,blob:file}); localFiles.set(file.name,file); });
+        files.forEach(file => { store.put({name:'model:'+file.name,blob:file}); localFiles.set(file.name,file); });
         tx.oncomplete = resolve; tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error);
       });
       renderLocalFiles();
@@ -561,7 +574,8 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     localFiles.clear();
     if (localDb) await new Promise(resolve => {
       const tx = localDb.transaction('assets','readwrite');
-      tx.objectStore('assets').clear();
+      const store=tx.objectStore('assets');
+      [...localFiles.keys()].forEach(name=>{store.delete('model:'+name);store.delete(name);});
       tx.oncomplete = tx.onerror = tx.onabort = resolve;
     });
     renderLocalFiles();
@@ -714,11 +728,26 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     function textOf(a) {
       return a.map(x=>x.t).join(' ').replace(/\s+([،؛.!؟:])/g,'$1').trim();
     }
+    function wrapSubtitleText(value,maxLineChars=42) {
+      const words=(value||'').replace(/\s*\n\s*/g,' ').trim().split(/\s+/).filter(Boolean);
+      const lines=[]; let line='';
+      for(const word of words){
+        const candidate=line?line+' '+word:word;
+        if(line&&candidate.length>maxLineChars){lines.push(line);line=word;}
+        else line=candidate;
+      }
+      if(line)lines.push(line);
+      return lines.join('\n');
+    }
     function makeBaseSegments(ws) {
       if (!ws.length) return [];
-      const maxSec = Math.max(2, Number($('noys-maxsec').value) || 9);
-      const maxChars = Math.max(24, Number($('noys-maxchars').value) || 84);
-      const gap = Math.max(.05, Number($('noys-gap').value) || .18);
+      const maxSec = Math.max(2, Number($('noys-maxsec').value) || 7);
+      const maxChars = Math.max(24, Number($('noys-maxchars').value) || 42);
+      const maxBlockChars = maxChars * 2;
+      const minSec = Math.max(.5, Number($('noys-minsec').value) || 1);
+      const targetCps = Math.max(10, Number($('noys-targetcps').value) || 17);
+      const maxCps = Math.max(targetCps, Number($('noys-maxcps').value) || 20);
+      const gap = Math.max(.05, Number($('noys-gap').value) || .08);
       const groups=[]; let cur=[];
       const sentenceEnd = w => /[.!؟?؛۔…]$/.test((w?.t||'').trim());
       for (const next of ws) {
@@ -726,10 +755,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         const candidate=[...cur,next];
         if (cur.length) {
           const elapsed=next.s-cur[0].s;
+          const candidateText=textOf(candidate);
+          const requiredAtTarget=Math.max(minSec,candidateText.length/targetCps);
+          const impossibleAtMax=Math.max(minSec,candidateText.length/maxCps)>maxSec;
           const tooLongTime=elapsed>maxSec;
-          const tooLongChars=textOf(candidate).length>maxChars;
-          // Keep complete sentences together; split only at hard readability limits.
-          if (tooLongTime||tooLongChars) { groups.push(cur); cur=[]; }
+          const tooLongText=candidateText.length>maxBlockChars;
+          const tooManyLines=wrapSubtitleText(candidateText,maxChars).split('\n').length>2;
+          if(tooLongTime||tooLongText||tooManyLines||requiredAtTarget>maxSec||impossibleAtMax){groups.push(cur);cur=[];}
         }
         cur.push(next);
       }
@@ -738,15 +770,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         const start=Math.max(0,g[0].s);
         const nextStart=groups[i+1]?.[0]?.s;
         const lastStart=g[g.length-1].s;
+        const rawText=textOf(g);
+        const required=Math.min(maxSec,Math.max(minSec,rawText.length/targetCps,lastStart-start+.65));
+        const naturalEnd=Math.max(start+minSec,start+required);
+        const availableEnd=Number.isFinite(nextStart)?nextStart-gap:Infinity;
+        let end=Math.min(start+maxSec,naturalEnd,availableEnd);
+        if(end<start+minSec) end=Math.min(start+minSec,availableEnd);
+        if(end<=start) end=start+Math.min(minSec,maxSec);
         const duration=player?.duration;
-        let end=nextStart ? Math.min(nextStart-gap,lastStart+.65) : lastStart+.85;
-        if(Number.isFinite(duration)&&duration>0) end=Math.min(Math.max(start+.1,end),duration);
-        else end=Math.max(start+.25,end);
-        return {start,end,text:textOf(g),weight:g.length};
+        if(Number.isFinite(duration)&&duration>0) end=Math.min(end,duration);
+        return {start,end,text:wrapSubtitleText(rawText,maxChars),weight:g.length};
       });
     }
     function distributeText(text, templates) {
-      const tokens=(text||'').trim().split(/\s+/).filter(Boolean);
+      const tokens=(text||'').replace(/\s*\n\s*/g,' ').trim().split(/\s+/).filter(Boolean);
       if(!templates.length) return [];
       if(!tokens.length) return templates.map(x=>({...x,text:''}));
       const totalWeight=templates.reduce((n,x)=>n+Math.max(1,x.weight||1),0);
@@ -755,7 +792,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         usedWeight+=Math.max(1,seg.weight||1);
         const target=i===templates.length-1 ? tokens.length : Math.max(cursor,Math.round(tokens.length*usedWeight/totalWeight));
         const part=tokens.slice(cursor,target).join(' '); cursor=target;
-        return {...seg,text:part};
+        return {...seg,text:wrapSubtitleText(part,Math.max(24,Number($('noys-maxchars').value)||42))};
       });
     }
     function currentSegments() { return editedSegments.map(x=>({...x})); }
@@ -774,7 +811,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       $('noys-status').className=kind;
     }
     function syncTranscriptFromSegments() {
-      fa.value=editedSegments.map(x=>x.text).filter(Boolean).join(' ').replace(/\s+([،؛.!؟:])/g,'$1');
+      fa.value=editedSegments.map(x=>x.text).filter(Boolean).join(' ').replace(/\s*\n\s*/g,' ').replace(/\s+([،؛.!؟:])/g,'$1');
       fa.dataset.edited='1'; textWasEdited=true; directTextEdit=false;
     }
     function renderTimeline() {
@@ -892,11 +929,16 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       fa.value=transcript(); textWasEdited=false; segmentWasEdited=false; directTextEdit=false; fa.dataset.edited='';
       renderSegments(); setStatus('زمان‌بندی و متن اولیه TinyASR بازیابی شد.','good');
     };
-    ['noys-maxsec','noys-maxchars','noys-gap','noys-maxcps'].forEach(id=>$(id).addEventListener('change',()=>{
-      if(!baseSegments.length)return;
+    ['noys-maxsec','noys-maxchars','noys-minsec','noys-gap','noys-targetcps','noys-maxcps'].forEach(id=>$(id).addEventListener('input',()=>{
+      if(!words().length)return;
+      const sourceText=(textWasEdited||segmentWasEdited)?fa.value:transcript();
       baseSegments=makeBaseSegments(words());
-      if(!textWasEdited&&!segmentWasEdited) editedSegments=baseSegments.map(x=>({...x}));
+      editedSegments=distributeText(sourceText,baseSegments);
+      textWasEdited=true;
+      segmentWasEdited=false;
+      directTextEdit=false;
       renderSegments();
+      setStatus('باکس‌ها با تنظیمات تازه دوباره چیده شدند؛ نیازی به اجرای دوباره موتور نیست.','good');
     }));
 
     async function saveFile(name,content,type){
