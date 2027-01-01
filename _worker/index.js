@@ -52,7 +52,7 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
   const token = clean(env.TELEGRAM_BOT_TOKEN || "");
   // Keep form submissions on the private group configured for this Worker.
   // Never fall back to the public podcast-announcement channel.
-  const chatId = clean(env.TELEGRAM_CHAT_ID || "");
+  const chatId = clean(env.TELEGRAM_TARGET_CHAT_ID || "");
   if (!token || !chatId) {
     return { configured: false, documentSent: false, photoSent: false, documentError: "", photoError: "" };
   }
@@ -125,7 +125,7 @@ export default {
         try { await env.DB.prepare("SELECT 1 FROM registration_submissions LIMIT 1").first(); inboxTableReady = true; }
         catch { inboxTableReady = false; }
       }
-      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady, telegramConfigured: !!env.TELEGRAM_BOT_TOKEN, telegramChatConfigured: !!env.TELEGRAM_CHAT_ID });
+      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady, telegramConfigured: !!env.TELEGRAM_BOT_TOKEN, telegramChatConfigured: !!env.TELEGRAM_TARGET_CHAT_ID });
     }
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
