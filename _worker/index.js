@@ -131,8 +131,8 @@ export default {
         try {
           const meResponse = await fetch(telegramApi + "getMe");
           const me = await meResponse.json().catch(() => ({}));
-          telegramBotIdentityOk = meResponse.ok && me.ok === true && String(me.result?.username || "").toLowerCase() === "persianpod_bot";
-          if (!telegramBotIdentityOk) telegramBotError = me.ok === true ? "The configured token belongs to a different bot." : String(me.description || ("HTTP " + meResponse.status)).slice(0, 160);
+          telegramBotIdentityOk = meResponse.ok && me.ok === true && me.result?.is_bot === true;
+          if (!telegramBotIdentityOk) telegramBotError = String(me.description || (me.ok === true ? "The configured token did not identify a Telegram bot." : ("HTTP " + meResponse.status))).slice(0, 160);
         } catch (e) {
           telegramBotError = String(e && e.message ? e.message : e).slice(0, 160);
         }
