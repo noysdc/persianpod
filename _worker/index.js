@@ -105,7 +105,7 @@ export default {
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
     const recipient = clean(env.FORM_TO || "");
-    if (!/^\S+@\S+\.\S+$/.test(recipient)) return json({ success: false, message: "Form delivery is not configured" }, 503);
+    const emailConfigured = /^\S+@\S+\.\S+$/.test(recipient);
 
     const len = Number(request.headers.get("content-length") || 0);
     if (len > MAX_BYTES) return json({ success: false, message: "Too large" }, 413);
@@ -172,12 +172,16 @@ export default {
 
     const subject = clean(data.subject || "پرسشنامه‌ی جدید معرفی پادکست — PersianPod");
     let emailSent = false;
-    try {
-      const raw = buildRaw({ subject, body, replyTo, to: recipient, logoBytes, logoMime, title });
-      await env.EMAIL.send(new EmailMessage(FROM, recipient, raw));
-      emailSent = true;
-    } catch (e) {
-      console.error("PersianPod registration email delivery failed:", e && e.message ? e.message : e);
+    if (emailConfigured && env.EMAIL) {
+      try {
+        const raw = buildRaw({ subject, body, replyTo, to: recipient, logoBytes, logoMime, title });
+        await env.EMAIL.send(new EmailMessage(FROM, recipient, raw));
+        emailSent = true;
+      } catch (e) {
+        console.error("PersianPod registration email delivery failed:", e && e.message ? e.message : e);
+      }
+    } else {
+      console.error("PersianPod registration email delivery skipped: FORM_TO or EMAIL binding is not configured.");
     }
 
     const telegram = await sendTelegram(env, { title, body, logoBytes, logoMime });
@@ -185,6 +189,7 @@ export default {
     return json({
       success,
       inboxStored,
+      emailConfigured,
       emailSent,
       telegramConfigured: telegram.configured,
       telegramMessageSent: telegram.messageSent,
