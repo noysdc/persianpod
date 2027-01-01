@@ -13,8 +13,8 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 این ابزار با رابط فارسی و موتور **TinyASR** طراحی شده و برای پادکسترهایی کاربرد دارد که می‌خواهند از صدای اپیزودشان متن قابل ویرایش، متن آرشیوی یا فایل SRT بسازند.
 
 <div class="pp-action-buttons">
-  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-50677">دانلود فایل ابزار (۵۱ کیلوبایت)</a>
-  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-50677" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
+  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-54098">دانلود فایل ابزار (53 کیلوبایت)</a>
+  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-54098" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
 </div>
 
 <script>
@@ -29,7 +29,7 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
     link.textContent='در حال آماده‌سازی فایل…';
     link.setAttribute('aria-busy','true');
     try{
-      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-50677',{cache:'force-cache'});
+      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-54098',{cache:'force-cache'});
       if(!response.ok) throw new Error('download failed');
       var source=await response.blob();
       var file=new Blob([source],{type:'application/octet-stream'});
@@ -85,12 +85,12 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 در بخش تنظیمات می‌توانید این موارد را تغییر دهید:
 
-- **حداکثر زمان هر زیرنویس:** طول زمانی هر قطعه را محدود می‌کند.
-- **حداکثر طول هر خط:** از طولانی‌شدن بیش از اندازه سطرها جلوگیری می‌کند.
+- **حداکثر زمان هر زیرنویس:** سقف طول زمانی یک باکس است؛ مقدار پیش‌فرض ۹ ثانیه است.
+- **حداکثر طول هر خط:** سقف طول متن هر باکس است؛ مقدار پیش‌فرض ۸۴ نویسه است.
 - **فاصله انتهای زیرنویس:** فاصله‌ای میان پایان یک قطعه و شروع قطعه بعدی در نظر می‌گیرد.
-- **حداکثر سرعت خواندن (CPS):** تعداد نویسه‌هایی را که در هر ثانیه نمایش داده می‌شوند کنترل می‌کند.
+- **جمله‌بندی خودکار:** ابزار تا جای ممکن هر جمله را یک‌جا در یک باکس نگه می‌دارد و فقط جمله‌های طولانی را برای خوانایی به چند بخش تقسیم می‌کند؛ دیگر صرفاً به‌خاطر سرعت خواندن، باکس‌های ریز و متعدد نمی‌سازد.
 
-زمان شروع واژه‌ها از داده‌های TinyASR گرفته می‌شود؛ زمان پایان هر قطعه به‌صورت محاسباتی تخمین زده می‌شود. بنابراین خروجی SRT را پیش از انتشار، به‌خصوص در مکث‌ها، تغییر گوینده و جمله‌های کوتاه، با پخش صوت بررسی کنید. زمان‌بندی خودکار نقطه شروع خوبی است، نه جایگزین بازبینی انسانی.
+زمان شروع واژه‌ها از داده‌های TinyASR گرفته می‌شود؛ مرز جمله‌ها از نشانه‌های نگارشی متن تشخیص داده می‌شود و زمان پایان هر قطعه به‌صورت محاسباتی تخمین زده می‌شود. بنابراین خروجی SRT را پیش از انتشار، به‌خصوص در مکث‌ها، تغییر گوینده و جمله‌های کوتاه، با پخش صوت بررسی کنید. زمان‌بندی خودکار نقطه شروع خوبی است، نه جایگزین بازبینی انسانی.
 
 ### ۶. خروجی بگیرید
 
