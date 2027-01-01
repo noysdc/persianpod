@@ -64,6 +64,8 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
   const document = new Blob([markdown], { type: "text/markdown; charset=utf-8" });
   let documentSent = false;
   let photoSent = false;
+  let documentError = "";
+  let photoError = "";
 
   // Send the complete form as a real Markdown attachment.
   try {
@@ -74,9 +76,9 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
     const response = await fetch(api + "sendDocument", { method: "POST", body: fd });
     const result = await response.json().catch(() => ({}));
     documentSent = response.ok && result.ok === true;
-    if (!documentSent) console.error("PersianPod Telegram document delivery failed:", result.description || response.status);
+    if (!documentSent) { documentError = String(result.description || ("HTTP " + response.status)).slice(0, 300); console.error("PersianPod Telegram document delivery failed:", documentError); }
   } catch (e) {
-    console.error("PersianPod Telegram document delivery failed:", e && e.message ? e.message : e);
+    documentError = String(e && e.message ? e.message : e).slice(0, 300); console.error("PersianPod Telegram document delivery failed:", documentError);
   }
 
   // Send the cover independently; a failure must not undo the Markdown delivery.
@@ -90,13 +92,13 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
       const response = await fetch(api + "sendPhoto", { method: "POST", body: fd });
       const result = await response.json().catch(() => ({}));
       photoSent = response.ok && result.ok === true;
-      if (!photoSent) console.error("PersianPod Telegram photo delivery failed:", result.description || response.status);
+      if (!photoSent) { photoError = String(result.description || ("HTTP " + response.status)).slice(0, 300); console.error("PersianPod Telegram photo delivery failed:", photoError); }
     } catch (e) {
-      console.error("PersianPod Telegram photo delivery failed:", e && e.message ? e.message : e);
+      photoError = String(e && e.message ? e.message : e).slice(0, 300); console.error("PersianPod Telegram photo delivery failed:", photoError);
     }
   }
 
-  return { configured: true, documentSent, photoSent };
+  return { configured: true, documentSent, photoSent, documentError, photoError };
 }
 function b64word(s) { return `=?UTF-8?B?${b64utf8(s)}?=`; }
 
@@ -155,6 +157,7 @@ export default {
 
     // Additive inbox copy: failure here must never block the existing email/Telegram notifications.
     let inboxStored = false;
+    let submissionId = null;
     if (env.DB) {
       try {
         await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_submissions (
@@ -171,8 +174,9 @@ export default {
         )`).run();
         await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_received ON registration_submissions(received_at DESC)").run();
         await env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_registration_status ON registration_submissions(status, received_at DESC)").run();
-        await env.DB.prepare("INSERT INTO registration_submissions(received_at,status,title,rss,email,markdown,logo,logo_mime,email_status) VALUES(?,?,?,?,?,?,?,?,?)")
+        const saved = await env.DB.prepare("INSERT INTO registration_submissions(received_at,status,title,rss,email,markdown,logo,logo_mime,email_status) VALUES(?,?,?,?,?,?,?,?,?)")
           .bind(Date.now(), "pending", title.slice(0,300), rss.slice(0,1000), replyTo.slice(0,320), body.slice(0,190000), logoBytes, logoMime, "pending").run();
+        submissionId = Number(saved?.meta?.last_row_id || 0) || null;
         inboxStored = true;
       } catch (e) {
         console.error("PersianPod registration inbox insert failed:", e && e.message ? e.message : e);
@@ -194,6 +198,23 @@ export default {
     }
 
     const telegram = await sendTelegram(env, { title, body, logoBytes, logoMime });
+    if (env.DB && submissionId) {
+      try {
+        await env.DB.prepare(`CREATE TABLE IF NOT EXISTS registration_telegram_delivery (
+          submission_id INTEGER PRIMARY KEY,
+          attempted_at INTEGER NOT NULL,
+          configured INTEGER NOT NULL DEFAULT 0,
+          document_sent INTEGER NOT NULL DEFAULT 0,
+          photo_sent INTEGER NOT NULL DEFAULT 0,
+          document_error TEXT NOT NULL DEFAULT '',
+          photo_error TEXT NOT NULL DEFAULT ''
+        )`).run();
+        await env.DB.prepare("INSERT OR REPLACE INTO registration_telegram_delivery(submission_id,attempted_at,configured,document_sent,photo_sent,document_error,photo_error) VALUES(?,?,?,?,?,?,?)")
+          .bind(submissionId, Date.now(), telegram.configured ? 1 : 0, telegram.documentSent ? 1 : 0, telegram.photoSent ? 1 : 0, telegram.documentError || "", telegram.photoError || "").run();
+      } catch (e) {
+        console.error("PersianPod Telegram delivery diagnostics could not be stored:", e && e.message ? e.message : e);
+      }
+    }
     const success = inboxStored || emailSent || telegram.documentSent || telegram.photoSent;
     return json({
       success,
@@ -203,6 +224,8 @@ export default {
       telegramConfigured: telegram.configured,
       telegramDocumentSent: telegram.documentSent,
       telegramPhotoSent: telegram.photoSent,
+      telegramDocumentError: telegram.documentError || "",
+      telegramPhotoError: telegram.photoError || "",
     }, success ? 200 : 502);
   },
 };
