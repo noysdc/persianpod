@@ -407,7 +407,8 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <div id="noys-segment-tools">
     <strong>۳. ویرایش قطعات زیرنویس</strong>
-    <button id="noys-rebuild-segments" disabled>بازسازی از متن</button>
+    <button id="noys-refresh-boxes" class="primary" disabled>به‌روزرسانی باکس‌ها از زمان‌های فعلی</button>
+    <button id="noys-rebuild-segments" disabled>بازسازی متن در باکس‌ها</button>
     <button id="noys-reset-segments" disabled>بازگشت به زمان‌بندی اولیه</button>
     <span id="noys-segment-count" class="small">هنوز قطعه‌ای ساخته نشده است.</span>
   </div>
@@ -896,6 +897,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       buttons.forEach(id=>$(id).disabled=!ready);
       $('noys-rebuild-segments').disabled=!baseSegments.length;
       $('noys-reset-segments').disabled=!baseSegments.length;
+      $('noys-refresh-boxes').disabled=words().length===0;
     }
     function refresh() {
       const ws=words();
@@ -919,6 +921,36 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       refreshTimer=setTimeout(refresh,180);
     }).observe(out,{childList:true,subtree:true,characterData:true});
 
+    // بازسازی مستقل باکس‌ها از داده‌های موجود؛ موتور و فایل صوتی دوباره بارگذاری یا اجرا نمی‌شوند.
+    $('noys-refresh-boxes').onclick=()=>{
+      const ws=words();
+      if(!ws.length){
+        setStatus('هنوز زمان‌بندی واژه‌ها در خروجی TinyASR پیدا نشده است. اگر تشخیص گفتار تمام شده، خروجی موتور را بررسی کن.','bad');
+        return;
+      }
+      const currentText=(textWasEdited||segmentWasEdited||directTextEdit)&&fa.value.trim()?fa.value.trim():transcript();
+      if(!currentText){
+        setStatus('متنی برای ساخت باکس‌ها پیدا نشد.','bad');
+        return;
+      }
+      baseSegments=makeBaseSegments(ws);
+      if(!baseSegments.length){
+        setStatus('از زمان‌های موجود نتوانستم زمان‌بندی زیرنویس بسازم.','bad');
+        return;
+      }
+      editedSegments=distributeText(currentText,baseSegments);
+      fa.value=currentText;
+      textWasEdited=false;segmentWasEdited=false;directTextEdit=false;
+      lastWordSignature=ws.map(w=>`${w.s.toFixed(3)}:${w.t}`).join('|');
+      segmentPage=0;
+      renderSegments();
+      const tokenCount=currentText.split(/\\s+/).filter(Boolean).length;
+      const note=tokenCount>ws.length*1.25
+        ? ` توجه: ${ws.length} زمان واژه برای ${tokenCount} واژه متن پیدا شد؛ ممکن است بخشی از زمان‌بندی‌ها هنوز در خروجی موتور حاضر نباشد.`
+        : '';
+      setStatus(`${editedSegments.length} باکس از ${ws.length} زمان واژه موجود ساخته شد؛ تشخیص گفتار دوباره اجرا نشد.${note}`,'good');
+      $('noys-segments').scrollIntoView({behavior:'smooth',block:'start'});
+    };
     $('noys-rebuild-segments').onclick=()=>{
       if(!baseSegments.length)return;
       editedSegments=distributeText(fa.value,editedSegments.length?editedSegments:baseSegments);
