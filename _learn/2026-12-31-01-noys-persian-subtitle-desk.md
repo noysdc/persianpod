@@ -58,6 +58,19 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 ### ۱. فایل ابزار را دریافت و اجرا کنید
 
+### دریافت موتور و مدل فارسی TinyASR
+
+برای راه‌اندازی محلی، این دو دریافت جداگانه‌اند:
+
+<div class="pp-action-buttons">
+  <a class="pp-action-btn pp-action-primary" href="https://github.com/dkaraush/tinyasr/archive/refs/heads/main.zip" target="_blank" rel="noopener">دانلود موتور TinyASR (ZIP)</a>
+  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/fa.tzf.gz" target="_blank" rel="noopener">دانلود مدل زبان فارسی (fa.tzf.gz)</a>
+  <a class="pp-action-btn pp-action-secondary" href="https://github.com/dkaraush/tinyasr/raw/refs/heads/main/models/silero_vad.onnx" target="_blank" rel="noopener">دانلود فایل کمکی silero_vad.onnx</a>
+</div>
+
+- **موتور:** ZIP را استخراج کنید و در ابزار، پوشه اصلی `tinyasr` را انتخاب کنید. ابزار فایل‌های پوشه `web` را از آن وارد می‌کند.
+- **مدل زبان:** فایل `fa.tzf.gz` را جداگانه در قسمت «مدل محلی TinyASR» انتخاب کنید.
+- **فایل کمکی:** `silero_vad.onnx` را نیز در همان قسمت مدل محلی معرفی کنید.
 1. روی لینک دانلود مستقیم بالا بزنید و فایل `NOYS-Persian-Subtitle-Desk.html` را ذخیره کنید.
 2. فایل را در پوشه‌ای مشخص نگه دارید؛ برای استفاده‌های بعدی لازم نیست هر بار نسخه تازه‌ای دریافت کنید، مگر اینکه نسخه ابزار به‌روزرسانی شده باشد.
 3. فایل را با نسخه به‌روز مرورگر **Chrome** یا **Edge** باز کنید.
@@ -118,7 +131,7 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 
 ### موتور تشخیص گفتار
 
-هسته تشخیص گفتار این ابزار **TinyASR** است و رابط فعلی مدل فارسی آن را بارگذاری می‌کند. زبان تشخیص از مدل فارسی می‌آید، نه از قابلیت دیکته ویندوز. فایل HTML به‌تنهایی شامل همه موتور و مدل نیست؛ رابط و وابستگی‌های TinyASR از منبع آنلاین بارگیری می‌شوند و مدل فارسی نیز در نخستین استفاده به دریافت نیاز دارد.
+هسته تشخیص گفتار این ابزار **TinyASR** است. موتور و مدل زبان دو جزء مستقل‌اند: فایل‌های موتور از پوشه `web` مخزن TinyASR و مدل فارسی از فایل `fa.tzf.gz` تأمین می‌شود. فایل HTML به‌تنهایی شامل موتور و مدل نیست؛ برای راه‌اندازی محلی، هر دو را مطابق لینک‌ها و مراحل بالا جداگانه دریافت و معرفی کنید.
 
 ### فایل صوتی و حریم خصوصی
 
