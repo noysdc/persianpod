@@ -41388,12 +41388,12 @@
     "first_at": "2026-12-27",
     "first_year": 1405,
     "last": "1405/10/11",
-    "last_at": "2027-01-01T17:09:00Z",
+    "last_at": "2027-01-01T19:42:00Z",
     "last_link": "https://www.dw.com/fa-ir/گفتگوی-تلفنی-ترامپ-و-آیزنکوت-درباره-ایران-پیش-از-نشست-امنیتی-کاخ-سفید/live-80329535?maca=per-rss-per-all_volltext-5613-xml-mrss",
     "last_title": "گفتگوی تلفنی ترامپ و آیزنکوت درباره ایران پیش از نشست امنیتی کاخ سفید",
     "recent": [
       {
-        "at": "2027-01-01T17:09:00Z",
+        "at": "2027-01-01T19:42:00Z",
         "link": "https://www.dw.com/fa-ir/گفتگوی-تلفنی-ترامپ-و-آیزنکوت-درباره-ایران-پیش-از-نشست-امنیتی-کاخ-سفید/live-80329535?maca=per-rss-per-all_volltext-5613-xml-mrss",
         "title": "گفتگوی تلفنی ترامپ و آیزنکوت درباره ایران پیش از نشست امنیتی کاخ سفید"
       },
@@ -124482,8 +124482,8 @@
       0,
       0,
       4,
-      5,
-      4,
+      6,
+      3,
       2,
       2,
       8,
@@ -196161,19 +196161,24 @@
   "tarikh-bdon-sansor": {
     "avg_gap_days": 0.5,
     "avg_length": 10,
-    "episodes": 4396,
-    "eps_365": 737,
-    "eps_90": 234,
+    "episodes": 4397,
+    "eps_365": 738,
+    "eps_90": 235,
     "first_at": "2023-09-13",
     "first_year": 1402,
-    "last": "1405/10/10",
-    "last_at": "2026-12-31T12:30:00Z",
-    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356d254d9b885ae3ccb7c5",
-    "last_title": "قسمت چهارهزار و سیصد و هفتاد و هفت",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T19:50:00Z",
+    "last_link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3802fe6cbfeebc0dec194f",
+    "last_title": "قسمت چهارهزار و سیصد و هفتاد و هشت",
     "max_length": 45,
     "median_length": 10,
     "min_length": 5,
     "play": [
+      {
+        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b3802fe6cbfeebc0dec194f/media.mp3",
+        "at": "2027-01-01T19:50:00Z",
+        "t": "قسمت چهارهزار و سیصد و هفتاد و هشت"
+      },
       {
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b356d254d9b885ae3ccb7c5/media.mp3",
         "at": "2026-12-31T12:30:00Z",
@@ -196208,14 +196213,14 @@
         "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b340f6f8ebc77b21ce2a8a6/media.mp3",
         "at": "2026-12-29T20:00:00Z",
         "t": "قسمت چهارهزار و سیصد و هفتاد و یک"
-      },
-      {
-        "a": "https://sphinx.acast.com/p/open/s/652fdf0e124b9d0012c3879f/e/6b340e9607fa1cdf1b42ccb3/media.mp3",
-        "at": "2026-12-29T19:48:39Z",
-        "t": "قسمت چهارهزار و سیصد و هفتاد"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T19:50:00Z",
+        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b3802fe6cbfeebc0dec194f",
+        "title": "قسمت چهارهزار و سیصد و هفتاد و هشت"
+      },
       {
         "at": "2026-12-31T12:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356d254d9b885ae3ccb7c5",
@@ -196225,11 +196230,6 @@
         "at": "2026-12-31T10:30:00Z",
         "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356c105abfbe6793e96560",
         "title": "قسمت چهارهزار و سیصد و هفتاد و شش"
-      },
-      {
-        "at": "2026-12-31T06:55:00Z",
-        "link": "https://shows.acast.com/tarikh-tmdn-1/episodes/6b356bbc7dde167e0bdaece0",
-        "title": "قسمت چهارهزار و سیصد و هفتاد و پنج"
       }
     ],
     "recent_30d": [
@@ -196244,7 +196244,7 @@
       84,
       77,
       73,
-      84
+      85
     ],
     "status": "active"
   },
