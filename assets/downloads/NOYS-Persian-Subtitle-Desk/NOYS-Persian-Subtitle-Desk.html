@@ -260,11 +260,12 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-segment-pagination button{flex:0 0 auto;min-height:36px;white-space:nowrap}
 .noys-segment-pagination .page-info{flex:0 1 auto;min-width:150px;line-height:1.8}
 @media(max-width:900px){
-  .noys-segment{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 92px;gap:8px;padding:10px}
+  .noys-segment{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding:10px}
   .noys-segment textarea{grid-column:1 / -1;grid-row:2;min-height:76px;width:100%;box-sizing:border-box}
   .noys-segment .seg-index{grid-column:1 / -1;grid-row:1}
-  .noys-segment input{min-width:0;width:100%;box-sizing:border-box}
-  .noys-segment .seg-actions{grid-column:3;grid-row:3 / span 2;display:flex;flex-direction:column;gap:5px}
+  .noys-segment input{grid-row:3;min-width:0;width:100%;min-height:42px;box-sizing:border-box}
+  .noys-segment .seg-actions{grid-column:1 / -1;grid-row:4;display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}
+  .noys-segment .seg-actions button{flex:1 1 calc(25% - 6px);min-height:40px}
   .noys-segment-pagination{gap:7px;margin:12px 0;padding:4px 0}
 }
 @media(max-width:620px){
