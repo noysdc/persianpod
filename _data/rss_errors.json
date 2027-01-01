@@ -47,10 +47,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
-  "ahsan-ashrfi": {
-    "error": "RuntimeError: TimeoutError: timed out",
-    "rss": "http://shamsrumi.com/author/admin3/feed"
-  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -182,6 +178,10 @@
   "dorh-hai-aamozsh-zban-aalmani": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
     "rss": "https://faridlingo.ir/category/german-courses/feed/"
+  },
+  "dsht": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://ictbank.ir/dashtpodcast/feed/podcast/"
   },
   "fail-soti": {
     "error": "RuntimeError: URLError: <urlopen error [Errno 101] Network is unreachable>",
@@ -394,6 +394,10 @@
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://feeds.feedburner.com/poiu/bJJk"
+  },
+  "ntaij-jst-ojo-brai-hfth-aol-roz-aol": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://zabanbiamooz.com/?feed=rss2&s=%D9%87%D9%81%D8%AA%D9%87+%D8%A7%D9%88%D9%84+%D8%B1%D9%88%D8%B2+%D8%A7%D9%88%D9%84"
   },
   "o-ain-tnha-bazi-jhan-bod": {
     "error": "ValueError: no items in feed",
