@@ -13,8 +13,8 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 این ابزار با رابط فارسی و موتور **TinyASR** طراحی شده و برای پادکسترهایی کاربرد دارد که می‌خواهند از صدای اپیزودشان متن قابل ویرایش، متن آرشیوی یا فایل SRT بسازند.
 
 <div class="pp-action-buttons">
-  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html">دانلود فایل ابزار</a>
-  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html" target="_blank" rel="noopener">بازکردن در مرورگر</a>
+  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-43172">دانلود فایل ابزار (۴۲ کیلوبایت)</a>
+  <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-43172" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
 </div>
 
 <script>
@@ -29,7 +29,7 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
     link.textContent='در حال آماده‌سازی فایل…';
     link.setAttribute('aria-busy','true');
     try{
-      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html',{cache:'force-cache'});
+      var response=await fetch('/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-43172',{cache:'force-cache'});
       if(!response.ok) throw new Error('download failed');
       var source=await response.blob();
       var file=new Blob([source],{type:'application/octet-stream'});
