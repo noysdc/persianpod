@@ -562,6 +562,14 @@ async function api(req,env,url){
     if(!r.meta?.changes)return json({error:"درخواست پیدا نشد."},404);
     return json({ok:true,id,status});
   }
+  if(url.pathname==="/api/registration/inbox/delete"&&req.method==="POST"){
+    const d=await req.json().catch(()=>({}));const id=Number(d.id||0);
+    if(!Number.isInteger(id)||id<1)return json({error:"شناسه درخواست معتبر نیست."},400);
+    const r=await env.DB.prepare("DELETE FROM registration_submissions WHERE id=?").bind(id).run();
+    if(!r.meta?.changes)return json({error:"درخواست پیدا نشد."},404);
+    await env.DB.prepare("INSERT INTO admin_events(kind,detail,created_at) VALUES('registration_submission_deleted',?,?)").bind("registration submission #"+id,Date.now()).run().catch(()=>{});
+    return json({ok:true,id,deleted:true});
+  }
   if(url.pathname==="/api/registration/inspect"&&req.method==="POST"){
     const d=await req.json().catch(()=>({}));const form=regParseForm(d.form||"");const rss=String(d.rss||form.front.rss||"").trim();
     let feed=null;if(rss)feed=await regReadFeed(rss);
