@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T12:02:35Z",
+ "generated_at": "2027-01-01T10:39:09Z",
  "cycle": {},
  "totals": {
-  "done": 881,
-  "pending": 1014,
+  "done": 884,
+  "pending": 1024,
   "error": 302,
   "protected": 1,
   "manual": 71,
@@ -244,19 +244,6 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 45
-  },
-  {
-   "slug": "baha-i-education-farsi",
-   "title": "Baha'i Education (فارسی)",
-   "category": "فلسفه و دین",
-   "permalink": "/podcasts/baha-i-education-farsi/",
-   "status": "done",
-   "reason": "gemini-3.5-flash-lite",
-   "last_run": "2026-12-31T09:52:06Z",
-   "last_result": "fixed",
-   "model": "gemini-3.5-flash-lite",
-   "creator": "",
-   "episode_count": 14
   },
   {
    "slug": "bar-sefr-br-sfr",
@@ -1635,6 +1622,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 297
+  },
+  {
+   "slug": "aaoi-tak",
+   "title": "آوی تاک",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/aaoi-tak/",
+   "status": "done",
+   "reason": "gemini-3.8-flash",
+   "last_run": "2027-01-01T10:12:57Z",
+   "last_result": "fixed",
+   "model": "gemini-3.8-flash",
+   "creator": "",
+   "episode_count": 70
   },
   {
    "slug": "aait-allh-ohid-khrasani",
@@ -3028,6 +3028,19 @@
    "episode_count": 37
   },
   {
+   "slug": "brhan-khlf",
+   "title": "برهان خلف",
+   "category": "طنز و سرگرمی",
+   "permalink": "/podcasts/brhan-khlf/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-01T10:12:57Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "bridh-skhnan-dktr-alhi-ghmshh-ai",
    "title": "بریده سخنان دکتر الهی قمشه ای",
    "category": "فلسفه و دین",
@@ -4287,6 +4300,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 22
+  },
+  {
+   "slug": "dniai-amoaj-klmat",
+   "title": "دنیای امواج کلمات",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/dniai-amoaj-klmat/",
+   "status": "done",
+   "reason": "gemini-3.8-flash",
+   "last_run": "2027-01-01T10:12:57Z",
+   "last_result": "fixed",
+   "model": "gemini-3.8-flash",
+   "creator": "",
+   "episode_count": 28
   },
   {
    "slug": "dh-dghighh-mks",
@@ -7992,6 +8018,19 @@
    "model": "gemini-3.6-flash",
    "creator": "",
    "episode_count": 38
+  },
+  {
+   "slug": "hd-llnas",
+   "title": "هدى للناس",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/hd-llnas/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-01T10:12:57Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 54
   },
   {
    "slug": "hra-hara",
@@ -18121,6 +18160,19 @@
    "episode_count": 10
   },
   {
+   "slug": "tigl-kst",
+   "title": "تیگل‌کست",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/tigl-kst/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 22
+  },
+  {
    "slug": "srot-khamosh-silent-wealth",
    "title": "ثروت خاموش (Silent Wealth)",
    "category": "کسب‌وکار و اقتصاد",
@@ -19863,6 +19915,19 @@
    "episode_count": 13
   },
   {
+   "slug": "radio-airanmhr",
+   "title": "رادیو ایرانمهر",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/radio-airanmhr/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-aistgah-shb-radio-istgah-shab",
    "title": "رادیو ایستگاه شب Radio Istgah Shab",
    "category": "ادبیات و کتاب",
@@ -21540,6 +21605,19 @@
    "episode_count": 146
   },
   {
+   "slug": "zi-asprt",
+   "title": "زی اسپرت",
+   "category": "ورزش",
+   "permalink": "/podcasts/zi-asprt/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "zistn-az-no",
    "title": "زیستن از نو",
    "category": "مستند و روایت",
@@ -21733,6 +21811,19 @@
    "model": "",
    "creator": "",
    "episode_count": 20
+  },
+  {
+   "slug": "sfrh-aimn",
+   "title": "سفره ایمن",
+   "category": "سبک زندگی و سلامت",
+   "permalink": "/podcasts/sfrh-aimn/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "sfri-dr-dl-tarikh",
@@ -24790,6 +24881,19 @@
    "episode_count": 18
   },
   {
+   "slug": "hmhmat",
+   "title": "همهمات",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/hmhmat/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 14
+  },
+  {
    "slug": "hnr-jng",
    "title": "هنر جنگ",
    "category": "آموزش و مهارت",
@@ -24905,6 +25009,19 @@
    "model": "",
    "creator": "",
    "episode_count": 32
+  },
+  {
+   "slug": "hgz",
+   "title": "هگز",
+   "category": "هنر",
+   "permalink": "/podcasts/hgz/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "o-ain-tnha-bazi-jhan-bod",
@@ -25503,6 +25620,19 @@
    "model": "",
    "creator": "",
    "episode_count": 64
+  },
+  {
+   "slug": "podcast-titrazh",
+   "title": "پادکست تیتراژ",
+   "category": "هنر",
+   "permalink": "/podcasts/podcast-titrazh/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-jdi",
@@ -26519,6 +26649,19 @@
    "episode_count": 20
   },
   {
+   "slug": "podcast-farsi-nish-o-nosh",
+   "title": "پادکست فارسی نیش و نوش",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/podcast-farsi-nish-o-nosh/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-farsi-hai-chnl-hichannelpodcast-hai-chnl",
    "title": "پادکست فارسی های چنل HiChannelPodcast های‌چنل",
    "category": "مستند و روایت",
@@ -26974,6 +27117,19 @@
    "episode_count": 76
   },
   {
+   "slug": "podcast-mikh",
+   "title": "پادکست میخ",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/podcast-mikh/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-nami",
    "title": "پادکست نامی",
    "category": "مستند و روایت",
@@ -27063,6 +27219,19 @@
    "model": "",
    "creator": "",
    "episode_count": 10
+  },
+  {
+   "slug": "podcast-hai-skolar-dmokrat-ha",
+   "title": "پادکست های سکولار دموکرات ها",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/podcast-hai-skolar-dmokrat-ha/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 15
   },
   {
    "slug": "podcast-hshtg",
