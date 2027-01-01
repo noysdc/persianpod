@@ -19,7 +19,16 @@ function b64utf8(str) {
 const wrap = (b) => b.replace(/.{1,76}/g, "$&\r\n").trimEnd();
 const clean = (s) => String(s).replace(/[\r\n]+/g, " ").trim();
 
-function buildRaw({ subject, body, replyTo, to }) {
+function b64bytes(bytes) {
+  let bin = "";
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    bin += String.fromCharCode(...bytes.subarray(i, i + chunk));
+  }
+  return btoa(bin);
+}
+function buildRaw({ subject, body, replyTo, to, logoBytes, logoMime, title }) {
+  const boundary = "persianpod-" + crypto.randomUUID().replace(/-/g, "");
   const headers = [
     `From: ${b64word("پرشین‌پاد")} <${FROM}>`,
     `To: ${to}`,
@@ -27,11 +36,58 @@ function buildRaw({ subject, body, replyTo, to }) {
     `Date: ${new Date().toUTCString()}`,
     `Message-ID: <${crypto.randomUUID()}@persianpod.ir>`,
     "MIME-Version: 1.0",
-    "Content-Type: text/plain; charset=UTF-8",
-    "Content-Transfer-Encoding: base64",
+    `Content-Type: multipart/mixed; boundary="${boundary}"`,
   ];
-  if (replyTo && /^\S+@\S+\.\S+$/.test(replyTo)) headers.push(`Reply-To: ${replyTo}`);
-  return headers.join("\r\n") + "\r\n\r\n" + wrap(b64utf8(body)) + "\r\n";
+  if (replyTo && /^\\S+@\\S+\\.\\S+$/.test(replyTo)) headers.push(`Reply-To: ${replyTo}`);
+  let raw = headers.join("\\r\\n") + "\\r\\n\\r\\n";
+  raw += `--${boundary}\\r\\nContent-Type: text/plain; charset=UTF-8\\r\\nContent-Transfer-Encoding: base64\\r\\n\\r\\n${wrap(b64utf8((title ? title + "\\n\\n" : "") + body))}\\r\\n`;
+  if (logoBytes && logoBytes.length) {
+    const ext = logoMime === "image/png" ? "png" : logoMime === "image/webp" ? "webp" : "jpg";
+    const filename = "persianpod-cover." + ext;
+    raw += `--${boundary}\\r\\nContent-Type: ${logoMime}; name="${filename}"\\r\\nContent-Disposition: attachment; filename="${filename}"\\r\\nContent-Transfer-Encoding: base64\\r\\n\\r\\n${wrap(b64bytes(logoBytes))}\\r\\n`;
+  }
+  return raw + `--${boundary}--\\r\\n`;
+}
+async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
+  const token = clean(env.TELEGRAM_BOT_TOKEN || "");
+  const chatId = clean(env.TELEGRAM_CHAT_ID || "@persian_pod_ir");
+  if (!token) return { configured: false, photoSent: false, messageSent: false };
+  const api = "https://api.telegram.org/bot" + token + "/";
+  let photoSent = !logoBytes || !logoBytes.length;
+  let messageSent = false;
+  if (logoBytes && logoBytes.length) {
+    try {
+      const fd = new FormData();
+      fd.set("chat_id", chatId);
+      fd.set("caption", "درخواست جدید ثبت پادکست: " + (title || "بدون عنوان"));
+      fd.set("photo", new Blob([logoBytes], { type: logoMime }), "persianpod-cover");
+      const response = await fetch(api + "sendPhoto", { method: "POST", body: fd });
+      const result = await response.json().catch(() => ({}));
+      photoSent = response.ok && result.ok === true;
+      if (!photoSent) console.error("PersianPod Telegram photo delivery failed:", result.description || response.status);
+    } catch (e) {
+      console.error("PersianPod Telegram photo delivery failed:", e && e.message ? e.message : e);
+    }
+  }
+  const fullText = "درخواست جدید ثبت پادکست\\n" + (title || "") + "\\n\\n" + body;
+  try {
+    for (let i = 0; i < fullText.length; i += 3900) {
+      const response = await fetch(api + "sendMessage", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ chat_id: chatId, text: fullText.slice(i, i + 3900), disable_web_page_preview: true }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.ok !== true) {
+        console.error("PersianPod Telegram message delivery failed:", result.description || response.status);
+        return { configured: true, photoSent, messageSent: false };
+      }
+    }
+    messageSent = true;
+  } catch (e) {
+    console.error("PersianPod Telegram message delivery failed:", e && e.message ? e.message : e);
+  }
+  return { configured: true, photoSent, messageSent };
 }
 function b64word(s) { return `=?UTF-8?B?${b64utf8(s)}?=`; }
 
@@ -115,13 +171,24 @@ export default {
     }
 
     const subject = clean(data.subject || "پرسشنامه‌ی جدید معرفی پادکست — PersianPod");
-    const raw = buildRaw({ subject, body, replyTo, to: recipient });
-
+    let emailSent = false;
     try {
+      const raw = buildRaw({ subject, body, replyTo, to: recipient, logoBytes, logoMime, title });
       await env.EMAIL.send(new EmailMessage(FROM, recipient, raw));
+      emailSent = true;
     } catch (e) {
-      return json({ success: false, message: "Send failed" }, 502);
+      console.error("PersianPod registration email delivery failed:", e && e.message ? e.message : e);
     }
-    return json({ success: true, inboxStored });
+
+    const telegram = await sendTelegram(env, { title, body, logoBytes, logoMime });
+    const success = inboxStored || emailSent || telegram.messageSent || telegram.photoSent;
+    return json({
+      success,
+      inboxStored,
+      emailSent,
+      telegramConfigured: telegram.configured,
+      telegramMessageSent: telegram.messageSent,
+      telegramPhotoSent: telegram.photoSent,
+    }, success ? 200 : 502);
   },
 };
