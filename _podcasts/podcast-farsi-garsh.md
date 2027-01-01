@@ -25,9 +25,9 @@ published: true
 سفر با سرعت صوت به ناشنیده‌های تاریخ و نادیده‌های جغرافیای ایران
 
 ## تازه‌ترین قسمت‌ها
+- [آخرین روزهای لطفعلی خان زند | نوار سوم - راوی: یاسر یسنا](https://s3.castbox.fm/e6/05/00/3e513446eaa5ef5a9c6fe2b9ad.mp3){:target="_blank" rel="noopener"}
 - [آخرین روزهای لطفعلی خان زند | نوار دوم - راوی: یاسر یسنا](https://s3.castbox.fm/c3/ed/b9/8d0e634845bd806a0f5ad58b1d.mp3){:target="_blank" rel="noopener"}
 - [آخرین روزهای لطفعلی خان زند | نوار یکم - راوی: یاسر یسنا](https://s3.castbox.fm/34/d5/24/51084d458aa96ced51fa54ce70.mp3){:target="_blank" rel="noopener"}
-- [نوار ۴۵ | شکارِ مادرِ شاه | ماجرای پیشنهاد امیرکبیر به ناصرالدین شاه](https://s3.castbox.fm/c9/19/43/da53c44e338c105fe6c27db0eb.mp3){:target="_blank" rel="noopener"}
 
 ---
 

@@ -26,9 +26,9 @@ published: true
 در اینجا خلاصه کتاب ها و مقالات 📕 جالبی رو که خوندم با شما شریک می شوم-- برداشت این مطالب با یا بدون ذکر منبع جهت نشر علم آزاد است.
 
 ## تازه‌ترین قسمت‌ها
+- [مسئله تخصیص اعتبار! چرا از تجربه‌های واقعی، درس‌های اشتباه می‌گیریم؟](https://s3.castbox.fm/24/d6/aa/f076e742c4a2627d059918dca3.mp3){:target="_blank" rel="noopener"}
 - [جرم کمتر یا مجرم بیشتر! چرا حکومت‌ها به مجازات اعتیاد پیدا می‌کنند؟](https://s3.castbox.fm/03/06/fa/2126e246b6b2dfffaaec28cb72.mp3){:target="_blank" rel="noopener"}
 - [پارادوکس فرزندآوری](https://s3.castbox.fm/04/ee/e2/5dd175459893accd03fac3fb08.mp3){:target="_blank" rel="noopener"}
-- [چرا حتی وقتی گرسنه نیستیم، غذا می‌خوریم؟](https://s3.castbox.fm/e1/3f/60/f93d8a4221a50d47caa9ad241f.mp3){:target="_blank" rel="noopener"}
 
 ---
 

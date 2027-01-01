@@ -27,9 +27,9 @@ published: true
 کتابخانه صوتی راتا، هر هفته سه‌شنبه‌ها و پنج‌شنبه‌ها یک کتاب صوتی را منتشر می‌کند. کتاب‌ها با اجازه‌ ناشر منتشر می‌شود و می‌توانید آن را به صورت قانونی گوش دهید. تماس برای اطلاعات بیشتر:info@NewshaCast.com
 
 ## تازه‌ترین قسمت‌ها
+- [بچه‌ها در جشن تولد - بخش ۱](https://www.spreaker.com/episode/bchh-ha-dr-jshn-twld-bkhsh-1--76281067){:target="_blank" rel="noopener"}
 - [آنجا که تمام می‌شود، پیدایم کن (بخش یازدهم - پایانی)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-yazdhm-payany--76263029){:target="_blank" rel="noopener"}
 - [آنجا که تمام می‌شود، پیدایم کن (بخش دهم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-dhm--76262920){:target="_blank" rel="noopener"}
-- [آنجا که تمام می‌شود، پیدایم کن (بخش نهم)](https://www.spreaker.com/episode/anja-kh-tmam-my-shwd-pydaym-kn-bkhsh-nhm--76262904){:target="_blank" rel="noopener"}
 
 ---
 
