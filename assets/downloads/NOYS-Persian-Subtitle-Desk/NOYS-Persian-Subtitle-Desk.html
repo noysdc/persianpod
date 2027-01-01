@@ -344,7 +344,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
     <strong>موتور TinyASR روی رایانه</strong> <span id="noys-local-engine-state" class="small">بررسی موتور محلی…</span>
-    <p class="small" style="margin:6px 0 10px">پوشه کامل TinyASR را از رایانه انتخاب کن. ساختار پوشه باید شامل web/index.html و فایل‌های WASM در پوشه web باشد. فایل‌ها یک‌بار در همین مرورگر ذخیره می‌شوند.</p>
+    <p class="small" style="margin:6px 0 10px">پس از دریافت و استخراج ZIP موتور TinyASR، فقط پوشه <b>web</b> را از داخل پوشه tinyasr انتخاب کن؛ این پوشه باید شامل index.html و فایل‌های WASM باشد. فایل‌های موتور یک‌بار در همین مرورگر ذخیره می‌شوند. مدل زبان را جداگانه در بخش پایین معرفی کن.</p>
     <div class="toolbar"><button id="noys-local-engine-pick" type="button">انتخاب پوشه موتور TinyASR</button><button id="noys-local-engine-clear" type="button" class="danger">پاک‌کردن موتور محلی</button><input id="noys-local-engine-files" type="file" webkitdirectory directory multiple hidden></div>
     <div id="noys-local-engine-list" class="small" style="margin-top:8px">موتور محلی انتخاب نشده است.</div>
   </div>
@@ -353,14 +353,14 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       <strong>مدل محلی TinyASR</strong>
       <span id="noys-local-model-state" class="small">در حال بررسی فایل‌های ذخیره‌شده…</span>
     </div>
-    <p class="small" style="margin:6px 0 10px">فایل مدل فارسی را یک‌بار از رایانه انتخاب کنید. فایل در حافظه محلی همین مرورگر نگه‌داری می‌شود و در دفعات بعد، به‌جای دانلود مدل از اینترنت استفاده خواهد شد.</p>
+    <p class="small" style="margin:6px 0 10px">مدل زبان از موتور جداست. فایل <b>fa.tzf.gz</b> را (و در صورت نیاز فایل کمکی <b>silero_vad.onnx</b> را) از رایانه انتخاب کن. این فایل‌ها جدا از موتور، در حافظه محلی همین مرورگر نگه‌داری می‌شوند.</p>
     <div class="toolbar">
       <button id="noys-local-model-pick" type="button">انتخاب فایل‌های مدل</button>
       <button id="noys-local-model-clear" type="button" class="danger">پاک‌کردن فایل‌های محلی</button>
       <input id="noys-local-model-files" type="file" multiple hidden accept=".tzf,.onnx,.bin,.tpar,.wasm,.gz">
     </div>
     <div id="noys-local-model-list" class="small" style="margin-top:8px">فایلی انتخاب نشده است.</div>
-    <p class="small" style="margin:6px 0 0">برای مدل فارسی کافی است <b>fa.tzf</b> یا <b>fa.tzf.gz</b> را معرفی کنید. فایل‌های کمکی مانند <b>silero_vad.onnx</b>، <b>tinylid.bin</b> و <b>tinypar.tpar</b> و فایل‌های WASM نیز در صورت انتخاب، محلی استفاده می‌شوند. برای اعمال فایل‌های کمکی در شروع موتور، صفحه را تازه‌سازی کنید.</p>
+    <p class="small" style="margin:6px 0 0">برای زبان فارسی، فایل <b>fa.tzf.gz</b> را انتخاب کن؛ فایل کمکی تشخیص سکوت <b>silero_vad.onnx</b> نیز باید در دسترس موتور باشد و می‌توانی آن را همین‌جا جداگانه انتخاب کنی. فایل‌های WASM جزو پوشه <b>web</b> موتور هستند. پس از تغییر فایل‌های موتور یا مدل، صفحه را تازه‌سازی کن.</p>
   </div>
   <p class="small" style="margin-top:10px">موتور و مدل TinyASR طبق سازوکار نسخه رسمی بارگذاری می‌شوند؛ ذخیره دستی فایل مدل در Cache مرورگر به‌تنهایی به معنی فعال‌شدن اجرای آفلاین نیست.</p>
   <div id="noys-original"></div>
