@@ -127748,10 +127748,10 @@
     "status": "active"
   },
   "podcast-fotbali-fotbal-trapi": {
-    "avg_gap_days": 21.4,
+    "avg_gap_days": 22.5,
     "avg_length": 62,
     "episodes": 122,
-    "eps_365": 18,
+    "eps_365": 17,
     "eps_90": 16,
     "first_at": "2024-04-05",
     "first_year": 1403,
@@ -183646,21 +183646,27 @@
     "status": "active"
   },
   "shenakht": {
-    "avg_gap_days": 17.8,
-    "avg_length": 49,
-    "episodes": 6,
-    "eps_365": 6,
-    "eps_90": 5,
+    "avg_gap_days": 16.8,
+    "avg_length": 44,
+    "episodes": 7,
+    "eps_365": 7,
+    "eps_90": 6,
     "first_at": "2026-09-22",
     "first_year": 1405,
-    "last": "1405/09/29",
-    "last_at": "2026-12-20T11:22:47Z",
-    "last_link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/ad0e532d-4774-4d22-bc7d-97951369033d/play.mp3?v=5",
-    "last_title": "خلاصه کتاب انسان خردمند (آخر) | در آستانه بهشت در آستانه جهنم",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T09:39:45Z",
+    "last_link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/bf7cbeb3-c60d-4b01-af84-dd7003811993/play.mp3?v=1",
+    "last_title": "اپیزود صفر (تاخیری) - اینجا کجاست؟",
     "max_length": 67,
-    "median_length": 48,
-    "min_length": 34,
+    "median_length": 44,
+    "min_length": 15,
     "play": [
+      {
+        "a": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/bf7cbeb3-c60d-4b01-af84-dd7003811993/play.mp3?v=1",
+        "at": "2027-01-01T09:39:45Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episodes/bf7cbeb3-c60d-4b01-af84-dd7003811993/artwork.jpg?v=1",
+        "t": "اپیزود صفر (تاخیری) - اینجا کجاست؟"
+      },
       {
         "a": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/ad0e532d-4774-4d22-bc7d-97951369033d/play.mp3?v=5",
         "at": "2026-12-20T11:22:47Z",
@@ -183700,6 +183706,12 @@
     ],
     "recent": [
       {
+        "at": "2027-01-01T09:39:45Z",
+        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episodes/bf7cbeb3-c60d-4b01-af84-dd7003811993/artwork.jpg?v=1",
+        "link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/bf7cbeb3-c60d-4b01-af84-dd7003811993/play.mp3?v=1",
+        "title": "اپیزود صفر (تاخیری) - اینجا کجاست؟"
+      },
+      {
         "at": "2026-12-20T11:22:47Z",
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episodes/ad0e532d-4774-4d22-bc7d-97951369033d/artwork.jpg?v=1",
         "link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/ad0e532d-4774-4d22-bc7d-97951369033d/play.mp3?v=5",
@@ -183710,12 +183722,6 @@
         "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episodes/f722fd00-af7b-402b-b4ef-55da11ff7ccb/artwork.jpg?v=2",
         "link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/f722fd00-af7b-402b-b4ef-55da11ff7ccb/play.mp3?v=1",
         "title": "خلاصه کتاب انسان خردمند (3) | طلا، کوروش و بودا"
-      },
-      {
-        "at": "2026-11-13T07:40:02Z",
-        "i": "https://rabt-storage.hel1.your-objectstorage.com/podcasts/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episodes/76be3c3f-3da2-4ca5-b386-910011e0dd15/artwork.jpg?v=2",
-        "link": "https://player.rabt.space/podcast/dca2bfc3-b477-45b7-a51a-8c0bf3ea17fa/episode/76be3c3f-3da2-4ca5-b386-910011e0dd15/play.mp3?v=2",
-        "title": "خلاصه کتاب انسان خردمند (2) | انقلاب کشاورزی،  بزرگترین فریب تاریخ"
       }
     ],
     "recent_30d": [
@@ -183730,7 +183736,7 @@
       1,
       2,
       2,
-      1
+      2
     ],
     "status": "active"
   },
@@ -186489,7 +186495,7 @@
   "signal-gmshdh": {
     "avg_length": 13,
     "episodes": 65,
-    "eps_365": 1,
+    "eps_365": 0,
     "eps_90": 0,
     "first_at": "2023-09-23",
     "first_year": 1402,
@@ -201042,8 +201048,8 @@
       1,
       2,
       3,
-      1,
-      4,
+      2,
+      3,
       4,
       6,
       4
