@@ -58,8 +58,8 @@ async function sendTelegram(env, { title, body, logoBytes, logoMime }) {
 
   const api = "https://api.telegram.org/bot" + token + "/";
   const safeTitle = clean(title || "درخواست جدید ثبت پادکست").slice(0, 180);
-  const safeName = (safeTitle.normalize("NFKD").replace(/[^\\p{L}\\p{N}-]+/gu, "-").replace(/^-+|-+$/g, "").slice(0, 70) || "podcast-registration");
-  const markdown = (body || "").replace(/\\r\\n/g, "\\n");
+  const safeName = (safeTitle.normalize("NFKD").replace(/[^\p{L}\p{N}-]+/gu, "-").replace(/^-+|-+$/g, "").slice(0, 70) || "podcast-registration");
+  const markdown = (body || "").replace(/\r\n/g, "\n");
   const document = new Blob([markdown], { type: "text/markdown; charset=utf-8" });
   let documentSent = false;
   let photoSent = !logoBytes || !logoBytes.length;
@@ -187,7 +187,7 @@ export default {
           if (!/^image\/(png|jpeg|webp)$/.test(logo.type) || logo.size > MAX_LOGO_BYTES) return json({ success: false, message: "Invalid logo" }, 400);
           logoBytes = new Uint8Array(await logo.arrayBuffer()); logoMime = logo.type;
         }
-        const fm = (key) => { const m = body.match(new RegExp("^" + key + ":\\s*[\\\"']?([^\\\"'\\r\\n]+)", "m")); return m ? m[1].trim() : ""; };
+        const fm = (key) => { const m = body.match(new RegExp("^" + key + ":\\s*[\\\"']?([^\\\"'\r\n]+)", "m")); return m ? m[1].trim() : ""; };
         rss = fm("rss"); replyTo = fm("email");
       } else {
         data = await request.json();
