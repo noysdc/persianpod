@@ -990,6 +990,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
       setStatus('باکس‌ها با تنظیمات تازه دوباره چیده شدند؛ نیازی به اجرای دوباره موتور نیست.','good');
     }));
 
+    function outputBaseName(){
+      const file=$('file')?.files?.[0];
+      const raw=file?.name||'noys-transcript';
+      const dot=raw.lastIndexOf('.');
+      const base=dot>0?raw.slice(0,dot):raw;
+      return base.replace(/[\\/:*?"<>|]+/g,'-').trim()||'noys-transcript';
+    }
     async function saveFile(name,content,type){
       const blob=new Blob([content],{type});
       if(outputDir){
@@ -1039,20 +1046,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     $('noys-md').onclick=()=>{
       const ss=validSegments();if(!ss)return;
       const md='# NOYS — متن پیاده‌سازی‌شده\n\n'+fa.value.trim()+'\n\n## زیرنویس زمان‌بندی‌شده\n\n'+ss.map(x=>'### '+time(x.start,false)+' – '+time(x.end,false)+'\n\n'+x.text.trim()).join('\n\n')+'\n';
-      saveFile('noys-transcript.md',md,'text/markdown;charset=utf-8');
+      saveFile(outputBaseName()+'.md',md,'text/markdown;charset=utf-8');
     };
-    $('noys-srt').onclick=()=>{const ss=validSegments();if(ss)saveFile('noys-fa.srt',srt(ss),'text/plain;charset=utf-8');};
-    $('noys-vtt').onclick=()=>{const ss=validSegments();if(ss)saveFile('noys-fa.vtt',vtt(ss),'text/vtt;charset=utf-8');};
-    $('noys-txt').onclick=()=>saveFile('noys-transcript.txt',fa.value.trim()+'\n','text/plain;charset=utf-8');
+    $('noys-srt').onclick=()=>{const ss=validSegments();if(ss)saveFile(outputBaseName()+'.srt',srt(ss),'text/plain;charset=utf-8');};
+    $('noys-vtt').onclick=()=>{const ss=validSegments();if(ss)saveFile(outputBaseName()+'.vtt',vtt(ss),'text/vtt;charset=utf-8');};
+    $('noys-txt').onclick=()=>saveFile(outputBaseName()+'.txt',fa.value.trim()+'\n','text/plain;charset=utf-8');
     $('noys-copy').onclick=async()=>{
       try{await navigator.clipboard.writeText(fa.value);setStatus('متن فارسی کپی شد.','good');}
       catch(e){setStatus('دسترسی به کلیپ‌بورد ممکن نشد؛ متن را دستی کپی کن.','bad');}
     };
     $('noys-share').onclick=async()=>{
       const ss=validSegments();if(!ss)return;
-      const blob=new Blob([srt(ss)],{type:'text/plain;charset=utf-8'}),file=new File([blob],'noys-fa.srt',{type:'text/plain'});
-      if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'noys-fa.srt'});return;}catch(e){if(e.name==='AbortError')return;}}
-      saveFile('noys-fa.srt',srt(ss),'text/plain;charset=utf-8');
+      const blob=new Blob([srt(ss)],{type:'text/plain;charset=utf-8'}),file=new File([blob],outputBaseName()+'.srt',{type:'text/plain'});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:outputBaseName()+'.srt'});return;}catch(e){if(e.name==='AbortError')return;}}
+      saveFile(outputBaseName()+'.srt',srt(ss),'text/plain;charset=utf-8');
     };
     $('noys-output-folder').onclick=async()=>{
       if(!window.showDirectoryPicker){setStatus('این مرورگر انتخاب مستقیم پوشه را پشتیبانی نمی‌کند؛ از دانلود معمولی استفاده می‌شود.');return;}
