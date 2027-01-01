@@ -62,6 +62,20 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: wrangler deploy --config _worker/wrangler.deploy.jsonc
+      - name: Verify deployed form Worker and Telegram configuration
+        run: |
+          curl --fail --silent --show-error https://persianpod.ir/api/form/health | node -e '
+            let raw = "";
+            process.stdin.on("data", chunk => raw += chunk);
+            process.stdin.on("end", () => {
+              const health = JSON.parse(raw);
+              if (!health.telegramConfigured || !health.dbBindingConfigured) {
+                console.error("Worker health check failed:", JSON.stringify(health));
+                process.exit(1);
+              }
+              console.log("Worker health OK; Telegram bot secret and D1 binding are configured.");
+            });
+          '
       - name: Remove generated config
         if: always()
         run: rm -f _worker/wrangler.deploy.jsonc
