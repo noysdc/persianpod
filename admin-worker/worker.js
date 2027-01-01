@@ -449,7 +449,7 @@ async function regGenerateFromRss(form,feed,categories,hasLogo=false){
  if(front.logo)values.logo=front.logo;
  else if(hasLogo)values.logo="/assets/img/podcasts/"+slug+".webp";
  else delete values.logo;
- const markdown="---\\n"+Object.entries(values).map(([key,value])=>key+": "+JSON.stringify(value)).join("\\n")+"\\n---\\n";
+ const markdown="---\n"+Object.entries(values).map(([key,value])=>key+": "+JSON.stringify(value)).join("\n")+"\n---\n";
  const merged=regMergeEnrichedMarkdown(markdown,feed);
  const notes=["این پیش‌نویس از داده‌های واقعی فید RSS و اطلاعات فرم ساخته شده است؛ Gemini استفاده نشده است.",...merged.notes];
  if(!category)notes.push("دسته‌ی اصلی در فرم انتخاب نشده یا با فهرست سایت تطبیق ندارد؛ پیش از ثبت آن را انتخاب کن.");
