@@ -13,7 +13,7 @@ image_alt: "کاور میز زیرنویس فارسی نویز با نمایش �
 این ابزار با رابط فارسی و موتور **TinyASR** طراحی شده و برای پادکسترهایی کاربرد دارد که می‌خواهند از صدای اپیزودشان متن قابل ویرایش، متن آرشیوی یا فایل SRT بسازند.
 
 <div class="pp-action-buttons">
-  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-43172">دانلود فایل ابزار (۴۲ کیلوبایت)</a>
+  <a class="pp-action-btn pp-action-primary" id="noys-subtitle-download" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-46203">دانلود فایل ابزار (۴۶ کیلوبایت)</a>
   <a class="pp-action-btn pp-action-secondary" href="/assets/downloads/NOYS-Persian-Subtitle-Desk/NOYS-Persian-Subtitle-Desk.html?v=20270101-43172" target="_blank" rel="noopener">بازکردن نسخه جدید در مرورگر</a>
 </div>
 
