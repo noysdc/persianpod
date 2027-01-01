@@ -69,11 +69,11 @@ jobs:
             process.stdin.on("data", chunk => raw += chunk);
             process.stdin.on("end", () => {
               const health = JSON.parse(raw);
-              if (!health.telegramConfigured || !health.dbBindingConfigured) {
+              if (!health.telegramConfigured || !health.telegramChatConfigured || !health.dbBindingConfigured) {
                 console.error("Worker health check failed:", JSON.stringify(health));
                 process.exit(1);
               }
-              console.log("Worker health OK; Telegram bot secret and D1 binding are configured.");
+              console.log("Worker health OK; Telegram bot, private destination and D1 binding are configured.");
             });
           '
       - name: Remove generated config
