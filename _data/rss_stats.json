@@ -61397,8 +61397,8 @@
       0,
       9,
       2,
-      2,
       3,
+      2,
       2
     ],
     "status": "active"
@@ -172563,8 +172563,8 @@
       0,
       0,
       0,
-      23,
-      1
+      24,
+      0
     ],
     "status": "active"
   },
@@ -194710,19 +194710,25 @@
   "the-question-heist": {
     "avg_gap_days": 0.5,
     "avg_length": 12,
-    "episodes": 41,
-    "eps_365": 41,
-    "eps_90": 41,
+    "episodes": 42,
+    "eps_365": 42,
+    "eps_90": 42,
     "first_at": "2026-12-11",
     "first_year": 1405,
-    "last": "1405/10/10",
-    "last_at": "2026-12-31T22:25:08Z",
-    "last_link": "https://rss.com/podcasts/the-question-heist/3491695",
-    "last_title": "Happy New Year",
+    "last": "1405/10/11",
+    "last_at": "2027-01-01T09:56:33Z",
+    "last_link": "https://rss.com/podcasts/the-question-heist/3492682",
+    "last_title": "Patient",
     "max_length": 30,
     "median_length": 11,
     "min_length": 1,
     "play": [
+      {
+        "a": "https://content.rss.com/episodes/414088/3492682/the-question-heist/2027_01_01_09_56_31_e7d7ceb3-856b-48e2-b7fa-4f99c4955471.mp3",
+        "at": "2027-01-01T09:56:33Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_095625_0eec39752faa1b6fb42a878e4004c5fe.jpg",
+        "t": "Patient"
+      },
       {
         "a": "https://content.rss.com/episodes/414088/3491695/the-question-heist/2026_12_31_22_25_03_5f615338-c3f6-4df9-8572-9643e141cf33.mp3",
         "at": "2026-12-31T22:25:08Z",
@@ -194764,15 +194770,15 @@
         "at": "2026-12-30T13:40:14Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_133823_3968349902385a52a74838fe8cdbb46e.jpg",
         "t": "در زمان"
-      },
-      {
-        "a": "https://content.rss.com/episodes/414088/3484187/the-question-heist/2026_12_30_11_56_42_6d293a61-a05a-4b45-a253-032514f3f0b3.mp3",
-        "at": "2026-12-30T12:02:12Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261230_115626_9ae2446fb321c85c9582f6ca0f4f5afb.jpg",
-        "t": "کنکور میخونم"
       }
     ],
     "recent": [
+      {
+        "at": "2027-01-01T09:56:33Z",
+        "i": "https://media.rss.com/the-question-heist/ep_cover_20270101_095625_0eec39752faa1b6fb42a878e4004c5fe.jpg",
+        "link": "https://rss.com/podcasts/the-question-heist/3492682",
+        "title": "Patient"
+      },
       {
         "at": "2026-12-31T22:25:08Z",
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_222455_b125ed11b67bd31f0b69fe818f010fb0.jpg",
@@ -194784,12 +194790,6 @@
         "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_171510_86a0472451db174b8788ea859d3ae9eb.jpg",
         "link": "https://rss.com/podcasts/the-question-heist/3490959",
         "title": "i want a pepperoni"
-      },
-      {
-        "at": "2026-12-31T16:34:37Z",
-        "i": "https://media.rss.com/the-question-heist/ep_cover_20261231_162811_e15b2e1986b9256ca2883840ebd20615.jpg",
-        "link": "https://rss.com/podcasts/the-question-heist/3490881",
-        "title": "WE DON'T CARE"
       }
     ],
     "recent_30d": [
@@ -194804,7 +194804,7 @@
       0,
       0,
       0,
-      41
+      42
     ],
     "status": "active"
   },
