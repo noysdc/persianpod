@@ -131,10 +131,6 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.omnycontent.com/d/playlist/05c002e0-37f2-42b5-a34d-b38c00523ad5/12e44c63-9a75-4e44-9ea3-b429015c2aa8/5b386722-7baf-4d05-9dc7-b429015c2ab4/podcast.rss"
   },
-  "bit-baigani": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://textmaker.ir/category/beat/feed/"
-  },
   "bookafe-bokafh": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/saharnik1981/feed.xml"
@@ -328,7 +324,7 @@
     "rss": "https://rss.castbox.fm/everest/175c523b729d485f8b2ece0f67a8fdaf.xml"
   },
   "lzt-dniai-ktab": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/lezate-donyaye-ketab.xml"
   },
   "mah-dr-aab": {
@@ -519,6 +515,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/satori/feed/"
   },
+  "podcast-sndogh": {
+    "error": "RuntimeError: URLError: <urlopen error [Errno 111] Connection refused>",
+    "rss": "https://feeds.acast.com/public/shows/623de597dc5cd9001589d376"
+  },
   "podcast-srkhabi": {
     "error": "RuntimeError: URLError: <urlopen error timed out>",
     "rss": "https://host.podkadeh.com/XML/sorkhabi.xml"
@@ -628,7 +628,7 @@
     "rss": "https://feed.podbean.com/pbg2e5553shh2/feed.xml"
   },
   "rikaori": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "error": "RuntimeError: TimeoutError: feed exceeded 180s time limit",
     "rss": "https://feed.podkadeh.cloud/podcastxml/Recovery.xml"
   },
   "roait-ahd": {
@@ -654,10 +654,6 @@
   "said-pnahi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://mp3movies.ir/author/saeed/feed"
-  },
-  "sda-syo": {
-    "error": "RuntimeError: TimeoutError: The read operation timed out",
-    "rss": "https://poriajasemian.ir/feed/podcast/seosound/"
   },
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
