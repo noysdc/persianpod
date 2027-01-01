@@ -51,6 +51,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/adam-podcast/feed.xml"
   },
+  "ahsan-ashrfi": {
+    "error": "RuntimeError: HTTP 418 () با UA «PersianPodBot/1.0 (+…»",
+    "rss": "http://shamsrumi.com/author/admin3/feed"
+  },
   "aistgah-mosighi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://tehranpodcast.ir/category/musicstation/feed/"
@@ -130,6 +134,10 @@
   "bi-ktabi": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://www.omnycontent.com/d/playlist/05c002e0-37f2-42b5-a34d-b38c00523ad5/12e44c63-9a75-4e44-9ea3-b429015c2aa8/5b386722-7baf-4d05-9dc7-b429015c2ab4/podcast.rss"
+  },
+  "bit-baigani": {
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
+    "rss": "https://textmaker.ir/category/beat/feed/"
   },
   "bookafe-bokafh": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -216,7 +224,7 @@
     "rss": "http://cheshmeborkhar.ir/category/tolidi/akse-khabari/feed"
   },
   "ghabcast-ghab-kst": {
-    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "error": "RuntimeError: TimeoutError: The read operation timed out",
     "rss": "https://podkadeh.com/podcastxml/ghabcast.xml"
   },
   "ghraan-farsi-trjmh-soti-astad-ali-mlki": {
