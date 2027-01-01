@@ -344,7 +344,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <div class="noys-local-model glass" style="margin-top:12px;padding:12px;border-radius:14px">
     <strong>موتور TinyASR روی رایانه</strong> <span id="noys-local-engine-state" class="small">بررسی موتور محلی…</span>
-    <p class="small" style="margin:6px 0 10px">پس از دریافت و استخراج ZIP موتور TinyASR، فقط پوشه <b>web</b> را از داخل پوشه tinyasr انتخاب کن؛ این پوشه باید شامل index.html و فایل‌های WASM باشد. فایل‌های موتور یک‌بار در همین مرورگر ذخیره می‌شوند. مدل زبان را جداگانه در بخش پایین معرفی کن.</p>
+    <p class="small" style="margin:6px 0 10px">پس از دریافت و استخراج ZIP موتور TinyASR، پوشه اصلی <b>tinyasr</b> را انتخاب کن. ابزار فقط فایل‌های داخل زیرپوشه <b>web</b> (از جمله index.html و WASM) را از آن ذخیره می‌کند؛ پوشه مدل‌ها جداگانه مدیریت می‌شود. مدل زبان را در بخش پایین معرفی کن.</p>
     <div class="toolbar"><button id="noys-local-engine-pick" type="button">انتخاب پوشه موتور TinyASR</button><button id="noys-local-engine-clear" type="button" class="danger">پاک‌کردن موتور محلی</button><input id="noys-local-engine-files" type="file" webkitdirectory directory multiple hidden></div>
     <div id="noys-local-engine-list" class="small" style="margin-top:8px">موتور محلی انتخاب نشده است.</div>
   </div>
@@ -509,7 +509,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   enginePick.addEventListener("click",()=>engineInput.click());
   engineInput.addEventListener("change",async()=>{
     const files=[...(engineInput.files||[])]; if(!files.length)return;
-    const chosen=files.filter(f=>f.webkitRelativePath);
+    const chosen=files.filter(f=>f.webkitRelativePath && /\/web\//.test(f.webkitRelativePath));
     if(!chosen.some(f=>f.webkitRelativePath.endsWith("/web/index.html"))){engineState.textContent="پوشه انتخابی معتبر نیست؛ web/index.html پیدا نشد.";engineInput.value="";return;}
     if(!localDb){engineState.textContent="ذخیره‌سازی محلی در این مرورگر در دسترس نیست.";return;}
     try{await new Promise((resolve,reject)=>{const tx=localDb.transaction("assets","readwrite"),store=tx.objectStore("assets");chosen.forEach(f=>{const k="engine:"+f.webkitRelativePath;store.put({name:k,blob:f});localEngineFiles.set(f.webkitRelativePath,f);});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});renderEngine();engineState.textContent=chosen.length+" فایل ذخیره شد؛ صفحه را تازه‌سازی کن.";}catch(e){engineState.textContent="ذخیره موتور ناموفق بود: "+e.message;}
