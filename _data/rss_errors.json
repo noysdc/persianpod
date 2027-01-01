@@ -35,10 +35,6 @@
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://castopod.kompektiva.org/@avishan/feed.xml"
   },
-  "aapartaid-jnsiti": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/gender-apartheid/"
-  },
   "aasman-ast-kh-hkm-mirand": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://delhayemanehiakon.org/feed/podcast/heaven-rules/"
@@ -307,6 +303,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://anchor.fm/s/b8d9e834/podcast/rss"
   },
+  "khorsht-tknolozhi": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://sbs-ondemand.streamguys1.com/khoresht-e-tech/"
+  },
   "kht-sfid": {
     "error": "ValueError: no items in feed",
     "rss": "https://shenoto.net/service/api/feed/khatesefid"
@@ -387,6 +387,10 @@
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://121-library.com/podcasts/mahboubalishah/xml/podcast.xml"
   },
+  "mhm-trin-akhbar-amroz-astralia": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://sbs-ondemand.streamguys1.com/persian-newsflash/"
+  },
   "mjlh-aintrnti-tnasb-andam": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "http://podcaster.namlik.me/rss/42"
@@ -414,10 +418,6 @@
   "mzhbi": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
     "rss": "https://www.mihanfal.com/category/%D8%A2%D8%B1%D8%B4%DB%8C%D9%88-%D8%B5%D9%88%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C/%D9%85%D8%B0%D9%87%D8%A8%DB%8C/feed"
-  },
-  "nh-tfsir-dr-mord-hzb-kmonist": {
-    "error": "RuntimeError: HTTP 415 (Unsupported Media Type) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://stateofmankind.net/nahtafsirpdf.xml"
   },
   "nt-piano": {
     "error": "ValueError: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
@@ -462,10 +462,6 @@
   "pl-tak": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
     "rss": "https://feed.podbean.com/PolTalk/feed.xml"
-  },
-  "podcast-aaoa": {
-    "error": "RuntimeError: HTTP 403 (Forbidden) با UA «PersianPodBot/1.0 (+…»",
-    "rss": "https://podcast.thermmedia.com/feed/podcast/avapodcast/"
   },
   "podcast-ailka": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
@@ -690,6 +686,10 @@
   "sdahai-mn": {
     "error": "RuntimeError: URLError: <urlopen error [Errno -2] Name or service not known>",
     "rss": "https://taajvar.ir/category/%D8%B5%D8%AF%D8%A7%D9%87%D8%A7%DB%8C-%D9%85%D9%86/feed/"
+  },
+  "sdai-slamt": {
+    "error": "RuntimeError: URLError: <urlopen error timed out>",
+    "rss": "https://sbs-ondemand.streamguys1.com/voice-of-health/"
   },
   "sfrnamh-nasr-khsro": {
     "error": "RuntimeError: HTTP 404 (Not Found) با UA «PersianPodBot/1.0 (+…»",
