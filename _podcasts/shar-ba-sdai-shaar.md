@@ -27,9 +27,9 @@ published: true
 شعر معاصر و ادبیات ایران را با دکلمه و صدای شاعر بشنوید. دانلود و شعرهای بیشتر در تلگرام ما.ادبیات | شعر | غزل | ترانه | شعر نو | هنر | هوشنگ ابتهاج | احمد شاملو | شعرخوانی | براهنی | شهریار
 
 ## تازه‌ترین قسمت‌ها
+- [احمد شاملو | تو را دوست می‌دارم](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/7359bd7e-fe47-43fc-bf53-3447cfe454b9/play.mp3?v=1){:target="_blank" rel="noopener"}
+- [محمدرضا شفیعی کدکنی | به کجا چنین شتابان](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/ea9652eb-8409-498e-a8d8-de8ab352d476/play.mp3?v=1){:target="_blank" rel="noopener"}
 - [شهریار | دلم شکستی و جانم هنوز چشم به راهت](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/31fa26fc-4dcf-4f22-99d9-9aa22c614ffe/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [سعدی | من چرا دل به تو دادم که دلم می‌شکنی](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/45504b43-50da-4416-a6b7-51c11088aec8/play.mp3?v=1){:target="_blank" rel="noopener"}
-- [شهریار | پدر](https://play.rabt.host/podcast/c94d9fee-98b1-4526-999f-cf56f97837b5/episode/0d160371-03c3-4eed-8237-ff9001fc2e45/play.mp3?v=1){:target="_blank" rel="noopener"}
 
 ---
 
