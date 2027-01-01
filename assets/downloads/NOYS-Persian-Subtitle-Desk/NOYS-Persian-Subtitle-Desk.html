@@ -244,7 +244,7 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-segment-note{margin:8px 0;color:var(--muted);font-size:11px}
 .noys-segment-pagination{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}
 .noys-segment-pagination .page-info{color:var(--muted);font-size:12px;min-width:150px;text-align:center}
-.noys-export-section{margin-top:24px;padding-top:18px;border-top:1px solid var(--input-border)}
+.noys-export-section{margin-top:18px}
 .noys-timeline{display:flex;gap:2px;height:18px;overflow:hidden;border-radius:8px;background:var(--input-bg);margin:12px 0}
 .noys-timeline button{min-width:2px!important;padding:0!important;border-radius:3px!important;background:rgba(255,242,0,.55)!important;border:0!important;height:18px}
 .noys-timeline button:hover{background:var(--accent)!important}
@@ -325,7 +325,7 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
 
 <section class="panel glass">
   <div class="toolbar" style="justify-content:space-between">
-    <strong>۲. خروجی و بازبینی</strong>
+    <strong>۲. بازبینی و ویرایش زیرنویس</strong>
     <span class="small">متن را ویرایش کنید، سپس زیرنویس را ذخیره کنید.</span>
   </div>
   <div id="noys-options">
@@ -355,11 +355,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   <div id="noys-segment-pagination-top" class="noys-segment-pagination" aria-label="صفحه‌بندی بالای قطعات زیرنویس"></div>
   <div id="noys-segments"></div>
   <div id="noys-segment-pagination" class="noys-segment-pagination" aria-label="صفحه‌بندی پایین قطعات زیرنویس"></div>
-  <div class="noys-export-section">
-    <div class="toolbar" style="justify-content:space-between">
-      <strong>۴. خروجی گرفتن</strong>
-      <span class="small">پس از بازبینی قطعه‌ها، فرمت موردنظر را ذخیره کنید.</span>
-    </div>
+</section>
+
+<section class="panel glass noys-export-section">
+  <div class="toolbar" style="justify-content:space-between">
+    <strong>۳. خروجی گرفتن</strong>
+    <span class="small">پس از بازبینی قطعه‌ها، فرمت موردنظر را ذخیره کنید.</span>
+  </div>
   <div class="toolbar" style="margin:12px 0">
     <button id="noys-md" class="primary" disabled>ذخیره Markdown</button>
     <button id="noys-srt" disabled>ذخیره SRT فارسی</button>
@@ -367,7 +369,6 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <button id="noys-txt" disabled>ذخیره TXT فارسی</button>
     <button id="noys-copy" disabled>کپی متن</button>
     <button id="noys-share" disabled>اشتراک‌گذاری (موبایل)</button>
-  </div>
   </div>
 </section>
 
