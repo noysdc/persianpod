@@ -690,11 +690,13 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
 
     status.textContent = localIndex ? "رابط موتور از فایل محلی بارگذاری شد؛ مدل و فایل‌های کمکی نیز باید محلی موجود باشند." : "موتور از منبع آنلاین بارگذاری شد؛ برای اجرای کاملاً محلی پوشه موتور را معرفی کن.";
     status.className = 'good';
-    initExports();
   } catch (e) {
     status.textContent = 'خطا در بارگذاری TinyASR: ' + e.message + ' — اتصال اینترنت و دسترسی به dkaraush.github.io را بررسی کنید.';
     status.className = 'bad';
   }
+
+  // ابزار خروجی مستقل از بارگذاری موتور است؛ حتی در صورت خطای اتصال TinyASR باید فعال‌سازی شود.
+  initExports();
 
   // ---------- خروجی‌ها ----------
   function initExports() {
