@@ -37,6 +37,21 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           PERSIANPOD_FORM_TO: ${{ secrets.PERSIANPOD_FORM_TO }}
         run: printf '%s' "$PERSIANPOD_FORM_TO" | wrangler secret put FORM_TO --config _worker/wrangler.deploy.jsonc
+      - name: Restore Telegram bot secret on form Worker when available
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            printf '%s' "$TELEGRAM_BOT_TOKEN" | wrangler secret put TELEGRAM_BOT_TOKEN --config _worker/wrangler.deploy.jsonc
+          else
+            echo "::warning::TELEGRAM_BOT_TOKEN is not available as a GitHub Actions secret; Telegram delivery will remain disabled until configured in the Cloudflare Worker."
+          fi
+          if [ -n "$TELEGRAM_CHAT_ID" ]; then
+            printf '%s' "$TELEGRAM_CHAT_ID" | wrangler secret put TELEGRAM_CHAT_ID --config _worker/wrangler.deploy.jsonc
+          fi
       - name: Deploy form Worker with production D1 binding
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
