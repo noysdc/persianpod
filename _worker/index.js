@@ -100,7 +100,7 @@ export default {
         try { await env.DB.prepare("SELECT 1 FROM registration_submissions LIMIT 1").first(); inboxTableReady = true; }
         catch { inboxTableReady = false; }
       }
-      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady });
+      return json({ ok: true, service: "persianpod-form", dbBindingConfigured: !!env.DB, inboxTableReady, telegramConfigured: !!env.TELEGRAM_BOT_TOKEN, telegramChatConfigured: !!(env.TELEGRAM_CHAT_ID || "@persian_pod_ir") });
     }
     if (url.pathname !== "/api/form") return new Response("Not found", { status: 404 });
     if (request.method !== "POST") return json({ success: false, message: "Method not allowed" }, 405);
