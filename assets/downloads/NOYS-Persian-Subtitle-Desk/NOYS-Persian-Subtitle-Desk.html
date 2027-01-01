@@ -571,11 +571,12 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   });
   localClear.addEventListener('click',async() => {
     if (!window.confirm('فایل‌های ذخیره‌شده TinyASR از حافظه همین مرورگر پاک شوند؟')) return;
+    const modelNames=[...localFiles.keys()];
     localFiles.clear();
     if (localDb) await new Promise(resolve => {
       const tx = localDb.transaction('assets','readwrite');
       const store=tx.objectStore('assets');
-      [...localFiles.keys()].forEach(name=>{store.delete('model:'+name);store.delete(name);});
+      modelNames.forEach(name=>{store.delete('model:'+name);store.delete(name);});
       tx.oncomplete = tx.onerror = tx.onabort = resolve;
     });
     renderLocalFiles();
@@ -957,12 +958,31 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         directTextEdit=false;segmentWasEdited=true;renderSegments();
       }
       const list=currentSegments();
+      const maxCps=Math.max(10,Number($('noys-maxcps').value)||20);
+      const maxSec=Math.max(2,Number($('noys-maxsec').value)||7);
+      const minSec=Math.max(.5,Number($('noys-minsec').value)||1);
+      const gap=Math.max(.05,Number($('noys-gap').value)||.08);
+      let timingAdjusted=false;
       for(let i=0;i<list.length;i++){
         const x=list[i], next=list[i+1];
         if(!Number.isFinite(x.start)||!Number.isFinite(x.end)||x.start<0||x.end<=x.start){setStatus(`زمان‌بندی قطعه ${i+1} معتبر نیست.`,'bad');return null;}
-        if(next&&x.end>next.start){setStatus(`پایان قطعه ${i+1} از شروع قطعه بعدی جلوتر است؛ زمان‌ها را اصلاح کن.`,'bad');return null;}
         if(!x.text.trim()){setStatus(`متن قطعه ${i+1} خالی است.`,'bad');return null;}
+        const chars=x.text.replace(/\n/g,'').length;
+        const required=Math.max(minSec,chars/maxCps);
+        const latestEnd=Math.min(x.start+maxSec,next?next.start-gap:Infinity,Number.isFinite(player?.duration)?player.duration:Infinity);
+        if(x.end-x.start<required){
+          if(latestEnd>=x.start+required){
+            x.end=x.start+required;
+            editedSegments[i].end=x.end;
+            timingAdjusted=true;
+          }else{
+            setStatus(`سرعت خواندن قطعه ${i+1} از سقف ${maxCps} CPS بیشتر است و فضای زمانی کافی برای اصلاح خودکار ندارد؛ قطعه را تقسیم یا زمان‌بندی را اصلاح کن.`,'bad');
+            return null;
+          }
+        }
+        if(next&&x.end>next.start-gap+0.001){setStatus(`فاصله قطعه ${i+1} با قطعه بعدی کمتر از مقدار تنظیم‌شده است؛ زمان‌ها را اصلاح کن.`,'bad');return null;}
       }
+      if(timingAdjusted)renderSegments();
       return list;
     }
     function srt(list){return list.map((x,i)=>(i+1)+'\n'+time(x.start)+' --> '+time(x.end)+'\n'+x.text.trim()).join('\n\n')+'\n';}
