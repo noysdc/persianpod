@@ -242,8 +242,9 @@ label{color:var(--muted)!important;font-size:12px;display:block;margin-bottom:6p
 .noys-segment.active{border-color:var(--accent);box-shadow:0 0 0 1px rgba(255,242,0,.18)}
 .noys-segment.invalid{border-color:var(--danger)}
 .noys-segment-note{margin:8px 0;color:var(--muted);font-size:11px}
-#noys-segment-pagination{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}
-#noys-segment-pagination .page-info{color:var(--muted);font-size:12px;min-width:150px;text-align:center}
+.noys-segment-pagination{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.noys-segment-pagination .page-info{color:var(--muted);font-size:12px;min-width:150px;text-align:center}
+.noys-export-section{margin-top:24px;padding-top:18px;border-top:1px solid var(--input-border)}
 .noys-timeline{display:flex;gap:2px;height:18px;overflow:hidden;border-radius:8px;background:var(--input-bg);margin:12px 0}
 .noys-timeline button{min-width:2px!important;padding:0!important;border-radius:3px!important;background:rgba(255,242,0,.55)!important;border:0!important;height:18px}
 .noys-timeline button:hover{background:var(--accent)!important}
@@ -327,14 +328,6 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
     <strong>۲. خروجی و بازبینی</strong>
     <span class="small">متن را ویرایش کنید، سپس زیرنویس را ذخیره کنید.</span>
   </div>
-  <div class="toolbar" style="margin:12px 0">
-    <button id="noys-md" class="primary" disabled>ذخیره Markdown</button>
-    <button id="noys-srt" disabled>ذخیره SRT فارسی</button>
-    <button id="noys-vtt" disabled>ذخیره VTT</button>
-    <button id="noys-txt" disabled>ذخیره TXT فارسی</button>
-    <button id="noys-copy" disabled>کپی متن</button>
-    <button id="noys-share" disabled>اشتراک‌گذاری (موبایل)</button>
-  </div>
   <div id="noys-options">
     <div><label>حداکثر زمان هر زیرنویس (ثانیه)</label><input id="noys-maxsec" type="number" min="2" max="10" step=".5" value="6"></div>
     <div><label>حداکثر طول هر خط (کاراکتر)</label><input id="noys-maxchars" type="number" min="24" max="70" value="42"></div>
@@ -359,8 +352,23 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
   </div>
   <p class="noys-segment-note">متن هر قطعه و زمان شروع/پایان را می‌توانی جداگانه اصلاح کنی. دکمه پخش، صوت را از همان نقطه اجرا می‌کند. اگر متن کلی را تغییر بدهی، با «بازسازی از متن» آن را دوباره بین زمان‌بندی‌های موجود تقسیم کن.</p>
   <div id="noys-timeline" class="noys-timeline" aria-label="خط زمان قطعات زیرنویس"></div>
+  <div id="noys-segment-pagination-top" class="noys-segment-pagination" aria-label="صفحه‌بندی بالای قطعات زیرنویس"></div>
   <div id="noys-segments"></div>
-  <div id="noys-segment-pagination" aria-label="صفحه‌بندی قطعات زیرنویس"></div>
+  <div id="noys-segment-pagination" class="noys-segment-pagination" aria-label="صفحه‌بندی پایین قطعات زیرنویس"></div>
+  <div class="noys-export-section">
+    <div class="toolbar" style="justify-content:space-between">
+      <strong>۴. خروجی گرفتن</strong>
+      <span class="small">پس از بازبینی قطعه‌ها، فرمت موردنظر را ذخیره کنید.</span>
+    </div>
+  <div class="toolbar" style="margin:12px 0">
+    <button id="noys-md" class="primary" disabled>ذخیره Markdown</button>
+    <button id="noys-srt" disabled>ذخیره SRT فارسی</button>
+    <button id="noys-vtt" disabled>ذخیره VTT</button>
+    <button id="noys-txt" disabled>ذخیره TXT فارسی</button>
+    <button id="noys-copy" disabled>کپی متن</button>
+    <button id="noys-share" disabled>اشتراک‌گذاری (موبایل)</button>
+  </div>
+  </div>
 </section>
 
 <footer>
@@ -654,19 +662,20 @@ a, a:visited, a:link{color:#fff200!important;text-decoration:none!important}
         row.append(index,txt,start,end,actions); host.appendChild(row);
       });
       $('noys-segment-count').textContent=total?`${total} قطعه زیرنویس`:'هنوز قطعه‌ای ساخته نشده است.';
-      const pager=$('noys-segment-pagination'); pager.innerHTML='';
-      if(pageCount>1){
-        const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
-        prev.addEventListener('click',()=>{segmentPage--;renderSegments();});
-        const info=document.createElement('span'); info.className='page-info';
-        info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} قطعه · صفحه ${segmentPage+1} از ${pageCount}`;
-        const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
-        next.addEventListener('click',()=>{segmentPage++;renderSegments();});
-        pager.append(prev,info,next);
-      } else if(total){
-        const info=document.createElement('span'); info.className='page-info'; info.textContent=`نمایش همهٔ ${total} قطعه`; pager.append(info);
-      }
-      renderTimeline(); updateButtons();
+      ['noys-segment-pagination-top','noys-segment-pagination'].forEach(id=>{
+        const pager=$(id); pager.innerHTML='';
+        if(pageCount>1){
+          const prev=document.createElement('button'); prev.type='button'; prev.textContent='صفحه قبلی'; prev.disabled=segmentPage===0;
+          prev.addEventListener('click',()=>{segmentPage--;renderSegments();});
+          const info=document.createElement('span'); info.className='page-info';
+          info.textContent=`نمایش ${first+1} تا ${Math.min(first+segmentPageSize,total)} از ${total} قطعه · صفحه ${segmentPage+1} از ${pageCount}`;
+          const next=document.createElement('button'); next.type='button'; next.textContent='صفحه بعدی'; next.disabled=segmentPage>=pageCount-1;
+          next.addEventListener('click',()=>{segmentPage++;renderSegments();});
+          pager.append(prev,info,next);
+        } else if(total){
+          const info=document.createElement('span'); info.className='page-info'; info.textContent=`نمایش همهٔ ${total} قطعه`; pager.append(info);
+        }
+      });
       renderTimeline(); updateButtons();
     }
     function seekTo(seconds) {
