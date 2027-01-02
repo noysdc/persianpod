@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T10:07:00Z",
+ "generated_at": "2027-01-02T10:40:34Z",
  "cycle": {},
  "totals": {
-  "done": 891,
-  "pending": 1056,
-  "error": 304,
+  "done": 897,
+  "pending": 1061,
+  "error": 307,
   "protected": 1,
   "manual": 73,
   "reverted": 0,
@@ -1949,6 +1949,19 @@
    "episode_count": 28
   },
   {
+   "slug": "arghoan",
+   "title": "ارغوان",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/arghoan/",
+   "status": "done",
+   "reason": "gemini-3.6-flash",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fixed",
+   "model": "gemini-3.6-flash",
+   "creator": "",
+   "episode_count": 12
+  },
+  {
    "slug": "az-blkh-ta-ghonih",
    "title": "از بلخ تا قونیه",
    "category": "مستند و روایت",
@@ -2870,6 +2883,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 16
+  },
+  {
+   "slug": "bazgoii",
+   "title": "بازگویی",
+   "category": "جنایی",
+   "permalink": "/podcasts/bazgoii/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "bazi-baz",
@@ -4105,6 +4131,19 @@
    "model": "",
    "creator": "",
    "episode_count": 102
+  },
+  {
+   "slug": "dastan-hr-pnjrh",
+   "title": "داستان هر پنجره",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/dastan-hr-pnjrh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "dastan-plas",
@@ -6848,6 +6887,19 @@
    "model": "",
    "creator": "",
    "episode_count": 100
+  },
+  {
+   "slug": "fnaord",
+   "title": "فناورد",
+   "category": "علم و فناوری",
+   "permalink": "/podcasts/fnaord/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "fit-kst",
@@ -10763,6 +10815,19 @@
    "episode_count": 213
   },
   {
+   "slug": "ktab-soti-7602308",
+   "title": "کتاب صوتی",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/ktab-soti-7602308/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "updated",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 12
+  },
+  {
    "slug": "ktab-soti-tarikh-jhan",
    "title": "کتاب صوتی تاریخ جهان",
    "category": "تاریخ",
@@ -11229,6 +11294,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 19
+  },
+  {
+   "slug": "kop-kst",
+   "title": "کوپ‌کست",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/kop-kst/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "koching-ba-alias-mhmodi",
@@ -14780,6 +14858,19 @@
    "episode_count": 14
   },
   {
+   "slug": "podcast-hghoghi-hgh-ngar",
+   "title": "پادکست حقوقی حق‌نگار",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/podcast-hghoghi-hgh-ngar/",
+   "status": "error",
+   "reason": "fetch_error: URLError: <urlopen error timed out>",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "fetch_error",
+   "model": "",
+   "creator": "",
+   "episode_count": 12
+  },
+  {
    "slug": "podcast-khonh-tkoni",
    "title": "پادکست خونه تکونی",
    "category": "روانشناسی",
@@ -15105,6 +15196,19 @@
    "episode_count": 92
   },
   {
+   "slug": "podcast-ham",
+   "title": "پادکست هام",
+   "category": "علم و فناوری",
+   "permalink": "/podcasts/podcast-ham/",
+   "status": "error",
+   "reason": "held: پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ gemini-3.6-flash: عنوان نامناسب: ؛ gemini-3.8-flash: سقف پر",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "held",
+   "model": "",
+   "creator": "",
+   "episode_count": 12
+  },
+  {
    "slug": "podcast-hai-ali-mirsadghi",
    "title": "پادکست های علی میرصادقی",
    "category": "روانشناسی",
@@ -15168,6 +15272,19 @@
    "model": "",
    "creator": "",
    "episode_count": 89
+  },
+  {
+   "slug": "podcast-gp-ma",
+   "title": "پادکست گپ‌ما",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/podcast-gp-ma/",
+   "status": "error",
+   "reason": "held: پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خروجی کم‌جان؛ بازبینی 1 با gemini-3.8-flash: ناموفق؛ 🧹 حذف خودکار جمله‌ها",
+   "last_run": "2027-01-02T10:13:58Z",
+   "last_result": "held",
+   "model": "",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "papiros",
@@ -17469,6 +17586,19 @@
    "model": "",
    "creator": "",
    "episode_count": 43
+  },
+  {
+   "slug": "zaa-radio-hia-alghlob-s-podcast",
+   "title": "إذاعة راديو إحياء القلوب's podcast",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/zaa-radio-hia-alghlob-s-podcast/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "br-bal-klmat",
@@ -20955,6 +21085,19 @@
    "episode_count": 11
   },
   {
+   "slug": "radio-chi-ka",
+   "title": "رادیو چی کا",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/radio-chi-ka/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-karaafrini-ali-khadm-alrza",
    "title": "رادیو کارآفرینی علی خادم الرضا",
    "category": "کسب‌وکار و اقتصاد",
@@ -21603,6 +21746,19 @@
    "model": "",
    "creator": "",
    "episode_count": 36
+  },
+  {
+   "slug": "roh-johr",
+   "title": "روح جوهر",
+   "category": "هنر",
+   "permalink": "/podcasts/roh-johr/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "rokhoani-farsi-o-fransh-rman-dr-jstjoi-zman-az-dst-rfth",
@@ -22851,6 +23007,19 @@
    "model": "",
    "creator": "",
    "episode_count": 428
+  },
+  {
+   "slug": "sot-bamrdm",
+   "title": "صوت بامردم",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/sot-bamrdm/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "sot-o-film",
@@ -27648,6 +27817,19 @@
    "model": "",
    "creator": "",
    "episode_count": 128
+  },
+  {
+   "slug": "podcast-nhal",
+   "title": "پادکست نهال",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/podcast-nhal/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 12
   },
   {
    "slug": "podcast-nim-chasht",
