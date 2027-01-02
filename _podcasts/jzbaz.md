@@ -33,6 +33,39 @@ published: true
 
 ---
 
+<!-- auto-profile:start -->
+## دریچه‌ای به دنیای شگفت‌انگیز موسیقی جز
+
+پادکست **جزباز** برنامه‌ای است که به طور اختصاصی به موسیقی جز می‌پردازد و در هر قسمت سراغ قطعه‌ای مهم در رپرتوار جز می‌رود. این پادکست کاری است از مجله‌ی موسیقی پاراساندر به میزبانی رادیوی مجله‌ی موسیقی معاصر که تلاش می‌کند همراه با هر استاندارد،ریشه‌ها و ابعاد مختلف این سبک موسیقی را واکاوی کند.
+
+شنوندگان در این برنامه علاوه بر شنیدن قطعات و استانداردهای کلاسیک، با آلبوم‌های معاصر جز و جریان‌های تازه در جهان کنونی این موسیقی آشنا می‌شوند؛ آثار و هنرمندانی که کمتر در رسانه‌های دیگر به آن‌ها پرداخته شده است.
+
+## روایت استانداردها و جریان‌های معاصر جز
+
+برنامه‌ی **جزباز** در مسیر خود از قطعات کلاسیک تا آلبوم‌های روز دنیا را پوشش می‌دهد. در قسمت **01: چرا استاندارد؟** پایه‌های شکل‌گیری برنامه گذاشته می‌شود و شنوندگان با مفهوم استاندارد در جز و تفاوت‌های تاریخی آن با راک آشنا می‌شوند.
+
+در اپیزود **JazzBuzz 04: Mood Indigo** تمرکز روی آثار چهره‌های برجسته مانند دوک الینگتون قرار دارد و در کنار آن، آلبوم‌های معاصر دیگری با معرفی علی نوروزی بررسی می‌شوند:
+- **Makiko Hirabayashi Trio (Makiko Hirabayashi, Marilyn Mazur, Klavs Hovman), "Once Upon the Sea" (Where the Sea Breaks) 2018 Yellowbird**
+- **Marylin Mazur, Aina Kemanis, Hans Ulrik, Elvira Plenar, Klavs Hovman, "Coming Into Life, Skibets Sang, Storytime" (All The Birds - Reflecting + Adventurous) 2006 Stunt Records**
+- **Mathias Eick, Pasha…**
+
+همچنین در قسمت **JazzBuzz 05: St. Louis Blues** به ریشه‌های بلوز می‌سی‌سی‌پی و نقش چهره‌هایی مانند W.C. Handy پرداخته می‌شود و استاندارد سنت لوییس بلوز بهانه‌ای برای بررسی این فرم شعری کلاسیک است.
+
+- **Adam Baldych - Passacaglia**
+- **Ariel Kalma, Jeremiah Chiu & Marta Sofia Honer - The Closest Thing to Silence**
+- **Abdullah Ibrahim - 3**
+- **Bill Laurance and Michael League - ‘Keeping Company’**
+- **Carlos Bica – 11:11**
+- **Cassie Kinoshi’s Seed - gratitude**
+- **Charles Lloyd - the sky will still be there tomorrow**
+- **Ezra Collective - Dance, No One's Watching**
+- **Fire! – Treatment**
+- **Jazzrausch Bigband – Bangers Only! + Bruckner’s Breakdown**
+
+#پادکست_فارسی #موسیقی_جز #جزباز #رادیو_پاراساندر #آلبوم_جدید #موسیقی_معاصر
+
+<!-- auto-profile:end -->
+
 ## لینک‌های مرتبط و ارتباطات
 
 - [شنیدن در اپل پادکست](https://podcasts.apple.com/podcast/id1581089509){:target="_blank" rel="noopener"}
