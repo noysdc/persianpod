@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T10:39:09Z",
+ "generated_at": "2027-01-02T10:07:00Z",
  "cycle": {},
  "totals": {
-  "done": 884,
-  "pending": 1024,
-  "error": 302,
+  "done": 891,
+  "pending": 1056,
+  "error": 304,
   "protected": 1,
-  "manual": 71,
+  "manual": 73,
   "reverted": 0,
-  "created_by_admin": 1
+  "created_by_admin": 3
  },
  "items": [
   {
@@ -1897,6 +1897,19 @@
    "episode_count": 56
   },
   {
+   "slug": "akhlagh-dr-ksb-o-kar",
+   "title": "اخلاق در کسب و کار",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/akhlagh-dr-ksb-o-kar/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "adaih-o-ziarat-o-mdahi-dini",
    "title": "ادعیه و زیارات و مداحی دینی",
    "category": "فلسفه و دین",
@@ -2051,6 +2064,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 18
+  },
+  {
+   "slug": "asttsfon",
+   "title": "استتسفون",
+   "category": "آموزش و مهارت",
+   "permalink": "/podcasts/asttsfon/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "astring-kst",
@@ -2430,6 +2456,19 @@
    "episode_count": 18
   },
   {
+   "slug": "aoistat",
+   "title": "اویستات",
+   "category": "آموزش و مهارت",
+   "permalink": "/podcasts/aoistat/",
+   "status": "done",
+   "reason": "gemini-3.6-flash",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.6-flash",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "aistgah-pnjshnbh",
    "title": "ايستگاه پنجشنبه",
    "category": "جامعه و سیاست",
@@ -2737,6 +2776,19 @@
    "reason": "gemini-3.5-flash-lite",
    "last_run": "2026-12-31T11:37:17Z",
    "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
+   "slug": "ba-hosh",
+   "title": "با هوش",
+   "category": "علم و فناوری",
+   "permalink": "/podcasts/ba-hosh/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "updated",
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 13
@@ -3195,6 +3247,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 49
+  },
+  {
+   "slug": "bodkast-mftah",
+   "title": "بودكاست مفتاح",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/bodkast-mftah/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "bof",
@@ -3741,6 +3806,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 14
+  },
+  {
+   "slug": "hoadit-dodo",
+   "title": "حواديت دودو",
+   "category": "کودک و نوجوان",
+   "permalink": "/podcasts/hoadit-dodo/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 27
   },
   {
    "slug": "hkim-abas-zadh",
@@ -4378,6 +4456,19 @@
    "model": "gemini-3.5-flash-lite",
    "creator": "",
    "episode_count": 64
+  },
+  {
+   "slug": "dzhaoo-deja-vu",
+   "title": "دژاوو (Deja vu)",
+   "category": "جنایی",
+   "permalink": "/podcasts/dzhaoo-deja-vu/",
+   "status": "done",
+   "reason": "gemini-3.5-flash-lite",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.5-flash-lite",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "dkatak",
@@ -8020,19 +8111,6 @@
    "episode_count": 38
   },
   {
-   "slug": "hd-llnas",
-   "title": "هدى للناس",
-   "category": "فلسفه و دین",
-   "permalink": "/podcasts/hd-llnas/",
-   "status": "done",
-   "reason": "gemini-3.5-flash-lite",
-   "last_run": "2027-01-01T10:12:57Z",
-   "last_result": "fixed",
-   "model": "gemini-3.5-flash-lite",
-   "creator": "",
-   "episode_count": 54
-  },
-  {
    "slug": "hra-hara",
    "title": "هرا / Hara",
    "category": "سبک زندگی و سلامت",
@@ -11465,6 +11543,19 @@
    "episode_count": 20
   },
   {
+   "slug": "iki-bod-iki-nbod",
+   "title": "یکی بود یکی نبود",
+   "category": "کودک و نوجوان",
+   "permalink": "/podcasts/iki-bod-iki-nbod/",
+   "status": "done",
+   "reason": "gemini-3.6-flash",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fixed",
+   "model": "gemini-3.6-flash",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "40-hfth",
    "title": "۴۰ هفته",
    "category": "سبک زندگی و سلامت",
@@ -12984,6 +13075,19 @@
    "model": "",
    "creator": "",
    "episode_count": 16
+  },
+  {
+   "slug": "dogiti",
+   "title": "دوگیتی",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/dogiti/",
+   "status": "error",
+   "reason": "fetch_error: به‌جای فید، صفحه‌ی HTML برگشت (احتمالاً مسدود یا چالش ضدربات)",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "fetch_error",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "zrh-bin",
@@ -15157,6 +15261,19 @@
    "episode_count": 35
   },
   {
+   "slug": "chk-tonz",
+   "title": "چک تونز",
+   "category": "موسیقی",
+   "permalink": "/podcasts/chk-tonz/",
+   "status": "error",
+   "reason": "held: پس از بازبینی و حذف موارد مشکوک متنِ کافی نماند؛ ننوشتیم. gemini-3.5-flash-lite: خطای موقت (HTTP 503)؛ gemini-3.6-flash: خروجی کم‌جان؛ بازبینی 1: اعمال شد",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "held",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "karbank",
    "title": "کاربانک",
    "category": "کسب‌وکار و اقتصاد",
@@ -16002,6 +16119,19 @@
    "episode_count": 5
   },
   {
+   "slug": "hagirvagir",
+   "title": "هاگیرواگیر",
+   "category": "طنز و سرگرمی",
+   "permalink": "/podcasts/hagirvagir/",
+   "status": "manual",
+   "reason": "ساخته‌شده از پنل مدیریت",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "skipped",
+   "model": "",
+   "creator": "admin",
+   "episode_count": 133
+  },
+  {
    "slug": "one-thousand-and-one-nights",
    "title": "هزار و یک شب",
    "category": "هنر",
@@ -16078,6 +16208,19 @@
    "model": "",
    "creator": "",
    "episode_count": 41
+  },
+  {
+   "slug": "banafsh-podcast",
+   "title": "پادکست بنفش",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/banafsh-podcast/",
+   "status": "manual",
+   "reason": "ساخته‌شده از پنل مدیریت",
+   "last_run": "2027-01-02T09:35:44Z",
+   "last_result": "skipped",
+   "model": "",
+   "creator": "admin",
+   "episode_count": 23
   },
   {
    "slug": "Self-growth-Podcast",
@@ -17003,6 +17146,19 @@
    "episode_count": 101
   },
   {
+   "slug": "radio-papiliouo-radio-papi-lo",
+   "title": "Radio papiliouo / رادیو پاپی لو",
+   "category": "هنر",
+   "permalink": "/podcasts/radio-papiliouo-radio-papi-lo/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-tragedy-radio-trazhdi",
    "title": "Radio Tragedy رادیو تراژدی",
    "category": "مستند و روایت",
@@ -17222,6 +17378,19 @@
    "model": "",
    "creator": "",
    "episode_count": 21
+  },
+  {
+   "slug": "the-founders-padkst-farsi",
+   "title": "The Founders پادکست فارسی",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/the-founders-padkst-farsi/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "world-famous-movies-marfi-film-hai-mtrh-sinmai-jhan",
@@ -18134,6 +18303,19 @@
    "episode_count": 13
   },
   {
+   "slug": "toiit-kst",
+   "title": "توییت کست",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/toiit-kst/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "tknonmashom",
    "title": "تکنونماشوم",
    "category": "علم و فناوری",
@@ -18262,6 +18444,19 @@
    "model": "",
    "creator": "",
    "episode_count": 11
+  },
+  {
+   "slug": "jrdn",
+   "title": "جردن",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/jrdn/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "jstarhaii-dr-bab-ashgh",
@@ -19876,6 +20071,19 @@
    "episode_count": 14
   },
   {
+   "slug": "radio-tranzit",
+   "title": "راديو ترانزيت",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/radio-tranzit/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-aahng-sfr",
    "title": "رادیو آهنگ سفر",
    "category": "سبک زندگی و سلامت",
@@ -20045,6 +20253,19 @@
    "episode_count": 289
   },
   {
+   "slug": "radio-khoan",
+   "title": "رادیو خوان",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/radio-khoan/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-dastan",
    "title": "رادیو داستان",
    "category": "مستند و روایت",
@@ -20199,6 +20420,19 @@
    "model": "",
    "creator": "",
    "episode_count": 12
+  },
+  {
+   "slug": "radio-soyd-radioi-soidn-radio-sweden-farsi-dari",
+   "title": "رادیو سوئد / رادیوی سویدن Radio Sweden Farsi/Dari",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/radio-soyd-radioi-soidn-radio-sweden-farsi-dari/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 1000
   },
   {
    "slug": "radio-shakh",
@@ -20682,6 +20916,19 @@
    "episode_count": 12
   },
   {
+   "slug": "radio-park",
+   "title": "رادیو پارک",
+   "category": "هنر",
+   "permalink": "/podcasts/radio-park/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "radio-pzshki-fankshnal",
    "title": "رادیو پزشکی فانکشنال",
    "category": "سبک زندگی و سلامت",
@@ -20916,6 +21163,19 @@
    "episode_count": 38
   },
   {
+   "slug": "raoino-ravino",
+   "title": "راوینو_Ravino",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/raoino-ravino/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "rai-bn-mstnd",
    "title": "رای بُن مستند",
    "category": "مستند و روایت",
@@ -20968,6 +21228,19 @@
    "episode_count": 17
   },
   {
+   "slug": "rdio",
+   "title": "ردیو",
+   "category": "ورزش",
+   "permalink": "/podcasts/rdio/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "rsm-aashgh-kshi",
    "title": "رسم عاشق کشی",
    "category": "فلسفه و دین",
@@ -21007,6 +21280,19 @@
    "episode_count": 142
   },
   {
+   "slug": "rmz-arz-chist",
+   "title": "رمز ارز چیست؟",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/rmz-arz-chist/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "rngin-kman-ghsh",
    "title": "رنگین‌کمان قصه",
    "category": "کودک و نوجوان",
@@ -21018,6 +21304,19 @@
    "model": "",
    "creator": "",
    "episode_count": 1000
+  },
+  {
+   "slug": "rhbran-ghirmamol",
+   "title": "رهبران غیرمعمول",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/rhbran-ghirmamol/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "rhbri-droni",
@@ -22281,6 +22580,19 @@
    "episode_count": 29
   },
   {
+   "slug": "shhab-chraghi",
+   "title": "شهاب چراغی",
+   "category": "سبک زندگی و سلامت",
+   "permalink": "/podcasts/shhab-chraghi/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "shokhi-ba-tarikh",
    "title": "شوخی با تاریخ",
    "category": "طنز و سرگرمی",
@@ -22461,6 +22773,19 @@
    "model": "",
    "creator": "",
    "episode_count": 100
+  },
+  {
+   "slug": "sdai-shma-az-radio-mjahd",
+   "title": "صدای شما از رادیو مجاهد",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/sdai-shma-az-radio-mjahd/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 1000
   },
   {
    "slug": "sdai-mhajr",
@@ -23789,6 +24114,19 @@
    "episode_count": 45
   },
   {
+   "slug": "mdrsh-abn-sina",
+   "title": "مدرسه ابن سینا",
+   "category": "سبک زندگی و سلامت",
+   "permalink": "/podcasts/mdrsh-abn-sina/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "mditishn",
    "title": "مدیتیشن",
    "category": "سبک زندگی و سلامت",
@@ -24517,6 +24855,19 @@
    "episode_count": 20
   },
   {
+   "slug": "noandishi-dini",
+   "title": "نواندیشی دینی",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/noandishi-dini/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "noid-kmali",
    "title": "نوید کمالی",
    "category": "جامعه و سیاست",
@@ -24881,19 +25232,6 @@
    "episode_count": 18
   },
   {
-   "slug": "hmhmat",
-   "title": "همهمات",
-   "category": "ادبیات و کتاب",
-   "permalink": "/podcasts/hmhmat/",
-   "status": "pending",
-   "reason": "",
-   "last_run": "",
-   "last_result": "",
-   "model": "",
-   "creator": "",
-   "episode_count": 14
-  },
-  {
    "slug": "hnr-jng",
    "title": "هنر جنگ",
    "category": "آموزش و مهارت",
@@ -25139,6 +25477,19 @@
    "model": "",
    "creator": "",
    "episode_count": 202
+  },
+  {
+   "slug": "podcast-gtm-padksti-az-jns-markting",
+   "title": "پادکست GTM، پادکستی از جنس مارکتینگ",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/podcast-gtm-padksti-az-jns-markting/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-aadmhai-mamoli",
@@ -25516,6 +25867,19 @@
    "model": "",
    "creator": "",
    "episode_count": 49
+  },
+  {
+   "slug": "podcast-bom-dad",
+   "title": "پادکست بوم‌ داد",
+   "category": "علم و فناوری",
+   "permalink": "/podcasts/podcast-bom-dad/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-bizins-astoriz",
@@ -26129,6 +26493,19 @@
    "episode_count": 88
   },
   {
+   "slug": "podcast-roi-kht-airan",
+   "title": "پادکست روی خط ایران",
+   "category": "جامعه و سیاست",
+   "permalink": "/podcasts/podcast-roi-kht-airan/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 311
+  },
+  {
    "slug": "podcast-zban-zir-zrh-bin",
    "title": "پادکست زبان زیر ذره بین",
    "category": "آموزش و مهارت",
@@ -26218,6 +26595,19 @@
    "model": "",
    "creator": "",
    "episode_count": 11
+  },
+  {
+   "slug": "podcast-saman-atarian",
+   "title": "پادکست سامان عطاریان",
+   "category": "فلسفه و دین",
+   "permalink": "/podcasts/podcast-saman-atarian/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-srzmin-mosighi-airan",
@@ -26519,6 +26909,19 @@
    "episode_count": 91
   },
   {
+   "slug": "podcast-farsi-radio-3-82",
+   "title": "پادکست فارسی رادیو ۳-۸۲",
+   "category": "گفت‌وگو و مصاحبه",
+   "permalink": "/podcasts/podcast-farsi-radio-3-82/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-farsi-rast-klik-sio",
    "title": "پادکست فارسی راست کلیک سیو",
    "category": "هنر",
@@ -26549,6 +26952,19 @@
    "title": "پادکست فارسی راوی شو",
    "category": "مستند و روایت",
    "permalink": "/podcasts/podcast-farsi-raoi-sho/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
+   "slug": "podcast-farsi-zrafh-sfid",
+   "title": "پادکست فارسی زرافه سفید",
+   "category": "مستند و روایت",
+   "permalink": "/podcasts/podcast-farsi-zrafh-sfid/",
    "status": "pending",
    "reason": "",
    "last_run": "",
@@ -26753,6 +27169,19 @@
    "episode_count": 13
   },
   {
+   "slug": "podcast-farsi-kariz-kariz",
+   "title": "پادکست فارسی کاریز / Kariz",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/podcast-farsi-kariz-kariz/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-farsi-ktabgrd",
    "title": "پادکست فارسی کتابگرد",
    "category": "ادبیات و کتاب",
@@ -26857,6 +27286,19 @@
    "episode_count": 100
   },
   {
+   "slug": "podcast-fotbali-laliga-kst",
+   "title": "پادکست فوتبالی لالیگا کست",
+   "category": "ورزش",
+   "permalink": "/podcasts/podcast-fotbali-laliga-kst/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-ghrn-bistm",
    "title": "پادکست قرن بیستم",
    "category": "تاریخ",
@@ -26920,6 +27362,19 @@
    "model": "",
    "creator": "",
    "episode_count": 312
+  },
+  {
+   "slug": "podcast-mtrika",
+   "title": "پادکست متریکا",
+   "category": "ورزش",
+   "permalink": "/podcasts/podcast-mtrika/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-mtin",
@@ -27078,6 +27533,19 @@
    "episode_count": 32
   },
   {
+   "slug": "podcast-mlkot",
+   "title": "پادکست ملکوت",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/podcast-mlkot/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "podcast-mhrangiz",
    "title": "پادکست مهرانگیز",
    "category": "علم و فناوری",
@@ -27089,6 +27557,19 @@
    "model": "",
    "creator": "",
    "episode_count": 110
+  },
+  {
+   "slug": "podcast-mortal",
+   "title": "پادکست مورتال",
+   "category": "جنایی",
+   "permalink": "/podcasts/podcast-mortal/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "podcast-mosighi-rah-gosh",
@@ -27949,6 +28430,19 @@
    "episode_count": 11
   },
   {
+   "slug": "pch-pch-whispered-asmr",
+   "title": "پچ پچ ( Whispered ASMR )",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/pch-pch-whispered-asmr/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "pzhoak-mahor",
    "title": "پژواک ماهور",
    "category": "هنر",
@@ -28235,6 +28729,19 @@
    "episode_count": 14
   },
   {
+   "slug": "kast-padkst-astartapi-manoyl",
+   "title": "کاست ، پادکست استارتاپیِ مانوئل",
+   "category": "کسب‌وکار و اقتصاد",
+   "permalink": "/podcasts/kast-padkst-astartapi-manoyl/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "kafh-bizins-prshin-horaizn-pli-brai-orod-bh-dniai-hrfh-ai",
    "title": "کافه بیزینس پرشین هورایزن پلی برای ورود به دنیای حرفه ای بین المللی کسب و کار",
    "category": "کسب‌وکار و اقتصاد",
@@ -28456,6 +28963,19 @@
    "episode_count": 11
   },
   {
+   "slug": "ktab-ba-asra",
+   "title": "کتاب با اسرا",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/ktab-ba-asra/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 16
+  },
+  {
    "slug": "ktab-baz",
    "title": "کتاب باز",
    "category": "ادبیات و کتاب",
@@ -28480,6 +29000,19 @@
    "model": "",
    "creator": "",
    "episode_count": 72
+  },
+  {
+   "slug": "ktab-bh-soi-simrgh",
+   "title": "کتاب به سوی سیمرغ",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/ktab-bh-soi-simrgh/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "ktab-drbari-az-khar-o-rz-kaml-zhanr-fantzi-mamaii-aashghanh",
@@ -28651,6 +29184,19 @@
    "episode_count": 39
   },
   {
+   "slug": "ktab-soti-askarlt-dhh-shst",
+   "title": "کتاب صوتی اسکارلت دهه شصت",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/ktab-soti-askarlt-dhh-shst/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
+  },
+  {
    "slug": "ktab-soti-ba-sdai-smira",
    "title": "کتاب صوتی با صدای سمیرا",
    "category": "ادبیات و کتاب",
@@ -28662,6 +29208,19 @@
    "model": "",
    "creator": "",
    "episode_count": 10
+  },
+  {
+   "slug": "ktab-soti-ba-nda",
+   "title": "کتاب صوتی با ندا",
+   "category": "ادبیات و کتاب",
+   "permalink": "/podcasts/ktab-soti-ba-nda/",
+   "status": "pending",
+   "reason": "",
+   "last_run": "",
+   "last_result": "",
+   "model": "",
+   "creator": "",
+   "episode_count": 13
   },
   {
    "slug": "ktab-soti-bad-az-ashgh-ba-sdai-msi-godini",
