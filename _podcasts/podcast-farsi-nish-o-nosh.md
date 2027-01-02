@@ -27,10 +27,9 @@ published: true
 در پادکست نیش و نوش حرف، حرفِ ضرب‌المثل‌هاست. من شقایقم و در فصل اول این پادکست، خاطره و قصه تعریف می‌کنم و از ضرب‌المثل‌ها و واژگان و عبارت‌های فارسی می‌گم. گاهی طنز هم قاطی ماجرا می‌شه و ما رو کمی به خنده و فکر وا می‌داره و می‌ره. آنچه در این پادکست گفته می شه کاملا تجربیات شخصی از استفاده ی ضرب المثل ها، واژگان و عبارات فارسی بوده و پژوهشی نیست. حلوای تن‌ تنانی تا نخوری ندانی! البته هیچ ماست‌بندی نمی‌گه ماست من ترشه، پس وقت رو تلف نکنید و خودتون بشنفید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [فصل دو | اپیزود دو : شرق از جنوب غربی](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D&utm_source=qr){:target="_blank" rel="noopener"}
-- [فصل دو | اپیزود یک : حقِ حق داشتن](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D&utm_source=qr){:target="_blank" rel="noopener"}
-- [فصل یک | اپیزود ده : آب، نان، آواز](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D&utm_source=qr){:target="_blank" rel="noopener"}
+- [فصل دو | اپیزود دو : شرق از جنوب غربی](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D%26utm_source=qr){:target="_blank" rel="noopener"}
+- [فصل دو | اپیزود یک : حقِ حق داشتن](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D%26utm_source=qr){:target="_blank" rel="noopener"}
+- [فصل یک | اپیزود ده : آب، نان، آواز](https://www.instagram.com/nishonoush_podcast?igsh=MXg1YzE0MHVtZjRnbA%3D%3D%26utm_source=qr){:target="_blank" rel="noopener"}
 
 ---
 

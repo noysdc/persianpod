@@ -17,8 +17,8 @@ pi_id: 7681415
 source: "podcastindex"
 ai_category: true
 auto_imported: true
-reviewed: true
-published: true
+reviewed: false
+published: false
 ---
 
 # هدى للناس
@@ -26,7 +26,6 @@ published: true
 رحلة أسبوعية بين الآيات، لنفهم ما وراء الكلمات. في بودكاست هدى للناس، نأخذ استراحة من ضجيج الحياة لنتدبر كلام الله بأسلوب مبسط وقريب من واقعنا اليومي. ليس مجرد تفسير، بل محاولة لعيش القرآن وجعله دليلاً لقلوبنا وأعمالنا. انضموا إليّ في هذه الرحلة لنتعلم كيف يخاطبنا الله في كل آية.
 
 ## تازه‌ترین قسمت‌ها
-
 - [تدبر وتفسير سورة الجاثية (الآيات 23-37)](https://podcasters.spotify.com/pod/show/vibesetter/episodes/23-37-e3vi60s){:target="_blank" rel="noopener"}
 - [تدبر وتفسير سورة الجاثية(الآيات 1- 22)](https://podcasters.spotify.com/pod/show/vibesetter/episodes/1--22-e3v12mc){:target="_blank" rel="noopener"}
 - [تدبر وتفسير سورة الدخان(الآيات 34 - 59)](https://podcasters.spotify.com/pod/show/vibesetter/episodes/34---59-e3ugp7l){:target="_blank" rel="noopener"}

@@ -26,9 +26,9 @@ published: true
 به یاد شب و روزهای رادیو که نویسندگان برای‌مان داستان و قصه می‌خواندند. «رادیو بی‌نظمی» هم‌نشینی مسالمت‌آمیزی‌ست بین داستان، موسیقی، سینما و تاریخ ایران. پس به «رادیو بی‌نظمی» گوش کنید، چراکه ما با شما با بی‌نظمی حرف می‌زنیم.
 
 ## تازه‌ترین قسمت‌ها
+- [ساعت شمس‌العماره | داستان صوتی](https://shows.acast.com/radionazmi/episodes/6b37e0174d9b885ae3c707b0){:target="_blank" rel="noopener"}
 - [تهران - دو کوچه آن‌طرف‌تر](https://shows.acast.com/radionazmi/episodes/6b2ae8199c7c2acf2412e8ee){:target="_blank" rel="noopener"}
 - [قسمت هفدهم - از امجدیه تا شیرودی](https://shows.acast.com/radionazmi/episodes/647f882baa1f1000115f73ae){:target="_blank" rel="noopener"}
-- [قسمت شانزدهم - از قصر شاه تا زندان](https://shows.acast.com/radionazmi/episodes/6315b58c3c385a0011039d4a){:target="_blank" rel="noopener"}
 
 ---
 

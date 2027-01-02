@@ -26,9 +26,9 @@ published: true
 .ارائه شده است ‎GotQuestions.org/Farsi‎ پاسخ‌های کتاب‌مقدسی به زبان فارسی توسط وب‌سایت این سایت شامل منابع ترجمه شده‌ای پیرامون موضوعاتی مانند خدا، عیسی مسیح، نجات و کتاب مقدس است که به فارسی‌زبانان در بررسی تعالیم و آیات مسیحی کمک می‌کند.
 
 ## تازه‌ترین قسمت‌ها
+- [آیا خدا حاکم مطلق است یا ما حق انتخاب داریم؟](https://swl-w-jwb.simplecast.com/episodes/gq-0092-TZFgTr2i){:target="_blank" rel="noopener"}
 - [یک ایماندار در زندگی خود چه واکنشی باید در برابر ویژگی‌های خدا از خود نشان دهد؟](https://swl-w-jwb.simplecast.com/episodes/gq-0091-RqSTCfb8){:target="_blank" rel="noopener"}
 - [چگونه خدا را بهتر بشناسم؟](https://swl-w-jwb.simplecast.com/episodes/gq-0090-N2oitr1e){:target="_blank" rel="noopener"}
-- [خدا عادل است به چه معناست؟](https://swl-w-jwb.simplecast.com/episodes/gq-0089-BSsOy5dn){:target="_blank" rel="noopener"}
 
 ---
 

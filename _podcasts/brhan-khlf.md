@@ -26,7 +26,6 @@ published: true
 برهان خلف، مسائل و مشکلات قبل و بعد و وسط مهاجرت رو به زبون طنز بیان میکنه.
 
 ## تازه‌ترین قسمت‌ها
-
 - [Social Groups](https://podcasters.spotify.com/pod/show/shelman/episodes/Social-Groups-e37t0j2){:target="_blank" rel="noopener"}
 - [شغل یابی](https://podcasters.spotify.com/pod/show/shelman/episodes/ep-e37fets){:target="_blank" rel="noopener"}
 - [تاکسی اینترنتی](https://podcasters.spotify.com/pod/show/shelman/episodes/ep-e36cemv){:target="_blank" rel="noopener"}

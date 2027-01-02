@@ -26,10 +26,9 @@ published: true
 بعضی از داستان ها زندگی ما رو نجات می دن، غافلگيرمون می كنن، یا مثه آینه ای جادویی دنیای درون مون رو به خودمون نشون می دن. در رادیو ایرانمهر داستان های آينه وار می‌شنويد داستان، داستان صوتی، پادکست، قصه، قصه گویی، شعر، شعرخوانی، درسگفتار، زندگی، تاریخ، ادبیات، روانشناسی، داستان نویسی، داستان خوانی، کتاب، کتاب صوتی، کتاب ، ایران، حافظ، گویا، گفتار، جستار، حافظ خوانی خصوصی، تاریخ ایران، کوروش،
 
 ## تازه‌ترین قسمت‌ها
-
-- [اسرار عشقبازی](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-e27eep9){:target="_blank" rel="noopener"}
-- [اسرار نویسندگی. قسمت اول](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-elc9ig){:target="_blank" rel="noopener"}
-- [زندگی کوروش. بخش هفتم](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-elmspk){:target="_blank" rel="noopener"}
+- [شبانه‌هایی با سعدی](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-e3tvk7b){:target="_blank" rel="noopener"}
+- [کشور دو نفره](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-e3pa7b5){:target="_blank" rel="noopener"}
+- [بحر فنا](https://podcasters.spotify.com/pod/show/alireza-iranmehr/episodes/ep-e3oq5ho){:target="_blank" rel="noopener"}
 
 ---
 

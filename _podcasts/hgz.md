@@ -26,10 +26,9 @@ published: true
 طراحی گرافیک، هسته‌ی مرکزی این شش ضلعی دوستانه‌است. به هگز خوش‌آمدید.
 
 ## تازه‌ترین قسمت‌ها
-
-- [اهمیت پروسه‌ی دیزاین](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e307m9i){:target="_blank" rel="noopener"}
-- [مسیر هوش مصنوعی](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e2vk7vd){:target="_blank" rel="noopener"}
-- [جگوار، مرگ هویت](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e2v79nt){:target="_blank" rel="noopener"}
+- [پورتفولیو؛ فراسوی زیبایی شناسی](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e3qc1l5){:target="_blank" rel="noopener"}
+- [دیزاین کشفه یا اختراع؟](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e3pt878){:target="_blank" rel="noopener"}
+- [اعتماد رو میشه طراحی کرد؟](https://podcasters.spotify.com/pod/show/hexepisodes/episodes/ep-e3pfq44){:target="_blank" rel="noopener"}
 
 ---
 
